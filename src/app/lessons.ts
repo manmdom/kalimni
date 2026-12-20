@@ -363,4 +363,365 @@ export const lessonContent: Record<string, LessonContent> = {
     ],
   },
 
+
+  'رحلة نهاية الأسبوع': {
+    goal: 'تحكي عن رحلة صارت في الماضي بجمل واضحة.',
+    steps: [
+      {
+        title: 'الفعل + ed',
+        examples: [
+          { en: 'We visited the old city last Saturday.', ar: 'زرنا المدينة القديمة السبت اللي فات.' },
+          { en: 'She worked late yesterday.', ar: 'هي خدمت متأخر أمس.' },
+          { en: 'They played football on Friday.', ar: 'لعبوا كورة يوم الجمعة.' },
+        ],
+        note: 'الماضي البسيط المنتظم: نزيد ed على الفعل — visit ← visited، work ← worked، play ← played.',
+        quiz: {
+          q: 'الماضي من watch؟',
+          opts: ['watched', 'watchd', 'watching'],
+          correct: 0,
+          why: 'نزيد ed على الفعل: watch ← watched.',
+        },
+      },
+      {
+        title: 'النفي والسؤال',
+        examples: [
+          { en: "I didn't visit the museum.", ar: 'ما زرتش المتحف.' },
+          { en: 'Did you enjoy the trip?', ar: 'عجبتك الرحلة؟' },
+          { en: "We didn't stay long.", ar: 'ما قعدناش طول.' },
+        ],
+        note: 'في النفي والسؤال نستخدم did + الفعل الأساسي بدون ed: I didn\'t visit، Did you visit?',
+        quiz: {
+          q: 'اختار الصح: ___ you visit the museum?',
+          opts: ['Did', 'Do', 'Was'],
+          correct: 0,
+          why: 'سؤال الماضي يبدأ بـ Did + الفعل الأساسي.',
+        },
+      },
+    ],
+  },
+
+  'في المطار': {
+    goal: 'تسجّل الوصول وتطلب خدمة في المطار بجمل قصيرة.',
+    steps: [
+      {
+        title: 'تسجيل الوصول',
+        examples: [
+          { en: 'May I see your passport?', ar: 'ممكن نشوف جواز سفرك؟' },
+          { en: 'Here is my boarding pass.', ar: 'ها هي بطاقة الصعود.' },
+          { en: 'Which gate is my flight?', ar: 'أي بوابة رحلتي؟' },
+        ],
+        note: 'كلمات المطار: passport جواز، boarding pass بطاقة صعود، gate بوابة، luggage شنط. و May I… صيغة مؤدبة.',
+        quiz: {
+          q: 'شن معنى boarding pass؟',
+          opts: ['جواز السفر', 'بطاقة الصعود', 'الشنطة'],
+          correct: 1,
+          why: 'boarding pass = بطاقة الصعود للطيارة.',
+        },
+      },
+      {
+        title: 'طلبات وخدمة',
+        examples: [
+          { en: 'Could you help me with my bag?', ar: 'ممكن تساعدني في شنطتي؟' },
+          { en: 'Is the flight delayed?', ar: 'الرحلة متأخرة؟' },
+          { en: 'I would like a window seat.', ar: 'نبي كرسي جنب الشباك.' },
+        ],
+        note: 'Could you… ألطف من Can you. window seat جنب الشباك، aisle seat جنب الممر.',
+        quiz: {
+          q: 'كيف تطلب كرسي جنب الممر؟',
+          opts: ['I would like an aisle seat.', 'I would like a window seat.', 'I would like a gate.'],
+          correct: 0,
+          why: 'aisle = الممر، window = الشباك.',
+        },
+      },
+    ],
+  },
+
+  'خططي القادمة': {
+    goal: 'تفرّق بين خطة مقررة وقرار لحظي، وتحكي عن المستقبل.',
+    steps: [
+      {
+        title: 'going to للخطة',
+        examples: [
+          { en: 'I am going to travel next month.', ar: 'باش نسافر الشهر الجاي.' },
+          { en: 'We are going to study tonight.', ar: 'باش نتعلموا الليلة.' },
+          { en: 'She is going to start a course.', ar: 'باش تبدا كورس.' },
+        ],
+        note: 'going to لخطة مقررة من قبل. will لقرار لحظي أو توقع.',
+        quiz: {
+          q: 'خطة مقررة — اختار الصح:',
+          opts: ['I am going to visit my aunt tomorrow.', 'I will visit my aunt tomorrow maybe.', 'I visiting my aunt tomorrow.'],
+          correct: 0,
+          why: 'الخطة المقررة تاخذ going to.',
+        },
+      },
+      {
+        title: 'will للقرار والتوقع',
+        examples: [
+          { en: 'I will help you.', ar: 'باش نعاونك.' },
+          { en: 'It will rain tomorrow.', ar: 'باش تشتي بكرة.' },
+          { en: "I won't be late.", ar: 'ما باش نتأخر.' },
+        ],
+        note: "will + الفعل الأساسي. النفي won't = will not.",
+        quiz: {
+          q: 'النفي من will؟',
+          opts: ["won't", 'will not to', 'not will'],
+          correct: 0,
+          why: "won't هي الاختصار الصح لـ will not.",
+        },
+      },
+    ],
+  },
+
+  'صحة وعافية': {
+    goal: 'تعطي نصيحة صحية وتشرح عرض عند الطبيب.',
+    steps: [
+      {
+        title: 'نصيحة بـ should',
+        examples: [
+          { en: 'You should drink more water.', ar: 'لازم تشرب ماء أكثر.' },
+          { en: "You shouldn't eat late.", ar: 'ما ينفعش تاكل متأخر.' },
+          { en: 'You should see a doctor.', ar: 'لازم تشوف طبيب.' },
+        ],
+        note: "should للنصيحة: لازم / الأفضل. shouldn't = ما ينفعش. بعدها الفعل بدون to.",
+        quiz: {
+          q: 'اختار الصح: You ___ see a doctor.',
+          opts: ['should', 'should to', 'shoulding'],
+          correct: 0,
+          why: 'should + الفعل مباشرة، بدون to.',
+        },
+      },
+      {
+        title: 'عند الطبيب',
+        examples: [
+          { en: 'I have had a cough for three days.', ar: 'عندي كحة من ثلاث أيام.' },
+          { en: 'It hurts when I move.', ar: 'يعورني كي نتحرك.' },
+          { en: 'I feel better today.', ar: 'نحس أحسن اليوم.' },
+        ],
+        note: 'for + مدة (for three days). since + نقطة بداية (since Monday).',
+        quiz: {
+          q: 'اختار الصح: I have had it ___ Monday.',
+          opts: ['since', 'for', 'from'],
+          correct: 0,
+          why: 'Monday نقطة بداية، فنستخدم since.',
+        },
+      },
+    ],
+  },
+
+  'حكاية قصيرة': {
+    goal: 'تربط الأحداث في حكاية واضحة بالترتيب والسبب.',
+    steps: [
+      {
+        title: 'ترتيب الأحداث',
+        examples: [
+          { en: 'First we arrived, then we checked in.', ar: 'أول وصلنا، وبعدين سجّلنا الدخول.' },
+          { en: 'After that, we had dinner.', ar: 'بعدها تعشينا.' },
+          { en: 'Finally, we went to bed early.', ar: 'في الآخر رقدنا بكري.' },
+        ],
+        note: 'روابط الترتيب: first، then، after that، finally. تخلي الحكاية سهلة المتابعة.',
+        quiz: {
+          q: 'شن معنى finally؟',
+          opts: ['في الآخر', 'قبل', 'بعدين'],
+          correct: 0,
+          why: 'finally = في الآخر / أخيراً.',
+        },
+      },
+      {
+        title: 'روابط السبب',
+        examples: [
+          { en: 'We stayed home because it was raining.', ar: 'قعدنا في البيت خاطر كانت تشتي.' },
+          { en: 'Although it was late, we kept talking.', ar: 'رغم إنه كان متأخر، بقينا نحكوا.' },
+          { en: 'So we decided to leave.', ar: 'فقررنا نمشوا.' },
+        ],
+        note: 'because = خاطر/لأن، although = رغم أن، so = فـ / لذلك.',
+        quiz: {
+          q: 'اختار الصح: ___ it was raining, we went out.',
+          opts: ['Although', 'Because', 'So'],
+          correct: 0,
+          why: 'المعنى تناقض (كانت تشتي ومع ذلك خرجنا)، فنستخدم Although.',
+        },
+      },
+    ],
+  },
+
+  'خبرتي في العمل': {
+    goal: 'تحكي عن خبرتك وشغلك اللي بدا في الماضي وكمّل للحين.',
+    steps: [
+      {
+        title: 'have / has + التصريف الثالث',
+        examples: [
+          { en: 'I have worked in customer service for three years.', ar: 'خدمت في خدمة العملاء ثلاث سنين.' },
+          { en: 'She has finished the report.', ar: 'هي خلّصت التقرير.' },
+          { en: 'We have lived here since 2020.', ar: 'سكنا هنا من 2020.' },
+        ],
+        note: 'المضارع التام: have / has + التصريف الثالث (worked, finished, lived). for + مدة، since + بداية.',
+        quiz: {
+          q: 'اختار الصح: She ___ the report.',
+          opts: ['has finished', 'have finished', 'has finish'],
+          correct: 0,
+          why: 'مع she نستخدم has + التصريف الثالث.',
+        },
+      },
+      {
+        title: 'خبرة وحياة',
+        examples: [
+          { en: 'Have you ever worked abroad?', ar: 'عمرك خدمت برا؟' },
+          { en: 'I have never managed a team.', ar: 'عمري ما درت فريق.' },
+          { en: 'I have just started a new job.', ar: 'توا بديت شغل جديد.' },
+        ],
+        note: 'ever = عمرك، never = عمرك ما، just = توا / للتو. تجي بين have والفعل.',
+        quiz: {
+          q: 'شن معنى I have never managed a team؟',
+          opts: ['عمري ما درت فريق', 'درت فريق قبل', 'باش ندير فريق'],
+          correct: 0,
+          why: 'never = عمرك ما، أي ما صارت لحد الآن.',
+        },
+      },
+    ],
+  },
+
+  'عبّر عن رأيك': {
+    goal: 'تعطي رأيك بسبب، وتختلف مع الناس باحترام.',
+    steps: [
+      {
+        title: 'رأي مع سبب',
+        examples: [
+          { en: 'I think remote work is productive.', ar: 'نشوف الشغل من بعيد منتج.' },
+          { en: 'In my opinion, the plan is too risky.', ar: 'في رأيي، الخطة فيها مخاطرة كبيرة.' },
+          { en: 'The main reason is cost.', ar: 'السبب الأساسي هو التكلفة.' },
+        ],
+        note: 'I think / In my opinion / I believe تبدأ رأيك، وبعدها السبب: because، the main reason is.',
+        quiz: {
+          q: 'أدب طريقة تعطي رأي مخالف؟',
+          opts: ['You are wrong.', 'I see your point, but I think differently.', 'That is nonsense.'],
+          correct: 1,
+          why: 'الاعتراف بنقطة الطرف الثاني قبل الاختلاف أسلوب مهني.',
+        },
+      },
+      {
+        title: 'توافق واختلاف',
+        examples: [
+          { en: 'I agree with you.', ar: 'نوافقك.' },
+          { en: 'I am not sure about that.', ar: 'مش متأكد من هذا.' },
+          { en: 'That is a fair point.', ar: 'هذي نقطة عادلة.' },
+        ],
+        note: 'I agree موافقة، و I see your point, however… اختلاف مؤدب. however = لكن / مع ذلك.',
+        quiz: {
+          q: 'شن معنى That is a fair point؟',
+          opts: ['هذي نقطة عادلة', 'هذا غلط', 'ما فهمتش'],
+          correct: 0,
+          why: 'fair point = نقطة منطقية تستاهل النظر.',
+        },
+      },
+    ],
+  },
+
+  'حل مشكلة': {
+    goal: 'تتكلم عن الاحتمالات: إذا صار كذا، شن يصير.',
+    steps: [
+      {
+        title: 'الشرط الأول',
+        examples: [
+          { en: 'If it rains, we will cancel the match.', ar: 'إذا شتت، باش نلغيو الماتش.' },
+          { en: 'If you need help, call me.', ar: 'إذا تحتاج مساعدة، عيّط لي.' },
+          { en: 'If we leave now, we will arrive early.', ar: 'إذا مشينا توا، باش نوصلوا بكري.' },
+        ],
+        note: 'الشرط الأول: If + مضارع، وبعدها will + فعل. لحاجة محتملة في المستقبل.',
+        quiz: {
+          q: 'اختار الصح: If it rains, we ___ the match.',
+          opts: ['will cancel', 'cancelled', 'would cancel'],
+          correct: 0,
+          why: 'الشرط الأول ياخذ will في الجواب.',
+        },
+      },
+      {
+        title: 'الشرط الثاني',
+        examples: [
+          { en: 'If I had more time, I would travel.', ar: 'لو عندي وقت أكثر، كنت نسافر.' },
+          { en: 'If I were you, I would apply.', ar: 'لو كنت مكانك، كنت نقدم.' },
+          { en: 'We would save money if we cooked at home.', ar: 'كنّا نوّفروا فلوس لو طيبنا في البيت.' },
+        ],
+        note: 'الشرط الثاني: If + ماضي، وبعدها would + فعل. لحاجة خيالية أو غير محتملة. و If I were you نصيحة مشهورة.',
+        quiz: {
+          q: 'اختار الصح: If I ___ you, I would apply.',
+          opts: ['were', 'am', 'will be'],
+          correct: 0,
+          why: 'في الشرط الثاني نستخدم were مع I.',
+        },
+      },
+    ],
+  },
+
+  'اجتماع فريق': {
+    goal: 'تقترح في اجتماع وتوافق أو تعترض بأدب.',
+    steps: [
+      {
+        title: 'اقترح',
+        examples: [
+          { en: 'I suggest moving the launch to Tuesday.', ar: 'نقترح نأخروا الإطلاق للثلاثاء.' },
+          { en: 'Shall we review the timeline?', ar: 'نراجعوا الجدول؟' },
+          { en: 'What if we split the tasks?', ar: 'لو قسّمنا المهام؟' },
+        ],
+        note: 'للاقتراح: I suggest + الفعل + ing، أو Shall we…؟، أو What if we…؟',
+        quiz: {
+          q: 'اختار الصح: I suggest ___ the meeting.',
+          opts: ['postponing', 'to postpone', 'postpone'],
+          correct: 0,
+          why: 'بعد suggest الفعل يجي + ing.',
+        },
+      },
+      {
+        title: 'وافق واعترض',
+        examples: [
+          { en: 'That works for me.', ar: 'هذا يمشي معايا.' },
+          { en: "I am afraid I can't agree.", ar: 'للأسف ما نقدرش نوافق.' },
+          { en: 'Let us agree on the next step.', ar: 'خلّينا نتفقوا على الخطوة الجاية.' },
+        ],
+        note: "That works for me موافقة مهنية. I am afraid I can't agree اعتراض مؤدب.",
+        quiz: {
+          q: 'شن معنى That works for me؟',
+          opts: ['هذا يمشي معايا', 'هذا غلط', 'ما نقدرش'],
+          correct: 0,
+          why: 'works for me = يناسبني / موافق.',
+        },
+      },
+    ],
+  },
+
+  'رسالة رسمية': {
+    goal: 'تكتب رسالة عمل قصيرة بأسلوب مهني.',
+    steps: [
+      {
+        title: 'بداية ونهاية',
+        examples: [
+          { en: 'Dear Mr Mansour,', ar: 'السيد منصور المحترم،' },
+          { en: 'I am writing to ask about the course.', ar: 'نكتب ليك نسأل على الكورس.' },
+          { en: 'Kind regards,', ar: 'مع أطيب التحيات،' },
+        ],
+        note: 'Dear + الاسم في البداية، Kind regards أو Best regards في النهاية. في الرسمي نتجنب الاختصارات والكلام العامي.',
+        quiz: {
+          q: 'كيف تبدأ رسالة رسمية؟',
+          opts: ['Hey!', 'Dear Mr Mansour,', 'Hi buddy,'],
+          correct: 1,
+          why: 'Dear + الاسم هي البداية الرسمية.',
+        },
+      },
+      {
+        title: 'الطلب بأدب',
+        examples: [
+          { en: 'Could you please send the details?', ar: 'ممكن ترسل التفاصيل، لو سمحت؟' },
+          { en: 'I would appreciate your reply by Thursday.', ar: 'نقدّر ردك قبل الخميس.' },
+          { en: 'Please let me know if you need more information.', ar: 'قول لي إذا تحتاج معلومات أكثر.' },
+        ],
+        note: 'Could you please… و I would appreciate… أسلوب مهني مؤدب، وحدد الموعد بـ by.',
+        quiz: {
+          q: 'شن معنى by Thursday؟',
+          opts: ['الخميس كأقصى حد', 'بعد الخميس', 'يوم الخميس بس'],
+          correct: 0,
+          why: 'by = في موعد أقصاه، يعني قبل أو في الخميس.',
+        },
+      },
+    ],
+  },
+
 };

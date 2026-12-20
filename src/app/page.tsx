@@ -244,7 +244,7 @@ function Certificate({lv,name}:{lv:string,name:string}){
         <p className="cert-site">kalimni.github.io</p>
       </div>
     </div>
-    <button className="primary-btn full" onClick={save}>حفظ الشهادة كصورة</button>
-    <p className="muted cert-hint">تنزل صورة PNG بحجم ١٠٨٠×١٤٠٠ تقدر تحفظها أو تبعتها.</p>
+    <button className="primary-btn full" onClick={save}>Save certificate</button>
+    <p className="muted cert-hint">Downloads a PNG image you can save or share.</p>
   </div>;
 }

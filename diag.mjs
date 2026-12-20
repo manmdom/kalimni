@@ -1,0 +1,32 @@
+import { chromium } from '/tmp/kalimni/node_modules/playwright-core/index.mjs';
+const BASE='https://manmdom.github.io/kalimni/';
+const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+const ctx=await b.newContext({viewport:{width:1280,height:900},locale:'ar'});
+const p=await ctx.newPage();
+const audio=[];
+p.on('response',r=>{if(r.url().includes('/audio/'))audio.push(r.status()+' '+r.url().split('/').pop())});
+await p.goto(BASE,{waitUntil:'networkidle'});
+await p.evaluate(()=>{const el=[...document.querySelectorAll('button')].find(e=>(e.textContent||'').trim()==='المفردات');el&&el.click()});
+await p.waitForTimeout(500);
+console.log('review buttons:',JSON.stringify(await p.evaluate(()=>[...document.querySelectorAll('.review-actions button')].map(b=>JSON.stringify(b.textContent.trim())))));
+await p.evaluate(()=>{const c=document.querySelector('.flashcard');if(c)c.click()});
+await p.waitForTimeout(150);
+await p.evaluate(()=>{const b=document.querySelector('.audio-btn');if(b)b.click()});
+await p.waitForTimeout(1200);
+console.log('vocab audio:',audio.join(', '));
+// listening audio statuses
+await p.evaluate(()=>{const el=[...document.querySelectorAll('button')].find(e=>(e.textContent||'').trim()==='الاستماع');el&&el.click()});
+await p.waitForTimeout(400);
+await p.evaluate(()=>{const b=document.querySelector('.play-large');if(b)b.click()});
+await p.waitForTimeout(1500);
+console.log('listening audio:',audio.slice(-3).join(', '));
+// video card behaviour
+await p.evaluate(()=>{const el=[...document.querySelectorAll('button')].find(e=>(e.textContent||'').trim()==='مكتبة الفيديو');el&&el.click()});
+await p.waitForTimeout(500);
+const cards=await p.evaluate(()=>[...document.querySelectorAll('.video-card')].map(c=>c.textContent.trim().slice(0,40)));
+console.log('video cards:',JSON.stringify(cards));
+await p.evaluate(()=>{const c=document.querySelector('.video-card');if(c)c.click()});
+await p.waitForTimeout(800);
+console.log('after click, iframes:',await p.evaluate(()=>document.querySelectorAll('iframe').length),'modal:',await p.evaluate(()=>document.querySelectorAll('.modal').length));
+await p.screenshot({path:'/tmp/shots2/40-video-open.png'});
+await b.close();

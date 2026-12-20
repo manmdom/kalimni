@@ -34,7 +34,12 @@
        "is"
       ],
       "correct": 1,
-      "why": "مع he/she/it نستخدم has got."
+      "why": "مع he/she/it نستخدم has got.",
+      "whyWrong": [
+       "خطأ: have مع he/she/it ما تجيش؛ he تاخذ has.",
+       "صح: has got لأن he مفرد غائب.",
+       "خطأ: is فعل be، وما يعنيش «عنده»."
+      ]
      }
     },
     {
@@ -62,7 +67,12 @@
        "isn't"
       ],
       "correct": 1,
-      "why": "مع she النفي hasn't got."
+      "why": "مع she النفي hasn't got.",
+      "whyWrong": [
+       "خطأ: haven't مع she غلط؛ she تاخذ hasn't.",
+       "صح: hasn't got = ما عندها.",
+       "خطأ: isn't نفي be، مش نفي الملكية."
+      ]
      }
     },
     {
@@ -90,7 +100,12 @@
        "Yes, I am."
       ],
       "correct": 0,
-      "why": "السؤال بـhave، فالجواب يرجع have: Yes, I have."
+      "why": "السؤال بـhave، فالجواب يرجع have: Yes, I have.",
+      "whyWrong": [
+       "صح: السؤال بـhave got، فالجواب يرجع have: Yes, I have.",
+       "خطأ: do للأفعال العادية، مش لـhave got.",
+       "خطأ: am للتعريف بالنفس، مش للملكية."
+      ]
      }
     }
    ],
@@ -177,7 +192,19 @@
       "أي. عنده بيبي بنت."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "Have you got any brothers or sisters?",
+     "ar": "عندك خوان ولا خوات؟",
+     "use": "تعارف على عائلة حد"
+    },
+    {
+     "en": "I've got two brothers and one sister.",
+     "ar": "عندي أخوين وأخت.",
+     "use": "تحكي عن عائلتك"
+    }
+   ]
   },
   {
    "title": "وصف الناس",
@@ -210,7 +237,12 @@
        "dark long hairs"
       ],
       "correct": 1,
-      "why": "الترتيب: الطول + اللون + hair، وhair ما تُجمع هنا."
+      "why": "الترتيب: الطول + اللون + hair، وhair ما تُجمع هنا.",
+      "whyWrong": [
+       "خطأ: الطول واللون لازم يجوا قبل hair، مش بعده.",
+       "صح: الترتيب: الطول + اللون + hair.",
+       "خطأ: hair ما تُجمعش في هذا المعنى."
+      ]
      }
     },
     {
@@ -238,7 +270,12 @@
        "have"
       ],
       "correct": 0,
-      "why": "الطول والبنية ياخذوا be: He is tall."
+      "why": "الطول والبنية ياخذوا be: He is tall.",
+      "whyWrong": [
+       "صح: الطول والبنية ياخذوا be: He is tall.",
+       "خطأ: has got للشعر والعيون، مش للطول.",
+       "خطأ: have مع he غلط أصلاً."
+      ]
      }
     },
     {
@@ -266,7 +303,12 @@
        "How old is he?"
       ],
       "correct": 0,
-      "why": "look like للشكل، وbe like للطبع."
+      "why": "look like للشكل، وbe like للطبع.",
+      "whyWrong": [
+       "صح: look like للسؤال عن الشكل.",
+       "خطأ: be like تسأل عن الطبع والأخلاق، مش الشكل.",
+       "خطأ: هذا سؤال عن العمر."
+      ]
      }
     }
    ],
@@ -353,7 +395,19 @@
       "لا، ما عندوش. بس يلبس نظارة."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "What does he look like?",
+     "ar": "كيف شكله؟",
+     "use": "توصف شخص لغيرك أو تسأل عن شكله"
+    },
+    {
+     "en": "She's got long dark hair.",
+     "ar": "عندها شعر طويل غامق.",
+     "use": "توصف الشعر والعيون"
+    }
+   ]
   },
   {
    "title": "روتيني اليومي",
@@ -386,7 +440,12 @@
        "getting"
       ],
       "correct": 0,
-      "why": "مع I الفعل بلا s: I get up."
+      "why": "مع I الفعل بلا s: I get up.",
+      "whyWrong": [
+       "صح: I تاخذ الفعل بلا s.",
+       "خطأ: gets تخص he/she/it.",
+       "خطأ: getting تحتاج am قبله (I am getting up)."
+      ]
      }
     },
     {
@@ -414,7 +473,12 @@
        "starting"
       ],
       "correct": 1,
-      "why": "مع she نزيد s: starts."
+      "why": "مع she نزيد s: starts.",
+      "whyWrong": [
+       "خطأ: she تاخذ s على الفعل.",
+       "صح: starts، لأن he/she/it تزيد s.",
+       "خطأ: starting تحتاج is قبله."
+      ]
      }
     },
     {
@@ -442,7 +506,12 @@
        "usualy"
       ],
       "correct": 1,
-      "why": "usually هي الصفة الصحيحة للتكرار."
+      "why": "usually هي الصفة الصحيحة للتكرار.",
+      "whyWrong": [
+       "خطأ: usual صفة، مش ظرف تكرار.",
+       "صح: usually هي ظرف التكرار.",
+       "خطأ: إملاؤها غلط؛ الصحيح usually بحرفين l."
+      ]
      }
     }
    ],
@@ -529,7 +598,19 @@
       "أي، نتفطّر ديما قبل الشغل."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I get up at six every morning.",
+     "ar": "نقوم الساعة ستة كل صباح.",
+     "use": "تحكي عن روتينك"
+    },
+    {
+     "en": "She usually goes by bus.",
+     "ar": "عادةً تمشي بالحافلة.",
+     "use": "تحكي عن عادة شخص ثاني"
+    }
+   ]
   },
   {
    "title": "أسئلة المضارع البسيط",
@@ -562,7 +643,12 @@
        "Is"
       ],
       "correct": 1,
-      "why": "مع she نستخدم Does في السؤال."
+      "why": "مع she نستخدم Does في السؤال.",
+      "whyWrong": [
+       "خطأ: Do مع she غلط؛ she تاخذ Does.",
+       "صح: Does she work? لأن الفعل في السؤال بلا s.",
+       "خطأ: is للسؤال بفعل be، والسؤال هنا بفعل عادي."
+      ]
      }
     },
     {
@@ -590,7 +676,12 @@
        "Where does he works?"
       ],
       "correct": 1,
-      "why": "الترتيب: كلمة سؤال + does + الفاعل + الفعل بلا s."
+      "why": "الترتيب: كلمة سؤال + does + الفاعل + الفعل بلا s.",
+      "whyWrong": [
+       "خطأ: ناقصة does؛ في السؤال نحتاج مساعد.",
+       "صح: Where does he work? الترتيب: كلمة سؤال + does + الفاعل + الفعل.",
+       "خطأ: بعد does الفعل يرجع بلا s."
+      ]
      }
     },
     {
@@ -618,7 +709,12 @@
        "not"
       ],
       "correct": 1,
-      "why": "مع she النفي doesn't، والفعل يبقى بلا s."
+      "why": "مع she النفي doesn't، والفعل يبقى بلا s.",
+      "whyWrong": [
+       "خطأ: don't مع she غلط.",
+       "صح: doesn't مع he/she/it.",
+       "خطأ: not لوحدها ما تنفيش الفعل."
+      ]
      }
     }
    ],
@@ -705,7 +801,19 @@
       "لا، ما يشتغلش. يرتاح يوم الجمعة."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "What time do you start work?",
+     "ar": "أمتى تبدا الشغل؟",
+     "use": "تسأل عن مواعيد الشغل"
+    },
+    {
+     "en": "Does she work at the weekend?",
+     "ar": "تشتغل في نهاية الأسبوع؟",
+     "use": "تسأل عن شغل حد بضمير he/she"
+    }
+   ]
   },
   {
    "title": "في السوق",
@@ -738,7 +846,12 @@
        "apples"
       ],
       "correct": 1,
-      "why": "milk ما نعدّوهاش، ما نقولش two milks."
+      "why": "milk ما نعدّوهاش، ما نقولش two milks.",
+      "whyWrong": [
+       "خطأ: eggs معدودة، نقول two eggs.",
+       "صح: milk غير معدودة، ما نقولش two milks.",
+       "خطأ: apples معدودة."
+      ]
      }
     },
     {
@@ -766,7 +879,12 @@
        "How old"
       ],
       "correct": 1,
-      "why": "bottles معدودة، فنستخدم How many."
+      "why": "bottles معدودة، فنستخدم How many.",
+      "whyWrong": [
+       "خطأ: How much للسعر وغير المعدود، وbottles معدودة.",
+       "صح: How many مع الأشياء اللي نعدها.",
+       "خطأ: How old للعمر."
+      ]
      }
     },
     {
@@ -794,7 +912,12 @@
        "two bottles water"
       ],
       "correct": 1,
-      "why": "الوحدة تتجمع ونستخدم of: two bottles of water."
+      "why": "الوحدة تتجمع ونستخدم of: two bottles of water.",
+      "whyWrong": [
+       "خطأ: bottles لازم تتجمع مع العدد اثنين.",
+       "صح: two bottles of water: العدد + الجمع + of.",
+       "خطأ: ناقصة of بين الكمية والشي."
+      ]
      }
     }
    ],
@@ -881,7 +1004,19 @@
       "لا، شكراً. بكم؟"
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "How much sugar do you need?",
+     "ar": "قداش سكر تحتاج؟",
+     "use": "تشتري بالكمية في السوق"
+    },
+    {
+     "en": "A kilo of rice, please.",
+     "ar": "كيلو أرز، لو سمحت.",
+     "use": "تطلب كمية محددة"
+    }
+   ]
   },
   {
    "title": "أسأل عن الطريق",
@@ -914,7 +1049,12 @@
        "next"
       ],
       "correct": 0,
-      "why": "بين شيئين نستخدم between ... and."
+      "why": "بين شيئين نستخدم between ... and.",
+      "whyWrong": [
+       "صح: between ... and للشي اللي بين اثنين.",
+       "خطأ: behind تعني ورا، وما تحتاجش and.",
+       "خطأ: next to تحتاج to وبعدها مكان واحد بس."
+      ]
      }
     },
     {
@@ -942,7 +1082,12 @@
        "How old is the post office?"
       ],
       "correct": 0,
-      "why": "How do I get to...? هي الصيغة الصحيحة."
+      "why": "How do I get to...? هي الصيغة الصحيحة.",
+      "whyWrong": [
+       "صح: How do I get to...? للسؤال عن الطريق.",
+       "خطأ: How much للسعر.",
+       "خطأ: How old للعمر."
+      ]
      }
     },
     {
@@ -970,7 +1115,12 @@
        "امشي على طول"
       ],
       "correct": 0,
-      "why": "second = الثاني، left = يسار."
+      "why": "second = الثاني، left = يسار.",
+      "whyWrong": [
+       "صح: second left = ثاني شارع على اليسار.",
+       "خطأ: first right = أول يمين.",
+       "خطأ: go straight = على طول."
+      ]
      }
     }
    ],
@@ -1057,7 +1207,19 @@
       "لا، هو على الناصية قدام المقهى."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "How do I get to the post office?",
+     "ar": "كيف نوصل لمكتب البريد؟",
+     "use": "تسأل عن الطريق لمكان"
+    },
+    {
+     "en": "Go straight and take the second left.",
+     "ar": "امشي على طول وخُذ ثاني يسار.",
+     "use": "تعطي اتجاه لحد"
+    }
+   ]
   },
   {
    "title": "عند الطبيب",
@@ -1090,7 +1252,12 @@
        "coughed"
       ],
       "correct": 0,
-      "why": "a cough = كحة، اسم مفرد ياخذ a."
+      "why": "a cough = كحة، اسم مفرد ياخذ a.",
+      "whyWrong": [
+       "صح: a cough اسم، والاسم بعد a يبقى مفرد.",
+       "خطأ: coughing فعل، ما يجيش بعد a.",
+       "خطأ: coughed ماضي، ما يجيش بعد a."
+      ]
      }
     },
     {
@@ -1118,7 +1285,12 @@
        "أمتى موعدك"
       ],
       "correct": 0,
-      "why": "السؤال عن مدة العرض، مش عن العمر."
+      "why": "السؤال عن مدة العرض، مش عن العمر.",
+      "whyWrong": [
+       "صح: How long have you had it? تسأل عن مدة العرض.",
+       "خطأ: هذا سؤال عن العمر.",
+       "خطأ: هذا سؤال عن الموعد."
+      ]
      }
     },
     {
@@ -1146,7 +1318,12 @@
        "second"
       ],
       "correct": 0,
-      "why": "twice a day = مرتين في اليوم."
+      "why": "twice a day = مرتين في اليوم.",
+      "whyWrong": [
+       "صح: twice a day = مرتين في اليوم.",
+       "خطأ: two a day ما تُقال؛ نقول twice أو two times.",
+       "خطأ: second a day ما توجدش."
+      ]
      }
     }
    ],
@@ -1233,7 +1410,19 @@
       "من الاثنين. — خُذ هذا الدواء مرتين في اليوم وارتاح."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I've got a sore throat.",
+     "ar": "عندي التهاب في الحلق.",
+     "use": "تشرح عرض للطبيب"
+    },
+    {
+     "en": "How long have you had it?",
+     "ar": "قداش من وقت عندك هذا؟",
+     "use": "الطبيب يسأل عن مدة العرض"
+    }
+   ]
   },
   {
    "title": "شن في بيتي؟",
@@ -1266,7 +1455,12 @@
        "It is"
       ],
       "correct": 1,
-      "why": "three chairs جمع، فنستخدم There are."
+      "why": "three chairs جمع، فنستخدم There are.",
+      "whyWrong": [
+       "خطأ: chairs جمع، فما تاخذش There is.",
+       "صح: There are مع الجمع.",
+       "خطأ: It is للمفرد، مش للجمع."
+      ]
      }
     },
     {
@@ -1294,7 +1488,12 @@
        "a"
       ],
       "correct": 1,
-      "why": "في السؤال نستخدم any."
+      "why": "في السؤال نستخدم any.",
+      "whyWrong": [
+       "خطأ: some في السؤال نادرة، والأصل any.",
+       "صح: any في السؤال والنفي.",
+       "خطأ: a مع الجمع غلط."
+      ]
      }
     },
     {
@@ -1322,7 +1521,12 @@
        "under the carpet"
       ],
       "correct": 0,
-      "why": "fridge = ثلاجة."
+      "why": "fridge = ثلاجة.",
+      "whyWrong": [
+       "صح: الأكل البارد في الثلاجة fridge.",
+       "خطأ: على الحيط ما يبردش.",
+       "خطأ: تحت السجادة ما ينفعش."
+      ]
      }
     }
    ],
@@ -1409,7 +1613,19 @@
       "أي، في، بس مافيش كراسي في المطبخ."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "There are two bedrooms.",
+     "ar": "في غرفتين نوم.",
+     "use": "توصف بيتك"
+    },
+    {
+     "en": "Is there a washing machine?",
+     "ar": "في غسالة؟",
+     "use": "تسأل عن شي في البيت"
+    }
+   ]
   },
   {
    "title": "هواياتي",
@@ -1442,7 +1658,12 @@
        "to reading"
       ],
       "correct": 1,
-      "why": "بعد like الفعل يجي بـ-ing: reading."
+      "why": "بعد like الفعل يجي بـ-ing: reading.",
+      "whyWrong": [
+       "خطأ: بعد like الفعل ياخذ ing.",
+       "صح: like reading.",
+       "خطأ: to reading غلط؛ إما to read أو reading."
+      ]
      }
     },
     {
@@ -1470,7 +1691,12 @@
        "—"
       ],
       "correct": 1,
-      "why": "الآلات الموسيقية تاخذ the: play the guitar."
+      "why": "الآلات الموسيقية تاخذ the: play the guitar.",
+      "whyWrong": [
+       "خطأ: الآلات الموسيقية تاخذ the.",
+       "صح: play the guitar.",
+       "خطأ: بلا أداة غلط مع الآلات."
+      ]
      }
     },
     {
@@ -1498,7 +1724,12 @@
        "How much is it?"
       ],
       "correct": 0,
-      "why": "free time = وقت الفراغ."
+      "why": "free time = وقت الفراغ.",
+      "whyWrong": [
+       "صح: free time = وقت الفراغ.",
+       "خطأ: هذا سؤال عن الساعة.",
+       "خطأ: هذا سؤال عن السعر."
+      ]
      }
     }
    ],
@@ -1585,7 +1816,19 @@
       "أي، نحبها بزاف، بس نكره الرقص."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I like swimming.",
+     "ar": "نحب العوم.",
+     "use": "تحكي عن هواية"
+    },
+    {
+     "en": "What do you do in your free time?",
+     "ar": "شن تدير في وقتك الحر؟",
+     "use": "تسأل حد عن هواياته"
+    }
+   ]
   },
   {
    "title": "أقدر ولا ما نقدرش",
@@ -1618,7 +1861,12 @@
        "can to"
       ],
       "correct": 0,
-      "why": "can ما تاخذش s ولا to."
+      "why": "can ما تاخذش s ولا to.",
+      "whyWrong": [
+       "صح: can ما تاخذش s مع she.",
+       "خطأ: cans ما توجدش.",
+       "خطأ: بعد can الفعل بلا to."
+      ]
      }
     },
     {
@@ -1646,7 +1894,12 @@
        "Yes, I am."
       ],
       "correct": 0,
-      "why": "السؤال بـcan، فالجواب يرجع can."
+      "why": "السؤال بـcan، فالجواب يرجع can.",
+      "whyWrong": [
+       "صح: السؤال بـcan، فالجواب يرجع can.",
+       "خطأ: do للأفعال العادية.",
+       "خطأ: am للتعريف، مش للقدرة."
+      ]
      }
     },
     {
@@ -1674,7 +1927,12 @@
        "I not come tomorrow."
       ],
       "correct": 0,
-      "why": "النفي can't + الفعل."
+      "why": "النفي can't + الفعل.",
+      "whyWrong": [
+       "صح: can't + الفعل = ما نقدرش.",
+       "خطأ: don't can تركيبة غلط؛ can تنفي نفسها.",
+       "خطأ: not come ناقصة can."
+      ]
      }
     }
    ],
@@ -1761,7 +2019,19 @@
       "مافي مشكلة. يلا نديروها مع بعض."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "Can you help me?",
+     "ar": "تقدر تعاوني؟",
+     "use": "تطلب مساعدة"
+    },
+    {
+     "en": "I can't come tomorrow.",
+     "ar": "ما نقدرش نجي بكرة.",
+     "use": "تعتذر عن موعد"
+    }
+   ]
   },
   {
    "title": "المهن والشغل",
@@ -1794,7 +2064,12 @@
        "the"
       ],
       "correct": 1,
-      "why": "accountant تبدأ بصوت متحرك، فنستخدم an."
+      "why": "accountant تبدأ بصوت متحرك، فنستخدم an.",
+      "whyWrong": [
+       "خطأ: accountant تبدأ بصوت متحرك، فما تاخذش a.",
+       "صح: an accountant.",
+       "خطأ: the لشي معروف، والمهنة هنا تُعرّف لأول مرة."
+      ]
      }
     },
     {
@@ -1822,7 +2097,12 @@
        "at"
       ],
       "correct": 0,
-      "why": "مع الشركة كجهة نستخدم work for."
+      "why": "مع الشركة كجهة نستخدم work for.",
+      "whyWrong": [
+       "صح: work for + الشركة.",
+       "خطأ: work in + المكان اللي داخل فيه، مش الجهة.",
+       "خطأ: work at + مكان محدد زي المبنى."
+      ]
      }
     },
     {
@@ -1850,7 +2130,12 @@
        "She do lawyer."
       ],
       "correct": 0,
-      "why": "المهنة تاخذ a: She's a lawyer."
+      "why": "المهنة تاخذ a: She's a lawyer.",
+      "whyWrong": [
+       "صح: المهنة تاخذ a: She's a lawyer.",
+       "خطأ: بدون a غلط.",
+       "خطأ: She do lawyer تركيبة غلط؛ تحتاج is أو does."
+      ]
      }
     }
    ],
@@ -1937,7 +2222,19 @@
       "هي عاملة نظافة في مدرسة."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "What does your father do?",
+     "ar": "شن يشتغل أبوك؟",
+     "use": "تسأل عن مهنة حد"
+    },
+    {
+     "en": "He works in a factory.",
+     "ar": "يشتغل في مصنع.",
+     "use": "تقول وين يشتغل"
+    }
+   ]
   },
   {
    "title": "في المطعم",
@@ -1970,7 +2267,12 @@
        "the dessert"
       ],
       "correct": 1,
-      "why": "main course هو الطبق الرئيسي."
+      "why": "main course هو الطبق الرئيسي.",
+      "whyWrong": [
+       "خطأ: starter المقبلات.",
+       "صح: main course الطبق الرئيسي.",
+       "خطأ: dessert التحلية."
+      ]
      }
     },
     {
@@ -1998,7 +2300,12 @@
        "Four tables, please."
       ],
       "correct": 0,
-      "why": "a table for + العدد."
+      "why": "a table for + العدد.",
+      "whyWrong": [
+       "صح: a table for four = طاولة لأربعة.",
+       "خطأ: a table of four غلط في هذا المعنى.",
+       "خطأ: four tables تعني أربع طاولات، مش طاولة لأربعة."
+      ]
      }
     },
     {
@@ -2026,7 +2333,12 @@
        "How much is the menu?"
       ],
       "correct": 0,
-      "why": "Could we have the bill, please? هي الصيغة المؤدبة."
+      "why": "Could we have the bill, please? هي الصيغة المؤدبة.",
+      "whyWrong": [
+       "صح: Could we have the bill? هي الصيغة المؤدبة.",
+       "خطأ: Give the money أمر مباشر وغير مؤدب.",
+       "خطأ: هذا سؤال عن سعر المنيو، مش طلب الحساب."
+      ]
      }
     }
    ],
@@ -2113,7 +2425,19 @@
       "شوربة كبداية، وبعدها سمك وأرز."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "A table for two, please.",
+     "ar": "طاولة لشخصين، لو سمحت.",
+     "use": "تدخل مطعم"
+    },
+    {
+     "en": "Could we have the bill, please?",
+     "ar": "ممكن الحساب، لو سمحت؟",
+     "use": "تطلب الحساب"
+    }
+   ]
   },
   {
    "title": "كان / كانت",
@@ -2146,7 +2470,12 @@
        "are"
       ],
       "correct": 1,
-      "why": "we تاخذ were في الماضي."
+      "why": "we تاخذ were في الماضي.",
+      "whyWrong": [
+       "خطأ: was مع we غلط؛ we تاخذ were.",
+       "صح: were مع you/we/they.",
+       "خطأ: are حاضر، وyesterday ماضي."
+      ]
      }
     },
     {
@@ -2174,7 +2503,12 @@
        "weren't"
       ],
       "correct": 1,
-      "why": "she تاخذ wasn't."
+      "why": "she تاخذ wasn't.",
+      "whyWrong": [
+       "خطأ: didn't was تركيبة غلط؛ be ينفي نفسه.",
+       "صح: wasn't مع she.",
+       "خطأ: weren't مع she غلط."
+      ]
      }
     },
     {
@@ -2202,7 +2536,12 @@
        "did"
       ],
       "correct": 1,
-      "why": "you تاخذ were في الماضي."
+      "why": "you تاخذ were في الماضي.",
+      "whyWrong": [
+       "خطأ: was مع you غلط.",
+       "صح: were مع you في السؤال عن الماضي.",
+       "خطأ: did للأفعال العادية، والسؤال هنا بفعل be."
+      ]
      }
     }
    ],
@@ -2289,7 +2628,19 @@
       "لا، ما كنتش. كنت تعبان بزاف."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I was at home yesterday.",
+     "ar": "كنت في البيت أمس.",
+     "use": "تحكي عن مكانك في الماضي"
+    },
+    {
+     "en": "Where were you yesterday?",
+     "ar": "وين كنت أمس؟",
+     "use": "تسأل حد عن مكانه أمس"
+    }
+   ]
   },
   {
    "title": "أمس وأفعال منتظمة",
@@ -2322,7 +2673,12 @@
        "She watches a film yesterday."
       ],
       "correct": 1,
-      "why": "مع yesterday نستخدم الماضي: watched."
+      "why": "مع yesterday نستخدم الماضي: watched.",
+      "whyWrong": [
+       "خطأ: watch بلا ed مع yesterday غلط.",
+       "صح: watched، لأن yesterday تحتاج ماضي.",
+       "خطأ: watches حاضر، ما يمشيش مع yesterday."
+      ]
      }
     },
     {
@@ -2350,7 +2706,12 @@
        "Were"
       ],
       "correct": 0,
-      "why": "الماضي في السؤال يبدأ بـDid والفعل بلا ed."
+      "why": "الماضي في السؤال يبدأ بـDid والفعل بلا ed.",
+      "whyWrong": [
+       "صح: Did في السؤال عن الماضي، والفعل بلا ed.",
+       "خطأ: Do للحاضر.",
+       "خطأ: Were بفعل عادي غلط."
+      ]
      }
     },
     {
@@ -2378,7 +2739,12 @@
        "«فيزيتد» بلا صوت إضافي"
       ],
       "correct": 1,
-      "why": "بعد t نطق -ed يكون id: visited."
+      "why": "بعد t نطق -ed يكون id: visited.",
+      "whyWrong": [
+       "خطأ: بلا صوت id ناقصة.",
+       "صح: بعد t أو d نطق ed يكون id: visited.",
+       "خطأ: النطق هنا يحتاج id واضحة."
+      ]
      }
     }
    ],
@@ -2465,7 +2831,19 @@
       "لا، ما زرتش. تكلمت معاهم في التلفون."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I visited my uncle yesterday.",
+     "ar": "زرت عمي أمس.",
+     "use": "تحكي عن زيارة في الماضي"
+    },
+    {
+     "en": "Did you watch the match?",
+     "ar": "شفت المباراة؟",
+     "use": "تسأل عن شي في الماضي"
+    }
+   ]
   },
   {
    "title": "أمس وأفعال شاذة",
@@ -2498,7 +2876,12 @@
        "gone"
       ],
       "correct": 1,
-      "why": "go — went. gone هي التصريف الثالث، تُستخدم مع have."
+      "why": "go — went. gone هي التصريف الثالث، تُستخدم مع have.",
+      "whyWrong": [
+       "خطأ: goed ما توجدش.",
+       "صح: go — went.",
+       "خطأ: gone هي التصريف الثالث، تُستخدم مع have."
+      ]
      }
     },
     {
@@ -2526,7 +2909,12 @@
        "buyed"
       ],
       "correct": 1,
-      "why": "buy — bought، وهي شاذة."
+      "why": "buy — bought، وهي شاذة.",
+      "whyWrong": [
+       "خطأ: buy حاضر، وyesterday ماضي.",
+       "صح: bought ماضي buy.",
+       "خطأ: buyed ما توجدش؛ buy شاذة."
+      ]
      }
     },
     {
@@ -2554,7 +2942,12 @@
        "Did you goed to the shop?"
       ],
       "correct": 1,
-      "why": "بعد did الفعل يرجع للأصل: go."
+      "why": "بعد did الفعل يرجع للأصل: go.",
+      "whyWrong": [
+       "خطأ: بعد did الفعل يرجع للأصل.",
+       "صح: Did you go? الفعل بلا تصريف.",
+       "خطأ: goed غلط أصلاً."
+      ]
      }
     }
    ],
@@ -2641,7 +3034,19 @@
       "أي، شفته وشربنا شاي مع بعض."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I went to the market and bought some fruit.",
+     "ar": "مشيت للسوق وشريت شوية فواكه.",
+     "use": "تحكي عن مشوار ومشتريات"
+    },
+    {
+     "en": "Where did you buy it?",
+     "ar": "من وين شريته؟",
+     "use": "تسأل عن مكان الشراء"
+    }
+   ]
   },
   {
    "title": "طلبات مؤدبة",
@@ -2674,7 +3079,12 @@
        "You open the window."
       ],
       "correct": 1,
-      "why": "Could you + please هي الأرقى."
+      "why": "Could you + please هي الأرقى.",
+      "whyWrong": [
+       "خطأ: أمر مباشر بلا please، مش أرقى صيغة.",
+       "صح: Could you ... please? هي الأرقى.",
+       "خطأ: You open the window أمر، ومش مؤدب."
+      ]
      }
     },
     {
@@ -2702,7 +3112,12 @@
        "I want coffee."
       ],
       "correct": 0,
-      "why": "العرض يترد عليه Yes, please أو No, thank you."
+      "why": "العرض يترد عليه Yes, please أو No, thank you.",
+      "whyWrong": [
+       "صح: الرد على العرض Yes, please.",
+       "خطأ: Yes, I like ترد على like، مش على عرض.",
+       "خطأ: I want coffee طلب مباشر، مش رد على عرض."
+      ]
      }
     },
     {
@@ -2730,7 +3145,12 @@
        "I don't want."
       ],
       "correct": 1,
-      "why": "الرفض المؤدب فيه اعتذار وسبب وعرض بديل."
+      "why": "الرفض المؤدب فيه اعتذار وسبب وعرض بديل.",
+      "whyWrong": [
+       "خطأ: No مباشرة وغير مؤدبة.",
+       "صح: I'm sorry, I can't + بديل = رفض مؤدب.",
+       "خطأ: I don't want مباشر، وما فيهوش اعتذار."
+      ]
      }
     }
    ],
@@ -2817,7 +3237,19 @@
       "سامحني، ما نقدرش. نحتاجه توا. يمكن بعدين."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "Could you do me a favour?",
+     "ar": "ممكن تدير لي خدمة؟",
+     "use": "تطلب خدمة من زميل"
+    },
+    {
+     "en": "Would you like some tea?",
+     "ar": "تحب شاي؟",
+     "use": "تعرض شي على ضيف"
+    }
+   ]
   },
   {
    "title": "شن تدير توا؟",
@@ -2850,7 +3282,12 @@
        "takes"
       ],
       "correct": 1,
-      "why": "now يعني حاضر مستمر: is taking."
+      "why": "now يعني حاضر مستمر: is taking.",
+      "whyWrong": [
+       "خطأ: take بلا is غلط؛ now تحتاج مستمر.",
+       "صح: is taking = حاضر مستمر مع now.",
+       "خطأ: takes حاضر بسيط، ما يمشيش مع now."
+      ]
      }
     },
     {
@@ -2878,7 +3315,12 @@
        "I drank tea yesterday."
       ],
       "correct": 1,
-      "why": "now + am drinking = حاضر مستمر."
+      "why": "now + am drinking = حاضر مستمر.",
+      "whyWrong": [
+       "خطأ: every morning روتين، مش توا.",
+       "صح: I'm drinking tea now = يصير توا.",
+       "خطأ: drank ماضي، مش توا."
+      ]
      }
     },
     {
@@ -2906,7 +3348,12 @@
        "I knowing the answer."
       ],
       "correct": 1,
-      "why": "know فعل حالة، ما ياخذش ing."
+      "why": "know فعل حالة، ما ياخذش ing.",
+      "whyWrong": [
+       "خطأ: know فعل حالة، ما ياخذش ing.",
+       "صح: I know، لأن أفعال الحالة تبقى بسيطة.",
+       "خطأ: knowing بلا am غلط، وknow ما تاخذش ing أصلاً."
+      ]
      }
     }
    ],
@@ -2993,7 +3440,19 @@
       "أي، بس نكمل بعد عشر دقايق."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I'm waiting for the bus.",
+     "ar": "نستنى في الحافلة.",
+     "use": "تحكي عن شي يصير توا"
+    },
+    {
+     "en": "What are you doing now?",
+     "ar": "شن تدير توا؟",
+     "use": "تسأل في التلفون عن اللي يصير"
+    }
+   ]
   },
   {
    "title": "المقارنة",
@@ -3026,7 +3485,12 @@
        "biggest"
       ],
       "correct": 0,
-      "why": "big صفة قصيرة: bigger than."
+      "why": "big صفة قصيرة: bigger than.",
+      "whyWrong": [
+       "صح: big صفة قصيرة تاخذ er: bigger.",
+       "خطأ: more big غلط؛ more للصفات الطويلة.",
+       "خطأ: biggest تفضيل، مش مقارنة."
+      ]
      }
     },
     {
@@ -3054,7 +3518,12 @@
        "most expensive"
       ],
       "correct": 1,
-      "why": "expensive صفة طويلة، فنستخدم more."
+      "why": "expensive صفة طويلة، فنستخدم more.",
+      "whyWrong": [
+       "خطأ: expensiver غلط؛ الصفة الطويلة تاخذ more.",
+       "صح: more expensive.",
+       "خطأ: most expensive تفضيل، مش مقارنة."
+      ]
      }
     },
     {
@@ -3082,7 +3551,12 @@
        "best"
       ],
       "correct": 1,
-      "why": "good — better — best، وbetter هي المقارنة."
+      "why": "good — better — best، وbetter هي المقارنة.",
+      "whyWrong": [
+       "خطأ: gooder ما توجدش.",
+       "صح: good — better — best.",
+       "خطأ: best تفضيل، والمقارنة better."
+      ]
      }
     }
    ],
@@ -3169,7 +3643,19 @@
       "أي، وأقرب للسوق."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "This one is better than that one.",
+     "ar": "هذا أحسن من ذاك.",
+     "use": "تقارن بين شيئين"
+    },
+    {
+     "en": "It's more expensive than the other one.",
+     "ar": "أغلى من الثاني.",
+     "use": "تقارن الأسعار"
+    }
+   ]
   },
   {
    "title": "الأفضل",
@@ -3202,7 +3688,12 @@
        "cheap"
       ],
       "correct": 0,
-      "why": "التفضيل داخل مجموعة: the cheapest."
+      "why": "التفضيل داخل مجموعة: the cheapest.",
+      "whyWrong": [
+       "صح: the cheapest تفضيل داخل مجموعة.",
+       "خطأ: cheaper مقارنة بين اثنين، مش تفضيل.",
+       "خطأ: cheap صفة بلا تفضيل."
+      ]
      }
     },
     {
@@ -3230,7 +3721,12 @@
        "more modern"
       ],
       "correct": 0,
-      "why": "modern صفة طويلة: the most modern."
+      "why": "modern صفة طويلة: the most modern.",
+      "whyWrong": [
+       "صح: the most modern للصفة الطويلة.",
+       "خطأ: modernest ما توجدش.",
+       "خطأ: more modern مقارنة، مش تفضيل."
+      ]
      }
     },
     {
@@ -3258,7 +3754,12 @@
        "better"
       ],
       "correct": 0,
-      "why": "good تفضيلها the best."
+      "why": "good تفضيلها the best.",
+      "whyWrong": [
+       "صح: good تفضيلها the best.",
+       "خطأ: goodest ما توجدش.",
+       "خطأ: better مقارنة بين اثنين."
+      ]
      }
     }
    ],
@@ -3345,7 +3846,19 @@
       "لا، هو الأرخص في المنطقة."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "It's the best restaurant in the city.",
+     "ar": "هو أحسن مطعم في المدينة.",
+     "use": "تنصح بمكان"
+    },
+    {
+     "en": "This is the cheapest one.",
+     "ar": "هذا الأرخص.",
+     "use": "تقارن مجموعة كاملة"
+    }
+   ]
   },
   {
    "title": "الوقت والتاريخ",
@@ -3378,7 +3891,12 @@
        "half past seven"
       ],
       "correct": 1,
-      "why": "الربع إلا ثمانية = quarter to eight."
+      "why": "الربع إلا ثمانية = quarter to eight.",
+      "whyWrong": [
+       "خطأ: 7:45 مش سبعة والربع.",
+       "صح: quarter to eight = ثمانية إلا ربع.",
+       "خطأ: half past seven = سبعة ونص."
+      ]
      }
     },
     {
@@ -3406,7 +3924,12 @@
        "in 20 December"
       ],
       "correct": 1,
-      "why": "اسم الشهر بحرف كبير، ونستخدم on مع التاريخ."
+      "why": "اسم الشهر بحرف كبير، ونستخدم on مع التاريخ.",
+      "whyWrong": [
+       "خطأ: اسم الشهر لازم حرف كبير.",
+       "صح: on 20 December، واليوم/التاريخ ياخذ on.",
+       "خطأ: in مع التاريخ الكامل غلط؛ on للتاريخ."
+      ]
      }
     },
     {
@@ -3434,7 +3957,12 @@
        "in"
       ],
       "correct": 2,
-      "why": "الشهر ياخذ in."
+      "why": "الشهر ياخذ in.",
+      "whyWrong": [
+       "خطأ: at للساعة.",
+       "خطأ: on لليوم والتاريخ.",
+       "صح: in للشهر والسنة والفصل."
+      ]
      }
     }
    ],
@@ -3521,7 +4049,19 @@
       "أي، في الثاني من فبراير الساعة تسعة بالضبط."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "It's quarter to eight.",
+     "ar": "الساعة ثمانية إلا ربع.",
+     "use": "تقول الساعة بدقة"
+    },
+    {
+     "en": "The meeting is on 12 December at half past nine.",
+     "ar": "الاجتماع في ١٢ ديسمبر الساعة تسعة ونص.",
+     "use": "تحدد موعد بتاريخ وساعة"
+    }
+   ]
   },
   {
    "title": "في المطار",
@@ -3554,7 +4094,12 @@
        "the gate"
       ],
       "correct": 0,
-      "why": "boarding pass هي بطاقة الصعود."
+      "why": "boarding pass هي بطاقة الصعود.",
+      "whyWrong": [
+       "صح: boarding pass هي بطاقة الصعود.",
+       "خطأ: luggage الأمتعة، مش بطاقة الصعود.",
+       "خطأ: gate البوابة."
+      ]
      }
     },
     {
@@ -3582,7 +4127,12 @@
        "delaying"
       ],
       "correct": 0,
-      "why": "delayed صفة تعني متأخر."
+      "why": "delayed صفة تعني متأخر.",
+      "whyWrong": [
+       "صح: delayed صفة بمعنى متأخر.",
+       "خطأ: delay اسم أو فعل، ومكانها غلط في الجملة.",
+       "خطأ: delaying يحتاج is قبله."
+      ]
      }
     },
     {
@@ -3610,7 +4160,12 @@
        "التأخير"
       ],
       "correct": 0,
-      "why": "arrival = الوصول، departure = المغادرة."
+      "why": "arrival = الوصول، departure = المغادرة.",
+      "whyWrong": [
+       "صح: arrival = الوصول.",
+       "خطأ: المغادرة = departure.",
+       "خطأ: التأخير = delay."
+      ]
      }
     }
    ],
@@ -3697,7 +4252,19 @@
       "مافي مشكلة. وين ناخذ شنطي؟"
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "Which gate is the flight to Cairo?",
+     "ar": "أي بوابة رحلة القاهرة؟",
+     "use": "تسأل عن البوابة في المطار"
+    },
+    {
+     "en": "The flight is delayed by one hour.",
+     "ar": "الرحلة متأخرة ساعة.",
+     "use": "تعرف تأخير رحلتك"
+    }
+   ]
   },
   {
    "title": "في الفندق",
@@ -3730,7 +4297,12 @@
        "on"
       ],
       "correct": 0,
-      "why": "المدة تاخذ for: for three nights."
+      "why": "المدة تاخذ for: for three nights.",
+      "whyWrong": [
+       "صح: for + المدة: for three nights.",
+       "خطأ: in للمكان، مش للمدة.",
+       "خطأ: on لليوم والتاريخ."
+      ]
      }
     },
     {
@@ -3758,7 +4330,12 @@
        "The air conditioner don't work."
       ],
       "correct": 0,
-      "why": "isn't working هي الصيغة الصحيحة."
+      "why": "isn't working هي الصيغة الصحيحة.",
+      "whyWrong": [
+       "صح: isn't working = ما يخدمش توا.",
+       "خطأ: no work تركيبة عربية ما تنفعش.",
+       "خطأ: don't work مع it غلط؛ it تاخذ doesn't أو isn't."
+      ]
      }
     },
     {
@@ -3786,7 +4363,12 @@
        "lift"
       ],
       "correct": 1,
-      "why": "double room = غرفة مزدوجة."
+      "why": "double room = غرفة مزدوجة.",
+      "whyWrong": [
+       "خطأ: single room فردية.",
+       "صح: double room مزدوجة.",
+       "خطأ: lift المصعد."
+      ]
      }
     }
    ],
@@ -3873,7 +4455,19 @@
       "أي. أمتى وقت الخروج؟"
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I have a reservation for two nights.",
+     "ar": "عندي حجز لليلتين.",
+     "use": "تسجّل دخول في فندق"
+    },
+    {
+     "en": "Could I have a towel, please?",
+     "ar": "ممكن منشفة، لو سمحت؟",
+     "use": "تطلب شي من الاستقبال"
+    }
+   ]
   },
   {
    "title": "الاستبدال والإرجاع",
@@ -3906,7 +4500,12 @@
        "the gate"
       ],
       "correct": 0,
-      "why": "الفاتورة receipt هي اللي تثبت الشراء."
+      "why": "الفاتورة receipt هي اللي تثبت الشراء.",
+      "whyWrong": [
+       "صح: receipt الفاتورة، وهي المطلوبة للإرجاع.",
+       "خطأ: menu منيو المطعم.",
+       "خطأ: gate بوابة المطار."
+      ]
      }
     },
     {
@@ -3934,7 +4533,12 @@
        "خصم"
       ],
       "correct": 1,
-      "why": "refund = إرجاع المبلغ المدفوع."
+      "why": "refund = إرجاع المبلغ المدفوع.",
+      "whyWrong": [
+       "خطأ: استبدال = exchange.",
+       "صح: refund = إرجاع الفلوس.",
+       "خطأ: خصم = discount."
+      ]
      }
     },
     {
@@ -3962,7 +4566,12 @@
        "Can I fit it?"
       ],
       "correct": 1,
-      "why": "الضمير يجي في الوسط: try it on."
+      "why": "الضمير يجي في الوسط: try it on.",
+      "whyWrong": [
+       "خطأ: الضمير يجي في وسط الفعل: try it on.",
+       "صح: try it on.",
+       "خطأ: fit تعني «يجي على المقاس»، مش «يقيس»."
+      ]
      }
     }
    ],
@@ -4049,7 +4658,19 @@
       "أي. نقدر نبدّله بمقاس أكبر؟"
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I'd like to return this shirt.",
+     "ar": "نبي نرجّع هذا القميص.",
+     "use": "ترجّع غرض للمحل"
+    },
+    {
+     "en": "Can I have a refund, please?",
+     "ar": "ممكن ترجّعولي الفلوس؟",
+     "use": "تطلب إرجاع المبلغ"
+    }
+   ]
   },
   {
    "title": "التلفون والرسائل",
@@ -4082,7 +4703,12 @@
        "Give me Ali."
       ],
       "correct": 0,
-      "why": "Could I speak to ... please? هي الصيغة المؤدبة."
+      "why": "Could I speak to ... please? هي الصيغة المؤدبة.",
+      "whyWrong": [
+       "صح: Could I speak to ... please? هي المؤدبة.",
+       "خطأ: I want Ali مباشر.",
+       "خطأ: Give me Ali أمر، وغير مؤدب."
+      ]
      }
     },
     {
@@ -4110,7 +4736,12 @@
        "الرقم غلط"
       ],
       "correct": 0,
-      "why": "signal = الإرسال / الشبكة."
+      "why": "signal = الإرسال / الشبكة.",
+      "whyWrong": [
+       "صح: signal = الإرسال / الشبكة.",
+       "خطأ: الخط مشغول = the line is busy.",
+       "خطأ: الرقم غلط = wrong number."
+      ]
      }
     },
     {
@@ -4138,7 +4769,12 @@
        "Ask him to come back."
       ],
       "correct": 0,
-      "why": "call back = يعاود الاتصال."
+      "why": "call back = يعاود الاتصال.",
+      "whyWrong": [
+       "صح: call back = يعاود يتصل.",
+       "خطأ: again now ما تعنيش «يعاود يتصل».",
+       "خطأ: come back تعني يرجع لمكان، مش يتصل."
+      ]
      }
     }
    ],
@@ -4225,7 +4861,19 @@
       "أي، رقمه ٤٥٢١. تقدر تعاود تتصل بي اليوم؟"
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I'm calling about my order.",
+     "ar": "نتصل بخصوص طلبيتي.",
+     "use": "أول جملة في مكالمة خدمة عملاء"
+    },
+    {
+     "en": "Can you call me back today?",
+     "ar": "تقدر تعاود تتصل بي اليوم؟",
+     "use": "تطلب معاودة الاتصال"
+    }
+   ]
   },
   {
    "title": "الطقس والنشرة",
@@ -4258,7 +4906,12 @@
        "dry"
       ],
       "correct": 0,
-      "why": "rainy = فيه مطر، وهو اللي يحتاج مظلة."
+      "why": "rainy = فيه مطر، وهو اللي يحتاج مظلة.",
+      "whyWrong": [
+       "صح: rainy = فيه مطر، وهو اللي يحتاج مظلة.",
+       "خطأ: sunny يعني شمس.",
+       "خطأ: dry يعني جاف."
+      ]
      }
     },
     {
@@ -4286,7 +4939,12 @@
        "الرطوبة"
       ],
       "correct": 0,
-      "why": "forecast = توقعات الجو."
+      "why": "forecast = توقعات الجو.",
+      "whyWrong": [
+       "صح: forecast = نشرة الجو.",
+       "خطأ: الحرارة = temperature.",
+       "خطأ: الرطوبة = humidity."
+      ]
      }
     },
     {
@@ -4314,7 +4972,12 @@
        "At"
       ],
       "correct": 0,
-      "why": "الفصل ياخذ in."
+      "why": "الفصل ياخذ in.",
+      "whyWrong": [
+       "صح: in مع الفصل.",
+       "خطأ: on لليوم والتاريخ.",
+       "خطأ: at للساعة."
+      ]
      }
     }
    ],
@@ -4401,7 +5064,19 @@
       "النشرة تقول مطر في نهاية الأسبوع."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "What's the weather like today?",
+     "ar": "كيف الجو اليوم؟",
+     "use": "محادثة يومية"
+    },
+    {
+     "en": "The forecast says rain at the weekend.",
+     "ar": "النشرة تقول مطر في نهاية الأسبوع.",
+     "use": "تخطط بناءً على النشرة"
+    }
+   ]
   },
   {
    "title": "الصحة والعافية",
@@ -4434,7 +5109,12 @@
        "often"
       ],
       "correct": 1,
-      "why": "العدد + times: two times a week."
+      "why": "العدد + times: two times a week.",
+      "whyWrong": [
+       "خطأ: time مفرد، وهنا نحتاج جمع بعد العدد.",
+       "صح: two times a week = مرتين في الأسبوع.",
+       "خطأ: often ظرف، ما يجيش بعد العدد."
+      ]
      }
     },
     {
@@ -4462,7 +5142,12 @@
        "How long are you exercise?"
       ],
       "correct": 0,
-      "why": "How often للسؤال عن عدد المرات."
+      "why": "How often للسؤال عن عدد المرات.",
+      "whyWrong": [
+       "صح: How often تسأل عن التكرار.",
+       "خطأ: How much للسعر والكمية.",
+       "خطأ: How long are you exercise تركيبة غلط."
+      ]
      }
     },
     {
@@ -4490,7 +5175,12 @@
        "Are you sleeping?"
       ],
       "correct": 0,
-      "why": "need to + الفعل تعطي نصيحة."
+      "why": "need to + الفعل تعطي نصيحة.",
+      "whyWrong": [
+       "صح: You need to + الفعل تعطي نصيحة.",
+       "خطأ: slept ماضي، وما تعنيش نصيحة.",
+       "خطأ: سؤال، مش نصيحة."
+      ]
      }
     }
    ],
@@ -4584,7 +5274,19 @@
       "أي، بس ما نرقدش كفاية."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "How often do you exercise?",
+     "ar": "قداش مرة تتدرب؟",
+     "use": "تسأل عن العادات"
+    },
+    {
+     "en": "You need to sleep more.",
+     "ar": "تحتاج ترقد أكثر.",
+     "use": "تنصح حد"
+    }
+   ]
   },
   {
    "title": "الطبخ والوصفات",
@@ -4617,7 +5319,12 @@
        "طبق"
       ],
       "correct": 0,
-      "why": "ingredient = مكوّن من مكونات الطبخ."
+      "why": "ingredient = مكوّن من مكونات الطبخ.",
+      "whyWrong": [
+       "صح: ingredient = مكوّن.",
+       "خطأ: وصفة = recipe.",
+       "خطأ: طبق = dish."
+      ]
      }
     },
     {
@@ -4645,7 +5352,12 @@
        "mix"
       ],
       "correct": 1,
-      "why": "bake = يخبز في الفرن."
+      "why": "bake = يخبز في الفرن.",
+      "whyWrong": [
+       "خطأ: boil للغلي.",
+       "صح: bake للفرن.",
+       "خطأ: mix للخلط."
+      ]
      }
     },
     {
@@ -4673,7 +5385,12 @@
        "salting"
       ],
       "correct": 0,
-      "why": "الصفة salty = مالح."
+      "why": "الصفة salty = مالح.",
+      "whyWrong": [
+       "صح: salty صفة = مالح.",
+       "خطأ: salt اسم، ما تجيش بعد too.",
+       "خطأ: salting ما تُستخدمش كصفة."
+      ]
      }
     }
    ],
@@ -4760,7 +5477,19 @@
       "شوية بس. لذيذ مع السمك."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "Boil the water first.",
+     "ar": "اغلي الماء الأول.",
+     "use": "تشرح وصفة"
+    },
+    {
+     "en": "It tastes delicious.",
+     "ar": "طعمه لذيذ.",
+     "use": "تمدح أكل"
+    }
+   ]
   },
   {
    "title": "خططي للعطلة",
@@ -4793,7 +5522,12 @@
        "for"
       ],
       "correct": 0,
-      "why": "would like to + الفعل."
+      "why": "would like to + الفعل.",
+      "whyWrong": [
+       "صح: would like to + الفعل.",
+       "خطأ: بلا to غلط بعد would like.",
+       "خطأ: for ما تجيش هنا."
+      ]
      }
     },
     {
@@ -4821,7 +5555,12 @@
        "جولة"
       ],
       "correct": 0,
-      "why": "camping = التخييم."
+      "why": "camping = التخييم.",
+      "whyWrong": [
+       "صح: camping = تخييم.",
+       "خطأ: فندق = hotel.",
+       "خطأ: جولة = tour."
+      ]
      }
     },
     {
@@ -4849,7 +5588,12 @@
        "You come with us."
       ],
       "correct": 0,
-      "why": "الدعوة: Do you want to come with us?"
+      "why": "الدعوة: Do you want to come with us?",
+      "whyWrong": [
+       "صح: Do you want to come with us? دعوة.",
+       "خطأ: Are you come تركيبة غلط.",
+       "خطأ: You come with us أمر، مش دعوة."
+      ]
      }
     }
    ],
@@ -4936,7 +5680,19 @@
       "حوالي ساعتين بالعربية. نقدروا نخرجوا الساعة ثمانية."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I'd like to go to the seaside.",
+     "ar": "نبي نمشي للساحل.",
+     "use": "تحكي عن خطة عطلة"
+    },
+    {
+     "en": "Do you want to come with us?",
+     "ar": "تحب تجي معانا؟",
+     "use": "تدعو حد لرحلة"
+    }
+   ]
   },
   {
    "title": "رأيي في شي",
@@ -4969,7 +5725,12 @@
        "—"
       ],
       "correct": 0,
-      "why": "بعد I think نحتاج فاعل: it is."
+      "why": "بعد I think نحتاج فاعل: it is.",
+      "whyWrong": [
+       "صح: بعد I think نحتاج فاعل: it.",
+       "خطأ: is بلا فاعل غلط.",
+       "خطأ: بلا فاعل غلط؛ الجملة تحتاج it."
+      ]
      }
     },
     {
@@ -4997,7 +5758,12 @@
        "I don't agree."
       ],
       "correct": 0,
-      "why": "مع الإثبات نستخدم Me too."
+      "why": "مع الإثبات نستخدم Me too.",
+      "whyWrong": [
+       "صح: Me too مع الإثبات.",
+       "خطأ: Me neither مع النفي.",
+       "خطأ: هذا اختلاف، والمطلوب اتفاق."
+      ]
      }
     },
     {
@@ -5025,7 +5791,12 @@
        "great"
       ],
       "correct": 0,
-      "why": "boring = ممل، وهي عكس interesting."
+      "why": "boring = ممل، وهي عكس interesting.",
+      "whyWrong": [
+       "صح: boring عكس interesting.",
+       "خطأ: funny = مضحك.",
+       "خطأ: great = رائع."
+      ]
      }
     }
    ],
@@ -5112,7 +5883,19 @@
       "مافي مشكلة. نشوفوا واحد ثاني المرة الجاية."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "I think it's a good idea.",
+     "ar": "نشوف إنها فكرة مليحة.",
+     "use": "تقول رأيك"
+    },
+    {
+     "en": "I agree with you.",
+     "ar": "نتفق معاك.",
+     "use": "تتفق مع حد في نقاش"
+    }
+   ]
   },
   {
    "title": "مراجعة A1 الشاملة",
@@ -5145,7 +5928,12 @@
        "I work at home every day."
       ],
       "correct": 1,
-      "why": "now + am working = حاضر مستمر."
+      "why": "now + am working = حاضر مستمر.",
+      "whyWrong": [
+       "خطأ: yesterday ماضي، مش توا.",
+       "صح: now + is working = حاضر مستمر.",
+       "خطأ: every day روتين، مش توا."
+      ]
      }
     },
     {
@@ -5173,7 +5961,12 @@
        "Did you...?"
       ],
       "correct": 0,
-      "why": "Would you like للعرض."
+      "why": "Would you like للعرض.",
+      "whyWrong": [
+       "صح: Would you like...? للعرض.",
+       "خطأ: Have you got...? سؤال ملكية.",
+       "خطأ: Did you...? سؤال عن الماضي."
+      ]
      }
     },
     {
@@ -5201,7 +5994,12 @@
        "My English better now."
       ],
       "correct": 0,
-      "why": "is getting better = في تحسن مستمر."
+      "why": "is getting better = في تحسن مستمر.",
+      "whyWrong": [
+       "صح: is getting better = في تحسن مستمر.",
+       "خطأ: get بلا is غلط.",
+       "خطأ: better now بلا فعل غلط."
+      ]
      }
     }
    ],
@@ -5288,7 +6086,19 @@
       "أي، أنا فاضي. يلا نقعدوا هنا ونتكلموا."
      ]
     ]
-   }
+   },
+   "patterns": [
+    {
+     "en": "What did you do at the weekend?",
+     "ar": "شن درت في نهاية الأسبوع؟",
+     "use": "تفتح محادثة عن الماضي"
+    },
+    {
+     "en": "Could you help me with something?",
+     "ar": "ممكن تعاوني في شي؟",
+     "use": "تطلب مساعدة في أي وقت"
+    }
+   ]
   }
  ]
 }

@@ -83,7 +83,7 @@ function PatternsSection({speak,level,onSeen}:{speak:(s:string)=>void,level:stri
 function HomeworkModal({title,state,onClose,onResult,onRemediation,speak}:{title:string,state:{score:number;passed:boolean;attempts:number;remPassed?:boolean;remAttempts?:number},onClose:()=>void,onResult:(score:number,passed:boolean)=>void,onRemediation:(score:number,passed:boolean)=>void,speak:(s:string)=>void}){
   const data=lessonContent[title];
   const [mode,setMode]=useState<'hw'|'rem'>('hw');
-  const [i,setI]=useState(0),[choice,setChoice]=useState(''),[built,setBuilt]=useState<string[]>([]),[checked,setChecked]=useState(false),[score,setScore]=useState(0),[finished,setFinished]=useState(false);
+  const [i,setI]=useState(0),[choice,setChoice]=useState(''),[built,setBuilt]=useState<number[]>([]),[checked,setChecked]=useState(false),[score,setScore]=useState(0),[finished,setFinished]=useState(false);
   if(!data) return <div><p className="eyebrow">{title}</p><h2>الواجب قيد الإعداد</h2><button className="primary-btn full" onClick={onClose}>رجوع <ArrowLeft size={16}/></button></div>;
   const hwItems=data.homework||[];
   const remItems=(()=>{
@@ -111,15 +111,15 @@ function HomeworkModal({title,state,onClose,onResult,onRemediation,speak}:{title
     </div>;
   }
   const item=items[i];
-  const ok=item.type==='order'?built.join(' ')===item.answer:choice===item.answer;
+  const builtWords=built.map(k=>item.options[k]);const ok=item.type==='order'?builtWords.join(' ')===item.answer:choice===item.answer;
   const advance=()=>{ if(!checked){setChecked(true);if(ok)setScore(score+1);return;} if(i===items.length-1){setFinished(true);return;} setI(i+1);setChoice('');setBuilt([]);setChecked(false) };
   return <div><div className="lesson-modal-top"><span className="tag">{mode==='hw'?'واجب الدرس':'اختبار المراجعة'} · {title}</span><span dir="ltr">{i+1} / {items.length}</span></div>
     <div className="lesson-progress"><i style={{width:((i+1)/items.length*100)+'%'}}/></div>
     <h2>{item.prompt}</h2>
     {item.sentence&&<p className="ex-note" dir="auto" style={{marginBottom:10}}>{item.sentence}</p>}
     {item.type==='order'?
-      <><div className="role-line" dir="ltr" style={{minHeight:38}}>{built.join(' ')||'…'}</div>
-        <div className="vocab-controls" style={{marginTop:12}}>{item.options.filter(o=>!built.includes(o)).map((o,k)=><div key={o+k} className="chip" dir="ltr" onClick={()=>!checked&&setBuilt([...built,o])}>{o}</div>)}</div>
+      <><div className="role-line" dir="ltr" style={{minHeight:38}}>{builtWords.join(' ')||'…'}</div>
+        <div className="vocab-controls" style={{marginTop:12}}>{item.options.map((o,k)=>built.includes(k)?null:<div key={k} className="chip" dir="ltr" onClick={()=>!checked&&setBuilt([...built,k])}>{o}</div>)}</div>
         {built.length>0&&!checked&&<button className="text-button" style={{marginTop:8}} onClick={()=>setBuilt([])}>امسح</button>}</>:
       <>{item.options.map((o,k)=><button key={k} dir="auto" className={'answer-option '+(checked?(o===item.answer?'correct':(choice===o?'wrong':'')):'')} onClick={()=>{if(!checked)setChoice(o)}}>{o}</button>)}</>}
     {checked&&<p className={'quiz-why '+(ok?'ok':'no')}>{ok?'صح! ':'الصح: '+item.answer+'. '}{item.why}</p>}

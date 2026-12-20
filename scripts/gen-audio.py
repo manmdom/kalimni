@@ -47,6 +47,8 @@ def collect(only=None):
                 texts.append(line[0])
             for w in lesson["words"]:
                 texts.append(w["example"])
+            for pat in lesson.get("patterns", []):
+                texts.append(pat["en"])
     # stable de-dup
     seen, out = set(), []
     for t in texts:

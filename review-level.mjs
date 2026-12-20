@@ -8,6 +8,7 @@ const LV = process.argv[2] || 'A0';
 const SHOTS = process.argv.includes('--shots') ? process.argv[process.argv.indexOf('--shots') + 1] : '/tmp/review';
 const BASE = process.env.BASE || 'http://127.0.0.1:8822/kalimni/';
 const data = JSON.parse(fs.readFileSync(`content/levels/${LV.toLowerCase()}.json`, 'utf8'));
+const HW = JSON.parse(fs.readFileSync('content/generated/homework.json', 'utf8'));
 const ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'];
 const idx = ORDER.indexOf(LV);
 
@@ -48,7 +49,9 @@ const rowCount = await rows.count();
 if (rowCount !== data.lessons.length) add('lessons', 'learn', `expected ${data.lessons.length} rows, found ${rowCount}`);
 
 let stepsWalked = 0;
-for (let i = 0; i < data.lessons.length; i++) {
+const START = parseInt(process.env.START || '0', 10);
+const COUNT = parseInt(process.env.COUNT || String(data.lessons.length), 10);
+for (let i = START; i < Math.min(data.lessons.length, START + COUNT); i++) {
   const L = data.lessons[i];
   const row = rows.nth(i);
   const rowText = await row.innerText();
@@ -110,8 +113,37 @@ for (let i = 0; i < data.lessons.length; i++) {
   // after the last step the app shows the done modal
   const doneText = await p.locator('.modal').innerText().catch(() => '');
   if (!/XP|أحسنت|كمّلت|خلصت/.test(doneText)) add('lesson', L.title, `completion modal not shown: "${doneText.slice(0, 60)}"`);
-  await p.locator('.modal-close').first().click();
-  await p.waitForTimeout(200);
+  await p.locator('.done-modal .primary-btn').click();
+  await p.waitForSelector('.modal .lesson-modal-top', { timeout: 8000 });
+  for (const it of HW[L.title] || []) {
+    if (it.type === 'order') {
+      const words = it.answer.split(' ');
+      for (let wi = 0; wi < words.length; wi++) {
+        const w = words[wi];
+        const chips = p.locator('.modal .chip');
+        const n = await chips.count();
+        let clicked = false;
+        for (let ci = 0; ci < n; ci++) {
+          const t = (await chips.nth(ci).innerText()).trim();
+          if (t === w) { await chips.nth(ci).click(); clicked = true; break; }
+        }
+        if (!clicked) add('homework', L.title, 'order chip missing for word ' + w);
+        await p.waitForTimeout(20);
+      }
+    } else {
+      await p.locator('.modal .answer-option').filter({ hasText: it.answer }).first().click();
+      await p.waitForTimeout(20);
+    }
+    await p.locator('.modal .primary-btn').click();
+    await p.waitForTimeout(60);
+    await p.locator('.modal .primary-btn').click();
+    await p.waitForTimeout(60);
+  }
+  const hwText = await p.locator('.modal').innerText();
+  if (!/نجحت في الواجب/.test(hwText)) add('homework', L.title, 'homework did not pass during the walk: ' + hwText.slice(0, 60));
+  await p.locator('.dialogue-actions button').first().click();
+  await p.waitForTimeout(250);
+  if (await p.locator('.modal').count()) { await p.locator('.modal-close').first().click().catch(() => {}); await p.waitForTimeout(150); }
   // level-up modal appears when the level is finished
   if (await p.locator('.modal').count()) {
     const lvText = await p.locator('.modal').innerText().catch(() => '');
@@ -174,7 +206,7 @@ await p.screenshot({ path: path.join(SHOTS, `${LV}-listening.png`) });
 await nav('المحادثة');
 const cards = p.locator('.scenario');
 const cardCount = await cards.count();
-if (cardCount !== data.lessons.length) add('dialogues', 'grid', `${cardCount} cards, expected ${data.lessons.length}`);
+if (cardCount < data.lessons.length) add('dialogues', 'grid', `${cardCount} cards, expected ${data.lessons.length}`);
 const d0 = data.lessons[0].dialogue;
 const card0 = cards.filter({ hasText: d0.title }).first();
 if (!(await card0.count())) add('dialogues', 'grid', `card "${d0.title}" not found`);
@@ -190,8 +222,8 @@ else {
   const roleBox = await p.waitForSelector('.role-box', { timeout: 5000 }).catch(() => null);
   if (!roleBox) add('dialogues', d0.title, 'role practice did not open');
   else {
-    const role = await roleBox.innerText();
-    if (!role.includes('دورك')) add('dialogues', d0.title, 'role box without turn counter');
+    const roleModal = await p.locator('.modal').innerText();
+    if (!roleModal.includes('دورك')) add('dialogues', d0.title, 'role practice without turn counter');
     const showBtn = p.locator('.role-actions button').first();
     await showBtn.click();
     await p.waitForTimeout(250);

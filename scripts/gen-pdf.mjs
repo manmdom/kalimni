@@ -20,30 +20,56 @@ const levels = files
   .map((f) => JSON.parse(fs.readFileSync(path.join(contentDir, f), 'utf8')))
   .sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const AR_DIGITS = '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
+const esc = (s) =>
+  String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/[\u0660-\u0669]/g, (d) => String(AR_DIGITS.indexOf(d)));
+
+// Mixed Arabic/English text: isolate every Latin run (with its attached
+// punctuation and inner spaces) in an LTR bdi so bidi cannot reorder the
+// words, dots or brackets around it.
+const LTR_RUN = /[A-Za-z_][A-Za-z0-9_'\u2019\-\u2013.,:;!?"()\/&%+ ]*[A-Za-z0-9_.!?:;)"']|[A-Za-z_]/g;
+const mix = (s) => {
+  const str = String(s);
+  const re = new RegExp(LTR_RUN.source, 'g');
+  let out = '';
+  let last = 0;
+  let m;
+  while ((m = re.exec(str))) {
+    const run = m[0].replace(/ +$/, '');
+    out += esc(str.slice(last, m.index)) + `<bdi dir="ltr">${esc(run)}</bdi>`;
+    last = m.index + run.length;
+  }
+  return out + esc(str.slice(last));
+};
 
 const page = (lv, lesson, index) => {
   const steps = lesson.steps
     .map(
       (s, si) => `<section class="step">
-      <h3><span class="num">${si + 1}</span> ${esc(s.title)}</h3>
+      <h3><span class="num">${si + 1}</span> ${mix(s.title)}</h3>
       <table class="ex">
-        ${s.examples.map((e) => `<tr><td class="en" dir="ltr">${esc(e.en)}</td><td class="ar">${esc(e.ar)}</td></tr>`).join('')}
+        ${s.examples.map((e) => `<tr><td class="en" dir="ltr">${esc(e.en)}</td><td class="ar">${mix(e.ar)}</td></tr>`).join('')}
       </table>
-      <p class="note">${esc(s.note)}</p>
+      <p class="note">${mix(s.note)}</p>
     </section>`
     )
     .join('');
   const words = lesson.words
-    .map((w) => `<tr><td class="en" dir="ltr">${esc(w.en)}</td><td>${esc(w.ar)}</td><td class="en" dir="ltr">${esc(w.example)}</td></tr>`)
+    .map((w) => `<tr><td class="en" dir="ltr">${esc(w.en)}</td><td>${mix(String(w.ar).replace(/\s*\/\s*/g, '\u00a0/\u00a0'))}</td><td class="en" dir="ltr">${esc(w.example)}</td></tr>`)
     .join('');
   const patterns = (lesson.patterns || [])
-    .map((p) => `<li><b dir="ltr">${esc(p.en)}</b><span>${esc(p.ar)}</span><em>${esc(p.use)}</em></li>`)
+    .map((p) => `<li><b dir="ltr">${esc(p.en)}</b><span>${mix(p.ar)}</span><em>${mix(p.use)}</em></li>`)
     .join('');
   const homework = [
-    ...lesson.steps.map((s, i) => `<li><b>${i + 1}.</b> ${esc(s.quiz.q)}<div class="lines"></div></li>`),
-    ...lesson.steps.map((s, i) => `<li><b>${i + 3}.</b> اكتب جملة من عندك تستخدم فيها: <span dir="ltr">${esc(s.examples[0].en.split(' ').slice(0, 2).join(' '))}…</span><div class="lines"></div></li>`),
-  ].join('');
+    ...lesson.steps.map((s) => `<li>${mix(s.quiz.q)}<div class="lines"></div></li>`),
+    ...lesson.steps.map((s) => `<li>اكتب جملة من عندك تستخدم فيها: <span dir="ltr">${esc(s.examples[0].en.split(' ').slice(0, 2).join(' '))}…</span><div class="lines"></div></li>`),
+  ]
+    .map((li, i) => li.replace('<li>', `<li><b>${i + 1}.</b> `))
+    .join('');
   return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <style>
 @page { size: A4; margin: 14mm 14mm 16mm; }
@@ -65,23 +91,25 @@ td.ar{color:#59637a}
 .note{font-size:9.5pt;color:#707b91;background:#fafaff;border-right:3px solid #d8d4ff;padding:5px 8px;margin:5px 0}
 .words th{background:#f5f4ff;font-size:9pt;text-align:right;padding:4px 6px;border-bottom:1px solid #e6e3ff}
 .words td{font-size:9pt;padding:3px 6px;border-bottom:1px solid #f0f0f6;vertical-align:top}
+.words td:nth-child(2){font-size:8.5pt;line-height:1.45;word-break:keep-all}
 ul.pat{list-style:none;padding:0;margin:0}
 ul.pat li{border:1px solid #e9ebf2;border-radius:8px;padding:6px 9px;margin-bottom:5px;font-size:9.5pt}
 ul.pat li b{display:block;color:#242b41;font-size:10.5pt}
 ul.pat li span{display:block;color:#59637a}
 ul.pat li em{display:block;color:#8a94a6;font-style:normal;font-size:9pt}
-ol.hw{padding-right:16px;margin:4px 0}
+ol.hw{padding-right:0;margin:4px 0;list-style:none}
 ol.hw li{margin-bottom:6px;font-size:10pt}
+ol.hw li b{color:#5145d8;margin-left:4px}
 .lines{height:26px;border-bottom:1px solid #e2e4ec;margin-top:2px}
 .foot{margin-top:14px;border-top:1px solid #e9ebf2;padding-top:6px;font-size:8pt;color:#9aa2b3;display:flex;justify-content:space-between}
 .tag{display:inline-block;background:#f1efff;color:#5548d5;border-radius:20px;padding:1px 8px;font-size:8pt}
 </style></head><body>
-<div class="head"><div class="brand">كَلِّمْني<small>ENGLISH, YOUR WAY</small></div><div class="meta"><span class="tag">${esc(lv.id)} · ${esc(lv.name)}</span><div>درس ${index} من ${lv.lessons.length}</div><div>${esc(lesson.minutes)} دقائق</div></div></div>
+<div class="head"><div class="brand">كَلِّمْني<small>ENGLISH, YOUR WAY</small></div><div class="meta"><span class="tag">${esc(lv.id)} · ${esc(lv.name)}</span><div>درس ${index} من ${lv.lessons.length}</div><div>${esc(lesson.minutes)} ${lesson.minutes >= 3 && lesson.minutes <= 10 ? 'دقائق' : 'دقيقة'}</div></div></div>
 <h1>${esc(lesson.title)}</h1>
 <p class="goal"><b>هدف الدرس:</b> ${esc(lesson.goal)}</p>
 ${steps}
 <h2>كلمات الدرس</h2>
-<table class="words"><tr><th>English</th><th>المعنى</th><th>مثال</th></tr>${words}</table>
+<table class="words"><colgroup><col style="width:24%"><col style="width:28%"><col style="width:48%"></colgroup><tr><th>English</th><th>المعنى</th><th>مثال</th></tr>${words}</table>
 ${patterns ? `<h2>أنماط الكلام</h2><ul class="pat">${patterns}</ul>` : ''}
 <h2>الواجب</h2>
 <ol class="hw">${homework}</ol>

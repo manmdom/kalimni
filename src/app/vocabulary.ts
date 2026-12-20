@@ -762,7 +762,7 @@ export const words:Word[]=[
 {en:"risk",ar:"خطر / مخاطرة",example:"It's a risk, but I'll try.",exAr:"هي مخاطرة، بس بنجرب.",category:"كلمات مهمة",level:"B1"},
 {en:"depend",ar:"يعتمد",example:"It depends on the weather.",exAr:"يعتمد على الجو.",category:"أفعال",level:"B1"},
 {en:"wish",ar:"يتمنى",example:"I wish I had more free time.",exAr:"نتمنى عندي وقت فراغ أكثر.",category:"أفعال",level:"B1"},
-{en:"realize",ar:"ينتبه / يدرك",example:"I realized my mistake later.",exAr:"انتبهت لغلطتي بعدين.",category:"أفعال",level:"B1"},
+{en:"realise",ar:"ينتبه / يدرك",example:"I realised my mistake later.",exAr:"انتبهت لغلطتي بعدين.",category:"أفعال",level:"B1"},
 {en:"afterwards",ar:"بعدها",example:"We had dinner and afterwards we walked.",exAr:"تعشّينا وبعدها تمشينا.",category:"الوقت",level:"B1"},
 {en:"unfortunately",ar:"للأسف",example:"Unfortunately, we had missed the bus.",exAr:"للأسف، كنا فوّتنا الحافلة.",category:"كلمات مهمة",level:"B1"},
 {en:"sudden",ar:"مفاجئ",example:"There was a sudden change in the plan.",exAr:"كان تبديل مفاجئ في الخطة.",category:"الصفات",level:"B1"},

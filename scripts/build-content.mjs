@@ -209,14 +209,38 @@ function homeworkFor(l, li, lv) {
     answer: picks[0].ar,
     why: notes[0],
   });
-  // 2. order the words
-  items.push({
-    type: 'order',
-    prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
-    options: shuffle(picks[1].en.replace(/[.?!]$/, '').split(' '), seed + 'q2'),
-    answer: picks[1].en.replace(/[.?!]$/, ''),
-    why: notes[1],
+  // Sentences long enough to be worth reordering (a single word or letter is
+  // not an ordering task), each with the note of the step it came from.
+  const orderPool = [];
+  for (const st of l.steps) {
+    for (const e of st.examples) {
+      const clean = String(e.en).replace(/[.?!]$/, '');
+      if (clean.split(/\s+/).filter(Boolean).length >= 3) orderPool.push({ en: clean, why: st.note });
+    }
+  }
+  const orderSeeds = shuffle([...new Set(orderPool.map((o) => o.en))], seed + 'ord');
+  const orderItem = (i, salt) => {
+    const en = orderSeeds[i];
+    if (!en) return null;
+    const src = orderPool.find((o) => o.en === en);
+    return {
+      type: 'order',
+      prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
+      options: shuffle(en.split(' '), seed + salt),
+      answer: en,
+      why: src.why,
+    };
+  };
+  const meaningItem = (ex, note, salt) => ({
+    type: 'choice',
+    prompt: 'شن معنى هذه الجملة؟',
+    sentence: ex.en,
+    options: shuffle([ex.ar, ...distractAr(ex.ar)], seed + salt),
+    answer: ex.ar,
+    why: note,
   });
+  // 2. order the words
+  items.push(orderItem(0, 'q2') || meaningItem(picks[1], notes[1], 'q2'));
   // 3. fill the gap
   const g1 = maskWord(picks[2].en);
   items.push({
@@ -237,13 +261,7 @@ function homeworkFor(l, li, lv) {
     why: notes[3],
   });
   // 5. order the words (second step)
-  items.push({
-    type: 'order',
-    prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
-    options: shuffle(picks[4].en.replace(/[.?!]$/, '').split(' '), seed + 'q5'),
-    answer: picks[4].en.replace(/[.?!]$/, ''),
-    why: notes[4],
-  });
+  items.push(orderItem(1, 'q5') || meaningItem(picks[4], notes[4], 'q5'));
   // 6. fill the gap (second step)
   const g2 = maskWord(picks[5].en);
   items.push({

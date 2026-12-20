@@ -13401,5 +13401,2715 @@
    "answer": "In conclusion, we need a clearer plan.",
    "why": "according to / however / in conclusion: بنية تقرير رسمي."
   }
+ ],
+ "الشرط المقلوب": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Had I known about the delay, I would have waited.",
+   "options": [
+    "لو استقال، الفريق باش يتعب.",
+    "لو عرفت بالتأخير، كنت استنيت.",
+    "لو الجو تحسن، نكملوا."
+   ],
+   "answer": "لو عرفت بالتأخير، كنت استنيت.",
+   "why": "Had + فاعل + تصريف ثالث = If + had. صيغة رسمية للشرط الثالث، وتحذف if."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "we",
+    "earlier,",
+    "wouldn't",
+    "have",
+    "left",
+    "it",
+    "missed",
+    "Had",
+    "we"
+   ],
+   "answer": "Had we left earlier, we wouldn't have missed it",
+   "why": "Had + فاعل + تصريف ثالث = If + had. صيغة رسمية للشرط الثالث، وتحذف if."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Had she ___ she would have got the job",
+   "options": [
+    "she",
+    "applied,",
+    "would"
+   ],
+   "answer": "applied,",
+   "why": "Had + فاعل + تصريف ثالث = If + had. صيغة رسمية للشرط الثالث، وتحذف if."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لو قبلت، نحتاج وقت أكثر.",
+   "options": [
+    "Were he to resign, the team would struggle.",
+    "Were I to accept, I would need more time.",
+    "Were it not for your help, we would have failed."
+   ],
+   "answer": "Were I to accept, I would need more time.",
+   "why": "Were + فاعل + to + مصدر = if + past للشرط الثاني. Were it not for = لولا."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "to",
+    "resign,",
+    "would",
+    "he",
+    "struggle",
+    "team",
+    "Were"
+   ],
+   "answer": "Were he to resign, the team would struggle",
+   "why": "Were + فاعل + to + مصدر = if + past للشرط الثاني. Were it not for = لولا."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Were it not for your help, we would have ___",
+   "options": [
+    "it",
+    "failed",
+    "not"
+   ],
+   "answer": "failed",
+   "why": "Were + فاعل + to + مصدر = if + past للشرط الثاني. Were it not for = لولا."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لولا مساعدتك، كنا فشلنا.",
+   "options": [
+    "Were he to resign, the team would struggle.",
+    "Were it not for your help, we would have failed.",
+    "Were I to accept, I would need more time."
+   ],
+   "answer": "Were it not for your help, we would have failed.",
+   "why": "Were + فاعل + to + مصدر = if + past للشرط الثاني. Were it not for = لولا."
+  }
+ ],
+ "الجمل المشقوقة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It was the price that convinced me.",
+   "options": [
+    "اللي يزعجني هو الضجة.",
+    "السعر هو اللي أقنعني.",
+    "اللي نحتاجوه هو خطة واضحة."
+   ],
+   "answer": "السعر هو اللي أقنعني.",
+   "why": "It + be + الجزء المؤكد + that: توكد الفاعل أو الوقت أو المكان."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "was",
+    "2019",
+    "in",
+    "that",
+    "met",
+    "It",
+    "we"
+   ],
+   "answer": "It was in 2019 that we met",
+   "why": "It + be + الجزء المؤكد + that: توكد الفاعل أو الوقت أو المكان."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It wasn't the money that ___",
+   "options": [
+    "that",
+    "mattered",
+    "money"
+   ],
+   "answer": "mattered",
+   "why": "It + be + الجزء المؤكد + that: توكد الفاعل أو الوقت أو المكان."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اللي أقنعني هو السعر.",
+   "options": [
+    "All she asked for was an apology.",
+    "What convinced me was the price.",
+    "It was in 2019 that we met."
+   ],
+   "answer": "What convinced me was the price.",
+   "why": "What + جملة + be: توكد الفاعل أو المفعول، وتنفع في الكلام الرسمي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "we",
+    "need",
+    "a",
+    "clear",
+    "plan",
+    "What",
+    "is"
+   ],
+   "answer": "What we need is a clear plan",
+   "why": "What + جملة + be: توكد الفاعل أو المفعول، وتنفع في الكلام الرسمي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "What ___ me is the noise",
+   "options": [
+    "noise",
+    "annoys",
+    "me"
+   ],
+   "answer": "annoys",
+   "why": "What + جملة + be: توكد الفاعل أو المفعول، وتنفع في الكلام الرسمي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اللي يزعجني هو الضجة.",
+   "options": [
+    "All she asked for was an apology.",
+    "What annoys me is the noise.",
+    "It was in 2019 that we met."
+   ],
+   "answer": "What annoys me is the noise.",
+   "why": "What + جملة + be: توكد الفاعل أو المفعول، وتنفع في الكلام الرسمي."
+  }
+ ],
+ "الشرط المخفي والرسمي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It is essential that everyone be informed.",
+   "options": [
+    "ألحّوا إن الاجتماع يتأجل.",
+    "من الضروري إن الكل يكون على علم.",
+    "مهم إنه يحضر الاجتماع."
+   ],
+   "answer": "من الضروري إن الكل يكون على علم.",
+   "why": "بعد it is essential/vital/important that نستخدم الفعل بلا s وبلا to: be informed, attend."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "vital",
+    "that",
+    "submitted",
+    "today",
+    "the",
+    "be",
+    "It",
+    "report"
+   ],
+   "answer": "It is vital that the report be submitted today",
+   "why": "بعد it is essential/vital/important that نستخدم الفعل بلا s وبلا to: be informed, attend."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It is ___ that he attend the meeting",
+   "options": [
+    "he",
+    "important",
+    "that"
+   ],
+   "answer": "important",
+   "why": "بعد it is essential/vital/important that نستخدم الفعل بلا s وبلا to: be informed, attend."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ألحّوا إن الاجتماع يتأجل.",
+   "options": [
+    "All applications are to be submitted online.",
+    "The board requested that she resign.",
+    "They insisted that the meeting be postponed."
+   ],
+   "answer": "They insisted that the meeting be postponed.",
+   "why": "insist / request / recommend + that + مصدر بلا to."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "board",
+    "that",
+    "requested",
+    "The",
+    "resign",
+    "she"
+   ],
+   "answer": "The board requested that she resign",
+   "why": "insist / request / recommend + that + مصدر بلا to."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We ___ that the plan be reviewed",
+   "options": [
+    "that",
+    "plan",
+    "recommend"
+   ],
+   "answer": "recommend",
+   "why": "insist / request / recommend + that + مصدر بلا to."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نوصوا إن الخطة تتراجع.",
+   "options": [
+    "All applications are to be submitted online.",
+    "We recommend that the plan be reviewed.",
+    "They insisted that the meeting be postponed."
+   ],
+   "answer": "We recommend that the plan be reviewed.",
+   "why": "insist / request / recommend + that + مصدر بلا to."
+  }
+ ],
+ "الجمل الوصلية المختصرة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Walking down the street, I met an old friend.",
+   "options": [
+    "بعد ما اتحذروا، بدلوا الخطة.",
+    "وأنا نمشي في الشارع، تلاقيت صاحب قديم.",
+    "البيت، اللي اتبنى في 1920، يحتاج صيانة."
+   ],
+   "answer": "وأنا نمشي في الشارع، تلاقيت صاحب قديم.",
+   "why": "الجملة الوصلية بـing تعطي سبب أو وقت أو تنازل، وتخلي الأسلوب أكثر رسمية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "bed",
+    "went",
+    "she",
+    "Feeling",
+    "tired,",
+    "early",
+    "to"
+   ],
+   "answer": "Feeling tired, she went to bed early",
+   "why": "الجملة الوصلية بـing تعطي سبب أو وقت أو تنازل، وتخلي الأسلوب أكثر رسمية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Knowing the risk, they still ___",
+   "options": [
+    "the",
+    "still",
+    "accepted"
+   ],
+   "answer": "accepted",
+   "why": "الجملة الوصلية بـing تعطي سبب أو وقت أو تنازل، وتخلي الأسلوب أكثر رسمية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بعد ما كمّلت التقرير، خرجت من المكتب.",
+   "options": [
+    "Not having read the email, he missed the deadline.",
+    "Having been warned, they changed the plan.",
+    "Having finished the report, she left the office."
+   ],
+   "answer": "Having finished the report, she left the office.",
+   "why": "Having + تصريف ثالث = بعد ما خلص. Having been + تصريف ثالث = مبني للمجهول."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "they",
+    "plan",
+    "Having",
+    "changed",
+    "warned,",
+    "been"
+   ],
+   "answer": "Having been warned, they changed the plan",
+   "why": "Having + تصريف ثالث = بعد ما خلص. Having been + تصريف ثالث = مبني للمجهول."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Not having read the email, he missed the ___",
+   "options": [
+    "the",
+    "deadline",
+    "read"
+   ],
+   "answer": "deadline",
+   "why": "Having + تصريف ثالث = بعد ما خلص. Having been + تصريف ثالث = مبني للمجهول."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لأنه ما قراش الإيميل، فاته الموعد.",
+   "options": [
+    "Having finished the report, she left the office.",
+    "Not having read the email, he missed the deadline.",
+    "Having been warned, they changed the plan."
+   ],
+   "answer": "Not having read the email, he missed the deadline.",
+   "why": "Having + تصريف ثالث = بعد ما خلص. Having been + تصريف ثالث = مبني للمجهول."
+  }
+ ],
+ "التخفيف والتحوط": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The results suggest a link between the two.",
+   "options": [
+    "هذا يمكن يشير لمشكلة أوسع.",
+    "النتائج تشير لوجود رابط بين الاثنين.",
+    "نسبة كبيرة من المستجوبين وافقوا."
+   ],
+   "answer": "النتائج تشير لوجود رابط بين الاثنين.",
+   "why": "suggest / appear / may / indicate: أفعال تخفف الجزم وتناسب البحث والتقارير."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "this",
+    "appears",
+    "to",
+    "The",
+    "data",
+    "support",
+    "view"
+   ],
+   "answer": "The data appears to support this view",
+   "why": "suggest / appear / may / indicate: أفعال تخفف الجزم وتناسب البحث والتقارير."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "This may ___ a wider problem",
+   "options": [
+    "may",
+    "wider",
+    "indicate"
+   ],
+   "answer": "indicate",
+   "why": "suggest / appear / may / indicate: أفعال تخفف الجزم وتناسب البحث والتقارير."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يمكن القول إنه نجاح.",
+   "options": [
+    "The data appears to support this view.",
+    "This may indicate a wider problem.",
+    "It could arguably be seen as a success."
+   ],
+   "answer": "It could arguably be seen as a success.",
+   "why": "arguably / probably / seem to / tend to: تخفف الحكم وتخلي الكلام أدق."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "factor",
+    "the",
+    "is",
+    "This",
+    "main",
+    "probably"
+   ],
+   "answer": "This is probably the main factor",
+   "why": "arguably / probably / seem to / tend to: تخفف الحكم وتخلي الكلام أدق."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "There seems to be a tendency to ___",
+   "options": [
+    "seems",
+    "to",
+    "overestimate"
+   ],
+   "answer": "overestimate",
+   "why": "arguably / probably / seem to / tend to: تخفف الحكم وتخلي الكلام أدق."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يبان في ميل للمبالغة في التقدير.",
+   "options": [
+    "The data appears to support this view.",
+    "There seems to be a tendency to overestimate.",
+    "This may indicate a wider problem."
+   ],
+   "answer": "There seems to be a tendency to overestimate.",
+   "why": "arguably / probably / seem to / tend to: تخفف الحكم وتخلي الكلام أدق."
+  }
+ ],
+ "الاسمية في الكتابة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The decision was taken after the meeting.",
+   "options": [
+    "رفضهم فاجأ الكل.",
+    "الاستخدام الزايد للأسماء يخلي الكتابة غير واضحة.",
+    "القرار اتخذ بعد الاجتماع."
+   ],
+   "answer": "القرار اتخذ بعد الاجتماع.",
+   "why": "الاسمية تحول الفعل لاسم: grow ← growth، refuse ← refusal، decide ← decision. تعطي كثافة ودقة للأسلوب الرسمي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "growth",
+    "caused",
+    "the",
+    "city",
+    "rapid",
+    "problems",
+    "of",
+    "The"
+   ],
+   "answer": "The rapid growth of the city caused problems",
+   "why": "الاسمية تحول الفعل لاسم: grow ← growth، refuse ← refusal، decide ← decision. تعطي كثافة ودقة للأسلوب الرسمي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Their refusal ___ everyone",
+   "options": [
+    "everyone",
+    "surprised",
+    "refusal"
+   ],
+   "answer": "surprised",
+   "why": "الاسمية تحول الفعل لاسم: grow ← growth، refuse ← refusal، decide ← decision. تعطي كثافة ودقة للأسلوب الرسمي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "إدخال قواعد جديدة قلل الحوادث.",
+   "options": [
+    "Their refusal surprised everyone.",
+    "The introduction of new rules reduced accidents.",
+    "Too much nominalisation weakens the verb."
+   ],
+   "answer": "The introduction of new rules reduced accidents.",
+   "why": "بدل «They introduced new rules and accidents reduced» نكتب جملة واحدة بأسماء: The introduction... reduced..."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "demand",
+    "sharp",
+    "in",
+    "There",
+    "was",
+    "a",
+    "decline"
+   ],
+   "answer": "There was a sharp decline in demand",
+   "why": "بدل «They introduced new rules and accidents reduced» نكتب جملة واحدة بأسماء: The introduction... reduced..."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Their ___ made the project possible",
+   "options": [
+    "project",
+    "cooperation",
+    "possible"
+   ],
+   "answer": "cooperation",
+   "why": "بدل «They introduced new rules and accidents reduced» نكتب جملة واحدة بأسماء: The introduction... reduced..."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تعاونهم خلى المشروع ممكن.",
+   "options": [
+    "Their refusal surprised everyone.",
+    "Too much nominalisation weakens the verb.",
+    "Their cooperation made the project possible."
+   ],
+   "answer": "Their cooperation made the project possible.",
+   "why": "بدل «They introduced new rules and accidents reduced» نكتب جملة واحدة بأسماء: The introduction... reduced..."
+  }
+ ],
+ "أدوات الربط الأكاديمية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Costs rose; hence the decision to postpone.",
+   "options": [
+    "خلقوا نظام يقدر بيه الموظفين يبلغوا بالمشاكل.",
+    "السياسة تنطبق حيث تسمح القوانين المحلية.",
+    "التكاليف زادت؛ من هنا قرار التأجيل."
+   ],
+   "answer": "التكاليف زادت؛ من هنا قرار التأجيل.",
+   "why": "hence / thereby / consequently للنتيجة. thereby + ing تربط بفعل، hence وconsequently تبدا نتيجة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "system",
+    "failed,",
+    "thereby",
+    "The",
+    "the",
+    "delaying",
+    "project"
+   ],
+   "answer": "The system failed, thereby delaying the project",
+   "why": "hence / thereby / consequently للنتيجة. thereby + ing تربط بفعل، hence وconsequently تبدا نتيجة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The data is incomplete; ___ the results are tentative",
+   "options": [
+    "incomplete;",
+    "consequently,",
+    "results"
+   ],
+   "answer": "consequently,",
+   "why": "hence / thereby / consequently للنتيجة. thereby + ing تربط بفعل، hence وconsequently تبدا نتيجة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "خلقوا نظام يقدر بيه الموظفين يبلغوا بالمشاكل.",
+   "options": [
+    "The method, whereby data is collected weekly, is reliable.",
+    "They created a system whereby staff can report problems.",
+    "The system failed, thereby delaying the project."
+   ],
+   "answer": "They created a system whereby staff can report problems.",
+   "why": "whereby = «اللي بيه/عن طريقه»، وتربط طريقة أو نظام بفعل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "collected",
+    "weekly,",
+    "reliable",
+    "is",
+    "whereby",
+    "is",
+    "data",
+    "The",
+    "method,"
+   ],
+   "answer": "The method, whereby data is collected weekly, is reliable",
+   "why": "whereby = «اللي بيه/عن طريقه»، وتربط طريقة أو نظام بفعل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The policy ___ where local laws allow",
+   "options": [
+    "where",
+    "allow",
+    "applies"
+   ],
+   "answer": "applies",
+   "why": "whereby = «اللي بيه/عن طريقه»، وتربط طريقة أو نظام بفعل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "السياسة تنطبق حيث تسمح القوانين المحلية.",
+   "options": [
+    "They created a system whereby staff can report problems.",
+    "The policy applies where local laws allow.",
+    "The system failed, thereby delaying the project."
+   ],
+   "answer": "The policy applies where local laws allow.",
+   "why": "whereby = «اللي بيه/عن طريقه»، وتربط طريقة أو نظام بفعل."
+  }
+ ],
+ "الأسئلة غير المباشرة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Could you tell me when the meeting starts?",
+   "options": [
+    "تعرف لو ردوا؟",
+    "نحتاجوا نعرفوا شن مطلوب وأمتى موعده.",
+    "ممكن تقول لي أمتى يبدا الاجتماع؟"
+   ],
+   "answer": "ممكن تقول لي أمتى يبدا الاجتماع؟",
+   "why": "في السؤال غير المباشر الترتيب عادي (فاعل + فعل) وبلا do: when the meeting starts."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "offer",
+    "whether",
+    "the",
+    "is",
+    "wonder",
+    "open",
+    "still",
+    "I"
+   ],
+   "answer": "I wonder whether the offer is still open",
+   "why": "في السؤال غير المباشر الترتيب عادي (فاعل + فعل) وبلا do: when the meeting starts."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Do you know if they have ___",
+   "options": [
+    "you",
+    "know",
+    "replied"
+   ],
+   "answer": "replied",
+   "why": "في السؤال غير المباشر الترتيب عادي (فاعل + فعل) وبلا do: when the meeting starts."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نكون شاكر لو توضح الموعد النهائي.",
+   "options": [
+    "I wonder whether the offer is still open.",
+    "Would you mind telling me who is responsible?",
+    "I'd be grateful if you could clarify the deadline."
+   ],
+   "answer": "I'd be grateful if you could clarify the deadline.",
+   "why": "Might I ask / Would you mind telling me / I'd be grateful if: صيغ رسمية للاستفسار."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "includes",
+    "fee",
+    "what",
+    "Might",
+    "the",
+    "ask",
+    "I"
+   ],
+   "answer": "Might I ask what the fee includes",
+   "why": "Might I ask / Would you mind telling me / I'd be grateful if: صيغ رسمية للاستفسار."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Would you mind telling me who is ___",
+   "options": [
+    "who",
+    "responsible",
+    "you"
+   ],
+   "answer": "responsible",
+   "why": "Might I ask / Would you mind telling me / I'd be grateful if: صيغ رسمية للاستفسار."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تمانع تقول لي من المسؤول؟",
+   "options": [
+    "I wonder whether the offer is still open.",
+    "Might I ask what the fee includes?",
+    "Would you mind telling me who is responsible?"
+   ],
+   "answer": "Would you mind telling me who is responsible?",
+   "why": "Might I ask / Would you mind telling me / I'd be grateful if: صيغ رسمية للاستفسار."
+  }
+ ],
+ "الأفعال المركبة الثلاثية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I can't put up with the noise any longer.",
+   "options": [
+    "نفدت منّا الخيارات.",
+    "ما نقدرش نتحمل الضجة أكثر.",
+    "تخاصموا على الفلوس."
+   ],
+   "answer": "ما نقدرش نتحمل الضجة أكثر.",
+   "why": "put up with / get away with / look forward to: ثلاث كلمات، والمفعول يجي بعدها كامل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "away",
+    "with",
+    "cheating",
+    "He",
+    "got"
+   ],
+   "answer": "He got away with cheating",
+   "why": "put up with / get away with / look forward to: ثلاث كلمات، والمفعول يجي بعدها كامل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We're ___ forward to the results",
+   "options": [
+    "forward",
+    "to",
+    "looking"
+   ],
+   "answer": "looking",
+   "why": "put up with / get away with / look forward to: ثلاث كلمات، والمفعول يجي بعدها كامل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "جابت حل عملي.",
+   "options": [
+    "We're looking forward to the results.",
+    "She came up with a practical solution.",
+    "The team is looking into the complaint."
+   ],
+   "answer": "She came up with a practical solution.",
+   "why": "come up with / fall out with / run out of: كل واحد معنى مختلف تماماً."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "fell",
+    "money",
+    "over",
+    "They",
+    "out"
+   ],
+   "answer": "They fell out over money",
+   "why": "come up with / fall out with / run out of: كل واحد معنى مختلف تماماً."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We ran out of ___",
+   "options": [
+    "ran",
+    "of",
+    "options"
+   ],
+   "answer": "options",
+   "why": "come up with / fall out with / run out of: كل واحد معنى مختلف تماماً."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نفدت منّا الخيارات.",
+   "options": [
+    "The team is looking into the complaint.",
+    "We're looking forward to the results.",
+    "We ran out of options."
+   ],
+   "answer": "We ran out of options.",
+   "why": "come up with / fall out with / run out of: كل واحد معنى مختلف تماماً."
+  }
+ ],
+ "التعابير الاصطلاحية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "We're all in the same boat.",
+   "options": [
+    "هذي القطرة اللي طاحت الكاس.",
+    "كلنا في نفس القارب.",
+    "هو تعبان هذا الأسبوع كامل."
+   ],
+   "answer": "كلنا في نفس القارب.",
+   "why": "in the same boat / get down to business / under the weather: تعابير شائعة في الشغل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "get",
+    "down",
+    "business",
+    "Let's",
+    "to"
+   ],
+   "answer": "Let's get down to business",
+   "why": "in the same boat / get down to business / under the weather: تعابير شائعة في الشغل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He's been under the ___ all week",
+   "options": [
+    "the",
+    "weather",
+    "under"
+   ],
+   "answer": "weather",
+   "why": "in the same boat / get down to business / under the weather: تعابير شائعة في الشغل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هو سلاح ذو حدين.",
+   "options": [
+    "In formal writing, avoid idioms.",
+    "It's a double-edged sword.",
+    "That's the last straw."
+   ],
+   "answer": "It's a double-edged sword.",
+   "why": "a double-edged sword / the last straw / cross that bridge: تعابير عن مواقف صعبة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "straw",
+    "last",
+    "That's"
+   ],
+   "answer": "That's the last straw",
+   "why": "a double-edged sword / the last straw / cross that bridge: تعابير عن مواقف صعبة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We'll cross that ___ when we come to it",
+   "options": [
+    "when",
+    "bridge",
+    "that"
+   ],
+   "answer": "bridge",
+   "why": "a double-edged sword / the last straw / cross that bridge: تعابير عن مواقف صعبة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نحلوا هذي المشكلة كي نوصلولها.",
+   "options": [
+    "In formal writing, avoid idioms.",
+    "It's a double-edged sword.",
+    "We'll cross that bridge when we come to it."
+   ],
+   "answer": "We'll cross that bridge when we come to it.",
+   "why": "a double-edged sword / the last straw / cross that bridge: تعابير عن مواقف صعبة."
+  }
+ ],
+ "الأخلاق والقيم": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It raises serious ethical questions.",
+   "options": [
+    "هي مسألة مبدأ.",
+    "هذا يطرح أسئلة أخلاقية خطيرة.",
+    "التبعات باش تكون خطيرة."
+   ],
+   "answer": "هذا يطرح أسئلة أخلاقية خطيرة.",
+   "why": "ethical questions / a matter of principle / come before: لغة النقاش الأخلاقي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "should",
+    "before",
+    "come",
+    "profit",
+    "Honesty"
+   ],
+   "answer": "Honesty should come before profit",
+   "why": "ethical questions / a matter of principle / come before: لغة النقاش الأخلاقي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's a matter of ___",
+   "options": [
+    "a",
+    "matter",
+    "principle"
+   ],
+   "answer": "principle",
+   "why": "ethical questions / a matter of principle / come before: لغة النقاش الأخلاقي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الغاية ما تبررش الوسيلة دايماً.",
+   "options": [
+    "While I understand the argument, I can't support it.",
+    "The ends don't always justify the means.",
+    "There are strong arguments on both sides."
+   ],
+   "answer": "The ends don't always justify the means.",
+   "why": "justify the means / weigh the risks / consequences: أدوات تحليل النتائج."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "consequences",
+    "be",
+    "severe",
+    "The",
+    "would"
+   ],
+   "answer": "The consequences would be severe",
+   "why": "justify the means / weigh the risks / consequences: أدوات تحليل النتائج."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We have to ___ the risks",
+   "options": [
+    "to",
+    "the",
+    "weigh"
+   ],
+   "answer": "weigh",
+   "why": "justify the means / weigh the risks / consequences: أدوات تحليل النتائج."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لازم نوزنوا المخاطر.",
+   "options": [
+    "There are strong arguments on both sides.",
+    "We have to weigh the risks.",
+    "While I understand the argument, I can't support it."
+   ],
+   "answer": "We have to weigh the risks.",
+   "why": "justify the means / weigh the risks / consequences: أدوات تحليل النتائج."
+  }
+ ],
+ "العلم والبحث": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The study was conducted over six months.",
+   "options": [
+    "البيانات تجمعت بالمقابلات.",
+    "الدراسة أجريت على مدى ست شهور.",
+    "نحتاجوا بحث إضافي."
+   ],
+   "answer": "الدراسة أجريت على مدى ست شهور.",
+   "why": "conduct a study / randomly selected / data was collected: صيغ وصف المنهج في المبني للمجهول."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "were",
+    "selected",
+    "randomly",
+    "Participants"
+   ],
+   "answer": "Participants were randomly selected",
+   "why": "conduct a study / randomly selected / data was collected: صيغ وصف المنهج في المبني للمجهول."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Data was collected through ___",
+   "options": [
+    "through",
+    "interviews",
+    "was"
+   ],
+   "answer": "interviews",
+   "why": "conduct a study / randomly selected / data was collected: صيغ وصف المنهج في المبني للمجهول."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "النتائج تشير لنمط واضح.",
+   "options": [
+    "Data was collected through interviews.",
+    "The findings indicate a clear pattern.",
+    "Participants were randomly selected."
+   ],
+   "answer": "The findings indicate a clear pattern.",
+   "why": "findings / consistent / significant difference: مفردات عرض النتائج."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "results",
+    "were",
+    "consistent",
+    "groups",
+    "across",
+    "The"
+   ],
+   "answer": "The results were consistent across groups",
+   "why": "findings / consistent / significant difference: مفردات عرض النتائج."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "No ___ difference was observed",
+   "options": [
+    "was",
+    "significant",
+    "difference"
+   ],
+   "answer": "significant",
+   "why": "findings / consistent / significant difference: مفردات عرض النتائج."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما تلاحظش فرق ملحوظ.",
+   "options": [
+    "Data was collected through interviews.",
+    "No significant difference was observed.",
+    "Participants were randomly selected."
+   ],
+   "answer": "No significant difference was observed.",
+   "why": "findings / consistent / significant difference: مفردات عرض النتائج."
+  }
+ ],
+ "الإعلام الرقمي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The image was taken out of context.",
+   "options": [
+    "المنصات لازم تعلّم المحتوى المضلل.",
+    "المستخدمين ينشروا بلا ما يقروا.",
+    "الصورة خذت خارج سياقها."
+   ],
+   "answer": "الصورة خذت خارج سياقها.",
+   "why": "out of context / misrepresent / debunk: مفردات تحليل التضليل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "study",
+    "misrepresents",
+    "the",
+    "The",
+    "headline"
+   ],
+   "answer": "The headline misrepresents the study",
+   "why": "out of context / misrepresent / debunk: مفردات تحليل التضليل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It was shared by ___ before being debunked",
+   "options": [
+    "debunked",
+    "thousands",
+    "shared"
+   ],
+   "answer": "thousands",
+   "why": "out of context / misrepresent / debunk: مفردات تحليل التضليل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تحقق لو المصدر موثوق.",
+   "options": [
+    "Cross-check the figures with another source.",
+    "Check whether the source is credible.",
+    "Look for the original report."
+   ],
+   "answer": "Check whether the source is credible.",
+   "why": "credible source / original report / cross-check: خطوات التحقق العملية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "for",
+    "the",
+    "original",
+    "Look",
+    "report"
+   ],
+   "answer": "Look for the original report",
+   "why": "credible source / original report / cross-check: خطوات التحقق العملية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ the figures with another source",
+   "options": [
+    "figures",
+    "Cross-check",
+    "another"
+   ],
+   "answer": "Cross-check",
+   "why": "credible source / original report / cross-check: خطوات التحقق العملية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قارن الأرقام مع مصدر ثاني.",
+   "options": [
+    "Check whether the source is credible.",
+    "Cross-check the figures with another source.",
+    "Look for the original report."
+   ],
+   "answer": "Cross-check the figures with another source.",
+   "why": "credible source / original report / cross-check: خطوات التحقق العملية."
+  }
+ ],
+ "التعليم ومستقبل العمل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Many routine jobs could be automated.",
+   "options": [
+    "التدريب المهني يستاهل تمويل أكثر.",
+    "وظائف روتينية بزاف يمكن تتأتمت.",
+    "أصحاب العمل يقدرون القدرة على التكيف."
+   ],
+   "answer": "وظائف روتينية بزاف يمكن تتأتمت.",
+   "why": "be automated / demand for / disappear: مفردات أثر التكنولوجيا على العمل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "for",
+    "digital",
+    "skills",
+    "is",
+    "demand",
+    "The",
+    "rising"
+   ],
+   "answer": "The demand for digital skills is rising",
+   "why": "be automated / demand for / disappear: مفردات أثر التكنولوجيا على العمل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Some roles will ___ entirely",
+   "options": [
+    "roles",
+    "disappear",
+    "entirely"
+   ],
+   "answer": "disappear",
+   "why": "be automated / demand for / disappear: مفردات أثر التكنولوجيا على العمل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "التفكير النقدي يزيد أهميته.",
+   "options": [
+    "Some roles will disappear entirely.",
+    "Employers value adaptability.",
+    "Critical thinking is increasingly important."
+   ],
+   "answer": "Critical thinking is increasingly important.",
+   "why": "critical thinking / adaptability / value: مهارات يطلبها سوق العمل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "adaptability",
+    "Employers",
+    "value"
+   ],
+   "answer": "Employers value adaptability",
+   "why": "critical thinking / adaptability / value: مهارات يطلبها سوق العمل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ how to learn matters most",
+   "options": [
+    "matters",
+    "Learning",
+    "most"
+   ],
+   "answer": "Learning",
+   "why": "critical thinking / adaptability / value: مهارات يطلبها سوق العمل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تعلم كيف تتعلم هو الأهم.",
+   "options": [
+    "Some roles will disappear entirely.",
+    "Critical thinking is increasingly important.",
+    "Learning how to learn matters most."
+   ],
+   "answer": "Learning how to learn matters most.",
+   "why": "critical thinking / adaptability / value: مهارات يطلبها سوق العمل."
+  }
+ ],
+ "البيئة والمناخ": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Emissions have risen steadily since 2010.",
+   "options": [
+    "الانتقال لازم يكون عادل للعمال.",
+    "الدعم للطاقات المتجددة يتخفض.",
+    "الانبعاثات زادت بثبات من 2010."
+   ],
+   "answer": "الانبعاثات زادت بثبات من 2010.",
+   "why": "emissions / sea levels / prone to: مفردات تحليل الأثر المناخي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "sea",
+    "cities",
+    "threaten",
+    "Rising",
+    "levels",
+    "coastal"
+   ],
+   "answer": "Rising sea levels threaten coastal cities",
+   "why": "emissions / sea levels / prone to: مفردات تحليل الأثر المناخي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The region is ___ prone to drought",
+   "options": [
+    "drought",
+    "increasingly",
+    "prone"
+   ],
+   "answer": "increasingly",
+   "why": "emissions / sea levels / prone to: مفردات تحليل الأثر المناخي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الحكومة أدخلت ضريبة كربون.",
+   "options": [
+    "Rising sea levels threaten coastal cities.",
+    "Short-term costs may be offset by long-term gains.",
+    "The government introduced a carbon tax."
+   ],
+   "answer": "The government introduced a carbon tax.",
+   "why": "carbon tax / subsidies / regulations: أدوات السياسة البيئية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "for",
+    "being",
+    "are",
+    "Subsidies",
+    "cut",
+    "renewables"
+   ],
+   "answer": "Subsidies for renewables are being cut",
+   "why": "carbon tax / subsidies / regulations: أدوات السياسة البيئية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Stricter ___ are needed",
+   "options": [
+    "Stricter",
+    "regulations",
+    "are"
+   ],
+   "answer": "regulations",
+   "why": "carbon tax / subsidies / regulations: أدوات السياسة البيئية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نحتاجوا لوائح أكثر صرامة.",
+   "options": [
+    "Rising sea levels threaten coastal cities.",
+    "Short-term costs may be offset by long-term gains.",
+    "Stricter regulations are needed."
+   ],
+   "answer": "Stricter regulations are needed.",
+   "why": "carbon tax / subsidies / regulations: أدوات السياسة البيئية."
+  }
+ ],
+ "الفنون والهوية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Art often reflects a sense of identity.",
+   "options": [
+    "الهوية مش ثابتة؛ تتطور.",
+    "الفن غالباً يعكس حس الانتماء.",
+    "شغله يستلهم من التقاليد المحلية."
+   ],
+   "answer": "الفن غالباً يعكس حس الانتماء.",
+   "why": "a sense of identity / shape / evolve: مفردات نقاش الهوية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "people",
+    "how",
+    "see",
+    "Traditional",
+    "music",
+    "themselves",
+    "shapes"
+   ],
+   "answer": "Traditional music shapes how people see themselves",
+   "why": "a sense of identity / shape / evolve: مفردات نقاش الهوية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ is not fixed; it evolves",
+   "options": [
+    "fixed;",
+    "Identity",
+    "it"
+   ],
+   "answer": "Identity",
+   "why": "a sense of identity / shape / evolve: مفردات نقاش الهوية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "المعرض يتحدى الافتراضات الشائعة.",
+   "options": [
+    "His work draws on local traditions.",
+    "The exhibition challenges common assumptions.",
+    "Identity is not fixed; it evolves."
+   ],
+   "answer": "The exhibition challenges common assumptions.",
+   "why": "challenge assumptions / draw on / spark a debate: أفعال نقدية مفيدة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "work",
+    "traditions",
+    "on",
+    "local",
+    "His",
+    "draws"
+   ],
+   "answer": "His work draws on local traditions",
+   "why": "challenge assumptions / draw on / spark a debate: أفعال نقدية مفيدة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The film sparked a debate about ___",
+   "options": [
+    "a",
+    "heritage",
+    "film"
+   ],
+   "answer": "heritage",
+   "why": "challenge assumptions / draw on / spark a debate: أفعال نقدية مفيدة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الفيلم أثار نقاش على التراث.",
+   "options": [
+    "Identity is not fixed; it evolves.",
+    "The film sparked a debate about heritage.",
+    "The exhibition challenges common assumptions."
+   ],
+   "answer": "The film sparked a debate about heritage.",
+   "why": "challenge assumptions / draw on / spark a debate: أفعال نقدية مفيدة."
+  }
+ ],
+ "العدالة الاجتماعية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Poverty is driven by unemployment and poor education.",
+   "options": [
+    "مش مسألة فلوس بس.",
+    "تحسين المدارس استثمار طويل المدى.",
+    "الفقر يحركه البطالة والتعليم الضعيف."
+   ],
+   "answer": "الفقر يحركه البطالة والتعليم الضعيف.",
+   "why": "be driven by / inequality widen / access to: تحليل الأسباب."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "past",
+    "over",
+    "has",
+    "Inequality",
+    "the",
+    "widened",
+    "decade"
+   ],
+   "answer": "Inequality has widened over the past decade",
+   "why": "be driven by / inequality widen / access to: تحليل الأسباب."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Access to ___ remains unequal",
+   "options": [
+    "to",
+    "remains",
+    "services"
+   ],
+   "answer": "services",
+   "why": "be driven by / inequality widen / access to: تحليل الأسباب."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الدعم الموجه يقدر يعاون أفقر العائلات.",
+   "options": [
+    "Inequality has widened over the past decade.",
+    "Structural problems need structural solutions.",
+    "Targeted subsidies can help the poorest families."
+   ],
+   "answer": "Targeted subsidies can help the poorest families.",
+   "why": "targeted / long-term investment / minimum wage: أدوات سياسة اجتماعية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "a",
+    "investment",
+    "Improving",
+    "schools",
+    "long-term"
+   ],
+   "answer": "Improving schools is a long-term investment",
+   "why": "targeted / long-term investment / minimum wage: أدوات سياسة اجتماعية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Minimum wages should be ___ annually",
+   "options": [
+    "wages",
+    "should",
+    "reviewed"
+   ],
+   "answer": "reviewed",
+   "why": "targeted / long-term investment / minimum wage: أدوات سياسة اجتماعية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الحد الأدنى للأجور لازم يتراجع سنوياً.",
+   "options": [
+    "Inequality has widened over the past decade.",
+    "Structural problems need structural solutions.",
+    "Minimum wages should be reviewed annually."
+   ],
+   "answer": "Minimum wages should be reviewed annually.",
+   "why": "targeted / long-term investment / minimum wage: أدوات سياسة اجتماعية."
+  }
+ ],
+ "العولمة والاقتصاد": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Open markets can lower consumer prices.",
+   "options": [
+    "التجارة تخلق وصول لتنوع أوسع من السلع.",
+    "الأسواق المفتوحة تقدر تنزل أسعار المستهلك.",
+    "الصناعات المحلية يمكن تصعب عليها المنافسة."
+   ],
+   "answer": "الأسواق المفتوحة تقدر تنزل أسعار المستهلك.",
+   "why": "lower prices / foreign investment / access to: صيغ وصف فوائد الانفتاح."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "brings",
+    "technology",
+    "investment",
+    "and",
+    "training",
+    "Foreign"
+   ],
+   "answer": "Foreign investment brings technology and training",
+   "why": "lower prices / foreign investment / access to: صيغ وصف فوائد الانفتاح."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Trade ___ access to a wider range of goods",
+   "options": [
+    "access",
+    "of",
+    "creates"
+   ],
+   "answer": "creates",
+   "why": "lower prices / foreign investment / access to: صيغ وصف فوائد الانفتاح."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الصناعات المحلية يمكن تصعب عليها المنافسة.",
+   "options": [
+    "Profits are often repatriated.",
+    "Dependence on imports increases vulnerability.",
+    "Local industries may struggle to compete."
+   ],
+   "answer": "Local industries may struggle to compete.",
+   "why": "struggle to compete / dependence on / repatriate: تحليل المخاطر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "vulnerability",
+    "imports",
+    "increases",
+    "Dependence",
+    "on"
+   ],
+   "answer": "Dependence on imports increases vulnerability",
+   "why": "struggle to compete / dependence on / repatriate: تحليل المخاطر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Profits are often ___",
+   "options": [
+    "are",
+    "often",
+    "repatriated"
+   ],
+   "answer": "repatriated",
+   "why": "struggle to compete / dependence on / repatriate: تحليل المخاطر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الأرباح غالباً تترجع للخارج.",
+   "options": [
+    "Dependence on imports increases vulnerability.",
+    "Profits are often repatriated.",
+    "Local industries may struggle to compete."
+   ],
+   "answer": "Profits are often repatriated.",
+   "why": "struggle to compete / dependence on / repatriate: تحليل المخاطر."
+  }
+ ],
+ "اللغة والهوية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Dialects carry local identity.",
+   "options": [
+    "النقاش غالباً عاطفي.",
+    "اللهجات تحمل هوية محلية.",
+    "الاثنين عندهم مكانهم."
+   ],
+   "answer": "اللهجات تحمل هوية محلية.",
+   "why": "carry identity / be used in / code-switching: مفردات تحليل اللغة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "in",
+    "Arabic",
+    "writing",
+    "used",
+    "Standard",
+    "formal"
+   ],
+   "answer": "Standard Arabic is used in formal writing",
+   "why": "carry identity / be used in / code-switching: مفردات تحليل اللغة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ is common in speech",
+   "options": [
+    "in",
+    "Code-switching",
+    "common"
+   ],
+   "answer": "Code-switching",
+   "why": "carry identity / be used in / code-switching: مفردات تحليل اللغة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بعضهم يقولوا إن اللهجات لازم تدرس.",
+   "options": [
+    "Standard Arabic is used in formal writing.",
+    "Code-switching is common in speech.",
+    "Some argue that dialects should be taught."
+   ],
+   "answer": "Some argue that dialects should be taught.",
+   "why": "some argue / others fear / the debate is: صيغ عرض وجهات النظر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "would",
+    "fear",
+    "Others",
+    "this",
+    "weaken",
+    "standard"
+   ],
+   "answer": "Others fear this would weaken the standard",
+   "why": "some argue / others fear / the debate is: صيغ عرض وجهات النظر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The debate is often ___",
+   "options": [
+    "often",
+    "emotional",
+    "debate"
+   ],
+   "answer": "emotional",
+   "why": "some argue / others fear / the debate is: صيغ عرض وجهات النظر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "النقاش غالباً عاطفي.",
+   "options": [
+    "Code-switching is common in speech.",
+    "The debate is often emotional.",
+    "Standard Arabic is used in formal writing."
+   ],
+   "answer": "The debate is often emotional.",
+   "why": "some argue / others fear / the debate is: صيغ عرض وجهات النظر."
+  }
+ ],
+ "الصحة العامة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Prevention is cheaper than treatment.",
+   "options": [
+    "المعلومات المضللة تقدر تضعضع حملة.",
+    "الوقاية أرخص من العلاج.",
+    "أكثر المجموعات هشاشة تحتاج اهتمام أول."
+   ],
+   "answer": "الوقاية أرخص من العلاج.",
+   "why": "prevention / vaccination / screening: مفردات الوقاية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "programmes",
+    "reduced",
+    "cases",
+    "Vaccination",
+    "sharply"
+   ],
+   "answer": "Vaccination programmes reduced cases sharply",
+   "why": "prevention / vaccination / screening: مفردات الوقاية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Early ___ saves lives",
+   "options": [
+    "saves",
+    "screening",
+    "lives"
+   ],
+   "answer": "screening",
+   "why": "prevention / vaccination / screening: مفردات الوقاية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الموارد محدودة ولازم تترتب أولوياتها.",
+   "options": [
+    "Early screening saves lives.",
+    "Resources are limited and must be prioritised.",
+    "Misinformation can undermine a campaign."
+   ],
+   "answer": "Resources are limited and must be prioritised.",
+   "why": "prioritise / vulnerable groups / cost-effectiveness: لغة قرار صحي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "most",
+    "first",
+    "attention",
+    "The",
+    "need",
+    "vulnerable",
+    "groups"
+   ],
+   "answer": "The most vulnerable groups need attention first",
+   "why": "prioritise / vulnerable groups / cost-effectiveness: لغة قرار صحي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ is part of the decision",
+   "options": [
+    "part",
+    "Cost-effectiveness",
+    "the"
+   ],
+   "answer": "Cost-effectiveness",
+   "why": "prioritise / vulnerable groups / cost-effectiveness: لغة قرار صحي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الفعالية من ناحية التكلفة جزء من القرار.",
+   "options": [
+    "Early screening saves lives.",
+    "Misinformation can undermine a campaign.",
+    "Cost-effectiveness is part of the decision."
+   ],
+   "answer": "Cost-effectiveness is part of the decision.",
+   "why": "prioritise / vulnerable groups / cost-effectiveness: لغة قرار صحي."
+  }
+ ],
+ "القيادة والإدارة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "She leads by example rather than by authority.",
+   "options": [
+    "التدخل الزايد في التفاصيل يضر بالثقة.",
+    "التشاور مع الفريق يحسن النتيجة.",
+    "تقود بالقدوة مش بالسلطة."
+   ],
+   "answer": "تقود بالقدوة مش بالسلطة.",
+   "why": "lead by example / delegate / micromanagement: مفردات القيادة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "good",
+    "delegates",
+    "manager",
+    "A",
+    "effectively"
+   ],
+   "answer": "A good manager delegates effectively",
+   "why": "lead by example / delegate / micromanagement: مفردات القيادة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ damages trust",
+   "options": [
+    "trust",
+    "Micromanagement",
+    "damages"
+   ],
+   "answer": "Micromanagement",
+   "why": "lead by example / delegate / micromanagement: مفردات القيادة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "القرارات لازم تكون مبنية على أدلة.",
+   "options": [
+    "Praise in public, correct in private.",
+    "Decisions should be evidence-based.",
+    "A good manager delegates effectively."
+   ],
+   "answer": "Decisions should be evidence-based.",
+   "why": "evidence-based / consult / take responsibility: مفردات القرار."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "improves",
+    "team",
+    "outcome",
+    "Consulting",
+    "the"
+   ],
+   "answer": "Consulting the team improves the outcome",
+   "why": "evidence-based / consult / take responsibility: مفردات القرار."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Someone has to take ___",
+   "options": [
+    "take",
+    "responsibility",
+    "to"
+   ],
+   "answer": "responsibility",
+   "why": "evidence-based / consult / take responsibility: مفردات القرار."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لازم حد يتحمل المسؤولية.",
+   "options": [
+    "A good manager delegates effectively.",
+    "Praise in public, correct in private.",
+    "Someone has to take responsibility."
+   ],
+   "answer": "Someone has to take responsibility.",
+   "why": "evidence-based / consult / take responsibility: مفردات القرار."
+  }
+ ],
+ "التفاوض المتقدم": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Let's focus on interests, not positions.",
+   "options": [
+    "الطرفين يحتاجوا سبب يقولوا أي.",
+    "خلّينا نركزوا على المصالح، مش المواقف.",
+    "معرفة حدودك تقوي موقفك."
+   ],
+   "answer": "خلّينا نركزوا على المصالح، مش المواقف.",
+   "why": "interests not positions / fair agreement / reason to say yes: مبادئ تفاوض فعّال."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "like",
+    "fair",
+    "would",
+    "agreement",
+    "look",
+    "What",
+    "a"
+   ],
+   "answer": "What would a fair agreement look like",
+   "why": "interests not positions / fair agreement / reason to say yes: مبادئ تفاوض فعّال."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Both sides need a ___ to say yes",
+   "options": [
+    "need",
+    "reason",
+    "sides"
+   ],
+   "answer": "reason",
+   "why": "interests not positions / fair agreement / reason to say yes: مبادئ تفاوض فعّال."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نحتاجوا بديل قوي لو فشلت المفاوضات.",
+   "options": [
+    "That's close to what we had in mind.",
+    "We won't accept terms below our minimum.",
+    "We need a strong alternative if talks fail."
+   ],
+   "answer": "We need a strong alternative if talks fail.",
+   "why": "alternative / limits / terms: لغة حماية الموقف."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "your",
+    "strengthens",
+    "position",
+    "Knowing",
+    "limits",
+    "your"
+   ],
+   "answer": "Knowing your limits strengthens your position",
+   "why": "alternative / limits / terms: لغة حماية الموقف."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We won't accept terms below our ___",
+   "options": [
+    "below",
+    "terms",
+    "minimum"
+   ],
+   "answer": "minimum",
+   "why": "alternative / limits / terms: لغة حماية الموقف."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما باش نقبلوا شروط تحت الحد الأدنى.",
+   "options": [
+    "That's close to what we had in mind.",
+    "Knowing your limits strengthens your position.",
+    "We won't accept terms below our minimum."
+   ],
+   "answer": "We won't accept terms below our minimum.",
+   "why": "alternative / limits / terms: لغة حماية الموقف."
+  }
+ ],
+ "الكتابة الأكاديمية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "This essay argues that prevention is more effective than treatment.",
+   "options": [
+    "هذا الاعتراض صحيح بس مش حاسم.",
+    "هذا متسق مع نتائج سابقة.",
+    "هذا المقال يرى إن الوقاية أنجع من العلاج."
+   ],
+   "answer": "هذا المقال يرى إن الوقاية أنجع من العلاج.",
+   "why": "This essay argues that / supported by / scope: صيغ فتح مقال أكاديمي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "main",
+    "supported",
+    "three",
+    "points",
+    "argument",
+    "by",
+    "is",
+    "The"
+   ],
+   "answer": "The argument is supported by three main points",
+   "why": "This essay argues that / supported by / scope: صيغ فتح مقال أكاديمي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The scope of this paper is ___ to public health",
+   "options": [
+    "scope",
+    "limited",
+    "to"
+   ],
+   "answer": "limited",
+   "why": "This essay argues that / supported by / scope: صيغ فتح مقال أكاديمي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "حسب بيانات حديثة، الحالات طاحت 30 بالمئة.",
+   "options": [
+    "The argument is supported by three main points.",
+    "According to recent data, cases fell by 30 percent.",
+    "This is consistent with earlier findings."
+   ],
+   "answer": "According to recent data, cases fell by 30 percent.",
+   "why": "according to / consistent with / conclusive: لغة عرض الأدلة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "consistent",
+    "with",
+    "earlier",
+    "findings",
+    "This"
+   ],
+   "answer": "This is consistent with earlier findings",
+   "why": "according to / consistent with / conclusive: لغة عرض الأدلة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The evidence, however, is not ___",
+   "options": [
+    "not",
+    "conclusive",
+    "evidence,"
+   ],
+   "answer": "conclusive",
+   "why": "according to / consistent with / conclusive: لغة عرض الأدلة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الأدلة، مع ذلك، غير قاطعة.",
+   "options": [
+    "The argument is supported by three main points.",
+    "According to recent data, cases fell by 30 percent.",
+    "The evidence, however, is not conclusive."
+   ],
+   "answer": "The evidence, however, is not conclusive.",
+   "why": "according to / consistent with / conclusive: لغة عرض الأدلة."
+  }
+ ],
+ "العرض التقديمي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Today I'll outline three key points.",
+   "options": [
+    "هذا سؤال عادل. خلّيني نجاوب عليه.",
+    "اليوم باش نعرض ثلاث نقاط أساسية.",
+    "في الآخر، باش تكون عندكم صورة واضحة."
+   ],
+   "answer": "اليوم باش نعرض ثلاث نقاط أساسية.",
+   "why": "outline / start with / by the end: افتتاحيات العرض."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "me",
+    "the",
+    "with",
+    "Let",
+    "context",
+    "start"
+   ],
+   "answer": "Let me start with the context",
+   "why": "outline / start with / by the end: افتتاحيات العرض."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "By the end, you'll have a clear ___",
+   "options": [
+    "end,",
+    "picture",
+    "a"
+   ],
+   "answer": "picture",
+   "why": "outline / start with / by the end: افتتاحيات العرض."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ننتقلوا للنقطة الثانية...",
+   "options": [
+    "Let me start with the context.",
+    "To put it simply, the cost is the barrier.",
+    "Moving on to the second point..."
+   ],
+   "answer": "Moving on to the second point...",
+   "why": "moving on / this brings me to / to put it simply: أدوات انتقال."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "problem",
+    "to",
+    "brings",
+    "This",
+    "the",
+    "me",
+    "main"
+   ],
+   "answer": "This brings me to the main problem",
+   "why": "moving on / this brings me to / to put it simply: أدوات انتقال."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "To put it ___ the cost is the barrier",
+   "options": [
+    "put",
+    "simply,",
+    "barrier"
+   ],
+   "answer": "simply,",
+   "why": "moving on / this brings me to / to put it simply: أدوات انتقال."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ببساطة، التكلفة هي العائق.",
+   "options": [
+    "This brings me to the main problem.",
+    "To put it simply, the cost is the barrier.",
+    "Let me start with the context."
+   ],
+   "answer": "To put it simply, the cost is the barrier.",
+   "why": "moving on / this brings me to / to put it simply: أدوات انتقال."
+  }
+ ],
+ "الاختلاف الثقافي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "What's normal here may be rude elsewhere.",
+   "options": [
+    "النوايا غالباً تفهم غلط.",
+    "تقدر تتكيف بلا ما تخسر هويتك.",
+    "اللي عادي هنا يمكن يكون قلة أدب في مكان ثاني."
+   ],
+   "answer": "اللي عادي هنا يمكن يكون قلة أدب في مكان ثاني.",
+   "why": "cultural norms / vary / misread: مفردات التواصل بين الثقافات."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "norms",
+    "widely",
+    "vary",
+    "Cultural"
+   ],
+   "answer": "Cultural norms vary widely",
+   "why": "cultural norms / vary / misread: مفردات التواصل بين الثقافات."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ are often misread",
+   "options": [
+    "misread",
+    "are",
+    "Intentions"
+   ],
+   "answer": "Intentions",
+   "why": "cultural norms / vary / misread: مفردات التواصل بين الثقافات."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يستاهل تراقب قبل ما تتصرف.",
+   "options": [
+    "You can adapt without losing identity.",
+    "It's worth observing before acting.",
+    "Small gestures carry meaning."
+   ],
+   "answer": "It's worth observing before acting.",
+   "why": "observe / rather than assume / gestures: خطوات التكيف."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "politely",
+    "rather",
+    "assume",
+    "Ask",
+    "than"
+   ],
+   "answer": "Ask politely rather than assume",
+   "why": "observe / rather than assume / gestures: خطوات التكيف."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Small ___ carry meaning",
+   "options": [
+    "carry",
+    "Small",
+    "gestures"
+   ],
+   "answer": "gestures",
+   "why": "observe / rather than assume / gestures: خطوات التكيف."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الإشارات الصغيرة عندها معنى.",
+   "options": [
+    "Ask politely rather than assume.",
+    "Small gestures carry meaning.",
+    "You can adapt without losing identity."
+   ],
+   "answer": "Small gestures carry meaning.",
+   "why": "observe / rather than assume / gestures: خطوات التكيف."
+  }
+ ],
+ "الذكاء الاصطناعي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "AI can process data far faster than people.",
+   "options": [
+    "التزييف العميق يهدد الثقة في الأدلة.",
+    "التنظيم لازم يركز على النتائج.",
+    "الذكاء الاصطناعي يعالج البيانات أسرع بزاف من الناس."
+   ],
+   "answer": "الذكاء الاصطناعي يعالج البيانات أسرع بزاف من الناس.",
+   "why": "process data / improve diagnosis / free staff: فوائد عملية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "improve",
+    "diagnosis",
+    "could",
+    "It",
+    "medical"
+   ],
+   "answer": "It could improve medical diagnosis",
+   "why": "process data / improve diagnosis / free staff: فوائد عملية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ frees staff for complex tasks",
+   "options": [
+    "tasks",
+    "Automation",
+    "for"
+   ],
+   "answer": "Automation",
+   "why": "process data / improve diagnosis / free staff: فوائد عملية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الأنظمة تقدر تعكس تحيزات موجودة.",
+   "options": [
+    "Accountability is often unclear.",
+    "The systems can reflect existing biases.",
+    "It could improve medical diagnosis."
+   ],
+   "answer": "The systems can reflect existing biases.",
+   "why": "reflect biases / accountability / deepfakes: مخاطر أساسية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "often",
+    "unclear",
+    "Accountability"
+   ],
+   "answer": "Accountability is often unclear",
+   "why": "reflect biases / accountability / deepfakes: مخاطر أساسية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ threaten trust in evidence",
+   "options": [
+    "evidence",
+    "Deepfakes",
+    "trust"
+   ],
+   "answer": "Deepfakes",
+   "why": "reflect biases / accountability / deepfakes: مخاطر أساسية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "التزييف العميق يهدد الثقة في الأدلة.",
+   "options": [
+    "It could improve medical diagnosis.",
+    "Deepfakes threaten trust in evidence.",
+    "The systems can reflect existing biases."
+   ],
+   "answer": "Deepfakes threaten trust in evidence.",
+   "why": "reflect biases / accountability / deepfakes: مخاطر أساسية."
+  }
+ ],
+ "المدينة المستدامة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Cities face pressure on housing and transport.",
+   "options": [
+    "التطوير المختلط الاستخدام يقلل التنقل.",
+    "المدن تواجه ضغط على السكن والنقل.",
+    "المساحات الخضرا غالباً تضحى."
+   ],
+   "answer": "المدن تواجه ضغط على السكن والنقل.",
+   "why": "pressure on / sprawl / sacrifice: مفردات تحديات المدينة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "increases",
+    "dependency",
+    "car",
+    "Sprawl"
+   ],
+   "answer": "Sprawl increases car dependency",
+   "why": "pressure on / sprawl / sacrifice: مفردات تحديات المدينة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Green space is often ___",
+   "options": [
+    "is",
+    "often",
+    "sacrificed"
+   ],
+   "answer": "sacrificed",
+   "why": "pressure on / sprawl / sacrifice: مفردات تحديات المدينة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "التطوير المختلط الاستخدام يقلل التنقل.",
+   "options": [
+    "Density is efficient but can be unpopular.",
+    "Decisions require balancing competing needs.",
+    "Mixed-use development reduces commuting."
+   ],
+   "answer": "Mixed-use development reduces commuting.",
+   "why": "mixed-use / pay off / pedestrian zones: حلول تخطيط."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "in",
+    "transport",
+    "pays",
+    "term",
+    "off",
+    "public",
+    "long",
+    "Investing"
+   ],
+   "answer": "Investing in public transport pays off long term",
+   "why": "mixed-use / pay off / pedestrian zones: حلول تخطيط."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ zones improve air quality",
+   "options": [
+    "quality",
+    "Pedestrian",
+    "air"
+   ],
+   "answer": "Pedestrian",
+   "why": "mixed-use / pay off / pedestrian zones: حلول تخطيط."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "المناطق المخصصة للمشاة تحسن جودة الهوا.",
+   "options": [
+    "Decisions require balancing competing needs.",
+    "Pedestrian zones improve air quality.",
+    "Density is efficient but can be unpopular."
+   ],
+   "answer": "Pedestrian zones improve air quality.",
+   "why": "mixed-use / pay off / pedestrian zones: حلول تخطيط."
+  }
+ ],
+ "الدبلوماسية والعلاقات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The two sides remain at odds over trade.",
+   "options": [
+    "الطرفين عملوا تنازلات.",
+    "الطرفين مازالوا مختلفين على التجارة.",
+    "الاتفاق مشروط بالموافقة."
+   ],
+   "answer": "الطرفين مازالوا مختلفين على التجارة.",
+   "why": "at odds over / resume / reach an agreement: مفردات العلاقات الدولية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "resumed",
+    "after",
+    "months",
+    "of",
+    "tension",
+    "Talks"
+   ],
+   "answer": "Talks resumed after months of tension",
+   "why": "at odds over / resume / reach an agreement: مفردات العلاقات الدولية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The agreement was reached after long ___",
+   "options": [
+    "after",
+    "long",
+    "negotiations"
+   ],
+   "answer": "negotiations",
+   "why": "at odds over / resume / reach an agreement: مفردات العلاقات الدولية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "طرف محايد توسط في الخلاف.",
+   "options": [
+    "The agreement was reached after long negotiations.",
+    "A neutral party mediated the dispute.",
+    "We remain open to further discussion."
+   ],
+   "answer": "A neutral party mediated the dispute.",
+   "why": "mediate / concession / conditional on: لغة الوساطة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "made",
+    "concessions",
+    "sides",
+    "Both"
+   ],
+   "answer": "Both sides made concessions",
+   "why": "mediate / concession / conditional on: لغة الوساطة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The deal is ___ on approval",
+   "options": [
+    "deal",
+    "conditional",
+    "approval"
+   ],
+   "answer": "conditional",
+   "why": "mediate / concession / conditional on: لغة الوساطة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الاتفاق مشروط بالموافقة.",
+   "options": [
+    "We remain open to further discussion.",
+    "The deal is conditional on approval.",
+    "The agreement was reached after long negotiations."
+   ],
+   "answer": "The deal is conditional on approval.",
+   "why": "mediate / concession / conditional on: لغة الوساطة."
+  }
+ ],
+ "القراءة النقدية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The author's main claim is that reform is overdue.",
+   "options": [
+    "عموماً، التحليل مقنع بس ناقص.",
+    "الكاتب يتحوط في أغلب الادعاءات.",
+    "ادعاء الكاتب الأساسي إن الإصلاح تأخر."
+   ],
+   "answer": "ادعاء الكاتب الأساسي إن الإصلاح تأخر.",
+   "why": "main claim / rest on assumptions / support: تحليل بنية الحجة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "argument",
+    "on",
+    "two",
+    "assumptions",
+    "rests",
+    "The"
+   ],
+   "answer": "The argument rests on two assumptions",
+   "why": "main claim / rest on assumptions / support: تحليل بنية الحجة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The ___ supports only part of it",
+   "options": [
+    "supports",
+    "evidence",
+    "part"
+   ],
+   "answer": "evidence",
+   "why": "main claim / rest on assumptions / support: تحليل بنية الحجة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "النبرة متزنة مش جدلية.",
+   "options": [
+    "The conclusion goes beyond the evidence.",
+    "The tone is measured rather than polemical.",
+    "The author hedges most claims."
+   ],
+   "answer": "The tone is measured rather than polemical.",
+   "why": "measured / hedged / rhetorical: تقييم النبرة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "hedges",
+    "most",
+    "author",
+    "The",
+    "claims"
+   ],
+   "answer": "The author hedges most claims",
+   "why": "measured / hedged / rhetorical: تقييم النبرة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ questions weaken the piece",
+   "options": [
+    "piece",
+    "Rhetorical",
+    "weaken"
+   ],
+   "answer": "Rhetorical",
+   "why": "measured / hedged / rhetorical: تقييم النبرة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الأسئلة البلاغية تضعف النص.",
+   "options": [
+    "The tone is measured rather than polemical.",
+    "Rhetorical questions weaken the piece.",
+    "The conclusion goes beyond the evidence."
+   ],
+   "answer": "Rhetorical questions weaken the piece.",
+   "why": "measured / hedged / rhetorical: تقييم النبرة."
+  }
+ ],
+ "مراجعة C1": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Had the data been verified, the error would have been caught.",
+   "options": [
+    "الاسمية تخليه كثيف بس أصعب في القراية.",
+    "مستعدين نعدلوا الجدول بشرط توفق الميزانية.",
+    "لو البيانات اتحققت، الغلط كان اتنبّه له."
+   ],
+   "answer": "لو البيانات اتحققت، الغلط كان اتنبّه له.",
+   "why": "شرط مقلوب + جملة مشقوقة + تحوط: أدوات C1 في جملة واحدة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "matters",
+    "is",
+    "consistency",
+    "What",
+    "most"
+   ],
+   "answer": "What matters most is consistency",
+   "why": "شرط مقلوب + جملة مشقوقة + تحوط: أدوات C1 في جملة واحدة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The ___ suggest a pattern rather than a rule",
+   "options": [
+    "pattern",
+    "findings",
+    "a"
+   ],
+   "answer": "findings",
+   "why": "شرط مقلوب + جملة مشقوقة + تحوط: أدوات C1 في جملة واحدة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مستعدين نعدلوا الجدول بشرط توفق الميزانية.",
+   "options": [
+    "Nominalisation makes it dense but harder to read.",
+    "To sum up, the proposal is workable with two changes.",
+    "We're prepared to adjust the timeline provided the budget is approved."
+   ],
+   "answer": "We're prepared to adjust the timeline provided the budget is approved.",
+   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "could",
+    "grateful",
+    "would",
+    "confirm",
+    "you",
+    "Friday",
+    "be",
+    "I",
+    "by",
+    "if"
+   ],
+   "answer": "I would be grateful if you could confirm by Friday",
+   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "To sum up, the ___ is workable with two changes",
+   "options": [
+    "with",
+    "proposal",
+    "up,"
+   ],
+   "answer": "proposal",
+   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "في الخلاصة، الاقتراح قابل للتنفيذ بتعديلين.",
+   "options": [
+    "I would be grateful if you could confirm by Friday.",
+    "To sum up, the proposal is workable with two changes.",
+    "Nominalisation makes it dense but harder to read."
+   ],
+   "answer": "To sum up, the proposal is workable with two changes.",
+   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
+  }
  ]
 }

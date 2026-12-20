@@ -31,7 +31,7 @@ const esc = (s) =>
 // Mixed Arabic/English text: isolate every Latin run (with its attached
 // punctuation and inner spaces) in an LTR bdi so bidi cannot reorder the
 // words, dots or brackets around it.
-const LTR_RUN = /[A-Za-z_][A-Za-z0-9_'\u2019\-\u2013.,:;!?"()\/&%+ ]*[A-Za-z0-9_.!?:;)"']|[A-Za-z_]/g;
+const LTR_RUN = /[A-Za-z_][A-Za-z0-9_'\u2019\-\u2013.,:;!?"()\/&%+ ]*[A-Za-z0-9_.!?:;)"',]|[A-Za-z_]/g;
 const mix = (s) => {
   const str = String(s);
   const re = new RegExp(LTR_RUN.source, 'g');
@@ -65,7 +65,12 @@ const page = (lv, lesson, index) => {
     .map((p) => `<li><b dir="ltr">${esc(p.en)}</b><span>${mix(p.ar)}</span><em>${mix(p.use)}</em></li>`)
     .join('');
   const homework = [
-    ...lesson.steps.map((s) => `<li>${mix(s.quiz.q)}<div class="lines"></div></li>`),
+    ...lesson.steps.map((s) => {
+      const opts = (s.quiz.opts || [])
+        .map((o, oi) => `<div class="opt"><bdi dir="ltr">${'ABCDEFGH'[oi] || oi + 1})</bdi> ${mix(o)}</div>`)
+        .join('');
+      return `<li>${mix(s.quiz.q)}${opts ? `<div class="opts">${opts}</div>` : ''}<div class="lines"></div></li>`;
+    }),
     ...lesson.steps.map((s) => `<li>اكتب جملة من عندك تستخدم فيها: <span dir="ltr">${esc(s.examples[0].en.split(' ').slice(0, 2).join(' '))}…</span><div class="lines"></div></li>`),
   ]
     .map((li, i) => li.replace('<li>', `<li><b>${i + 1}.</b> `))
@@ -101,6 +106,8 @@ ol.hw{padding-right:0;margin:4px 0;list-style:none}
 ol.hw li{margin-bottom:6px;font-size:10pt}
 ol.hw li b{color:#5145d8;margin-left:4px}
 .lines{height:26px;border-bottom:1px solid #e2e4ec;margin-top:2px}
+.opts{margin-top:3px}
+.opts .opt{font-size:9.5pt;color:#3a4257;line-height:1.6;padding-right:6px}
 .foot{margin-top:14px;border-top:1px solid #e9ebf2;padding-top:6px;font-size:8pt;color:#9aa2b3;display:flex;justify-content:space-between}
 .tag{display:inline-block;background:#f1efff;color:#5548d5;border-radius:20px;padding:1px 8px;font-size:8pt}
 </style></head><body>
@@ -119,10 +126,12 @@ ${patterns ? `<h2>أنماط الكلام</h2><ul class="pat">${patterns}</ul>` 
 
 const run = (args) => new Promise((resolve) => execFile(CHROME, args, { timeout: 60000 }, (err) => resolve(err || null)));
 
+const ONLY = (process.env.ONLY || '').split(',').map((x) => x.trim()).filter(Boolean);
 const jobs = [];
 levels.forEach((lv) => {
   lv.lessons.forEach((lesson, i) => {
     const id = `${lv.id.toLowerCase()}-${String(i + 1).padStart(2, '0')}`;
+    if (ONLY.length && !ONLY.includes(id)) return;
     jobs.push({ id, html: page(lv, lesson, i + 1) });
   });
 });

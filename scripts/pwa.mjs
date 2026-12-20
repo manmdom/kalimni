@@ -11,7 +11,8 @@ const BASE = '/kalimni/';
 
 if (!fs.existsSync(out)) { console.error('out/ missing - run next build first'); process.exit(1); }
 
-const skipDirs = new Set(['audio']);
+// audio is cached on demand; the iOS launch images are never used on Android, so neither is precached
+const skipDirs = new Set(['audio', 'splash', 'pdf']);
 const skipFiles = new Set(['sw.js', 'index.txt']);
 const files = [];
 const walk = (dir, rel = '') => {
@@ -54,7 +55,7 @@ self.addEventListener('activate', event => {
   })());
 });
 
-const isAudio = url => url.pathname.includes('/audio/');
+const isOnDemand = url => url.pathname.includes('/audio/') || url.pathname.includes('/pdf/');
 const isAsset = url =>
   url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/');
 
@@ -82,9 +83,10 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Audio: a media element asks for byte ranges, and a 206 response cannot be cached.
-  // So on a miss fetch the whole clip once, store it under its path, and serve that.
-  if (isAudio(url)) {
+  // Audio and lesson PDFs are stored the first time they are opened, not at install:
+  // a media element asks for byte ranges and a 206 response cannot be cached, so on a
+  // miss fetch the whole file once, store it under its path, and serve that.
+  if (isOnDemand(url)) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE);
       const key = url.pathname;

@@ -146,7 +146,7 @@ function LevelUpModal({lv,onCert,onClose}:{lv:string,onCert:()=>void,onClose:()=
 }
 const LEVEL_EN:Record<string,string>={A0:'Beginner',A1:'Elementary',A2:'Pre-Intermediate',B1:'Intermediate',B2:'Upper-Intermediate',C1:'Advanced'};
 function certNo(lv:string,name:string,d:Date){const base=name+'|'+lv+'|'+d.toDateString();let h=2166136261;for(const ch of base){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return 'KLM-'+lv+'-'+d.getFullYear()+'-'+String(h%10000).padStart(4,'0')}
-const SIGNATURE_PHOTO:string|null=null; // drop a data URL or /kalimni/signature.png here when his handwritten signature arrives
+const SIGNATURE_PHOTO:string|null='/kalimni/signature.png'; // his handwritten signature, cut from the photo he sent
 const signatureSvg=(color:string)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120"><g fill="none" stroke="${color}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 78C30 30 52 26 62 62c8 30 18 34 30 6 9-21 22-20 28 6"/><path d="M136 66c8-28 30-26 36 2 5 24-18 28-26 10"/><path d="M196 70c10-30 34-26 40 2 4 22-20 28-28 10"/><path d="M262 64c14-30 38-24 40 4"/><path d="M24 96c78 14 200 12 292-6"/></g><text x="170" y="46" text-anchor="middle" font-family="'IBM Plex Sans Arabic',sans-serif" font-style="italic" font-weight="700" font-size="34" fill="${color}" transform="rotate(-5 170 46)">محمد منصور</text></svg>`;
 function Certificate({lv,name}:{lv:string,name:string}){
   const l=levels.find(x=>x.id===lv)||levels[0];
@@ -216,7 +216,7 @@ function Certificate({lv,name}:{lv:string,name:string}){
         <div className="cert-level-name">{l.name} · {en}</div>
         <div className="cert-meta"><div><b>{no}</b><small>رقم الشهادة</small></div><div><b>{dateStr}</b><small>تاريخ الإصدار</small></div></div>
         <div className="cert-foot">
-          <div className="cert-sign"><img className="cert-sign-img" alt="توقيع" src={"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(SIGNATURE_PHOTO?signatureSvg("#182033"):signatureSvg("#182033"))}/><small>التوقيع · مؤسس كَلِّمْني</small></div>
+          <div className="cert-sign"><img className="cert-sign-img" alt="توقيع" src={SIGNATURE_PHOTO?SIGNATURE_PHOTO:"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(signatureSvg("#182033"))}/><small>التوقيع · مؤسس كَلِّمْني</small></div>
           <div className="cert-seal">كَلِّمْني<small>CERTIFIED</small></div>
         </div>
         <p className="cert-note">شهادة صادرة من منصة كَلِّمْني — لا تمثّل جهة أكاديمية معتمدة</p>

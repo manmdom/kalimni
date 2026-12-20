@@ -55,9 +55,15 @@ for (let i = 0; i < data.lessons.length; i++) {
   if (!rowText.includes(L.title)) add('lessons', `row ${i + 1}`, `expected "${L.title}", got "${rowText.replace(/\n/g, ' | ').slice(0, 80)}"`);
   if (!rowText.includes(String(L.minutes))) add('lessons', `row ${i + 1}`, `minutes ${L.minutes} not shown`);
   await row.click();
-  await p.waitForSelector('.lesson-modal', { timeout: 5000 });
-  const modalTag = await p.locator('.lesson-modal-top .tag').innerText();
-  if (!modalTag.includes(LV)) add('lesson', L.title, `modal tag shows "${modalTag}"`);
+  await p.waitForSelector('.lesson-modal', { timeout: 8000 }).catch(() => null);
+  const modalTag = await p.locator('.lesson-modal-top .tag').innerText().catch(() => '');
+  if (!modalTag.includes(LV)) {
+    const body = await p.locator('.modal').innerText().catch(() => 'no modal');
+    add('lesson', L.title, `modal did not open with the lesson: "${body.replace(/\n/g, ' | ').slice(0, 120)}"`);
+    await p.locator('.modal-close').first().click().catch(() => {});
+    await p.waitForTimeout(150);
+    continue;
+  }
 
   for (let s = 0; s < L.steps.length; s++) {
     const S = L.steps[s];

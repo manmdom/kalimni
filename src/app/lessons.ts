@@ -244,4 +244,244 @@ export const lessonContent: Record<string, LessonContent> = {
     {title:"سؤال واتجاه",examples:[{en:"Excuse me, where is the bank?",ar:"بعد إذنك، وين المصرف؟"},{en:"Go straight and turn right at the mosque.",ar:"امشي على طول وخُذ يمين عند الجامع."},{en:"Thank you very much. — You're welcome.",ar:"شكراً بزاف. — العفو."}],note:"You're welcome هي الرد على Thank you. لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين.",quiz:{q:"واحد قال Thank you. شن ترد؟",opts:["You're welcome.","Please.","Sorry."],correct:0,why:"الرد المعتاد على الشكر هو You're welcome."}},
     ],
   },
+  "عائلتي وأصدقائي": {
+    goal: "تقول شن عندك من عائلة وأغراض بـhave got، وتنفي، وتسأل.",
+    steps: [
+    {title:"I've got / she's got",examples:[{en:"I've got two brothers.",ar:"عندي أخوين."},{en:"She's got a big family.",ar:"عندها عائلة كبيرة."},{en:"We've got a car.",ar:"عندنا عربية."}],note:"have got تعني «عندي»، وهي الأكثر استخداماً في الكلام اليومي بدل have. الاختصار: I've got، she's got، we've got. مع he/she/it نستخدم has got.",quiz:{q:"He ___ got two sisters.",opts:["have","has","is"],correct:1,why:"مع he/she/it نستخدم has got."}},
+    {title:"النفي: ما عنديش",examples:[{en:"I haven't got a car.",ar:"ما عنديش عربية."},{en:"He hasn't got any brothers.",ar:"ما عندوش خوان."},{en:"We haven't got time today.",ar:"ما عندناش وقت اليوم."}],note:"النفي: haven't got / hasn't got. مع الجمع في النفي نستخدم any: hasn't got any brothers. ما نقولش hasn't got no brothers.",quiz:{q:"She ___ got a job now.",opts:["haven't","hasn't","isn't"],correct:1,why:"مع she النفي hasn't got."}},
+    {title:"السؤال: عندك؟",examples:[{en:"Have you got any children?",ar:"عندك دراري؟"},{en:"Yes, I have. / No, I haven't.",ar:"أي، عندي. / لا، ما عنديش."},{en:"Has she got a brother?",ar:"عندها أخ؟"}],note:"السؤال: Have you got...? / Has he got...? والجواب القصير: Yes, I have. No, she hasn't. الجواب يرجع نفس الفعل have/has.",quiz:{q:"Have you got a sister? — الجواب القصير:",opts:["Yes, I have.","Yes, I do.","Yes, I am."],correct:0,why:"السؤال بـhave، فالجواب يرجع have: Yes, I have."}},
+    ],
+  },
+  "وصف الناس": {
+    goal: "توصف شكل شخص: الطول، الشعر، العيون، واللحية.",
+    steps: [
+    {title:"الشعر والعيون",examples:[{en:"She's got long dark hair.",ar:"عندها شعر طويل غامق."},{en:"He's got brown eyes.",ar:"عنده عيون بنية."},{en:"My father has got a beard.",ar:"أبوي عنده لحية."}],note:"ترتيب وصف الشعر: الطول ثم اللون ثم hair: long dark hair، short curly hair. مع العيون نقول brown eyes بلا s على الصفة.",quiz:{q:"أي ترتيب صح؟",opts:["hair long dark","long dark hair","dark long hairs"],correct:1,why:"الترتيب: الطول + اللون + hair، وhair ما تُجمع هنا."}},
+    {title:"الشكل العام",examples:[{en:"He's tall and slim.",ar:"هو طويل ونحيف."},{en:"She's short with curly hair.",ar:"هي قصيرة وشعرها مموّج."},{en:"They're young.",ar:"هم صغار في السن."}],note:"مع be نصف الطول والبنية: He's tall. She's slim. ومع have got نصف الشعر والعيون واللحية. الاثنين ينفعوا في نفس الوصف.",quiz:{q:"He ___ tall and slim.",opts:["is","has got","have"],correct:0,why:"الطول والبنية ياخذوا be: He is tall."}},
+    {title:"What does he look like?",examples:[{en:"What does he look like?",ar:"كيف شكله؟"},{en:"He's tall, with short black hair.",ar:"طويل، شعره قصير أسود."},{en:"He looks like his father.",ar:"يشبه أبوه."}],note:"What does he look like? تسأل عن الشكل. What is he like? تسأل عن الطبع والأخلاق، مش الشكل. لا تخلط بينهم.",quiz:{q:"شن تسأل لو تبي تعرف شكل واحد؟",opts:["What does he look like?","What is he like?","How old is he?"],correct:0,why:"look like للشكل، وbe like للطبع."}},
+    ],
+  },
+  "روتيني اليومي": {
+    goal: "تحكي عن يومك بالتفصيل مع الأوقات وظروف التكرار.",
+    steps: [
+    {title:"أبدأ يومي",examples:[{en:"I get up at six.",ar:"نقوم الساعة ستة."},{en:"I start work at eight.",ar:"نبدا الشغل الساعة ثمانية."},{en:"I finish at four.",ar:"نكمل الساعة أربعة."}],note:"get up = تقوم من النوم، wake up = تفتح عينك. start يبدا، finish يكمل. الأوقات تاخذ at: at six.",quiz:{q:"I ___ up at six every morning.",opts:["get","gets","getting"],correct:0,why:"مع I الفعل بلا s: I get up."}},
+    {title:"هو و هي: نزيد s",examples:[{en:"He works in a hospital.",ar:"يشتغل في مستشفى."},{en:"She starts at nine.",ar:"تبدا الساعة تسعة."},{en:"My father watches the news.",ar:"أبوي يشاهد الأخبار."}],note:"مع he/she/it نزيد s على الفعل: works، starts. الأفعال اللي تنتهي بـo, sh, ch, s, x نزيد es: watches، goes، finishes.",quiz:{q:"She ___ work at eight.",opts:["start","starts","starting"],correct:1,why:"مع she نزيد s: starts."}},
+    {title:"always / usually / sometimes / never",examples:[{en:"I always have breakfast.",ar:"نتفطّر ديما."},{en:"She usually goes by bus.",ar:"عادةً تمشي بالحافلة."},{en:"I never work on Friday.",ar:"عمري ما نشتغل يوم الجمعة."}],note:"ظروف التكرار تجي قبل الفعل الأساسي وبعد فعل be: I always drink tea، لكن I am always late. never نفي بحد ذاتها، فما نزيدوش not.",quiz:{q:"She ___ takes the bus.",opts:["usual","usually","usualy"],correct:1,why:"usually هي الصفة الصحيحة للتكرار."}},
+    ],
+  },
+  "أسئلة المضارع البسيط": {
+    goal: "تسأل أسئلة صحيحة بـdo وdoes، وتنفي بـdoesn't، وتجاوب باختصار.",
+    steps: [
+    {title:"Do you...? / Does he...?",examples:[{en:"Do you work here?",ar:"تشتغل هنا؟"},{en:"Does she speak English?",ar:"تحكي إنجليزي؟"},{en:"Yes, I do. / No, she doesn't.",ar:"أي، نشتغل. / لا، ما تحكيش."}],note:"السؤال يبدأ بـDo مع I/you/we/they، وبـDoes مع he/she/it. لما نستخدم does الفعل يرجع بلا s: Does she speak? مش speaks.",quiz:{q:"___ she work in a bank?",opts:["Do","Does","Is"],correct:1,why:"مع she نستخدم Does في السؤال."}},
+    {title:"أسئلة wh-",examples:[{en:"What time do you start?",ar:"أمتى تبدا؟"},{en:"Where does he work?",ar:"وين يشتغل؟"},{en:"How often do you travel?",ar:"قداش مرة تسافر؟"}],note:"كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?",quiz:{q:"أي سؤال صح؟",opts:["Where he works?","Where does he work?","Where does he works?"],correct:1,why:"الترتيب: كلمة سؤال + does + الفاعل + الفعل بلا s."}},
+    {title:"النفي بـdoesn't",examples:[{en:"He doesn't work on Friday.",ar:"ما يشتغلش يوم الجمعة."},{en:"She doesn't drink coffee.",ar:"ما تشربش قهوة."},{en:"They don't live here.",ar:"ما يسكنوش هنا."}],note:"النفي: don't مع I/you/we/they، وdoesn't مع he/she/it. الفعل بعدها بلا s دائماً: doesn't work، مش doesn't works.",quiz:{q:"She ___ like tea.",opts:["don't","doesn't","not"],correct:1,why:"مع she النفي doesn't، والفعل يبقى بلا s."}},
+    ],
+  },
+  "في السوق": {
+    goal: "تشتري بالكيلو والعلبة، وتفرّق بين how much وhow many.",
+    steps: [
+    {title:"نعد ولا ما نعدش",examples:[{en:"apples, eggs, bottles",ar:"تُفاح، بيض، قوارير: نعدهم"},{en:"milk, rice, sugar",ar:"حليب، أرز، سكر: ما نعدهمش"},{en:"some apples / some milk",ar:"شوية تفاح / شوية حليب"}],note:"الأشياء اللي نعدها (countable) تاخذ a/an وجمع. الأشياء اللي ما نعدها (uncountable) ما تاخذش a، ونستخدم معاها some: some milk.",quiz:{q:"أي واحدة غير معدودة؟",opts:["eggs","milk","apples"],correct:1,why:"milk ما نعدّوهاش، ما نقولش two milks."}},
+    {title:"How much / How many",examples:[{en:"How much sugar do you need?",ar:"قداش سكر تحتاج؟"},{en:"How many eggs do we have?",ar:"قداش بيضة عندنا؟"},{en:"How much is a kilo of rice?",ar:"بكم كيلو الأرز؟"}],note:"How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش».",quiz:{q:"___ bottles of water do we need?",opts:["How much","How many","How old"],correct:1,why:"bottles معدودة، فنستخدم How many."}},
+    {title:"الكميات",examples:[{en:"a kilo of tomatoes",ar:"كيلو طماطم"},{en:"a bottle of water",ar:"قارورة ماء"},{en:"a packet of tea",ar:"علبة شاي"}],note:"الكمية = وحدة + of + الشي: a kilo of، a bottle of، a packet of، a loaf of bread. الوحدة تتجمع: two bottles of water.",quiz:{q:"كيف تقول «قارورتين ماء»؟",opts:["two bottle of water","two bottles of water","two bottles water"],correct:1,why:"الوحدة تتجمع ونستخدم of: two bottles of water."}},
+    ],
+  },
+  "أسأل عن الطريق": {
+    goal: "تسأل عن مكان، وتفهم وصف دقيق، وتعطي الاتجاه بنفسك.",
+    steps: [
+    {title:"جنب / بين / ورا",examples:[{en:"The bank is next to the mosque.",ar:"المصرف جنب الجامع."},{en:"The cafe is between the bank and the shop.",ar:"المقهى بين المصرف والمحل."},{en:"The car is behind the house.",ar:"العربية ورا البيت."}],note:"next to جنب، between بين اثنين، behind ورا، in front of قدام. بين تحتاج اثنين دائماً: between A and B.",quiz:{q:"The shop is ___ the bank and the cafe.",opts:["between","behind","next"],correct:0,why:"بين شيئين نستخدم between ... and."}},
+    {title:"من هنا لمكان",examples:[{en:"How do I get to the post office?",ar:"كيف نوصل لمكتب البريد؟"},{en:"Cross the road and turn left.",ar:"اقطع الطريق وخُذ يسار."},{en:"It's on the corner, near the bridge.",ar:"هو على الناصية، قريب من الجسر."}],note:"How do I get to...? هي الطريقة الطبيعية للسؤال عن الطريق. cross = يقطع، corner = ناصية، bridge = جسر.",quiz:{q:"كيف تسأل عن الطريق لمكتب البريد؟",opts:["How do I get to the post office?","How much is the post office?","How old is the post office?"],correct:0,why:"How do I get to...? هي الصيغة الصحيحة."}},
+    {title:"أعطي الاتجاه",examples:[{en:"Go straight for two minutes.",ar:"امشي على طول دقيقتين."},{en:"Take the second left.",ar:"خُذ ثاني يسار."},{en:"It's in front of you.",ar:"هو قدامك."}],note:"لما تعطي اتجاه، ابدأ بالفعل: Go، Take، Turn. Take the second left يعني ثاني شارع على اليسار. in front of you قدامك.",quiz:{q:"شن معنى Take the second left؟",opts:["خُذ ثاني يسار","خُذ أول يمين","امشي على طول"],correct:0,why:"second = الثاني، left = يسار."}},
+    ],
+  },
+  "عند الطبيب": {
+    goal: "تشرح للطبيب شن فيك، وتفهم نصيحته ووصفته.",
+    steps: [
+    {title:"شن فيك؟",examples:[{en:"I've got a sore throat.",ar:"عندي التهاب في الحلق."},{en:"I've got a cough and a temperature.",ar:"عندي كحة وسخونة."},{en:"It hurts when I eat.",ar:"يوجعني كي ناكل."}],note:"الأعراض تاخذ have got: I've got a cough. أو It hurts: My back hurts. temperature = سخونة، cough = كحة، sore throat = حلق ملتهب.",quiz:{q:"I've got a ___ and a temperature.",opts:["cough","coughing","coughed"],correct:0,why:"a cough = كحة، اسم مفرد ياخذ a."}},
+    {title:"أسئلة الطبيب",examples:[{en:"How long have you had it?",ar:"قداش من وقت عندك هذا؟"},{en:"Do you have any allergies?",ar:"عندك حساسية من شي؟"},{en:"Open your mouth, please.",ar:"افتح فمك، لو سمحت."}],note:"How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies.",quiz:{q:"الطبيب يسأل: How long have you had it? — معناه:",opts:["قداش من وقت عندك هذا العرض","قداش عمرك","أمتى موعدك"],correct:0,why:"السؤال عن مدة العرض، مش عن العمر."}},
+    {title:"الوصفة والنصيحة",examples:[{en:"Take this medicine twice a day.",ar:"خُذ هذا الدواء مرتين في اليوم."},{en:"You need to rest for two days.",ar:"تحتاج ترتاح يومين."},{en:"Here is your prescription.",ar:"هذي وصفتك."}],note:"twice a day مرتين في اليوم، three times a day ثلاث مرات. prescription = وصفة طبية، medicine = دواء. rest = يرتاح.",quiz:{q:"Take this medicine ___ a day.",opts:["twice","two","second"],correct:0,why:"twice a day = مرتين في اليوم."}},
+    ],
+  },
+  "شن في بيتي؟": {
+    goal: "توصف بيتك: شن فيه وشن ما فيهش، وتسأل عن الأثاث.",
+    steps: [
+    {title:"فيه / فيهم",examples:[{en:"There is a sofa in the living room.",ar:"في كنبة في الصالة."},{en:"There are two bedrooms.",ar:"في غرفتين نوم."},{en:"There isn't a garden.",ar:"مافيش حديقة."}],note:"there is مع المفرد، there are مع الجمع. النفي: there isn't / there aren't. السؤال: Is there...? Are there...?",quiz:{q:"___ three chairs in the kitchen.",opts:["There is","There are","It is"],correct:1,why:"three chairs جمع، فنستخدم There are."}},
+    {title:"some / any",examples:[{en:"There are some plates on the table.",ar:"في صحون على الطاولة."},{en:"There aren't any glasses.",ar:"مافيش كاسات."},{en:"Are there any towels?",ar:"في مناشف؟"}],note:"some في الإثبات، any في النفي والسؤال. الجمع والغير معدود ياخذوا some/any: some plates، some water.",quiz:{q:"Are there ___ chairs in the room?",opts:["some","any","a"],correct:1,why:"في السؤال نستخدم any."}},
+    {title:"أثاث البيت",examples:[{en:"There is a fridge and a washing machine.",ar:"في ثلاجة وغسالة."},{en:"The sofa is next to the window.",ar:"الكنبة جنب الشباك."},{en:"We haven't got a lamp in the bedroom.",ar:"ما عندناش أباجورة في غرفة النوم."}],note:"أثاث البيت: fridge ثلاجة، washing machine غسالة، sofa كنبة، lamp أباجورة، carpet سجادة، wall حيط. مع there is نذكر شي واحد أو قائمة تبدأ بالمفرد.",quiz:{q:"وين نحطوا الأكل بارد؟",opts:["in the fridge","on the wall","under the carpet"],correct:0,why:"fridge = ثلاجة."}},
+    ],
+  },
+  "هواياتي": {
+    goal: "تحكي عن هواياتك، وتستخدم like وlove وhate صح مع الفعل.",
+    steps: [
+    {title:"like + ing",examples:[{en:"I like swimming.",ar:"نحب العوم."},{en:"She loves cooking.",ar:"تحب الطبخ بزاف."},{en:"They hate waiting.",ar:"يكرهوا الانتظار."}],note:"بعد like/love/hate/enjoy يجي الفعل بـ-ing: I like reading. ما نقولش I like read. love أقوى من like، وhate عكسها.",quiz:{q:"I like ___ books.",opts:["read","reading","to reading"],correct:1,why:"بعد like الفعل يجي بـ-ing: reading."}},
+    {title:"هوايات",examples:[{en:"My hobby is football.",ar:"هوايتي الكورة."},{en:"I play the guitar.",ar:"نضرب على القيثارة."},{en:"He goes swimming every week.",ar:"يمشي يعوم كل أسبوع."}],note:"مع الآلات الموسيقية نستخدم the: play the guitar. ومع الرياضات ما نستخدمش the: play football. go + ing للأنشطة: go swimming، go running.",quiz:{q:"I play ___ guitar.",opts:["a","the","—"],correct:1,why:"الآلات الموسيقية تاخذ the: play the guitar."}},
+    {title:"أسأل عن الهواية",examples:[{en:"What do you do in your free time?",ar:"شن تدير في وقتك الحر؟"},{en:"Do you like music?",ar:"تحب الموسيقى؟"},{en:"I don't like sport, but I like walking.",ar:"ما نحبش الرياضة، بس نحب المشي."}],note:"free time = وقت حر. السؤال المعتاد: What do you do in your free time? والجواب I like + ing.",quiz:{q:"كيف تسأل عن وقت الفراغ؟",opts:["What do you do in your free time?","What time is it?","How much is it?"],correct:0,why:"free time = وقت الفراغ."}},
+    ],
+  },
+  "أقدر ولا ما نقدرش": {
+    goal: "تقول شن تقدر تدير، وتسأل حد يقدر يعاونك.",
+    steps: [
+    {title:"I can / I can't",examples:[{en:"I can swim.",ar:"نقدر نعوم."},{en:"She can't drive.",ar:"ما تقدرش تسوق."},{en:"He can speak three languages.",ar:"يقدر يحكي ثلاث لغات."}],note:"can + الفعل بلا to: I can swim. النفي can't. can ما تتغيرش مع الضمائر: I can، he can، they can.",quiz:{q:"She ___ swim very well.",opts:["can","cans","can to"],correct:0,why:"can ما تاخذش s ولا to."}},
+    {title:"أسأل: تقدر؟",examples:[{en:"Can you help me?",ar:"تقدر تعاوني؟"},{en:"Can he cook?",ar:"يقدر يطبخ؟"},{en:"Yes, I can. / No, I can't.",ar:"أي، نقدر. / لا، ما نقدرش."}],note:"السؤال بـCan + الفاعل + الفعل. الجواب القصير: Yes, I can / No, I can't. ما نقولش Yes, I can do.",quiz:{q:"Can you drive? — الجواب القصير:",opts:["Yes, I can.","Yes, I do.","Yes, I am."],correct:0,why:"السؤال بـcan، فالجواب يرجع can."}},
+    {title:"مهارات في الشغل",examples:[{en:"I can use a computer.",ar:"نقدر نستخدم كمبيوتر."},{en:"Can you speak English?",ar:"تقدر تحكي إنجليزي؟"},{en:"I can't come tomorrow.",ar:"ما نقدرش نجي بكرة."}],note:"can للقدرة، وللطلب، وللإمكانية. I can't come تعني «ما نقدرش نجي»، وهي أرقى من I don't come.",quiz:{q:"كيف تقول «ما نقدرش نجي بكرة»؟",opts:["I can't come tomorrow.","I don't can come tomorrow.","I not come tomorrow."],correct:0,why:"النفي can't + الفعل."}},
+    ],
+  },
+  "المهن والشغل": {
+    goal: "تسمّي مهن كثيرة، وتسأل الناس عن شغلهم ومكانه.",
+    steps: [
+    {title:"مهن",examples:[{en:"a waiter, a farmer, a cleaner",ar:"ويتر، فلاح، عامل نظافة"},{en:"a lawyer, an accountant",ar:"محامي، محاسب"},{en:"a shop assistant, a cook",ar:"بائع في محل، طبّاخ"}],note:"المهن تاخذ a/an: a waiter، an accountant (لأنها تبدأ بصوت متحرك). shop assistant هو اللي يخدم في المحل، وcook اللي يطبخ في مطعم.",quiz:{q:"She is ___ accountant.",opts:["a","an","the"],correct:1,why:"accountant تبدأ بصوت متحرك، فنستخدم an."}},
+    {title:"وين يشتغل",examples:[{en:"He works in a factory.",ar:"يشتغل في مصنع."},{en:"She works at a hospital.",ar:"تشتغل في مستشفى."},{en:"They work for a big company.",ar:"يشتغلوا في شركة كبيرة."}],note:"in + مكان مغلق أو مجال: in a factory، in a school. at + مكان محدد: at the hospital. work for + الشركة: work for a company.",quiz:{q:"My brother works ___ a big company.",opts:["for","in","at"],correct:0,why:"مع الشركة كجهة نستخدم work for."}},
+    {title:"أسئلة عن الشغل",examples:[{en:"What does your father do?",ar:"شن يشتغل أبوك؟"},{en:"He's a farmer.",ar:"هو فلاح."},{en:"Does he like his job?",ar:"يحب شغله؟"}],note:"What do you do? وWhat does your father do? تسأل عن المهنة، مش عن النشاط. الجواب: He's a + المهنة.",quiz:{q:"What does your mother do? — الجواب:",opts:["She's a lawyer.","She's lawyer.","She do lawyer."],correct:0,why:"المهنة تاخذ a: She's a lawyer."}},
+    ],
+  },
+  "في المطعم": {
+    goal: "تطلب من المنيو بجمل كاملة، وتطلب الحساب، وتتعامل مع الويتر.",
+    steps: [
+    {title:"نقرا المنيو",examples:[{en:"Can I see the menu, please?",ar:"نقدر نشوف المنيو، لو سمحت؟"},{en:"I'd like the soup to start.",ar:"نبي الشوربة كبداية."},{en:"For the main course, chicken and rice.",ar:"للطبق الرئيسي، دجاج وأرز."}],note:"المنيو فيه starter (مقبلات)، main course (الطبق الرئيسي)، dessert (تحلية). to start = كبداية.",quiz:{q:"شن الطبق الرئيسي؟",opts:["the starter","the main course","the dessert"],correct:1,why:"main course هو الطبق الرئيسي."}},
+    {title:"طلب مؤدب",examples:[{en:"I'd like a table for two, please.",ar:"نبي طاولة لشخصين، لو سمحت."},{en:"Could I have some water, please?",ar:"ممكن ماء، لو سمحت؟"},{en:"No dessert for me, thank you.",ar:"مافي تحلية ليّا، شكراً."}],note:"I'd like وCould I have هما الصيغتين المؤدبتين في المطعم. a table for two تعني طاولة لشخصين، ونغير الرقم حسب العدد.",quiz:{q:"كيف تطلب طاولة لأربعة؟",opts:["A table for four, please.","A table of four, please.","Four tables, please."],correct:0,why:"a table for + العدد."}},
+    {title:"الحساب والدفع",examples:[{en:"Could we have the bill, please?",ar:"ممكن الحساب، لو سمحت؟"},{en:"Can I pay by card?",ar:"نقدر ندفع بالبطاقة؟"},{en:"Keep the change.",ar:"خلي الباقي."}],note:"the bill = الحساب (بريطاني)، the check في أمريكا. Keep the change تعني خلي الباقي ليك، وهي من الأدب في المطاعم.",quiz:{q:"كيف تطلب الحساب؟",opts:["Could we have the bill, please?","Give the money.","How much is the menu?"],correct:0,why:"Could we have the bill, please? هي الصيغة المؤدبة."}},
+    ],
+  },
+  "كان / كانت": {
+    goal: "تحكي عن أمس والماضي بـwas وwere، وتنفي وتسأل.",
+    steps: [
+    {title:"was / were",examples:[{en:"I was at home yesterday.",ar:"كنت في البيت أمس."},{en:"They were in Misrata last week.",ar:"كانوا في مصراتة الأسبوع اللي فات."},{en:"She was tired last night.",ar:"كانت تعبانة البارح."}],note:"was مع I/he/she/it، وwere مع you/we/they. الماضي يحتاج كلمة وقت: yesterday، last week، last night، أو ago.",quiz:{q:"We ___ at the market yesterday.",opts:["was","were","are"],correct:1,why:"we تاخذ were في الماضي."}},
+    {title:"النفي: ما كنتش",examples:[{en:"I wasn't at work yesterday.",ar:"ما كنتش في الشغل أمس."},{en:"He wasn't at home.",ar:"ما كانش في البيت."},{en:"They weren't ready.",ar:"ما كانوش جاهزين."}],note:"النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه.",quiz:{q:"She ___ at the office yesterday.",opts:["didn't was","wasn't","weren't"],correct:1,why:"she تاخذ wasn't."}},
+    {title:"السؤال عن الماضي",examples:[{en:"Were you at home last night?",ar:"كنت في البيت البارح؟"},{en:"Yes, I was. / No, I wasn't.",ar:"أي، كنت. / لا، ما كنتش."},{en:"Where were you yesterday?",ar:"وين كنت أمس؟"}],note:"السؤال: was/were + الفاعل. الجواب القصير يرجع نفس الفعل: Yes, I was. Where were you? نسأل عن المكان في الماضي.",quiz:{q:"Where ___ you yesterday?",opts:["was","were","did"],correct:1,why:"you تاخذ were في الماضي."}},
+    ],
+  },
+  "أمس وأفعال منتظمة": {
+    goal: "تحكي عن أمس بأفعال منتظمة، وتعرف كيف تنطق -ed.",
+    steps: [
+    {title:"نزيد ed",examples:[{en:"I visited my uncle yesterday.",ar:"زرت عمي أمس."},{en:"We played football last week.",ar:"لعبنا كورة الأسبوع اللي فات."},{en:"She watched a film last night.",ar:"شافت فيلم البارح."}],note:"الماضي المنتظم: نزيد ed على الفعل: visit — visited، play — played، watch — watched. الفعل ما يتغيرش مع الضمير: I visited، she visited.",quiz:{q:"أي واحدة صح؟",opts:["She watch a film yesterday.","She watched a film yesterday.","She watches a film yesterday."],correct:1,why:"مع yesterday نستخدم الماضي: watched."}},
+    {title:"النفي والسؤال",examples:[{en:"I didn't work yesterday.",ar:"ما شتغلتش أمس."},{en:"Did you visit your family?",ar:"زرت عايلتك؟"},{en:"Yes, I did. / No, I didn't.",ar:"أي، زرت. / لا، ما زرتش."}],note:"في النفي والسؤال نستخدم did، والفعل يرجع للحاضر بلا ed: didn't work، Did you visit? مش did you visited.",quiz:{q:"___ you watch the match?",opts:["Did","Do","Were"],correct:0,why:"الماضي في السؤال يبدأ بـDid والفعل بلا ed."}},
+    {title:"نطق ed",examples:[{en:"worked — «ووركت» بصوت t",ar:"بعد صوت ساكن خفيف"},{en:"played — «بلايد» بصوت d",ar:"بعد صوت متحرك أو مجهور"},{en:"visited — «فيزيتِد» بصوت id",ar:"بعد t أو d"}],note:"-ed لها ثلاث نطقات: t (worked)، d (played)، id (visited, needed). ما تنطقش «إد» كل مرة، ولو حفظت الثلاثة يتحسن نطقك بزاف.",quiz:{q:"كيف تنطق visited؟",opts:["«فيزيت»","«فيزيتِد»","«فيزيتد» بلا صوت إضافي"],correct:1,why:"بعد t نطق -ed يكون id: visited."}},
+    ],
+  },
+  "أمس وأفعال شاذة": {
+    goal: "تحكي عن أمس بأشهر الأفعال الشاذة، وتفهمها لما تسمعها.",
+    steps: [
+    {title:"أشهر عشرة أفعال",examples:[{en:"go — went, see — saw, eat — ate",ar:"مشى، شاف، كلى"},{en:"drink — drank, buy — bought, come — came",ar:"شرب، شرى، جا"},{en:"get — got, make — made, take — took",ar:"حصل، عمل، خذى"}],note:"الأفعال الشاذة ما تاخذش ed، ولكل واحد شكل خاص. لازم تحفظهم كأزواج: go—went، see—saw. هي أكثر الأفعال استخداماً في الكلام.",quiz:{q:"شن ماضي go؟",opts:["goed","went","gone"],correct:1,why:"go — went. gone هي التصريف الثالث، تُستخدم مع have."}},
+    {title:"جمل عن أمس",examples:[{en:"I went to the market yesterday.",ar:"مشيت للسوق أمس."},{en:"She bought a new phone.",ar:"شرت تلفون جديد."},{en:"We ate at a restaurant last night.",ar:"كلينا في مطعم البارح."}],note:"الفعل الشاذ في الماضي ما يتغيرش مع الضمير: I went، she went، they went. كلمة الوقت (yesterday، last night) تأكد إنها ماضي.",quiz:{q:"She ___ a new bag yesterday.",opts:["buy","bought","buyed"],correct:1,why:"buy — bought، وهي شاذة."}},
+    {title:"أسئلة ونفي مع الشاذة",examples:[{en:"Did you go out last night?",ar:"خرجت البارح؟"},{en:"I didn't see him.",ar:"ما شفتوش."},{en:"Where did you buy it?",ar:"من وين شريته؟"}],note:"في السؤال والنفي نستخدم did + الفعل الأصلي: Did you go? مش Did you went? نفس القاعدة للشاذة والمنتظمة.",quiz:{q:"أي سؤال صح؟",opts:["Did you went to the shop?","Did you go to the shop?","Did you goed to the shop?"],correct:1,why:"بعد did الفعل يرجع للأصل: go."}},
+    ],
+  },
+  "طلبات مؤدبة": {
+    goal: "تطلب من الناس بأدب، وتقبل أو ترفض بجمل مؤدبة.",
+    steps: [
+    {title:"Could you...?",examples:[{en:"Could you help me, please?",ar:"ممكن تعاوني، لو سمحت؟"},{en:"Could you open the window?",ar:"ممكن تفتح الشباك؟"},{en:"Can you send me the address?",ar:"تقدر ترسل لي العنوان؟"}],note:"Could you أرقى من Can you. بعدها الفعل بلا to: Could you open? الـplease في الآخر تخلي الطلب مؤدب أكثر.",quiz:{q:"أي طلب أرقى؟",opts:["Open the window.","Could you open the window, please?","You open the window."],correct:1,why:"Could you + please هي الأرقى."}},
+    {title:"Would you like...?",examples:[{en:"Would you like some tea?",ar:"تحب شاي؟"},{en:"Yes, please. / No, thank you.",ar:"أي، لو سمحت. / لا، شكراً."},{en:"Would you like to come with us?",ar:"تحب تجي معانا؟"}],note:"Would you like تعرض على حد شي. الجواب المؤدب: Yes, please أو No, thank you. ما نجاوبوش بـYes, I like.",quiz:{q:"Would you like a coffee? — الجواب المؤدب:",opts:["Yes, please.","Yes, I like.","I want coffee."],correct:0,why:"العرض يترد عليه Yes, please أو No, thank you."}},
+    {title:"أقبل وأرفض بأدب",examples:[{en:"That's very kind of you.",ar:"هذا لطف منك."},{en:"I'm sorry, I can't. I'm busy.",ar:"سامحني، ما نقدرش. أنا مشغول."},{en:"Maybe another time.",ar:"يمكن مرة ثانية."}],note:"الرفض المؤدب يبدأ بـI'm sorry ثم سبب: I'm sorry, I can't. ثم عرض بديل: Maybe another time. ما نقولش No مباشرة.",quiz:{q:"كيف ترفض دعوة بأدب؟",opts:["No.","I'm sorry, I can't. Maybe another time.","I don't want."],correct:1,why:"الرفض المؤدب فيه اعتذار وسبب وعرض بديل."}},
+    ],
+  },
+  "شن تدير توا؟": {
+    goal: "تحكي عن شي يصير توا، وتفرّق بينه وبين روتينك اليومي.",
+    steps: [
+    {title:"am/is/are + ing",examples:[{en:"I'm working now.",ar:"نشتغل توا."},{en:"She's reading a book.",ar:"تقرا في كتاب."},{en:"They're waiting outside.",ar:"يستنّوا في الخارج."}],note:"الحاضر المستمر = be (am/is/are) + الفعل + ing. نستخدمه لشي يصير في هذي اللحظة: now، at the moment.",quiz:{q:"He ___ a shower now.",opts:["take","is taking","takes"],correct:1,why:"now يعني حاضر مستمر: is taking."}},
+    {title:"الحاضر المستمر ولا البسيط؟",examples:[{en:"I work in a bank. (ديما)",ar:"نشتغل في مصرف."},{en:"I'm working late today. (توا)",ar:"نشتغل متأخر اليوم."},{en:"She usually drives, but today she's walking.",ar:"عادةً تسوق، بس اليوم تمشي."}],note:"البسيط للروتين والحقائق، والمستمر للي يصير توا. كلمات مثل now وtoday وat the moment تدل على المستمر.",quiz:{q:"أي جملة عن شي يصير توا؟",opts:["I drink tea every morning.","I'm drinking tea now.","I drank tea yesterday."],correct:1,why:"now + am drinking = حاضر مستمر."}},
+    {title:"أفعال ما تاخذش ing",examples:[{en:"I know the answer.",ar:"نعرف الجواب."},{en:"She wants a coffee.",ar:"تبي قهوة."},{en:"I like this song.",ar:"نحب هذي الأغنية."}],note:"أفعال الحالة مثل know، want، like، need، understand ما تُستخدمش في المستمر عادةً. ما نقولش I am knowing.",quiz:{q:"أي جملة صح؟",opts:["I am knowing the answer.","I know the answer.","I knowing the answer."],correct:1,why:"know فعل حالة، ما ياخذش ing."}},
+    ],
+  },
+  "المقارنة": {
+    goal: "تقارن بين شيئين أو شخصين بجمل صحيحة.",
+    steps: [
+    {title:"نزيد er",examples:[{en:"My car is older than yours.",ar:"عربيتي أقدم من عربيتك."},{en:"This street is longer than that one.",ar:"هذا الشارع أطول من ذاك."},{en:"Benghazi is hotter than Tripoli in summer.",ar:"بنغازي أحر من طرابلس في الصيف."}],note:"الصفة القصيرة تاخذ er + than: older than، longer than. لو الصفة تنتهي بحرف ساكن + y، نقلبها i: hot — hotter، easy — easier.",quiz:{q:"My house is ___ than yours.",opts:["bigger","more big","biggest"],correct:0,why:"big صفة قصيرة: bigger than."}},
+    {title:"more + صفة طويلة",examples:[{en:"This phone is more expensive than that one.",ar:"هذا التلفون أغلى من ذاك."},{en:"English is more useful for my job.",ar:"الإنجليزية أنفع لشغلي."},{en:"The new office is more modern.",ar:"المكتب الجديد أكثر حداثة."}],note:"الصفة الطويلة (ثلاث مقاطع أو أكثر) تاخذ more: more expensive، more modern. ما نقولش expensiver.",quiz:{q:"This bag is ___ than my old one.",opts:["expensiver","more expensive","most expensive"],correct:1,why:"expensive صفة طويلة، فنستخدم more."}},
+    {title:"أشكال خاصة",examples:[{en:"good — better than",ar:"مليح — أحسن من"},{en:"bad — worse than",ar:"خايب — أخيب من"},{en:"This one is better than that one.",ar:"هذا أحسن من ذاك."}],note:"good وbad شاذة: better وworse. ما نقولش gooder ولا badder. ونستخدم than بعدها دائماً.",quiz:{q:"This tea is ___ than the coffee.",opts:["gooder","better","best"],correct:1,why:"good — better — best، وbetter هي المقارنة."}},
+    ],
+  },
+  "الأفضل": {
+    goal: "تقول إن شي هو الأفضل أو الأكبر في مجموعة.",
+    steps: [
+    {title:"the + est",examples:[{en:"This is the biggest market in the city.",ar:"هذا أكبر سوق في المدينة."},{en:"She is the youngest in the family.",ar:"هي أصغر واحدة في العائلة."},{en:"It's the cheapest hotel here.",ar:"هو أرخص فندق هنا."}],note:"التفضيل = the + الصفة + est: the biggest، the cheapest. نستخدمه لما نقارن شي بكل المجموعة، مش بشي واحد.",quiz:{q:"This is ___ shop in the street.",opts:["the cheapest","cheaper","cheap"],correct:0,why:"التفضيل داخل مجموعة: the cheapest."}},
+    {title:"the most + صفة طويلة",examples:[{en:"It's the most expensive restaurant in town.",ar:"هو أغلى مطعم في المدينة."},{en:"This is the most popular cafe.",ar:"هذا أشهر مقهى."},{en:"That was the most beautiful place.",ar:"كان أجمل مكان."}],note:"الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest.",quiz:{q:"It is ___ building in the city.",opts:["the most modern","the modernest","more modern"],correct:0,why:"modern صفة طويلة: the most modern."}},
+    {title:"good — the best",examples:[{en:"This is the best tea in Libya.",ar:"هذا أحسن شاي في ليبيا."},{en:"It's the worst time to travel.",ar:"هذا أسوأ وقت للسفر."},{en:"He is the best driver here.",ar:"هو أحسن سوّاق هنا."}],note:"good — better — the best، وbad — worse — the worst. ما نقولش the goodest. the best هي الأكثر استخداماً في المدح.",quiz:{q:"This is ___ restaurant in the city.",opts:["the best","the goodest","better"],correct:0,why:"good تفضيلها the best."}},
+    ],
+  },
+  "الوقت والتاريخ": {
+    goal: "تقول الساعة بأربع طرق، وتكتب التاريخ وتقراه.",
+    steps: [
+    {title:"الساعة بالضبط",examples:[{en:"It's seven o'clock.",ar:"الساعة سبعة بالضبط."},{en:"It's half past seven.",ar:"الساعة سبعة ونص."},{en:"It's quarter past seven.",ar:"الساعة سبعة والربع."}],note:"o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty.",quiz:{q:"7:45 — شن تقول؟",opts:["quarter past seven","quarter to eight","half past seven"],correct:1,why:"الربع إلا ثمانية = quarter to eight."}},
+    {title:"التاريخ",examples:[{en:"Today is 20 December 2026.",ar:"اليوم ٢٠ ديسمبر ٢٠٢٦."},{en:"My birthday is on 12 September.",ar:"عيد ميلادي في ١٢ سبتمبر."},{en:"The meeting is on the fifth of May.",ar:"الاجتماع في الخامس من مايو."}],note:"التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ.",quiz:{q:"أي واحدة صح؟",opts:["on 20 december","on 20 December","in 20 December"],correct:1,why:"اسم الشهر بحرف كبير، ونستخدم on مع التاريخ."}},
+    {title:"at / on / in",examples:[{en:"at seven o'clock",ar:"الساعة سبعة"},{en:"on Monday",ar:"يوم الاثنين"},{en:"in December",ar:"في ديسمبر"}],note:"at للساعة، on لليوم والتاريخ، in للشهر والسنة والفصل. هذي القاعدة تحل أغلب أخطاء حروف الوقت.",quiz:{q:"The course starts ___ September.",opts:["at","on","in"],correct:2,why:"الشهر ياخذ in."}},
+    ],
+  },
+  "في المطار": {
+    goal: "تتعامل مع المطار من التسجيل للبوابة، وتسأل عن التأخير والأمتعة.",
+    steps: [
+    {title:"تسجيل الوصول",examples:[{en:"Can I see your passport, please?",ar:"ممكن نشوف جواز سفرك، لو سمحت؟"},{en:"Here is my boarding pass.",ar:"هذي بطاقة الصعود."},{en:"How many bags do you have?",ar:"قداش شنطة عندك؟"}],note:"في المطار: passport جواز، boarding pass بطاقة الصعود، luggage الأمتعة، bag شنطة. السؤال How many bags? ياخذ many لأنها معدودة.",quiz:{q:"شن اللي تعطيه للموظف عشان تركب الطيارة؟",opts:["the boarding pass","the luggage","the gate"],correct:0,why:"boarding pass هي بطاقة الصعود."}},
+    {title:"البوابة والتأخير",examples:[{en:"Which gate is the flight to Cairo?",ar:"أي بوابة رحلة القاهرة؟"},{en:"The flight is delayed by one hour.",ar:"الرحلة متأخرة ساعة."},{en:"Boarding starts at half past six.",ar:"الصعود يبدا الساعة ستة ونص."}],note:"gate = بوابة، delayed = متأخر، boarding = الصعود. الرحلة في الجدول تُحكى بالمضارع البسيط: The flight leaves at seven.",quiz:{q:"The flight is ___ by two hours.",opts:["delayed","delay","delaying"],correct:0,why:"delayed صفة تعني متأخر."}},
+    {title:"مشاكل الأمتعة",examples:[{en:"My luggage is missing.",ar:"شنطتي ما وصلتش."},{en:"Where can I collect my bags?",ar:"وين ناخذ شنطي؟"},{en:"Is this the arrival hall?",ar:"هذي صالة الوصول؟"}],note:"luggage وbags للمتعة. arrival hall صالة الوصول، departure صالة المغادرة. missing تعني ضايع أو ما وصلش.",quiz:{q:"شن معنى arrival؟",opts:["الوصول","المغادرة","التأخير"],correct:0,why:"arrival = الوصول، departure = المغادرة."}},
+    ],
+  },
+  "في الفندق": {
+    goal: "تحجز غرفة، وتسجّل دخولك، وتطلب حاجات بسيطة من الاستقبال.",
+    steps: [
+    {title:"عندي حجز",examples:[{en:"I have a reservation for two nights.",ar:"عندي حجز لليلتين."},{en:"It's under the name Mansour.",ar:"الحجز باسم منصور."},{en:"Is breakfast included?",ar:"الفطور مشمول؟"}],note:"reservation = حجز، under the name = باسم. included = مشمول في السعر. for two nights = لليلتين.",quiz:{q:"I have a reservation ___ three nights.",opts:["for","in","on"],correct:0,why:"المدة تاخذ for: for three nights."}},
+    {title:"طلب من الاستقبال",examples:[{en:"Could I have a towel, please?",ar:"ممكن منشفة، لو سمحت؟"},{en:"The air conditioner isn't working.",ar:"المكيف ما يخدمش."},{en:"What time is checkout?",ar:"أمتى وقت الخروج؟"}],note:"الطلبات في الفندق تبدأ بـCould I have. لو شي ما يخدم نقول isn't working. checkout وقت الخروج، وهو عادةً قبل الظهر.",quiz:{q:"كيف تقول إن المكيف ما يخدمش؟",opts:["The air conditioner isn't working.","The air conditioner no work.","The air conditioner don't work."],correct:0,why:"isn't working هي الصيغة الصحيحة."}},
+    {title:"وصف الغرفة",examples:[{en:"I'd like a room with a view.",ar:"نبي غرفة بإطلالة."},{en:"Is there a lift?",ar:"في مصعد؟"},{en:"The room is on the third floor.",ar:"الغرفة في الطابق الثالث."}],note:"single room غرفة فردية، double room مزدوجة، with a view بإطلالة، lift مصعد (بريطاني)، elevator أمريكي.",quiz:{q:"شن الغرفة المزدوجة؟",opts:["single room","double room","lift"],correct:1,why:"double room = غرفة مزدوجة."}},
+    ],
+  },
+  "الاستبدال والإرجاع": {
+    goal: "ترجّع غرض أو تبدّله، وتفهم شروط المحل.",
+    steps: [
+    {title:"نرجّع الغرض",examples:[{en:"I'd like to return this shirt.",ar:"نبي نرجّع هذا القميص."},{en:"It's too small for me.",ar:"صغير عليّ بزاف."},{en:"Here is the receipt.",ar:"هذي الفاتورة."}],note:"return = يرجّع، receipt = الفاتورة. أغلب المحلات تطلب الفاتورة للإرجاع. too small يعني ما ينفعش، مش صغير فقط.",quiz:{q:"شن تحتاج عشان ترجّع غرض؟",opts:["the receipt","the menu","the gate"],correct:0,why:"الفاتورة receipt هي اللي تثبت الشراء."}},
+    {title:"استبدال ولا فلوس",examples:[{en:"Can I exchange it for a larger size?",ar:"نقدر نبدّله بمقاس أكبر؟"},{en:"Can I have a refund, please?",ar:"ممكن ترجّعولي الفلوس؟"},{en:"We can exchange it, but we can't refund it.",ar:"نقدروا نبدّلوه، بس ما نرجّعوش الفلوس."}],note:"exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل.",quiz:{q:"شن معنى refund؟",opts:["استبدال","إرجاع الفلوس","خصم"],correct:1,why:"refund = إرجاع المبلغ المدفوع."}},
+    {title:"لو الغرض خايب",examples:[{en:"It's broken.",ar:"مكسور."},{en:"It doesn't work.",ar:"ما يخدمش."},{en:"Can I try it on?",ar:"نقدر نقيسه؟"}],note:"broken = مكسور، doesn't work = ما يخدمش. try it on = يقيسه (ملابس). الفعل try on ينفصل: try it on، مش try on it.",quiz:{q:"كيف تقول «نقدر نقيسه»؟",opts:["Can I try on it?","Can I try it on?","Can I fit it?"],correct:1,why:"الضمير يجي في الوسط: try it on."}},
+    ],
+  },
+  "التلفون والرسائل": {
+    goal: "تتعامل مع مكالمة كاملة، وتفهم الرسائل، وتترك رسالة.",
+    steps: [
+    {title:"أبدأ المكالمة",examples:[{en:"I'm calling about my order.",ar:"نتصل بخصوص طلبيتي."},{en:"Could I speak to Nadia, please?",ar:"ممكن نحكي مع نادية، لو سمحت؟"},{en:"Hold on a moment, please.",ar:"استنى لحظة، لو سمحت."}],note:"I'm calling about... تبدأ بيها المكالمة وتقول السبب. Could I speak to...? تطلب شخص. Hold on = استنى.",quiz:{q:"كيف تطلب شخص في التلفون بأدب؟",opts:["Could I speak to Ali, please?","I want Ali.","Give me Ali."],correct:0,why:"Could I speak to ... please? هي الصيغة المؤدبة."}},
+    {title:"ما سمعتش",examples:[{en:"Sorry, I can't hear you.",ar:"سامحني، ما نسمعكش."},{en:"The signal is bad.",ar:"الإرسال خايب."},{en:"Can you text me instead?",ar:"تقدر ترسل لي رسالة بدل؟"}],note:"can't hear ما نسمعش، signal الإرسال، text يرسل رسالة. in a call لما الصوت خايب: I can't hear you well.",quiz:{q:"شن معنى The signal is bad؟",opts:["الإرسال خايب","الخط مشغول","الرقم غلط"],correct:0,why:"signal = الإرسال / الشبكة."}},
+    {title:"أترك رسالة",examples:[{en:"Can I leave a message?",ar:"نقدر نخلّي رسالة؟"},{en:"Please ask him to call me back.",ar:"قول له يعاود يتصل بي."},{en:"I'll send you a message later.",ar:"نرسل لك رسالة بعدين."}],note:"leave a message = يخلّي رسالة، call back = يعاود يتصل. I'll = I will، وهي للمستقبل القريب والوعود.",quiz:{q:"كيف تطلب من حد يعاود يتصل؟",opts:["Ask him to call me back.","Ask him to call me again now.","Ask him to come back."],correct:0,why:"call back = يعاود الاتصال."}},
+    ],
+  },
+  "الطقس والنشرة": {
+    goal: "توصف الجو بدقة، وتفهم نشرة جو، وتحكي عن الفصول.",
+    steps: [
+    {title:"وصف الجو",examples:[{en:"It's cloudy and cool today.",ar:"الجو غايم وبارد شوية."},{en:"It's sunny and very hot.",ar:"الجو مشمس وحار بزاف."},{en:"It's foggy in the morning.",ar:"في ضباب في الصبح."}],note:"cloudy غايم، sunny مشمس، foggy فيه ضباب، cool بارد شوية، humid فيه رطوبة. كلها مع It's.",quiz:{q:"It's ___ today, so take an umbrella.",opts:["rainy","sunny","dry"],correct:0,why:"rainy = فيه مطر، وهو اللي يحتاج مظلة."}},
+    {title:"الحرارة والنشرة",examples:[{en:"It's thirty degrees today.",ar:"الحرارة ثلاثين درجة اليوم."},{en:"The forecast says rain tomorrow.",ar:"النشرة تقول مطر بكرة."},{en:"It's getting colder.",ar:"الجو يصير أبرد."}],note:"degrees = درجات. forecast = نشرة الجو. It's getting colder تعني الجو في تغيّر للأبرد، وهي حاضر مستمر لأن التغير يصير توا.",quiz:{q:"شن معنى forecast؟",opts:["نشرة الجو","الحرارة","الرطوبة"],correct:0,why:"forecast = توقعات الجو."}},
+    {title:"الفصول والأنشطة",examples:[{en:"In summer we go to the beach.",ar:"في الصيف نمشوا للبحر."},{en:"In winter it rains a lot.",ar:"في الشتا تمطر بزاف."},{en:"Spring is the best season here.",ar:"الربيع أحسن فصل هنا."}],note:"مع الفصول in: in summer. a lot = بزاف، وتجي في آخر الجملة. best هنا تفضيل، مش مقارنة.",quiz:{q:"___ winter it rains a lot.",opts:["In","On","At"],correct:0,why:"الفصل ياخذ in."}},
+    ],
+  },
+  "الصحة والعافية": {
+    goal: "تحكي عن عاداتك الصحية، وتسأل غيرك كم مرة يديرها.",
+    steps: [
+    {title:"عادات صحية",examples:[{en:"I exercise three times a week.",ar:"نتدرب ثلاث مرات في الأسبوع."},{en:"I try to eat healthy food.",ar:"نحاول ناكل أكل صحي."},{en:"I don't smoke.",ar:"ما ندخّنش."}],note:"exercise = يتدرب، healthy = صحي، smoke = يدخّن. three times a week تعني ثلاث مرات في الأسبوع، وهي طريقة دقيقة للسؤال عن التكرار.",quiz:{q:"I exercise two ___ a week.",opts:["time","times","often"],correct:1,why:"العدد + times: two times a week."}},
+    {title:"كم مرة؟",examples:[{en:"How often do you exercise?",ar:"قداش مرة تتدرب؟"},{en:"Every day, or twice a week?",ar:"كل يوم، ولا مرتين في الأسبوع؟"},{en:"I usually walk for thirty minutes.",ar:"عادةً نمشي ثلاثين دقيقة."}],note:"How often تسأل عن التكرار. الجواب: every day، twice a week، once a month، أو ظرف مثل usually وsometimes.",quiz:{q:"كيف تسأل عن التكرار؟",opts:["How often do you exercise?","How much do you exercise?","How long are you exercise?"],correct:0,why:"How often للسؤال عن عدد المرات."}},
+    {title:"نصيحة بسيطة",examples:[{en:"You need to sleep more.",ar:"تحتاج ترقد أكثر."},{en:"Try to relax after work.",ar:"حاول ترتاح بعد الشغل."},{en:"Drink more water.",ar:"اشرب ماء أكثر."}],note:"للنصيحة في A1 نستخدم need to أو try to أو الأمر المباشر: Drink more water. في A2 نزيد should.",quiz:{q:"أي جملة نصيحة؟",opts:["You need to sleep more.","You slept more.","Are you sleeping?"],correct:0,why:"need to + الفعل تعطي نصيحة."}},
+    ],
+  },
+  "الطبخ والوصفات": {
+    goal: "تقرا وصفة، وتفهم خطواتها، وتحكي كيف تطبخ طبق.",
+    steps: [
+    {title:"مكوّنات الوصفة",examples:[{en:"You need two eggs and some flour.",ar:"تحتاج بيضتين وشوية طحين."},{en:"How much salt do I need?",ar:"قداش ملح نحتاج؟"},{en:"Add a little oil.",ar:"زيد شوية زيت."}],note:"recipe = وصفة طبخ، ingredient = مكوّن. المقادير تاخذ some / a little / a lot of مع غير المعدود: some flour، a little salt.",quiz:{q:"شن معنى ingredient؟",opts:["مكوّن","وصفة","طبق"],correct:0,why:"ingredient = مكوّن من مكونات الطبخ."}},
+    {title:"خطوات الطبخ",examples:[{en:"Boil the water first.",ar:"اغلي الماء الأول."},{en:"Then fry the onions.",ar:"وبعدها اقلي البصل."},{en:"Mix everything together.",ar:"اخلط كل شي مع بعض."}],note:"boil = يغلي، fry = يقلي، bake = يخبز في الفرن، mix = يخلط، add = يزيد. الوصفة تبدأ بفعل الأمر: Boil، Fry، Mix.",quiz:{q:"شن الفعل اللي نستخدمه للفرن؟",opts:["boil","bake","mix"],correct:1,why:"bake = يخبز في الفرن."}},
+    {title:"الطعم",examples:[{en:"It tastes delicious.",ar:"طعمه لذيذ."},{en:"It's too salty.",ar:"فيه ملح بزاف."},{en:"This is my favourite recipe.",ar:"هذي وصفتي المفضلة."}],note:"taste = الطعم أو يتذوق، delicious = لذيذ، salty = مالح. too salty تعني مالح أكثر من اللازم.",quiz:{q:"It's too ___ — add less salt next time.",opts:["salty","salt","salting"],correct:0,why:"الصفة salty = مالح."}},
+    ],
+  },
+  "خططي للعطلة": {
+    goal: "تحكي عن خططك للعطلة، وتسأل غيرك عن خططه.",
+    steps: [
+    {title:"I want to / I'd like to",examples:[{en:"I want to visit the mountains.",ar:"نبي نزور الجبل."},{en:"I'd like to go to the beach.",ar:"نبي نمشي للبحر."},{en:"We want to travel in April.",ar:"نبوا نسافروا في أبريل."}],note:"want to + فعل، وwould like to + فعل (أرقى). الاثنين للمستقبل والخطط. ما نقولش I want visit بلا to.",quiz:{q:"I'd like ___ visit the old city.",opts:["to","—","for"],correct:0,why:"would like to + الفعل."}},
+    {title:"أماكن العطلة",examples:[{en:"We're going to the seaside.",ar:"ماشيين للبحر."},{en:"They like camping in the desert.",ar:"يحبوا التخييم في الصحراء."},{en:"I want to take a tour of the old city.",ar:"نبي ناخذ جولة في المدينة القديمة."}],note:"seaside = ساحل، camping = تخييم، tour = جولة، guide = مرشد. في A1 نستخدم المضارع المستمر للخطط القريبة: We're going to the seaside.",quiz:{q:"شن معنى camping؟",opts:["تخييم","فندق","جولة"],correct:0,why:"camping = التخييم."}},
+    {title:"أسأل عن الخطة",examples:[{en:"What are you doing this weekend?",ar:"شن تدير في نهاية الأسبوع؟"},{en:"Where do you want to go?",ar:"وين تبي تمشي؟"},{en:"Do you want to come with us?",ar:"تحب تجي معانا؟"}],note:"للسؤال عن الخطط: What are you doing...? أو Where do you want to go? والدعوة: Do you want to come with us?",quiz:{q:"كيف تدعو صاحبك يجي معاك؟",opts:["Do you want to come with us?","Are you come with us?","You come with us."],correct:0,why:"الدعوة: Do you want to come with us?"}},
+    ],
+  },
+  "رأيي في شي": {
+    goal: "تقول رأيك ببساطة، وتتفق أو تختلف مع غيرك.",
+    steps: [
+    {title:"I think...",examples:[{en:"I think this film is boring.",ar:"نشوف هذا الفيلم ممل."},{en:"I think it's a good idea.",ar:"نشوف إنها فكرة مليحة."},{en:"In my opinion, it's too expensive.",ar:"في رأيي، غالي بزاف."}],note:"I think = نشوف / أظن. In my opinion = في رأيي. بعدها جملة كاملة: I think it is... ما نقولش I think is good بلا فاعل.",quiz:{q:"I think ___ is a good idea.",opts:["it","is","—"],correct:0,why:"بعد I think نحتاج فاعل: it is."}},
+    {title:"أتفق ولا ما نتفقش",examples:[{en:"I agree with you.",ar:"نتفق معاك."},{en:"I don't agree.",ar:"ما نتفقش."},{en:"Me too. / Me neither.",ar:"وأنا كذلك. / وأنا لا."}],note:"agree with + الشخص: I agree with you. في الاختلاف المؤدب: I don't agree، مش You are wrong. Me too للإثبات، Me neither للنفي.",quiz:{q:"I like this cafe. — شن ترد إذا تتفق؟",opts:["Me too.","Me neither.","I don't agree."],correct:0,why:"مع الإثبات نستخدم Me too."}},
+    {title:"وصف شي برأي",examples:[{en:"It's interesting.",ar:"مثير للاهتمام."},{en:"It's boring.",ar:"ممل."},{en:"It's really funny.",ar:"مضحك بجد."}],note:"interesting مثير، boring ممل، funny مضحك، great رائع. هذي صفات الرأي، وتجي مع It's.",quiz:{q:"شن عكس interesting؟",opts:["boring","funny","great"],correct:0,why:"boring = ممل، وهي عكس interesting."}},
+    ],
+  },
+  "مراجعة A1 الشاملة": {
+    goal: "تراجع كل قواعد A1 وتستخدمها في محادثات كاملة.",
+    steps: [
+    {title:"الماضي والمضارع",examples:[{en:"I usually work at the office, but yesterday I worked at home.",ar:"عادةً نشتغل في المكتب، بس أمس شتغلت في البيت."},{en:"She's cooking now, so she can't answer.",ar:"تطبخ توا، فما تقدرش ترد."},{en:"We went to the market and bought fruit.",ar:"مشينا للسوق وشريدنا فواكه."}],note:"الثلاث أزمنة مع بعض: البسيط للروتين، المستمر للي يصير توا، والماضي للأحداث اللي كملت. لو تعرف الفرق بينهم، تعرف تحكي عن أي شي.",quiz:{q:"أي جملة عن شي يصير توا؟",opts:["I worked at home yesterday.","I'm working at home now.","I work at home every day."],correct:1,why:"now + am working = حاضر مستمر."}},
+    {title:"السؤال والطلب",examples:[{en:"Have you got a minute?",ar:"عندك دقيقة؟"},{en:"Could you send me the address?",ar:"ممكن ترسل لي العنوان؟"},{en:"Would you like to come with us?",ar:"تحب تجي معانا؟"}],note:"ثلاث صيغ مؤدبة تغطي أغلب المواقف: Have you got...? للطلب البسيط، Could you...? للخدمة، Would you like...? للعرض.",quiz:{q:"شن أنسب صيغة لعرض شي على حد؟",opts:["Would you like...?","Have you got...?","Did you...?"],correct:0,why:"Would you like للعرض."}},
+    {title:"التقدم والتصحيح",examples:[{en:"I made a mistake, but I learned from it.",ar:"غلطت، بس تعلمت من الغلطة."},{en:"My English is getting better.",ar:"إنجليزيتي تتحسن."},{en:"I need more practice with listening.",ar:"نحتاج تدريب أكثر في الاستماع."}],note:"mistake = غلطة، practice = تدريب، improve = يتحسن. جملة My English is getting better تستخدم المستمر لأن التحسن يصير بالتدريج.",quiz:{q:"كيف تقول «إنجليزيتي تتحسن»؟",opts:["My English is getting better.","My English get better.","My English better now."],correct:0,why:"is getting better = في تحسن مستمر."}},
+    ],
+  },
 };

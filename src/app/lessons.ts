@@ -724,4 +724,365 @@ export const lessonContent: Record<string, LessonContent> = {
     ],
   },
 
+
+  'نقاش متوازن': {
+    goal: 'تناقش موضوع من ناحيتين، وتوازن بين وجهات النظر.',
+    steps: [
+      {
+        title: 'الربط بين الأفكار',
+        examples: [
+          { en: 'The plan is cheaper; however, it takes longer.', ar: 'الخطة أرخص؛ مع ذلك، تاخذ وقت أطول.' },
+          { en: 'Although the team is small, it delivers fast.', ar: 'رغم إن الفريق صغير، يسلّم بسرعة.' },
+          { en: 'We can hire, or on the other hand we can train.', ar: 'نقدروا نوظفوا، أو من ناحية ثانية ندرّبوا.' },
+        ],
+        note: 'however = مع ذلك (تبدا جملة جديدة)، although = رغم أن (تربط جملتين)، on the other hand = من ناحية ثانية.',
+        quiz: {
+          q: 'اختار الصح: The plan is cheap; ___, it is slow.',
+          opts: ['however', 'although', 'because'],
+          correct: 0,
+          why: 'however تفصل بين جملتين متعاكستين.',
+        },
+      },
+      {
+        title: 'المقارنة',
+        examples: [
+          { en: 'The first option is faster, whereas the second is safer.', ar: 'الخيار الأول أسرع، بينما الثاني أأمن.' },
+          { en: 'Both have advantages.', ar: 'الاثنين فيهم مزايا.' },
+          { en: 'Overall, I lean towards the second.', ar: 'بشكل عام، نميل للثاني.' },
+        ],
+        note: 'whereas = بينما (مقارنة مباشرة)، overall = بشكل عام، lean towards = نميل لـ.',
+        quiz: {
+          q: 'شن معنى whereas؟',
+          opts: ['بينما', 'خاطر', 'رغم أن'],
+          correct: 0,
+          why: 'whereas تربط مقارنة بين حالتين.',
+        },
+      },
+    ],
+  },
+
+  'الإنجليزية المهنية': {
+    goal: 'تقدّم عرض قصير وتشارك في اجتماع بأسلوب مهني.',
+    steps: [
+      {
+        title: 'العرض',
+        examples: [
+          { en: 'Today I will cover three points.', ar: 'اليوم باش نغطي ثلاث نقاط.' },
+          { en: 'Let me start with the main finding.', ar: 'خليني نبدا بالنتيجة الأساسية.' },
+          { en: 'To sum up, the results are positive.', ar: 'خلاصة القول، النتائج إيجابية.' },
+        ],
+        note: 'تعبيرات العرض: cover = يغطي، main finding = النتيجة الأساسية، to sum up = خلاصة القول.',
+        quiz: {
+          q: 'كيف تختم عرض؟',
+          opts: ['To sum up, …', 'Hello everyone, …', 'Let me start, …'],
+          correct: 0,
+          why: 'To sum up تختتم وتلخص.',
+        },
+      },
+      {
+        title: 'الاجتماع',
+        examples: [
+          { en: 'Could we come back to that point?', ar: 'نقدروا نرجعوا للنقطة هذي؟' },
+          { en: 'I would like to add one thing.', ar: 'نبي نزيد حاجة وحدة.' },
+          { en: 'Let us park that for now.', ar: 'خلّينا نأجلوا هذي توا.' },
+        ],
+        note: 'park that = نأجلوا الموضوع، come back to = نرجعوا لـ، add one thing = نزيد نقطة.',
+        quiz: {
+          q: 'شن معنى Let us park that for now؟',
+          opts: ['نأجلوا الموضوع توا', 'ننساوه', 'نكمّلوا فيه'],
+          correct: 0,
+          why: 'park مؤقتاً = نأجلوا ونرجعوا له بعدين.',
+        },
+      },
+    ],
+  },
+
+  'الأخبار والتحليل': {
+    goal: 'تفهم خبر وتحلله بلغة حذرة، وتستخدم المبني للمجهول.',
+    steps: [
+      {
+        title: 'المبني للمجهول',
+        examples: [
+          { en: 'The report was published yesterday.', ar: 'التقرير تنشر أمس.' },
+          { en: 'The decision has been made.', ar: 'القرار اتُخذ.' },
+          { en: 'The results will be announced on Monday.', ar: 'النتائج باش تعلن الاثنين.' },
+        ],
+        note: 'المبني للمجهول: be + التصريف الثالث (was published، has been made، will be announced). نستخدمه لما الفاعل مش مهم أو مش معروف.',
+        quiz: {
+          q: 'اختار الصح: The decision ___ yesterday.',
+          opts: ['was made', 'made', 'was make'],
+          correct: 0,
+          why: 'be + التصريف الثالث: was made.',
+        },
+      },
+      {
+        title: 'تحليل خبر',
+        examples: [
+          { en: 'According to the report, prices rose by five percent.', ar: 'حسب التقرير، الأسعار زادت خمسة بالمئة.' },
+          { en: 'The data suggests a slowdown.', ar: 'البيانات تشير لتباطؤ.' },
+          { en: 'It is not clear yet whether costs will fall.', ar: 'مش واضح لحد الآن إذا التكاليف باش تنزل.' },
+        ],
+        note: 'according to = حسب، suggests = تشير/توحي، it is not clear yet = مش واضح بعد. هذي لغة تحليل حذرة.',
+        quiz: {
+          q: 'شن معنى According to the report؟',
+          opts: ['حسب التقرير', 'ضد التقرير', 'بعد التقرير'],
+          correct: 0,
+          why: 'according to = حسب / نقلاً عن.',
+        },
+      },
+    ],
+  },
+
+  'حل الخلافات': {
+    goal: 'تختلف مع الناس وتحل خلاف بأسلوب دبلوماسي.',
+    steps: [
+      {
+        title: 'تحفّظ دبلوماسي',
+        examples: [
+          { en: 'I am not entirely sure that will work.', ar: 'مش متأكد تماماً إنه هذا باش يمشي.' },
+          { en: 'There may be a better way.', ar: 'يمكن في طريقة أحسن.' },
+          { en: 'We might consider a shorter version.', ar: 'نقدروا نفكروا في نسخة أقصر.' },
+        ],
+        note: 'may, might, could تخفف الكلام. not entirely sure ألطف من I disagree.',
+        quiz: {
+          q: 'ألطف طريقة تعترض؟',
+          opts: ['That will not work.', 'I am not entirely sure that will work.', 'That is wrong.'],
+          correct: 1,
+          why: 'التحفظ يخلي الاعتراض مهني وما يجرحش.',
+        },
+      },
+      {
+        title: 'نحو حل',
+        examples: [
+          { en: 'What would you suggest?', ar: 'شن تقترح؟' },
+          { en: 'Let us find a middle ground.', ar: 'خلّينا نلقوا حل وسط.' },
+          { en: 'Would it be possible to try both?', ar: 'ممكن نجربوا الاثنين؟' },
+        ],
+        note: 'middle ground = حل وسط، would it be possible = صيغة مؤدبة جداً للطلب.',
+        quiz: {
+          q: 'شن معنى middle ground؟',
+          opts: ['حل وسط', 'نقطة ضعف', 'قرار نهائي'],
+          correct: 0,
+          why: 'middle ground = أرضية مشتركة / حل وسط.',
+        },
+      },
+    ],
+  },
+
+  'اكتب مقالاً': {
+    goal: 'تبني فقرة أو مقال قصير بفكرة وأدلة وخاتمة.',
+    steps: [
+      {
+        title: 'بناء الحجة',
+        examples: [
+          { en: 'This essay argues that remote work raises productivity.', ar: 'هذا المقال يبيّن إن الشغل من بعيد يزيد الإنتاجية.' },
+          { en: 'The evidence comes from three studies.', ar: 'الدليل جاي من ثلاث دراسات.' },
+          { en: 'Firstly, secondly, finally.', ar: 'أولاً، ثانياً، أخيراً.' },
+        ],
+        note: 'هيكل المقال: مقدمة فيها الفكرة (argues that)، بعدها أدلة (evidence)، وروابط أولاً/ثانياً/أخيراً.',
+        quiz: {
+          q: 'كيف تعلن فكرة المقال؟',
+          opts: ['This essay argues that…', 'I think maybe…', 'In conclusion…'],
+          correct: 0,
+          why: 'argues that تعلن الحجة بوضوح في المقدمة.',
+        },
+      },
+      {
+        title: 'الخاتمة',
+        examples: [
+          { en: 'In conclusion, the benefits outweigh the costs.', ar: 'في الختام، المنافع أكثر من التكاليف.' },
+          { en: 'The evidence supports this view.', ar: 'الأدلة تدعم هذا الرأي.' },
+          { en: 'Further research is needed.', ar: 'محتاجين بحث أكثر.' },
+        ],
+        note: 'outweigh = تفوق / أكثر من، in conclusion = في الختام، further research = بحث إضافي.',
+        quiz: {
+          q: 'شن معنى outweigh؟',
+          opts: ['تفوق / أكثر من', 'تساوي', 'تقل'],
+          correct: 0,
+          why: 'outweigh = تزن أكثر، أي أهم أو أكبر.',
+        },
+      },
+    ],
+  },
+
+  'دقة المعنى': {
+    goal: 'تختار كلمة دقيقة، وتفرّق بين التحفظ والتوكيد.',
+    steps: [
+      {
+        title: 'التحفظ',
+        examples: [
+          { en: 'To some extent, the criticism is fair.', ar: 'إلى حد ما، الانتقاد عادل.' },
+          { en: 'It could arguably be seen as a success.', ar: 'يمكن القول إنه نجاح.' },
+          { en: 'This is broadly true, with one exception.', ar: 'هذا صحيح بشكل عام، مع استثناء واحد.' },
+        ],
+        note: 'to some extent = إلى حد ما، arguably = يمكن القول / بحجة، broadly = بشكل عام. التحفظ يعطي دقة.',
+        quiz: {
+          q: 'شن معنى arguably؟',
+          opts: ['يمكن القول / بحجة', 'بالتأكيد', 'مستحيل'],
+          correct: 0,
+          why: 'arguably تعني أن الكلام قابل للدفاع عنه، مش حقيقة مطلقة.',
+        },
+      },
+      {
+        title: 'التوكيد',
+        examples: [
+          { en: 'The evidence is unequivocal.', ar: 'الدليل قاطع.' },
+          { en: 'This is undoubtedly the main factor.', ar: 'هذا بلا شك العامل الأساسي.' },
+          { en: 'We must not overlook the risk.', ar: 'ما لازم نغفلوا المخاطرة.' },
+        ],
+        note: 'unequivocal = قاطع، undoubtedly = بلا شك، must not overlook = ما لازم نغفل. التوكيد لما الدليل قوي.',
+        quiz: {
+          q: 'شن معنى undoubtedly؟',
+          opts: ['بلا شك', 'يمكن', 'تقريباً'],
+          correct: 0,
+          why: 'undoubtedly = بلا أي شك.',
+        },
+      },
+    ],
+  },
+
+  'نقاش أكاديمي': {
+    goal: 'تقيّم دراسة أو فكرة نقدياً وبتوازن.',
+    steps: [
+      {
+        title: 'التقييم النقدي',
+        examples: [
+          { en: 'The study has several limitations.', ar: 'الدراسة فيها عدة قيود.' },
+          { en: 'The sample size was relatively small.', ar: 'حجم العينة كان صغير نسبياً.' },
+          { en: 'The findings may not be generalisable.', ar: 'النتائج يمكن ما تتعممش.' },
+        ],
+        note: 'limitations = قيود، sample size = حجم العينة، generalisable = قابل للتعميم. هذي لغة نقد أكاديمي محترم.',
+        quiz: {
+          q: 'شن معنى limitations؟',
+          opts: ['قيود', 'نتائج', 'أهداف'],
+          correct: 0,
+          why: 'limitations = الحدود والقيود على الدراسة.',
+        },
+      },
+      {
+        title: 'وازن النقد',
+        examples: [
+          { en: 'Despite these limitations, the argument is compelling.', ar: 'رغم هذي القيود، الحجة قوية.' },
+          { en: 'The methodology is sound.', ar: 'المنهجية سليمة.' },
+          { en: 'Further research could confirm this.', ar: 'بحث إضافي يمكن يأكد هذا.' },
+        ],
+        note: 'compelling = قوي / مقنع، sound = سليم، methodology = المنهجية.',
+        quiz: {
+          q: 'شن معنى sound في هذا السياق؟',
+          opts: ['سليم / متين', 'صوت', 'ضعيف'],
+          correct: 0,
+          why: 'sound هنا صفة: متين وسليم.',
+        },
+      },
+    ],
+  },
+
+  'تواصل تنفيذي': {
+    goal: 'تتفاوض وتقنع بأسلوب تنفيذي واضح.',
+    steps: [
+      {
+        title: 'التفاوض',
+        examples: [
+          { en: 'Our bottom line is the deadline.', ar: 'خطنا الأحمر هو الموعد النهائي.' },
+          { en: 'We can be flexible on price.', ar: 'نقدروا نكونوا مرنين في السعر.' },
+          { en: 'That is a fair trade-off.', ar: 'هذي مقايضة عادلة.' },
+        ],
+        note: 'bottom line = الحد اللي ما نتنازلوش عنه، flexible = مرن، trade-off = مقايضة.',
+        quiz: {
+          q: 'شن معنى bottom line؟',
+          opts: ['الحد الأدنى اللي ما نتنازلوش عنه', 'آخر سطر', 'السعر'],
+          correct: 0,
+          why: 'bottom line = الحد النهائي في التفاوض.',
+        },
+      },
+      {
+        title: 'الإقناع',
+        examples: [
+          { en: 'This would give us a clear advantage.', ar: 'هذا يعطينا ميزة واضحة.' },
+          { en: 'Let me put it in perspective.', ar: 'خليني نوضحها في سياقها.' },
+          { en: 'What would it take to move forward?', ar: 'شن يلزمنا باش نكمّلوا؟' },
+        ],
+        note: 'advantage = ميزة، put it in perspective = توضيح في السياق، what would it take = شن يلزم.',
+        quiz: {
+          q: 'شن معنى What would it take to move forward؟',
+          opts: ['شن يلزمنا باش نكمّلوا؟', 'علاش نكمّلوا؟', 'وقتاش نبداو؟'],
+          correct: 0,
+          why: 'what would it take = شن الشروط المطلوبة.',
+        },
+      },
+    ],
+  },
+
+  'تراكيب متقدمة': {
+    goal: 'تستخدم جمل وصلية وتراكيب مختصرة وقلب الترتيب.',
+    steps: [
+      {
+        title: 'الجمل الوصلية',
+        examples: [
+          { en: 'The report, which was published in May, raised concerns.', ar: 'التقرير، اللي تنشر في مايو، أثار قلق.' },
+          { en: 'The team that led the project has disbanded.', ar: 'الفريق اللي قاد المشروع تفرّق.' },
+          { en: 'The proposal, whose costs were unclear, was rejected.', ar: 'المقترح، اللي تكاليفه ما كانتش واضحة، رُفض.' },
+        ],
+        note: 'which للأشياء، that للتعريف، whose للملكية. الجملة بين فاصلتين معلومة إضافية.',
+        quiz: {
+          q: 'اختار الصح: The report ___ was published in May raised concerns.',
+          opts: [', which', 'which,', 'who'],
+          correct: 0,
+          why: 'الجملة الإضافية تنفتح بفاصلة وبعدها which.',
+        },
+      },
+      {
+        title: 'الاختزال والقلب',
+        examples: [
+          { en: 'Having finished the review, we submitted the plan.', ar: 'بعد ما خلّصنا المراجعة، قدّمنا الخطة.' },
+          { en: 'Rarely have we seen such growth.', ar: 'نادراً ما شفنا نمو كذا.' },
+          { en: 'Not only did costs fall, but quality improved.', ar: 'مش بس التكاليف نزلت، حتى الجودة تحسّنت.' },
+        ],
+        note: 'Having + التصريف الثالث تختصر «بعد ما». و Rarely / Not only في البداية تقلب ترتيب الفعل: Rarely have we…',
+        quiz: {
+          q: 'اختار الصح: Rarely ___ such growth.',
+          opts: ['have we seen', 'we have seen', 'we seen'],
+          correct: 0,
+          why: 'بعد Rarely في البداية ينقلب الترتيب: have we seen.',
+        },
+      },
+    ],
+  },
+
+  'مشروع الطلاقة': {
+    goal: 'تقدّم عرض متكامل وتجاوب على أسئلة الجمهور.',
+    steps: [
+      {
+        title: 'هيكل العرض',
+        examples: [
+          { en: 'I will begin with the context, then the data, and finish with recommendations.', ar: 'نبدا بالسياق، بعدها البيانات، ونختم بالتوصيات.' },
+          { en: 'This slide shows the key trend.', ar: 'هذي الشريحة تبين الاتجاه الأساسي.' },
+          { en: 'To conclude, three actions follow.', ar: 'في الختام، ثلاث خطوات تتبع.' },
+        ],
+        note: 'هيكل: context سياق، data بيانات، recommendations توصيات. key trend = الاتجاه الأساسي، to conclude = في الختام.',
+        quiz: {
+          q: 'شن معنى recommendations؟',
+          opts: ['توصيات', 'نتائج', 'أسئلة'],
+          correct: 0,
+          why: 'recommendations = التوصيات والاقتراحات.',
+        },
+      },
+      {
+        title: 'أسئلة الجمهور',
+        examples: [
+          { en: 'That is a fair question.', ar: 'هذا سؤال عادل.' },
+          { en: 'Let me come back to you on that.', ar: 'خليني نرجعلك في هذي.' },
+          { en: 'Does that answer your question?', ar: 'هذا يجاوب سؤالك؟' },
+        ],
+        note: 'للأسئلة الصعبة: that is a fair question، و let me come back to you = نرجعلك بعدين.',
+        quiz: {
+          q: 'شن معنى Let me come back to you on that؟',
+          opts: ['نرجعلك في هذي بعدين', 'ما نعرفش', 'ما نجاوبش'],
+          correct: 0,
+          why: 'come back to you = نرد عليك لاحقاً.',
+        },
+      },
+    ],
+  },
+
 };

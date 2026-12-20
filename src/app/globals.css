@@ -340,3 +340,16 @@
 footer .credit{display:block;margin-top:6px;font-size:10.5px;line-height:1.7;color:#8b83b8}
 footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted currentColor}
 .app.dark footer .credit{color:#8f89ad}
+
+/* first-run name screen */
+.name-gate{position:fixed;inset:0;z-index:40;background:linear-gradient(160deg,#f2eefc,#f7f8fc 60%);display:grid;place-items:center;padding:22px}
+.app.dark .name-gate{background:linear-gradient(160deg,#20223a,#171926 60%)}
+.name-gate-card{width:100%;max-width:340px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px 22px;text-align:center;box-shadow:0 20px 50px rgba(29,32,72,.12)}
+.name-gate-brand{font-size:22px;font-weight:700;color:var(--primary);margin-bottom:14px}
+.name-gate-card h1{font-size:20px;margin:0 0 8px}
+.name-gate-card p{font-size:12px;color:var(--muted);line-height:1.7;margin:0 0 16px}
+.name-gate-card input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;font:inherit;font-size:16px;text-align:center;outline:none;background:var(--bg);color:var(--ink)}
+.name-gate-card input:focus{border-color:var(--primary)}
+.name-gate-card .primary-btn{margin-top:14px;background:var(--primary);color:#fff}
+.name-gate-card .primary-btn[disabled]{opacity:.45}
+.name-gate-note{display:block;margin-top:12px;font-size:10.5px;color:var(--muted)}

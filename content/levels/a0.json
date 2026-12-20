@@ -50,7 +50,7 @@
        "ar": "كيف تتهجّى اسمك؟"
       },
       {
-       "en": "M-O-H-A-M-M-E-D",
+       "en": "{{SPELL}}",
        "ar": "إم، أو، إتش، إيه... حرف حرف"
       },
       {
@@ -120,8 +120,8 @@
     {
      "en": "name",
      "ar": "اسم",
-     "example": "My name is Mohammed.",
-     "exAr": "اسمي محمد.",
+     "example": "My name is {{NAME_EN}}.",
+     "exAr": "اسمي {{NAME_AR}}.",
      "category": "الناس"
     },
     {
@@ -180,15 +180,15 @@
       "صباح الخير. شن اسمك، لو سمحت؟"
      ],
      [
-      "My name is Mohammed.",
-      "اسمي محمد."
+      "My name is {{NAME_EN}}.",
+      "اسمي {{NAME_AR}}."
      ],
      [
       "How do you spell that?",
       "كيف تتهجّاه؟"
      ],
      [
-      "M-O-H-A-M-M-E-D.",
+      "{{SPELL}}.",
       "إم، أو، إتش، إيه، إم، إم، إي، دي."
      ]
     ]
@@ -383,8 +383,8 @@
       "صباح الخير. أنا نادية."
      ],
      [
-      "Good morning. I'm Mohammed. Nice to meet you.",
-      "صباح الخير. أنا محمد. تشرفت بمعرفتك."
+      "Good morning. I'm {{NAME_EN}}. Nice to meet you.",
+      "صباح الخير. أنا {{NAME_AR}}. تشرفت بمعرفتك."
      ],
      [
       "Nice to meet you too. How are you?",
@@ -2855,8 +2855,8 @@
      "title": "التعارف الكامل",
      "examples": [
       {
-       "en": "Hello. I'm Mohammed. What's your name?",
-       "ar": "أهلاً. أنا محمد. شن اسمك؟"
+       "en": "Hello. I'm {{NAME_EN}}. What's your name?",
+       "ar": "أهلاً. أنا {{NAME_AR}}. شن اسمك؟"
       },
       {
        "en": "I'm from Libya. Where are you from?",
@@ -3022,12 +3022,12 @@
       "أهلاً. أنا نادية. شن اسمك؟"
      ],
      [
-      "I'm Mohammed. Nice to meet you.",
-      "أنا محمد. تشرفت بمعرفتك."
+      "I'm {{NAME_EN}}. Nice to meet you.",
+      "أنا {{NAME_AR}}. تشرفت بمعرفتك."
      ],
      [
-      "Where are you from, Mohammed?",
-      "من وين أنت يا محمد؟"
+      "Where are you from, {{NAME_EN}}?",
+      "من وين أنت يا {{NAME_AR}}؟"
      ],
      [
       "I'm from Libya. And you?",
@@ -4748,8 +4748,8 @@
      "title": "اتصال بسيط",
      "examples": [
       {
-       "en": "Hello, this is Mohammed.",
-       "ar": "أهلاً، أنا محمد."
+       "en": "Hello, this is {{NAME_EN}}.",
+       "ar": "أهلاً، أنا {{NAME_AR}}."
       },
       {
        "en": "Is Ali there, please?",
@@ -5900,8 +5900,8 @@
      "title": "التعارف كامل",
      "examples": [
       {
-       "en": "Hello. I'm Mohammed. What's your name?",
-       "ar": "أهلاً. أنا محمد. شن اسمك؟"
+       "en": "Hello. I'm {{NAME_EN}}. What's your name?",
+       "ar": "أهلاً. أنا {{NAME_AR}}. شن اسمك؟"
       },
       {
        "en": "I'm from Libya. I live in Tripoli.",

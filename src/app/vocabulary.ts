@@ -2,7 +2,7 @@
 export type Word={en:string,ar:string,example:string,exAr:string,category:string,level:string};
 export const words:Word[]=[
 {en:"letter",ar:"حرف",example:"The letter B is easy.",exAr:"الحرف B سهل.",category:"كلمات مهمة",level:"A0"},
-{en:"name",ar:"اسم",example:"My name is Mohammed.",exAr:"اسمي محمد.",category:"الناس",level:"A0"},
+{en:"name",ar:"اسم",example:"My name is {{NAME_EN}}.",exAr:"اسمي {{NAME_AR}}.",category:"الناس",level:"A0"},
 {en:"spell",ar:"يتهجّى",example:"Spell your name, please.",exAr:"تهجّى اسمك، لو سمحت.",category:"أفعال",level:"A0"},
 {en:"word",ar:"كلمة",example:"This word is new.",exAr:"هذي الكلمة جديدة.",category:"كلمات مهمة",level:"A0"},
 {en:"English",ar:"الإنجليزية",example:"I learn English every day.",exAr:"نتعلّم إنجليزي كل يوم.",category:"العمل والدراسة",level:"A0"},

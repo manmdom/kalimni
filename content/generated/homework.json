@@ -42,7 +42,7 @@
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "كيف تتهجّى اسمك؟",
    "options": [
-    "M-O-H-A-M-M-E-D",
+    "{{SPELL}}",
     "How do you spell your name?",
     "Y"
    ],
@@ -838,7 +838,7 @@
    "options": [
     "That's",
     "expensive",
-    "M-O-H-A-M-M-E-D"
+    "{{SPELL}}"
    ],
    "answer": "expensive",
    "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
@@ -1209,13 +1209,13 @@
   {
    "type": "choice",
    "prompt": "شن معنى هذه الجملة؟",
-   "sentence": "Hello. I'm Mohammed. What's your name?",
+   "sentence": "Hello. I'm {{NAME_EN}}. What's your name?",
    "options": [
     "خُذ. شكراً بزاف.",
-    "أهلاً. أنا محمد. شن اسمك؟",
+    "أهلاً. أنا {{NAME_AR}}. شن اسمك؟",
     "تشرفت بمعرفتك. نشوفك بكرة."
    ],
-   "answer": "أهلاً. أنا محمد. شن اسمك؟",
+   "answer": "أهلاً. أنا {{NAME_AR}}. شن اسمك؟",
    "why": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل."
   },
   {
@@ -2520,13 +2520,13 @@
   {
    "type": "choice",
    "prompt": "شن معنى هذه الجملة؟",
-   "sentence": "Hello. I'm Mohammed. What's your name?",
+   "sentence": "Hello. I'm {{NAME_EN}}. What's your name?",
    "options": [
     "أنا سوّاق. شن شغلك؟",
-    "أهلاً. أنا محمد. شن اسمك؟",
+    "أهلاً. أنا {{NAME_AR}}. شن اسمك؟",
     "عندك مقاس أكبر؟"
    ],
-   "answer": "أهلاً. أنا محمد. شن اسمك؟",
+   "answer": "أهلاً. أنا {{NAME_AR}}. شن اسمك؟",
    "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
   },
   {

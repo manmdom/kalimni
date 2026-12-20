@@ -195,3 +195,25 @@
 .level-open-btn{margin-inline-start:auto;background:rgba(81,69,216,.08);color:var(--primary);border:1px solid rgba(81,69,216,.25);border-radius:999px;font-family:inherit;font-size:11px;font-weight:700;padding:6px 12px;cursor:pointer}
 .level-open-btn:hover{background:rgba(81,69,216,.14)}
 .dark .level-open-btn{background:rgba(138,128,255,.14);color:#b9b3ff;border-color:rgba(138,128,255,.3)}
+
+/* اليوم مراجعة + زر الواجب في صف الدرس */
+.review-card{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid #e7e9f3;border-radius:16px;padding:14px 16px;margin-top:14px;flex-wrap:wrap}
+.review-card-copy{display:flex;flex-direction:column;gap:2px}
+.review-card-copy b{font-size:15px;color:#182033}
+.review-card-copy small{font-size:12px;color:#5a6480}
+.review-card .primary-btn{font-size:13px;padding:9px 16px;display:inline-flex;align-items:center;gap:6px}
+.review-card .primary-btn[disabled]{opacity:.45;cursor:default}
+.review-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.review-en{font-size:23px;font-weight:700;color:#182033;text-align:center;padding:22px 12px;background:#f4f5fb;border-radius:14px;cursor:pointer;line-height:1.5}
+.review-ar{font-size:15px;color:#3c4560;text-align:center;margin-top:10px;display:flex;flex-direction:column;gap:4px}
+.review-ar small{color:#6b7490;font-size:12px}
+.lesson-row-wrap{display:flex;align-items:center;gap:8px}
+.lesson-row-wrap .lesson-row{flex:1}
+.hw-btn{display:inline-flex;align-items:center;gap:4px;background:#f4f5fb;border:1px solid #e7e9f3;color:#5145d8;border-radius:12px;padding:8px 10px;font-size:11px;font-family:inherit;cursor:pointer;white-space:nowrap}
+.hw-btn.done{color:#1f9d63;border-color:#cdeadd;background:#f1fbf5}
+.level-done-chip.pending{background:#fff6e8;color:#a9852a}
+.app.dark .review-card{background:#161b2c;border-color:#242c44}
+.app.dark .review-card-copy b{color:#eef1f8}
+.app.dark .review-en{background:#1b2136;color:#eef1f8}
+.app.dark .hw-btn{background:#1b2136;border-color:#2a3350;color:#a99dff}
+.app.dark .hw-btn.done{color:#5fd39c;border-color:#254d3b;background:#12251c}

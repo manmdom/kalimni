@@ -26,6 +26,40 @@ walk(out);
 files.sort();
 
 const urls = files.map(f => (f === 'index.html' ? BASE : BASE + f));
+
+// Offline starter pack: the first lesson of every level (its PDF plus a handful of
+// audio clips) is precached so the app is usable offline from the first visit.
+// Everything else (other PDFs, other audio) is still cached on demand.
+const slug = (t) => {
+  const b = Buffer.from(t, 'utf8');
+  let h = 2166136261;
+  for (const x of b) { h ^= x; h = Math.imul(h, 16777619) >>> 0; }
+  return h.toString(16).padStart(8, '0');
+};
+const extra = new Set();
+const levelsDir = path.join(root, 'content', 'levels');
+if (fs.existsSync(levelsDir)) {
+  for (const f of fs.readdirSync(levelsDir).sort()) {
+    if (!f.endsWith('.json')) continue;
+    let data;
+    try { data = JSON.parse(fs.readFileSync(path.join(levelsDir, f), 'utf8')); } catch { continue; }
+    const levelId = (data.id || f.replace(/\.json$/, '')).toLowerCase();
+    const lesson = (data.lessons || [])[0];
+    if (!lesson) continue;
+    const lessonId = levelId + '-01';
+    if (fs.existsSync(path.join(out, 'pdf', lessonId + '.pdf'))) extra.add(BASE + 'pdf/' + lessonId + '.pdf');
+    const texts = [];
+    for (const p of (lesson.patterns || []).slice(0, 3)) if (p && p.en) texts.push(p.en);
+    for (const w of (lesson.words || []).slice(0, 3)) if (w && w.en) texts.push(w.en);
+    for (const st of (lesson.steps || []).slice(0, 1)) for (const ex of (st.examples || []).slice(0, 2)) if (ex && ex.en) texts.push(ex.en);
+    for (const t of texts) {
+      const name = slug(t) + '.mp3';
+      if (fs.existsSync(path.join(root, 'audio', name))) extra.add(BASE + 'audio/' + name);
+    }
+  }
+}
+for (const u of extra) if (!urls.includes(u)) urls.push(u);
+console.log('offline starter pack:', extra.size, 'files');
 const hash = crypto.createHash('sha1');
 for (const f of files) {
   const st = fs.statSync(path.join(out, f));

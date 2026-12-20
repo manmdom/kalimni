@@ -287,3 +287,8 @@
 .dark .badge.earned{background:#2c2a1d;border-color:#4c4526}
 .dark .badge small{color:#a2aac0}
 .dark .level-badge{background:var(--surface);border-color:var(--line)}
+
+/* progress backup */
+.backup-row{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0 6px}
+.backup-import{position:relative;cursor:pointer}
+.backup-import input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}

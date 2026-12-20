@@ -102,15 +102,17 @@ self.addEventListener('fetch', event => {
 
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
       try {
         const res = await fetch(req);
         if (res && res.ok) {
-          const cache = await caches.open(CACHE);
           cache.put(SHELL_FALLBACK, res.clone());
+          return res;
         }
-        return res;
+        // 404/500 and friends: fall back to the cached shell instead of a broken page
+        const shell = (await cache.match(SHELL_FALLBACK)) || (await cache.match(req));
+        return shell || res;
       } catch (e) {
-        const cache = await caches.open(CACHE);
         return (await cache.match(SHELL_FALLBACK)) || (await cache.match(req)) || Response.error();
       }
     })());
@@ -126,9 +128,13 @@ self.addEventListener('fetch', event => {
       const key = url.pathname;
       const hit = await cache.match(key);
       if (hit) return hit;
-      const res = await fetch(key);
-      if (res && res.status === 200) { try { await cache.put(key, res.clone()); } catch (e) {} }
-      return res;
+      try {
+        const res = await fetch(key);
+        if (res && res.status === 200) { try { await cache.put(key, res.clone()); } catch (e) {} }
+        return res;
+      } catch (e) {
+        return (await cache.match(key)) || Response.error();
+      }
     })());
     return;
   }
@@ -138,9 +144,13 @@ self.addEventListener('fetch', event => {
       const cache = await caches.open(CACHE);
       const hit = await cache.match(req);
       if (hit) return hit;
-      const res = await fetch(req);
-      if (res && (res.ok || res.type === 'opaque')) cache.put(req, res.clone());
-      return res;
+      try {
+        const res = await fetch(req);
+        if (res && (res.ok || res.type === 'opaque')) { cache.put(req, res.clone()); return res; }
+        return (await cache.match(req)) || res;
+      } catch (e) {
+        return (await cache.match(req)) || Response.error();
+      }
     })());
     return;
   }

@@ -148,78 +148,100 @@ const LEVEL_EN:Record<string,string>={A0:'Beginner',A1:'Elementary',A2:'Pre-Inte
 function certNo(lv:string,name:string,d:Date){const base=name+'|'+lv+'|'+d.toDateString();let h=2166136261;for(const ch of base){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return 'KLM-'+lv+'-'+d.getFullYear()+'-'+String(h%10000).padStart(4,'0')}
 const SIGNATURE_PHOTO:string|null='/kalimni/signature.png'; // his handwritten signature, cut from the photo he sent
 const signatureSvg=(color:string)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120"><g fill="none" stroke="${color}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 78C30 30 52 26 62 62c8 30 18 34 30 6 9-21 22-20 28 6"/><path d="M136 66c8-28 30-26 36 2 5 24-18 28-26 10"/><path d="M196 70c10-30 34-26 40 2 4 22-20 28-28 10"/><path d="M262 64c14-30 38-24 40 4"/><path d="M24 96c78 14 200 12 292-6"/></g><text x="170" y="46" text-anchor="middle" font-family="'IBM Plex Sans Arabic',sans-serif" font-style="italic" font-weight="700" font-size="34" fill="${color}" transform="rotate(-5 170 46)">محمد منصور</text></svg>`;
+const EN_NAMES:Record<string,string>={'محمد':'Mohammed Mansour','محمد منصور':'Mohammed Mansour','mohammed':'Mohammed Mansour','mohamed':'Mohammed Mansour','mohammed mansour':'Mohammed Mansour'};
+const enName=(n:string)=>{const k=n.trim().toLowerCase();if(EN_NAMES[k])return EN_NAMES[k];if(/[A-Za-z]/.test(n))return n;return n};
+const EN_MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function drawSeal(g:CanvasRenderingContext2D,cx:number,cy:number,r:number){
+  g.save();
+  g.fillStyle='#a9852a';
+  g.beginPath();g.moveTo(cx-16,cy+r*0.7);g.lineTo(cx-50,cy+r*1.6);g.lineTo(cx-14,cy+r*1.42);g.closePath();g.fill();
+  g.beginPath();g.moveTo(cx+16,cy+r*0.7);g.lineTo(cx+50,cy+r*1.6);g.lineTo(cx+14,cy+r*1.42);g.closePath();g.fill();
+  const gold=g.createRadialGradient(cx-r*0.35,cy-r*0.35,r*0.1,cx,cy,r*1.05);
+  gold.addColorStop(0,'#fbf0c4');gold.addColorStop(.5,'#e4c56d');gold.addColorStop(1,'#b08e2e');
+  g.fillStyle=gold;g.beginPath();
+  for(let k=0;k<=56;k++){const a=k/56*Math.PI*2;const rr=k%2?r*0.93:r;const x=cx+Math.cos(a)*rr,y=cy+Math.sin(a)*rr;k?g.lineTo(x,y):g.moveTo(x,y)}
+  g.closePath();g.fill();
+  g.strokeStyle='#8d6f22';g.lineWidth=2;g.beginPath();g.arc(cx,cy,r*0.76,0,7);g.stroke();
+  g.textAlign='center';g.fillStyle='#3d2f0c';
+  g.font='700 19px Inter,Helvetica,Arial,sans-serif';g.fillText('KALIMNI',cx,cy-2);
+  g.font='600 10px Inter,Helvetica,Arial,sans-serif';g.fillText('CERTIFIED',cx,cy+16);
+  g.restore();
+}
+function goldRule(g:CanvasRenderingContext2D,cx:number,y:number,w:number){
+  const grad=g.createLinearGradient(cx-w/2,0,cx+w/2,0);
+  grad.addColorStop(0,'rgba(201,162,39,0)');grad.addColorStop(.2,'#c9a227');grad.addColorStop(.8,'#c9a227');grad.addColorStop(1,'rgba(201,162,39,0)');
+  g.strokeStyle=grad;g.lineWidth=2;g.beginPath();g.moveTo(cx-w/2,y);g.lineTo(cx+w/2,y);g.stroke();
+  g.fillStyle='#c9a227';g.beginPath();g.moveTo(cx,y-6);g.lineTo(cx+7,y);g.lineTo(cx,y+6);g.lineTo(cx-7,y);g.closePath();g.fill();
+}
 function Certificate({lv,name}:{lv:string,name:string}){
   const l=levels.find(x=>x.id===lv)||levels[0];
-  const d=new Date();const months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-  const enMonths=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  const ar=(n:number)=>String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+c]);
-  const dateStr=ar(d.getDate())+' '+months[d.getMonth()]+' '+ar(d.getFullYear());
-  const enDate=d.getDate()+' '+enMonths[d.getMonth()]+' '+d.getFullYear();
+  const d=new Date();
+  const enDate=d.getDate()+' '+EN_MONTHS[d.getMonth()]+' '+d.getFullYear();
   const no=certNo(l.id,name,d);
-  const en=LEVEL_EN[l.id]||'';
+  const lvlEn=LEVEL_EN[l.id]||'';
+  const who=enName(name);
   const save=async()=>{
     try{await (document as any).fonts?.ready}catch{}
     const c=document.createElement('canvas');c.width=1080;c.height=1400;const g=c.getContext('2d');if(!g)return;
-    g.fillStyle='#f7f8fc';g.fillRect(0,0,1080,1400);
-    g.fillStyle='#ffffff';g.fillRect(28,28,1024,1344);
-    g.strokeStyle='#5145d8';g.lineWidth=6;g.strokeRect(56,56,968,1288);
-    g.strokeStyle='#c9c4f5';g.lineWidth=2;g.strokeRect(76,76,928,1248);
-    g.fillStyle='#5145d8';[[56,56],[1024,56],[56,1344],[1024,1344]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,9,0,7);g.fill()});
-    // header
-    g.direction='rtl';g.textAlign='center';
-    g.fillStyle='#6459e6';g.font='700 56px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',540,175);
-    g.direction='ltr';
-    g.fillStyle='#8b93a8';g.font='400 22px "Inter",sans-serif';g.fillText('E N G L I S H ,   Y O U R   W A Y',540,212);
-    g.fillStyle='#182033';g.font='700 38px "Inter",sans-serif';g.fillText('CERTIFICATE OF COMPLETION',540,300);
-    g.direction='rtl';
-    g.fillStyle='#5145d8';g.font='600 32px "IBM Plex Sans Arabic",sans-serif';g.fillText('شهادة إتمام مستوى',540,350);
-    g.fillStyle='#5a6480';g.font='400 26px "IBM Plex Sans Arabic",sans-serif';g.fillText('تشهد منصة كَلِّمْني أن',540,425);
-    g.fillStyle='#182033';g.font='700 60px "IBM Plex Sans Arabic",sans-serif';g.fillText(name,540,510);
-    g.fillStyle='#5a6480';g.font='400 25px "IBM Plex Sans Arabic",sans-serif';g.fillText('أكمل بنجاح كل دروس المستوى التالي',540,562);
-    g.fillStyle='#5145d8';g.font='700 92px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(l.id,540,665);
-    g.fillStyle='#182033';g.font='600 32px "IBM Plex Sans Arabic",sans-serif';g.fillText(l.name+' · '+en,540,715);
-    // full english sentence, one LTR line, name and date included
-    g.direction='ltr';g.fillStyle='#5a6480';g.font='400 21px "Inter","IBM Plex Sans Arabic",sans-serif';
-    g.fillText('This is to certify that '+name+' has completed all lessons of level '+l.id+' on '+enDate+'.',540,772);
-    g.strokeStyle='#e3e6f2';g.lineWidth=2;g.beginPath();g.moveTo(150,820);g.lineTo(930,820);g.stroke();
-    // number and date, two separate columns
-    g.direction='ltr';g.fillStyle='#182033';g.font='600 24px "Inter",sans-serif';g.fillText(no,300,900);
-    g.direction='rtl';g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('رقم الشهادة',300,932);
-    g.fillStyle='#182033';g.font='600 24px "IBM Plex Sans Arabic",sans-serif';g.fillText(dateStr,780,900);
-    g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('تاريخ الإصدار',780,932);
-    // signature block (left) and seal (right), no overlap
-    const sigSrc=SIGNATURE_PHOTO?SIGNATURE_PHOTO:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(signatureSvg('#182033'));
-    await new Promise<void>(res=>{const img=new Image();img.onload=()=>{const w=340,h=120,scale=Math.min(330/w,110/h);g.drawImage(img,305-(w*scale)/2,1140-h*scale,w*scale,h*scale);res()};img.onerror=()=>res();img.src=sigSrc});
-    g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('التوقيع · مؤسس كَلِّمْني',305,1184);
-    g.save();g.translate(830,1110);g.rotate(-0.1);
-    g.strokeStyle='#5145d8';g.lineWidth=4;g.beginPath();g.arc(0,0,84,0,7);g.stroke();
-    g.strokeStyle='#a9a2ee';g.lineWidth=2;g.beginPath();g.arc(0,0,68,0,7);g.stroke();
-    g.fillStyle='#5145d8';g.font='700 32px "IBM Plex Sans Arabic",sans-serif';g.textAlign='center';g.fillText('كَلِّمْني',0,-8);
-    g.fillStyle='#7b74d9';g.font='400 15px "Inter",sans-serif';g.fillText('CERTIFIED',0,22);
-    g.fillStyle='#9aa1b5';g.font='400 13px "Inter",sans-serif';g.fillText(no,0,44);
-    g.restore();
-    g.textAlign='center';g.fillStyle='#8b93a8';g.font='400 17px "IBM Plex Sans Arabic",sans-serif';
-    g.fillText('شهادة صادرة من منصة كَلِّمْني لتعلّم الإنجليزية — لا تمثّل أي جهة أكاديمية معتمدة',540,1250);
-    g.direction='ltr';g.fillText('kalimni.github.io',540,1278);
+    const navy=g.createLinearGradient(0,0,1080,1400);navy.addColorStop(0,'#101a30');navy.addColorStop(1,'#1d2a4a');
+    g.fillStyle=navy;g.fillRect(0,0,1080,1400);
+    g.strokeStyle='#c9a227';g.lineWidth=3;g.strokeRect(34,34,1012,1332);
+    g.strokeStyle='rgba(201,162,39,.45)';g.lineWidth=1.5;g.strokeRect(48,48,984,1304);
+    g.fillStyle='#fbf9f4';g.fillRect(84,84,912,1232);
+    g.strokeStyle='#c9a227';g.lineWidth=2;g.strokeRect(100,100,880,1200);
+    g.strokeStyle='rgba(201,162,39,.4)';g.lineWidth=1;g.strokeRect(110,110,860,1180);
+    // corner diamonds
+    g.fillStyle='#c9a227';[[100,100],[980,100],[100,1300],[980,1300]].forEach(([x,y])=>{g.beginPath();g.moveTo(x,y-9);g.lineTo(x+9,y);g.lineTo(x,y+9);g.lineTo(x-9,y);g.closePath();g.fill()});
+    g.textAlign='center';
+    g.fillStyle='#5145d8';g.font='700 44px Inter,Helvetica,Arial,sans-serif';g.fillText('KALIMNI',540,205);
+    g.fillStyle='#8d97ad';g.font='500 13px Inter,Helvetica,Arial,sans-serif';g.fillText('E N G L I S H ,   Y O U R   W A Y',540,238);
+    goldRule(g,540,282,420);
+    g.fillStyle='#16203a';g.font='700 62px Georgia,"Times New Roman",serif';g.fillText('CERTIFICATE',540,382);
+    g.fillStyle='#a9852a';g.font='600 20px Inter,Helvetica,Arial,sans-serif';g.fillText('O F   C O M P L E T I O N',540,420);
+    goldRule(g,540,458,420);
+    g.fillStyle='#5b6478';g.font='italic 24px Georgia,"Times New Roman",serif';g.fillText('This is to certify that',540,522);
+    g.fillStyle='#16203a';g.font='italic 66px Georgia,"Times New Roman",serif';g.fillText(who,540,610);
+    g.strokeStyle='rgba(201,162,39,.7)';g.lineWidth=1.5;g.beginPath();g.moveTo(320,640);g.lineTo(760,640);g.stroke();
+    g.fillStyle='#5b6478';g.font='italic 22px Georgia,"Times New Roman",serif';g.fillText('has successfully completed all lessons of',540,700);
+    g.fillStyle='#16203a';g.font='700 44px Inter,Helvetica,Arial,sans-serif';g.fillText('LEVEL '+l.id,540,772);
+    g.fillStyle='#a9852a';g.font='600 22px Inter,Helvetica,Arial,sans-serif';g.fillText(lvlEn.toUpperCase(),540,808);
+    g.fillStyle='#5b6478';g.font='italic 22px Georgia,"Times New Roman",serif';g.fillText('on '+enDate,540,858);
+    // signature
+    const sigSrc=SIGNATURE_PHOTO?SIGNATURE_PHOTO:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(signatureSvg('#16203a'));
+    await new Promise<void>(res=>{const img=new Image();img.onload=()=>{const hh=98,ww=img.width*(hh/img.height);g.drawImage(img,540-ww/2,1038-hh,ww,hh);res()};img.onerror=()=>res();img.src=sigSrc});
+    g.strokeStyle='#c9a227';g.lineWidth=1.5;g.beginPath();g.moveTo(400,1046);g.lineTo(680,1046);g.stroke();
+    g.fillStyle='#5b6478';g.font='500 14px Inter,Helvetica,Arial,sans-serif';g.fillText('MOHAMMED MANSOUR · FOUNDER, KALIMNI',540,1074);
+    drawSeal(g,846,1010,62);
+    g.fillStyle='#16203a';g.font='600 18px Inter,Helvetica,Arial,sans-serif';g.fillText(no,250,1010);
+    g.fillStyle='#8d97ad';g.font='500 12px Inter,Helvetica,Arial,sans-serif';g.fillText('CERTIFICATE No.',250,1032);
+    g.fillStyle='#8d97ad';g.font='400 15px Inter,Helvetica,Arial,sans-serif';
+    g.fillText('Issued by the Kalimni platform · Not an accredited academic body',540,1200);
+    g.fillStyle='#a9852a';g.font='500 13px Inter,Helvetica,Arial,sans-serif';g.fillText('kalimni.github.io',540,1228);
     const a=document.createElement('a');a.download='kalimni-certificate-'+l.id+'.png';a.href=c.toDataURL('image/png');a.click();
   };
-  return <div className="cert-wrap">
-    <div className="cert-card">
-      <div className="cert-inner">
-        <div className="cert-brand">كَلِّمْني<small>ENGLISH, YOUR WAY</small></div>
-        <div className="cert-en">CERTIFICATE OF COMPLETION</div>
-        <div className="cert-title">شهادة إتمام مستوى</div>
-        <p className="cert-line">تشهد منصة كَلِّمْني أن</p>
-        <div className="cert-name">{name}</div>
-        <p className="cert-line">أكمل بنجاح كل دروس المستوى التالي</p>
-        <div className="cert-level">{l.id}</div>
-        <div className="cert-level-name">{l.name} · {en}</div>
-        <div className="cert-meta"><div><b>{no}</b><small>رقم الشهادة</small></div><div><b>{dateStr}</b><small>تاريخ الإصدار</small></div></div>
-        <div className="cert-foot">
-          <div className="cert-sign"><img className="cert-sign-img" alt="توقيع" src={SIGNATURE_PHOTO?SIGNATURE_PHOTO:"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(signatureSvg("#182033"))}/><small>التوقيع · مؤسس كَلِّمْني</small></div>
-          <div className="cert-seal">كَلِّمْني<small>CERTIFIED</small></div>
+  return <div className="cert-wrap" dir="ltr">
+    <div className="cert-frame">
+      <div className="cert-sheet">
+        <div className="cert-brand-en">KALIMNI</div>
+        <div className="cert-brand-sub">ENGLISH, YOUR WAY</div>
+        <div className="cert-gold-rule"><i/></div>
+        <div className="cert-head">CERTIFICATE</div>
+        <div className="cert-head-sub">OF COMPLETION</div>
+        <div className="cert-gold-rule"><i/></div>
+        <p className="cert-present">This is to certify that</p>
+        <div className="cert-name-en">{who}</div>
+        <div className="cert-name-rule"/>
+        <p className="cert-present">has successfully completed all lessons of</p>
+        <div className="cert-level-en">LEVEL {l.id}</div>
+        <div className="cert-level-sub">{lvlEn.toUpperCase()}</div>
+        <p className="cert-present">on {enDate}</p>
+        <div className="cert-sign-col"><img className="cert-sign-img" alt="signature" src={SIGNATURE_PHOTO?SIGNATURE_PHOTO:"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(signatureSvg("#16203a"))}/><small>MOHAMMED MANSOUR · FOUNDER, KALIMNI</small></div>
+        <div className="cert-bottom">
+          <div className="cert-col"><b>{no}</b><small>CERTIFICATE No.</small></div>
+          <div className="cert-seal-en">KALIMNI<small>CERTIFIED</small></div>
         </div>
-        <p className="cert-note">شهادة صادرة من منصة كَلِّمْني — لا تمثّل جهة أكاديمية معتمدة</p>
+        <p className="cert-disc">Issued by the Kalimni platform · Not an accredited academic body</p>
+        <p className="cert-site">kalimni.github.io</p>
       </div>
     </div>
     <button className="primary-btn full" onClick={save}>حفظ الشهادة كصورة</button>

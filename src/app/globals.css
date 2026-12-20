@@ -139,3 +139,36 @@
 .cert-wrap{padding-top:6px}
 .cert-sign-img{width:150px;height:auto;display:block;margin:0 auto 2px}
 .cert-sign-img{height:74px;width:auto;display:block;margin:0 auto 2px}
+
+/* ornamental English certificate */
+.cert-wrap{padding-top:6px}
+.cert-frame{background:linear-gradient(160deg,#101a30,#1d2a4a);border-radius:16px;padding:9px;border:2px solid #c9a227}
+.cert-sheet{background:#fbf9f4;border:2px solid #c9a227;border-radius:8px;padding:20px 16px 16px;text-align:center;box-shadow:inset 0 0 0 1px rgba(201,162,39,.4)}
+.cert-brand-en{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:2px;color:var(--primary)}
+.cert-brand-sub{font-family:Inter,Helvetica,Arial,sans-serif;font-size:7px;letter-spacing:2.4px;color:#8d97ad;margin-top:2px}
+.cert-gold-rule{position:relative;height:12px;margin:10px 0}
+.cert-gold-rule:before{content:"";position:absolute;left:12%;right:12%;top:6px;height:1px;background:linear-gradient(90deg,transparent,#c9a227 20%,#c9a227 80%,transparent)}
+.cert-gold-rule i{position:absolute;left:50%;top:1px;width:9px;height:9px;margin-left:-4.5px;background:#c9a227;transform:rotate(45deg)}
+.cert-head{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:27px;letter-spacing:3px;color:#16203a;line-height:1.1}
+.cert-head-sub{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:600;font-size:10px;letter-spacing:3px;color:#a9852a;margin-top:2px}
+.cert-present{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:12px;color:#5b6478;margin:9px 0 0}
+.cert-name-en{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:27px;color:#16203a;margin:4px 0 6px;line-height:1.15}
+.cert-name-rule{height:1px;margin:0 auto 8px;width:62%;background:linear-gradient(90deg,transparent,#c9a227,transparent)}
+.cert-level-en{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:700;font-size:20px;letter-spacing:2px;color:#16203a;margin-top:6px}
+.cert-level-sub{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:600;font-size:10px;letter-spacing:2px;color:#a9852a;margin-top:1px}
+.cert-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:6px;margin-top:16px;border-top:1px solid rgba(201,162,39,.45);padding-top:10px}
+.cert-col{text-align:left;flex:0 0 auto}
+.cert-col b{display:block;font-family:Inter,Helvetica,Arial,sans-serif;font-size:9px;color:#16203a;letter-spacing:.3px}
+.cert-col small{font-family:Inter,Helvetica,Arial,sans-serif;font-size:6.5px;letter-spacing:1px;color:#8d97ad}
+.cert-sign-col{flex:1;text-align:center}
+.cert-sign-col .cert-sign-img{height:46px;width:auto;margin:0 auto 1px;display:block}
+.cert-sign-col small{font-family:Inter,Helvetica,Arial,sans-serif;font-size:6.5px;letter-spacing:.8px;color:#5b6478}
+.cert-seal-en{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fbf0c4,#e4c56d 55%,#b08e2e);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#3d2f0c;font-family:Inter,Helvetica,Arial,sans-serif;font-weight:700;font-size:8px;letter-spacing:.4px;box-shadow:0 0 0 2px #fbf9f4,0 0 0 3.5px #b08e2e}
+.cert-seal-en small{font-size:5px;letter-spacing:1px;font-weight:600}
+.cert-disc{font-family:Inter,Helvetica,Arial,sans-serif;font-size:7px;color:#8d97ad;margin:12px 0 0;line-height:1.6}
+.cert-site{font-family:Inter,Helvetica,Arial,sans-serif;font-size:7px;letter-spacing:1px;color:#a9852a;margin:2px 0 0}
+.dark .cert-sheet{background:#f7f5ef}
+.cert-sign-col{margin-top:14px;border-top:1px solid rgba(201,162,39,.45);padding-top:10px}
+.cert-sign-col .cert-sign-img{height:58px}
+.cert-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:10px;border-top:none;padding-top:0}
+.cert-col b{font-size:9.5px}

@@ -67,7 +67,7 @@ export function ReviewToday() {
 
       <section className={styles.card} aria-labelledby="due-list-title">
         <h2 id="due-list-title" className={styles.cardTitle}>
-          المستحق توا: {formatNumber(dueItems.length)}
+          باقي {formatNumber(dueItems.length)} عنصر
         </h2>
 
         {dueItems.length > 0 ? (
@@ -165,8 +165,7 @@ export function ReviewToday() {
           </div>
 
           <p className={styles.muted}>
-            أول مرة: «عرفتها» ترجع بعد 3 أيام، و«سهلة» بعد أسبوع، و«صعبة»
-            ترجع بعد 10 دقايق في نفس الجلسة. بعدها تكبر الفترات حسب تذكّرك.
+            «عرفتها» ترجع بعد 3 أيام، و«سهلة» بعد أسبوع، و«صعبة» بعد شوية في نفس الجلسة.
           </p>
         </section>
       ) : null}

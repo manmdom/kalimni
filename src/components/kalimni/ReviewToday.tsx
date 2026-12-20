@@ -67,7 +67,7 @@ export function ReviewToday() {
 
       <section className={styles.card} aria-labelledby="due-list-title">
         <h2 id="due-list-title" className={styles.cardTitle}>
-          باقي {formatNumber(dueItems.length)} عنصر
+          باقي {dueItems.length === 1 ? 'عنصر واحد' : dueItems.length === 2 ? 'عنصرين' : formatNumber(dueItems.length) + ' عناصر'}
         </h2>
 
         {dueItems.length > 0 ? (

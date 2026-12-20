@@ -52,12 +52,14 @@ let stepsWalked = 0;
 const START = parseInt(process.env.START || '0', 10);
 const COUNT = parseInt(process.env.COUNT || String(data.lessons.length), 10);
 for (let i = START; i < Math.min(data.lessons.length, START + COUNT); i++) {
+  console.error(`[review] lesson ${i + 1}/${data.lessons.length}`);
   const L = data.lessons[i];
   const row = rows.nth(i);
   const rowText = await row.innerText();
   if (!rowText.includes(L.title)) add('lessons', `row ${i + 1}`, `expected "${L.title}", got "${rowText.replace(/\n/g, ' | ').slice(0, 80)}"`);
   if (!rowText.includes(String(L.minutes))) add('lessons', `row ${i + 1}`, `minutes ${L.minutes} not shown`);
-  await row.click();
+  const clicked = await row.click({ timeout: 4000 }).then(() => true).catch(() => false);
+  if (!clicked) { add('lessons', L.title, 'row is locked, could not open'); continue; }
   await p.waitForSelector('.lesson-modal', { timeout: 8000 }).catch(() => null);
   const modalTag = await p.locator('.lesson-modal-top .tag').innerText().catch(() => '');
   if (!modalTag.includes(LV)) {
@@ -114,7 +116,13 @@ for (let i = START; i < Math.min(data.lessons.length, START + COUNT); i++) {
   const doneText = await p.locator('.modal').innerText().catch(() => '');
   if (!/XP|أحسنت|كمّلت|خلصت/.test(doneText)) add('lesson', L.title, `completion modal not shown: "${doneText.slice(0, 60)}"`);
   await p.locator('.done-modal .primary-btn').click();
-  await p.waitForSelector('.modal .lesson-modal-top', { timeout: 8000 });
+  const hwOpened = await p.waitForSelector('.modal .lesson-modal-top', { timeout: 8000 }).then(() => true).catch(() => false);
+  if (!hwOpened) {
+    add('homework', L.title, 'homework modal did not open after completion: ' + (await p.locator('.modal').first().innerText().catch(() => 'no modal')).replace(/\n/g, ' ').slice(0, 120));
+    await p.locator('.modal-close').first().click().catch(() => {});
+    await p.waitForTimeout(150);
+    continue;
+  }
   for (const it of HW[L.title] || []) {
     if (it.type === 'order') {
       const words = it.answer.split(' ');
@@ -140,7 +148,7 @@ for (let i = START; i < Math.min(data.lessons.length, START + COUNT); i++) {
     await p.waitForTimeout(60);
   }
   const hwText = await p.locator('.modal').innerText();
-  if (!/نجحت في الواجب/.test(hwText)) add('homework', L.title, 'homework did not pass during the walk: ' + hwText.slice(0, 60));
+  if (!/نجحت في الواجب/.test(hwText)) { add('homework', L.title, 'homework did not pass during the walk: ' + hwText.replace(/\n/g, ' | ').slice(0, 200)); console.error('[hw-fail] ' + L.title + ' :: ' + hwText.replace(/\n/g, ' | ').slice(0, 300)); }
   await p.locator('.dialogue-actions button').first().click();
   await p.waitForTimeout(250);
   if (await p.locator('.modal').count()) { await p.locator('.modal-close').first().click().catch(() => {}); await p.waitForTimeout(150); }

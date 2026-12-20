@@ -1,0 +1,5235 @@
+{
+ "الحروف والأصوات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "B",
+   "options": [
+    "مكسور.",
+    "اسمها «بي»، وصوتها في الكلمة «ب»",
+    "يقدر يحكي ثلاث لغات."
+   ],
+   "answer": "اسمها «بي»، وصوتها في الكلمة «ب»",
+   "why": "الإنجليزية فيها ٢٦ حرفاً: ٥ متحركة (a, e, i, o, u) والباقي سواكن. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب». الحروف المتحركة هي اللي تعطي الكلمة صوتها الطويل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "E"
+   ],
+   "answer": "E",
+   "why": "الإنجليزية فيها ٢٦ حرفاً: ٥ متحركة (a, e, i, o, u) والباقي سواكن. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب». الحروف المتحركة هي اللي تعطي الكلمة صوتها الطويل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___",
+   "options": [
+    "Y"
+   ],
+   "answer": "Y",
+   "why": "الإنجليزية فيها ٢٦ حرفاً: ٥ متحركة (a, e, i, o, u) والباقي سواكن. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب». الحروف المتحركة هي اللي تعطي الكلمة صوتها الطويل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كيف تتهجّى اسمك؟",
+   "options": [
+    "Could you open the window?",
+    "How do you spell your name?",
+    "Is he a student?"
+   ],
+   "answer": "How do you spell your name?",
+   "why": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "M-O-H-A-M-M-E-D"
+   ],
+   "answer": "M-O-H-A-M-M-E-D",
+   "why": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Can you spell that, ___",
+   "options": [
+    "you",
+    "please",
+    "spell"
+   ],
+   "answer": "please",
+   "why": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ممكن تتهجّاه، لو سمحت؟",
+   "options": [
+    "How much is it? — It's five dinars.",
+    "Can you spell that, please?",
+    "one book — two books"
+   ],
+   "answer": "Can you spell that, please?",
+   "why": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين."
+  }
+ ],
+ "أهلاً وسهلاً": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Good morning.",
+   "options": [
+    "هذا القميص صغير بزاف.",
+    "صباح الخير (من الصبح للظهر)",
+    "هو أرخص فندق هنا."
+   ],
+   "answer": "صباح الخير (من الصبح للظهر)",
+   "why": "Hello تنفع أي وقت وفي أي موقف، وهي الأسهل. Good morning من الصبح للظهر، Good afternoon بعد الظهر للعصر، Good evening بعد العصر. Good night ما هي تحية، هي «تصبح على خير» قبل النوم."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "afternoon",
+    "Good"
+   ],
+   "answer": "Good afternoon",
+   "why": "Hello تنفع أي وقت وفي أي موقف، وهي الأسهل. Good morning من الصبح للظهر، Good afternoon بعد الظهر للعصر، Good evening بعد العصر. Good night ما هي تحية، هي «تصبح على خير» قبل النوم."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Good ___",
+   "options": [
+    "Good",
+    "evening"
+   ],
+   "answer": "evening",
+   "why": "Hello تنفع أي وقت وفي أي موقف، وهي الأسهل. Good morning من الصبح للظهر، Good afternoon بعد الظهر للعصر، Good evening بعد العصر. Good night ما هي تحية، هي «تصبح على خير» قبل النوم."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كيف حالك؟",
+   "options": [
+    "I'd like a room with a view.",
+    "It's half past six.",
+    "How are you?"
+   ],
+   "answer": "How are you?",
+   "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "thank",
+    "you",
+    "fine,",
+    "I'm"
+   ],
+   "answer": "I'm fine, thank you",
+   "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Not bad, ___ And you",
+   "options": [
+    "And",
+    "thanks.",
+    "you"
+   ],
+   "answer": "thanks.",
+   "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما بأس، شكراً. وأنت؟",
+   "options": [
+    "I'd like a room with a view.",
+    "It's half past six.",
+    "Not bad, thanks. And you?"
+   ],
+   "answer": "Not bad, thanks. And you?",
+   "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+  }
+ ],
+ "من أنا؟": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I am a student.",
+   "options": [
+    "باب، شباك",
+    "كيف حالك؟",
+    "أنا طالب."
+   ],
+   "answer": "أنا طالب.",
+   "why": "فعل be يتغير مع الضمير: I am، you are، he/she/it is، we/they are. في الكلام نختصره: I'm، you're، he's، she's. ما نقولش I is ولا he are."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "my",
+    "friend",
+    "are",
+    "You"
+   ],
+   "answer": "You are my friend",
+   "why": "فعل be يتغير مع الضمير: I am، you are، he/she/it is، we/they are. في الكلام نختصره: I'm، you're، he's، she's. ما نقولش I is ولا he are."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She is a ___",
+   "options": [
+    "is",
+    "a",
+    "doctor"
+   ],
+   "answer": "doctor",
+   "why": "فعل be يتغير مع الضمير: I am، you are، he/she/it is، we/they are. في الكلام نختصره: I'm، you're، he's، she's. ما نقولش I is ولا he are."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أنا مش من مصر.",
+   "options": [
+    "He works in a factory.",
+    "I'm not from Egypt.",
+    "Turn left."
+   ],
+   "answer": "I'm not from Egypt.",
+   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "isn't",
+    "a",
+    "doctor",
+    "He"
+   ],
+   "answer": "He isn't a doctor",
+   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They ___ here",
+   "options": [
+    "here",
+    "aren't",
+    "They"
+   ],
+   "answer": "aren't",
+   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هم مش هنا.",
+   "options": [
+    "Turn left.",
+    "He works in a factory.",
+    "They aren't here."
+   ],
+   "answer": "They aren't here.",
+   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+  }
+ ],
+ "الأرقام والسن": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "zero, one, two, three",
+   "options": [
+    "الصعود يبدا الساعة ستة ونص.",
+    "ماشيين للبحر.",
+    "صفر، واحد، اثنين، ثلاثة"
+   ],
+   "answer": "صفر، واحد، اثنين، ثلاثة",
+   "why": "أول اثنعش رقم تحفظهم بالسمع. انتبه: three فيها صوت «ث»، وeight ما فيها صوت «غ»: تنطق «إيت». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "eight,",
+    "ten",
+    "nine,",
+    "seven,"
+   ],
+   "answer": "seven, eight, nine, ten",
+   "why": "أول اثنعش رقم تحفظهم بالسمع. انتبه: three فيها صوت «ث»، وeight ما فيها صوت «غ»: تنطق «إيت». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ twelve",
+   "options": [
+    "twelve",
+    "eleven,"
+   ],
+   "answer": "eleven,",
+   "why": "أول اثنعش رقم تحفظهم بالسمع. انتبه: three فيها صوت «ث»، وeight ما فيها صوت «غ»: تنطق «إيت». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "١٣، ١٤، ١٥",
+   "options": [
+    "We want to travel in April.",
+    "thirteen, fourteen, fifteen",
+    "go — went, see — saw, eat — ate"
+   ],
+   "answer": "thirteen, fourteen, fifteen",
+   "why": "الأرقام من ١٣ لـ١٩ تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل ٢١ تنكتب بشرطة: twenty-one."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "thirty,",
+    "twenty,",
+    "forty"
+   ],
+   "answer": "twenty, thirty, forty",
+   "why": "الأرقام من ١٣ لـ١٩ تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل ٢١ تنكتب بشرطة: twenty-one."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "twenty-one, ___ one hundred",
+   "options": [
+    "hundred",
+    "twenty-one,",
+    "ninety-nine,"
+   ],
+   "answer": "ninety-nine,",
+   "why": "الأرقام من ١٣ لـ١٩ تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل ٢١ تنكتب بشرطة: twenty-one."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "٢١، ٩٩، ١٠٠",
+   "options": [
+    "We want to travel in April.",
+    "go — went, see — saw, eat — ate",
+    "twenty-one, ninety-nine, one hundred"
+   ],
+   "answer": "twenty-one, ninety-nine, one hundred",
+   "why": "الأرقام من ١٣ لـ١٩ تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل ٢١ تنكتب بشرطة: twenty-one."
+  }
+ ],
+ "الألوان والأشياء": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "red, blue, green",
+   "options": [
+    "ممكن تعيد، لو سمحت؟",
+    "يقدر يطبخ؟",
+    "أحمر، أزرق، أخضر"
+   ],
+   "answer": "أحمر، أزرق، أخضر",
+   "why": "اللون يجي قبل الاسم: a red car، ما نقولش a car red. وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "white,",
+    "yellow",
+    "black,"
+   ],
+   "answer": "black, white, yellow",
+   "why": "اللون يجي قبل الاسم: a red car، ما نقولش a car red. وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ grey, orange",
+   "options": [
+    "orange",
+    "brown,",
+    "grey,"
+   ],
+   "answer": "brown,",
+   "why": "اللون يجي قبل الاسم: a red car، ما نقولش a car red. وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا قلم (قريب مني).",
+   "options": [
+    "milk, rice, sugar",
+    "Britain — British",
+    "This is a pen."
+   ],
+   "answer": "This is a pen.",
+   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "a",
+    "car",
+    "That"
+   ],
+   "answer": "That is a car",
+   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "This is an ___",
+   "options": [
+    "is",
+    "This",
+    "apple"
+   ],
+   "answer": "apple",
+   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذه تفاحة.",
+   "options": [
+    "milk, rice, sugar",
+    "This is an apple.",
+    "Britain — British"
+   ],
+   "answer": "This is an apple.",
+   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+  }
+ ],
+ "البلدان والجنسيات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Where are you from?",
+   "options": [
+    "بكم؟ — خمسة دينار.",
+    "من وين أنت؟",
+    "في مناشف؟"
+   ],
+   "answer": "من وين أنت؟",
+   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "from",
+    "Libya",
+    "I'm"
+   ],
+   "answer": "I'm from Libya",
+   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She is from ___",
+   "options": [
+    "She",
+    "Egypt",
+    "from"
+   ],
+   "answer": "Egypt",
+   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ليبيا — ليبي",
+   "options": [
+    "a phone, a key, a pen",
+    "You too.",
+    "Libya — Libyan"
+   ],
+   "answer": "Libya — Libyan",
+   "why": "البلد اسم، والجنسية صفة تبدأ بحرف كبير: Libya / Libyan. أغلب الجنسيات تنتهي بـ-ian أو -ish أو -ese، وما فيهاش قاعدة واحدة، فتحفظها مع البلد."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "Egyptian",
+    "Egypt",
+    "—"
+   ],
+   "answer": "Egypt — Egyptian",
+   "why": "البلد اسم، والجنسية صفة تبدأ بحرف كبير: Libya / Libyan. أغلب الجنسيات تنتهي بـ-ian أو -ish أو -ese، وما فيهاش قاعدة واحدة، فتحفظها مع البلد."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ — British",
+   "options": [
+    "British",
+    "Britain",
+    "—"
+   ],
+   "answer": "Britain",
+   "why": "البلد اسم، والجنسية صفة تبدأ بحرف كبير: Libya / Libyan. أغلب الجنسيات تنتهي بـ-ian أو -ish أو -ese، وما فيهاش قاعدة واحدة، فتحفظها مع البلد."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بريطانيا — بريطاني",
+   "options": [
+    "You too.",
+    "Britain — British",
+    "a phone, a key, a pen"
+   ],
+   "answer": "Britain — British",
+   "why": "البلد اسم، والجنسية صفة تبدأ بحرف كبير: Libya / Libyan. أغلب الجنسيات تنتهي بـ-ian أو -ish أو -ese، وما فيهاش قاعدة واحدة، فتحفظها مع البلد."
+  }
+ ],
+ "عائلتي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "mother, father",
+   "options": [
+    "هذي الفاتورة.",
+    "أنت صاحبي.",
+    "أم، أب"
+   ],
+   "answer": "أم، أب",
+   "why": "mother وfather رسميتين، وفي الكلام اليومي mum وdad. brother أخ أو أخو، وsister أخت. son ابنك أنت، وdaughter بنتك."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "sister",
+    "brother,"
+   ],
+   "answer": "brother, sister",
+   "why": "mother وfather رسميتين، وفي الكلام اليومي mum وdad. brother أخ أو أخو، وsister أخت. son ابنك أنت، وdaughter بنتك."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "son, ___",
+   "options": [
+    "son,",
+    "daughter"
+   ],
+   "answer": "daughter",
+   "why": "mother وfather رسميتين، وفي الكلام اليومي mum وdad. brother أخ أو أخو، وsister أخت. son ابنك أنت، وdaughter بنتك."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا أبوي.",
+   "options": [
+    "zero, one, two, three",
+    "This is my father.",
+    "Hello. I'm Mohammed. What's your name?"
+   ],
+   "answer": "This is my father.",
+   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "this",
+    "your",
+    "sister",
+    "Is"
+   ],
+   "answer": "Is this your sister",
+   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Her ___ is Sara",
+   "options": [
+    "is",
+    "Sara",
+    "name"
+   ],
+   "answer": "name",
+   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اسمها سارة.",
+   "options": [
+    "zero, one, two, three",
+    "Hello. I'm Mohammed. What's your name?",
+    "Her name is Sara."
+   ],
+   "answer": "Her name is Sara.",
+   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+  }
+ ],
+ "الأيام والشهور والوقت": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Sunday, Monday, Tuesday",
+   "options": [
+    "أهلاً. أنا محمد. شن اسمك؟",
+    "الأحد، الاثنين، الثلاثاء",
+    "المحل يفتح الساعة تسعة."
+   ],
+   "answer": "الأحد، الاثنين، الثلاثاء",
+   "why": "أيام الأسبوع تبدأ بحرف كبير دائماً. في ليبيا الأسبوع يبدأ بالسبت أو الأحد حسب الجهة، لكن في الإنجليزية عادةً يبدأ الأحد. on + اليوم: on Monday."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "Thursday",
+    "Wednesday,"
+   ],
+   "answer": "Wednesday, Thursday",
+   "why": "أيام الأسبوع تبدأ بحرف كبير دائماً. في ليبيا الأسبوع يبدأ بالسبت أو الأحد حسب الجهة، لكن في الإنجليزية عادةً يبدأ الأحد. on + اليوم: on Monday."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Friday, ___",
+   "options": [
+    "Friday,",
+    "Saturday"
+   ],
+   "answer": "Saturday",
+   "why": "أيام الأسبوع تبدأ بحرف كبير دائماً. في ليبيا الأسبوع يبدأ بالسبت أو الأحد حسب الجهة، لكن في الإنجليزية عادةً يبدأ الأحد. on + اليوم: on Monday."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يناير، فبراير، مارس",
+   "options": [
+    "eleven, twelve",
+    "January, February, March",
+    "This one is cheap."
+   ],
+   "answer": "January, February, March",
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "May,",
+    "April,",
+    "June"
+   ],
+   "answer": "April, May, June",
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "July, August, ___",
+   "options": [
+    "July,",
+    "September",
+    "August,"
+   ],
+   "answer": "September",
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يوليو، أغسطس، سبتمبر",
+   "options": [
+    "eleven, twelve",
+    "This one is cheap.",
+    "July, August, September"
+   ],
+   "answer": "July, August, September",
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+  }
+ ],
+ "في المقهى": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I'd like a coffee, please.",
+   "options": [
+    "شن اسمك؟",
+    "نبي قهوة، لو سمحت.",
+    "بكم؟ — خمسة دينار."
+   ],
+   "answer": "نبي قهوة، لو سمحت.",
+   "why": "I'd like معناها «نبي» بأدب، وهي أرقى من I want. معناها I would like. الـplease تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "please",
+    "a",
+    "I",
+    "Can",
+    "tea,",
+    "have"
+   ],
+   "answer": "Can I have a tea, please",
+   "why": "I'd like معناها «نبي» بأدب، وهي أرقى من I want. معناها I would like. الـplease تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "A glass of ___ please",
+   "options": [
+    "glass",
+    "water,",
+    "please"
+   ],
+   "answer": "water,",
+   "why": "I'd like معناها «نبي» بأدب، وهي أرقى من I want. معناها I would like. الـplease تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بالحليب، لو سمحت.",
+   "options": [
+    "I've got two brothers.",
+    "What time is good for you?",
+    "With milk, please."
+   ],
+   "answer": "With milk, please.",
+   "why": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "sugar,",
+    "Without",
+    "please"
+   ],
+   "answer": "Without sugar, please",
+   "why": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "One ___ and two teas, please",
+   "options": [
+    "and",
+    "teas,",
+    "coffee"
+   ],
+   "answer": "coffee",
+   "why": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قهوة واحدة وشايين، لو سمحت.",
+   "options": [
+    "I've got two brothers.",
+    "What time is good for you?",
+    "One coffee and two teas, please."
+   ],
+   "answer": "One coffee and two teas, please.",
+   "why": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
+  }
+ ],
+ "الأسعار والأعداد": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "twenty, thirty, forty",
+   "options": [
+    "اسمها «إي»، وصوتها «إ» قصيرة",
+    "٢٠، ٣٠، ٤٠",
+    "عندك خوات؟"
+   ],
+   "answer": "٢٠، ٣٠، ٤٠",
+   "why": "العشرات كلها تنتهي بـ-ty، والفرق بينها في البداية فقط. المركب مثل ٢٥ = twenty-five، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "sixty,",
+    "fifty,",
+    "seventy"
+   ],
+   "answer": "fifty, sixty, seventy",
+   "why": "العشرات كلها تنتهي بـ-ty، والفرق بينها في البداية فقط. المركب مثل ٢٥ = twenty-five، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ ninety, one hundred",
+   "options": [
+    "one",
+    "ninety,",
+    "eighty,"
+   ],
+   "answer": "eighty,",
+   "why": "العشرات كلها تنتهي بـ-ty، والفرق بينها في البداية فقط. المركب مثل ٢٥ = twenty-five، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بكم هذا؟",
+   "options": [
+    "Where are you from?",
+    "The cat is under the chair.",
+    "How much is this?"
+   ],
+   "answer": "How much is this?",
+   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "forty-five",
+    "dinars",
+    "It's"
+   ],
+   "answer": "It's forty-five dinars",
+   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "That's ___",
+   "options": [
+    "That's",
+    "expensive"
+   ],
+   "answer": "expensive",
+   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا غالي.",
+   "options": [
+    "The cat is under the chair.",
+    "That's expensive.",
+    "Where are you from?"
+   ],
+   "answer": "That's expensive.",
+   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+  }
+ ],
+ "الأشياء اليومية والجمع": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a phone, a key, a pen",
+   "options": [
+    "كتاب واحد — كتابين",
+    "تلفون، مفتاح، قلم",
+    "كيلو طماطم"
+   ],
+   "answer": "تلفون، مفتاح، قلم",
+   "why": "كل هذي أشياء نستخدمها كل يوم. قبل الاسم المفرد نستخدم a: a pen. glasses دايم جمع لأنها قطعتين، فما نقولش a glasses."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "book,",
+    "a",
+    "a",
+    "bottle",
+    "bag,",
+    "a"
+   ],
+   "answer": "a book, a bag, a bottle",
+   "why": "كل هذي أشياء نستخدمها كل يوم. قبل الاسم المفرد نستخدم a: a pen. glasses دايم جمع لأنها قطعتين، فما نقولش a glasses."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a wallet, ___ a charger",
+   "options": [
+    "a",
+    "glasses,",
+    "charger"
+   ],
+   "answer": "glasses,",
+   "why": "كل هذي أشياء نستخدمها كل يوم. قبل الاسم المفرد نستخدم a: a pen. glasses دايم جمع لأنها قطعتين، فما نقولش a glasses."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كتاب واحد — كتابين",
+   "options": [
+    "You too.",
+    "one book — two books",
+    "How do I get to the post office?"
+   ],
+   "answer": "one book — two books",
+   "why": "الجمع غالباً بزيادة s. لو الكلمة تنتهي بـs, sh, ch, x نزيد es: boxes. ولو تنتهي بحرف ساكن + y نقلبها ies: city — cities."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "box",
+    "—",
+    "boxes",
+    "one",
+    "three"
+   ],
+   "answer": "one box — three boxes",
+   "why": "الجمع غالباً بزيادة s. لو الكلمة تنتهي بـs, sh, ch, x نزيد es: boxes. ولو تنتهي بحرف ساكن + y نقلبها ies: city — cities."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "one key — ___ keys",
+   "options": [
+    "keys",
+    "four",
+    "—"
+   ],
+   "answer": "four",
+   "why": "الجمع غالباً بزيادة s. لو الكلمة تنتهي بـs, sh, ch, x نزيد es: boxes. ولو تنتهي بحرف ساكن + y نقلبها ies: city — cities."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مفتاح — أربع مفاتيح",
+   "options": [
+    "You too.",
+    "one key — four keys",
+    "How do I get to the post office?"
+   ],
+   "answer": "one key — four keys",
+   "why": "الجمع غالباً بزيادة s. لو الكلمة تنتهي بـs, sh, ch, x نزيد es: boxes. ولو تنتهي بحرف ساكن + y نقلبها ies: city — cities."
+  }
+ ],
+ "الصفات البسيطة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "big / small",
+   "options": [
+    "ممكن شاي، لو سمحت؟",
+    "كم عمرك؟",
+    "كبير / صغير"
+   ],
+   "answer": "كبير / صغير",
+   "why": "الصفة تجي قبل الاسم: a big house. أو بعد فعل be: The house is big. الصفة ما تتغير مع الجمع: two big houses، ما نقولش bigs."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "/",
+    "hot",
+    "cold"
+   ],
+   "answer": "hot / cold",
+   "why": "الصفة تجي قبل الاسم: a big house. أو بعد فعل be: The house is big. الصفة ما تتغير مع الجمع: two big houses، ما نقولش bigs."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ / old",
+   "options": [
+    "old",
+    "/",
+    "new"
+   ],
+   "answer": "new",
+   "why": "الصفة تجي قبل الاسم: a big house. أو بعد فعل be: The house is big. الصفة ما تتغير مع الجمع: two big houses، ما نقولش bigs."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الشاي حار بزاف.",
+   "options": [
+    "Could you open the window?",
+    "The tea is very hot.",
+    "Egypt — Egyptian"
+   ],
+   "answer": "The tea is very hot.",
+   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "room",
+    "quite",
+    "small",
+    "The",
+    "is"
+   ],
+   "answer": "The room is quite small",
+   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's a ___ cold today",
+   "options": [
+    "today",
+    "little",
+    "cold"
+   ],
+   "answer": "little",
+   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الجو بارد شوية اليوم.",
+   "options": [
+    "Egypt — Egyptian",
+    "Could you open the window?",
+    "It's a little cold today."
+   ],
+   "answer": "It's a little cold today.",
+   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+  }
+ ],
+ "أفعالي اليومية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I work in an office.",
+   "options": [
+    "خمسة وأربعين دينار.",
+    "نشتغل في مكتب.",
+    "ما ندخّنش."
+   ],
+   "answer": "نشتغل في مكتب.",
+   "why": "مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "breakfast",
+    "home",
+    "eat",
+    "I",
+    "at"
+   ],
+   "answer": "I eat breakfast at home",
+   "why": "مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I drink tea in the ___",
+   "options": [
+    "tea",
+    "in",
+    "morning"
+   ],
+   "answer": "morning",
+   "why": "مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نتعلّم إنجليزي في الليل.",
+   "options": [
+    "drink — drank, buy — bought, come — came",
+    "I study English at night.",
+    "Nice talking to you."
+   ],
+   "answer": "I study English at night.",
+   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "early",
+    "I",
+    "sleep"
+   ],
+   "answer": "I sleep early",
+   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I go to ___ by car",
+   "options": [
+    "by",
+    "work",
+    "car"
+   ],
+   "answer": "work",
+   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نمشي للشغل بالعربية.",
+   "options": [
+    "Nice talking to you.",
+    "I go to work by car.",
+    "drink — drank, buy — bought, come — came"
+   ],
+   "answer": "I go to work by car.",
+   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+  }
+ ],
+ "الأوامر والطلبات في الصف": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Open your book.",
+   "options": [
+    "بالحليب، لو سمحت.",
+    "عادةً تسوق، بس اليوم تمشي.",
+    "افتح كتابك."
+   ],
+   "answer": "افتح كتابك.",
+   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "repeat",
+    "Listen",
+    "and"
+   ],
+   "answer": "Listen and repeat",
+   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ your name",
+   "options": [
+    "name",
+    "Write",
+    "your"
+   ],
+   "answer": "Write",
+   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ممكن تعيد، لو سمحت؟",
+   "options": [
+    "Could you help me, please?",
+    "Could you repeat that, please?",
+    "Yes, we do. / No, we don't."
+   ],
+   "answer": "Could you repeat that, please?",
+   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "you",
+    "more",
+    "slowly",
+    "Can",
+    "speak"
+   ],
+   "answer": "Can you speak more slowly",
+   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Could you help me, ___",
+   "options": [
+    "me,",
+    "please",
+    "help"
+   ],
+   "answer": "please",
+   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ممكن تعاوني، لو سمحت؟",
+   "options": [
+    "played — «بلايد» بصوت d",
+    "The market is near.",
+    "Could you help me, please?"
+   ],
+   "answer": "Could you help me, please?",
+   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+  }
+ ],
+ "أول محادثة كاملة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Hello. I'm Mohammed. What's your name?",
+   "options": [
+    "كيف تتهجّى اسمك؟",
+    "أهلاً. أنا محمد. شن اسمك؟",
+    "وين نلقاه؟"
+   ],
+   "answer": "أهلاً. أنا محمد. شن اسمك؟",
+   "why": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "are",
+    "Where",
+    "Libya.",
+    "from",
+    "from",
+    "I'm",
+    "you"
+   ],
+   "answer": "I'm from Libya. Where are you from",
+   "why": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Nice to meet you. See you ___",
+   "options": [
+    "See",
+    "you.",
+    "tomorrow"
+   ],
+   "answer": "tomorrow",
+   "why": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نبي قهوة بالحليب، لو سمحت.",
+   "options": [
+    "Can you spell that, please?",
+    "Do you have a larger size?",
+    "I'd like a coffee with milk, please."
+   ],
+   "answer": "I'd like a coffee with milk, please.",
+   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "much",
+    "is",
+    "it?",
+    "It's",
+    "—",
+    "dinars",
+    "five",
+    "How"
+   ],
+   "answer": "How much is it? — It's five dinars",
+   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Here you are. ___ you very much",
+   "options": [
+    "you",
+    "Thank",
+    "are."
+   ],
+   "answer": "Thank",
+   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "خُذ. شكراً بزاف.",
+   "options": [
+    "I want to take a tour of the old city.",
+    "Here you are. Thank you very much.",
+    "one mouse — two mice"
+   ],
+   "answer": "Here you are. Thank you very much.",
+   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+  }
+ ],
+ "الملابس والأحجام": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a shirt, a T-shirt",
+   "options": [
+    "خُذ. شكراً بزاف.",
+    "قميص، تي شيرت",
+    "كيف نوصل لمكتب البريد؟"
+   ],
+   "answer": "قميص، تي شيرت",
+   "why": "trousers وshoes وsocks دايم جمع في الإنجليزية، حتى لو تقصد قطعة واحدة. ما نقولش a trousers، نقول a pair of trousers (زوج بنطلون)."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "jacket",
+    "trousers,",
+    "a"
+   ],
+   "answer": "trousers, a jacket",
+   "why": "trousers وshoes وsocks دايم جمع في الإنجليزية، حتى لو تقصد قطعة واحدة. ما نقولش a trousers، نقول a pair of trousers (زوج بنطلون)."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ socks",
+   "options": [
+    "socks",
+    "shoes,"
+   ],
+   "answer": "shoes,",
+   "why": "trousers وshoes وsocks دايم جمع في الإنجليزية، حتى لو تقصد قطعة واحدة. ما نقولش a trousers، نقول a pair of trousers (زوج بنطلون)."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "شن مقاسك؟",
+   "options": [
+    "eleven, twelve",
+    "What size are you?",
+    "one mouse — two mice"
+   ],
+   "answer": "What size are you?",
+   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "a",
+    "I'm",
+    "medium"
+   ],
+   "answer": "I'm a medium",
+   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Do you have a ___ size",
+   "options": [
+    "size",
+    "larger",
+    "a"
+   ],
+   "answer": "larger",
+   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عندك مقاس أكبر؟",
+   "options": [
+    "eleven, twelve",
+    "one mouse — two mice",
+    "Do you have a larger size?"
+   ],
+   "answer": "Do you have a larger size?",
+   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+  }
+ ],
+ "في البيت": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a kitchen, a bedroom",
+   "options": [
+    "أحد عشر، اثنا عشر",
+    "مطبخ، غرفة نوم",
+    "نشوف إنها فكرة مليحة."
+   ],
+   "answer": "مطبخ، غرفة نوم",
+   "why": "كل غرفة لها اسم مركب أحياناً: bedroom من bed + room. living room هي الصالة اللي نقعدوا فيها. bathroom فيها الحمام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "bathroom,",
+    "a",
+    "living",
+    "room",
+    "a"
+   ],
+   "answer": "a bathroom, a living room",
+   "why": "كل غرفة لها اسم مركب أحياناً: bedroom من bed + room. living room هي الصالة اللي نقعدوا فيها. bathroom فيها الحمام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a door, a ___",
+   "options": [
+    "a",
+    "window",
+    "a"
+   ],
+   "answer": "window",
+   "why": "كل غرفة لها اسم مركب أحياناً: bedroom من bed + room. living room هي الصالة اللي نقعدوا فيها. bathroom فيها الحمام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "المفاتيح على الطاولة.",
+   "options": [
+    "Yes, I am. / No, I'm not.",
+    "The keys are on the table.",
+    "There is a fridge and a washing machine."
+   ],
+   "answer": "The keys are on the table.",
+   "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "cat",
+    "the",
+    "chair",
+    "The",
+    "under",
+    "is"
+   ],
+   "answer": "The cat is under the chair",
+   "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "My ___ is in my bag",
+   "options": [
+    "is",
+    "phone",
+    "in"
+   ],
+   "answer": "phone",
+   "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تلفوني في شنطتي.",
+   "options": [
+    "Yes, I am. / No, I'm not.",
+    "My phone is in my bag.",
+    "There is a fridge and a washing machine."
+   ],
+   "answer": "My phone is in my bag.",
+   "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+  }
+ ],
+ "الجسم والوجه": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a head, a face, hair",
+   "options": [
+    "يشبه أبوه.",
+    "راس، وجه، شعر",
+    "نشوفك الساعة ستة."
+   ],
+   "answer": "راس، وجه، شعر",
+   "why": "hair ما تُجمع في هذا المعنى: my hair is black. an eye لأنها تبدأ بصوت متحرك، وa head لأنها تبدأ بساكن."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "mouth",
+    "a",
+    "nose,",
+    "an",
+    "eye,",
+    "a"
+   ],
+   "answer": "an eye, a nose, a mouth",
+   "why": "hair ما تُجمع في هذا المعنى: my hair is black. an eye لأنها تبدأ بصوت متحرك، وa head لأنها تبدأ بساكن."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a ___ an arm, a leg",
+   "options": [
+    "an",
+    "arm,",
+    "hand,"
+   ],
+   "answer": "hand,",
+   "why": "hair ما تُجمع في هذا المعنى: my hair is black. an eye لأنها تبدأ بصوت متحرك، وa head لأنها تبدأ بساكن."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عندي صداع.",
+   "options": [
+    "a lawyer, an accountant",
+    "I have a headache.",
+    "Is she from Tunisia?"
+   ],
+   "answer": "I have a headache.",
+   "why": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "head",
+    "hurts",
+    "My"
+   ],
+   "answer": "My head hurts",
+   "why": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ a pain in my back",
+   "options": [
+    "a",
+    "have",
+    "back"
+   ],
+   "answer": "have",
+   "why": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عندي وجع في ظهري.",
+   "options": [
+    "a lawyer, an accountant",
+    "Is she from Tunisia?",
+    "I have a pain in my back."
+   ],
+   "answer": "I have a pain in my back.",
+   "why": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+  }
+ ],
+ "الجو والفصول": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It's hot today.",
+   "options": [
+    "ممكن تتهجّاه، لو سمحت؟",
+    "هذا أبوي.",
+    "الجو حار اليوم."
+   ],
+   "answer": "الجو حار اليوم.",
+   "why": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "morning",
+    "the",
+    "in",
+    "It's",
+    "cold"
+   ],
+   "answer": "It's cold in the morning",
+   "why": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's very nice ___",
+   "options": [
+    "very",
+    "nice",
+    "today"
+   ],
+   "answer": "today",
+   "why": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الصيف، الشتا",
+   "options": [
+    "You need to sleep more.",
+    "summer, winter",
+    "I like this song."
+   ],
+   "answer": "summer, winter",
+   "why": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "autumn",
+    "spring,"
+   ],
+   "answer": "spring, autumn",
+   "why": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's hot in ___",
+   "options": [
+    "It's",
+    "summer",
+    "hot"
+   ],
+   "answer": "summer",
+   "why": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الجو حار في الصيف.",
+   "options": [
+    "I like this song.",
+    "It's hot in summer.",
+    "You need to sleep more."
+   ],
+   "answer": "It's hot in summer.",
+   "why": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer."
+  }
+ ],
+ "وسائل المواصلات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a bus, a car, a taxi",
+   "options": [
+    "كيف تتهجّى اسمك؟",
+    "قداش سكر تحتاج؟",
+    "حافلة، عربية، تاكسي"
+   ],
+   "answer": "حافلة، عربية، تاكسي",
+   "why": "وسيلة النقل بعد by تكون بلا a: by bus، by car، by taxi. لكن لما نقول شي معين نستخدم a: I take a bus at eight."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "plane,",
+    "train,",
+    "a",
+    "boat",
+    "a",
+    "a"
+   ],
+   "answer": "a plane, a train, a boat",
+   "why": "وسيلة النقل بعد by تكون بلا a: by bus، by car، by taxi. لكن لما نقول شي معين نستخدم a: I take a bus at eight."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a bicycle, a ___",
+   "options": [
+    "a",
+    "motorbike",
+    "bicycle,"
+   ],
+   "answer": "motorbike",
+   "why": "وسيلة النقل بعد by تكون بلا a: by bus، by car، by taxi. لكن لما نقول شي معين نستخدم a: I take a bus at eight."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ياخذ عشر دقايق.",
+   "options": [
+    "Yes, I am. / No, I'm not.",
+    "It takes ten minutes.",
+    "E"
+   ],
+   "answer": "It takes ten minutes.",
+   "why": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "airport",
+    "here",
+    "far",
+    "from",
+    "The",
+    "is"
+   ],
+   "answer": "The airport is far from here",
+   "why": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The ___ is near",
+   "options": [
+    "is",
+    "market",
+    "The"
+   ],
+   "answer": "market",
+   "why": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "السوق قريب.",
+   "options": [
+    "E",
+    "The market is near.",
+    "Yes, I am. / No, I'm not."
+   ],
+   "answer": "The market is near.",
+   "why": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+  }
+ ],
+ "الأكل والشرب": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "bread, rice, pasta",
+   "options": [
+    "بنغازي أحر من طرابلس في الصيف.",
+    "ما عنديش عربية.",
+    "خبز، أرز، مكرونة"
+   ],
+   "answer": "خبز، أرز، مكرونة",
+   "why": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "fish",
+    "chicken,",
+    "meat,"
+   ],
+   "answer": "chicken, meat, fish",
+   "why": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ fruit, salad",
+   "options": [
+    "salad",
+    "fruit,",
+    "vegetables,"
+   ],
+   "answer": "vegetables,",
+   "why": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نحب السمك.",
+   "options": [
+    "Egypt — Egyptian",
+    "I like fish.",
+    "Can you spell that, please?"
+   ],
+   "answer": "I like fish.",
+   "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "like",
+    "coffee",
+    "don't",
+    "I"
+   ],
+   "answer": "I don't like coffee",
+   "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ tea very much",
+   "options": [
+    "tea",
+    "like",
+    "very"
+   ],
+   "answer": "like",
+   "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نحب الشاي بزاف.",
+   "options": [
+    "Egypt — Egyptian",
+    "Can you spell that, please?",
+    "I like tea very much."
+   ],
+   "answer": "I like tea very much.",
+   "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+  }
+ ],
+ "الحيوانات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a cat, a dog",
+   "options": [
+    "كتاب واحد — كتابين",
+    "هو خمسة وثلاثين.",
+    "قطة، كلب"
+   ],
+   "answer": "قطة، كلب",
+   "why": "الحيوان في الإنجليزية نستخدم له it إذا ما نعرفوش جنسه: It's a cat. لو نعرفوه نستخدم he/she."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "bird,",
+    "fish",
+    "a",
+    "a"
+   ],
+   "answer": "a bird, a fish",
+   "why": "الحيوان في الإنجليزية نستخدم له it إذا ما نعرفوش جنسه: It's a cat. لو نعرفوه نستخدم he/she."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a ___ a cow, a sheep",
+   "options": [
+    "sheep",
+    "a",
+    "horse,"
+   ],
+   "answer": "horse,",
+   "why": "الحيوان في الإنجليزية نستخدم له it إذا ما نعرفوش جنسه: It's a cat. لو نعرفوه نستخدم he/she."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "سمكة — سمكتين",
+   "options": [
+    "This is a pen.",
+    "one fish — two fish",
+    "How do you spell your name?"
+   ],
+   "answer": "one fish — two fish",
+   "why": "بعض الجموع ما تاخذ s: fish، sheep. وبعضها يتغير كامل: mouse — mice، child — children. تُحفظ حفظ."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "—",
+    "three",
+    "sheep",
+    "one",
+    "sheep"
+   ],
+   "answer": "one sheep — three sheep",
+   "why": "بعض الجموع ما تاخذ s: fish، sheep. وبعضها يتغير كامل: mouse — mice، child — children. تُحفظ حفظ."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "one ___ — two mice",
+   "options": [
+    "two",
+    "mouse",
+    "mice"
+   ],
+   "answer": "mouse",
+   "why": "بعض الجموع ما تاخذ s: fish، sheep. وبعضها يتغير كامل: mouse — mice، child — children. تُحفظ حفظ."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "فار — فارين",
+   "options": [
+    "This is a pen.",
+    "one mouse — two mice",
+    "How do you spell your name?"
+   ],
+   "answer": "one mouse — two mice",
+   "why": "بعض الجموع ما تاخذ s: fish، sheep. وبعضها يتغير كامل: mouse — mice، child — children. تُحفظ حفظ."
+  }
+ ],
+ "المشاعر والحاجات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I'm happy.",
+   "options": [
+    "المكتب الجديد أكثر حداثة.",
+    "خروف — ثلاثة خرفان",
+    "أنا مبسوط."
+   ],
+   "answer": "أنا مبسوط.",
+   "why": "المشاعر تاخذ فعل be: I'm happy. ما نقولش I have happy. happy مبسوط، tired تعبان، sad حزين، angry غضبان."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "tired",
+    "I'm"
+   ],
+   "answer": "I'm tired",
+   "why": "المشاعر تاخذ فعل be: I'm happy. ما نقولش I have happy. happy مبسوط، tired تعبان، sad حزين، angry غضبان."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ sad",
+   "options": [
+    "sad",
+    "I'm"
+   ],
+   "answer": "I'm",
+   "why": "المشاعر تاخذ فعل be: I'm happy. ما نقولش I have happy. happy مبسوط، tired تعبان، sad حزين، angry غضبان."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أنا جيعان.",
+   "options": [
+    "milk, rice, sugar",
+    "I am a student.",
+    "I'm hungry."
+   ],
+   "answer": "I'm hungry.",
+   "why": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "thirsty",
+    "I'm"
+   ],
+   "answer": "I'm thirsty",
+   "why": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I'm very ___",
+   "options": [
+    "very",
+    "tired",
+    "I'm"
+   ],
+   "answer": "tired",
+   "why": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أنا تعبان بزاف.",
+   "options": [
+    "milk, rice, sugar",
+    "I'm very tired.",
+    "I am a student."
+   ],
+   "answer": "I'm very tired.",
+   "why": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية."
+  }
+ ],
+ "التلفون والعنوان": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "What's your phone number?",
+   "options": [
+    "بعد إذنك، وين الصيدلية؟",
+    "شن رقم تلفونك؟",
+    "ممكن منشفة، لو سمحت؟"
+   ],
+   "answer": "شن رقم تلفونك؟",
+   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "091",
+    "234",
+    "5678",
+    "It's"
+   ],
+   "answer": "It's 091 234 5678",
+   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "My ___ is in your phone",
+   "options": [
+    "is",
+    "your",
+    "number"
+   ],
+   "answer": "number",
+   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "وين تسكن؟",
+   "options": [
+    "Good morning.",
+    "Where do you live?",
+    "I'd like to return this shirt."
+   ],
+   "answer": "Where do you live?",
+   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "Street",
+    "Omar",
+    "Mukhtar",
+    "I",
+    "live",
+    "in"
+   ],
+   "answer": "I live in Omar Mukhtar Street",
+   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "My house is near the ___",
+   "options": [
+    "house",
+    "mosque",
+    "is"
+   ],
+   "answer": "mosque",
+   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بيتي قريب من الجامع.",
+   "options": [
+    "Excuse me, where is the bank?",
+    "My house is near the mosque.",
+    "Friday, Saturday"
+   ],
+   "answer": "My house is near the mosque.",
+   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+  }
+ ],
+ "العائلة الكبيرة والأصدقاء": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "an uncle, an aunt",
+   "options": [
+    "تشتغل في مستشفى.",
+    "عم أو خال، عمّة أو خالة",
+    "نبي قهوة بالحليب، لو سمحت."
+   ],
+   "answer": "عم أو خال، عمّة أو خالة",
+   "why": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين uncle، وكذلك aunt للعمة والخالة. cousin للولد أو البنت معاً."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "cousin",
+    "a"
+   ],
+   "answer": "a cousin",
+   "why": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين uncle، وكذلك aunt للعمة والخالة. cousin للولد أو البنت معاً."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a ___ a grandmother",
+   "options": [
+    "grandmother",
+    "grandfather,",
+    "a"
+   ],
+   "answer": "grandfather,",
+   "why": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين uncle، وكذلك aunt للعمة والخالة. cousin للولد أو البنت معاً."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عمه يسكن في بنغازي.",
+   "options": [
+    "For the main course, chicken and rice.",
+    "His uncle lives in Benghazi.",
+    "apples, eggs, bottles"
+   ],
+   "answer": "His uncle lives in Benghazi.",
+   "why": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "doctor",
+    "a",
+    "is",
+    "Her",
+    "cousin"
+   ],
+   "answer": "Her cousin is a doctor",
+   "why": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Their ___ is old",
+   "options": [
+    "old",
+    "Their",
+    "grandfather"
+   ],
+   "answer": "grandfather",
+   "why": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "جدهم كبير في السن.",
+   "options": [
+    "apples, eggs, bottles",
+    "Their grandfather is old.",
+    "For the main course, chicken and rice."
+   ],
+   "answer": "Their grandfather is old.",
+   "why": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+  }
+ ],
+ "في المحل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Do you have this in blue?",
+   "options": [
+    "الربيع أحسن فصل هنا.",
+    "عندك هذا بالأزرق؟",
+    "خمسة وأربعين دينار."
+   ],
+   "answer": "عندك هذا بالأزرق؟",
+   "why": "السؤال Do you have...? والجواب القصير Yes, we do / No, we don't. ما نجاوبوش بـYes, we have. في المحل البائع يقول we يعني المحل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "you",
+    "a",
+    "have",
+    "size",
+    "bigger",
+    "Do"
+   ],
+   "answer": "Do you have a bigger size",
+   "why": "السؤال Do you have...? والجواب القصير Yes, we do / No, we don't. ما نجاوبوش بـYes, we have. في المحل البائع يقول we يعني المحل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Yes, we do. / No, we ___",
+   "options": [
+    "we",
+    "/",
+    "don't"
+   ],
+   "answer": "don't",
+   "why": "السؤال Do you have...? والجواب القصير Yes, we do / No, we don't. ما نجاوبوش بـYes, we have. في المحل البائع يقول we يعني المحل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ندور على شاحن.",
+   "options": [
+    "a waiter, a farmer, a cleaner",
+    "Can I have a tea, please?",
+    "I'm looking for a charger."
+   ],
+   "answer": "I'm looking for a charger.",
+   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "my",
+    "phone",
+    "for",
+    "It's"
+   ],
+   "answer": "It's for my phone",
+   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ can I find it",
+   "options": [
+    "I",
+    "it",
+    "Where"
+   ],
+   "answer": "Where",
+   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "وين نلقاه؟",
+   "options": [
+    "a waiter, a farmer, a cleaner",
+    "Where can I find it?",
+    "Can I have a tea, please?"
+   ],
+   "answer": "Where can I find it?",
+   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+  }
+ ],
+ "يسار ويمين": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Where is the bank?",
+   "options": [
+    "الجو حار اليوم.",
+    "وين المصرف؟",
+    "هو طالب؟"
+   ],
+   "answer": "وين المصرف؟",
+   "why": "السؤال يبدأ بـExcuse me عشان تلفت النظر بأدب، وبعدها Where is...? للمفرد. للجمع Where are...?"
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "me,",
+    "is",
+    "the",
+    "pharmacy",
+    "where",
+    "Excuse"
+   ],
+   "answer": "Excuse me, where is the pharmacy",
+   "why": "السؤال يبدأ بـExcuse me عشان تلفت النظر بأدب، وبعدها Where is...? للمفرد. للجمع Where are...?"
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Is it ___ here",
+   "options": [
+    "Is",
+    "near",
+    "it"
+   ],
+   "answer": "near",
+   "why": "السؤال يبدأ بـExcuse me عشان تلفت النظر بأدب، وبعدها Where is...? للمفرد. للجمع Where are...?"
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "خُذ يسار.",
+   "options": [
+    "He hasn't got any brothers.",
+    "Hello, this is Mohammed.",
+    "Turn left."
+   ],
+   "answer": "Turn left.",
+   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "light",
+    "at",
+    "the",
+    "Turn",
+    "right",
+    "traffic"
+   ],
+   "answer": "Turn right at the traffic light",
+   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Go ___ ahead",
+   "options": [
+    "ahead",
+    "straight",
+    "Go"
+   ],
+   "answer": "straight",
+   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "امشي على طول.",
+   "options": [
+    "Hello, this is Mohammed.",
+    "Go straight ahead.",
+    "He hasn't got any brothers."
+   ],
+   "answer": "Go straight ahead.",
+   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+  }
+ ],
+ "المواعيد وساعات العمل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The shop opens at nine.",
+   "options": [
+    "كيف تتهجّى اسمك؟",
+    "المحل يفتح الساعة تسعة.",
+    "المصرف جنب الجامع."
+   ],
+   "answer": "المحل يفتح الساعة تسعة.",
+   "why": "opens at + الساعة، on + اليوم. closed on Friday يعني مقفول أيام الجمعة. open (فعل) و open (صفة) نفس الكلمة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "at",
+    "eight",
+    "closes",
+    "It"
+   ],
+   "answer": "It closes at eight",
+   "why": "opens at + الساعة، on + اليوم. closed on Friday يعني مقفول أيام الجمعة. open (فعل) و open (صفة) نفس الكلمة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's ___ on Friday",
+   "options": [
+    "It's",
+    "closed",
+    "on"
+   ],
+   "answer": "closed",
+   "why": "opens at + الساعة، on + اليوم. closed on Friday يعني مقفول أيام الجمعة. open (فعل) و open (صفة) نفس الكلمة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نقدر ناخذ موعد يوم الاثنين؟",
+   "options": [
+    "My father watches the news.",
+    "This one is better than that one.",
+    "Can I have an appointment on Monday?"
+   ],
+   "answer": "Can I have an appointment on Monday?",
+   "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "for",
+    "good",
+    "is",
+    "you",
+    "time",
+    "What"
+   ],
+   "answer": "What time is good for you",
+   "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Ten ___ is fine",
+   "options": [
+    "is",
+    "fine",
+    "o'clock"
+   ],
+   "answer": "o'clock",
+   "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الساعة عشرة مليحة.",
+   "options": [
+    "My father watches the news.",
+    "This one is better than that one.",
+    "Ten o'clock is fine."
+   ],
+   "answer": "Ten o'clock is fine.",
+   "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+  }
+ ],
+ "أسئلة التعارف الموسعة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "What's your job?",
+   "options": [
+    "هي من مصر.",
+    "٨٠، ٩٠، ١٠٠",
+    "شن شغلك؟"
+   ],
+   "answer": "شن شغلك؟",
+   "why": "What's your job? والجواب I'm a + المهنة. Where do you work? والجواب I work at/in + المكان. ما نقولش My job is driver بلا a."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "driver",
+    "I'm",
+    "a"
+   ],
+   "answer": "I'm a driver",
+   "why": "What's your job? والجواب I'm a + المهنة. Where do you work? والجواب I work at/in + المكان. ما نقولش My job is driver بلا a."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ do you work",
+   "options": [
+    "you",
+    "Where",
+    "work"
+   ],
+   "answer": "Where",
+   "why": "What's your job? والجواب I'm a + المهنة. Where do you work? والجواب I work at/in + المكان. ما نقولش My job is driver بلا a."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "شن لونك المفضل؟",
+   "options": [
+    "bread, rice, pasta",
+    "What's your favourite colour?",
+    "I'm fine, thank you."
+   ],
+   "answer": "What's your favourite colour?",
+   "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "favourite",
+    "food",
+    "your",
+    "What's"
+   ],
+   "answer": "What's your favourite food",
+   "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "My ___ colour is blue",
+   "options": [
+    "blue",
+    "favourite",
+    "colour"
+   ],
+   "answer": "favourite",
+   "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لوني المفضل أزرق.",
+   "options": [
+    "I'm fine, thank you.",
+    "bread, rice, pasta",
+    "My favourite colour is blue."
+   ],
+   "answer": "My favourite colour is blue.",
+   "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+  }
+ ],
+ "مراجعة A0 الكبيرة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Hello. I'm Mohammed. What's your name?",
+   "options": [
+    "نقدر نستخدم كمبيوتر.",
+    "أهلاً. أنا محمد. شن اسمك؟",
+    "يمكن مرة ثانية."
+   ],
+   "answer": "أهلاً. أنا محمد. شن اسمك؟",
+   "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "live",
+    "Tripoli",
+    "from",
+    "I'm",
+    "in",
+    "Libya.",
+    "I"
+   ],
+   "answer": "I'm from Libya. I live in Tripoli",
+   "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I'm a ___ What's your job",
+   "options": [
+    "driver.",
+    "What's",
+    "your"
+   ],
+   "answer": "driver.",
+   "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نبي قهوة بالحليب، لو سمحت.",
+   "options": [
+    "I don't agree.",
+    "How do you spell your name?",
+    "I'd like a coffee with milk, please."
+   ],
+   "answer": "I'd like a coffee with milk, please.",
+   "why": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "It's",
+    "it?",
+    "five",
+    "dinars",
+    "—",
+    "is",
+    "much",
+    "How"
+   ],
+   "answer": "How much is it? — It's five dinars",
+   "why": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Do you have a ___ size",
+   "options": [
+    "size",
+    "bigger",
+    "a"
+   ],
+   "answer": "bigger",
+   "why": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عندك مقاس أكبر؟",
+   "options": [
+    "I don't agree.",
+    "Do you have a bigger size?",
+    "How do you spell your name?"
+   ],
+   "answer": "Do you have a bigger size?",
+   "why": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
+  }
+ ],
+ "عائلتي وأصدقائي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I've got two brothers.",
+   "options": [
+    "ممكن تتهجّاه، لو سمحت؟",
+    "عندي أخوين.",
+    "صندوق — ثلاثة صناديق"
+   ],
+   "answer": "عندي أخوين.",
+   "why": "have got تعني «عندي»، وهي الأكثر استخداماً في الكلام اليومي بدل have. الاختصار: I've got، she's got، we've got. مع he/she/it نستخدم has got."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "got",
+    "a",
+    "big",
+    "family",
+    "She's"
+   ],
+   "answer": "She's got a big family",
+   "why": "have got تعني «عندي»، وهي الأكثر استخداماً في الكلام اليومي بدل have. الاختصار: I've got، she's got، we've got. مع he/she/it نستخدم has got."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ got a car",
+   "options": [
+    "a",
+    "got",
+    "We've"
+   ],
+   "answer": "We've",
+   "why": "have got تعني «عندي»، وهي الأكثر استخداماً في الكلام اليومي بدل have. الاختصار: I've got، she's got، we've got. مع he/she/it نستخدم has got."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما عنديش عربية.",
+   "options": [
+    "eighty, ninety, one hundred",
+    "I haven't got a car.",
+    "The new office is more modern."
+   ],
+   "answer": "I haven't got a car.",
+   "why": "النفي: haven't got / hasn't got. مع الجمع في النفي نستخدم any: hasn't got any brothers. ما نقولش hasn't got no brothers."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "hasn't",
+    "any",
+    "got",
+    "brothers",
+    "He"
+   ],
+   "answer": "He hasn't got any brothers",
+   "why": "النفي: haven't got / hasn't got. مع الجمع في النفي نستخدم any: hasn't got any brothers. ما نقولش hasn't got no brothers."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We ___ got time today",
+   "options": [
+    "time",
+    "haven't",
+    "today"
+   ],
+   "answer": "haven't",
+   "why": "النفي: haven't got / hasn't got. مع الجمع في النفي نستخدم any: hasn't got any brothers. ما نقولش hasn't got no brothers."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما عندناش وقت اليوم.",
+   "options": [
+    "eighty, ninety, one hundred",
+    "We haven't got time today.",
+    "The new office is more modern."
+   ],
+   "answer": "We haven't got time today.",
+   "why": "النفي: haven't got / hasn't got. مع الجمع في النفي نستخدم any: hasn't got any brothers. ما نقولش hasn't got no brothers."
+  }
+ ],
+ "وصف الناس": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "She's got long dark hair.",
+   "options": [
+    "سامحني، ما نسمعكش.",
+    "عندها شعر طويل غامق.",
+    "اسمها «إي»، وصوتها «إ» قصيرة"
+   ],
+   "answer": "عندها شعر طويل غامق.",
+   "why": "ترتيب وصف الشعر: الطول ثم اللون ثم hair: long dark hair، short curly hair. مع العيون نقول brown eyes بلا s على الصفة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "got",
+    "eyes",
+    "brown",
+    "He's"
+   ],
+   "answer": "He's got brown eyes",
+   "why": "ترتيب وصف الشعر: الطول ثم اللون ثم hair: long dark hair، short curly hair. مع العيون نقول brown eyes بلا s على الصفة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "My ___ has got a beard",
+   "options": [
+    "got",
+    "father",
+    "beard"
+   ],
+   "answer": "father",
+   "why": "ترتيب وصف الشعر: الطول ثم اللون ثم hair: long dark hair، short curly hair. مع العيون نقول brown eyes بلا s على الصفة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هو طويل ونحيف.",
+   "options": [
+    "Then fry the onions.",
+    "It's the worst time to travel.",
+    "He's tall and slim."
+   ],
+   "answer": "He's tall and slim.",
+   "why": "مع be نصف الطول والبنية: He's tall. She's slim. ومع have got نصف الشعر والعيون واللحية. الاثنين ينفعوا في نفس الوصف."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "short",
+    "curly",
+    "hair",
+    "She's",
+    "with"
+   ],
+   "answer": "She's short with curly hair",
+   "why": "مع be نصف الطول والبنية: He's tall. She's slim. ومع have got نصف الشعر والعيون واللحية. الاثنين ينفعوا في نفس الوصف."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ young",
+   "options": [
+    "young",
+    "They're"
+   ],
+   "answer": "They're",
+   "why": "مع be نصف الطول والبنية: He's tall. She's slim. ومع have got نصف الشعر والعيون واللحية. الاثنين ينفعوا في نفس الوصف."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هم صغار في السن.",
+   "options": [
+    "Then fry the onions.",
+    "They're young.",
+    "It's the worst time to travel."
+   ],
+   "answer": "They're young.",
+   "why": "مع be نصف الطول والبنية: He's tall. She's slim. ومع have got نصف الشعر والعيون واللحية. الاثنين ينفعوا في نفس الوصف."
+  }
+ ],
+ "روتيني اليومي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I get up at six.",
+   "options": [
+    "هو أزرق.",
+    "نقوم الساعة ستة.",
+    "في غرفتين نوم."
+   ],
+   "answer": "نقوم الساعة ستة.",
+   "why": "get up = تقوم من النوم، wake up = تفتح عينك. start يبدا، finish يكمل. الأوقات تاخذ at: at six."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "start",
+    "at",
+    "work",
+    "eight",
+    "I"
+   ],
+   "answer": "I start work at eight",
+   "why": "get up = تقوم من النوم، wake up = تفتح عينك. start يبدا، finish يكمل. الأوقات تاخذ at: at six."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ at four",
+   "options": [
+    "at",
+    "finish",
+    "four"
+   ],
+   "answer": "finish",
+   "why": "get up = تقوم من النوم، wake up = تفتح عينك. start يبدا، finish يكمل. الأوقات تاخذ at: at six."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يشتغل في مستشفى.",
+   "options": [
+    "Nice talking to you.",
+    "He works in a hospital.",
+    "I'm from Libya. I live in Tripoli."
+   ],
+   "answer": "He works in a hospital.",
+   "why": "مع he/she/it نزيد s على الفعل: works، starts. الأفعال اللي تنتهي بـo, sh, ch, s, x نزيد es: watches، goes، finishes."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "starts",
+    "at",
+    "nine",
+    "She"
+   ],
+   "answer": "She starts at nine",
+   "why": "مع he/she/it نزيد s على الفعل: works، starts. الأفعال اللي تنتهي بـo, sh, ch, s, x نزيد es: watches، goes، finishes."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "My father ___ the news",
+   "options": [
+    "father",
+    "news",
+    "watches"
+   ],
+   "answer": "watches",
+   "why": "مع he/she/it نزيد s على الفعل: works، starts. الأفعال اللي تنتهي بـo, sh, ch, s, x نزيد es: watches، goes، finishes."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أبوي يشاهد الأخبار.",
+   "options": [
+    "I'm from Libya. I live in Tripoli.",
+    "Nice talking to you.",
+    "My father watches the news."
+   ],
+   "answer": "My father watches the news.",
+   "why": "مع he/she/it نزيد s على الفعل: works، starts. الأفعال اللي تنتهي بـo, sh, ch, s, x نزيد es: watches، goes، finishes."
+  }
+ ],
+ "أسئلة المضارع البسيط": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Do you work here?",
+   "options": [
+    "شن شغلك؟",
+    "تشتغل هنا؟",
+    "ويتر، فلاح، عامل نظافة"
+   ],
+   "answer": "تشتغل هنا؟",
+   "why": "السؤال يبدأ بـDo مع I/you/we/they، وبـDoes مع he/she/it. لما نستخدم does الفعل يرجع بلا s: Does she speak? مش speaks."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "speak",
+    "English",
+    "she",
+    "Does"
+   ],
+   "answer": "Does she speak English",
+   "why": "السؤال يبدأ بـDo مع I/you/we/they، وبـDoes مع he/she/it. لما نستخدم does الفعل يرجع بلا s: Does she speak? مش speaks."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Yes, I do. / No, she ___",
+   "options": [
+    "I",
+    "No,",
+    "doesn't"
+   ],
+   "answer": "doesn't",
+   "why": "السؤال يبدأ بـDo مع I/you/we/they، وبـDoes مع he/she/it. لما نستخدم does الفعل يرجع بلا s: Does she speak? مش speaks."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أمتى تبدا؟",
+   "options": [
+    "go — went, see — saw, eat — ate",
+    "It's hot today.",
+    "What time do you start?"
+   ],
+   "answer": "What time do you start?",
+   "why": "كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "does",
+    "he",
+    "work",
+    "Where"
+   ],
+   "answer": "Where does he work",
+   "why": "كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "How often do you ___",
+   "options": [
+    "often",
+    "travel",
+    "do"
+   ],
+   "answer": "travel",
+   "why": "كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قداش مرة تسافر؟",
+   "options": [
+    "go — went, see — saw, eat — ate",
+    "How often do you travel?",
+    "It's hot today."
+   ],
+   "answer": "How often do you travel?",
+   "why": "كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
+  }
+ ],
+ "في السوق": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "apples, eggs, bottles",
+   "options": [
+    "قارورة ماء",
+    "تُفاح، بيض، قوارير: نعدهم",
+    "بكم؟"
+   ],
+   "answer": "تُفاح، بيض، قوارير: نعدهم",
+   "why": "الأشياء اللي نعدها (countable) تاخذ a/an وجمع. الأشياء اللي ما نعدها (uncountable) ما تاخذش a، ونستخدم معاها some: some milk."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "sugar",
+    "milk,",
+    "rice,"
+   ],
+   "answer": "milk, rice, sugar",
+   "why": "الأشياء اللي نعدها (countable) تاخذ a/an وجمع. الأشياء اللي ما نعدها (uncountable) ما تاخذش a، ونستخدم معاها some: some milk."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "some ___ / some milk",
+   "options": [
+    "some",
+    "milk",
+    "apples"
+   ],
+   "answer": "apples",
+   "why": "الأشياء اللي نعدها (countable) تاخذ a/an وجمع. الأشياء اللي ما نعدها (uncountable) ما تاخذش a، ونستخدم معاها some: some milk."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قداش سكر تحتاج؟",
+   "options": [
+    "one key — four keys",
+    "They're young.",
+    "How much sugar do you need?"
+   ],
+   "answer": "How much sugar do you need?",
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "many",
+    "do",
+    "eggs",
+    "have",
+    "we",
+    "How"
+   ],
+   "answer": "How many eggs do we have",
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "How ___ is a kilo of rice",
+   "options": [
+    "rice",
+    "much",
+    "kilo"
+   ],
+   "answer": "much",
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بكم كيلو الأرز؟",
+   "options": [
+    "one key — four keys",
+    "How much is a kilo of rice?",
+    "They're young."
+   ],
+   "answer": "How much is a kilo of rice?",
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+  }
+ ],
+ "أسأل عن الطريق": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The bank is next to the mosque.",
+   "options": [
+    "مدينة حلوة.",
+    "كانوا في مصراتة الأسبوع اللي فات.",
+    "المصرف جنب الجامع."
+   ],
+   "answer": "المصرف جنب الجامع.",
+   "why": "next to جنب، between بين اثنين، behind ورا، in front of قدام. بين تحتاج اثنين دائماً: between A and B."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "cafe",
+    "between",
+    "and",
+    "bank",
+    "is",
+    "the",
+    "shop",
+    "The",
+    "the"
+   ],
+   "answer": "The cafe is between the bank and the shop",
+   "why": "next to جنب، between بين اثنين، behind ورا، in front of قدام. بين تحتاج اثنين دائماً: between A and B."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The car is ___ the house",
+   "options": [
+    "is",
+    "behind",
+    "car"
+   ],
+   "answer": "behind",
+   "why": "next to جنب، between بين اثنين، behind ورا، in front of قدام. بين تحتاج اثنين دائماً: between A and B."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كيف نوصل لمكتب البريد؟",
+   "options": [
+    "They aren't here.",
+    "How do I get to the post office?",
+    "With milk, please."
+   ],
+   "answer": "How do I get to the post office?",
+   "why": "How do I get to...? هي الطريقة الطبيعية للسؤال عن الطريق. cross = يقطع، corner = ناصية، bridge = جسر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "road",
+    "and",
+    "left",
+    "Cross",
+    "the",
+    "turn"
+   ],
+   "answer": "Cross the road and turn left",
+   "why": "How do I get to...? هي الطريقة الطبيعية للسؤال عن الطريق. cross = يقطع، corner = ناصية، bridge = جسر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's on the ___ near the bridge",
+   "options": [
+    "near",
+    "corner,",
+    "on"
+   ],
+   "answer": "corner,",
+   "why": "How do I get to...? هي الطريقة الطبيعية للسؤال عن الطريق. cross = يقطع، corner = ناصية، bridge = جسر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هو على الناصية، قريب من الجسر.",
+   "options": [
+    "With milk, please.",
+    "It's on the corner, near the bridge.",
+    "They aren't here."
+   ],
+   "answer": "It's on the corner, near the bridge.",
+   "why": "How do I get to...? هي الطريقة الطبيعية للسؤال عن الطريق. cross = يقطع، corner = ناصية، bridge = جسر."
+  }
+ ],
+ "عند الطبيب": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I've got a sore throat.",
+   "options": [
+    "أنا سوّاق. شن شغلك؟",
+    "عندي التهاب في الحلق.",
+    "نشرب شاي في الصبح."
+   ],
+   "answer": "عندي التهاب في الحلق.",
+   "why": "الأعراض تاخذ have got: I've got a cough. أو It hurts: My back hurts. temperature = سخونة، cough = كحة، sore throat = حلق ملتهب."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "and",
+    "cough",
+    "temperature",
+    "a",
+    "a",
+    "I've",
+    "got"
+   ],
+   "answer": "I've got a cough and a temperature",
+   "why": "الأعراض تاخذ have got: I've got a cough. أو It hurts: My back hurts. temperature = سخونة، cough = كحة، sore throat = حلق ملتهب."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It ___ when I eat",
+   "options": [
+    "I",
+    "hurts",
+    "eat"
+   ],
+   "answer": "hurts",
+   "why": "الأعراض تاخذ have got: I've got a cough. أو It hurts: My back hurts. temperature = سخونة، cough = كحة، sore throat = حلق ملتهب."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قداش من وقت عندك هذا؟",
+   "options": [
+    "I play the guitar.",
+    "How long have you had it?",
+    "The streets are clean."
+   ],
+   "answer": "How long have you had it?",
+   "why": "How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "you",
+    "have",
+    "any",
+    "allergies",
+    "Do"
+   ],
+   "answer": "Do you have any allergies",
+   "why": "How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Open your ___ please",
+   "options": [
+    "Open",
+    "mouth,",
+    "your"
+   ],
+   "answer": "mouth,",
+   "why": "How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "افتح فمك، لو سمحت.",
+   "options": [
+    "I play the guitar.",
+    "Open your mouth, please.",
+    "The streets are clean."
+   ],
+   "answer": "Open your mouth, please.",
+   "why": "How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies."
+  }
+ ],
+ "شن في بيتي؟": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "There is a sofa in the living room.",
+   "options": [
+    "عمه يسكن في بنغازي.",
+    "في كنبة في الصالة.",
+    "هذا أسوأ وقت للسفر."
+   ],
+   "answer": "في كنبة في الصالة.",
+   "why": "there is مع المفرد، there are مع الجمع. النفي: there isn't / there aren't. السؤال: Is there...? Are there...?"
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "are",
+    "bedrooms",
+    "two",
+    "There"
+   ],
+   "answer": "There are two bedrooms",
+   "why": "there is مع المفرد، there are مع الجمع. النفي: there isn't / there aren't. السؤال: Is there...? Are there...?"
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "There isn't a ___",
+   "options": [
+    "There",
+    "garden",
+    "a"
+   ],
+   "answer": "garden",
+   "why": "there is مع المفرد، there are مع الجمع. النفي: there isn't / there aren't. السؤال: Is there...? Are there...?"
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "في صحون على الطاولة.",
+   "options": [
+    "Friday, Saturday",
+    "I'm very tired.",
+    "There are some plates on the table."
+   ],
+   "answer": "There are some plates on the table.",
+   "why": "some في الإثبات، any في النفي والسؤال. الجمع والغير معدود ياخذوا some/any: some plates، some water."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "any",
+    "glasses",
+    "aren't",
+    "There"
+   ],
+   "answer": "There aren't any glasses",
+   "why": "some في الإثبات، any في النفي والسؤال. الجمع والغير معدود ياخذوا some/any: some plates، some water."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Are there any ___",
+   "options": [
+    "there",
+    "Are",
+    "towels"
+   ],
+   "answer": "towels",
+   "why": "some في الإثبات، any في النفي والسؤال. الجمع والغير معدود ياخذوا some/any: some plates، some water."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "في مناشف؟",
+   "options": [
+    "Friday, Saturday",
+    "Are there any towels?",
+    "I'm very tired."
+   ],
+   "answer": "Are there any towels?",
+   "why": "some في الإثبات، any في النفي والسؤال. الجمع والغير معدود ياخذوا some/any: some plates، some water."
+  }
+ ],
+ "هواياتي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I like swimming.",
+   "options": [
+    "بالحليب، لو سمحت.",
+    "نحب العوم.",
+    "كيف تتهجّى اسمك؟"
+   ],
+   "answer": "نحب العوم.",
+   "why": "بعد like/love/hate/enjoy يجي الفعل بـ-ing: I like reading. ما نقولش I like read. love أقوى من like، وhate عكسها."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "cooking",
+    "She",
+    "loves"
+   ],
+   "answer": "She loves cooking",
+   "why": "بعد like/love/hate/enjoy يجي الفعل بـ-ing: I like reading. ما نقولش I like read. love أقوى من like، وhate عكسها."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They hate ___",
+   "options": [
+    "hate",
+    "waiting",
+    "They"
+   ],
+   "answer": "waiting",
+   "why": "بعد like/love/hate/enjoy يجي الفعل بـ-ing: I like reading. ما نقولش I like read. love أقوى من like، وhate عكسها."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هوايتي الكورة.",
+   "options": [
+    "How do you spell your name?",
+    "My hobby is football.",
+    "Where does he work?"
+   ],
+   "answer": "My hobby is football.",
+   "why": "مع الآلات الموسيقية نستخدم the: play the guitar. ومع الرياضات ما نستخدمش the: play football. go + ing للأنشطة: go swimming، go running."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "play",
+    "guitar",
+    "the",
+    "I"
+   ],
+   "answer": "I play the guitar",
+   "why": "مع الآلات الموسيقية نستخدم the: play the guitar. ومع الرياضات ما نستخدمش the: play football. go + ing للأنشطة: go swimming، go running."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He goes ___ every week",
+   "options": [
+    "every",
+    "swimming",
+    "week"
+   ],
+   "answer": "swimming",
+   "why": "مع الآلات الموسيقية نستخدم the: play the guitar. ومع الرياضات ما نستخدمش the: play football. go + ing للأنشطة: go swimming، go running."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يمشي يعوم كل أسبوع.",
+   "options": [
+    "Where does he work?",
+    "He goes swimming every week.",
+    "How do you spell your name?"
+   ],
+   "answer": "He goes swimming every week.",
+   "why": "مع الآلات الموسيقية نستخدم the: play the guitar. ومع الرياضات ما نستخدمش the: play football. go + ing للأنشطة: go swimming، go running."
+  }
+ ],
+ "أقدر ولا ما نقدرش": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I can swim.",
+   "options": [
+    "خُذ ثاني يسار.",
+    "الساعة سبعة والربع.",
+    "نقدر نعوم."
+   ],
+   "answer": "نقدر نعوم.",
+   "why": "can + الفعل بلا to: I can swim. النفي can't. can ما تتغيرش مع الضمائر: I can، he can، they can."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "drive",
+    "She",
+    "can't"
+   ],
+   "answer": "She can't drive",
+   "why": "can + الفعل بلا to: I can swim. النفي can't. can ما تتغيرش مع الضمائر: I can، he can، they can."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He can speak three ___",
+   "options": [
+    "speak",
+    "languages",
+    "can"
+   ],
+   "answer": "languages",
+   "why": "can + الفعل بلا to: I can swim. النفي can't. can ما تتغيرش مع الضمائر: I can، he can، they can."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تقدر تعاوني؟",
+   "options": [
+    "It's very nice today.",
+    "Can you help me?",
+    "I don't like sport, but I like walking."
+   ],
+   "answer": "Can you help me?",
+   "why": "السؤال بـCan + الفاعل + الفعل. الجواب القصير: Yes, I can / No, I can't. ما نقولش Yes, I can do."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "he",
+    "cook",
+    "Can"
+   ],
+   "answer": "Can he cook",
+   "why": "السؤال بـCan + الفاعل + الفعل. الجواب القصير: Yes, I can / No, I can't. ما نقولش Yes, I can do."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Yes, I can. / No, I ___",
+   "options": [
+    "can.",
+    "/",
+    "can't"
+   ],
+   "answer": "can't",
+   "why": "السؤال بـCan + الفاعل + الفعل. الجواب القصير: Yes, I can / No, I can't. ما نقولش Yes, I can do."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أي، نقدر. / لا، ما نقدرش.",
+   "options": [
+    "It's very nice today.",
+    "Yes, I can. / No, I can't.",
+    "I don't like sport, but I like walking."
+   ],
+   "answer": "Yes, I can. / No, I can't.",
+   "why": "السؤال بـCan + الفاعل + الفعل. الجواب القصير: Yes, I can / No, I can't. ما نقولش Yes, I can do."
+  }
+ ],
+ "المهن والشغل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "a waiter, a farmer, a cleaner",
+   "options": [
+    "الربيع أحسن فصل هنا.",
+    "تحب تجي معانا؟",
+    "ويتر، فلاح، عامل نظافة"
+   ],
+   "answer": "ويتر، فلاح، عامل نظافة",
+   "why": "المهن تاخذ a/an: a waiter، an accountant (لأنها تبدأ بصوت متحرك). shop assistant هو اللي يخدم في المحل، وcook اللي يطبخ في مطعم."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "lawyer,",
+    "accountant",
+    "an",
+    "a"
+   ],
+   "answer": "a lawyer, an accountant",
+   "why": "المهن تاخذ a/an: a waiter، an accountant (لأنها تبدأ بصوت متحرك). shop assistant هو اللي يخدم في المحل، وcook اللي يطبخ في مطعم."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "a shop ___ a cook",
+   "options": [
+    "a",
+    "assistant,",
+    "shop"
+   ],
+   "answer": "assistant,",
+   "why": "المهن تاخذ a/an: a waiter، an accountant (لأنها تبدأ بصوت متحرك). shop assistant هو اللي يخدم في المحل، وcook اللي يطبخ في مطعم."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يشتغل في مصنع.",
+   "options": [
+    "a cousin",
+    "He works in a factory.",
+    "In winter it rains a lot."
+   ],
+   "answer": "He works in a factory.",
+   "why": "in + مكان مغلق أو مجال: in a factory، in a school. at + مكان محدد: at the hospital. work for + الشركة: work for a company."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "works",
+    "a",
+    "at",
+    "She",
+    "hospital"
+   ],
+   "answer": "She works at a hospital",
+   "why": "in + مكان مغلق أو مجال: in a factory، in a school. at + مكان محدد: at the hospital. work for + الشركة: work for a company."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They work for a big ___",
+   "options": [
+    "work",
+    "a",
+    "company"
+   ],
+   "answer": "company",
+   "why": "in + مكان مغلق أو مجال: in a factory، in a school. at + مكان محدد: at the hospital. work for + الشركة: work for a company."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يشتغلوا في شركة كبيرة.",
+   "options": [
+    "a cousin",
+    "They work for a big company.",
+    "In winter it rains a lot."
+   ],
+   "answer": "They work for a big company.",
+   "why": "in + مكان مغلق أو مجال: in a factory، in a school. at + مكان محدد: at the hospital. work for + الشركة: work for a company."
+  }
+ ],
+ "في المطعم": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Can I see the menu, please?",
+   "options": [
+    "اخلط كل شي مع بعض.",
+    "نقدر نشوف المنيو، لو سمحت؟",
+    "لعبنا كورة الأسبوع اللي فات."
+   ],
+   "answer": "نقدر نشوف المنيو، لو سمحت؟",
+   "why": "المنيو فيه starter (مقبلات)، main course (الطبق الرئيسي)، dessert (تحلية). to start = كبداية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "to",
+    "the",
+    "soup",
+    "start",
+    "like",
+    "I'd"
+   ],
+   "answer": "I'd like the soup to start",
+   "why": "المنيو فيه starter (مقبلات)، main course (الطبق الرئيسي)، dessert (تحلية). to start = كبداية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "For the main ___ chicken and rice",
+   "options": [
+    "chicken",
+    "course,",
+    "main"
+   ],
+   "answer": "course,",
+   "why": "المنيو فيه starter (مقبلات)، main course (الطبق الرئيسي)، dessert (تحلية). to start = كبداية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نبي طاولة لشخصين، لو سمحت.",
+   "options": [
+    "I made a mistake, but I learned from it.",
+    "I'd like a table for two, please.",
+    "Where does he work?"
+   ],
+   "answer": "I'd like a table for two, please.",
+   "why": "I'd like وCould I have هما الصيغتين المؤدبتين في المطعم. a table for two تعني طاولة لشخصين، ونغير الرقم حسب العدد."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "I",
+    "some",
+    "have",
+    "please",
+    "water,",
+    "Could"
+   ],
+   "answer": "Could I have some water, please",
+   "why": "I'd like وCould I have هما الصيغتين المؤدبتين في المطعم. a table for two تعني طاولة لشخصين، ونغير الرقم حسب العدد."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "No ___ for me, thank you",
+   "options": [
+    "for",
+    "dessert",
+    "thank"
+   ],
+   "answer": "dessert",
+   "why": "I'd like وCould I have هما الصيغتين المؤدبتين في المطعم. a table for two تعني طاولة لشخصين، ونغير الرقم حسب العدد."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مافي تحلية ليّا، شكراً.",
+   "options": [
+    "I made a mistake, but I learned from it.",
+    "No dessert for me, thank you.",
+    "Where does he work?"
+   ],
+   "answer": "No dessert for me, thank you.",
+   "why": "I'd like وCould I have هما الصيغتين المؤدبتين في المطعم. a table for two تعني طاولة لشخصين، ونغير الرقم حسب العدد."
+  }
+ ],
+ "كان / كانت": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I was at home yesterday.",
+   "options": [
+    "بعد t أو d",
+    "كنت في البيت أمس.",
+    "عندها ولد واحد."
+   ],
+   "answer": "كنت في البيت أمس.",
+   "why": "was مع I/he/she/it، وwere مع you/we/they. الماضي يحتاج كلمة وقت: yesterday، last week، last night، أو ago."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "were",
+    "Misrata",
+    "last",
+    "week",
+    "in",
+    "They"
+   ],
+   "answer": "They were in Misrata last week",
+   "why": "was مع I/he/she/it، وwere مع you/we/they. الماضي يحتاج كلمة وقت: yesterday، last week، last night، أو ago."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She was ___ last night",
+   "options": [
+    "was",
+    "tired",
+    "night"
+   ],
+   "answer": "tired",
+   "why": "was مع I/he/she/it، وwere مع you/we/they. الماضي يحتاج كلمة وقت: yesterday، last week، last night، أو ago."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما كنتش في الشغل أمس.",
+   "options": [
+    "eleven, twelve",
+    "shoes, socks",
+    "I wasn't at work yesterday."
+   ],
+   "answer": "I wasn't at work yesterday.",
+   "why": "النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "at",
+    "home",
+    "wasn't",
+    "He"
+   ],
+   "answer": "He wasn't at home",
+   "why": "النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They ___ ready",
+   "options": [
+    "They",
+    "weren't",
+    "ready"
+   ],
+   "answer": "weren't",
+   "why": "النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما كانوش جاهزين.",
+   "options": [
+    "eleven, twelve",
+    "shoes, socks",
+    "They weren't ready."
+   ],
+   "answer": "They weren't ready.",
+   "why": "النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه."
+  }
+ ],
+ "أمس وأفعال منتظمة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I visited my uncle yesterday.",
+   "options": [
+    "ما كانش في البيت.",
+    "الساعة عشرة مليحة.",
+    "زرت عمي أمس."
+   ],
+   "answer": "زرت عمي أمس.",
+   "why": "الماضي المنتظم: نزيد ed على الفعل: visit — visited، play — played، watch — watched. الفعل ما يتغيرش مع الضمير: I visited، she visited."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "played",
+    "last",
+    "football",
+    "week",
+    "We"
+   ],
+   "answer": "We played football last week",
+   "why": "الماضي المنتظم: نزيد ed على الفعل: visit — visited، play — played، watch — watched. الفعل ما يتغيرش مع الضمير: I visited، she visited."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She ___ a film last night",
+   "options": [
+    "film",
+    "watched",
+    "night"
+   ],
+   "answer": "watched",
+   "why": "الماضي المنتظم: نزيد ed على الفعل: visit — visited، play — played، watch — watched. الفعل ما يتغيرش مع الضمير: I visited، she visited."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما شتغلتش أمس.",
+   "options": [
+    "I get up at six.",
+    "I didn't work yesterday.",
+    "I'm tired."
+   ],
+   "answer": "I didn't work yesterday.",
+   "why": "في النفي والسؤال نستخدم did، والفعل يرجع للحاضر بلا ed: didn't work، Did you visit? مش did you visited."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "visit",
+    "your",
+    "family",
+    "Did",
+    "you"
+   ],
+   "answer": "Did you visit your family",
+   "why": "في النفي والسؤال نستخدم did، والفعل يرجع للحاضر بلا ed: didn't work، Did you visit? مش did you visited."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Yes, I did. / No, I ___",
+   "options": [
+    "I",
+    "didn't",
+    "I"
+   ],
+   "answer": "didn't",
+   "why": "في النفي والسؤال نستخدم did، والفعل يرجع للحاضر بلا ed: didn't work، Did you visit? مش did you visited."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أي، زرت. / لا، ما زرتش.",
+   "options": [
+    "I'm tired.",
+    "I get up at six.",
+    "Yes, I did. / No, I didn't."
+   ],
+   "answer": "Yes, I did. / No, I didn't.",
+   "why": "في النفي والسؤال نستخدم did، والفعل يرجع للحاضر بلا ed: didn't work، Did you visit? مش did you visited."
+  }
+ ],
+ "أمس وأفعال شاذة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "go — went, see — saw, eat — ate",
+   "options": [
+    "أنا مبسوط.",
+    "هم ليبيين؟",
+    "مشى، شاف، كلى"
+   ],
+   "answer": "مشى، شاف، كلى",
+   "why": "الأفعال الشاذة ما تاخذش ed، ولكل واحد شكل خاص. لازم تحفظهم كأزواج: go—went، see—saw. هي أكثر الأفعال استخداماً في الكلام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "come",
+    "bought,",
+    "—",
+    "—",
+    "buy",
+    "came",
+    "drank,",
+    "drink",
+    "—"
+   ],
+   "answer": "drink — drank, buy — bought, come — came",
+   "why": "الأفعال الشاذة ما تاخذش ed، ولكل واحد شكل خاص. لازم تحفظهم كأزواج: go—went، see—saw. هي أكثر الأفعال استخداماً في الكلام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "get — got, make — ___ take — took",
+   "options": [
+    "—",
+    "made,",
+    "—"
+   ],
+   "answer": "made,",
+   "why": "الأفعال الشاذة ما تاخذش ed، ولكل واحد شكل خاص. لازم تحفظهم كأزواج: go—went، see—saw. هي أكثر الأفعال استخداماً في الكلام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مشيت للسوق أمس.",
+   "options": [
+    "This is the best tea in Libya.",
+    "I went to the market yesterday.",
+    "a hand, an arm, a leg"
+   ],
+   "answer": "I went to the market yesterday.",
+   "why": "الفعل الشاذ في الماضي ما يتغيرش مع الضمير: I went، she went، they went. كلمة الوقت (yesterday، last night) تأكد إنها ماضي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "a",
+    "new",
+    "phone",
+    "She",
+    "bought"
+   ],
+   "answer": "She bought a new phone",
+   "why": "الفعل الشاذ في الماضي ما يتغيرش مع الضمير: I went، she went، they went. كلمة الوقت (yesterday، last night) تأكد إنها ماضي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We ate at a ___ last night",
+   "options": [
+    "a",
+    "restaurant",
+    "last"
+   ],
+   "answer": "restaurant",
+   "why": "الفعل الشاذ في الماضي ما يتغيرش مع الضمير: I went، she went، they went. كلمة الوقت (yesterday، last night) تأكد إنها ماضي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كلينا في مطعم البارح.",
+   "options": [
+    "a hand, an arm, a leg",
+    "We ate at a restaurant last night.",
+    "This is the best tea in Libya."
+   ],
+   "answer": "We ate at a restaurant last night.",
+   "why": "الفعل الشاذ في الماضي ما يتغيرش مع الضمير: I went، she went، they went. كلمة الوقت (yesterday، last night) تأكد إنها ماضي."
+  }
+ ],
+ "طلبات مؤدبة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Could you help me, please?",
+   "options": [
+    "بكم؟ — خمسة دينار.",
+    "ممكن تتهجّاه، لو سمحت؟",
+    "ممكن تعاوني، لو سمحت؟"
+   ],
+   "answer": "ممكن تعاوني، لو سمحت؟",
+   "why": "Could you أرقى من Can you. بعدها الفعل بلا to: Could you open? الـplease في الآخر تخلي الطلب مؤدب أكثر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "open",
+    "the",
+    "window",
+    "Could",
+    "you"
+   ],
+   "answer": "Could you open the window",
+   "why": "Could you أرقى من Can you. بعدها الفعل بلا to: Could you open? الـplease في الآخر تخلي الطلب مؤدب أكثر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Can you send me the ___",
+   "options": [
+    "me",
+    "address",
+    "you"
+   ],
+   "answer": "address",
+   "why": "Could you أرقى من Can you. بعدها الفعل بلا to: Could you open? الـplease في الآخر تخلي الطلب مؤدب أكثر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تحب شاي؟",
+   "options": [
+    "Did you go out last night?",
+    "Would you like some tea?",
+    "I need more practice with listening."
+   ],
+   "answer": "Would you like some tea?",
+   "why": "Would you like تعرض على حد شي. الجواب المؤدب: Yes, please أو No, thank you. ما نجاوبوش بـYes, I like."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "you",
+    "No,",
+    "please.",
+    "thank",
+    "Yes,",
+    "/"
+   ],
+   "answer": "Yes, please. / No, thank you",
+   "why": "Would you like تعرض على حد شي. الجواب المؤدب: Yes, please أو No, thank you. ما نجاوبوش بـYes, I like."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ you like to come with us",
+   "options": [
+    "to",
+    "Would",
+    "come"
+   ],
+   "answer": "Would",
+   "why": "Would you like تعرض على حد شي. الجواب المؤدب: Yes, please أو No, thank you. ما نجاوبوش بـYes, I like."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تحب تجي معانا؟",
+   "options": [
+    "Are they Libyan?",
+    "Would you like to come with us?",
+    "This is my father."
+   ],
+   "answer": "Would you like to come with us?",
+   "why": "Would you like تعرض على حد شي. الجواب المؤدب: Yes, please أو No, thank you. ما نجاوبوش بـYes, I like."
+  }
+ ],
+ "شن تدير توا؟": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I'm working now.",
+   "options": [
+    "كم عمرك؟",
+    "نشتغل توا.",
+    "وين نلقاه؟"
+   ],
+   "answer": "نشتغل توا.",
+   "why": "الحاضر المستمر = be (am/is/are) + الفعل + ing. نستخدمه لشي يصير في هذي اللحظة: now، at the moment."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "a",
+    "book",
+    "reading",
+    "She's"
+   ],
+   "answer": "She's reading a book",
+   "why": "الحاضر المستمر = be (am/is/are) + الفعل + ing. نستخدمه لشي يصير في هذي اللحظة: now، at the moment."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ waiting outside",
+   "options": [
+    "waiting",
+    "They're",
+    "outside"
+   ],
+   "answer": "They're",
+   "why": "الحاضر المستمر = be (am/is/are) + الفعل + ing. نستخدمه لشي يصير في هذي اللحظة: now، at the moment."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نشتغل في مصرف.",
+   "options": [
+    "This is my best friend.",
+    "I work in a bank. (ديما)",
+    "Good morning."
+   ],
+   "answer": "I work in a bank. (ديما)",
+   "why": "البسيط للروتين والحقائق، والمستمر للي يصير توا. كلمات مثل now وtoday وat the moment تدل على المستمر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "working",
+    "today.",
+    "(توا)",
+    "I'm",
+    "late"
+   ],
+   "answer": "I'm working late today. (توا)",
+   "why": "البسيط للروتين والحقائق، والمستمر للي يصير توا. كلمات مثل now وtoday وat the moment تدل على المستمر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She ___ drives, but today she's walking",
+   "options": [
+    "today",
+    "usually",
+    "walking"
+   ],
+   "answer": "usually",
+   "why": "البسيط للروتين والحقائق، والمستمر للي يصير توا. كلمات مثل now وtoday وat the moment تدل على المستمر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عادةً تسوق، بس اليوم تمشي.",
+   "options": [
+    "This is my best friend.",
+    "She usually drives, but today she's walking.",
+    "Good morning."
+   ],
+   "answer": "She usually drives, but today she's walking.",
+   "why": "البسيط للروتين والحقائق، والمستمر للي يصير توا. كلمات مثل now وtoday وat the moment تدل على المستمر."
+  }
+ ],
+ "المقارنة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "My car is older than yours.",
+   "options": [
+    "هذا قلم (قريب مني).",
+    "عربيتي أقدم من عربيتك.",
+    "قطة، كلب"
+   ],
+   "answer": "عربيتي أقدم من عربيتك.",
+   "why": "الصفة القصيرة تاخذ er + than: older than، longer than. لو الصفة تنتهي بحرف ساكن + y، نقلبها i: hot — hotter، easy — easier."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "street",
+    "longer",
+    "that",
+    "one",
+    "This",
+    "is",
+    "than"
+   ],
+   "answer": "This street is longer than that one",
+   "why": "الصفة القصيرة تاخذ er + than: older than، longer than. لو الصفة تنتهي بحرف ساكن + y، نقلبها i: hot — hotter، easy — easier."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ is hotter than Tripoli in summer",
+   "options": [
+    "Tripoli",
+    "Benghazi",
+    "in"
+   ],
+   "answer": "Benghazi",
+   "why": "الصفة القصيرة تاخذ er + than: older than، longer than. لو الصفة تنتهي بحرف ساكن + y، نقلبها i: hot — hotter، easy — easier."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا التلفون أغلى من ذاك.",
+   "options": [
+    "I'm hungry.",
+    "This phone is more expensive than that one.",
+    "It's seven o'clock."
+   ],
+   "answer": "This phone is more expensive than that one.",
+   "why": "الصفة الطويلة (ثلاث مقاطع أو أكثر) تاخذ more: more expensive، more modern. ما نقولش expensiver."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "job",
+    "useful",
+    "my",
+    "English",
+    "is",
+    "for",
+    "more"
+   ],
+   "answer": "English is more useful for my job",
+   "why": "الصفة الطويلة (ثلاث مقاطع أو أكثر) تاخذ more: more expensive، more modern. ما نقولش expensiver."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The new ___ is more modern",
+   "options": [
+    "modern",
+    "more",
+    "office"
+   ],
+   "answer": "office",
+   "why": "الصفة الطويلة (ثلاث مقاطع أو أكثر) تاخذ more: more expensive، more modern. ما نقولش expensiver."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "المكتب الجديد أكثر حداثة.",
+   "options": [
+    "It's seven o'clock.",
+    "The new office is more modern.",
+    "I'm hungry."
+   ],
+   "answer": "The new office is more modern.",
+   "why": "الصفة الطويلة (ثلاث مقاطع أو أكثر) تاخذ more: more expensive، more modern. ما نقولش expensiver."
+  }
+ ],
+ "الأفضل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "This is the biggest market in the city.",
+   "options": [
+    "وين تسكن؟",
+    "المفاتيح على الطاولة.",
+    "هذا أكبر سوق في المدينة."
+   ],
+   "answer": "هذا أكبر سوق في المدينة.",
+   "why": "التفضيل = the + الصفة + est: the biggest، the cheapest. نستخدمه لما نقارن شي بكل المجموعة، مش بشي واحد."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "family",
+    "the",
+    "youngest",
+    "She",
+    "is",
+    "the",
+    "in"
+   ],
+   "answer": "She is the youngest in the family",
+   "why": "التفضيل = the + الصفة + est: the biggest، the cheapest. نستخدمه لما نقارن شي بكل المجموعة، مش بشي واحد."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's the ___ hotel here",
+   "options": [
+    "here",
+    "cheapest",
+    "the"
+   ],
+   "answer": "cheapest",
+   "why": "التفضيل = the + الصفة + est: the biggest، the cheapest. نستخدمه لما نقارن شي بكل المجموعة، مش بشي واحد."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هو أغلى مطعم في المدينة.",
+   "options": [
+    "She's short with curly hair.",
+    "It's the most expensive restaurant in town.",
+    "Do you have a bigger size?"
+   ],
+   "answer": "It's the most expensive restaurant in town.",
+   "why": "الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "popular",
+    "is",
+    "cafe",
+    "most",
+    "This"
+   ],
+   "answer": "This is the most popular cafe",
+   "why": "الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "That was the most ___ place",
+   "options": [
+    "the",
+    "most",
+    "beautiful"
+   ],
+   "answer": "beautiful",
+   "why": "الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كان أجمل مكان.",
+   "options": [
+    "Do you have a bigger size?",
+    "That was the most beautiful place.",
+    "She's short with curly hair."
+   ],
+   "answer": "That was the most beautiful place.",
+   "why": "الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest."
+  }
+ ],
+ "الوقت والتاريخ": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It's seven o'clock.",
+   "options": [
+    "هو لتلفوني.",
+    "اسم شخص: يبدأ بحرف كبير",
+    "الساعة سبعة بالضبط."
+   ],
+   "answer": "الساعة سبعة بالضبط.",
+   "why": "o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "half",
+    "past",
+    "seven",
+    "It's"
+   ],
+   "answer": "It's half past seven",
+   "why": "o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's ___ past seven",
+   "options": [
+    "past",
+    "seven",
+    "quarter"
+   ],
+   "answer": "quarter",
+   "why": "o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اليوم ٢٠ ديسمبر ٢٠٢٦.",
+   "options": [
+    "It's hot today.",
+    "Today is 20 December 2026.",
+    "It's cloudy and cool today."
+   ],
+   "answer": "Today is 20 December 2026.",
+   "why": "التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "on",
+    "September",
+    "My",
+    "birthday",
+    "12"
+   ],
+   "answer": "My birthday is on 12 September",
+   "why": "التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The ___ is on the fifth of May",
+   "options": [
+    "fifth",
+    "meeting",
+    "on"
+   ],
+   "answer": "meeting",
+   "why": "التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الاجتماع في الخامس من مايو.",
+   "options": [
+    "It's cloudy and cool today.",
+    "The meeting is on the fifth of May.",
+    "It's hot today."
+   ],
+   "answer": "The meeting is on the fifth of May.",
+   "why": "التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
+  }
+ ],
+ "في المطار": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Can I see your passport, please?",
+   "options": [
+    "هذا القميص صغير بزاف.",
+    "ممكن نشوف جواز سفرك، لو سمحت؟",
+    "صندوق — ثلاثة صناديق"
+   ],
+   "answer": "ممكن نشوف جواز سفرك، لو سمحت؟",
+   "why": "في المطار: passport جواز، boarding pass بطاقة الصعود، luggage الأمتعة، bag شنطة. السؤال How many bags? ياخذ many لأنها معدودة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "my",
+    "pass",
+    "Here",
+    "boarding"
+   ],
+   "answer": "Here is my boarding pass",
+   "why": "في المطار: passport جواز، boarding pass بطاقة الصعود، luggage الأمتعة، bag شنطة. السؤال How many bags? ياخذ many لأنها معدودة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "How ___ bags do you have",
+   "options": [
+    "bags",
+    "you",
+    "many"
+   ],
+   "answer": "many",
+   "why": "في المطار: passport جواز، boarding pass بطاقة الصعود، luggage الأمتعة، bag شنطة. السؤال How many bags? ياخذ many لأنها معدودة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أي بوابة رحلة القاهرة؟",
+   "options": [
+    "I agree with you.",
+    "go — went, see — saw, eat — ate",
+    "Which gate is the flight to Cairo?"
+   ],
+   "answer": "Which gate is the flight to Cairo?",
+   "why": "gate = بوابة، delayed = متأخر، boarding = الصعود. الرحلة في الجدول تُحكى بالمضارع البسيط: The flight leaves at seven."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "hour",
+    "delayed",
+    "one",
+    "The",
+    "flight",
+    "is",
+    "by"
+   ],
+   "answer": "The flight is delayed by one hour",
+   "why": "gate = بوابة، delayed = متأخر، boarding = الصعود. الرحلة في الجدول تُحكى بالمضارع البسيط: The flight leaves at seven."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ starts at half past six",
+   "options": [
+    "past",
+    "Boarding",
+    "half"
+   ],
+   "answer": "Boarding",
+   "why": "gate = بوابة، delayed = متأخر، boarding = الصعود. الرحلة في الجدول تُحكى بالمضارع البسيط: The flight leaves at seven."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الصعود يبدا الساعة ستة ونص.",
+   "options": [
+    "go — went, see — saw, eat — ate",
+    "Boarding starts at half past six.",
+    "I agree with you."
+   ],
+   "answer": "Boarding starts at half past six.",
+   "why": "gate = بوابة، delayed = متأخر، boarding = الصعود. الرحلة في الجدول تُحكى بالمضارع البسيط: The flight leaves at seven."
+  }
+ ],
+ "في الفندق": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I have a reservation for two nights.",
+   "options": [
+    "الربيع، الخريف",
+    "يمشي يعوم كل أسبوع.",
+    "عندي حجز لليلتين."
+   ],
+   "answer": "عندي حجز لليلتين.",
+   "why": "reservation = حجز، under the name = باسم. included = مشمول في السعر. for two nights = لليلتين."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "under",
+    "name",
+    "the",
+    "Mansour",
+    "It's"
+   ],
+   "answer": "It's under the name Mansour",
+   "why": "reservation = حجز، under the name = باسم. included = مشمول في السعر. for two nights = لليلتين."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Is ___ included",
+   "options": [
+    "Is",
+    "breakfast",
+    "included"
+   ],
+   "answer": "breakfast",
+   "why": "reservation = حجز، under the name = باسم. included = مشمول في السعر. for two nights = لليلتين."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ممكن منشفة، لو سمحت؟",
+   "options": [
+    "Where are you from?",
+    "He has brown eyes.",
+    "Could I have a towel, please?"
+   ],
+   "answer": "Could I have a towel, please?",
+   "why": "الطلبات في الفندق تبدأ بـCould I have. لو شي ما يخدم نقول isn't working. checkout وقت الخروج، وهو عادةً قبل الظهر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "air",
+    "working",
+    "conditioner",
+    "The",
+    "isn't"
+   ],
+   "answer": "The air conditioner isn't working",
+   "why": "الطلبات في الفندق تبدأ بـCould I have. لو شي ما يخدم نقول isn't working. checkout وقت الخروج، وهو عادةً قبل الظهر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "What time is ___",
+   "options": [
+    "What",
+    "checkout",
+    "time"
+   ],
+   "answer": "checkout",
+   "why": "الطلبات في الفندق تبدأ بـCould I have. لو شي ما يخدم نقول isn't working. checkout وقت الخروج، وهو عادةً قبل الظهر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أمتى وقت الخروج؟",
+   "options": [
+    "Where are you from?",
+    "What time is checkout?",
+    "He has brown eyes."
+   ],
+   "answer": "What time is checkout?",
+   "why": "الطلبات في الفندق تبدأ بـCould I have. لو شي ما يخدم نقول isn't working. checkout وقت الخروج، وهو عادةً قبل الظهر."
+  }
+ ],
+ "الاستبدال والإرجاع": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I'd like to return this shirt.",
+   "options": [
+    "كبير / صغير",
+    "نبي نرجّع هذا القميص.",
+    "أنا عطشان."
+   ],
+   "answer": "نبي نرجّع هذا القميص.",
+   "why": "return = يرجّع، receipt = الفاتورة. أغلب المحلات تطلب الفاتورة للإرجاع. too small يعني ما ينفعش، مش صغير فقط."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "small",
+    "me",
+    "too",
+    "It's",
+    "for"
+   ],
+   "answer": "It's too small for me",
+   "why": "return = يرجّع، receipt = الفاتورة. أغلب المحلات تطلب الفاتورة للإرجاع. too small يعني ما ينفعش، مش صغير فقط."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Here is the ___",
+   "options": [
+    "the",
+    "Here",
+    "receipt"
+   ],
+   "answer": "receipt",
+   "why": "return = يرجّع، receipt = الفاتورة. أغلب المحلات تطلب الفاتورة للإرجاع. too small يعني ما ينفعش، مش صغير فقط."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نقدر نبدّله بمقاس أكبر؟",
+   "options": [
+    "Egypt — Egyptian",
+    "Can I exchange it for a larger size?",
+    "a bathroom, a living room"
+   ],
+   "answer": "Can I exchange it for a larger size?",
+   "why": "exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "I",
+    "have",
+    "please",
+    "Can",
+    "a",
+    "refund,"
+   ],
+   "answer": "Can I have a refund, please",
+   "why": "exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We can ___ it, but we can't refund it",
+   "options": [
+    "we",
+    "exchange",
+    "can"
+   ],
+   "answer": "exchange",
+   "why": "exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نقدروا نبدّلوه، بس ما نرجّعوش الفلوس.",
+   "options": [
+    "Egypt — Egyptian",
+    "We can exchange it, but we can't refund it.",
+    "a bathroom, a living room"
+   ],
+   "answer": "We can exchange it, but we can't refund it.",
+   "why": "exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
+  }
+ ],
+ "التلفون والرسائل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I'm calling about my order.",
+   "options": [
+    "ما نقدرش نجي بكرة.",
+    "نتصل بخصوص طلبيتي.",
+    "في مناشف؟"
+   ],
+   "answer": "نتصل بخصوص طلبيتي.",
+   "why": "I'm calling about... تبدأ بيها المكالمة وتقول السبب. Could I speak to...? تطلب شخص. Hold on = استنى."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "speak",
+    "please",
+    "I",
+    "Could",
+    "to",
+    "Nadia,"
+   ],
+   "answer": "Could I speak to Nadia, please",
+   "why": "I'm calling about... تبدأ بيها المكالمة وتقول السبب. Could I speak to...? تطلب شخص. Hold on = استنى."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Hold on a ___ please",
+   "options": [
+    "on",
+    "moment,",
+    "a"
+   ],
+   "answer": "moment,",
+   "why": "I'm calling about... تبدأ بيها المكالمة وتقول السبب. Could I speak to...? تطلب شخص. Hold on = استنى."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "سامحني، ما نسمعكش.",
+   "options": [
+    "I made a mistake, but I learned from it.",
+    "Sorry, I can't hear you.",
+    "Today is 20 December 2026."
+   ],
+   "answer": "Sorry, I can't hear you.",
+   "why": "can't hear ما نسمعش، signal الإرسال، text يرسل رسالة. in a call لما الصوت خايب: I can't hear you well."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "is",
+    "bad",
+    "signal",
+    "The"
+   ],
+   "answer": "The signal is bad",
+   "why": "can't hear ما نسمعش، signal الإرسال، text يرسل رسالة. in a call لما الصوت خايب: I can't hear you well."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Can you text me ___",
+   "options": [
+    "me",
+    "instead",
+    "you"
+   ],
+   "answer": "instead",
+   "why": "can't hear ما نسمعش، signal الإرسال، text يرسل رسالة. in a call لما الصوت خايب: I can't hear you well."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تقدر ترسل لي رسالة بدل؟",
+   "options": [
+    "Today is 20 December 2026.",
+    "I made a mistake, but I learned from it.",
+    "Can you text me instead?"
+   ],
+   "answer": "Can you text me instead?",
+   "why": "can't hear ما نسمعش، signal الإرسال، text يرسل رسالة. in a call لما الصوت خايب: I can't hear you well."
+  }
+ ],
+ "الطقس والنشرة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It's cloudy and cool today.",
+   "options": [
+    "اسمها «إي»، وصوتها «إ» قصيرة",
+    "هذا أبوي.",
+    "الجو غايم وبارد شوية."
+   ],
+   "answer": "الجو غايم وبارد شوية.",
+   "why": "cloudy غايم، sunny مشمس، foggy فيه ضباب، cool بارد شوية، humid فيه رطوبة. كلها مع It's."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "sunny",
+    "very",
+    "hot",
+    "It's",
+    "and"
+   ],
+   "answer": "It's sunny and very hot",
+   "why": "cloudy غايم، sunny مشمس، foggy فيه ضباب، cool بارد شوية، humid فيه رطوبة. كلها مع It's."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's foggy in the ___",
+   "options": [
+    "foggy",
+    "morning",
+    "the"
+   ],
+   "answer": "morning",
+   "why": "cloudy غايم، sunny مشمس، foggy فيه ضباب، cool بارد شوية، humid فيه رطوبة. كلها مع It's."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الحرارة ثلاثين درجة اليوم.",
+   "options": [
+    "How do you say this in English?",
+    "It's thirty degrees today.",
+    "Do you like music?"
+   ],
+   "answer": "It's thirty degrees today.",
+   "why": "degrees = درجات. forecast = نشرة الجو. It's getting colder تعني الجو في تغيّر للأبرد، وهي حاضر مستمر لأن التغير يصير توا."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "says",
+    "rain",
+    "forecast",
+    "The",
+    "tomorrow"
+   ],
+   "answer": "The forecast says rain tomorrow",
+   "why": "degrees = درجات. forecast = نشرة الجو. It's getting colder تعني الجو في تغيّر للأبرد، وهي حاضر مستمر لأن التغير يصير توا."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's ___ colder",
+   "options": [
+    "It's",
+    "getting",
+    "colder"
+   ],
+   "answer": "getting",
+   "why": "degrees = درجات. forecast = نشرة الجو. It's getting colder تعني الجو في تغيّر للأبرد، وهي حاضر مستمر لأن التغير يصير توا."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الجو يصير أبرد.",
+   "options": [
+    "Do you like music?",
+    "It's getting colder.",
+    "How do you say this in English?"
+   ],
+   "answer": "It's getting colder.",
+   "why": "degrees = درجات. forecast = نشرة الجو. It's getting colder تعني الجو في تغيّر للأبرد، وهي حاضر مستمر لأن التغير يصير توا."
+  }
+ ],
+ "الصحة والعافية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I exercise three times a week.",
+   "options": [
+    "ما يسكنوش هنا.",
+    "صفر، واحد، اثنين، ثلاثة",
+    "نتدرب ثلاث مرات في الأسبوع."
+   ],
+   "answer": "نتدرب ثلاث مرات في الأسبوع.",
+   "why": "exercise = يتدرب، healthy = صحي، smoke = يدخّن. three times a week تعني ثلاث مرات في الأسبوع، وهي طريقة دقيقة للسؤال عن التكرار."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "try",
+    "food",
+    "eat",
+    "I",
+    "to",
+    "healthy"
+   ],
+   "answer": "I try to eat healthy food",
+   "why": "exercise = يتدرب، healthy = صحي، smoke = يدخّن. three times a week تعني ثلاث مرات في الأسبوع، وهي طريقة دقيقة للسؤال عن التكرار."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ smoke",
+   "options": [
+    "I",
+    "don't",
+    "smoke"
+   ],
+   "answer": "don't",
+   "why": "exercise = يتدرب، healthy = صحي، smoke = يدخّن. three times a week تعني ثلاث مرات في الأسبوع، وهي طريقة دقيقة للسؤال عن التكرار."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قداش مرة تتدرب؟",
+   "options": [
+    "Can I pay by card?",
+    "How often do you exercise?",
+    "It's a nice city."
+   ],
+   "answer": "How often do you exercise?",
+   "why": "How often تسأل عن التكرار. الجواب: every day، twice a week، once a month، أو ظرف مثل usually وsometimes."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "day,",
+    "twice",
+    "week",
+    "Every",
+    "a",
+    "or"
+   ],
+   "answer": "Every day, or twice a week",
+   "why": "How often تسأل عن التكرار. الجواب: every day، twice a week، once a month، أو ظرف مثل usually وsometimes."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ walk for thirty minutes",
+   "options": [
+    "for",
+    "thirty",
+    "usually"
+   ],
+   "answer": "usually",
+   "why": "How often تسأل عن التكرار. الجواب: every day، twice a week، once a month، أو ظرف مثل usually وsometimes."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عادةً نمشي ثلاثين دقيقة.",
+   "options": [
+    "It's a nice city.",
+    "I usually walk for thirty minutes.",
+    "Can I pay by card?"
+   ],
+   "answer": "I usually walk for thirty minutes.",
+   "why": "How often تسأل عن التكرار. الجواب: every day، twice a week، once a month، أو ظرف مثل usually وsometimes."
+  }
+ ],
+ "الطبخ والوصفات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "You need two eggs and some flour.",
+   "options": [
+    "ممكن تتهجّاه، لو سمحت؟",
+    "تحتاج بيضتين وشوية طحين.",
+    "الأكل مليح بزاف."
+   ],
+   "answer": "تحتاج بيضتين وشوية طحين.",
+   "why": "recipe = وصفة طبخ، ingredient = مكوّن. المقادير تاخذ some / a little / a lot of مع غير المعدود: some flour، a little salt."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "salt",
+    "I",
+    "much",
+    "need",
+    "do",
+    "How"
+   ],
+   "answer": "How much salt do I need",
+   "why": "recipe = وصفة طبخ، ingredient = مكوّن. المقادير تاخذ some / a little / a lot of مع غير المعدود: some flour، a little salt."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Add a ___ oil",
+   "options": [
+    "Add",
+    "little",
+    "oil"
+   ],
+   "answer": "little",
+   "why": "recipe = وصفة طبخ، ingredient = مكوّن. المقادير تاخذ some / a little / a lot of مع غير المعدود: some flour، a little salt."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اغلي الماء الأول.",
+   "options": [
+    "Egypt — Egyptian",
+    "Boil the water first.",
+    "They hate waiting."
+   ],
+   "answer": "Boil the water first.",
+   "why": "boil = يغلي، fry = يقلي، bake = يخبز في الفرن، mix = يخلط، add = يزيد. الوصفة تبدأ بفعل الأمر: Boil، Fry، Mix."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "fry",
+    "onions",
+    "the",
+    "Then"
+   ],
+   "answer": "Then fry the onions",
+   "why": "boil = يغلي، fry = يقلي، bake = يخبز في الفرن، mix = يخلط، add = يزيد. الوصفة تبدأ بفعل الأمر: Boil، Fry، Mix."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Mix ___ together",
+   "options": [
+    "together",
+    "Mix",
+    "everything"
+   ],
+   "answer": "everything",
+   "why": "boil = يغلي، fry = يقلي، bake = يخبز في الفرن، mix = يخلط، add = يزيد. الوصفة تبدأ بفعل الأمر: Boil، Fry، Mix."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اخلط كل شي مع بعض.",
+   "options": [
+    "Egypt — Egyptian",
+    "Mix everything together.",
+    "They hate waiting."
+   ],
+   "answer": "Mix everything together.",
+   "why": "boil = يغلي، fry = يقلي، bake = يخبز في الفرن، mix = يخلط، add = يزيد. الوصفة تبدأ بفعل الأمر: Boil، Fry، Mix."
+  }
+ ],
+ "خططي للعطلة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I want to visit the mountains.",
+   "options": [
+    "أنا سوّاق.",
+    "نبي نزور الجبل.",
+    "دجاج، لحمة، سمك"
+   ],
+   "answer": "نبي نزور الجبل.",
+   "why": "want to + فعل، وwould like to + فعل (أرقى). الاثنين للمستقبل والخطط. ما نقولش I want visit بلا to."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "to",
+    "go",
+    "like",
+    "the",
+    "I'd",
+    "to",
+    "beach"
+   ],
+   "answer": "I'd like to go to the beach",
+   "why": "want to + فعل، وwould like to + فعل (أرقى). الاثنين للمستقبل والخطط. ما نقولش I want visit بلا to."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We want to ___ in April",
+   "options": [
+    "to",
+    "travel",
+    "in"
+   ],
+   "answer": "travel",
+   "why": "want to + فعل، وwould like to + فعل (أرقى). الاثنين للمستقبل والخطط. ما نقولش I want visit بلا to."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ماشيين للبحر.",
+   "options": [
+    "Can I have a tea, please?",
+    "We're going to the seaside.",
+    "What does he look like?"
+   ],
+   "answer": "We're going to the seaside.",
+   "why": "seaside = ساحل، camping = تخييم، tour = جولة، guide = مرشد. في A1 نستخدم المضارع المستمر للخطط القريبة: We're going to the seaside."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "like",
+    "in",
+    "desert",
+    "the",
+    "They",
+    "camping"
+   ],
+   "answer": "They like camping in the desert",
+   "why": "seaside = ساحل، camping = تخييم، tour = جولة، guide = مرشد. في A1 نستخدم المضارع المستمر للخطط القريبة: We're going to the seaside."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ to take a tour of the old city",
+   "options": [
+    "to",
+    "a",
+    "want"
+   ],
+   "answer": "want",
+   "why": "seaside = ساحل، camping = تخييم، tour = جولة، guide = مرشد. في A1 نستخدم المضارع المستمر للخطط القريبة: We're going to the seaside."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نبي ناخذ جولة في المدينة القديمة.",
+   "options": [
+    "Can I have a tea, please?",
+    "What does he look like?",
+    "I want to take a tour of the old city."
+   ],
+   "answer": "I want to take a tour of the old city.",
+   "why": "seaside = ساحل، camping = تخييم، tour = جولة، guide = مرشد. في A1 نستخدم المضارع المستمر للخطط القريبة: We're going to the seaside."
+  }
+ ],
+ "رأيي في شي": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I think this film is boring.",
+   "options": [
+    "أنا مش من مصر.",
+    "نشوف هذا الفيلم ممل.",
+    "المكتب الجديد أكثر حداثة."
+   ],
+   "answer": "نشوف هذا الفيلم ممل.",
+   "why": "I think = نشوف / أظن. In my opinion = في رأيي. بعدها جملة كاملة: I think it is... ما نقولش I think is good بلا فاعل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "idea",
+    "a",
+    "think",
+    "good",
+    "I",
+    "it's"
+   ],
+   "answer": "I think it's a good idea",
+   "why": "I think = نشوف / أظن. In my opinion = في رأيي. بعدها جملة كاملة: I think it is... ما نقولش I think is good بلا فاعل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "In my opinion, it's too ___",
+   "options": [
+    "too",
+    "it's",
+    "expensive"
+   ],
+   "answer": "expensive",
+   "why": "I think = نشوف / أظن. In my opinion = في رأيي. بعدها جملة كاملة: I think it is... ما نقولش I think is good بلا فاعل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نتفق معاك.",
+   "options": [
+    "She was tired last night.",
+    "How much is it? — It's five dinars.",
+    "I agree with you."
+   ],
+   "answer": "I agree with you.",
+   "why": "agree with + الشخص: I agree with you. في الاختلاف المؤدب: I don't agree، مش You are wrong. Me too للإثبات، Me neither للنفي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "agree",
+    "I",
+    "don't"
+   ],
+   "answer": "I don't agree",
+   "why": "agree with + الشخص: I agree with you. في الاختلاف المؤدب: I don't agree، مش You are wrong. Me too للإثبات، Me neither للنفي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Me too. / Me ___",
+   "options": [
+    "too.",
+    "neither",
+    "Me"
+   ],
+   "answer": "neither",
+   "why": "agree with + الشخص: I agree with you. في الاختلاف المؤدب: I don't agree، مش You are wrong. Me too للإثبات، Me neither للنفي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "وأنا كذلك. / وأنا لا.",
+   "options": [
+    "She was tired last night.",
+    "How much is it? — It's five dinars.",
+    "Me too. / Me neither."
+   ],
+   "answer": "Me too. / Me neither.",
+   "why": "agree with + الشخص: I agree with you. في الاختلاف المؤدب: I don't agree، مش You are wrong. Me too للإثبات، Me neither للنفي."
+  }
+ ],
+ "مراجعة A1 الشاملة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I usually work at the office, but yesterday I worked at home.",
+   "options": [
+    "كيلو طماطم",
+    "أنا عطشان.",
+    "عادةً نشتغل في المكتب، بس أمس شتغلت في البيت."
+   ],
+   "answer": "عادةً نشتغل في المكتب، بس أمس شتغلت في البيت.",
+   "why": "الثلاث أزمنة مع بعض: البسيط للروتين، المستمر للي يصير توا، والماضي للأحداث اللي كملت. لو تعرف الفرق بينهم، تعرف تحكي عن أي شي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "cooking",
+    "so",
+    "answer",
+    "She's",
+    "can't",
+    "now,",
+    "she"
+   ],
+   "answer": "She's cooking now, so she can't answer",
+   "why": "الثلاث أزمنة مع بعض: البسيط للروتين، المستمر للي يصير توا، والماضي للأحداث اللي كملت. لو تعرف الفرق بينهم، تعرف تحكي عن أي شي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We went to the ___ and bought fruit",
+   "options": [
+    "went",
+    "market",
+    "to"
+   ],
+   "answer": "market",
+   "why": "الثلاث أزمنة مع بعض: البسيط للروتين، المستمر للي يصير توا، والماضي للأحداث اللي كملت. لو تعرف الفرق بينهم، تعرف تحكي عن أي شي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عندك دقيقة؟",
+   "options": [
+    "big / small",
+    "Have you got a minute?",
+    "Can you spell that, please?"
+   ],
+   "answer": "Have you got a minute?",
+   "why": "ثلاث صيغ مؤدبة تغطي أغلب المواقف: Have you got...? للطلب البسيط، Could you...? للخدمة، Would you like...? للعرض."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "address",
+    "me",
+    "Could",
+    "you",
+    "send"
+   ],
+   "answer": "Could you send me the address",
+   "why": "ثلاث صيغ مؤدبة تغطي أغلب المواقف: Have you got...? للطلب البسيط، Could you...? للخدمة، Would you like...? للعرض."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ you like to come with us",
+   "options": [
+    "to",
+    "us",
+    "Would"
+   ],
+   "answer": "Would",
+   "why": "ثلاث صيغ مؤدبة تغطي أغلب المواقف: Have you got...? للطلب البسيط، Could you...? للخدمة، Would you like...? للعرض."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "تحب تجي معانا؟",
+   "options": [
+    "Are there any towels?",
+    "Would you like to come with us?",
+    "a bicycle, a motorbike"
+   ],
+   "answer": "Would you like to come with us?",
+   "why": "ثلاث صيغ مؤدبة تغطي أغلب المواقف: Have you got...? للطلب البسيط، Could you...? للخدمة، Would you like...? للعرض."
+  }
+ ]
+}

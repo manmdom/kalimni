@@ -1,7 +1,7 @@
 // Builds the app's content modules from content/levels/*.json.
 // Run: node scripts/build-content.mjs
-// Writes src/app/curriculum.ts, src/app/lessons.ts, src/app/vocabulary.ts.
-// Never edit those three by hand: edit the JSON and run this.
+// Writes src/app/curriculum.ts, src/app/lessons.ts, src/app/vocabulary.ts, src/app/patterns.ts.
+// Never edit those four by hand: edit the JSON and run this.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,7 +16,7 @@ const MIN_LESSONS = 25;
 const errors = [];
 const fail = (m) => errors.push(m);
 
-const files = fs.readdirSync(contentDir).filter((f) => f.endsWith('.json'));
+const files = fs.readdirSync(contentDir).filter((f) => /^[a-z]\d\.json$/.test(f));
 const levels = files
   .map((f) => JSON.parse(fs.readFileSync(path.join(contentDir, f), 'utf8')))
   .sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
@@ -27,6 +27,7 @@ if (!levels.length) fail('no level files found in content/levels');
 const titles = new Set();
 const wordKeys = new Set();
 const dialogueTitles = new Set();
+const patternKeys = new Set();
 for (const lv of levels) {
   if (!ORDER.includes(lv.id)) fail(`${lv.id}: unknown level id`);
   if (!lv.name || !lv.goal) fail(`${lv.id}: missing name or goal`);
@@ -51,6 +52,11 @@ for (const lv of levels) {
       if (!Array.isArray(q.opts) || q.opts.length !== 3) fail(`${st}: quiz needs exactly 3 options`);
       if (!(q.correct >= 0 && q.correct < (q.opts || []).length)) fail(`${st}: quiz correct index out of range`);
       if (new Set(q.opts).size !== (q.opts || []).length) fail(`${st}: duplicate quiz options`);
+      if (q.whyWrong !== undefined) {
+        if (!Array.isArray(q.whyWrong) || q.whyWrong.length !== 3) fail(`${st}: whyWrong needs 3 entries`);
+        else if (!q.whyWrong[q.correct]) fail(`${st}: whyWrong has no text for the correct option`);
+        else if (q.whyWrong.some((w, wi) => wi !== q.correct && !w)) fail(`${st}: whyWrong has an empty wrong-option reason`);
+      }
     });
     const words = l.words || [];
     if (words.length < 6) fail(`${tag}: needs at least 6 words`);
@@ -70,6 +76,13 @@ for (const lv of levels) {
         if (!Array.isArray(ln) || ln.length !== 2 || !ln[0] || !ln[1]) fail(`${tag}: dialogue line ${li + 1} needs [en, ar]`);
       });
     }
+    const patterns = l.patterns || [];
+    patterns.forEach((p) => {
+      if (!p.en || !p.ar || !p.use) fail(`${tag}: pattern missing en/ar/use`);
+      const k = (p.en || '').toLowerCase();
+      if (patternKeys.has(k)) fail(`${tag}: duplicate pattern "${p.en}"`);
+      patternKeys.add(k);
+    });
   });
 }
 if (errors.length) {
@@ -79,7 +92,32 @@ if (errors.length) {
 
 // ---------- helpers ----------
 const q = (s) => JSON.stringify(s);
-const arDigits = (n) => String(n).replace(/[0-9]/g, (c) => '٠١٢٣٤٥٦٧٨٩'[+c]);
+const hash = (s) => {
+  let h = 2166136261;
+  for (const ch of s) {
+    h ^= ch.charCodeAt(0);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h.toString(36);
+};
+const shuffle = (arr, seed) => {
+  const a = [...arr];
+  let s = parseInt(hash(seed).slice(0, 6), 36) || 7;
+  for (let i = a.length - 1; i > 0; i--) {
+    s = (s * 1103515245 + 12345) & 0x7fffffff;
+    const j = s % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+const maskWord = (sentence) => {
+  const words = sentence.replace(/[.?!,]$/, '').split(' ');
+  let best = 0;
+  for (let i = 1; i < words.length; i++) if (words[i].length > words[best].length) best = i;
+  const answer = words[best];
+  const masked = words.map((w, i) => (i === best ? '___' : w)).join(' ');
+  return { masked, answer };
+};
 
 // ---------- placement questions (kept from the original app) ----------
 const placement = [
@@ -124,21 +162,112 @@ export const dialogueScenarios:string[][]=${JSON.stringify(dialogues)};
 export const dialogueAr:Record<string,string[]>=${JSON.stringify(dialogueAr)};
 `;
 
+// ---------- homework, derived from each lesson's own sentences ----------
+const otherAr = [];
+const otherEn = [];
+for (const lv of levels)
+  for (const l of lv.lessons)
+    for (const s of l.steps)
+      for (const ex of s.examples) {
+        otherAr.push(ex.ar);
+        otherEn.push(ex.en);
+      }
+
+function homeworkFor(l, li, lvId) {
+  const picks = [l.steps[0].examples[0], l.steps[0].examples[1], l.steps[0].examples[2], l.steps[1].examples[0], l.steps[1].examples[1], l.steps[1].examples[2]];
+  const notes = [l.steps[0].note, l.steps[0].note, l.steps[0].note, l.steps[1].note, l.steps[1].note, l.steps[1].note];
+  const seed = lvId + li + l.title;
+  const distractAr = (correct) => shuffle(otherAr.filter((x) => x !== correct), seed + 'ar').slice(0, 2);
+  const distractEn = (correct) => shuffle(otherEn.filter((x) => x !== correct), seed + 'en').slice(0, 2);
+
+  const items = [];
+  // 1. meaning of a sentence
+  items.push({
+    type: 'choice',
+    prompt: 'شن معنى هذه الجملة؟',
+    sentence: picks[0].en,
+    options: shuffle([picks[0].ar, ...distractAr(picks[0].ar)], seed + 'q1'),
+    answer: picks[0].ar,
+    why: notes[0],
+  });
+  // 2. order the words
+  items.push({
+    type: 'order',
+    prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
+    options: shuffle(picks[1].en.replace(/[.?!]$/, '').split(' '), seed + 'q2'),
+    answer: picks[1].en.replace(/[.?!]$/, ''),
+    why: notes[1],
+  });
+  // 3. fill the gap
+  const g1 = maskWord(picks[2].en);
+  items.push({
+    type: 'fill',
+    prompt: 'كمّل الفراغ بالكلمة الصح.',
+    sentence: g1.masked,
+    options: shuffle([g1.answer, ...shuffle(picks[2].en.replace(/[.?!]$/, '').split(' ').filter((w) => w !== g1.answer), seed + 'q3b').slice(0, 2)], seed + 'q3'),
+    answer: g1.answer,
+    why: notes[2],
+  });
+  // 4. say it in English
+  items.push({
+    type: 'choice',
+    prompt: 'كيف تقول هذا بالإنجليزي؟',
+    sentence: picks[3].ar,
+    options: shuffle([picks[3].en, ...distractEn(picks[3].en)], seed + 'q4'),
+    answer: picks[3].en,
+    why: notes[3],
+  });
+  // 5. order the words (second step)
+  items.push({
+    type: 'order',
+    prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
+    options: shuffle(picks[4].en.replace(/[.?!]$/, '').split(' '), seed + 'q5'),
+    answer: picks[4].en.replace(/[.?!]$/, ''),
+    why: notes[4],
+  });
+  // 6. fill the gap (second step)
+  const g2 = maskWord(picks[5].en);
+  items.push({
+    type: 'fill',
+    prompt: 'كمّل الفراغ بالكلمة الصح.',
+    sentence: g2.masked,
+    options: shuffle([g2.answer, ...shuffle(picks[5].en.replace(/[.?!]$/, '').split(' ').filter((w) => w !== g2.answer), seed + 'q6b').slice(0, 2)], seed + 'q6'),
+    answer: g2.answer,
+    why: notes[5],
+  });
+  // 7. say it in English (second step, last example)
+  items.push({
+    type: 'choice',
+    prompt: 'كيف تقول هذا بالإنجليزي؟',
+    sentence: l.steps[1].examples[2].ar,
+    options: shuffle([l.steps[1].examples[2].en, ...distractEn(l.steps[1].examples[2].en)], seed + 'q7'),
+    answer: l.steps[1].examples[2].en,
+    why: notes[5],
+  });
+  return items;
+}
+
 // ---------- emit lessons.ts ----------
-const lessonBlocks = levels.flatMap((lv) =>
-  lv.lessons.map((l) => {
+const lessonBlocks = levels.flatMap((lv, lvi) =>
+  lv.lessons.map((l, li) => {
     const steps = l.steps
-      .map(
-        (s) => `    {title:${q(s.title)},examples:[${s.examples.map((ex) => `{en:${q(ex.en)},ar:${q(ex.ar)}}`).join(',')}],note:${q(s.note)},quiz:{q:${q(s.quiz.q)},opts:[${s.quiz.opts.map(q).join(',')}],correct:${s.quiz.correct},why:${q(s.quiz.why)}}}`
-      )
+      .map((s) => {
+        const whyWrong = s.quiz.whyWrong ? `,whyWrong:[${s.quiz.whyWrong.map(q).join(',')}]` : '';
+        return `    {title:${q(s.title)},examples:[${s.examples.map((ex) => `{en:${q(ex.en)},ar:${q(ex.ar)}}`).join(',')}],note:${q(s.note)},quiz:{q:${q(s.quiz.q)},opts:[${s.quiz.opts.map(q).join(',')}],correct:${s.quiz.correct},why:${q(s.quiz.why)}${whyWrong}}}`;
+      })
       .join(',\n');
-    return `  ${q(l.title)}: {\n    goal: ${q(l.goal)},\n    steps: [\n${steps},\n    ],\n  }`;
+    const patterns = (l.patterns || []).map((p) => `{en:${q(p.en)},ar:${q(p.ar)},use:${q(p.use)}}`).join(',');
+    const lwords = l.words.map((w) => `{en:${q(w.en)},ar:${q(w.ar)}}`).join(',');
+    const hw = homeworkFor(l, li, lv.id);
+    return `  ${q(l.title)}: {\n    goal: ${q(l.goal)},\n    id: ${q(lv.id.toLowerCase() + '-' + String(li + 1).padStart(2, '0'))},\n    patterns: [${patterns}],\n    words: [${lwords}],\n    homework: ${JSON.stringify(hw)},\n    steps: [\n${steps},\n    ],\n  }`;
   })
 );
 const lessonsTs = `// GENERATED by scripts/build-content.mjs from content/levels/*.json — do not edit by hand.
-export type LessonQuiz = { q: string; opts: string[]; correct: number; why: string };
+export type LessonQuiz = { q: string; opts: string[]; correct: number; why: string; whyWrong?: string[] };
 export type LessonStep = { title: string; examples: { en: string; ar: string }[]; note: string; quiz: LessonQuiz };
-export type LessonContent = { goal: string; steps: LessonStep[] };
+export type LessonPattern = { en: string; ar: string; use: string };
+export type HomeworkItem = { type: 'choice' | 'fill' | 'order'; prompt: string; sentence?: string; options: string[]; answer: string; why: string };
+export type LessonContent = { goal: string; id: string; patterns: LessonPattern[]; words: { en: string; ar: string }[]; homework: HomeworkItem[]; steps: LessonStep[] };
 
 export const lessonContent: Record<string, LessonContent> = {
 ${lessonBlocks.join(',\n')},
@@ -154,17 +283,38 @@ ${words.map((w) => `{en:${q(w.en)},ar:${q(w.ar)},example:${q(w.example)},exAr:${
 ];
 `;
 
+// ---------- emit patterns.ts ----------
+const patterns = levels.flatMap((lv) =>
+  lv.lessons.flatMap((l) => (l.patterns || []).map((p) => ({ ...p, level: lv.id, lesson: l.title })))
+);
+const patternsTs = `// GENERATED by scripts/build-content.mjs from content/levels/*.json — do not edit by hand.
+export type Pattern={en:string;ar:string;use:string;level:string;lesson:string};
+export const patterns:Pattern[]=[
+${patterns.map((p) => `{en:${q(p.en)},ar:${q(p.ar)},use:${q(p.use)},level:${q(p.level)},lesson:${q(p.lesson)}}`).join(',\n')}
+];
+`;
+
+// a machine-readable copy of the derived homework, for review tooling
+const hwOut = path.join(root, 'content', 'generated');
+fs.mkdirSync(hwOut, { recursive: true });
+const hwAll = {};
+for (const lv of levels) lv.lessons.forEach((l) => (hwAll[l.title] = homeworkFor(l, lv.lessons.indexOf(l), lv.id)));
+fs.writeFileSync(path.join(hwOut, 'homework.json'), JSON.stringify(hwAll, null, 1));
+
 fs.writeFileSync(path.join(outDir, 'curriculum.ts'), curriculumTs);
 fs.writeFileSync(path.join(outDir, 'lessons.ts'), lessonsTs);
 fs.writeFileSync(path.join(outDir, 'vocabulary.ts'), vocabularyTs);
+fs.writeFileSync(path.join(outDir, 'patterns.ts'), patternsTs);
 
 // ---------- stats ----------
 const stats = levels.map((lv) => {
   const steps = lv.lessons.reduce((n, l) => n + l.steps.length, 0);
   const w = lv.lessons.reduce((n, l) => n + l.words.length, 0);
+  const p = lv.lessons.reduce((n, l) => n + (l.patterns || []).length, 0);
+  const withWhy = lv.lessons.reduce((n, l) => n + l.steps.filter((s) => s.quiz.whyWrong).length, 0);
   const minutes = lv.lessons.reduce((n, l) => n + l.minutes, 0);
-  return `${lv.id}: ${lv.lessons.length} lessons, ${steps} steps, ${w} words, ${lv.lessons.length} listening, ${lv.lessons.length} dialogues, ${minutes} min`;
+  return `${lv.id}: ${lv.lessons.length} lessons, ${steps} steps (${withWhy} with per-option reasons), ${w} words, ${p} patterns, ${minutes} min`;
 });
 console.log('Built content:');
 console.log(stats.map((s) => '  ' + s).join('\n'));
-console.log(`  TOTAL: ${levels.reduce((n, lv) => n + lv.lessons.length, 0)} lessons, ${words.length} words`);
+console.log(`  TOTAL: ${levels.reduce((n, lv) => n + lv.lessons.length, 0)} lessons, ${words.length} words, ${patterns.length} patterns`);

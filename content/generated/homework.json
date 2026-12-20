@@ -16,10 +16,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "E"
+    "you",
+    "spell",
+    "that,",
+    "Can",
+    "please"
    ],
-   "answer": "E",
-   "why": "الإنجليزية فيها 26 حرفاً: 5 متحركة (a, e, i, o, u) والباقي سواكن. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب». الحروف المتحركة هي اللي تعطي الكلمة صوتها الطويل."
+   "answer": "Can you spell that, please",
+   "why": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين."
   },
   {
    "type": "fill",
@@ -49,9 +53,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "M-O-H-A-M-M-E-D"
+    "do",
+    "spell",
+    "you",
+    "name",
+    "How",
+    "your"
    ],
-   "answer": "M-O-H-A-M-M-E-D",
+   "answer": "How do you spell your name",
    "why": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين."
   },
   {
@@ -96,11 +105,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "afternoon",
-    "Good"
+    "you",
+    "tomorrow",
+    "See"
    ],
-   "answer": "Good afternoon",
-   "why": "Hello تنفع أي وقت وفي أي موقف، وهي الأسهل. Good morning من الصبح للظهر، Good afternoon بعد الظهر للعصر، Good evening بعد العصر. Good night ما هي تحية، هي «تصبح على خير» قبل النوم."
+   "answer": "See you tomorrow",
+   "why": "Nice to meet you تقال أول مرة تقابل فيها شخص. الرد عليها Nice to meet you too. لما تفارق تقول See you أو Goodbye، وSee you tomorrow إذا بتشوفه بكرة."
   },
   {
    "type": "fill",
@@ -130,12 +140,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "thank",
-    "you",
-    "fine,",
-    "I'm"
+    "thanks.",
+    "And",
+    "bad,",
+    "Not",
+    "you"
    ],
-   "answer": "I'm fine, thank you",
+   "answer": "Not bad, thanks. And you",
    "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
   },
   {
@@ -216,12 +227,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "isn't",
-    "a",
-    "doctor",
-    "He"
+    "aren't",
+    "They",
+    "here"
    ],
-   "answer": "He isn't a doctor",
+   "answer": "They aren't here",
    "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
   },
   {
@@ -266,13 +276,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "eight,",
-    "ten",
-    "nine,",
-    "seven,"
+    "old",
+    "you",
+    "are",
+    "How"
    ],
-   "answer": "seven, eight, nine, ten",
-   "why": "أول اثنعش رقم تحفظهم بالسمع. انتبه: three فيها صوت «ث»، وeight ما فيها صوت «غ»: تنطق «إيت». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار."
+   "answer": "How old are you",
+   "why": "السؤال عن السن ثابت: How old are you? والجواب I'm + الرقم، وتزيد years old إذا تحب. ما تقولش How many years you have؟ — هذي ترجمة حرفية ما تنفع."
   },
   {
    "type": "fill",
@@ -386,13 +396,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "colour",
     "is",
-    "a",
-    "car",
-    "That"
+    "this",
+    "What"
    ],
-   "answer": "That is a car",
-   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+   "answer": "What colour is this",
+   "why": "السؤال عن اللون: What colour is this? والجواب It is + اللون. مع الجمع نستخدم are: What colour are they?"
   },
   {
    "type": "fill",
@@ -436,12 +446,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "she",
     "from",
-    "Libya",
-    "I'm"
+    "Tunisia",
+    "Is"
    ],
-   "answer": "I'm from Libya",
-   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+   "answer": "Is she from Tunisia",
+   "why": "نفس قاعدة فعل be: السؤال يبدأ بـIs/Are، والجواب القصير يرجع نفس الفعل. لاحظ إن الجنسية تجي بعد be مباشرة: She is Libyan."
   },
   {
    "type": "fill",
@@ -471,11 +482,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "Egyptian",
-    "Egypt",
+    "British",
+    "Britain",
     "—"
    ],
-   "answer": "Egypt — Egyptian",
+   "answer": "Britain — British",
    "why": "البلد اسم، والجنسية صفة تبدأ بحرف كبير: Libya / Libyan. أغلب الجنسيات تنتهي بـ-ian أو -ish أو -ese، وما فيهاش قاعدة واحدة، فتحفظها مع البلد."
   },
   {
@@ -520,11 +531,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "this",
+    "your",
     "sister",
-    "brother,"
+    "Is"
    ],
-   "answer": "brother, sister",
-   "why": "mother وfather رسميتين، وفي الكلام اليومي mum وdad. brother أخ أو أخو، وsister أخت. son ابنك أنت، وdaughter بنتك."
+   "answer": "Is this your sister",
+   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
   },
   {
    "type": "fill",
@@ -554,13 +567,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "this",
-    "your",
-    "sister",
-    "Is"
+    "you",
+    "have",
+    "sisters",
+    "Do"
    ],
-   "answer": "Is this your sister",
-   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+   "answer": "Do you have sisters",
+   "why": "have مع I/you/we/they، وhas مع he/she/it. السؤال Do you have...? والجواب Yes, I do / No, I don't. الأعداد تجي قبل الاسم: two brothers."
   },
   {
    "type": "fill",
@@ -604,11 +617,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "Thursday",
-    "Wednesday,"
+    "March",
+    "January,",
+    "February,"
    ],
-   "answer": "Wednesday, Thursday",
-   "why": "أيام الأسبوع تبدأ بحرف كبير دائماً. في ليبيا الأسبوع يبدأ بالسبت أو الأحد حسب الجهة، لكن في الإنجليزية عادةً يبدأ الأحد. on + اليوم: on Monday."
+   "answer": "January, February, March",
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
   },
   {
    "type": "fill",
@@ -725,11 +739,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "sugar,",
-    "Without",
+    "milk,",
+    "With",
     "please"
    ],
-   "answer": "Without sugar, please",
+   "answer": "With milk, please",
    "why": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
   },
   {
@@ -809,12 +823,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "forty-five",
-    "dinars",
-    "It's"
+    "one",
+    "is",
+    "cheap",
+    "This"
    ],
-   "answer": "It's forty-five dinars",
-   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+   "answer": "This one is cheap",
+   "why": "cheap رخيص، expensive غالي. للمقارنة نزيد -er: cheaper. very تجي قبل الصفة: very expensive، وما نجمعهاش مع cheap في نفس الجملة."
   },
   {
    "type": "fill",
@@ -896,13 +911,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "box",
+    "book",
     "—",
-    "boxes",
+    "books",
     "one",
-    "three"
+    "two"
    ],
-   "answer": "one box — three boxes",
+   "answer": "one book — two books",
    "why": "الجمع غالباً بزيادة s. لو الكلمة تنتهي بـs, sh, ch, x نزيد es: boxes. ولو تنتهي بحرف ساكن + y نقلبها ies: city — cities."
   },
   {
@@ -947,12 +962,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "/",
-    "hot",
-    "cold"
+    "food",
+    "very",
+    "is",
+    "The",
+    "good"
    ],
-   "answer": "hot / cold",
-   "why": "الصفة تجي قبل الاسم: a big house. أو بعد فعل be: The house is big. الصفة ما تتغير مع الجمع: two big houses، ما نقولش bigs."
+   "answer": "The food is very good",
+   "why": "nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is."
   },
   {
    "type": "fill",
@@ -982,14 +999,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "room",
-    "quite",
-    "small",
-    "The",
-    "is"
+    "a",
+    "nice",
+    "city",
+    "It's"
    ],
-   "answer": "The room is quite small",
-   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+   "answer": "It's a nice city",
+   "why": "nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is."
   },
   {
    "type": "fill",
@@ -1033,13 +1049,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "breakfast",
-    "home",
-    "eat",
-    "I",
-    "at"
+    "tea",
+    "in",
+    "drink",
+    "the",
+    "morning",
+    "I"
    ],
-   "answer": "I eat breakfast at home",
+   "answer": "I drink tea in the morning",
    "why": "مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة."
   },
   {
@@ -1070,11 +1087,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "early",
+    "study",
+    "at",
+    "English",
     "I",
-    "sleep"
+    "night"
    ],
-   "answer": "I sleep early",
+   "answer": "I study English at night",
    "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
   },
   {
@@ -1119,12 +1138,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "repeat",
-    "Listen",
-    "and"
+    "understand",
+    "I",
+    "don't"
    ],
-   "answer": "Listen and repeat",
-   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
+   "answer": "I don't understand",
+   "why": "هذي أهم ثلاث جمل في التعلم. ما تخافش تقولها، لأنها اللي توقف المحادثة وتخلي الطرف الثاني يعاود. What does ... mean? للسؤال عن المعنى."
   },
   {
    "type": "fill",
@@ -1154,14 +1173,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "more",
-    "slowly",
-    "Can",
-    "speak"
+    "your",
+    "name",
+    "Write"
    ],
-   "answer": "Can you speak more slowly",
-   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+   "answer": "Write your name",
+   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
   },
   {
    "type": "fill",
@@ -1205,16 +1222,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "are",
-    "Where",
-    "Libya.",
-    "from",
-    "from",
-    "I'm",
-    "you"
+    "you",
+    "Thank",
+    "are.",
+    "much",
+    "you",
+    "Here",
+    "very"
    ],
-   "answer": "I'm from Libya. Where are you from",
-   "why": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل."
+   "answer": "Here you are. Thank you very much",
+   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
   },
   {
    "type": "fill",
@@ -1244,17 +1261,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "much",
-    "is",
-    "it?",
-    "It's",
-    "—",
-    "dinars",
-    "five",
-    "How"
+    "to",
+    "you.",
+    "See",
+    "you",
+    "meet",
+    "tomorrow",
+    "Nice"
    ],
-   "answer": "How much is it? — It's five dinars",
-   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+   "answer": "Nice to meet you. See you tomorrow",
+   "why": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل."
   },
   {
    "type": "fill",
@@ -1333,12 +1349,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "I'm",
-    "medium"
+    "shirt",
+    "is",
+    "too",
+    "small",
+    "This"
    ],
-   "answer": "I'm a medium",
-   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+   "answer": "This shirt is too small",
+   "why": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير بزاف ما ينفعش."
   },
   {
    "type": "fill",
@@ -1382,13 +1400,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "bathroom,",
+    "door,",
+    "window",
     "a",
-    "living",
-    "room",
     "a"
    ],
-   "answer": "a bathroom, a living room",
+   "answer": "a door, a window",
    "why": "كل غرفة لها اسم مركب أحياناً: bedroom من bed + room. living room هي الصالة اللي نقعدوا فيها. bathroom فيها الحمام."
   },
   {
@@ -1419,14 +1436,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "cat",
-    "the",
-    "chair",
-    "The",
-    "under",
+    "phone",
+    "my",
+    "bag",
+    "My",
+    "in",
     "is"
    ],
-   "answer": "The cat is under the chair",
+   "answer": "My phone is in my bag",
    "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
   },
   {
@@ -1509,12 +1526,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "head",
-    "hurts",
-    "My"
+    "am",
+    "tall",
+    "I"
    ],
-   "answer": "My head hurts",
-   "why": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+   "answer": "I am tall",
+   "why": "للوصف العام نستخدم be: I am tall. ولو نصف جزء من الجسم نستخدم have: I have brown eyes. الجمع eyes ياخذ صفة بلا s: brown eyes."
   },
   {
    "type": "fill",
@@ -1552,20 +1569,18 @@
     "الجو حار اليوم."
    ],
    "answer": "الجو حار اليوم.",
-   "why": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+   "why": "عن الجو نبدا بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
   },
   {
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "morning",
-    "the",
-    "in",
+    "raining",
     "It's",
-    "cold"
+    "now"
    ],
-   "answer": "It's cold in the morning",
-   "why": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+   "answer": "It's raining now",
+   "why": "It's raining = تمطر توا. It's sunny = مشمس. It's windy = فيه ريح. نقول take an umbrella لما تمطر."
   },
   {
    "type": "fill",
@@ -1577,7 +1592,7 @@
     "It's"
    ],
    "answer": "today",
-   "why": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+   "why": "عن الجو نبدا بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
   },
   {
    "type": "choice",
@@ -1595,10 +1610,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "autumn",
-    "spring,"
+    "hot",
+    "summer",
+    "in",
+    "It's"
    ],
-   "answer": "spring, autumn",
+   "answer": "It's hot in summer",
    "why": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer."
   },
   {
@@ -1681,14 +1698,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "airport",
-    "here",
-    "far",
-    "from",
-    "The",
-    "is"
+    "is",
+    "near",
+    "market",
+    "The"
    ],
-   "answer": "The airport is far from here",
+   "answer": "The market is near",
    "why": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
   },
   {
@@ -1733,12 +1748,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "fish",
-    "chicken,",
-    "meat,"
+    "dinner",
+    "breakfast,",
+    "lunch,"
    ],
-   "answer": "chicken, meat, fish",
-   "why": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple."
+   "answer": "breakfast, lunch, dinner",
+   "why": "الوجبات: breakfast، lunch (وقت الغدا)، dinner (العشا). الفعل معاها يكون have: have breakfast. at + الساعة."
   },
   {
    "type": "fill",
@@ -1768,12 +1783,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "like",
-    "coffee",
-    "don't",
-    "I"
+    "fish",
+    "I",
+    "like"
    ],
-   "answer": "I don't like coffee",
+   "answer": "I like fish",
    "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
   },
   {
@@ -1855,12 +1869,12 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "—",
-    "three",
-    "sheep",
+    "two",
+    "mouse",
     "one",
-    "sheep"
+    "mice"
    ],
-   "answer": "one sheep — three sheep",
+   "answer": "one mouse — two mice",
    "why": "بعض الجموع ما تاخذ s: fish، sheep. وبعضها يتغير كامل: mouse — mice، child — children. تُحفظ حفظ."
   },
   {
@@ -1906,10 +1920,13 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "tired",
-    "I'm"
+    "but",
+    "I'm",
+    "I'm",
+    "fine,"
    ],
-   "answer": "I'm tired",
-   "why": "المشاعر تاخذ فعل be: I'm happy. ما نقولش I have happy. happy مبسوط، tired تعبان، sad حزين، angry غضبان."
+   "answer": "I'm fine, but I'm tired",
+   "why": "Are you OK? للسؤال إذا حد تعبان أو متضايق. What's wrong? تسأل شن المشكلة. الرد يكون I'm + المشاعر."
   },
   {
    "type": "fill",
@@ -1939,10 +1956,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "thirsty",
+    "very",
+    "tired",
     "I'm"
    ],
-   "answer": "I'm thirsty",
+   "answer": "I'm very tired",
    "why": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية."
   },
   {
@@ -2023,15 +2041,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "Street",
-    "Omar",
-    "Mukhtar",
-    "I",
-    "live",
-    "in"
+    "phone",
+    "in",
+    "your",
+    "My",
+    "number",
+    "is"
    ],
-   "answer": "I live in Omar Mukhtar Street",
-   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+   "answer": "My number is in your phone",
+   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
   },
   {
    "type": "fill",
@@ -2075,11 +2093,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "cousin",
-    "a"
+    "school",
+    "friends",
+    "from",
+    "We",
+    "are"
    ],
-   "answer": "a cousin",
-   "why": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين uncle، وكذلك aunt للعمة والخالة. cousin للولد أو البنت معاً."
+   "answer": "We are friends from school",
+   "why": "friend صاحب، best friend أعز صاحب. الجمع friends ياخذ are: My friends are here. we = احنا."
   },
   {
    "type": "fill",
@@ -2198,12 +2219,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "my",
-    "phone",
     "for",
-    "It's"
+    "charger",
+    "looking",
+    "I'm",
+    "a"
    ],
-   "answer": "It's for my phone",
+   "answer": "I'm looking for a charger",
    "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
   },
   {
@@ -2286,15 +2308,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "light",
-    "at",
+    "on",
     "the",
-    "Turn",
     "right",
-    "traffic"
+    "It's"
    ],
-   "answer": "Turn right at the traffic light",
-   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+   "answer": "It's on the right",
+   "why": "on the right / on the left تعني على اليمين / على اليسار. next to جنب، opposite قبال. about = حوالي."
   },
   {
    "type": "fill",
@@ -2374,14 +2394,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
-    "good",
-    "is",
-    "you",
-    "time",
-    "What"
+    "Monday",
+    "have",
+    "an",
+    "Can",
+    "I",
+    "appointment",
+    "on"
    ],
-   "answer": "What time is good for you",
+   "answer": "Can I have an appointment on Monday",
    "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
   },
   {
@@ -2461,12 +2482,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "colour",
+    "is",
     "favourite",
-    "food",
-    "your",
-    "What's"
+    "blue",
+    "My"
    ],
-   "answer": "What's your favourite food",
+   "answer": "My favourite colour is blue",
    "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
   },
   {
@@ -2511,16 +2533,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "live",
-    "Tripoli",
-    "from",
-    "I'm",
-    "in",
-    "Libya.",
-    "I"
+    "where",
+    "is",
+    "me,",
+    "bank",
+    "the",
+    "Excuse"
    ],
-   "answer": "I'm from Libya. I live in Tripoli",
-   "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
+   "answer": "Excuse me, where is the bank",
+   "why": "You're welcome هي الرد على Thank you. لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين."
   },
   {
    "type": "fill",
@@ -2550,16 +2571,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "It's",
-    "it?",
-    "five",
-    "dinars",
-    "—",
-    "is",
-    "much",
-    "How"
+    "like",
+    "a",
+    "please",
+    "milk,",
+    "coffee",
+    "I'd",
+    "with"
    ],
-   "answer": "How much is it? — It's five dinars",
+   "answer": "I'd like a coffee with milk, please",
    "why": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
   },
   {
@@ -2641,13 +2661,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "hasn't",
-    "any",
+    "haven't",
+    "a",
     "got",
-    "brothers",
-    "He"
+    "car",
+    "I"
    ],
-   "answer": "He hasn't got any brothers",
+   "answer": "I haven't got a car",
    "why": "النفي: haven't got / hasn't got. مع الجمع في النفي نستخدم any: hasn't got any brothers. ما نقولش hasn't got no brothers."
   },
   {
@@ -2728,14 +2748,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "short",
-    "curly",
     "hair",
-    "She's",
+    "black",
+    "tall,",
+    "He's",
+    "short",
     "with"
    ],
-   "answer": "She's short with curly hair",
-   "why": "مع be نصف الطول والبنية: He's tall. She's slim. ومع have got نصف الشعر والعيون واللحية. الاثنين ينفعوا في نفس الوصف."
+   "answer": "He's tall, with short black hair",
+   "why": "What does he look like? تسأل عن الشكل. What is he like? تسأل عن الطبع والأخلاق، مش الشكل. لا تخلط بينهم."
   },
   {
    "type": "fill",
@@ -2816,12 +2837,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "starts",
-    "at",
-    "nine",
-    "She"
+    "works",
+    "hospital",
+    "a",
+    "He",
+    "in"
    ],
-   "answer": "She starts at nine",
+   "answer": "He works in a hospital",
    "why": "مع he/she/it نزيد s على الفعل: works، starts. الأفعال اللي تنتهي بـo, sh, ch, s, x نزيد es: watches، goes، finishes."
   },
   {
@@ -2866,12 +2888,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "speak",
-    "English",
+    "I",
     "she",
-    "Does"
+    "/",
+    "Yes,",
+    "doesn't",
+    "No,",
+    "do."
    ],
-   "answer": "Does she speak English",
+   "answer": "Yes, I do. / No, she doesn't",
    "why": "السؤال يبدأ بـDo مع I/you/we/they، وبـDoes مع he/she/it. لما نستخدم does الفعل يرجع بلا s: Does she speak? مش speaks."
   },
   {
@@ -2902,12 +2927,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "does",
-    "he",
-    "work",
-    "Where"
+    "time",
+    "do",
+    "you",
+    "start",
+    "What"
    ],
-   "answer": "Where does he work",
+   "answer": "What time do you start",
    "why": "كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
   },
   {
@@ -2987,15 +3013,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "many",
-    "do",
-    "eggs",
-    "have",
-    "we",
-    "How"
+    "kilo",
+    "of",
+    "tomatoes",
+    "a"
    ],
-   "answer": "How many eggs do we have",
-   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+   "answer": "a kilo of tomatoes",
+   "why": "الكمية = وحدة + of + الشي: a kilo of، a bottle of، a packet of، a loaf of bread. الوحدة تتجمع: two bottles of water."
   },
   {
    "type": "fill",
@@ -3080,14 +3104,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "road",
-    "and",
-    "left",
-    "Cross",
+    "bridge",
+    "corner,",
     "the",
-    "turn"
+    "It's",
+    "near",
+    "the",
+    "on"
    ],
-   "answer": "Cross the road and turn left",
+   "answer": "It's on the corner, near the bridge",
    "why": "How do I get to...? هي الطريقة الطبيعية للسؤال عن الطريق. cross = يقطع، corner = ناصية، bridge = جسر."
   },
   {
@@ -3171,14 +3196,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "have",
-    "any",
-    "allergies",
-    "Do"
+    "is",
+    "your",
+    "prescription",
+    "Here"
    ],
-   "answer": "Do you have any allergies",
-   "why": "How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies."
+   "answer": "Here is your prescription",
+   "why": "twice a day مرتين في اليوم، three times a day ثلاث مرات. prescription = وصفة طبية، medicine = دواء. rest = يرتاح."
   },
   {
    "type": "fill",
@@ -3259,11 +3283,11 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "any",
-    "glasses",
-    "aren't",
-    "There"
+    "towels",
+    "there",
+    "Are"
    ],
-   "answer": "There aren't any glasses",
+   "answer": "Are there any towels",
    "why": "some في الإثبات، any في النفي والسؤال. الجمع والغير معدود ياخذوا some/any: some plates، some water."
   },
   {
@@ -3308,12 +3332,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "cooking",
-    "She",
-    "loves"
+    "free",
+    "you",
+    "in",
+    "your",
+    "do",
+    "time",
+    "do",
+    "What"
    ],
-   "answer": "She loves cooking",
-   "why": "بعد like/love/hate/enjoy يجي الفعل بـ-ing: I like reading. ما نقولش I like read. love أقوى من like، وhate عكسها."
+   "answer": "What do you do in your free time",
+   "why": "free time = وقت حر. السؤال المعتاد: What do you do in your free time? والجواب I like + ing."
   },
   {
    "type": "fill",
@@ -3343,13 +3372,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "play",
-    "guitar",
-    "the",
-    "I"
+    "hate",
+    "They",
+    "waiting"
    ],
-   "answer": "I play the guitar",
-   "why": "مع الآلات الموسيقية نستخدم the: play the guitar. ومع الرياضات ما نستخدمش the: play football. go + ing للأنشطة: go swimming، go running."
+   "answer": "They hate waiting",
+   "why": "بعد like/love/hate/enjoy يجي الفعل بـ-ing: I like reading. ما نقولش I like read. love أقوى من like، وhate عكسها."
   },
   {
    "type": "fill",
@@ -3428,11 +3456,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "he",
-    "cook",
+    "you",
+    "help",
+    "me",
     "Can"
    ],
-   "answer": "Can he cook",
+   "answer": "Can you help me",
    "why": "السؤال بـCan + الفاعل + الفعل. الجواب القصير: Yes, I can / No, I can't. ما نقولش Yes, I can do."
   },
   {
@@ -3513,14 +3542,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "works",
-    "a",
-    "at",
-    "She",
-    "hospital"
+    "he",
+    "his",
+    "like",
+    "Does",
+    "job"
    ],
-   "answer": "She works at a hospital",
-   "why": "in + مكان مغلق أو مجال: in a factory، in a school. at + مكان محدد: at the hospital. work for + الشركة: work for a company."
+   "answer": "Does he like his job",
+   "why": "What do you do? وWhat does your father do? تسأل عن المهنة، مش عن النشاط. الجواب: He's a + المهنة."
   },
   {
    "type": "fill",
@@ -3602,15 +3631,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "I",
-    "some",
+    "we",
+    "the",
     "have",
     "please",
-    "water,",
+    "bill,",
     "Could"
    ],
-   "answer": "Could I have some water, please",
-   "why": "I'd like وCould I have هما الصيغتين المؤدبتين في المطعم. a table for two تعني طاولة لشخصين، ونغير الرقم حسب العدد."
+   "answer": "Could we have the bill, please",
+   "why": "the bill = الحساب (بريطاني)، the check في أمريكا. Keep the change تعني خلي الباقي ليك، وهي من الأدب في المطاعم."
   },
   {
    "type": "fill",
@@ -3654,15 +3683,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "were",
-    "Misrata",
-    "last",
-    "week",
-    "in",
+    "weren't",
+    "ready",
     "They"
    ],
-   "answer": "They were in Misrata last week",
-   "why": "was مع I/he/she/it، وwere مع you/we/they. الماضي يحتاج كلمة وقت: yesterday، last week، last night، أو ago."
+   "answer": "They weren't ready",
+   "why": "النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه."
   },
   {
    "type": "fill",
@@ -3692,13 +3718,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "at",
-    "home",
-    "wasn't",
-    "He"
+    "was",
+    "last",
+    "night",
+    "She",
+    "tired"
    ],
-   "answer": "He wasn't at home",
-   "why": "النفي: wasn't / weren't. ما نقولش didn't was. الفعل be ينفي نفسه."
+   "answer": "She was tired last night",
+   "why": "was مع I/he/she/it، وwere مع you/we/they. الماضي يحتاج كلمة وقت: yesterday، last week، last night، أو ago."
   },
   {
    "type": "fill",
@@ -3779,14 +3806,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "visit",
-    "your",
-    "family",
-    "Did",
-    "you"
+    "a",
+    "film",
+    "watched",
+    "night",
+    "She",
+    "last"
    ],
-   "answer": "Did you visit your family",
-   "why": "في النفي والسؤال نستخدم did، والفعل يرجع للحاضر بلا ed: didn't work، Did you visit? مش did you visited."
+   "answer": "She watched a film last night",
+   "why": "الماضي المنتظم: نزيد ed على الفعل: visit — visited، play — played، watch — watched. الفعل ما يتغيرش مع الضمير: I visited، she visited."
   },
   {
    "type": "fill",
@@ -3830,18 +3858,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "come",
-    "bought,",
-    "—",
-    "—",
-    "buy",
-    "came",
-    "drank,",
-    "drink",
-    "—"
+    "night",
+    "out",
+    "you",
+    "Did",
+    "go",
+    "last"
    ],
-   "answer": "drink — drank, buy — bought, come — came",
-   "why": "الأفعال الشاذة ما تاخذش ed، ولكل واحد شكل خاص. لازم تحفظهم كأزواج: go—went، see—saw. هي أكثر الأفعال استخداماً في الكلام."
+   "answer": "Did you go out last night",
+   "why": "في السؤال والنفي نستخدم did + الفعل الأصلي: Did you go? مش Did you went? نفس القاعدة للشاذة والمنتظمة."
   },
   {
    "type": "fill",
@@ -3871,13 +3896,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "new",
-    "phone",
-    "She",
-    "bought"
+    "to",
+    "the",
+    "yesterday",
+    "I",
+    "went",
+    "market"
    ],
-   "answer": "She bought a new phone",
+   "answer": "I went to the market yesterday",
    "why": "الفعل الشاذ في الماضي ما يتغيرش مع الضمير: I went، she went، they went. كلمة الوقت (yesterday، last night) تأكد إنها ماضي."
   },
   {
@@ -3922,14 +3948,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "open",
-    "the",
-    "window",
-    "Could",
-    "you"
+    "kind",
+    "of",
+    "you",
+    "That's",
+    "very"
    ],
-   "answer": "Could you open the window",
-   "why": "Could you أرقى من Can you. بعدها الفعل بلا to: Could you open? الـplease في الآخر تخلي الطلب مؤدب أكثر."
+   "answer": "That's very kind of you",
+   "why": "الرفض المؤدب يبدأ بـI'm sorry ثم سبب: I'm sorry, I can't. ثم عرض بديل: Maybe another time. ما نقولش No مباشرة."
   },
   {
    "type": "fill",
@@ -3960,13 +3986,14 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "you",
-    "No,",
-    "please.",
-    "thank",
-    "Yes,",
-    "/"
+    "to",
+    "us",
+    "with",
+    "like",
+    "Would",
+    "come"
    ],
-   "answer": "Yes, please. / No, thank you",
+   "answer": "Would you like to come with us",
    "why": "Would you like تعرض على حد شي. الجواب المؤدب: Yes, please أو No, thank you. ما نجاوبوش بـYes, I like."
   },
   {
@@ -4047,14 +4074,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "working",
-    "today.",
-    "(توا)",
-    "I'm",
-    "late"
+    "this",
+    "song",
+    "like",
+    "I"
    ],
-   "answer": "I'm working late today. (توا)",
-   "why": "البسيط للروتين والحقائق، والمستمر للي يصير توا. كلمات مثل now وtoday وat the moment تدل على المستمر."
+   "answer": "I like this song",
+   "why": "أفعال الحالة مثل know، want، like، need، understand ما تُستخدمش في المستمر عادةً. ما نقولش I am knowing."
   },
   {
    "type": "fill",
@@ -4098,16 +4124,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "street",
-    "longer",
-    "that",
-    "one",
-    "This",
-    "is",
-    "than"
+    "—",
+    "than",
+    "better",
+    "good"
    ],
-   "answer": "This street is longer than that one",
-   "why": "الصفة القصيرة تاخذ er + than: older than، longer than. لو الصفة تنتهي بحرف ساكن + y، نقلبها i: hot — hotter، easy — easier."
+   "answer": "good — better than",
+   "why": "good وbad شاذة: better وworse. ما نقولش gooder ولا badder. ونستخدم than بعدها دائماً."
   },
   {
    "type": "fill",
@@ -4137,15 +4160,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "job",
-    "useful",
-    "my",
-    "English",
+    "that",
+    "than",
+    "expensive",
+    "one",
+    "more",
     "is",
-    "for",
-    "more"
+    "phone",
+    "This"
    ],
-   "answer": "English is more useful for my job",
+   "answer": "This phone is more expensive than that one",
    "why": "الصفة الطويلة (ثلاث مقاطع أو أكثر) تاخذ more: more expensive، more modern. ما نقولش expensiver."
   },
   {
@@ -4190,16 +4214,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "family",
-    "the",
-    "youngest",
-    "She",
-    "is",
-    "the",
-    "in"
+    "was",
+    "place",
+    "most",
+    "That",
+    "beautiful",
+    "the"
    ],
-   "answer": "She is the youngest in the family",
-   "why": "التفضيل = the + الصفة + est: the biggest، the cheapest. نستخدمه لما نقارن شي بكل المجموعة، مش بشي واحد."
+   "answer": "That was the most beautiful place",
+   "why": "الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest."
   },
   {
    "type": "fill",
@@ -4229,15 +4252,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "popular",
+    "Libya",
+    "best",
+    "tea",
+    "This",
     "is",
-    "cafe",
-    "most",
-    "This"
+    "the",
+    "in"
    ],
-   "answer": "This is the most popular cafe",
-   "why": "الصفة الطويلة تاخذ the most: the most expensive. ما نقولش the expensivest."
+   "answer": "This is the best tea in Libya",
+   "why": "good — better — the best، وbad — worse — the worst. ما نقولش the goodest. the best هي الأكثر استخداماً في المدح."
   },
   {
    "type": "fill",
@@ -4317,14 +4341,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "20",
+    "2026",
     "is",
-    "on",
-    "September",
-    "My",
-    "birthday",
-    "12"
+    "Today",
+    "December"
    ],
-   "answer": "My birthday is on 12 September",
+   "answer": "Today is 20 December 2026",
    "why": "التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
   },
   {
@@ -4406,16 +4429,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "hour",
-    "delayed",
-    "one",
-    "The",
-    "flight",
+    "luggage",
+    "missing",
     "is",
-    "by"
+    "My"
    ],
-   "answer": "The flight is delayed by one hour",
-   "why": "gate = بوابة، delayed = متأخر، boarding = الصعود. الرحلة في الجدول تُحكى بالمضارع البسيط: The flight leaves at seven."
+   "answer": "My luggage is missing",
+   "why": "luggage وbags للمتعة. arrival hall صالة الوصول، departure صالة المغادرة. missing تعني ضايع أو ما وصلش."
   },
   {
    "type": "fill",
@@ -4496,13 +4516,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "air",
-    "working",
-    "conditioner",
-    "The",
-    "isn't"
+    "have",
+    "a",
+    "I",
+    "please",
+    "Could",
+    "towel,"
    ],
-   "answer": "The air conditioner isn't working",
+   "answer": "Could I have a towel, please",
    "why": "الطلبات في الفندق تبدأ بـCould I have. لو شي ما يخدم نقول isn't working. checkout وقت الخروج، وهو عادةً قبل الظهر."
   },
   {
@@ -4547,14 +4568,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "small",
-    "me",
-    "too",
-    "It's",
-    "for"
+    "have",
+    "a",
+    "I",
+    "refund,",
+    "please",
+    "Can"
    ],
-   "answer": "It's too small for me",
-   "why": "return = يرجّع، receipt = الفاتورة. أغلب المحلات تطلب الفاتورة للإرجاع. too small يعني ما ينفعش، مش صغير فقط."
+   "answer": "Can I have a refund, please",
+   "why": "exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
   },
   {
    "type": "fill",
@@ -4584,14 +4606,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "I",
-    "have",
-    "please",
-    "Can",
+    "larger",
     "a",
-    "refund,"
+    "exchange",
+    "size",
+    "it",
+    "for",
+    "I",
+    "Can"
    ],
-   "answer": "Can I have a refund, please",
+   "answer": "Can I exchange it for a larger size",
    "why": "exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
   },
   {
@@ -4674,12 +4698,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "bad",
-    "signal",
-    "The"
+    "I",
+    "hear",
+    "can't",
+    "Sorry,",
+    "you"
    ],
-   "answer": "The signal is bad",
+   "answer": "Sorry, I can't hear you",
    "why": "can't hear ما نسمعش، signal الإرسال، text يرسل رسالة. in a call لما الصوت خايب: I can't hear you well."
   },
   {
@@ -4761,14 +4786,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "says",
-    "rain",
-    "forecast",
-    "The",
-    "tomorrow"
+    "summer",
+    "go",
+    "we",
+    "the",
+    "beach",
+    "to",
+    "In"
    ],
-   "answer": "The forecast says rain tomorrow",
-   "why": "degrees = درجات. forecast = نشرة الجو. It's getting colder تعني الجو في تغيّر للأبرد، وهي حاضر مستمر لأن التغير يصير توا."
+   "answer": "In summer we go to the beach",
+   "why": "مع الفصول in: in summer. a lot = بزاف، وتجي في آخر الجملة. best هنا تفضيل، مش مقارنة."
   },
   {
    "type": "fill",
@@ -4850,14 +4877,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "day,",
-    "twice",
-    "week",
-    "Every",
-    "a",
-    "or"
+    "often",
+    "exercise",
+    "you",
+    "How",
+    "do"
    ],
-   "answer": "Every day, or twice a week",
+   "answer": "How often do you exercise",
    "why": "How often تسأل عن التكرار. الجواب: every day، twice a week، once a month، أو ظرف مثل usually وsometimes."
   },
   {
@@ -4940,13 +4966,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "fry",
-    "onions",
-    "the",
-    "Then"
+    "a",
+    "oil",
+    "little",
+    "Add"
    ],
-   "answer": "Then fry the onions",
-   "why": "boil = يغلي، fry = يقلي، bake = يخبز في الفرن، mix = يخلط، add = يزيد. الوصفة تبدأ بفعل الأمر: Boil، Fry، Mix."
+   "answer": "Add a little oil",
+   "why": "recipe = وصفة طبخ، ingredient = مكوّن. المقادير تاخذ some / a little / a lot of مع غير المعدود: some flour، a little salt."
   },
   {
    "type": "fill",
@@ -5029,15 +5055,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "like",
-    "in",
-    "desert",
-    "the",
-    "They",
-    "camping"
+    "with",
+    "to",
+    "come",
+    "Do",
+    "you",
+    "want",
+    "us"
    ],
-   "answer": "They like camping in the desert",
-   "why": "seaside = ساحل، camping = تخييم، tour = جولة، guide = مرشد. في A1 نستخدم المضارع المستمر للخطط القريبة: We're going to the seaside."
+   "answer": "Do you want to come with us",
+   "why": "للسؤال عن الخطط: What are you doing...? أو Where do you want to go? والدعوة: Do you want to come with us?"
   },
   {
    "type": "fill",
@@ -5081,15 +5108,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "idea",
-    "a",
-    "think",
-    "good",
-    "I",
-    "it's"
+    "really",
+    "It's",
+    "funny"
    ],
-   "answer": "I think it's a good idea",
-   "why": "I think = نشوف / أظن. In my opinion = في رأيي. بعدها جملة كاملة: I think it is... ما نقولش I think is good بلا فاعل."
+   "answer": "It's really funny",
+   "why": "interesting مثير، boring ممل، funny مضحك، great رائع. هذي صفات الرأي، وتجي مع It's."
   },
   {
    "type": "fill",
@@ -5120,10 +5144,11 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "agree",
-    "I",
-    "don't"
+    "with",
+    "you",
+    "I"
    ],
-   "answer": "I don't agree",
+   "answer": "I agree with you",
    "why": "agree with + الشخص: I agree with you. في الاختلاف المؤدب: I don't agree، مش You are wrong. Me too للإثبات، Me neither للنفي."
   },
   {
@@ -5168,16 +5193,18 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "cooking",
-    "so",
-    "answer",
-    "She's",
-    "can't",
-    "now,",
-    "she"
+    "it",
+    "a",
+    "learned",
+    "but",
+    "I",
+    "from",
+    "mistake,",
+    "I",
+    "made"
    ],
-   "answer": "She's cooking now, so she can't answer",
-   "why": "الثلاث أزمنة مع بعض: البسيط للروتين، المستمر للي يصير توا، والماضي للأحداث اللي كملت. لو تعرف الفرق بينهم، تعرف تحكي عن أي شي."
+   "answer": "I made a mistake, but I learned from it",
+   "why": "mistake = غلطة، practice = تدريب، improve = يتحسن. جملة My English is getting better تستخدم المستمر لأن التحسن يصير بالتدريج."
   },
   {
    "type": "fill",
@@ -5207,14 +5234,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "address",
-    "me",
-    "Could",
+    "got",
+    "a",
     "you",
-    "send"
+    "minute",
+    "Have"
    ],
-   "answer": "Could you send me the address",
+   "answer": "Have you got a minute",
    "why": "ثلاث صيغ مؤدبة تغطي أغلب المواقف: Have you got...? للطلب البسيط، Could you...? للخدمة، Would you like...? للعرض."
   },
   {
@@ -5259,14 +5285,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "trip",
-    "the",
-    "Did",
-    "enjoy"
+    "swim",
+    "time",
+    "didn't",
+    "We",
+    "to",
+    "have"
    ],
-   "answer": "Did you enjoy the trip",
-   "why": "سؤال الماضي: did + الفاعل + الفعل الأصلي. الفعل يرجع بلا ed وبلا تصريف شاذ: Did you go? مش Did you went?"
+   "answer": "We didn't have time to swim",
+   "why": "في الحكاية نستخدم الماضي البسيط لكل الأحداث اللي كملت، ونربطهم بـand وthen وafter that. النفي didn't + الفعل الأصلي."
   },
   {
    "type": "fill",
@@ -5348,14 +5375,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "go",
-    "to",
-    "gate",
-    "Please",
-    "twelve"
+    "can",
+    "put",
+    "you",
+    "on",
+    "next",
+    "flight",
+    "the",
+    "We"
    ],
-   "answer": "Please go to gate twelve",
-   "why": "has been delayed شكل مبني للمجهول للمضارع التام، وتسمعه كثير في المطارات. check in = تسجيل الشنط. gate = بوابة."
+   "answer": "We can put you on the next flight",
+   "why": "put you on a flight = تحجز لك مكان. You'll = you will للمستقبل القريب. inconvenience كلمة رسمية تعني الإزعاج."
   },
   {
    "type": "fill",
@@ -5385,13 +5415,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "luggage",
-    "hasn't",
-    "arrived",
-    "My"
+    "to",
+    "check",
+    "any",
+    "in",
+    "you",
+    "bags",
+    "got",
+    "Have"
    ],
-   "answer": "My luggage hasn't arrived",
-   "why": "miss a flight/connection = تفوتك. hasn't arrived = ما وصلتش لَحَدّ توا. should للطلب عن النصيحة."
+   "answer": "Have you got any bags to check in",
+   "why": "has been delayed شكل مبني للمجهول للمضارع التام، وتسمعه كثير في المطارات. check in = تسجيل الشنط. gate = بوابة."
   },
   {
    "type": "fill",
@@ -5475,14 +5509,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "with",
-    "help",
-    "I'll",
-    "that"
+    "in",
+    "start",
+    "to",
+    "course",
+    "May",
+    "a",
+    "going",
+    "She's"
    ],
-   "answer": "I'll help you with that",
-   "why": "will للقرار اللي ناخذه في نفس اللحظة، وللعرض والوعد. ما نخططوش له قبل."
+   "answer": "She's going to start a course in May",
+   "why": "going to للخطة اللي مقررة قبل الكلام: am/is/are + going to + الفعل. هي أقرب للنية المؤكدة."
   },
   {
    "type": "fill",
@@ -5526,16 +5563,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "few",
-    "for",
-    "should",
+    "are",
+    "when",
+    "shouldn't",
     "You",
-    "rest",
-    "days",
-    "a"
+    "drive",
+    "tired",
+    "you"
    ],
-   "answer": "You should rest for a few days",
-   "why": "should + الفعل الأصلي، وما تاخذش s مع he/she. معناها نصيحة قوية شوية، مش أمر."
+   "answer": "You shouldn't drive when you are tired",
+   "why": "النفي shouldn't + الفعل الأصلي. ما نقولش don't should."
   },
   {
    "type": "fill",
@@ -5565,15 +5602,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "when",
-    "shouldn't",
-    "are",
-    "drive",
-    "tired",
-    "You"
+    "work",
+    "every",
+    "weekend",
+    "She",
+    "shouldn't"
    ],
-   "answer": "You shouldn't drive when you are tired",
+   "answer": "She shouldn't work every weekend",
    "why": "النفي shouldn't + الفعل الأصلي. ما نقولش don't should."
   },
   {
@@ -5618,17 +5653,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "uniform",
-    "wear",
-    "to",
-    "work",
+    "I",
     "have",
     "a",
-    "at",
-    "I"
+    "tie",
+    "to",
+    "wear",
+    "Do"
    ],
-   "answer": "I have to wear a uniform at work",
-   "why": "must وhave to الاثنين إلزام. must من المتكلم نفسه، وhave to من نظام أو ظرف خارجي. have to تاخذ has مع he/she."
+   "answer": "Do I have to wear a tie",
+   "why": "سؤال الإلزام: Do I have to...? والجواب Yes, you do / No, you don't. must تُستخدم في اللوائح والتعليمات."
   },
   {
    "type": "fill",
@@ -5658,15 +5692,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "don't",
-    "have",
-    "to",
-    "You",
-    "early",
-    "come"
+    "show",
+    "their",
+    "must",
+    "Everyone",
+    "ID"
    ],
-   "answer": "You don't have to come early",
-   "why": "mustn't = ممنوع. don't have to = ما فيهش إلزام، مسموح ما تديرش. الفرق كبير، والخلط بينهم يغيّر المعنى."
+   "answer": "Everyone must show their ID",
+   "why": "سؤال الإلزام: Do I have to...? والجواب Yes, you do / No, you don't. must تُستخدم في اللوائح والتعليمات."
   },
   {
    "type": "fill",
@@ -5710,16 +5743,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "as",
-    "tall",
-    "isn't",
-    "He",
-    "his",
-    "as",
-    "brother"
+    "less",
+    "than",
+    "have",
+    "before",
+    "time",
+    "I"
    ],
-   "answer": "He isn't as tall as his brother",
-   "why": "as + صفة + as للمساواة. النفي isn't as ... as يعني أقل من."
+   "answer": "I have less time than before",
+   "why": "less = أقل، the least = الأقل. تُستخدم مع الصفات الطويلة وغير المعدود."
   },
   {
    "type": "fill",
@@ -5749,16 +5781,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "more",
+    "flat",
     "is",
-    "job",
-    "bit",
-    "difficult",
-    "a",
-    "new",
-    "My"
+    "better",
+    "The",
+    "second",
+    "far"
    ],
-   "answer": "My new job is a bit more difficult",
+   "answer": "The second flat is far better",
    "why": "لتقوية المقارنة: much / far / a lot (بزاف)، وa bit / a little (شوية). تجي قبل الصفة المقارنة."
   },
   {
@@ -5803,12 +5833,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "never",
-    "sushi",
-    "eaten",
-    "She's"
+    "before",
+    "film",
+    "this",
+    "We've",
+    "seen"
    ],
-   "answer": "She's never eaten sushi",
+   "answer": "We've seen this film before",
    "why": "المضارع التام = have/has + التصريف الثالث. نستخدمه لتجربة في الحياة بلا وقت محدد. لو ذكرنا الوقت (yesterday) نرجع للماضي البسيط."
   },
   {
@@ -5839,12 +5870,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "never",
-    "been",
-    "abroad",
-    "I've"
+    "you",
+    "tried",
+    "food",
+    "Libyan",
+    "Have",
+    "ever"
    ],
-   "answer": "I've never been abroad",
+   "answer": "Have you ever tried Libyan food",
    "why": "ever في السؤال، never في النفي. never نفي بحد ذاتها، فما نزيدوش not."
   },
   {
@@ -5927,13 +5960,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "been",
+    "lived",
     "since",
-    "Monday",
-    "She's",
-    "ill"
+    "2019",
+    "I've",
+    "here"
    ],
-   "answer": "She's been ill since Monday",
+   "answer": "I've lived here since 2019",
    "why": "since + نقطة بداية: since 2019، since Monday، since I was ten. الفعل يبقى مضارع تام."
   },
   {
@@ -6015,15 +6048,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "have",
     "a",
-    "little",
-    "fridge",
-    "the",
-    "There's",
+    "Benghazi",
     "in",
-    "milk"
+    "I",
+    "friends",
+    "few"
    ],
-   "answer": "There's a little milk in the fridge",
+   "answer": "I have a few friends in Benghazi",
    "why": "a few + معدود، a little + غير معدود. الاثنين يعنيان «شوية» بشكل إيجابي."
   },
   {
@@ -6197,13 +6230,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "pass",
-    "you",
+    "stay",
+    "home",
+    "at",
     "if",
-    "You'll",
-    "study"
+    "it",
+    "We'll",
+    "rains"
    ],
-   "answer": "You'll pass if you study",
+   "answer": "We'll stay at home if it rains",
    "why": "الشرط يقدر يجي أول أو آخر الجملة. لو جا أول، نحتاج فاصلة. النفي في الشرط بـdon't/doesn't."
   },
   {
@@ -6248,15 +6283,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "me",
-    "who",
-    "helped",
-    "She's",
     "the",
-    "teacher"
+    "shop",
+    "I",
+    "work",
+    "is",
+    "where",
+    "This"
    ],
-   "answer": "She's the teacher who helped me",
-   "why": "who تعود على الشخص، وتجي بعد الاسم مباشرة: the man who works here. ما نعيدوش الاسم بعد who."
+   "answer": "This is the shop where I work",
+   "why": "where تعود على المكان، وتغني عن in which. بعد where الجملة تكمل بدون in."
   },
   {
    "type": "fill",
@@ -6286,17 +6322,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "lost",
-    "key",
-    "that",
-    "door",
-    "opens",
-    "the",
-    "this",
-    "I"
+    "who",
+    "a",
+    "learn",
+    "People",
+    "lot",
+    "travel"
    ],
-   "answer": "I lost the key that opens this door",
-   "why": "which وthat للأشياء. that أكثر شيوعاً في الكلام، وwhich أكثر في الكتابة الرسمية."
+   "answer": "People who travel learn a lot",
+   "why": "who تعود على الشخص، وتجي بعد الاسم مباشرة: the man who works here. ما نعيدوش الاسم بعد who."
   },
   {
    "type": "fill",
@@ -6340,13 +6374,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "to",
-    "stay",
-    "decided",
-    "She"
+    "night",
+    "at",
+    "driving",
+    "We",
+    "avoid"
    ],
-   "answer": "She decided to stay",
-   "why": "أفعال مثل want، decide، hope، need، plan تاخذ to + الفعل: want to learn."
+   "answer": "We avoid driving at night",
+   "why": "أفعال مثل enjoy، finish، avoid، mind، suggest تاخذ ing: enjoy reading."
   },
   {
    "type": "fill",
@@ -6376,12 +6411,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "finished",
-    "late",
-    "working",
-    "She"
+    "reading",
+    "I",
+    "enjoy"
    ],
-   "answer": "She finished working late",
+   "answer": "I enjoy reading",
    "why": "أفعال مثل enjoy، finish، avoid، mind، suggest تاخذ ing: enjoy reading."
   },
   {
@@ -6426,14 +6460,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "too",
-    "hot",
-    "The",
-    "coffee"
+    "have",
+    "enough",
+    "time",
+    "We",
+    "don't"
    ],
-   "answer": "The coffee is too hot",
-   "why": "too + صفة = أكثر من اللازم، وفيها معنى سلبي. very + صفة تعني فقط «بزاف» بلا معنى المشكلة."
+   "answer": "We don't have enough time",
+   "why": "مع الاسم، enough تجي قبله: enough time، enough chairs. ما نقولش time enough."
   },
   {
    "type": "fill",
@@ -6463,12 +6497,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
+    "room",
+    "big",
     "enough",
-    "warm",
-    "Are"
+    "The",
+    "isn't"
    ],
-   "answer": "Are you warm enough",
+   "answer": "The room isn't big enough",
    "why": "enough تجي بعد الصفة: big enough، hot enough. ومع الاسم تجي قبله: enough time."
   },
   {
@@ -6604,17 +6639,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "of",
-    "years",
-    "with",
-    "experience",
-    "a",
-    "driver",
-    "five",
+    "good",
+    "at",
+    "working",
+    "pressure",
+    "under",
     "I'm"
    ],
-   "answer": "I'm a driver with five years of experience",
-   "why": "البداية المعتادة: I'm a + المهنة + with experience. بعدها I've worked in... باختصار ووضوح."
+   "answer": "I'm good at working under pressure",
+   "why": "نقطة الضعف تُقال كشي في تحسّن: I'm learning to... — أفضل من نفي مباشر."
   },
   {
    "type": "fill",
@@ -6644,15 +6677,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "pressure",
-    "working",
-    "under",
-    "I'm",
-    "good",
-    "at"
+    "companies",
+    "two",
+    "in",
+    "I've",
+    "worked"
    ],
-   "answer": "I'm good at working under pressure",
-   "why": "نقطة الضعف تُقال كشي في تحسّن: I'm learning to... — أفضل من نفي مباشر."
+   "answer": "I've worked in two companies",
+   "why": "البداية المعتادة: I'm a + المهنة + with experience. بعدها I've worked in... باختصار ووضوح."
   },
   {
    "type": "fill",
@@ -6733,12 +6765,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "missing",
-    "item",
-    "One"
+    "hasn't",
+    "arrived",
+    "order",
+    "My"
    ],
-   "answer": "One item is missing",
+   "answer": "My order hasn't arrived",
    "why": "hasn't arrived = ما وصلتش لحد توا. missing = ناقص. wrong = غلط."
   },
   {
@@ -6783,17 +6815,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "the",
-    "if",
-    "in",
-    "manager",
-    "is",
-    "know",
-    "Do"
+    "Thursday",
+    "morning",
+    "possible",
+    "Is"
    ],
-   "answer": "Do you know if the manager is in",
-   "why": "السؤال غير المباشر يرجع ترتيب الجملة عادي: Could you tell me when the office opens? — مش when does the office open."
+   "answer": "Is Thursday morning possible",
+   "why": "book an appointment = يحجز موعد. confirm = يأكد. Is ... possible? صيغة مؤدبة للاقتراح."
   },
   {
    "type": "fill",
@@ -6823,12 +6851,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "Thursday",
-    "possible",
-    "morning",
-    "Is"
+    "appointment",
+    "to",
+    "book",
+    "I'd",
+    "like",
+    "an"
    ],
-   "answer": "Is Thursday morning possible",
+   "answer": "I'd like to book an appointment",
    "why": "book an appointment = يحجز موعد. confirm = يأكد. Is ... possible? صيغة مؤدبة للاقتراح."
   },
   {
@@ -6913,12 +6943,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "taxi",
-    "stopped",
-    "Luckily,"
+    "called",
+    "and",
+    "waited",
+    "two",
+    "police",
+    "the",
+    "hours",
+    "We"
    ],
-   "answer": "Luckily, a taxi stopped",
+   "answer": "We called the police and waited two hours",
    "why": "لترتيب الحكاية: then، after that، luckily، in the end. caught هي ماضي catch."
   },
   {
@@ -6963,16 +6997,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "has",
-    "which",
-    "and",
-    "dish",
-    "fish",
-    "rice",
-    "It's"
+    "it",
+    "nuts",
+    "contain",
+    "Does"
    ],
-   "answer": "It's a dish which has rice and fish",
+   "answer": "Does it contain nuts",
    "why": "contain = يحتوي على. للسؤال عن المكونات: What's in it? أو Does it contain...?"
   },
   {
@@ -7003,16 +7033,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "one",
-    "cheese",
-    "that",
-    "cheaper",
-    "has",
-    "The",
-    "is"
+    "I",
+    "it",
+    "without",
+    "Could",
+    "onions",
+    "have"
    ],
-   "answer": "The one that has cheese is cheaper",
-   "why": "which/that للوصف. is served = يُقدَّم (مبني للمجهول بسيط). spicy = حار في الطعم."
+   "answer": "Could I have it without onions",
+   "why": "without + الشي = بلا. vegetarian = نباتي. allergic to = عندي حساسية من."
   },
   {
    "type": "fill",
@@ -7056,14 +7085,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "Friday",
-    "dinner",
-    "on",
+    "for",
+    "coffee.",
+    "come",
+    "to",
+    "going",
     "We're",
-    "having"
+    "Want"
    ],
-   "answer": "We're having dinner on Friday",
-   "why": "الحاضر المستمر (am/is/are + ing) يستخدم لترتيب مؤكد في المستقبل، مع وقت محدد. هذا أقوى من will وأقرب من going to."
+   "answer": "We're going for coffee. Want to come",
+   "why": "الدعوة: Would you like to join us? أو Are you free on...? الرد: I'd love to / Sorry, I can't."
   },
   {
    "type": "fill",
@@ -7093,15 +7124,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "going",
-    "for",
-    "coffee.",
-    "come",
-    "We're",
-    "Want",
-    "to"
+    "you",
+    "to",
+    "like",
+    "us",
+    "Would",
+    "join"
    ],
-   "answer": "We're going for coffee. Want to come",
+   "answer": "Would you like to join us",
    "why": "الدعوة: Would you like to join us? أو Are you free on...? الرد: I'd love to / Sorry, I can't."
   },
   {
@@ -7146,12 +7176,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "people",
-    "injured",
-    "were",
-    "Two"
+    "road",
+    "was",
+    "week",
+    "The",
+    "repaired",
+    "last"
    ],
-   "answer": "Two people were injured",
+   "answer": "The road was repaired last week",
    "why": "المبني للمجهول: was/were + التصريف الثالث. نستخدمه لما الفاعل معروف أو مش مهم، والأهم النتيجة."
   },
   {
@@ -7182,17 +7214,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "match",
-    "because",
-    "cancelled",
-    "of",
     "was",
-    "the",
-    "rain",
-    "The"
+    "sent",
+    "report",
+    "The",
+    "morning",
+    "this"
    ],
-   "answer": "The match was cancelled because of the rain",
-   "why": "في الأخبار الفاعل غالباً غير معروف، فنقول was/were + التصريف الثالث، وبعدها السبب بـbecause of."
+   "answer": "The report was sent this morning",
+   "why": "لو نبي نذكر الفاعل نستخدم by: was written by the manager. لو مش مهم، نتركه."
   },
   {
    "type": "fill",
@@ -7273,13 +7303,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "I'll",
-    "you",
-    "worry,",
-    "Don't",
-    "help"
+    "careful,",
+    "fall",
+    "you'll",
+    "Be"
    ],
-   "answer": "Don't worry, I'll help you",
+   "answer": "Be careful, you'll fall",
    "why": "التحذير: Be careful + will (نتيجة). الطمأنة: Don't worry + will."
   },
   {
@@ -7324,14 +7353,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "must",
     "sign",
-    "visitors",
-    "in",
-    "All"
+    "the",
+    "at",
+    "First,",
+    "desk",
+    "in"
    ],
-   "answer": "All visitors must sign in",
-   "why": "must في القواعد المكتوبة، وتُستخدم مع الكل بلا تغيير: staff must، visitors must."
+   "answer": "First, sign in at the desk",
+   "why": "لشرح القواعد بالترتيب: first، after that، finally. سهلة وتنفع في أي شرح."
   },
   {
    "type": "fill",
@@ -7412,14 +7442,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "best",
-    "has",
-    "restaurants",
-    "It"
+    "quieter",
+    "than",
+    "is",
+    "Tripoli",
+    "Misrata"
    ],
-   "answer": "It has the best restaurants",
-   "why": "one of the + تفضيل + جمع: one of the most beautiful places. تفضيل مع جمع يحتاج صيغة الجمع."
+   "answer": "Misrata is quieter than Tripoli",
+   "why": "bigger من big (نضاعف الحرف)، quieter من quiet. both = الاثنين مع بعض."
   },
   {
    "type": "fill",
@@ -7449,13 +7479,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "quieter",
-    "than",
-    "Misrata",
-    "Tripoli"
+    "are",
+    "busy",
+    "cities",
+    "Both",
+    "summer",
+    "in"
    ],
-   "answer": "Misrata is quieter than Tripoli",
+   "answer": "Both cities are busy in summer",
    "why": "bigger من big (نضاعف الحرف)، quieter من quiet. both = الاثنين مع بعض."
   },
   {
@@ -7540,17 +7571,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "so",
-    "missed",
-    "bus",
-    "was",
-    "late,",
-    "I",
-    "I"
+    "because",
+    "she",
+    "tired",
+    "worked",
+    "late",
+    "She's"
    ],
-   "answer": "I was late, so I missed the bus",
-   "why": "so تربط السبب بالنتيجة: السبب أول، وبعدها so + النتيجة."
+   "answer": "She's tired because she worked late",
+   "why": "because + جملة كاملة (فاعل + فعل). because of + اسم. الاثنين يشرحوا السبب."
   },
   {
    "type": "fill",
@@ -7594,17 +7623,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
-    "two",
-    "in",
-    "years",
-    "worked",
-    "shop",
-    "a",
-    "I"
+    "used",
+    "now",
+    "new",
+    "I'm",
+    "job",
+    "the",
+    "to"
    ],
-   "answer": "I worked in a shop for two years",
-   "why": "before في البداية تعني «قبل». للمقارنة نستخدم الماضي البسيط للحياة القديمة والحاضر للحياة توا."
+   "answer": "I'm used to the new job now",
+   "why": "has changed = تبدل (مضارع تام، النتيجة توا). be used to = متعود على."
   },
   {
    "type": "fill",
@@ -7634,15 +7662,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "work",
-    "in",
-    "office",
-    "now",
-    "an",
-    "I"
+    "didn't",
+    "have",
+    "a",
+    "I",
+    "car"
    ],
-   "answer": "I work in an office now",
-   "why": "now في بداية الجملة تعني «توا». المقارنة تصير طبيعية: Before... Now..."
+   "answer": "I didn't have a car",
+   "why": "before في البداية تعني «قبل». للمقارنة نستخدم الماضي البسيط للحياة القديمة والحاضر للحياة توا."
   },
   {
    "type": "fill",
@@ -7723,14 +7750,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "you",
-    "yet",
-    "sent",
-    "Have",
-    "it"
+    "report",
+    "ready",
+    "is",
+    "The",
+    "nearly"
    ],
-   "answer": "Have you sent it yet",
-   "why": "yet في النفي والسؤال، ومعناها «لحد توا». تجي في آخر الجملة."
+   "answer": "The report is nearly ready",
+   "why": "nearly = تقريباً. still = مازال. due on = موعده النهائي. هذي كلمات متابعة الشغل."
   },
   {
    "type": "fill",
@@ -7812,15 +7839,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "mind",
-    "opening",
-    "you",
-    "window",
-    "the",
-    "Would"
+    "no",
+    "problem",
+    "course,",
+    "Of"
    ],
-   "answer": "Would you mind opening the window",
-   "why": "Would you mind + ing: Would you mind opening? الرد: Not at all (مافي مشكلة)."
+   "answer": "Of course, no problem",
+   "why": "Not at all رد على Would you mind. I'm afraid I can't رفض مؤدب مع سبب."
   },
   {
    "type": "fill",
@@ -7904,17 +7929,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "should",
-    "the",
-    "try",
-    "it's",
-    "the",
-    "here",
-    "best",
+    "miss",
+    "market",
+    "mustn't",
+    "on",
+    "Friday",
     "You",
-    "fish,"
+    "the"
    ],
-   "answer": "You should try the fish, it's the best here",
+   "answer": "You mustn't miss the market on Friday",
    "why": "المضارع التام للخبرة، should للنصيحة، mustn't للتنبيه القوي."
   },
   {
@@ -7959,14 +7982,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "never",
-    "eaten",
-    "has",
-    "She",
-    "sushi"
+    "you",
+    "to",
+    "been",
+    "Egypt",
+    "ever",
+    "Have"
    ],
-   "answer": "She has never eaten sushi",
-   "why": "المضارع التام (have/has + التصريف الثالث) للتجربة في حياتك، والوقت مش مهم ولا محدد. مع never و ever و twice."
+   "answer": "Have you ever been to Egypt",
+   "why": "Have you ever...? عن التجربة. When did you...? عن الوقت المحدد. الرد على السؤال الثاني ياخذ ماضي بسيط."
   },
   {
    "type": "fill",
@@ -7996,12 +8020,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "him",
-    "yesterday",
-    "saw",
-    "We"
+    "went",
+    "to",
+    "Turkey",
+    "2019",
+    "in",
+    "I"
    ],
-   "answer": "We saw him yesterday",
+   "answer": "I went to Turkey in 2019",
    "why": "لو ذكرت وقت محدد (yesterday, last week, in 2019, two hours ago) نستخدم الماضي البسيط، ممنوع المضارع التام."
   },
   {
@@ -8087,14 +8113,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "ill",
-    "since",
-    "Monday",
-    "She's",
-    "been"
+    "here",
+    "two",
+    "moved",
+    "ago",
+    "I",
+    "years"
    ],
-   "answer": "She's been ill since Monday",
-   "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
+   "answer": "I moved here two years ago",
+   "why": "ago مع الماضي البسيط، ومعناها «قبل»: two years ago. ما تجيش مع المضارع التام."
   },
   {
    "type": "fill",
@@ -8138,14 +8165,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "studying",
-    "all",
-    "been",
-    "She's",
-    "morning"
+    "written",
+    "three",
+    "emails",
+    "She's"
    ],
-   "answer": "She's been studying all morning",
-   "why": "have/has been + الفعل + ing للنشاط اللي بدا ومازال مستمر، ونبي نأكد على المدة أو الاستمرار."
+   "answer": "She's written three emails",
+   "why": "التام البسيط = النتيجة خلصت. التام المستمر = النشاط نفسه مازال أو نبي نأكد على مدته."
   },
   {
    "type": "fill",
@@ -8175,14 +8201,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "wall",
-    "painting",
-    "the",
-    "I've",
-    "been"
+    "long",
+    "English",
+    "been",
+    "learning",
+    "you",
+    "How",
+    "have"
    ],
-   "answer": "I've been painting the wall",
-   "why": "التام البسيط = النتيجة خلصت. التام المستمر = النشاط نفسه مازال أو نبي نأكد على مدته."
+   "answer": "How long have you been learning English",
+   "why": "How long + المضارع التام المستمر يسأل عن مدة نشاط مازال مستمر."
   },
   {
    "type": "fill",
@@ -8226,14 +8254,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "help",
-    "bags",
-    "you",
+    "worry,",
+    "there",
     "I'll",
-    "with",
-    "those"
+    "Don't",
+    "be"
    ],
-   "answer": "I'll help you with those bags",
+   "answer": "Don't worry, I'll be there",
    "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
   },
   {
@@ -8264,16 +8291,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "medicine",
+    "study",
+    "year",
+    "I'm",
     "going",
-    "new",
-    "a",
-    "flat",
-    "move",
     "to",
-    "to",
-    "We're"
+    "next"
    ],
-   "answer": "We're going to move to a new flat",
+   "answer": "I'm going to study medicine next year",
    "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
   },
   {
@@ -8318,13 +8344,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "call",
     "you",
-    "pass",
-    "you'll",
-    "If",
-    "study,"
+    "if",
+    "late",
+    "I'll",
+    "I'm"
    ],
-   "answer": "If you study, you'll pass",
+   "answer": "I'll call you if I'm late",
    "why": "الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
   },
   {
@@ -8355,16 +8382,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "she",
-    "here,",
-    "meet",
-    "we'd",
-    "day",
-    "lived",
-    "every",
+    "I",
+    "more",
+    "I'd",
+    "money,",
+    "more",
+    "had",
+    "travel",
     "If"
    ],
-   "answer": "If she lived here, we'd meet every day",
+   "answer": "If I had more money, I'd travel more",
    "why": "الشرط الثاني: if + ماضي بسيط، والنتيجة would + مصدر. موقف خيالي أو غير محتمل في الحاضر."
   },
   {
@@ -8409,15 +8436,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "realised",
+    "I",
+    "my",
+    "I",
     "had",
-    "finished",
-    "called",
-    "She",
-    "before",
-    "I"
+    "keys",
+    "forgotten"
    ],
-   "answer": "She had finished before I called",
-   "why": "had + التصريف الثالث للحدث الأقدم. الحدث الثاني في الماضي البسيط."
+   "answer": "I realised I had forgotten my keys",
+   "why": "في الحكاية، الماضي التام يفسر السبب أو الحدث الأسبق: realised, told me, when we sat down."
   },
   {
    "type": "fill",
@@ -8447,17 +8475,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "we",
-    "we",
-    "moved,",
-    "lived",
-    "in",
+    "told",
+    "she",
+    "me",
+    "lost",
+    "her",
     "had",
-    "Misrata",
-    "Before"
+    "phone",
+    "She"
    ],
-   "answer": "Before we moved, we had lived in Misrata",
-   "why": "after + الماضي التام يوضح الترتيب. مع before أحياناً الماضي البسيط يكفي لأن الترتيب واضح."
+   "answer": "She told me she had lost her phone",
+   "why": "في الحكاية، الماضي التام يفسر السبب أو الحدث الأسبق: realised, told me, when we sat down."
   },
   {
    "type": "fill",
@@ -8630,14 +8658,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "new",
     "is",
-    "better",
-    "The",
-    "road",
-    "far"
+    "much",
+    "one",
+    "than",
+    "cheaper",
+    "that",
+    "one",
+    "This"
    ],
-   "answer": "The new road is far better",
+   "answer": "This one is much cheaper than that one",
    "why": "much / far / a lot + مقارنة = فرق كبير. a bit / slightly + مقارنة = فرق صغير."
   },
   {
@@ -8682,17 +8712,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "have",
-    "to",
-    "wear",
-    "uniform",
-    "a",
-    "work",
-    "at",
-    "We"
+    "mustn't",
+    "park",
+    "here",
+    "You"
    ],
-   "answer": "We have to wear a uniform at work",
-   "why": "must إلزام داخلي أو من المتكلم. have to إلزام خارجي من قاعدة أو شغل. has to مع he/she/it."
+   "answer": "You mustn't park here",
+   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
   },
   {
    "type": "fill",
@@ -8722,12 +8748,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "park",
-    "here",
-    "mustn't",
-    "You"
+    "don't",
+    "to",
+    "have",
+    "early",
+    "You",
+    "come"
    ],
-   "answer": "You mustn't park here",
+   "answer": "You don't have to come early",
    "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
   },
   {
@@ -8772,19 +8800,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "works",
-    "tired",
-    "hours",
-    "be",
-    "must",
-    "a",
-    "ten",
-    "He",
-    "day.",
-    "He"
+    "already",
+    "have",
+    "finished",
+    "She",
+    "can't"
    ],
-   "answer": "He works ten hours a day. He must be tired",
-   "why": "must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
+   "answer": "She can't have finished already",
+   "why": "can't للاستنتاج المستحيل. في الماضي: can't have + التصريف الثالث."
   },
   {
    "type": "fill",
@@ -8814,13 +8837,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "may",
-    "arrive",
-    "later",
-    "They"
+    "must",
+    "the",
+    "forgotten",
+    "She",
+    "meeting",
+    "have"
    ],
-   "answer": "They may arrive later",
-   "why": "might / may / could + مصدر = احتمال، ما عنديش دليل قوي."
+   "answer": "She must have forgotten the meeting",
+   "why": "must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
   },
   {
    "type": "fill",
@@ -8864,17 +8889,18 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "book",
-    "changed",
-    "life",
+    "who",
+    "lives",
     "is",
-    "which",
-    "my",
-    "This"
+    "a",
+    "teacher",
+    "in",
+    "brother,",
+    "My",
+    "Cairo,"
    ],
-   "answer": "This is the book which changed my life",
-   "why": "who للناس، which للأشياء، whose للملكية. الجملة الوصلية هنا ضرورية: لو شلناها المعنى يضيع."
+   "answer": "My brother, who lives in Cairo, is a teacher",
+   "why": "الجملة الوصلية غير المعرّفة تجي بين فاصلتين وتعطي معلومة إضافية، ما تحتاجهاش باش تعرف الشخص. ما نستخدموش that فيها."
   },
   {
    "type": "fill",
@@ -8904,15 +8930,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "film",
-    "long",
-    "that",
-    "The",
-    "was",
-    "watched",
-    "we"
+    "I",
+    "called",
+    "why",
+    "That's",
+    "the",
+    "reason"
    ],
-   "answer": "The film that we watched was long",
+   "answer": "That's the reason why I called",
    "why": "where للمكان، that تنفع للناس والأشياء في الجمل الضرورية، why للسبب."
   },
   {
@@ -8957,20 +8982,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "work",
-    "she",
-    "→",
-    "said",
-    "she",
-    "here",
-    "worked",
-    "“I",
-    "here,”",
-    "She",
-    "said."
+    "told",
+    "closed",
+    "the",
+    "had",
+    "They",
+    "shop",
+    "us"
    ],
-   "answer": "“I work here,” she said. → She said she worked here",
-   "why": "في الكلام المنقول يرجع الزمن خطوة: حاضر ← ماضي، ماضي ← ماضي تام. والضمائر تتبدل حسب المتكلم."
+   "answer": "They told us the shop had closed",
+   "why": "tell + شخص، say بلا شخص. will يرجع would، can يرجع could."
   },
   {
    "type": "fill",
@@ -9000,14 +9021,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "said",
-    "later",
-    "would",
-    "She",
-    "she",
-    "call"
+    "told",
+    "busy",
+    "he",
+    "He",
+    "me",
+    "was"
    ],
-   "answer": "She said she would call later",
+   "answer": "He told me he was busy",
    "why": "tell + شخص، say بلا شخص. will يرجع would، can يرجع could."
   },
   {
@@ -9094,21 +9115,20 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "time",
-    "it",
     "→",
+    "to",
+    "help",
+    "He",
+    "you",
+    "me",
+    "him",
+    "“Can",
     "asked",
-    "She",
-    "does",
-    "start?”",
-    "“What",
-    "time",
-    "it",
-    "started",
-    "what"
+    "help",
+    "me?”"
    ],
-   "answer": "“What time does it start?” → She asked what time it started",
-   "why": "في السؤال المنقول نحذف do/does/did ونرجع الزمن، والترتيب فاعل + فعل، وبلا علامة استفهام."
+   "answer": "“Can you help me?” → He asked me to help him",
+   "why": "الطلب يتحول to + مصدر، والنفي not to + مصدر. ask ألطف من tell."
   },
   {
    "type": "fill",
@@ -9278,15 +9298,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "my",
+    "Libyan",
+    "written",
+    "a",
+    "singer",
+    "by",
     "was",
-    "built",
-    "The",
-    "house",
-    "grandfather",
-    "by"
+    "song",
+    "The"
    ],
-   "answer": "The house was built by my grandfather",
+   "answer": "The song was written by a Libyan singer",
    "why": "لو نبي نذكر الفاعل نستخدم by في آخر الجملة."
   },
   {
@@ -9331,12 +9352,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "Libyan,",
-    "she",
-    "isn't",
-    "She's"
+    "they",
+    "didn't",
+    "home,",
+    "They",
+    "went"
    ],
-   "answer": "She's Libyan, isn't she",
+   "answer": "They went home, didn't they",
    "why": "الجملة مثبتة تاخذ ذيل منفي: don't you, isn't she, didn't they. نستخدموا نفس الفعل المساعد."
   },
   {
@@ -9367,13 +9389,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "he",
-    "is",
-    "coming,",
-    "He",
-    "isn't"
+    "you",
+    "do",
+    "smoke,",
+    "You",
+    "don't"
    ],
-   "answer": "He isn't coming, is he",
+   "answer": "You don't smoke, do you",
    "why": "الجملة المنفية تاخذ ذيل مثبت: do you, is he, did they."
   },
   {
@@ -9456,13 +9478,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "coffee",
     "too",
-    "expensive",
-    "for",
-    "us",
-    "It's"
+    "drink",
+    "to",
+    "This",
+    "hot",
+    "is"
    ],
-   "answer": "It's too expensive for us",
+   "answer": "This coffee is too hot to drink",
    "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
   },
   {
@@ -9507,11 +9531,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "an",
-    "engineer",
-    "She's"
+    "need",
+    "table",
+    "a",
+    "for",
+    "four",
+    "We"
    ],
-   "answer": "She's an engineer",
+   "answer": "We need a table for four",
    "why": "a/an للاسم المفرد اللي نذكره أول مرة أو مش محدد. an قبل صوت متحرك."
   },
   {
@@ -9542,13 +9569,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "close",
-    "the",
-    "door",
-    "Please"
+    "like",
+    "I",
+    "coffee"
    ],
-   "answer": "Please close the door",
-   "why": "the للشي المعروف أو المذكور قبل، أو الوحيد من نوعه مثل the sun."
+   "answer": "I like coffee",
+   "why": "بلا أداة مع الأسماء غير المعدودة للكلام العام، ومع by + وسيلة، ومع أسماء المدن والبلدان."
   },
   {
    "type": "fill",
@@ -9629,14 +9655,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "much",
-    "time",
+    "many",
+    "chairs",
     "we",
-    "have",
+    "need",
     "do",
     "How"
    ],
-   "answer": "How much time do we have",
+   "answer": "How many chairs do we need",
    "why": "many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
   },
   {
@@ -9681,15 +9707,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "late,",
-    "left",
-    "was",
-    "It",
-    "so",
-    "we"
+    "we",
+    "time",
+    "addition,",
+    "In",
+    "need",
+    "more"
    ],
-   "answer": "It was late, so we left",
-   "why": "because + جملة للسبب، so + جملة للنتيجة، since في بداية الجملة للسبب المعروف."
+   "answer": "In addition, we need more time",
+   "why": "as well / in addition / moreover للإضافة. moreover أكثر رسمية."
   },
   {
    "type": "fill",
@@ -9719,15 +9745,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "was",
-    "bought",
-    "expensive.",
     "it",
-    "However,",
+    "went",
+    "was",
+    "out",
+    "raining,",
     "we",
-    "It"
+    "Although"
    ],
-   "answer": "It was expensive. However, we bought it",
+   "answer": "Although it was raining, we went out",
    "why": "although + جملة، despite + اسم، however في بداية جملة جديدة بفاصلة."
   },
   {
@@ -9772,16 +9798,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "job",
     "a",
-    "travelling",
-    "lot",
-    "of",
-    "The",
-    "involves"
+    "engineering",
+    "holds",
+    "She",
+    "degree",
+    "in"
    ],
-   "answer": "The job involves a lot of travelling",
-   "why": "be responsible for + اسم/ing، involve + اسم/ing، full-time / part-time لوصف الدوام."
+   "answer": "She holds a degree in engineering",
+   "why": "experience in + مجال، a degree in + تخصص، be good at + ing."
   },
   {
    "type": "fill",
@@ -9811,14 +9836,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "engineering",
-    "holds",
-    "She",
-    "degree",
-    "in"
+    "have",
+    "five",
+    "experience",
+    "in",
+    "years",
+    "of",
+    "marketing",
+    "I"
    ],
-   "answer": "She holds a degree in engineering",
+   "answer": "I have five years of experience in marketing",
    "why": "experience in + مجال، a degree in + تخصص، be good at + ing."
   },
   {
@@ -9863,17 +9890,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "every",
-    "good",
-    "walk",
-    "day",
-    "to",
-    "idea",
-    "It's"
+    "late",
+    "stomach",
+    "problems",
+    "Eating",
+    "cause",
+    "can"
    ],
-   "answer": "It's a good idea to walk every day",
-   "why": "should / it's a good idea to / you'd better كلها نصائح، وyou'd better أقوى وأقرب للتحذير."
+   "answer": "Eating late can cause stomach problems",
+   "why": "لشرح العواقب: if + حاضر، will. أو can + مصدر للاحتمال. reduce / cause أفعال مفيدة هنا."
   },
   {
    "type": "fill",
@@ -9903,14 +9928,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "problems",
-    "cause",
-    "late",
-    "Eating",
-    "stomach",
-    "can"
+    "exercise",
+    "stress",
+    "reduces",
+    "Regular"
    ],
-   "answer": "Eating late can cause stomach problems",
+   "answer": "Regular exercise reduces stress",
    "why": "لشرح العواقب: if + حاضر، will. أو can + مصدر للاحتمال. reduce / cause أفعال مفيدة هنا."
   },
   {
@@ -9993,15 +10016,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "was",
-    "hours",
-    "flight",
-    "three",
-    "for",
-    "Our",
-    "delayed"
+    "car",
+    "down",
+    "in",
+    "nowhere",
+    "the",
+    "broke",
+    "of",
+    "The",
+    "middle"
    ],
-   "answer": "Our flight was delayed for three hours",
+   "answer": "The car broke down in the middle of nowhere",
    "why": "break down = تخرب العربية. be delayed = تتأخر. miss a connection = تفوّت رحلة الربط."
   },
   {
@@ -10046,14 +10071,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "lasts",
-    "all",
-    "battery",
-    "day",
-    "The"
+    "have",
+    "update",
+    "to",
+    "regularly",
+    "You",
+    "it"
    ],
-   "answer": "The battery lasts all day",
-   "why": "لوصف جهاز: screen, battery, fast/slow, easy to use. المقارنة بـthan."
+   "answer": "You have to update it regularly",
+   "why": "keep + ing للاستمرار: keeps crashing. have to للإلزام."
   },
   {
    "type": "fill",
@@ -10083,13 +10109,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "keeps",
-    "crashing",
-    "app",
-    "The"
+    "in",
+    "touch",
+    "video",
+    "We",
+    "keep",
+    "by",
+    "call"
    ],
-   "answer": "The app keeps crashing",
-   "why": "keep + ing للاستمرار: keeps crashing. have to للإلزام."
+   "answer": "We keep in touch by video call",
+   "why": "keep in touch = يبقى على تواصل. would rather A than B = يفضل A على B. so ... that للنتيجة."
   },
   {
    "type": "fill",
@@ -10133,16 +10162,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "too",
-    "much",
-    "streets",
-    "There's",
-    "the",
-    "in",
-    "rubbish"
+    "than",
+    "crowded",
+    "more",
+    "Misrata",
+    "is",
+    "Tripoli"
    ],
-   "answer": "There's too much rubbish in the streets",
-   "why": "لوصف مشكلة: the biggest problem, too much + غير معدود، getting worse = يزيد سوء."
+   "answer": "Tripoli is more crowded than Misrata",
+   "why": "isn't as ... as it used to be = مش قد ما كانت. مقارنة بين الحاضر والماضي."
   },
   {
    "type": "fill",
@@ -10226,17 +10254,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "was",
-    "young",
-    "by",
+    "found",
     "a",
-    "Libyan",
-    "directed",
-    "director",
-    "It"
+    "boring",
+    "bit",
+    "I",
+    "it"
    ],
-   "answer": "It was directed by a young Libyan director",
-   "why": "be directed by = أخرجه. be about = يتكلم على. acting = التمثيل."
+   "answer": "I found it a bit boring",
+   "why": "I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
   },
   {
    "type": "fill",
@@ -10266,14 +10292,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "found",
-    "a",
-    "boring",
-    "I",
-    "bit",
-    "it"
+    "ending",
+    "too",
+    "the",
+    "was",
+    "my",
+    "long",
+    "opinion,",
+    "In"
    ],
-   "answer": "I found it a bit boring",
+   "answer": "In my opinion, the ending was too long",
    "why": "I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
   },
   {
@@ -10358,16 +10386,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "than",
-    "quality",
-    "buy",
-    "buy",
-    "twice",
-    "I'd",
-    "rather"
+    "item",
+    "arrived",
+    "damaged",
+    "The"
    ],
-   "answer": "I'd rather buy quality than buy twice",
-   "why": "on sale = في تخفيض. would rather A than B. pay by card / in cash."
+   "answer": "The item arrived damaged",
+   "why": "في الشكوى: وصف المشكلة، وبعدها طلب واضح: refund أو replace."
   },
   {
    "type": "fill",
@@ -10448,15 +10473,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "on",
-    "arrive",
     "to",
-    "time",
-    "supposed",
-    "You're"
+    "disagree",
+    "agreed",
+    "We"
    ],
-   "answer": "You're supposed to arrive on time",
-   "why": "be supposed to = المفروض. It's polite to + مصدر للأدب. usually للعادات."
+   "answer": "We agreed to disagree",
+   "why": "make up = يتصالح. apologise for = يعتذر على. agree to disagree = تتفقوا تختلفوا بهدوء."
   },
   {
    "type": "fill",
@@ -10500,16 +10523,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "communication",
     "a",
-    "words",
-    "of",
-    "new",
-    "keep",
-    "I",
-    "notebook"
+    "is",
+    "skill",
+    "Good",
+    "useful"
    ],
-   "answer": "I keep a notebook of new words",
-   "why": "learn by + ing = يتعلم بـ. keep a notebook = يحتفظ بدفتر. practise + ing."
+   "answer": "Good communication is a useful skill",
+   "why": "get better at + ing. the more ... the easier للمقارنة المزدوجة."
   },
   {
    "type": "fill",
@@ -10539,16 +10561,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "target",
-    "a",
-    "each",
-    "week",
-    "set",
-    "myself",
-    "small",
-    "I've"
+    "fluently",
+    "to",
+    "next",
+    "year",
+    "goal",
+    "is",
+    "speak",
+    "My"
    ],
-   "answer": "I've set myself a small target each week",
+   "answer": "My goal is to speak fluently next year",
    "why": "goal / target = هدف. set a target = يحدد هدف. make progress = يعمل تقدم."
   },
   {
@@ -10631,17 +10653,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "time,",
-    "had",
-    "more",
-    "I'd",
-    "study",
-    "another",
+    "job,",
+    "get",
+    "the",
+    "I'll",
+    "move",
+    "to",
     "I",
     "If",
-    "language"
+    "Tripoli"
    ],
-   "answer": "If I had more time, I'd study another language",
+   "answer": "If I get the job, I'll move to Tripoli",
    "why": "شرط أول للاحتمال، شرط ثاني للخيال، وحاضر مستمر للترتيب المؤكد."
   },
   {
@@ -10729,17 +10751,16 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "had",
-    "tired",
+    "she",
+    "eyes",
     "been",
-    "driving",
-    "was",
-    "he",
+    "red",
     "because",
-    "all",
-    "day",
-    "He"
+    "crying",
+    "Her",
+    "were"
    ],
-   "answer": "He was tired because he had been driving all day",
+   "answer": "Her eyes were red because she had been crying",
    "why": "had been + ing يشرح سبب حالة في الماضي: wet, tired, red."
   },
   {
@@ -10784,14 +10805,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "2030,",
+    "changed",
+    "city",
+    "will",
     "have",
-    "arrive",
-    "left",
-    "She'll",
-    "before",
-    "we"
+    "completely",
+    "the",
+    "By"
    ],
-   "answer": "She'll have left before we arrive",
+   "answer": "By 2030, the city will have changed completely",
    "why": "will have + تصريف ثالث للحدث اللي باش يخلص قبل نقطة في المستقبل. مع by + وقت."
   },
   {
@@ -10822,16 +10845,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "at",
-    "nine,",
-    "call",
-    "we'll",
+    "tomorrow,",
+    "I'll",
+    "eight",
     "be",
-    "having",
-    "dinner",
-    "Don't"
+    "driving",
+    "to",
+    "work",
+    "At"
    ],
-   "answer": "Don't call at nine, we'll be having dinner",
+   "answer": "At eight tomorrow, I'll be driving to work",
    "why": "will be + ing لنشاط باش يكون جاري في وقت محدد في المستقبل."
   },
   {
@@ -10876,20 +10899,19 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "we",
-    "had",
-    "we",
-    "have",
-    "left",
-    "earlier,",
-    "wouldn't",
+    "he",
+    "been",
+    "hadn't",
+    "tired,",
+    "so",
+    "driven",
+    "would",
     "If",
-    "flight",
-    "missed",
-    "the"
+    "have",
+    "he"
    ],
-   "answer": "If we had left earlier, we wouldn't have missed the flight",
-   "why": "الشرط الثالث: if + had + تصريف ثالث، والنتيجة would have + تصريف ثالث. موقف ماضي ما صارش."
+   "answer": "If he hadn't been so tired, he would have driven",
+   "why": "النفي في الشرط: hadn't + تصريف ثالث. والنفي في النتيجة: wouldn't have."
   },
   {
    "type": "fill",
@@ -10920,15 +10942,16 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "wouldn't",
-    "known",
+    "helped",
     "hadn't",
-    "she",
-    "have",
-    "called",
-    "if",
-    "We"
+    "I",
+    "you",
+    "finished",
+    "me,",
+    "If",
+    "have"
    ],
-   "answer": "We wouldn't have known if she hadn't called",
+   "answer": "If you hadn't helped me, I wouldn't have finished",
    "why": "النفي في الشرط: hadn't + تصريف ثالث. والنفي في النتيجة: wouldn't have."
   },
   {
@@ -11014,16 +11037,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "taken",
-    "may",
-    "bus",
     "have",
-    "She",
-    "wrong"
+    "couldn't",
+    "done",
+    "He",
+    "alone",
+    "it"
    ],
-   "answer": "She may have taken the wrong bus",
-   "why": "might / may / could + have + تصريف ثالث لاحتمال في الماضي."
+   "answer": "He couldn't have done it alone",
+   "why": "can't have / couldn't have للاستنتاج المستحيل في الماضي."
   },
   {
    "type": "fill",
@@ -11067,16 +11089,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "been",
-    "yesterday",
-    "form",
-    "signed",
-    "should",
-    "The",
-    "have"
+    "is",
+    "the",
+    "will",
+    "company",
+    "said",
+    "close",
+    "that",
+    "It"
    ],
-   "answer": "The form should have been signed yesterday",
-   "why": "modal + be + تصريف ثالث. ومع التام: modal + have been + تصريف ثالث."
+   "answer": "It is said that the company will close",
+   "why": "it is said / believed / thought that... صيغة رسمية للكلام غير المؤكد."
   },
   {
    "type": "fill",
@@ -11106,17 +11129,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "will",
-    "have",
-    "road",
-    "June",
-    "repaired",
-    "by",
-    "been",
-    "The"
+    "year",
+    "sold",
+    "building",
+    "next",
+    "be",
+    "The",
+    "might"
    ],
-   "answer": "The road will have been repaired by June",
-   "why": "have been / will have been / is being + تصريف ثالث. التركيز على العملية نفسها."
+   "answer": "The building might be sold next year",
+   "why": "modal + be + تصريف ثالث. ومع التام: modal + have been + تصريف ثالث."
   },
   {
    "type": "fill",
@@ -11160,17 +11182,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "that",
-    "had",
-    "admitted",
-    "a",
-    "she",
-    "mistake",
-    "made",
-    "She"
+    "report",
+    "have",
+    "risen",
+    "costs",
+    "The",
+    "states",
+    "that"
    ],
-   "answer": "She admitted that she had made a mistake",
-   "why": "claim / admit / deny / insist أفعال نقل قوية تعطي رأي المتكلم في الكلام."
+   "answer": "The report states that costs have risen",
+   "why": "explain why / describe how / state that: صيغ تلخيص رسمية تصلح للتقارير."
   },
   {
    "type": "fill",
@@ -11200,16 +11221,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "warned",
-    "us",
-    "sign",
-    "He",
-    "not",
-    "to",
-    "anything"
+    "money",
+    "received",
+    "having",
+    "They",
+    "denied",
+    "the"
    ],
-   "answer": "He warned us not to sign anything",
-   "why": "suggest + that + should، warn + شخص + not to، refuse + to. كل فعل وبنية."
+   "answer": "They denied having received the money",
+   "why": "claim / admit / deny / insist أفعال نقل قوية تعطي رأي المتكلم في الكلام."
   },
   {
    "type": "fill",
@@ -11253,14 +11273,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "does",
-    "arrive",
-    "he",
-    "late",
-    "Rarely"
+    "do",
+    "your",
+    "understand",
+    "point",
+    "I"
    ],
-   "answer": "Rarely does he arrive late",
-   "why": "بعد never / rarely / not only نقلب الفعل المساعد قبل الفاعل: have I seen, does he arrive."
+   "answer": "I do understand your point",
+   "why": "do/does/did + الفعل الأصلي للتوكيد في الجمل المثبتة."
   },
   {
    "type": "fill",
@@ -11290,14 +11310,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "reaction",
-    "was",
-    "surprised",
+    "time",
+    "is",
+    "I",
     "What",
-    "me",
-    "his"
+    "need",
+    "more"
    ],
-   "answer": "What surprised me was his reaction",
+   "answer": "What I need is more time",
    "why": "What ... is/was وIt was ... that صيغ توكيد تركز على المعلومة المهمة."
   },
   {
@@ -11435,14 +11455,19 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "rose.",
-    "fell",
-    "However,",
-    "Sales",
-    "profits"
+    "budget.",
+    "we",
+    "a",
+    "need",
+    "we",
+    "need",
+    "Secondly,",
+    "team",
+    "Firstly,",
+    "a"
    ],
-   "answer": "Sales rose. However, profits fell",
-   "why": "however وnevertheless يبداو جملة جديدة. whereas تربط جملتين داخل جملة واحدة للمقارنة."
+   "answer": "Firstly, we need a budget. Secondly, we need a team",
+   "why": "firstly/secondly للترتيب، as a result للنتيجة، to sum up للختام."
   },
   {
    "type": "fill",
@@ -11472,16 +11497,18 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "other",
-    "we",
-    "time",
-    "In",
-    "more",
-    "need",
-    "words,"
+    "the",
+    "the",
+    "is",
+    "south",
+    "humid,",
+    "north",
+    "is",
+    "Whereas",
+    "dry"
    ],
-   "answer": "In other words, we need more time",
-   "why": "moreover للإضافة الرسمية، in other words للتوضيح، for instance للمثال."
+   "answer": "Whereas the north is humid, the south is dry",
+   "why": "however وnevertheless يبداو جملة جديدة. whereas تربط جملتين داخل جملة واحدة للمقارنة."
   },
   {
    "type": "fill",
@@ -11525,18 +11552,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "at",
-    "old",
-    "friend",
-    "the",
-    "an",
-    "market",
-    "ran",
-    "We",
-    "into"
+    "gave",
+    "smoking",
+    "last",
+    "I",
+    "year",
+    "up"
    ],
-   "answer": "We ran into an old friend at the market",
-   "why": "look after / run into / call off: المفعول يجي بعد الفعل المركب كامل، ما يتقسّمش."
+   "answer": "I gave up smoking last year",
+   "why": "نفس الفعل مع حرف مختلف يعطي معنى جديد: give up / give away / give out."
   },
   {
    "type": "fill",
@@ -11567,11 +11591,12 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "turn",
-    "it",
-    "down",
-    "Please"
+    "music",
+    "the",
+    "Please",
+    "down"
    ],
-   "answer": "Please turn it down",
+   "answer": "Please turn the music down",
    "why": "الأفعال القابلة للفصل: الاسم يقدر يجي بعد الفعل أو بينه وبين الحرف، أما الضمير لازم يجي في النص: turn it down، مش turn down it."
   },
   {
@@ -11616,14 +11641,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "persuaded",
+    "him",
+    "the",
+    "advised",
+    "I",
     "to",
-    "apply",
-    "They",
-    "him"
+    "job",
+    "take"
    ],
-   "answer": "They persuaded him to apply",
-   "why": "ask / persuade / remind / tell / want + مفعول + to + مصدر."
+   "answer": "I advised him to take the job",
+   "why": "advise / encourage / warn + مفعول + to (+ not to) + مصدر."
   },
   {
    "type": "fill",
@@ -11653,14 +11680,11 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "leave",
-    "him",
-    "building",
-    "saw",
-    "I"
+    "me",
+    "explain",
+    "Let"
    ],
-   "answer": "I saw him leave the building",
+   "answer": "Let me explain",
    "why": "let / make / see / hear + مفعول + مصدر بلا to."
   },
   {
@@ -11705,14 +11729,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "time",
-    "language",
-    "Learning",
-    "takes"
+    "late",
+    "his",
+    "mind",
+    "I",
+    "don't",
+    "coming"
    ],
-   "answer": "Learning a language takes time",
-   "why": "الفعل في بداية الجملة كفاعل ياخذ ing، والفعل يبقى مفرد: Swimming is."
+   "answer": "I don't mind his coming late",
+   "why": "في الأسلوب الرسمي نستخدم my/your/his + ing: his coming, your helping."
   },
   {
    "type": "fill",
@@ -11742,14 +11767,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "good",
-    "solving",
-    "problems",
-    "She's",
-    "at"
+    "at",
+    "is",
+    "dangerous",
+    "Driving",
+    "night"
    ],
-   "answer": "She's good at solving problems",
-   "why": "بعد حرف الجر الفعل ياخذ ing دايماً: interested in learning، good at solving."
+   "answer": "Driving at night is dangerous",
+   "why": "الفعل في بداية الجملة كفاعل ياخذ ing، والفعل يبقى مفرد: Swimming is."
   },
   {
    "type": "fill",
@@ -11793,11 +11818,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "changes",
-    "people",
-    "Education"
+    "buy",
+    "happiness",
+    "doesn't",
+    "Money"
    ],
-   "answer": "Education changes people",
+   "answer": "Money doesn't buy happiness",
    "why": "الأسماء المجردة في الكلام العام بلا أداة: life, education, money."
   },
   {
@@ -11828,16 +11854,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "life",
-    "of",
-    "hard",
-    "is",
-    "a",
-    "The",
-    "sailor"
+    "an",
+    "interesting",
+    "idea",
+    "That's"
    ],
-   "answer": "The life of a sailor is hard",
-   "why": "لما نحدد أي تعليم أو أي حياة نستخدم the: the education I received."
+   "answer": "That's an interesting idea",
+   "why": "a/an مع الاسم المجرد اللي نوصفه بصفة: a difficult decision, a good understanding."
   },
   {
    "type": "fill",
@@ -11921,18 +11944,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "trip",
-    "took",
-    "as",
-    "as",
-    "three",
-    "times",
-    "long",
-    "planned",
-    "we",
-    "The"
+    "the",
+    "price",
+    "other",
+    "one",
+    "the",
+    "of",
+    "half",
+    "It's"
    ],
-   "answer": "The trip took three times as long as we planned",
+   "answer": "It's half the price of the other one",
    "why": "twice / three times / half + as ... as. half ما تاخذش as: half the price."
   },
   {
@@ -11977,17 +11998,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "as",
-    "so",
-    "left",
-    "the",
-    "traffic",
-    "avoid",
-    "early",
-    "She",
+    "order",
+    "in",
+    "saved",
+    "a",
+    "car",
+    "buy",
+    "money",
+    "We",
     "to"
    ],
-   "answer": "She left early so as to avoid the traffic",
+   "answer": "We saved money in order to buy a car",
    "why": "in order to / so as to + مصدر للغرض الرسمي. النفي: in order not to."
   },
   {
@@ -12018,16 +12039,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "spite",
-    "of",
+    "delay,",
+    "we",
+    "on",
+    "Despite",
     "the",
-    "the",
-    "rain,",
-    "match",
-    "continued",
-    "In"
+    "finished",
+    "time"
    ],
-   "answer": "In spite of the rain, the match continued",
+   "answer": "Despite the delay, we finished on time",
    "why": "despite / in spite of + اسم أو ing. although + جملة كاملة."
   },
   {
@@ -12072,14 +12092,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
-    "is",
-    "growing",
-    "Demand",
-    "housing"
+    "offered",
+    "permanent",
+    "a",
+    "They",
+    "contract",
+    "him"
    ],
-   "answer": "Demand for housing is growing",
-   "why": "rise / fall للأسعار، demand for + اسم، competitive للسوق."
+   "answer": "They offered him a permanent contract",
+   "why": "hire / employ للتوظيف، unemployment البطالة، permanent / temporary contract."
   },
   {
    "type": "fill",
@@ -12109,12 +12130,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "fell",
-    "quarter",
-    "last",
-    "Unemployment"
+    "employees",
+    "hired",
+    "twenty",
+    "The",
+    "company",
+    "new"
    ],
-   "answer": "Unemployment fell last quarter",
+   "answer": "The company hired twenty new employees",
    "why": "hire / employ للتوظيف، unemployment البطالة، permanent / temporary contract."
   },
   {
@@ -12198,13 +12221,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "benefits",
-    "exaggerates",
+    "turned",
+    "be",
+    "out",
+    "false",
+    "to",
     "It"
    ],
-   "answer": "It exaggerates the benefits",
-   "why": "target / exaggerate / small print: مصطلحات تحليل الإعلانات."
+   "answer": "It turned out to be false",
+   "why": "reliable / widely / turn out to be: كلمات تقييم المصداقية."
   },
   {
    "type": "fill",
@@ -12248,17 +12273,23 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "measuring",
-    "by",
-    "device",
-    "heart",
-    "your",
-    "works",
-    "rate",
-    "The"
+    "costs",
+    "saves",
+    "other",
+    "on",
+    "money",
+    "it",
+    "hand,",
+    "On",
+    "hand,",
+    "time;",
+    "the",
+    "the",
+    "it",
+    "one"
    ],
-   "answer": "The device works by measuring your heart rate",
-   "why": "allow + شخص + to، works by + ing، be designed to + مصدر."
+   "answer": "On the one hand, it saves time; on the other hand, it costs money",
+   "why": "on the one hand / on the other hand للتوازن، while للتنازل."
   },
   {
    "type": "fill",
@@ -12380,13 +12411,13 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "for",
-    "budget",
-    "responsible",
-    "She's",
-    "the"
+    "late",
+    "apologised",
+    "He",
+    "being"
    ],
-   "answer": "She's responsible for the budget",
-   "why": "worried about / responsible for / interested in: الصفة تجي مع حرف ثابت."
+   "answer": "He apologised for being late",
+   "why": "depend on / look forward to / apologise for: الحرف جزء من الفعل، ما يتبدلش."
   },
   {
    "type": "fill",
@@ -12430,16 +12461,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "dress",
-    "beautiful",
-    "red",
-    "She",
-    "long",
+    "was",
     "a",
-    "bought"
+    "decision",
+    "It",
+    "last-minute"
    ],
-   "answer": "She bought a beautiful long red dress",
-   "why": "الترتيب المعتاد: رأي ← حجم ← عمر ← لون ← مادة ← اسم: lovely little old red wooden."
+   "answer": "It was a last-minute decision",
+   "why": "الصفات المركبة فيها شرطة: well-known, last-minute, hard-working، وما تاخذش جمع."
   },
   {
    "type": "fill",
@@ -12469,13 +12498,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "was",
-    "last-minute",
-    "decision",
-    "It",
-    "a"
+    "a",
+    "well-known",
+    "writer",
+    "He's"
    ],
-   "answer": "It was a last-minute decision",
+   "answer": "He's a well-known writer",
    "why": "الصفات المركبة فيها شرطة: well-known, last-minute, hard-working، وما تاخذش جمع."
   },
   {
@@ -12520,16 +12548,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "it",
-    "hard",
-    "finds",
     "to",
-    "switch",
-    "He",
-    "off"
+    "talking",
+    "you",
+    "someone",
+    "considered",
+    "Have"
    ],
-   "answer": "He finds it hard to switch off",
-   "why": "feel stressed / switch off / under pressure: تعبيرات شائعة للتوتر."
+   "answer": "Have you considered talking to someone",
+   "why": "it might help to، should try to، have you considered + ing: نصائح متنوعة ولبقة."
   },
   {
    "type": "fill",
@@ -12559,16 +12586,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "fresh",
-    "some",
+    "might",
     "to",
-    "get",
-    "air",
-    "try",
-    "should",
-    "You"
+    "regular",
+    "It",
+    "help",
+    "breaks",
+    "take"
    ],
-   "answer": "You should try to get some fresh air",
+   "answer": "It might help to take regular breaks",
    "why": "it might help to، should try to، have you considered + ing: نصائح متنوعة ولبقة."
   },
   {
@@ -12613,13 +12639,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "require",
-    "of",
-    "proof",
-    "English",
-    "They"
+    "in",
+    "is",
+    "application",
+    "The",
+    "March",
+    "deadline"
    ],
-   "answer": "They require proof of English",
+   "answer": "The application deadline is in March",
    "why": "meet requirements / require / deadline: مفردات التقديم الرسمي."
   },
   {
@@ -12650,14 +12677,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "would",
-    "a",
-    "be",
-    "great",
-    "opportunity",
-    "It"
+    "sure",
+    "I",
+    "it",
+    "can",
+    "afford",
+    "I'm",
+    "not"
    ],
-   "answer": "It would be a great opportunity",
+   "answer": "I'm not sure I can afford it",
    "why": "consider + ing، would be للاحتمال، afford للقدرة المالية."
   },
   {
@@ -12702,13 +12730,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "made",
-    "simple",
-    "of",
-    "materials",
-    "It's"
+    "and",
+    "warm",
+    "vivid",
+    "The",
+    "colours",
+    "are"
    ],
-   "answer": "It's made of simple materials",
+   "answer": "The colours are warm and vivid",
    "why": "be made of + مادة، تصف المشهد والألوان بصفات دقيقة."
   },
   {
@@ -12739,13 +12768,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "moving",
-    "deeply",
-    "it",
-    "I",
-    "found"
+    "house",
+    "me",
+    "of",
+    "grandmother's",
+    "reminded",
+    "It",
+    "my"
    ],
-   "answer": "I found it deeply moving",
+   "answer": "It reminded me of my grandmother's house",
    "why": "remind of، find it + صفة، make someone feel."
   },
   {
@@ -12790,13 +12821,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "built",
-    "are",
-    "being",
-    "New",
-    "neighbourhoods"
+    "has",
+    "years",
+    "ten",
+    "The",
+    "population",
+    "in",
+    "doubled"
    ],
-   "answer": "New neighbourhoods are being built",
+   "answer": "The population has doubled in ten years",
    "why": "expand / be built (مبني للمجهول مستمر) / double: مفردات النمو الحضري."
   },
   {
@@ -12827,14 +12860,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "up",
-    "keep",
-    "can't",
-    "Public",
-    "services"
+    "council",
+    "invest",
+    "transport",
+    "The",
+    "should",
+    "in"
    ],
-   "answer": "Public services can't keep up",
-   "why": "shortage of، keep up، unaffordable: كلمات نقاش التخطيط."
+   "answer": "The council should invest in transport",
+   "why": "council / would improve / long-term plan: اقتراحات سياسة محلية."
   },
   {
    "type": "fill",
@@ -12878,15 +12912,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "market",
-    "a",
-    "option",
-    "The",
-    "cheaper",
-    "needs"
+    "I'd",
+    "for",
+    "funding",
+    "Finally,",
+    "look"
    ],
-   "answer": "The market needs a cheaper option",
-   "why": "come up with = يبتكر فكرة، target = يستهدف، need = يحتاج."
+   "answer": "Finally, I'd look for funding",
+   "why": "first / then / finally للخطوات، would + مصدر للخطة المحتملة."
   },
   {
    "type": "fill",
@@ -13007,15 +13040,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "was",
-    "taken",
-    "to",
-    "court",
-    "case",
-    "The"
+    "get",
+    "legal",
+    "advice",
+    "first",
+    "should",
+    "You"
    ],
-   "answer": "The case was taken to court",
-   "why": "file a complaint / take to court / legal agreement: إجراءات رسمية."
+   "answer": "You should get legal advice first",
+   "why": "legal advice / keep a copy / don't sign before reading: نصائح عملية."
   },
   {
    "type": "fill",
@@ -13059,13 +13092,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "a",
+    "work",
+    "I",
     "my",
-    "concentration",
-    "break",
-    "Notifications"
+    "result,",
+    "earlier",
+    "finish",
+    "As"
    ],
-   "answer": "Notifications break my concentration",
-   "why": "keep + ing / break concentration / end up + ing: تعبيرات عن العادة."
+   "answer": "As a result, I finish my work earlier",
+   "why": "as a result / less tired / worth trying: نتيجة وتقييم."
   },
   {
    "type": "fill",
@@ -13095,18 +13132,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "and",
-    "work",
-    "timer",
-    "25",
-    "for",
     "a",
-    "set",
-    "I",
-    "minutes"
+    "for",
+    "week",
+    "It's",
+    "worth",
+    "trying"
    ],
-   "answer": "I set a timer and work for 25 minutes",
-   "why": "turn off / set a timer / leave in another room: حلول عملية."
+   "answer": "It's worth trying for a week",
+   "why": "as a result / less tired / worth trying: نتيجة وتقييم."
   },
   {
    "type": "fill",
@@ -13237,17 +13271,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "am",
-    "the",
-    "about",
-    "position",
-    "to",
-    "ask",
-    "writing",
+    "would",
+    "a",
+    "appreciate",
+    "reply",
+    "quick",
     "I"
    ],
-   "answer": "I am writing to ask about the position",
-   "why": "I am writing to + مصدر: بداية رسمية واضحة. Dear + اللقب."
+   "answer": "I would appreciate a quick reply",
+   "why": "I would be grateful if / could you please / I would appreciate: طلبات رسمية مهذبة."
   },
   {
    "type": "fill",
@@ -13278,13 +13310,17 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "you",
-    "send",
+    "grateful",
+    "date",
+    "confirm",
+    "could",
+    "be",
+    "would",
     "the",
-    "Could",
-    "documents",
-    "please"
+    "I",
+    "if"
    ],
-   "answer": "Could you please send the documents",
+   "answer": "I would be grateful if you could confirm the date",
    "why": "I would be grateful if / could you please / I would appreciate: طلبات رسمية مهذبة."
   },
   {
@@ -13329,15 +13365,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "must",
-    "misunderstood",
-    "instructions",
     "the",
-    "They",
-    "have"
+    "are",
+    "reliable",
+    "not",
+    "However,",
+    "figures"
    ],
-   "answer": "They must have misunderstood the instructions",
-   "why": "شرط مختلط + استنتاج في الماضي: أدوات B2 الأساسية في تحليل موقف."
+   "answer": "However, the figures are not reliable",
+   "why": "according to / however / in conclusion: بنية تقرير رسمي."
   },
   {
    "type": "fill",
@@ -13367,14 +13403,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "not",
-    "figures",
-    "are",
-    "reliable",
     "the",
-    "However,"
+    "report,",
+    "to",
+    "risen",
+    "have",
+    "costs",
+    "sharply",
+    "According"
    ],
-   "answer": "However, the figures are not reliable",
+   "answer": "According to the report, costs have risen sharply",
    "why": "according to / however / in conclusion: بنية تقرير رسمي."
   },
   {
@@ -13460,17 +13498,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "problem,",
+    "be",
+    "any",
     "the",
-    "to",
-    "resign,",
-    "would",
-    "he",
-    "struggle",
-    "team",
-    "Were"
+    "there",
+    "office",
+    "contact",
+    "Should"
    ],
-   "answer": "Were he to resign, the team would struggle",
-   "why": "Were + فاعل + to + مصدر = if + past للشرط الثاني. Were it not for = لولا."
+   "answer": "Should there be any problem, contact the office",
+   "why": "Should + فاعل + مصدر = if + present، أسلوب رسمي في المراسلات."
   },
   {
    "type": "fill",
@@ -13553,16 +13591,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "we",
+    "I",
     "need",
     "a",
-    "clear",
-    "plan",
-    "What",
+    "quiet",
+    "room",
+    "All",
     "is"
    ],
-   "answer": "What we need is a clear plan",
-   "why": "What + جملة + be: توكد الفاعل أو المفعول، وتنفع في الكلام الرسمي."
+   "answer": "All I need is a quiet room",
+   "why": "All + جملة + be للتوكيد المحدود: All I need is..."
   },
   {
    "type": "fill",
@@ -13607,16 +13645,15 @@
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
     "is",
-    "vital",
     "that",
-    "submitted",
-    "today",
     "the",
-    "be",
-    "It",
-    "report"
+    "he",
+    "attend",
+    "meeting",
+    "important",
+    "It"
    ],
-   "answer": "It is vital that the report be submitted today",
+   "answer": "It is important that he attend the meeting",
    "why": "بعد it is essential/vital/important that نستخدم الفعل بلا s وبلا to: be informed, attend."
   },
   {
@@ -13647,14 +13684,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "board",
-    "that",
-    "requested",
-    "The",
-    "resign",
-    "she"
+    "be",
+    "the",
+    "meeting",
+    "They",
+    "insisted",
+    "postponed",
+    "that"
    ],
-   "answer": "The board requested that she resign",
+   "answer": "They insisted that the meeting be postponed",
    "why": "insist / request / recommend + that + مصدر بلا to."
   },
   {
@@ -13740,14 +13778,13 @@
    "options": [
     "the",
     "they",
-    "plan",
-    "Having",
-    "changed",
-    "warned,",
-    "been"
+    "still",
+    "accepted",
+    "risk,",
+    "Knowing"
    ],
-   "answer": "Having been warned, they changed the plan",
-   "why": "Having + تصريف ثالث = بعد ما خلص. Having been + تصريف ثالث = مبني للمجهول."
+   "answer": "Knowing the risk, they still accepted",
+   "why": "الجملة الوصلية بـing تعطي سبب أو وقت أو تنازل، وتخلي الأسلوب أكثر رسمية."
   },
   {
    "type": "fill",
@@ -13830,14 +13867,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "factor",
-    "the",
-    "is",
-    "This",
-    "main",
-    "probably"
+    "seen",
+    "be",
+    "arguably",
+    "as",
+    "could",
+    "a",
+    "success",
+    "It"
    ],
-   "answer": "This is probably the main factor",
+   "answer": "It could arguably be seen as a success",
    "why": "arguably / probably / seem to / tend to: تخفف الحكم وتخلي الكلام أدق."
   },
   {
@@ -13922,15 +13961,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "demand",
-    "sharp",
-    "in",
-    "There",
-    "was",
-    "a",
-    "decline"
+    "accidents",
+    "new",
+    "reduced",
+    "The",
+    "introduction",
+    "of",
+    "rules"
    ],
-   "answer": "There was a sharp decline in demand",
+   "answer": "The introduction of new rules reduced accidents",
    "why": "بدل «They introduced new rules and accidents reduced» نكتب جملة واحدة بأسماء: The introduction... reduced..."
   },
   {
@@ -14014,18 +14053,18 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "collected",
-    "weekly,",
-    "reliable",
+    "the",
+    "results",
+    "tentative",
+    "are",
     "is",
-    "whereby",
-    "is",
-    "data",
+    "consequently,",
+    "incomplete;",
     "The",
-    "method,"
+    "data"
    ],
-   "answer": "The method, whereby data is collected weekly, is reliable",
-   "why": "whereby = «اللي بيه/عن طريقه»، وتربط طريقة أو نظام بفعل."
+   "answer": "The data is incomplete; consequently, the results are tentative",
+   "why": "hence / thereby / consequently للنتيجة. thereby + ing تربط بفعل، hence وconsequently تبدا نتيجة."
   },
   {
    "type": "fill",
@@ -14069,16 +14108,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "offer",
-    "whether",
-    "the",
-    "is",
-    "wonder",
-    "open",
-    "still",
-    "I"
+    "they",
+    "know",
+    "replied",
+    "have",
+    "you",
+    "Do",
+    "if"
    ],
-   "answer": "I wonder whether the offer is still open",
+   "answer": "Do you know if they have replied",
    "why": "في السؤال غير المباشر الترتيب عادي (فاعل + فعل) وبلا do: when the meeting starts."
   },
   {
@@ -14109,15 +14147,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "includes",
-    "fee",
-    "what",
-    "Might",
+    "be",
+    "if",
+    "could",
     "the",
-    "ask",
-    "I"
+    "grateful",
+    "clarify",
+    "you",
+    "I'd",
+    "deadline"
    ],
-   "answer": "Might I ask what the fee includes",
+   "answer": "I'd be grateful if you could clarify the deadline",
    "why": "Might I ask / Would you mind telling me / I'd be grateful if: صيغ رسمية للاستفسار."
   },
   {
@@ -14199,14 +14239,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "fell",
-    "money",
-    "over",
-    "They",
-    "out"
+    "the",
+    "delay",
+    "down",
+    "bad",
+    "put",
+    "weather",
+    "to",
+    "They"
    ],
-   "answer": "They fell out over money",
-   "why": "come up with / fall out with / run out of: كل واحد معنى مختلف تماماً."
+   "answer": "They put the delay down to bad weather",
+   "why": "do away with / look into / put down to: تنفع في التقارير بس أقل رسمية من الفعل الواحد."
   },
   {
    "type": "fill",
@@ -14287,12 +14330,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "straw",
-    "last",
-    "That's"
+    "cross",
+    "come",
+    "that",
+    "we",
+    "to",
+    "when",
+    "bridge",
+    "We'll",
+    "it"
    ],
-   "answer": "That's the last straw",
+   "answer": "We'll cross that bridge when we come to it",
    "why": "a double-edged sword / the last straw / cross that bridge: تعابير عن مواقف صعبة."
   },
   {
@@ -14337,13 +14385,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "should",
-    "before",
-    "come",
-    "profit",
-    "Honesty"
+    "a",
+    "of",
+    "matter",
+    "principle",
+    "It's"
    ],
-   "answer": "Honesty should come before profit",
+   "answer": "It's a matter of principle",
    "why": "ethical questions / a matter of principle / come before: لغة النقاش الأخلاقي."
   },
   {
@@ -14374,13 +14422,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "consequences",
-    "be",
-    "severe",
+    "ends",
+    "means",
+    "justify",
+    "the",
+    "don't",
     "The",
-    "would"
+    "always"
    ],
-   "answer": "The consequences would be severe",
+   "answer": "The ends don't always justify the means",
    "why": "justify the means / weigh the risks / consequences: أدوات تحليل النتائج."
   },
   {
@@ -14461,15 +14511,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "results",
-    "were",
-    "consistent",
-    "groups",
-    "across",
-    "The"
+    "generalised",
+    "be",
+    "cannot",
+    "The",
+    "findings"
    ],
-   "answer": "The results were consistent across groups",
-   "why": "findings / consistent / significant difference: مفردات عرض النتائج."
+   "answer": "The findings cannot be generalised",
+   "why": "sample / further research / generalise: الاعتراف بحدود الدراسة يزيد مصداقيتها."
   },
   {
    "type": "fill",
@@ -14550,13 +14599,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
     "the",
-    "original",
-    "Look",
-    "report"
+    "another",
+    "source",
+    "Cross-check",
+    "with",
+    "figures"
    ],
-   "answer": "Look for the original report",
+   "answer": "Cross-check the figures with another source",
    "why": "credible source / original report / cross-check: خطوات التحقق العملية."
   },
   {
@@ -14601,16 +14651,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
-    "digital",
-    "skills",
-    "is",
-    "demand",
-    "The",
-    "rising"
+    "updated",
+    "regularly",
+    "be",
+    "Curricula",
+    "need",
+    "to"
    ],
-   "answer": "The demand for digital skills is rising",
-   "why": "be automated / demand for / disappear: مفردات أثر التكنولوجيا على العمل."
+   "answer": "Curricula need to be updated regularly",
+   "why": "curricula / vocational training / practical skills: نقاش إصلاح التعليم."
   },
   {
    "type": "fill",
@@ -14640,11 +14689,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "adaptability",
-    "Employers",
-    "value"
+    "thinking",
+    "increasingly",
+    "important",
+    "Critical",
+    "is"
    ],
-   "answer": "Employers value adaptability",
+   "answer": "Critical thinking is increasingly important",
    "why": "critical thinking / adaptability / value: مهارات يطلبها سوق العمل."
   },
   {
@@ -14689,14 +14740,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "sea",
-    "cities",
-    "threaten",
-    "Rising",
-    "levels",
-    "coastal"
+    "region",
+    "increasingly",
+    "to",
+    "The",
+    "drought",
+    "is",
+    "prone"
    ],
-   "answer": "Rising sea levels threaten coastal cities",
+   "answer": "The region is increasingly prone to drought",
    "why": "emissions / sea levels / prone to: مفردات تحليل الأثر المناخي."
   },
   {
@@ -14727,15 +14779,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
-    "being",
-    "are",
-    "Subsidies",
-    "cut",
-    "renewables"
+    "a",
+    "growth",
+    "and",
+    "emissions",
+    "between",
+    "trade-off",
+    "There's"
    ],
-   "answer": "Subsidies for renewables are being cut",
-   "why": "carbon tax / subsidies / regulations: أدوات السياسة البيئية."
+   "answer": "There's a trade-off between growth and emissions",
+   "why": "transition / offset / trade-off: مفردات الموازنة بين الاقتصاد والبيئة."
   },
   {
    "type": "fill",
@@ -14779,16 +14832,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "people",
-    "how",
-    "see",
-    "Traditional",
-    "music",
-    "themselves",
-    "shapes"
+    "about",
+    "form",
+    "than",
+    "content",
+    "more",
+    "It's"
    ],
-   "answer": "Traditional music shapes how people see themselves",
-   "why": "a sense of identity / shape / evolve: مفردات نقاش الهوية."
+   "answer": "It's more about form than content",
+   "why": "fair but incomplete / technically strong / form and content: لغة نقد متوازنة."
   },
   {
    "type": "fill",
@@ -14818,14 +14870,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "work",
-    "traditions",
-    "on",
-    "local",
-    "His",
-    "draws"
+    "exhibition",
+    "challenges",
+    "common",
+    "The",
+    "assumptions"
    ],
-   "answer": "His work draws on local traditions",
+   "answer": "The exhibition challenges common assumptions",
    "why": "challenge assumptions / draw on / spark a debate: أفعال نقدية مفيدة."
   },
   {
@@ -14870,16 +14921,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "past",
-    "over",
-    "has",
-    "Inequality",
-    "the",
-    "widened",
-    "decade"
+    "long-term",
+    "a",
+    "schools",
+    "Improving",
+    "investment",
+    "is"
    ],
-   "answer": "Inequality has widened over the past decade",
-   "why": "be driven by / inequality widen / access to: تحليل الأسباب."
+   "answer": "Improving schools is a long-term investment",
+   "why": "targeted / long-term investment / minimum wage: أدوات سياسة اجتماعية."
   },
   {
    "type": "fill",
@@ -14909,14 +14959,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "a",
-    "investment",
-    "Improving",
-    "schools",
-    "long-term"
+    "subsidies",
+    "can",
+    "help",
+    "poorest",
+    "families",
+    "Targeted",
+    "the"
    ],
-   "answer": "Improving schools is a long-term investment",
+   "answer": "Targeted subsidies can help the poorest families",
    "why": "targeted / long-term investment / minimum wage: أدوات سياسة اجتماعية."
   },
   {
@@ -14961,15 +15012,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "brings",
-    "technology",
-    "investment",
-    "and",
-    "training",
-    "Foreign"
+    "a",
+    "of",
+    "question",
+    "how,",
+    "whether",
+    "It's",
+    "not"
    ],
-   "answer": "Foreign investment brings technology and training",
-   "why": "lower prices / foreign investment / access to: صيغ وصف فوائد الانفتاح."
+   "answer": "It's a question of how, not whether",
+   "why": "unevenly distributed / vulnerable sectors / how not whether: صيغ حكم متوازن."
   },
   {
    "type": "fill",
@@ -14999,13 +15051,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "vulnerability",
-    "imports",
-    "increases",
-    "Dependence",
-    "on"
+    "compete",
+    "struggle",
+    "to",
+    "Local",
+    "industries",
+    "may"
    ],
-   "answer": "Dependence on imports increases vulnerability",
+   "answer": "Local industries may struggle to compete",
    "why": "struggle to compete / dependence on / repatriate: تحليل المخاطر."
   },
   {
@@ -15050,16 +15103,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "in",
-    "Arabic",
-    "writing",
-    "used",
-    "Standard",
-    "formal"
+    "the",
+    "context",
+    "on",
+    "The",
+    "choice",
+    "depends"
    ],
-   "answer": "Standard Arabic is used in formal writing",
-   "why": "carry identity / be used in / code-switching: مفردات تحليل اللغة."
+   "answer": "The choice depends on the context",
+   "why": "register / have their place / depend on context: حكم متوازن في نقاش لغوي."
   },
   {
    "type": "fill",
@@ -15089,15 +15141,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "would",
-    "fear",
-    "Others",
-    "this",
-    "weaken",
-    "standard"
+    "be",
+    "dialects",
+    "argue",
+    "Some",
+    "that",
+    "should",
+    "taught"
    ],
-   "answer": "Others fear this would weaken the standard",
+   "answer": "Some argue that dialects should be taught",
    "why": "some argue / others fear / the debate is: صيغ عرض وجهات النظر."
   },
   {
@@ -15269,14 +15321,12 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "the",
-    "improves",
-    "team",
-    "outcome",
-    "Consulting",
-    "the"
+    "be",
+    "evidence-based",
+    "should",
+    "Decisions"
    ],
-   "answer": "Consulting the team improves the outcome",
+   "answer": "Decisions should be evidence-based",
    "why": "evidence-based / consult / take responsibility: مفردات القرار."
   },
   {
@@ -15321,15 +15371,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "like",
-    "fair",
-    "would",
-    "agreement",
-    "look",
-    "What",
-    "a"
+    "sides",
+    "need",
+    "a",
+    "yes",
+    "reason",
+    "to",
+    "say",
+    "Both"
    ],
-   "answer": "What would a fair agreement look like",
+   "answer": "Both sides need a reason to say yes",
    "why": "interests not positions / fair agreement / reason to say yes: مبادئ تفاوض فعّال."
   },
   {
@@ -15360,14 +15411,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "your",
-    "strengthens",
-    "position",
-    "Knowing",
-    "limits",
-    "your"
+    "need",
+    "a",
+    "talks",
+    "fail",
+    "strong",
+    "alternative",
+    "if",
+    "We"
    ],
-   "answer": "Knowing your limits strengthens your position",
+   "answer": "We need a strong alternative if talks fail",
    "why": "alternative / limits / terms: لغة حماية الموقف."
   },
   {
@@ -15452,14 +15505,17 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "consistent",
-    "with",
-    "earlier",
-    "findings",
-    "This"
+    "by",
+    "data,",
+    "recent",
+    "cases",
+    "fell",
+    "30",
+    "to",
+    "percent",
+    "According"
    ],
-   "answer": "This is consistent with earlier findings",
+   "answer": "According to recent data, cases fell by 30 percent",
    "why": "according to / consistent with / conclusive: لغة عرض الأدلة."
   },
   {
@@ -15542,16 +15598,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "problem",
-    "to",
-    "brings",
-    "This",
-    "the",
-    "me",
-    "main"
+    "summarise,",
+    "have",
+    "options",
+    "To",
+    "we",
+    "two"
    ],
-   "answer": "This brings me to the main problem",
-   "why": "moving on / this brings me to / to put it simply: أدوات انتقال."
+   "answer": "To summarise, we have two options",
+   "why": "a fair question / follow up / to summarise: إدارة الأسئلة والخاتمة."
   },
   {
    "type": "fill",
@@ -15595,13 +15650,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "norms",
-    "widely",
-    "vary",
-    "Cultural"
+    "gestures",
+    "meaning",
+    "carry",
+    "Small"
    ],
-   "answer": "Cultural norms vary widely",
-   "why": "cultural norms / vary / misread: مفردات التواصل بين الثقافات."
+   "answer": "Small gestures carry meaning",
+   "why": "observe / rather than assume / gestures: خطوات التكيف."
   },
   {
    "type": "fill",
@@ -15682,14 +15737,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "improve",
-    "diagnosis",
-    "could",
-    "It",
-    "medical"
+    "is",
+    "often",
+    "unclear",
+    "Accountability"
    ],
-   "answer": "It could improve medical diagnosis",
-   "why": "process data / improve diagnosis / free staff: فوائد عملية."
+   "answer": "Accountability is often unclear",
+   "why": "reflect biases / accountability / deepfakes: مخاطر أساسية."
   },
   {
    "type": "fill",
@@ -15719,12 +15773,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "often",
-    "unclear",
-    "Accountability"
+    "evidence",
+    "trust",
+    "in",
+    "Deepfakes",
+    "threaten"
    ],
-   "answer": "Accountability is often unclear",
+   "answer": "Deepfakes threaten trust in evidence",
    "why": "reflect biases / accountability / deepfakes: مخاطر أساسية."
   },
   {
@@ -15805,17 +15860,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "in",
-    "transport",
-    "pays",
-    "term",
-    "off",
-    "public",
-    "long",
-    "Investing"
+    "space",
+    "sacrificed",
+    "is",
+    "Green",
+    "often"
    ],
-   "answer": "Investing in public transport pays off long term",
-   "why": "mixed-use / pay off / pedestrian zones: حلول تخطيط."
+   "answer": "Green space is often sacrificed",
+   "why": "pressure on / sprawl / sacrifice: مفردات تحديات المدينة."
   },
   {
    "type": "fill",
@@ -15859,15 +15911,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "resumed",
-    "after",
-    "months",
-    "of",
-    "tension",
-    "Talks"
+    "deal",
+    "is",
+    "conditional",
+    "on",
+    "approval",
+    "The"
    ],
-   "answer": "Talks resumed after months of tension",
-   "why": "at odds over / resume / reach an agreement: مفردات العلاقات الدولية."
+   "answer": "The deal is conditional on approval",
+   "why": "mediate / concession / conditional on: لغة الوساطة."
   },
   {
    "type": "fill",
@@ -15897,12 +15949,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "made",
-    "concessions",
-    "sides",
-    "Both"
+    "dispute",
+    "party",
+    "mediated",
+    "A",
+    "neutral",
+    "the"
    ],
-   "answer": "Both sides made concessions",
+   "answer": "A neutral party mediated the dispute",
    "why": "mediate / concession / conditional on: لغة الوساطة."
   },
   {
@@ -15947,15 +16001,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "argument",
-    "on",
-    "two",
-    "assumptions",
-    "rests",
-    "The"
+    "the",
+    "persuasive",
+    "analysis",
+    "but",
+    "is",
+    "Overall,",
+    "incomplete"
    ],
-   "answer": "The argument rests on two assumptions",
-   "why": "main claim / rest on assumptions / support: تحليل بنية الحجة."
+   "answer": "Overall, the analysis is persuasive but incomplete",
+   "why": "persuasive but incomplete / go beyond the evidence: صيغ حكم نقدي."
   },
   {
    "type": "fill",
@@ -15985,13 +16040,15 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "hedges",
-    "most",
-    "author",
+    "is",
+    "rather",
+    "tone",
+    "polemical",
+    "measured",
     "The",
-    "claims"
+    "than"
    ],
-   "answer": "The author hedges most claims",
+   "answer": "The tone is measured rather than polemical",
    "why": "measured / hedged / rhetorical: تقييم النبرة."
   },
   {
@@ -16036,14 +16093,19 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "matters",
     "is",
-    "consistency",
-    "What",
-    "most"
+    "changes",
+    "the",
+    "with",
+    "workable",
+    "proposal",
+    "sum",
+    "two",
+    "To",
+    "up,"
    ],
-   "answer": "What matters most is consistency",
-   "why": "شرط مقلوب + جملة مشقوقة + تحوط: أدوات C1 في جملة واحدة."
+   "answer": "To sum up, the proposal is workable with two changes",
+   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
   },
   {
    "type": "fill",

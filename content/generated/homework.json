@@ -7941,5 +7941,2732 @@
    "answer": "You mustn't miss the market on Friday.",
    "why": "المضارع التام للخبرة، should للنصيحة، mustn't للتنبيه القوي."
   }
+ ],
+ "التجربة والوقت المحدد": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I've been to Turkey twice.",
+   "options": [
+    "كمّلت التقرير البارح بالليل.",
+    "زرت تركيا مرتين.",
+    "شفناه البارح."
+   ],
+   "answer": "زرت تركيا مرتين.",
+   "why": "المضارع التام (have/has + التصريف الثالث) للتجربة في حياتك، والوقت مش مهم ولا محدد. مع never و ever و twice."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "never",
+    "eaten",
+    "has",
+    "She",
+    "sushi"
+   ],
+   "answer": "She has never eaten sushi",
+   "why": "المضارع التام (have/has + التصريف الثالث) للتجربة في حياتك، والوقت مش مهم ولا محدد. مع never و ever و twice."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We've tried many ___ in this city",
+   "options": [
+    "in",
+    "restaurants",
+    "tried"
+   ],
+   "answer": "restaurants",
+   "why": "المضارع التام (have/has + التصريف الثالث) للتجربة في حياتك، والوقت مش مهم ولا محدد. مع never و ever و twice."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مشيت تركيا في 2019.",
+   "options": [
+    "She has never eaten sushi.",
+    "We've tried many restaurants in this city.",
+    "I went to Turkey in 2019."
+   ],
+   "answer": "I went to Turkey in 2019.",
+   "why": "لو ذكرت وقت محدد (yesterday, last week, in 2019, two hours ago) نستخدم الماضي البسيط، ممنوع المضارع التام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "him",
+    "yesterday",
+    "saw",
+    "We"
+   ],
+   "answer": "We saw him yesterday",
+   "why": "لو ذكرت وقت محدد (yesterday, last week, in 2019, two hours ago) نستخدم الماضي البسيط، ممنوع المضارع التام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She ___ the report last night",
+   "options": [
+    "night",
+    "finished",
+    "report"
+   ],
+   "answer": "finished",
+   "why": "لو ذكرت وقت محدد (yesterday, last week, in 2019, two hours ago) نستخدم الماضي البسيط، ممنوع المضارع التام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كمّلت التقرير البارح بالليل.",
+   "options": [
+    "She has never eaten sushi.",
+    "We've tried many restaurants in this city.",
+    "She finished the report last night."
+   ],
+   "answer": "She finished the report last night.",
+   "why": "لو ذكرت وقت محدد (yesterday, last week, in 2019, two hours ago) نستخدم الماضي البسيط، ممنوع المضارع التام."
+  }
+ ],
+ "for و since و ago": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I've worked here for three years.",
+   "options": [
+    "تزوجوا قبل شهر.",
+    "هي مريضة من الاثنين.",
+    "نشتغل هنا ثلاث سنين."
+   ],
+   "answer": "نشتغل هنا ثلاث سنين.",
+   "why": "for + طول المدة: three years, two months, a week. المدة مستمرة لحد توا مع المضارع التام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "has",
+    "for",
+    "Tripoli",
+    "long",
+    "in",
+    "a",
+    "lived",
+    "time",
+    "She"
+   ],
+   "answer": "She has lived in Tripoli for a long time",
+   "why": "for + طول المدة: three years, two months, a week. المدة مستمرة لحد توا مع المضارع التام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ known each other for ten years",
+   "options": [
+    "each",
+    "We've",
+    "for"
+   ],
+   "answer": "We've",
+   "why": "for + طول المدة: three years, two months, a week. المدة مستمرة لحد توا مع المضارع التام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نشتغل هنا من 2021.",
+   "options": [
+    "She's been ill since Monday.",
+    "I've worked here since 2021.",
+    "We've known each other for ten years."
+   ],
+   "answer": "I've worked here since 2021.",
+   "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "ill",
+    "since",
+    "Monday",
+    "She's",
+    "been"
+   ],
+   "answer": "She's been ill since Monday",
+   "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We've been friends since we were ___",
+   "options": [
+    "been",
+    "friends",
+    "children"
+   ],
+   "answer": "children",
+   "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أحنا أصحاب من كنا صغار.",
+   "options": [
+    "We've known each other for ten years.",
+    "We've been friends since we were children.",
+    "I've worked here since 2021."
+   ],
+   "answer": "We've been friends since we were children.",
+   "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
+  }
+ ],
+ "المضارع التام المستمر": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I've been working here for two years.",
+   "options": [
+    "يستنوا من تسعة.",
+    "نشتغل هنا سنتين.",
+    "كتبت ثلاث إيميلات (النتيجة)."
+   ],
+   "answer": "نشتغل هنا سنتين.",
+   "why": "have/has been + الفعل + ing للنشاط اللي بدا ومازال مستمر، ونبي نأكد على المدة أو الاستمرار."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "studying",
+    "all",
+    "been",
+    "She's",
+    "morning"
+   ],
+   "answer": "She's been studying all morning",
+   "why": "have/has been + الفعل + ing للنشاط اللي بدا ومازال مستمر، ونبي نأكد على المدة أو الاستمرار."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ been waiting since nine",
+   "options": [
+    "waiting",
+    "They've",
+    "nine"
+   ],
+   "answer": "They've",
+   "why": "have/has been + الفعل + ing للنشاط اللي بدا ومازال مستمر، ونبي نأكد على المدة أو الاستمرار."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "صبغت الحيط (خلصت).",
+   "options": [
+    "I've been painting the wall.",
+    "I've painted the wall.",
+    "How long have you been learning English?"
+   ],
+   "answer": "I've painted the wall.",
+   "why": "التام البسيط = النتيجة خلصت. التام المستمر = النشاط نفسه مازال أو نبي نأكد على مدته."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "wall",
+    "painting",
+    "the",
+    "I've",
+    "been"
+   ],
+   "answer": "I've been painting the wall",
+   "why": "التام البسيط = النتيجة خلصت. التام المستمر = النشاط نفسه مازال أو نبي نأكد على مدته."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She's ___ three emails",
+   "options": [
+    "emails",
+    "She's",
+    "written"
+   ],
+   "answer": "written",
+   "why": "التام البسيط = النتيجة خلصت. التام المستمر = النشاط نفسه مازال أو نبي نأكد على مدته."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "كتبت ثلاث إيميلات (النتيجة).",
+   "options": [
+    "How long have you been learning English?",
+    "She's written three emails.",
+    "I've painted the wall."
+   ],
+   "answer": "She's written three emails.",
+   "why": "التام البسيط = النتيجة خلصت. التام المستمر = النشاط نفسه مازال أو نبي نأكد على مدته."
+  }
+ ],
+ "المستقبل بثلاث طرق": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The phone is ringing. I'll answer it.",
+   "options": [
+    "باش ننتقلوا لشقة جديدة.",
+    "التليفون يرن. نجاوب.",
+    "باش ندرس طب العام الجاي."
+   ],
+   "answer": "التليفون يرن. نجاوب.",
+   "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "help",
+    "bags",
+    "you",
+    "I'll",
+    "with",
+    "those"
+   ],
+   "answer": "I'll help you with those bags",
+   "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Don't ___ I'll be there",
+   "options": [
+    "there",
+    "worry,",
+    "be"
+   ],
+   "answer": "worry,",
+   "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "باش ندرس طب العام الجاي.",
+   "options": [
+    "I'll help you with those bags.",
+    "I'm going to study medicine next year.",
+    "We're going to move to a new flat."
+   ],
+   "answer": "I'm going to study medicine next year.",
+   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "going",
+    "new",
+    "a",
+    "flat",
+    "move",
+    "to",
+    "to",
+    "We're"
+   ],
+   "answer": "We're going to move to a new flat",
+   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Look at those ___ It's going to rain",
+   "options": [
+    "to",
+    "It's",
+    "clouds."
+   ],
+   "answer": "clouds.",
+   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "شوف هذي السحاب. باش تمطر.",
+   "options": [
+    "I'm going to study medicine next year.",
+    "Look at those clouds. It's going to rain.",
+    "I'll help you with those bags."
+   ],
+   "answer": "Look at those clouds. It's going to rain.",
+   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
+  }
+ ],
+ "الشرط الأول والثاني": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "If it rains, we'll stay at home.",
+   "options": [
+    "نكلمك لو تأخرت.",
+    "لو تسكن هنا، نتلاقوا كل يوم.",
+    "لو تمطر، نقعدوا في البيت."
+   ],
+   "answer": "لو تمطر، نقعدوا في البيت.",
+   "why": "الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "you",
+    "pass",
+    "you'll",
+    "If",
+    "study,"
+   ],
+   "answer": "If you study, you'll pass",
+   "why": "الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ call you if I'm late",
+   "options": [
+    "if",
+    "late",
+    "I'll"
+   ],
+   "answer": "I'll",
+   "why": "الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لو عندي فلوس أكثر، نسافر أكثر.",
+   "options": [
+    "If I had time, I'd visit you.",
+    "If I had more money, I'd travel more.",
+    "I'll call you if I'm late."
+   ],
+   "answer": "If I had more money, I'd travel more.",
+   "why": "الشرط الثاني: if + ماضي بسيط، والنتيجة would + مصدر. موقف خيالي أو غير محتمل في الحاضر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "she",
+    "here,",
+    "meet",
+    "we'd",
+    "day",
+    "lived",
+    "every",
+    "If"
+   ],
+   "answer": "If she lived here, we'd meet every day",
+   "why": "الشرط الثاني: if + ماضي بسيط، والنتيجة would + مصدر. موقف خيالي أو غير محتمل في الحاضر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "What ___ you do if you lost your job",
+   "options": [
+    "lost",
+    "would",
+    "job"
+   ],
+   "answer": "would",
+   "why": "الشرط الثاني: if + ماضي بسيط، والنتيجة would + مصدر. موقف خيالي أو غير محتمل في الحاضر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "شن باش تدير لو خسرت شغلك؟",
+   "options": [
+    "If I had time, I'd visit you.",
+    "I'll call you if I'm late.",
+    "What would you do if you lost your job?"
+   ],
+   "answer": "What would you do if you lost your job?",
+   "why": "الشرط الثاني: if + ماضي بسيط، والنتيجة would + مصدر. موقف خيالي أو غير محتمل في الحاضر."
+  }
+ ],
+ "الماضي التام": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "When I arrived, the train had left.",
+   "options": [
+    "عمره ما شاف البحر قبل ذلك اليوم.",
+    "كي وصلت، كان القطار خرج.",
+    "قبل ما ننتقلوا، كنا سكنّا في مصراتة."
+   ],
+   "answer": "كي وصلت، كان القطار خرج.",
+   "why": "had + التصريف الثالث للحدث الأقدم. الحدث الثاني في الماضي البسيط."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "had",
+    "finished",
+    "called",
+    "She",
+    "before",
+    "I"
+   ],
+   "answer": "She had finished before I called",
+   "why": "had + التصريف الثالث للحدث الأقدم. الحدث الثاني في الماضي البسيط."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They had ___ eaten when we got there",
+   "options": [
+    "had",
+    "already",
+    "we"
+   ],
+   "answer": "already",
+   "why": "had + التصريف الثالث للحدث الأقدم. الحدث الثاني في الماضي البسيط."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "بعد ما تعشيت، خرجت.",
+   "options": [
+    "He had never seen the sea before that day.",
+    "Before we moved, we had lived in Misrata.",
+    "After I had eaten, I went out."
+   ],
+   "answer": "After I had eaten, I went out.",
+   "why": "after + الماضي التام يوضح الترتيب. مع before أحياناً الماضي البسيط يكفي لأن الترتيب واضح."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "we",
+    "we",
+    "moved,",
+    "lived",
+    "in",
+    "had",
+    "Misrata",
+    "Before"
+   ],
+   "answer": "Before we moved, we had lived in Misrata",
+   "why": "after + الماضي التام يوضح الترتيب. مع before أحياناً الماضي البسيط يكفي لأن الترتيب واضح."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He had never seen the sea ___ that day",
+   "options": [
+    "the",
+    "before",
+    "sea"
+   ],
+   "answer": "before",
+   "why": "after + الماضي التام يوضح الترتيب. مع before أحياناً الماضي البسيط يكفي لأن الترتيب واضح."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عمره ما شاف البحر قبل ذلك اليوم.",
+   "options": [
+    "Before we moved, we had lived in Misrata.",
+    "After I had eaten, I went out.",
+    "He had never seen the sea before that day."
+   ],
+   "answer": "He had never seen the sea before that day.",
+   "why": "after + الماضي التام يوضح الترتيب. مع before أحياناً الماضي البسيط يكفي لأن الترتيب واضح."
+  }
+ ],
+ "العادات القديمة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I used to play football every Friday.",
+   "options": [
+    "كنت تسكن هنا؟",
+    "كنت نلعب كورة كل جمعة.",
+    "ما كنتش نحب القهوة."
+   ],
+   "answer": "كنت نلعب كورة كل جمعة.",
+   "why": "used to + الفعل الأصلي للعادة أو الحالة في الماضي، وهي ما مازالتش توا."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "used",
+    "in",
+    "Benghazi",
+    "She",
+    "live",
+    "to"
+   ],
+   "answer": "She used to live in Benghazi",
+   "why": "used to + الفعل الأصلي للعادة أو الحالة في الماضي، وهي ما مازالتش توا."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We used to walk to ___",
+   "options": [
+    "used",
+    "to",
+    "school"
+   ],
+   "answer": "school",
+   "why": "used to + الفعل الأصلي للعادة أو الحالة في الماضي، وهي ما مازالتش توا."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما كنتش نحب القهوة.",
+   "options": [
+    "He would sit by the window for hours.",
+    "I didn't use to like coffee.",
+    "Every summer we would visit my grandmother."
+   ],
+   "answer": "I didn't use to like coffee.",
+   "why": "في النفي والسؤال نرجع used to لـuse to، لأن did ياخذ الماضي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "live",
+    "here",
+    "to",
+    "Did",
+    "you",
+    "use"
+   ],
+   "answer": "Did you use to live here",
+   "why": "في النفي والسؤال نرجع used to لـuse to، لأن did ياخذ الماضي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She didn't use to wear ___",
+   "options": [
+    "use",
+    "glasses",
+    "to"
+   ],
+   "answer": "glasses",
+   "why": "في النفي والسؤال نرجع used to لـuse to، لأن did ياخذ الماضي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما كانتش تلبس نظارات.",
+   "options": [
+    "Every summer we would visit my grandmother.",
+    "She didn't use to wear glasses.",
+    "He would sit by the window for hours."
+   ],
+   "answer": "She didn't use to wear glasses.",
+   "why": "في النفي والسؤال نرجع used to لـuse to، لأن did ياخذ الماضي."
+  }
+ ],
+ "المقارنة بالتساوي والفرق": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "This flat is as big as that one.",
+   "options": [
+    "شغلي مختلف عن شغلك.",
+    "هذي الشقة كبيرة قد تلك.",
+    "هذا نفس ذاك."
+   ],
+   "answer": "هذي الشقة كبيرة قد تلك.",
+   "why": "as + صفة + as للتساوي، والنفي not as ... as يعني «مش قد»."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "brother",
+    "tall",
+    "as",
+    "He",
+    "isn't",
+    "as",
+    "his"
+   ],
+   "answer": "He isn't as tall as his brother",
+   "why": "as + صفة + as للتساوي، والنفي not as ... as يعني «مش قد»."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The ___ here is just as good as at home",
+   "options": [
+    "good",
+    "as",
+    "food"
+   ],
+   "answer": "food",
+   "why": "as + صفة + as للتساوي، والنفي not as ... as يعني «مش قد»."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا أرخص بزاف من ذاك.",
+   "options": [
+    "The new road is far better.",
+    "This one is much cheaper than that one.",
+    "It's a bit more expensive."
+   ],
+   "answer": "This one is much cheaper than that one.",
+   "why": "much / far / a lot + مقارنة = فرق كبير. a bit / slightly + مقارنة = فرق صغير."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "new",
+    "is",
+    "better",
+    "The",
+    "road",
+    "far"
+   ],
+   "answer": "The new road is far better",
+   "why": "much / far / a lot + مقارنة = فرق كبير. a bit / slightly + مقارنة = فرق صغير."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's a bit more ___",
+   "options": [
+    "a",
+    "bit",
+    "expensive"
+   ],
+   "answer": "expensive",
+   "why": "much / far / a lot + مقارنة = فرق كبير. a bit / slightly + مقارنة = فرق صغير."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "أغلى شوية.",
+   "options": [
+    "This one is much cheaper than that one.",
+    "It's a bit more expensive.",
+    "The new road is far better."
+   ],
+   "answer": "It's a bit more expensive.",
+   "why": "much / far / a lot + مقارنة = فرق كبير. a bit / slightly + مقارنة = فرق صغير."
+  }
+ ],
+ "الإلزام والسماح": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I must finish this today.",
+   "options": [
+    "ما لازمش تدفع (مش ضروري).",
+    "لازم نكمّل هذا اليوم.",
+    "ممنوع تدخن في الداخل."
+   ],
+   "answer": "لازم نكمّل هذا اليوم.",
+   "why": "must إلزام داخلي أو من المتكلم. have to إلزام خارجي من قاعدة أو شغل. has to مع he/she/it."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "have",
+    "to",
+    "wear",
+    "uniform",
+    "a",
+    "work",
+    "at",
+    "We"
+   ],
+   "answer": "We have to wear a uniform at work",
+   "why": "must إلزام داخلي أو من المتكلم. have to إلزام خارجي من قاعدة أو شغل. has to مع he/she/it."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She has to ___ every month",
+   "options": [
+    "has",
+    "every",
+    "travel"
+   ],
+   "answer": "travel",
+   "why": "must إلزام داخلي أو من المتكلم. have to إلزام خارجي من قاعدة أو شغل. has to مع he/she/it."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما لازمش تجي بكري (اختياري).",
+   "options": [
+    "She doesn't have to pay.",
+    "You don't have to come early.",
+    "She has to travel every month."
+   ],
+   "answer": "You don't have to come early.",
+   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "park",
+    "here",
+    "mustn't",
+    "You"
+   ],
+   "answer": "You mustn't park here",
+   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She ___ have to pay",
+   "options": [
+    "to",
+    "pay",
+    "doesn't"
+   ],
+   "answer": "doesn't",
+   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما لازمش تدفع (مش ضروري).",
+   "options": [
+    "She has to travel every month.",
+    "You mustn't park here.",
+    "She doesn't have to pay."
+   ],
+   "answer": "She doesn't have to pay.",
+   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
+  }
+ ],
+ "الاستنتاج والتخمين": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The lights are on. They must be at home.",
+   "options": [
+    "ما يمكنش تكون كمّلت من توا.",
+    "الضويات شاعلة. لازم يكونوا في البيت.",
+    "يمكن يوصلوا بعدين."
+   ],
+   "answer": "الضويات شاعلة. لازم يكونوا في البيت.",
+   "why": "must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "works",
+    "tired",
+    "hours",
+    "be",
+    "must",
+    "a",
+    "ten",
+    "He",
+    "day.",
+    "He"
+   ],
+   "answer": "He works ten hours a day. He must be tired",
+   "why": "must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "She must have ___ the meeting",
+   "options": [
+    "the",
+    "forgotten",
+    "have"
+   ],
+   "answer": "forgotten",
+   "why": "must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يمكن تكون في اجتماع.",
+   "options": [
+    "That can't be true.",
+    "She might be in a meeting.",
+    "He can't be at work. He's on holiday."
+   ],
+   "answer": "She might be in a meeting.",
+   "why": "might / may / could + مصدر = احتمال، ما عنديش دليل قوي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "may",
+    "arrive",
+    "later",
+    "They"
+   ],
+   "answer": "They may arrive later",
+   "why": "might / may / could + مصدر = احتمال، ما عنديش دليل قوي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He could be stuck in ___",
+   "options": [
+    "stuck",
+    "traffic",
+    "in"
+   ],
+   "answer": "traffic",
+   "why": "might / may / could + مصدر = احتمال، ما عنديش دليل قوي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يمكن يكون معلق في الزحمة.",
+   "options": [
+    "That can't be true.",
+    "He could be stuck in traffic.",
+    "He can't be at work. He's on holiday."
+   ],
+   "answer": "He could be stuck in traffic.",
+   "why": "might / may / could + مصدر = احتمال، ما عنديش دليل قوي."
+  }
+ ],
+ "وصف بجملة وصلية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The man who lives next door is a doctor.",
+   "options": [
+    "السوق القديم، اللي قريب من البحر، مشغول بزاف.",
+    "الفيلم اللي شفناه كان طويل.",
+    "الراجل اللي يسكن جنبنا طبيب."
+   ],
+   "answer": "الراجل اللي يسكن جنبنا طبيب.",
+   "why": "who للناس، which للأشياء، whose للملكية. الجملة الوصلية هنا ضرورية: لو شلناها المعنى يضيع."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "the",
+    "book",
+    "changed",
+    "life",
+    "is",
+    "which",
+    "my",
+    "This"
+   ],
+   "answer": "This is the book which changed my life",
+   "why": "who للناس، which للأشياء، whose للملكية. الجملة الوصلية هنا ضرورية: لو شلناها المعنى يضيع."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I met a woman whose son ___ here",
+   "options": [
+    "woman",
+    "studies",
+    "whose"
+   ],
+   "answer": "studies",
+   "why": "who للناس، which للأشياء، whose للملكية. الجملة الوصلية هنا ضرورية: لو شلناها المعنى يضيع."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا المقهى اللي تلاقينا فيه.",
+   "options": [
+    "My brother, who lives in Cairo, is a teacher.",
+    "The film that we watched was long.",
+    "This is the cafe where we met."
+   ],
+   "answer": "This is the cafe where we met.",
+   "why": "where للمكان، that تنفع للناس والأشياء في الجمل الضرورية، why للسبب."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "film",
+    "long",
+    "that",
+    "The",
+    "was",
+    "watched",
+    "we"
+   ],
+   "answer": "The film that we watched was long",
+   "why": "where للمكان، that تنفع للناس والأشياء في الجمل الضرورية، why للسبب."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ the reason why I called",
+   "options": [
+    "reason",
+    "That's",
+    "called"
+   ],
+   "answer": "That's",
+   "why": "where للمكان، that تنفع للناس والأشياء في الجمل الضرورية، why للسبب."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذا السبب اللي كلمت بيه.",
+   "options": [
+    "My brother, who lives in Cairo, is a teacher.",
+    "This is the cafe where we met.",
+    "That's the reason why I called."
+   ],
+   "answer": "That's the reason why I called.",
+   "why": "where للمكان، that تنفع للناس والأشياء في الجمل الضرورية، why للسبب."
+  }
+ ],
+ "الكلام المنقول: الجمل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "“I'm tired,” he said. → He said he was tired.",
+   "options": [
+    "«كمّلنا»، قالوا. ← قالوا إنهم كمّلوا.",
+    "«بجي بكرة»، قال. ← قال إنه يجي اليوم اللي بعده.",
+    "«أنا تعبان»، قال. ← قال إنه كان تعبان."
+   ],
+   "answer": "«أنا تعبان»، قال. ← قال إنه كان تعبان.",
+   "why": "في الكلام المنقول يرجع الزمن خطوة: حاضر ← ماضي، ماضي ← ماضي تام. والضمائر تتبدل حسب المتكلم."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "work",
+    "she",
+    "→",
+    "said",
+    "she",
+    "here",
+    "worked",
+    "“I",
+    "here,”",
+    "She",
+    "said."
+   ],
+   "answer": "“I work here,” she said. → She said she worked here",
+   "why": "في الكلام المنقول يرجع الزمن خطوة: حاضر ← ماضي، ماضي ← ماضي تام. والضمائر تتبدل حسب المتكلم."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "“We ___ they said. → They said they had finished",
+   "options": [
+    "they",
+    "finished,”",
+    "said"
+   ],
+   "answer": "finished,”",
+   "why": "في الكلام المنقول يرجع الزمن خطوة: حاضر ← ماضي، ماضي ← ماضي تام. والضمائر تتبدل حسب المتكلم."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قال لي إنه مشغول.",
+   "options": [
+    "“I'm here,” she said. → She said she was there.",
+    "He told me he was busy.",
+    "“I'll come tomorrow,” he said. → He said he would come the next day."
+   ],
+   "answer": "He told me he was busy.",
+   "why": "tell + شخص، say بلا شخص. will يرجع would، can يرجع could."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "said",
+    "later",
+    "would",
+    "She",
+    "she",
+    "call"
+   ],
+   "answer": "She said she would call later",
+   "why": "tell + شخص، say بلا شخص. will يرجع would، can يرجع could."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They told us the shop had ___",
+   "options": [
+    "had",
+    "us",
+    "closed"
+   ],
+   "answer": "closed",
+   "why": "tell + شخص، say بلا شخص. will يرجع would، can يرجع could."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قالوا لنا إن المحل تقفل.",
+   "options": [
+    "“I'm here,” she said. → She said she was there.",
+    "“I'll come tomorrow,” he said. → He said he would come the next day.",
+    "They told us the shop had closed."
+   ],
+   "answer": "They told us the shop had closed.",
+   "why": "tell + شخص، say بلا شخص. will يرجع would، can يرجع could."
+  }
+ ],
+ "الكلام المنقول: الأسئلة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "“Do you work here?” → He asked if I worked here.",
+   "options": [
+    "«ممكن تعاوني؟» ← طلب مني نعاونه.",
+    "«أمتى يبدا؟» ← سألت أمتى يبدا.",
+    "«تشتغل هنا؟» ← سألني لو نشتغل هنا."
+   ],
+   "answer": "«تشتغل هنا؟» ← سألني لو نشتغل هنا.",
+   "why": "أسئلة yes/no تتحول بـif أو whether، والترتيب يصير عادي: فاعل + فعل، وبلا do."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "you",
+    "was",
+    "asked",
+    "whether",
+    "→",
+    "She",
+    "I",
+    "“Are",
+    "ready",
+    "ready?”"
+   ],
+   "answer": "“Are you ready?” → She asked whether I was ready",
+   "why": "أسئلة yes/no تتحول بـif أو whether، والترتيب يصير عادي: فاعل + فعل، وبلا do."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "“Have you ___ → He asked if I had eaten",
+   "options": [
+    "I",
+    "asked",
+    "eaten?”"
+   ],
+   "answer": "eaten?”",
+   "why": "أسئلة yes/no تتحول بـif أو whether، والترتيب يصير عادي: فاعل + فعل، وبلا do."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "«وين تسكن؟» ← سألني وين نسكن.",
+   "options": [
+    "“What time does it start?” → She asked what time it started.",
+    "“Where do you live?” → He asked where I lived.",
+    "“Why did you leave?” → He asked why I had left."
+   ],
+   "answer": "“Where do you live?” → He asked where I lived.",
+   "why": "في السؤال المنقول نحذف do/does/did ونرجع الزمن، والترتيب فاعل + فعل، وبلا علامة استفهام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "time",
+    "it",
+    "→",
+    "asked",
+    "She",
+    "does",
+    "start?”",
+    "“What",
+    "time",
+    "it",
+    "started",
+    "what"
+   ],
+   "answer": "“What time does it start?” → She asked what time it started",
+   "why": "في السؤال المنقول نحذف do/does/did ونرجع الزمن، والترتيب فاعل + فعل، وبلا علامة استفهام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "“Why did you ___ → He asked why I had left",
+   "options": [
+    "→",
+    "leave?”",
+    "asked"
+   ],
+   "answer": "leave?”",
+   "why": "في السؤال المنقول نحذف do/does/did ونرجع الزمن، والترتيب فاعل + فعل، وبلا علامة استفهام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "«علاش خرجت؟» ← سألني علاش خرجت.",
+   "options": [
+    "“Where do you live?” → He asked where I lived.",
+    "“Why did you leave?” → He asked why I had left.",
+    "“What time does it start?” → She asked what time it started."
+   ],
+   "answer": "“Why did you leave?” → He asked why I had left.",
+   "why": "في السؤال المنقول نحذف do/does/did ونرجع الزمن، والترتيب فاعل + فعل، وبلا علامة استفهام."
+  }
+ ],
+ "بعد الفعل: to ولا ing؟": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I enjoy reading before bed.",
+   "options": [
+    "وقفت التدخين العام اللي فات.",
+    "نستمتع بالقراية قبل النوم.",
+    "تجنب يجاوب على السؤال."
+   ],
+   "answer": "نستمتع بالقراية قبل النوم.",
+   "why": "أفعال مثل enjoy, suggest, avoid, mind, finish, keep تاخذ ing."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "suggested",
+    "by",
+    "train",
+    "She",
+    "going"
+   ],
+   "answer": "She suggested going by train",
+   "why": "أفعال مثل enjoy, suggest, avoid, mind, finish, keep تاخذ ing."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He avoided ___ the question",
+   "options": [
+    "avoided",
+    "the",
+    "answering"
+   ],
+   "answer": "answering",
+   "why": "أفعال مثل enjoy, suggest, avoid, mind, finish, keep تاخذ ing."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قررت نخرج بكري.",
+   "options": [
+    "I stopped to smoke a cigarette.",
+    "I decided to leave early.",
+    "She suggested going by train."
+   ],
+   "answer": "I decided to leave early.",
+   "why": "أفعال مثل decide, hope, agree, plan, promise, want, need تاخذ to + مصدر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "hopes",
+    "to",
+    "study",
+    "abroad",
+    "She"
+   ],
+   "answer": "She hopes to study abroad",
+   "why": "أفعال مثل decide, hope, agree, plan, promise, want, need تاخذ to + مصدر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We ___ to share the cost",
+   "options": [
+    "share",
+    "agreed",
+    "the"
+   ],
+   "answer": "agreed",
+   "why": "أفعال مثل decide, hope, agree, plan, promise, want, need تاخذ to + مصدر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "اتفقنا نتشاركوا التكلفة.",
+   "options": [
+    "I stopped to smoke a cigarette.",
+    "We agreed to share the cost.",
+    "She suggested going by train."
+   ],
+   "answer": "We agreed to share the cost.",
+   "why": "أفعال مثل decide, hope, agree, plan, promise, want, need تاخذ to + مصدر."
+  }
+ ],
+ "المبني للمجهول": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The office is cleaned every day.",
+   "options": [
+    "الطريق باش يتصلح الشهر الجاي.",
+    "المكتب يتنظف كل يوم.",
+    "هذي العربيات تصنع في اليابان."
+   ],
+   "answer": "المكتب يتنظف كل يوم.",
+   "why": "المبني للمجهول: be + التصريف الثالث. is/are للحاضر، was/were للماضي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "report",
+    "written",
+    "by",
+    "The",
+    "Sara",
+    "was"
+   ],
+   "answer": "The report was written by Sara",
+   "why": "المبني للمجهول: be + التصريف الثالث. is/are للحاضر، was/were للماضي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ cars are made in Japan",
+   "options": [
+    "in",
+    "These",
+    "are"
+   ],
+   "answer": "These",
+   "why": "المبني للمجهول: be + التصريف الثالث. is/are للحاضر، was/were للماضي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الرسالة بعثها المدير.",
+   "options": [
+    "These cars are made in Japan.",
+    "The letter was sent by the manager.",
+    "The song was written by a Libyan singer."
+   ],
+   "answer": "The letter was sent by the manager.",
+   "why": "لو نبي نذكر الفاعل نستخدم by في آخر الجملة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "my",
+    "was",
+    "built",
+    "The",
+    "house",
+    "grandfather",
+    "by"
+   ],
+   "answer": "The house was built by my grandfather",
+   "why": "لو نبي نذكر الفاعل نستخدم by في آخر الجملة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The song was ___ by a Libyan singer",
+   "options": [
+    "Libyan",
+    "written",
+    "song"
+   ],
+   "answer": "written",
+   "why": "لو نبي نذكر الفاعل نستخدم by في آخر الجملة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الأغنية كتبها مغني ليبي.",
+   "options": [
+    "The house was built by my grandfather.",
+    "The song was written by a Libyan singer.",
+    "These cars are made in Japan."
+   ],
+   "answer": "The song was written by a Libyan singer.",
+   "why": "لو نبي نذكر الفاعل نستخدم by في آخر الجملة."
+  }
+ ],
+ "الأسئلة الذيلية": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "You work here, don't you?",
+   "options": [
+    "سكّر الباب، ممكن؟",
+    "تشتغل هنا، مش هكي؟",
+    "مشوا للبيت، مش هكي؟"
+   ],
+   "answer": "تشتغل هنا، مش هكي؟",
+   "why": "الجملة مثبتة تاخذ ذيل منفي: don't you, isn't she, didn't they. نستخدموا نفس الفعل المساعد."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "Libyan,",
+    "she",
+    "isn't",
+    "She's"
+   ],
+   "answer": "She's Libyan, isn't she",
+   "why": "الجملة مثبتة تاخذ ذيل منفي: don't you, isn't she, didn't they. نستخدموا نفس الفعل المساعد."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They went home, ___ they",
+   "options": [
+    "went",
+    "didn't",
+    "home,"
+   ],
+   "answer": "didn't",
+   "why": "الجملة مثبتة تاخذ ذيل منفي: don't you, isn't she, didn't they. نستخدموا نفس الفعل المساعد."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما تدخنش، صحيح؟",
+   "options": [
+    "They didn't call, did they?",
+    "He isn't coming, is he?",
+    "You don't smoke, do you?"
+   ],
+   "answer": "You don't smoke, do you?",
+   "why": "الجملة المنفية تاخذ ذيل مثبت: do you, is he, did they."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "he",
+    "is",
+    "coming,",
+    "He",
+    "isn't"
+   ],
+   "answer": "He isn't coming, is he",
+   "why": "الجملة المنفية تاخذ ذيل مثبت: do you, is he, did they."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They ___ call, did they",
+   "options": [
+    "did",
+    "didn't",
+    "they"
+   ],
+   "answer": "didn't",
+   "why": "الجملة المنفية تاخذ ذيل مثبت: do you, is he, did they."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ما كلموش، صحيح؟",
+   "options": [
+    "You don't smoke, do you?",
+    "They didn't call, did they?",
+    "He isn't coming, is he?"
+   ],
+   "answer": "They didn't call, did they?",
+   "why": "الجملة المنفية تاخذ ذيل مثبت: do you, is he, did they."
+  }
+ ],
+ "so و such و too و enough": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "The film was so boring.",
+   "options": [
+    "ما عندناش وقت كفاية.",
+    "الفيلم كان ممل بزاف.",
+    "هما ناس طيبين بزاف."
+   ],
+   "answer": "الفيلم كان ممل بزاف.",
+   "why": "so + صفة. such + (a/an) + صفة + اسم. الاثنين للشدة، بس التركيب يختلف."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "boring",
+    "such",
+    "a",
+    "film",
+    "was",
+    "It"
+   ],
+   "answer": "It was such a boring film",
+   "why": "so + صفة. such + (a/an) + صفة + اسم. الاثنين للشدة، بس التركيب يختلف."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ such nice people",
+   "options": [
+    "nice",
+    "They're",
+    "such"
+   ],
+   "answer": "They're",
+   "why": "so + صفة. such + (a/an) + صفة + اسم. الاثنين للشدة، بس التركيب يختلف."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هذي القهوة حارة بزاف على الشرب.",
+   "options": [
+    "They're such nice people.",
+    "We don't have enough time.",
+    "This coffee is too hot to drink."
+   ],
+   "answer": "This coffee is too hot to drink.",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "too",
+    "expensive",
+    "for",
+    "us",
+    "It's"
+   ],
+   "answer": "It's too expensive for us",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He speaks too ___",
+   "options": [
+    "too",
+    "quickly",
+    "speaks"
+   ],
+   "answer": "quickly",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يتكلم بسرعة بزاف.",
+   "options": [
+    "They're such nice people.",
+    "We don't have enough time.",
+    "He speaks too quickly."
+   ],
+   "answer": "He speaks too quickly.",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+  }
+ ],
+ "أدوات التعريف": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I bought a book yesterday.",
+   "options": [
+    "نحب القهوة.",
+    "شريت كتاب البارح.",
+    "الشمس تطلع بكري في الصيف."
+   ],
+   "answer": "شريت كتاب البارح.",
+   "why": "a/an للاسم المفرد اللي نذكره أول مرة أو مش محدد. an قبل صوت متحرك."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "an",
+    "engineer",
+    "She's"
+   ],
+   "answer": "She's an engineer",
+   "why": "a/an للاسم المفرد اللي نذكره أول مرة أو مش محدد. an قبل صوت متحرك."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We need a ___ for four",
+   "options": [
+    "need",
+    "table",
+    "for"
+   ],
+   "answer": "table",
+   "why": "a/an للاسم المفرد اللي نذكره أول مرة أو مش محدد. an قبل صوت متحرك."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الكتاب اللي شريته مليح بزاف.",
+   "options": [
+    "She goes to work by bus.",
+    "I like coffee.",
+    "The book I bought is very good."
+   ],
+   "answer": "The book I bought is very good.",
+   "why": "the للشي المعروف أو المذكور قبل، أو الوحيد من نوعه مثل the sun."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "close",
+    "the",
+    "door",
+    "Please"
+   ],
+   "answer": "Please close the door",
+   "why": "the للشي المعروف أو المذكور قبل، أو الوحيد من نوعه مثل the sun."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The sun rises early in ___",
+   "options": [
+    "sun",
+    "in",
+    "summer"
+   ],
+   "answer": "summer",
+   "why": "the للشي المعروف أو المذكور قبل، أو الوحيد من نوعه مثل the sun."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الشمس تطلع بكري في الصيف.",
+   "options": [
+    "She goes to work by bus.",
+    "The sun rises early in summer.",
+    "I like coffee."
+   ],
+   "answer": "The sun rises early in summer.",
+   "why": "the للشي المعروف أو المذكور قبل، أو الوحيد من نوعه مثل the sun."
+  }
+ ],
+ "الكمية والتحديد": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I need some milk.",
+   "options": [
+    "عندكم أي سؤال؟",
+    "قداش من وقت عندنا؟",
+    "نحتاج شوية حليب."
+   ],
+   "answer": "نحتاج شوية حليب.",
+   "why": "some في الإثبات والعرض. any في النفي والسؤال."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "have",
+    "bread",
+    "don't",
+    "We",
+    "any"
+   ],
+   "answer": "We don't have any bread",
+   "why": "some في الإثبات والعرض. any في النفي والسؤال."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Do you have any ___",
+   "options": [
+    "have",
+    "questions",
+    "any"
+   ],
+   "answer": "questions",
+   "why": "some في الإثبات والعرض. any في النفي والسؤال."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "قداش من كرسي نحتاجوا؟",
+   "options": [
+    "We don't have any bread.",
+    "There isn't much traffic today.",
+    "How many chairs do we need?"
+   ],
+   "answer": "How many chairs do we need?",
+   "why": "many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "much",
+    "time",
+    "we",
+    "have",
+    "do",
+    "How"
+   ],
+   "answer": "How much time do we have",
+   "why": "many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "There isn't much ___ today",
+   "options": [
+    "isn't",
+    "today",
+    "traffic"
+   ],
+   "answer": "traffic",
+   "why": "many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مافيش زحمة بزاف اليوم.",
+   "options": [
+    "We don't have any bread.",
+    "How much time do we have?",
+    "There isn't much traffic today."
+   ],
+   "answer": "There isn't much traffic today.",
+   "why": "many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
+  }
+ ],
+ "الربط بين الأفكار": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I stayed home because I was ill.",
+   "options": [
+    "كان غالي. بس شريناه.",
+    "قعدت في البيت لأني كنت مريض.",
+    "بما إنه جمعة، المحلات مقفولة."
+   ],
+   "answer": "قعدت في البيت لأني كنت مريض.",
+   "why": "because + جملة للسبب، so + جملة للنتيجة، since في بداية الجملة للسبب المعروف."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "late,",
+    "left",
+    "was",
+    "It",
+    "so",
+    "we"
+   ],
+   "answer": "It was late, so we left",
+   "why": "because + جملة للسبب، so + جملة للنتيجة، since في بداية الجملة للسبب المعروف."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Since it's ___ the shops are closed",
+   "options": [
+    "the",
+    "Friday,",
+    "shops"
+   ],
+   "answer": "Friday,",
+   "why": "because + جملة للسبب، so + جملة للنتيجة، since في بداية الجملة للسبب المعروف."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مع إنها كانت تمطر، خرجنا.",
+   "options": [
+    "It was expensive. However, we bought it.",
+    "Although it was raining, we went out.",
+    "It was late, so we left."
+   ],
+   "answer": "Although it was raining, we went out.",
+   "why": "although + جملة، despite + اسم، however في بداية جملة جديدة بفاصلة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "was",
+    "bought",
+    "expensive.",
+    "it",
+    "However,",
+    "we",
+    "It"
+   ],
+   "answer": "It was expensive. However, we bought it",
+   "why": "although + جملة، despite + اسم، however في بداية جملة جديدة بفاصلة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Despite the rain, the match ___",
+   "options": [
+    "rain,",
+    "match",
+    "continued"
+   ],
+   "answer": "continued",
+   "why": "although + جملة، despite + اسم، however في بداية جملة جديدة بفاصلة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "رغم المطر، المباراة كملت.",
+   "options": [
+    "Although it was raining, we went out.",
+    "Despite the rain, the match continued.",
+    "It was late, so we left."
+   ],
+   "answer": "Despite the rain, the match continued.",
+   "why": "although + جملة، despite + اسم، however في بداية جملة جديدة بفاصلة."
+  }
+ ],
+ "الشغل والوظائف": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I'm responsible for the sales team.",
+   "options": [
+    "ممكن تحكي لي على دورك الحالي؟",
+    "عندها شهادة في الهندسة.",
+    "أنا مسؤول على فريق المبيعات."
+   ],
+   "answer": "أنا مسؤول على فريق المبيعات.",
+   "why": "be responsible for + اسم/ing، involve + اسم/ing، full-time / part-time لوصف الدوام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "job",
+    "a",
+    "travelling",
+    "lot",
+    "of",
+    "The",
+    "involves"
+   ],
+   "answer": "The job involves a lot of travelling",
+   "why": "be responsible for + اسم/ing، involve + اسم/ing، full-time / part-time لوصف الدوام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's a ___ position with a good salary",
+   "options": [
+    "salary",
+    "full-time",
+    "with"
+   ],
+   "answer": "full-time",
+   "why": "be responsible for + اسم/ing، involve + اسم/ing، full-time / part-time لوصف الدوام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "عندي خمس سنين خبرة في التسويق.",
+   "options": [
+    "Why do you want to leave your job?",
+    "I have five years of experience in marketing.",
+    "Could you tell me about your current role?"
+   ],
+   "answer": "I have five years of experience in marketing.",
+   "why": "experience in + مجال، a degree in + تخصص، be good at + ing."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "a",
+    "engineering",
+    "holds",
+    "She",
+    "degree",
+    "in"
+   ],
+   "answer": "She holds a degree in engineering",
+   "why": "experience in + مجال، a degree in + تخصص، be good at + ing."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He's good at working under ___",
+   "options": [
+    "at",
+    "working",
+    "pressure"
+   ],
+   "answer": "pressure",
+   "why": "experience in + مجال، a degree in + تخصص، be good at + ing."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "مليح في الشغل تحت الضغط.",
+   "options": [
+    "Why do you want to leave your job?",
+    "He's good at working under pressure.",
+    "Could you tell me about your current role?"
+   ],
+   "answer": "He's good at working under pressure.",
+   "why": "experience in + مجال، a degree in + تخصص، be good at + ing."
+  }
+ ],
+ "الصحة ونمط الحياة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "You should cut down on sugar.",
+   "options": [
+    "الرياضة المنتظمة تقلل التوتر.",
+    "لازم تقلل السكر.",
+    "الأكل متأخر يمكن يسبب مشاكل في المعدة."
+   ],
+   "answer": "لازم تقلل السكر.",
+   "why": "should / it's a good idea to / you'd better كلها نصائح، وyou'd better أقوى وأقرب للتحذير."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "a",
+    "every",
+    "good",
+    "walk",
+    "day",
+    "to",
+    "idea",
+    "It's"
+   ],
+   "answer": "It's a good idea to walk every day",
+   "why": "should / it's a good idea to / you'd better كلها نصائح، وyou'd better أقوى وأقرب للتحذير."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "You'd ___ see a doctor",
+   "options": [
+    "see",
+    "doctor",
+    "better"
+   ],
+   "answer": "better",
+   "why": "should / it's a good idea to / you'd better كلها نصائح، وyou'd better أقوى وأقرب للتحذير."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لو ما ترقدش كفاية، تحس روحك تعبان.",
+   "options": [
+    "Regular exercise reduces stress.",
+    "If you don't sleep enough, you'll feel tired.",
+    "Eating late can cause stomach problems."
+   ],
+   "answer": "If you don't sleep enough, you'll feel tired.",
+   "why": "لشرح العواقب: if + حاضر، will. أو can + مصدر للاحتمال. reduce / cause أفعال مفيدة هنا."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "problems",
+    "cause",
+    "late",
+    "Eating",
+    "stomach",
+    "can"
+   ],
+   "answer": "Eating late can cause stomach problems",
+   "why": "لشرح العواقب: if + حاضر، will. أو can + مصدر للاحتمال. reduce / cause أفعال مفيدة هنا."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Regular ___ reduces stress",
+   "options": [
+    "stress",
+    "exercise",
+    "Regular"
+   ],
+   "answer": "exercise",
+   "why": "لشرح العواقب: if + حاضر، will. أو can + مصدر للاحتمال. reduce / cause أفعال مفيدة هنا."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الرياضة المنتظمة تقلل التوتر.",
+   "options": [
+    "Eating late can cause stomach problems.",
+    "If you don't sleep enough, you'll feel tired.",
+    "Regular exercise reduces stress."
+   ],
+   "answer": "Regular exercise reduces stress.",
+   "why": "لشرح العواقب: if + حاضر، will. أو can + مصدر للاحتمال. reduce / cause أفعال مفيدة هنا."
+  }
+ ],
+ "السفر والمغامرة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "We set off early in the morning.",
+   "options": [
+    "المنظر يستاهل المشوار الطويل.",
+    "رحلتنا تأخرت ثلاث ساعات.",
+    "تحركنا بكري في الصبح."
+   ],
+   "answer": "تحركنا بكري في الصبح.",
+   "why": "set off = يتحرك/يبدا الرحلة. نستخدم الماضي التام للشي اللي صار قبل السفر."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "booked",
+    "online",
+    "had",
+    "We",
+    "the",
+    "hotel"
+   ],
+   "answer": "We had booked the hotel online",
+   "why": "set off = يتحرك/يبدا الرحلة. نستخدم الماضي التام للشي اللي صار قبل السفر."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The ___ took six hours",
+   "options": [
+    "six",
+    "hours",
+    "journey"
+   ],
+   "answer": "journey",
+   "why": "set off = يتحرك/يبدا الرحلة. نستخدم الماضي التام للشي اللي صار قبل السفر."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "العربية خربت في نص الطريق.",
+   "options": [
+    "The scenery was worth the long drive.",
+    "The car broke down in the middle of nowhere.",
+    "Our flight was delayed for three hours."
+   ],
+   "answer": "The car broke down in the middle of nowhere.",
+   "why": "break down = تخرب العربية. be delayed = تتأخر. miss a connection = تفوّت رحلة الربط."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "was",
+    "hours",
+    "flight",
+    "three",
+    "for",
+    "Our",
+    "delayed"
+   ],
+   "answer": "Our flight was delayed for three hours",
+   "why": "break down = تخرب العربية. be delayed = تتأخر. miss a connection = تفوّت رحلة الربط."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We missed the ___ in Istanbul",
+   "options": [
+    "the",
+    "connection",
+    "missed"
+   ],
+   "answer": "connection",
+   "why": "break down = تخرب العربية. be delayed = تتأخر. miss a connection = تفوّت رحلة الربط."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "فوّتنا الربط في إسطنبول.",
+   "options": [
+    "The scenery was worth the long drive.",
+    "The car broke down in the middle of nowhere.",
+    "We missed the connection in Istanbul."
+   ],
+   "answer": "We missed the connection in Istanbul.",
+   "why": "break down = تخرب العربية. be delayed = تتأخر. miss a connection = تفوّت رحلة الربط."
+  }
+ ],
+ "التكنولوجيا والتواصل": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "My phone has a bigger screen than yours.",
+   "options": [
+    "سهل الاستخدام وسريع شوية.",
+    "نستخدم تطبيق نتعلم بيه لغات.",
+    "تليفوني شاشته أكبر من تليفونك."
+   ],
+   "answer": "تليفوني شاشته أكبر من تليفونك.",
+   "why": "لوصف جهاز: screen, battery, fast/slow, easy to use. المقارنة بـthan."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "lasts",
+    "all",
+    "battery",
+    "day",
+    "The"
+   ],
+   "answer": "The battery lasts all day",
+   "why": "لوصف جهاز: screen, battery, fast/slow, easy to use. المقارنة بـthan."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's easy to use and ___ fast",
+   "options": [
+    "fast",
+    "quite",
+    "easy"
+   ],
+   "answer": "quite",
+   "why": "لوصف جهاز: screen, battery, fast/slow, easy to use. المقارنة بـthan."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نستخدم تطبيق نتعلم بيه لغات.",
+   "options": [
+    "I'd rather send a message than call.",
+    "The app keeps crashing.",
+    "I use an app to learn languages."
+   ],
+   "answer": "I use an app to learn languages.",
+   "why": "keep + ing للاستمرار: keeps crashing. have to للإلزام."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "keeps",
+    "crashing",
+    "app",
+    "The"
+   ],
+   "answer": "The app keeps crashing",
+   "why": "keep + ing للاستمرار: keeps crashing. have to للإلزام."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "You have to update it ___",
+   "options": [
+    "update",
+    "regularly",
+    "it"
+   ],
+   "answer": "regularly",
+   "why": "keep + ing للاستمرار: keeps crashing. have to للإلزام."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لازم تحدثه بانتظام.",
+   "options": [
+    "I'd rather send a message than call.",
+    "I use an app to learn languages.",
+    "You have to update it regularly."
+   ],
+   "answer": "You have to update it regularly.",
+   "why": "keep + ing للاستمرار: keeps crashing. have to للإلزام."
+  }
+ ],
+ "البيئة والمدينة": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "Traffic is the biggest problem in the city.",
+   "options": [
+    "تلوث الهوا يزيد سوء.",
+    "الناس يقدروا يستخدموا الدراجات للمشاوير القصيرة.",
+    "الزحمة أكبر مشكلة في المدينة."
+   ],
+   "answer": "الزحمة أكبر مشكلة في المدينة.",
+   "why": "لوصف مشكلة: the biggest problem, too much + غير معدود، getting worse = يزيد سوء."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "too",
+    "much",
+    "streets",
+    "There's",
+    "the",
+    "in",
+    "rubbish"
+   ],
+   "answer": "There's too much rubbish in the streets",
+   "why": "لوصف مشكلة: the biggest problem, too much + غير معدود، getting worse = يزيد سوء."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Air ___ is getting worse",
+   "options": [
+    "is",
+    "getting",
+    "pollution"
+   ],
+   "answer": "pollution",
+   "why": "لوصف مشكلة: the biggest problem, too much + غير معدود، getting worse = يزيد سوء."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الحكومة لازم تستثمر في النقل العام.",
+   "options": [
+    "The air is cleaner by the sea.",
+    "Tripoli is more crowded than Misrata.",
+    "The government should invest in public transport."
+   ],
+   "answer": "The government should invest in public transport.",
+   "why": "لاقتراح حل: should / could / if + حاضر + will. recycle, invest in, reduce كلمات أساسية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "we",
+    "produce",
+    "recycle",
+    "waste",
+    "more,",
+    "we'll",
+    "less",
+    "If"
+   ],
+   "answer": "If we recycle more, we'll produce less waste",
+   "why": "لاقتراح حل: should / could / if + حاضر + will. recycle, invest in, reduce كلمات أساسية."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "People could use ___ for short trips",
+   "options": [
+    "trips",
+    "bicycles",
+    "short"
+   ],
+   "answer": "bicycles",
+   "why": "لاقتراح حل: should / could / if + حاضر + will. recycle, invest in, reduce كلمات أساسية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الناس يقدروا يستخدموا الدراجات للمشاوير القصيرة.",
+   "options": [
+    "Tripoli is more crowded than Misrata.",
+    "People could use bicycles for short trips.",
+    "The air is cleaner by the sea."
+   ],
+   "answer": "People could use bicycles for short trips.",
+   "why": "لاقتراح حل: should / could / if + حاضر + will. recycle, invest in, reduce كلمات أساسية."
+  }
+ ],
+ "الإعلام والترفيه": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "It's a film about a family in the war.",
+   "options": [
+    "نفهم وجهة نظرك، بس نختلف.",
+    "حسيته ممل شوية.",
+    "هو فيلم على عايلة في الحرب."
+   ],
+   "answer": "هو فيلم على عايلة في الحرب.",
+   "why": "be directed by = أخرجه. be about = يتكلم على. acting = التمثيل."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "was",
+    "young",
+    "by",
+    "a",
+    "Libyan",
+    "directed",
+    "director",
+    "It"
+   ],
+   "answer": "It was directed by a young Libyan director",
+   "why": "be directed by = أخرجه. be about = يتكلم على. acting = التمثيل."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The acting is ___",
+   "options": [
+    "The",
+    "excellent",
+    "is"
+   ],
+   "answer": "excellent",
+   "why": "be directed by = أخرجه. be about = يتكلم على. acting = التمثيل."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "في رأيي، النهاية كانت طويلة بزاف.",
+   "options": [
+    "The acting is excellent.",
+    "I see your point, but I disagree.",
+    "In my opinion, the ending was too long."
+   ],
+   "answer": "In my opinion, the ending was too long.",
+   "why": "I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "found",
+    "a",
+    "boring",
+    "I",
+    "bit",
+    "it"
+   ],
+   "answer": "I found it a bit boring",
+   "why": "I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It's worth ___",
+   "options": [
+    "It's",
+    "watching",
+    "worth"
+   ],
+   "answer": "watching",
+   "why": "I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يستاهل المشاهدة.",
+   "options": [
+    "The acting is excellent.",
+    "I see your point, but I disagree.",
+    "It's worth watching."
+   ],
+   "answer": "It's worth watching.",
+   "why": "I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
+  }
+ ],
+ "المال والتسوق": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I can't afford a new car this year.",
+   "options": [
+    "الكراء ياخذ نص راتبي.",
+    "نبي استرداد المبلغ، لو سمحت.",
+    "ما نقدرش على عربية جديدة هذا العام."
+   ],
+   "answer": "ما نقدرش على عربية جديدة هذا العام.",
+   "why": "afford = يقدر مادياً. save money = يوفر. take + نسبة = ياخذ من."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "need",
+    "every",
+    "save",
+    "month",
+    "some",
+    "to",
+    "money",
+    "We"
+   ],
+   "answer": "We need to save some money every month",
+   "why": "afford = يقدر مادياً. save money = يوفر. take + نسبة = ياخذ من."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The rent takes half of my ___",
+   "options": [
+    "rent",
+    "of",
+    "salary"
+   ],
+   "answer": "salary",
+   "why": "afford = يقدر مادياً. save money = يوفر. take + نسبة = ياخذ من."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هو في تخفيض، فهو أرخص بزاف.",
+   "options": [
+    "I'd like a refund, please.",
+    "It's on sale, so it's much cheaper.",
+    "I'd rather buy quality than buy twice."
+   ],
+   "answer": "It's on sale, so it's much cheaper.",
+   "why": "on sale = في تخفيض. would rather A than B. pay by card / in cash."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "than",
+    "quality",
+    "buy",
+    "buy",
+    "twice",
+    "I'd",
+    "rather"
+   ],
+   "answer": "I'd rather buy quality than buy twice",
+   "why": "on sale = في تخفيض. would rather A than B. pay by card / in cash."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "___ I pay by card",
+   "options": [
+    "card",
+    "Could",
+    "by"
+   ],
+   "answer": "Could",
+   "why": "on sale = في تخفيض. would rather A than B. pay by card / in cash."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نقدر ندفع بالكارت؟",
+   "options": [
+    "I'd like a refund, please.",
+    "It's on sale, so it's much cheaper.",
+    "Could I pay by card?"
+   ],
+   "answer": "Could I pay by card?",
+   "why": "on sale = في تخفيض. would rather A than B. pay by card / in cash."
+  }
+ ],
+ "العلاقات والمجتمع": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "He's the kind of person who always helps.",
+   "options": [
+    "يتفاهموا مع الكل.",
+    "هو من النوع اللي يعاون دايماً.",
+    "المفروض توصل في الوقت."
+   ],
+   "answer": "هو من النوع اللي يعاون دايماً.",
+   "why": "the kind of person who...، easy to talk to، get on well with = يتفاهم مع."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "easy",
+    "to",
+    "talk",
+    "She's",
+    "to"
+   ],
+   "answer": "She's easy to talk to",
+   "why": "the kind of person who...، easy to talk to، get on well with = يتفاهم مع."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "They get on well with ___",
+   "options": [
+    "on",
+    "everyone",
+    "with"
+   ],
+   "answer": "everyone",
+   "why": "the kind of person who...، easy to talk to، get on well with = يتفاهم مع."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "من الأدب تجيب هدية صغيرة.",
+   "options": [
+    "We had an argument, but we made up.",
+    "It's polite to bring a small gift.",
+    "People usually shake hands."
+   ],
+   "answer": "It's polite to bring a small gift.",
+   "why": "be supposed to = المفروض. It's polite to + مصدر للأدب. usually للعادات."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "on",
+    "arrive",
+    "to",
+    "time",
+    "supposed",
+    "You're"
+   ],
+   "answer": "You're supposed to arrive on time",
+   "why": "be supposed to = المفروض. It's polite to + مصدر للأدب. usually للعادات."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "People ___ shake hands",
+   "options": [
+    "shake",
+    "usually",
+    "People"
+   ],
+   "answer": "usually",
+   "why": "be supposed to = المفروض. It's polite to + مصدر للأدب. usually للعادات."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الناس عادةً يتصافحوا.",
+   "options": [
+    "You're supposed to arrive on time.",
+    "People usually shake hands.",
+    "We had an argument, but we made up."
+   ],
+   "answer": "People usually shake hands.",
+   "why": "be supposed to = المفروض. It's polite to + مصدر للأدب. usually للعادات."
+  }
+ ],
+ "التعلم والمهارات": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I learn best by listening to podcasts.",
+   "options": [
+    "نتحسن في إدارة وقتي.",
+    "نتعلم أحسن بالسماع للبودكاست.",
+    "ياخذ وقت، بس نعمل تقدم."
+   ],
+   "answer": "نتعلم أحسن بالسماع للبودكاست.",
+   "why": "learn by + ing = يتعلم بـ. keep a notebook = يحتفظ بدفتر. practise + ing."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "a",
+    "words",
+    "of",
+    "new",
+    "keep",
+    "I",
+    "notebook"
+   ],
+   "answer": "I keep a notebook of new words",
+   "why": "learn by + ing = يتعلم بـ. keep a notebook = يحتفظ بدفتر. practise + ing."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I ___ speaking with a friend",
+   "options": [
+    "friend",
+    "practise",
+    "with"
+   ],
+   "answer": "practise",
+   "why": "learn by + ing = يتعلم بـ. keep a notebook = يحتفظ بدفتر. practise + ing."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "هدفي نتكلم بطلاقة العام الجاي.",
+   "options": [
+    "I keep a notebook of new words.",
+    "My goal is to speak fluently next year.",
+    "I've set myself a small target each week."
+   ],
+   "answer": "My goal is to speak fluently next year.",
+   "why": "goal / target = هدف. set a target = يحدد هدف. make progress = يعمل تقدم."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "target",
+    "a",
+    "each",
+    "week",
+    "set",
+    "myself",
+    "small",
+    "I've"
+   ],
+   "answer": "I've set myself a small target each week",
+   "why": "goal / target = هدف. set a target = يحدد هدف. make progress = يعمل تقدم."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "It takes time, but I'm making ___",
+   "options": [
+    "takes",
+    "progress",
+    "but"
+   ],
+   "answer": "progress",
+   "why": "goal / target = هدف. set a target = يحدد هدف. make progress = يعمل تقدم."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "ياخذ وقت، بس نعمل تقدم.",
+   "options": [
+    "My goal is to speak fluently next year.",
+    "It takes time, but I'm making progress.",
+    "I keep a notebook of new words."
+   ],
+   "answer": "It takes time, but I'm making progress.",
+   "why": "goal / target = هدف. set a target = يحدد هدف. make progress = يعمل تقدم."
+  }
+ ],
+ "مراجعة B1": [
+  {
+   "type": "choice",
+   "prompt": "شن معنى هذه الجملة؟",
+   "sentence": "I had never worked abroad before I moved here.",
+   "options": [
+    "لو خذيت الشغل، ننتقل لطرابلس.",
+    "عمري ما شغلت في الخارج قبل ما ننتقل لهنا.",
+    "كنا نتلاقوا كل جمعة."
+   ],
+   "answer": "عمري ما شغلت في الخارج قبل ما ننتقل لهنا.",
+   "why": "الماضي التام للأسبق، والمضارع التام للمستمر، وused to للعادة القديمة. الثلاثة مع بعض يعطوا حكاية كاملة."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "been",
+    "English",
+    "learning",
+    "I've",
+    "2022",
+    "since"
+   ],
+   "answer": "I've been learning English since 2022",
+   "why": "الماضي التام للأسبق، والمضارع التام للمستمر، وused to للعادة القديمة. الثلاثة مع بعض يعطوا حكاية كاملة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "We used to meet every ___",
+   "options": [
+    "to",
+    "Friday",
+    "meet"
+   ],
+   "answer": "Friday",
+   "why": "الماضي التام للأسبق، والمضارع التام للمستمر، وused to للعادة القديمة. الثلاثة مع بعض يعطوا حكاية كاملة."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "لو خذيت الشغل، ننتقل لطرابلس.",
+   "options": [
+    "I've been learning English since 2022.",
+    "If I get the job, I'll move to Tripoli.",
+    "Although the salary is lower, the job is more interesting."
+   ],
+   "answer": "If I get the job, I'll move to Tripoli.",
+   "why": "شرط أول للاحتمال، شرط ثاني للخيال، وحاضر مستمر للترتيب المؤكد."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "time,",
+    "had",
+    "more",
+    "I'd",
+    "study",
+    "another",
+    "I",
+    "If",
+    "language"
+   ],
+   "answer": "If I had more time, I'd study another language",
+   "why": "شرط أول للاحتمال، شرط ثاني للخيال، وحاضر مستمر للترتيب المؤكد."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "I'm ___ the manager on Sunday",
+   "options": [
+    "on",
+    "meeting",
+    "Sunday"
+   ],
+   "answer": "meeting",
+   "why": "شرط أول للاحتمال، شرط ثاني للخيال، وحاضر مستمر للترتيب المؤكد."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "نتلاقى مع المدير الأحد.",
+   "options": [
+    "I've been learning English since 2022.",
+    "I'm meeting the manager on Sunday.",
+    "Although the salary is lower, the job is more interesting."
+   ],
+   "answer": "I'm meeting the manager on Sunday.",
+   "why": "شرط أول للاحتمال، شرط ثاني للخيال، وحاضر مستمر للترتيب المؤكد."
+  }
  ]
 }

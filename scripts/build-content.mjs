@@ -163,23 +163,42 @@ export const dialogueAr:Record<string,string[]>=${JSON.stringify(dialogueAr)};
 `;
 
 // ---------- homework, derived from each lesson's own sentences ----------
-const otherAr = [];
-const otherEn = [];
-for (const lv of levels)
-  for (const l of lv.lessons)
-    for (const s of l.steps)
-      for (const ex of s.examples) {
-        otherAr.push(ex.ar);
-        otherEn.push(ex.en);
-      }
+// Distractors come from the same lesson first (same grammar point), then from the
+// same level. Never from another level: a beginner option must never appear in an
+// advanced question.
+const exOf = (lesson) => lesson.steps.flatMap((s) => s.examples);
 
-function homeworkFor(l, li, lvId) {
+function homeworkFor(l, li, lv) {
+  const lvId = lv.id;
+  const ownEx = exOf(l);
+  const levelEx = lv.lessons.filter((x) => x !== l).flatMap(exOf);
+  const pickDistract = (correct, field, salt) => {
+    const out = [];
+    for (const e of shuffle(ownEx.filter((e) => e[field] !== correct), seedSalt(l, li, salt + 'own'))) {
+      if (!out.includes(e[field])) out.push(e[field]);
+      if (out.length === 2) return out;
+    }
+    for (const e of shuffle(levelEx.filter((e) => e[field] !== correct), seedSalt(l, li, salt + 'lv'))) {
+      if (!out.includes(e[field])) out.push(e[field]);
+      if (out.length === 2) return out;
+    }
+    return out;
+  };
+  const seed = lvId + li + l.title;
+  const seedSalt = (lesson, index, salt) => lvId + index + lesson.title + salt;
+  const distractAr = (correct) => pickDistract(correct, 'ar', 'ar');
+  const distractEn = (correct) => pickDistract(correct, 'en', 'en');
+  const fillOptions = (sentence, answer, salt) => {
+    const words = sentence.replace(/[.?!]$/, '').split(' ').filter((w) => w && w !== answer);
+    const uniq = [...new Set(words)];
+    const extra = [...new Set(lv.lessons.flatMap(exOf).flatMap((e) => e.en.replace(/[.?!]$/, '').split(' ')))]
+      .filter((w) => w && w !== answer && !uniq.includes(w));
+    const picks = [...shuffle(uniq, seedSalt(l, li, salt + 'a')), ...shuffle(extra, seedSalt(l, li, salt + 'b'))].slice(0, 2);
+    return shuffle([answer, ...picks], seedSalt(l, li, salt + 'o'));
+  };
+
   const picks = [l.steps[0].examples[0], l.steps[0].examples[1], l.steps[0].examples[2], l.steps[1].examples[0], l.steps[1].examples[1], l.steps[1].examples[2]];
   const notes = [l.steps[0].note, l.steps[0].note, l.steps[0].note, l.steps[1].note, l.steps[1].note, l.steps[1].note];
-  const seed = lvId + li + l.title;
-  const distractAr = (correct) => shuffle(otherAr.filter((x) => x !== correct), seed + 'ar').slice(0, 2);
-  const distractEn = (correct) => shuffle(otherEn.filter((x) => x !== correct), seed + 'en').slice(0, 2);
-
   const items = [];
   // 1. meaning of a sentence
   items.push({
@@ -204,7 +223,7 @@ function homeworkFor(l, li, lvId) {
     type: 'fill',
     prompt: 'كمّل الفراغ بالكلمة الصح.',
     sentence: g1.masked,
-    options: shuffle([g1.answer, ...shuffle(picks[2].en.replace(/[.?!]$/, '').split(' ').filter((w) => w !== g1.answer), seed + 'q3b').slice(0, 2)], seed + 'q3'),
+    options: fillOptions(picks[2].en, g1.answer, 'q3'),
     answer: g1.answer,
     why: notes[2],
   });
@@ -231,7 +250,7 @@ function homeworkFor(l, li, lvId) {
     type: 'fill',
     prompt: 'كمّل الفراغ بالكلمة الصح.',
     sentence: g2.masked,
-    options: shuffle([g2.answer, ...shuffle(picks[5].en.replace(/[.?!]$/, '').split(' ').filter((w) => w !== g2.answer), seed + 'q6b').slice(0, 2)], seed + 'q6'),
+    options: fillOptions(picks[5].en, g2.answer, 'q6'),
     answer: g2.answer,
     why: notes[5],
   });
@@ -258,7 +277,7 @@ const lessonBlocks = levels.flatMap((lv, lvi) =>
       .join(',\n');
     const patterns = (l.patterns || []).map((p) => `{en:${q(p.en)},ar:${q(p.ar)},use:${q(p.use)}}`).join(',');
     const lwords = l.words.map((w) => `{en:${q(w.en)},ar:${q(w.ar)}}`).join(',');
-    const hw = homeworkFor(l, li, lv.id);
+    const hw = homeworkFor(l, li, lv);
     return `  ${q(l.title)}: {\n    goal: ${q(l.goal)},\n    id: ${q(lv.id.toLowerCase() + '-' + String(li + 1).padStart(2, '0'))},\n    patterns: [${patterns}],\n    words: [${lwords}],\n    homework: ${JSON.stringify(hw)},\n    steps: [\n${steps},\n    ],\n  }`;
   })
 );
@@ -298,7 +317,7 @@ ${patterns.map((p) => `{en:${q(p.en)},ar:${q(p.ar)},use:${q(p.use)},level:${q(p.
 const hwOut = path.join(root, 'content', 'generated');
 fs.mkdirSync(hwOut, { recursive: true });
 const hwAll = {};
-for (const lv of levels) lv.lessons.forEach((l) => (hwAll[l.title] = homeworkFor(l, lv.lessons.indexOf(l), lv.id)));
+for (const lv of levels) lv.lessons.forEach((l) => (hwAll[l.title] = homeworkFor(l, lv.lessons.indexOf(l), lv)));
 fs.writeFileSync(path.join(hwOut, 'homework.json'), JSON.stringify(hwAll, null, 1));
 
 fs.writeFileSync(path.join(outDir, 'curriculum.ts'), curriculumTs);

@@ -115,7 +115,15 @@ for (let i = START; i < Math.min(data.lessons.length, START + COUNT); i++) {
   // after the last step the app shows the done modal
   const doneText = await p.locator('.modal').innerText().catch(() => '');
   if (!/XP|أحسنت|كمّلت|خلصت/.test(doneText)) add('lesson', L.title, `completion modal not shown: "${doneText.slice(0, 60)}"`);
-  await p.locator('.done-modal .primary-btn').click();
+  const doneBtn = p.locator('.done-modal .primary-btn');
+  if (await doneBtn.count()) {
+    await doneBtn.first().click();
+  } else {
+    const lvUp = p.locator('.modal .primary-btn');
+    if (await lvUp.count()) { await lvUp.first().click(); await p.waitForTimeout(300); }
+    const close = p.locator('.modal-close');
+    if (await close.count()) { await close.first().click().catch(() => {}); await p.waitForTimeout(200); }
+  }
   const hwOpened = await p.waitForSelector('.modal .lesson-modal-top', { timeout: 8000 }).then(() => true).catch(() => false);
   if (!hwOpened) {
     add('homework', L.title, 'homework modal did not open after completion: ' + (await p.locator('.modal').first().innerText().catch(() => 'no modal')).replace(/\n/g, ' ').slice(0, 120));

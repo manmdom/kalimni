@@ -15,7 +15,7 @@ const audioSlug=(t:string)=>{const b=new TextEncoder().encode(t);let h=216613626
 const sayFallback=(text:string)=>{if('speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.82;speechSynthesis.speak(u)}};
 const playOne=(text:string)=>{const a=new Audio('/kalimni/audio/'+audioSlug(text)+'.mp3');a.play().catch(()=>sayFallback(text));return a};
 const speak=(text:string)=>{try{playOne(text)}catch{sayFallback(text)}};
-const withLtr=(t:string)=>t.split(/([A-Za-z][A-Za-z'\u2019\- ]*(?:\s*=\s*)?)/g).map((part,i)=>/^[A-Za-z]/.test(part)?<bdi key={i} dir="ltr">{part}</bdi>:part);
+const withLtr=(t:string)=>t.split(/([A-Za-z][A-Za-z'\u2019\- ]*)/g).map((part,i)=>/^[A-Za-z]/.test(part)?<bdi key={i} dir="ltr">{part}</bdi>:part);
 const speakSeq=(lines:string[])=>{let i=0;const next=()=>{if(i>=lines.length)return;const a=new Audio('/kalimni/audio/'+audioSlug(lines[i])+'.mp3');i++;a.onended=next;a.onerror=next;a.play().catch(next)};next()};
 
 const nav=[['الرئيسية','dashboard',Home],['مسار التعلّم','learn',BookOpen],['المفردات','vocabulary',Library],['الاستماع','listening',Headphones],['المحادثة','dialogues',MessageCircle],['مكتبة الفيديو','videos',Play],['تحديد المستوى','placement',Target],['إنجازاتي','achievements',Trophy]] as const;

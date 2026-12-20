@@ -1,5 +1,5 @@
-export type LessonQuiz يعني { q: string; opts: string[]; correct: number; why: string };
-export type LessonStep يعني { title: string; examples: { en: string; ar: string }[]; note: string; quiz: LessonQuiz };
+export type LessonQuiz = { q: string; opts: string[]; correct: number; why: string };
+export type LessonStep = { title: string; examples: { en: string; ar: string }[]; note: string; quiz: LessonQuiz };
 export type LessonContent = { goal: string; steps: LessonStep[] };
 
 export const lessonContent: Record<string, LessonContent> = {

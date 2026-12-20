@@ -3,6 +3,7 @@ import {useEffect,useState} from 'react';
 import {Home,BookOpen,Headphones,MessageCircle,Library,User,Flame,Zap,ArrowLeft,Play,Check,Volume2,Sun,Moon,Target,Clock,ChevronLeft,Lock,Star,Menu,X,RotateCcw, Mic, Languages, Trophy} from 'lucide-react';
 import {levels,placementQuestions,extraWords,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
 import {videoSeries,VOA_CREDIT,VideoItem} from './videos';
+import {lessonContent} from './lessons';
 
 
 type Word={en:string,ar:string,example:string,exAr:string,category:string};
@@ -43,7 +44,28 @@ function ListeningSection({speak,addXP}:{speak:(s:string)=>void,addXP:()=>void})
 function Heading({title,subtitle}:{title:string,subtitle:string}){return <div className="page-heading"><h1>{title}</h1><p>{subtitle}</p></div>}
 function Stat({label,value,icon}:{label:string,value:string,icon:React.ReactNode}){return <div className="stat-card"><div className="stat-icon">{icon}</div><div><small>{label}</small><b>{value}</b></div></div>}
 function Task({icon,name,sub,onClick,done}:{icon:React.ReactNode,name:string,sub:string,onClick:()=>void,done:boolean}){return <button className="task-row" onClick={onClick}><span className="task-icon">{icon}</span><span className="task-info"><b>{name}</b><small>{sub}</small></span><span className={'task-check '+(done?'checked':'')}>{done?<Check size={14}/>:<ChevronLeft size={16}/>}</span></button>}
-function LessonModal({title,onFinish,speak}:{title:string,onFinish:()=>void,speak:(s:string)=>void}){const [step,setStep]=useState(0),[answer,setAnswer]=useState('');const prompt=step===0?'اختار الترجمة الصحيحة: “I am a student.”':'رتّب الكلمات لتكوين جملة صحيحة.';const options=step===0?['أنا طالب.','هي معلمة.','نحن أصدقاء.']:['My name is Sara.','Sara name my is.','Is my Sara name.'];return <div className="lesson-modal"><div className="lesson-modal-top"><span className="tag">درس تفاعلي · A0</span><span>{step+1} / 3</span></div><div className="lesson-progress"><i style={{width:`${(step+1)*33}%`}}/></div><p className="eyebrow">من أنا؟ — الضمائر وفعل be</p><h2>{step===0?'ضمير I مع فعل am':step===1?'جرّب بنفسك':'مراجعة سريعة'}</h2><div className="lesson-explain"><b dir="ltr">I am a student.</b><button onClick={()=>speak('I am a student')}><Volume2 size={17}/></button><p>لما تتكلم على روحك، استخدم <span dir="ltr">I am</span> بمعنى «أنا أكون». بالإنجليزي لازم نذكر الفعل، حتى لو مش موجود بنفس الطريقة في الدارجة.</p></div><div className="quiz-card"><h3>{prompt}</h3>{options.map(o=><button key={o} className={'answer-option '+(answer===o?(o===options[0]?'correct':'wrong'):'')} onClick={()=>setAnswer(o)}>{o}</button>)}</div><button className="primary-btn full" onClick={()=>{if(answer){if(step===2)onFinish();else{setStep(step+1);setAnswer('')}}}}>{step===2?'كمّل الدرس':'تحقّق وكمل'} <ArrowLeft size={16}/></button>{!answer&&<small className="answer-hint">اختار إجابة عشان تكمل</small>}</div>}
+function LessonModal({title,onFinish,speak}:{title:string,onFinish:()=>void,speak:(s:string)=>void}){
+  const data=lessonContent[title];
+  const lvl=levels.find(lv=>lv.lessons.some(l=>l.title===title))?.id||'';
+  const [step,setStep]=useState(0),[answer,setAnswer]=useState(-1);
+  if(!data) return <div className="lesson-modal"><p className="eyebrow">{title}</p><h2>الدرس قيد الإعداد</h2><button className="primary-btn full" onClick={onFinish}>رجوع <ArrowLeft size={16}/></button></div>;
+  const st=data.steps[step];
+  const last=step===data.steps.length-1;
+  return <div className="lesson-modal">
+    <div className="lesson-modal-top"><span className="tag">درس تفاعلي · {lvl}</span><span>{step+1} / {data.steps.length}</span></div>
+    <div className="lesson-progress"><i style={{width:((step+1)/data.steps.length*100)+'%'}}/></div>
+    <p className="eyebrow">{title}</p>
+    <h2>{st.title}</h2>
+    <p className="lesson-goal">{data.goal}</p>
+    <div className="lesson-explain">
+      {st.examples.map((ex,i)=><div className="ex-row" key={i}><div className="ex-en" dir="ltr">{ex.en}<button onClick={()=>speak(ex.en)}><Volume2 size={16}/></button></div><div className="ex-ar">{ex.ar}</div></div>)}
+      <p className="ex-note">{st.note}</p>
+    </div>
+    <div className="quiz-card"><h3>{st.quiz.q}</h3>{st.quiz.opts.map((o,i)=><button key={o} className={'answer-option '+(answer===i?(i===st.quiz.correct?'correct':'wrong'):'')} onClick={()=>setAnswer(i)}>{o}</button>)}</div>
+    {answer>=0&&<p className={'quiz-why '+(answer===st.quiz.correct?'ok':'no')}>{answer===st.quiz.correct?'صح! ':'تقريباً. '}{st.quiz.why}</p>}
+    <button className="primary-btn full" onClick={()=>{if(answer<0)return;if(last)onFinish();else{setStep(step+1);setAnswer(-1)}}}>{last?'كمّل الدرس':'تحقّق وكمل'} <ArrowLeft size={16}/></button>
+    {answer<0&&<small className="answer-hint">اختار إجابة عشان تكمل</small>}
+  </div>}
 function DialogueModal({title,speak,onClose}:{title:string,speak:(s:string)=>void,onClose:()=>void}){
   const scenario=dialogueScenarios.find(x=>x[0]===title)||dialogueScenarios[0];
   const arLines=dialogueAr[title]||[];

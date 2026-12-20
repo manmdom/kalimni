@@ -74,3 +74,36 @@
 .dark .cap-ar{background:#252440}
 .cap-en{margin:8px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted);direction:ltr;text-align:left}
 .dark .unlock-note{background:var(--surface);color:var(--muted)}
+
+/* --- rewards: level completion, level badges, certificate, goal edit --- */
+.level-done-chip{background:#e8f7ee;color:#1a7f47;border-radius:999px;font-size:11px;font-weight:700;padding:4px 10px;margin-inline-start:8px;white-space:nowrap}
+.dark .level-done-chip{background:#1e3a2b;color:#7ee2a8}
+.level-badges{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:8px 0 6px}
+.level-badge{background:var(--surface);border:1px solid var(--line,#e3e6f2);border-radius:16px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;font-family:inherit;color:var(--muted,#5a6480);cursor:default;opacity:.55}
+.level-badge span{font-size:22px;filter:grayscale(1)}
+.level-badge b{font-size:13px;color:var(--ink)}
+.level-badge small{font-size:10px}
+.level-badge.earned{opacity:1;border-color:var(--primary2);box-shadow:0 6px 18px rgba(81,69,216,.12);cursor:pointer}
+.level-badge.earned span{filter:none}
+.level-badge-note{font-size:12px;margin:0 0 18px}
+.levelup-modal{text-align:center;padding:6px 2px 2px}
+.levelup-icon{font-size:56px;line-height:1}
+.levelup-tag{display:inline-block;margin:8px 0 2px;font-size:12px;font-weight:700;color:var(--primary);background:rgba(81,69,216,.1);border-radius:999px;padding:4px 12px}
+.levelup-modal h2{margin:8px 0 4px;font-size:22px}
+.levelup-name{margin:0;font-weight:700;color:var(--primary)}
+.levelup-can{margin:8px 0 14px;color:var(--muted,#5a6480);font-size:14px;line-height:1.7}
+.levelup-next{display:flex;justify-content:space-between;align-items:center;background:var(--bg);border-radius:14px;padding:12px 14px;margin:12px 0 16px;font-size:14px}
+.levelup-next span{color:var(--muted,#5a6480);font-size:12px}
+.levelup-modal .text-button{display:block;margin:10px auto 0}
+.cert-wrap{display:flex;flex-direction:column;gap:12px}
+.cert-card{background:linear-gradient(145deg,#4539c7,#5b4ee0 55%,#766df0);border-radius:22px;padding:14px;color:#fff;text-align:center}
+.cert-brand{font-weight:700;font-size:20px;letter-spacing:.5px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.cert-brand small{font-size:9px;letter-spacing:2px;opacity:.75;font-weight:500}
+.cert-title{font-size:15px;opacity:.85;margin-top:10px}
+.cert-level{font-size:40px;font-weight:700;line-height:1.1;margin:2px 0 8px;letter-spacing:1px}
+.cert-name-label{font-size:11px;opacity:.8}
+.cert-name{font-size:24px;font-weight:700;margin:2px 0 8px}
+.cert-line{font-size:12px;opacity:.85;margin:0 0 10px;line-height:1.6}
+.cert-foot{font-size:11px;opacity:.7;border-top:1px solid rgba(255,255,255,.25);padding-top:8px}
+.cert-hint{font-size:12px;text-align:center;margin:0}
+.goal-options button.active{background:var(--primary);color:#fff;border-color:var(--primary)}

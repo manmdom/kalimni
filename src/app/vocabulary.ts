@@ -518,7 +518,7 @@ export const words:Word[]=[
 {en:"rule",ar:"قاعدة",example:"The rules are clear.",exAr:"القواعد واضحة.",category:"كلمات مهمة",level:"A2"},
 {en:"allowed",ar:"مسموح",example:"Phones are not allowed here.",exAr:"التلفونات ممنوعة هنا.",category:"كلمات مهمة",level:"A2"},
 {en:"ID",ar:"هوية",example:"Please show your ID.",exAr:"وري هويتك، لو سمحت.",category:"كلمات مهمة",level:"A2"},
-{en:"permission",ar:"إذن",example:"You need permission to leave.",exAr:"تحتاج إذن باش تخرج.",category:"كلمات مهمة",level:"A2"},
+{en:"permission",ar:"إذن",example:"You need permission to leave.",exAr:"تحتاج إذن عشان تخرج.",category:"كلمات مهمة",level:"A2"},
 {en:"deadline",ar:"موعد نهائي",example:"The deadline is Friday.",exAr:"الموعد النهائي الجمعة.",category:"العمل والدراسة",level:"A2"},
 {en:"obligation",ar:"التزام",example:"It's an obligation, not a choice.",exAr:"هذا التزام، مش اختيار.",category:"كلمات مهمة",level:"A2"},
 {en:"sign",ar:"يوقّع",example:"You must sign here.",exAr:"لازم توقّع هنا.",category:"أفعال",level:"A2"},

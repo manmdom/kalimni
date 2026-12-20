@@ -41,8 +41,8 @@ if(tab==='vocabulary')return <><Heading title="مفرداتك" subtitle="كلم�
 if(tab==='listening')return <ListeningSection speak={speak} addXP={(id:number)=>{const k=String(id);if(listenDone.includes(k))return;setListenDone([...listenDone,k]);setXp(xp+5);markActive()}}/>;
 if(tab==='videos')return <VideosSection/>;
 if(tab==='dialogues')return <><Heading title="مواقف من الحياة" subtitle="١٨ حواراً من مواقف يومية في ليبيا والسفر والدراسة والعمل."/><div className="scenario-grid">{dialogueScenarios.map(([title,lvl,desc],i)=><button className="scenario" key={title} onClick={()=>setModal('dialogue:'+title)}><span className="scenario-icon">{['☕','✈️','🚕','🛍️','🏥','💊','🎓','💼','🤝','📦','🏨','🧭','🛒','☎️','🌊','💬','🧳','👪'][i]}</span><span className="tag">{lvl}</span><b>{title}</b><small>{desc}</small><ArrowLeft size={16}/></button>)}</div></>;
-if(tab==='achievements')return <><Heading title="إنجازاتك" subtitle="كل خطوة صغيرة تستاهل الاحتفال."/><div className="achievement-stats"><Stat label="مجموع النقاط" value={xp+' XP'} icon={<Zap/>}/><Stat label="أيام متتالية" value={shownStreak+' أيام'} icon={<Flame/>}/></div><div className="section-head"><h2>الشارات</h2></div><div className="badges">{[['🌱','أول خطوة','أكمل أول درس',done.length>0],['📚','جامع الكلمات','تعلّم ١٠٠ كلمة',learned.length>=100],['🔥','أسبوع قوي','تعلّم ٧ أيام ورا بعض',streak>=7],['🎧','أذن ذهبية','أكمل ١٠ تمارين استماع',listenDone.length>=10]].map(([i,t,d,ok])=><div className={'badge '+(ok?'earned':'')} key={String(t)}><span>{i}</span><b>{t}</b><small>{d}</small></div>)}</div><div className="section-head"><h2>شارات المستويات</h2><span className="muted">{levelDone.length} من {levels.length}</span></div><div className="level-badges">{levels.map(lv=>{const earned=levelDone.includes(lv.id);return <button key={lv.id} className={'level-badge '+(earned?'earned':'')} onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}><span>{LEVEL_ICON[lv.id]||'🏅'}</span><b>{lv.id}</b><small>{earned?'شهادة':'لسه'}</small></button>})}</div><p className="muted level-badge-note">كل مستوى تكمّله يفتح شارته وشهادته باسمك.</p></>;
-return <><div className="welcome"><div><p className="eyebrow">{today}</p><h1>أهلاً بيك، {name}! <span>👋</span></h1><p>يلا نكملوا تعلّم الإنجليزي اليوم؟</p></div><div className="streak-pill"><Flame size={19} fill="#ff9b50"/> {shownStreak} <small>أيام</small></div></div><div className="hero-card"><div className="hero-copy"><span className="hero-tag">{level?"مستواك الحالي · "+level:"مستواك لسه ما اتحدد"}</span><h2>أول خطوة هي<br/>أهم خطوة.</h2><p>كمّل رحلتك في تعلّم الإنجليزية، درس واحد كل يوم يصنع فرق.</p><button className="primary-btn" onClick={()=>setTab('learn')}>كمّل التعلّم <ArrowLeft size={17}/></button></div><div className="hero-art"><div className="orbit orbit1"></div><div className="orbit orbit2"></div><div className="floating-word fw1" dir="ltr">Hello! <small>أهلاً</small></div><div className="floating-word fw2" dir="ltr">Thank you <small>شكراً</small></div><div className="hero-circle"><span>أهلاً</span><b>HELLO</b><small> /həˈloʊ/</small></div><div className="sparkle s1">✦</div><div className="sparkle s2">✧</div></div></div><div className="stats-grid"><Stat label="مجموع النقاط" value={xp+' XP'} icon={<Zap/>}/><Stat label="سلسلتك الحالية" value={shownStreak+' أيام'} icon={<Flame/>}/><Stat label="هدف اليوم" value={dailyMin+" / ٢٠ د"} icon={<Target/>}/></div><div className="dashboard-path"><div className="section-head"><h2>رحلتك عبر المستويات</h2><button className="text-button" onClick={()=>setTab('learn')}>افتح المسار <ArrowLeft size={14}/></button></div><div className="path-levels">{levels.map((lv,i)=><button key={lv.id} className={level&&lv.id===level?"path-node current":level&&i<levels.findIndex(x=>x.id===level)?"path-node passed":level?"path-node locked-node":"path-node"} onClick={()=>setTab('learn')}><span>{level&&i<levels.findIndex(x=>x.id===level)?<Check size={14}/>:lv.id}</span><small>{lv.name}</small></button>)}</div></div><div className="dashboard-grid"><div className="main-column"><div className="section-head"><div><h2>كمّل من وين وقفت</h2><p className="muted">خطوتك الجاية جاهزة</p></div><button className="text-button" onClick={()=>setTab('learn')}>كل الدروس <ArrowLeft size={15}/></button></div><button className="continue-card" onClick={()=>setModal('lesson:'+nextUp.title)}><div className="continue-icon"><BookOpen/></div><div className="continue-info"><span className="tag">{nextUp.lv} · {nextUp.topic}</span><b>{nextUp.title}</b><small>{nextUp.minutes} دقايق</small></div><span className="continue-play"><Play size={18} fill="currentColor"/></span></button><div className="section-head task-heading"><h2>مهام اليوم</h2><span className="muted">١ من ٣</span></div><div className="task-list"><Task icon={<Library/>} name="راجع ٥ كلمات" sub="المفردات · ٣ دقايق" onClick={()=>setTab('vocabulary')} done={false}/><Task icon={<Headphones/>} name="اسمع جملة قصيرة" sub="الاستماع · دقيقتين" onClick={()=>setTab('listening')} done={false}/><Task icon={<Check/>} name={'كمّل درس: '+nextUp.title} sub={nextUp.lv+' · '+nextUp.minutes+' دقايق'} onClick={()=>setModal('lesson:'+nextUp.title)} done={done.includes(nextUp.title)}/></div></div><aside className="side-column"><div className="goal-card"><div className="section-head"><h3>هدفك اليومي</h3><span className="goal-edit" onClick={()=>setModal('goal')}>تعديل</span></div><div className="goal-ring"><div className="ring-inner"><b>{dailyMin}</b><small>من {goalMin} دقيقة</small></div></div><p>{dailyMin>=goalMin?'خلصت هدف اليوم. عاش!':'باقي '+(goalMin-dailyMin)+' دقيقة وتحقق هدفك.'}</p><div className="week-row">{['ح','ن','ث','ر','خ','ج','س'].map((x,i)=>{const ti=new Date().getDay();const on=shownStreak>0&&((ti-i+7)%7)<Math.min(shownStreak,7);return <span key={i} className={'week-day '+(on?'active':'')}>{x}<i>{on?'✓':''}</i></span>})}</div></div><div className="quote-card"><span>كلمة اليوم</span><b dir="ltr">practice</b><p>ممارسة / يتدرّب</p><button onClick={()=>speak('practice')}>اسمعها <Volume2 size={14}/></button></div></aside></div></>};
+if(tab==='achievements')return <><Heading title="إنجازاتك" subtitle="كل خطوة صغيرة تستاهل الاحتفال."/><div className="achievement-stats"><Stat label="مجموع النقاط" value={xp+' XP'} icon={<Zap/>}/><Stat label="أيام متتالية" value={shownStreak+' أيام'} icon={<Flame/>}/></div><div className="section-head"><h2>الشارات</h2></div><div className="badges">{[['🌱','أول خطوة','أكمل أول درس',done.length>0],['📚','جامع الكلمات','تعلّم ١٠٠ كلمة',learned.length>=100],['🔥','أسبوع قوي','تعلّم ٧ أيام ورا بعض',streak>=7],['🎧','أذن ذهبية','أكمل ١٠ تمارين استماع',listenDone.length>=10]].map(([i,t,d,ok])=><div className={'badge '+(ok?'earned':'')} key={String(t)}><span>{i}</span><b>{t}</b><small>{d}</small></div>)}</div><div className="section-head"><h2>شارات المستويات</h2><span className="muted">{levelDone.length} من {levels.length}</span></div><div className="level-badges">{levels.map(lv=>{const earned=levelDone.includes(lv.id);return <button key={lv.id} className={'level-badge '+(earned?'earned':'')} onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}><span>{LEVEL_ICON[lv.id]||'🏅'}</span><b>{lv.id}</b><small>{earned?'شهادة':'مازال'}</small></button>})}</div><p className="muted level-badge-note">كل مستوى تكمّله يفتح شارته وشهادته باسمك.</p></>;
+return <><div className="welcome"><div><p className="eyebrow">{today}</p><h1>أهلاً بيك، {name}! <span>👋</span></h1><p>يلا نكملوا تعلّم الإنجليزي اليوم؟</p></div><div className="streak-pill"><Flame size={19} fill="#ff9b50"/> {shownStreak} <small>أيام</small></div></div><div className="hero-card"><div className="hero-copy"><span className="hero-tag">{level?"مستواك الحالي · "+level:"مستواك مازال ما اتحدد"}</span><h2>أول خطوة هي<br/>أهم خطوة.</h2><p>كمّل رحلتك في تعلّم الإنجليزية، درس واحد كل يوم يصنع فرق.</p><button className="primary-btn" onClick={()=>setTab('learn')}>كمّل التعلّم <ArrowLeft size={17}/></button></div><div className="hero-art"><div className="orbit orbit1"></div><div className="orbit orbit2"></div><div className="floating-word fw1" dir="ltr">Hello! <small>أهلاً</small></div><div className="floating-word fw2" dir="ltr">Thank you <small>شكراً</small></div><div className="hero-circle"><span>أهلاً</span><b>HELLO</b><small> /həˈloʊ/</small></div><div className="sparkle s1">✦</div><div className="sparkle s2">✧</div></div></div><div className="stats-grid"><Stat label="مجموع النقاط" value={xp+' XP'} icon={<Zap/>}/><Stat label="سلسلتك الحالية" value={shownStreak+' أيام'} icon={<Flame/>}/><Stat label="هدف اليوم" value={dailyMin+" / ٢٠ د"} icon={<Target/>}/></div><div className="dashboard-path"><div className="section-head"><h2>رحلتك عبر المستويات</h2><button className="text-button" onClick={()=>setTab('learn')}>افتح المسار <ArrowLeft size={14}/></button></div><div className="path-levels">{levels.map((lv,i)=><button key={lv.id} className={level&&lv.id===level?"path-node current":level&&i<levels.findIndex(x=>x.id===level)?"path-node passed":level?"path-node locked-node":"path-node"} onClick={()=>setTab('learn')}><span>{level&&i<levels.findIndex(x=>x.id===level)?<Check size={14}/>:lv.id}</span><small>{lv.name}</small></button>)}</div></div><div className="dashboard-grid"><div className="main-column"><div className="section-head"><div><h2>كمّل من وين وقفت</h2><p className="muted">خطوتك الجاية جاهزة</p></div><button className="text-button" onClick={()=>setTab('learn')}>كل الدروس <ArrowLeft size={15}/></button></div><button className="continue-card" onClick={()=>setModal('lesson:'+nextUp.title)}><div className="continue-icon"><BookOpen/></div><div className="continue-info"><span className="tag">{nextUp.lv} · {nextUp.topic}</span><b>{nextUp.title}</b><small>{nextUp.minutes} دقايق</small></div><span className="continue-play"><Play size={18} fill="currentColor"/></span></button><div className="section-head task-heading"><h2>مهام اليوم</h2><span className="muted">١ من ٣</span></div><div className="task-list"><Task icon={<Library/>} name="راجع ٥ كلمات" sub="المفردات · ٣ دقايق" onClick={()=>setTab('vocabulary')} done={false}/><Task icon={<Headphones/>} name="اسمع جملة قصيرة" sub="الاستماع · دقيقتين" onClick={()=>setTab('listening')} done={false}/><Task icon={<Check/>} name={'كمّل درس: '+nextUp.title} sub={nextUp.lv+' · '+nextUp.minutes+' دقايق'} onClick={()=>setModal('lesson:'+nextUp.title)} done={done.includes(nextUp.title)}/></div></div><aside className="side-column"><div className="goal-card"><div className="section-head"><h3>هدفك اليومي</h3><span className="goal-edit" onClick={()=>setModal('goal')}>تعديل</span></div><div className="goal-ring"><div className="ring-inner"><b>{dailyMin}</b><small>من {goalMin} دقيقة</small></div></div><p>{dailyMin>=goalMin?'كمّلت هدف اليوم. عاش!':'باقي '+(goalMin-dailyMin)+' دقيقة وتحقق هدفك.'}</p><div className="week-row">{['ح','ن','ث','ر','خ','ج','س'].map((x,i)=>{const ti=new Date().getDay();const on=shownStreak>0&&((ti-i+7)%7)<Math.min(shownStreak,7);return <span key={i} className={'week-day '+(on?'active':'')}>{x}<i>{on?'✓':''}</i></span>})}</div></div><div className="quote-card"><span>كلمة اليوم</span><b dir="ltr">practice</b><p>ممارسة / يتدرّب</p><button onClick={()=>speak('practice')}>اسمعها <Volume2 size={14}/></button></div></aside></div></>};
 return <div className={dark?'app dark':'app'}><aside className={'sidebar '+(mobileOpen?'mobile-show':'')}><div className="brand"><div className="brand-mark">ك</div><div><b>كَلِّمْني</b><small>ENGLISH, YOUR WAY</small></div><button className="close-menu" onClick={()=>setMobileOpen(false)}><X/></button></div><div className="profile-mini"><div className="avatar">{name.slice(0,1)}</div><div><b>{name}</b><small>متعلّم جديد{level?' · '+level:''}</small></div><span className="profile-xp"><Zap size={13}/>{xp}</span></div><span className="nav-label">قائمة التعلّم</span><nav>{nav.map(([label,id,Icon])=><button key={id} className={'nav-link '+(tab===id?'active':'')} onClick={()=>{if(id==='placement'&&(placementFinished||placementAt===0))startPlacement();setTab(id);setMobileOpen(false)}}><Icon size={19}/><span>{label}</span>{id==='vocabulary'&&<i className="nav-count">٥</i>}</button>)}</nav><div className="sidebar-bottom"><div className="sidebar-promo"><div className="promo-icon">✦</div><b>كل يوم كلمة جديدة</b><p>٢٠ دقيقة يومياً توصّلك لهدفك.</p><button onClick={()=>setTab('learn')}>ابدأ درس اليوم <ArrowLeft size={14}/></button></div><p className="storage-note mini">تقدمك محفوظ في متصفحك</p><div className="sidebar-foot"><button onClick={()=>setDark(!dark)}>{dark?<Sun size={17}/>:<Moon size={17}/>}<span>{dark?'الوضع الفاتح':'الوضع الداكن'}</span></button><button onClick={()=>setModal('profile')}><User size={17}/><span>حسابي</span></button></div></div></aside><main className="main"><header className="topbar"><button className="menu-btn" onClick={()=>setMobileOpen(true)}><Menu/></button><div className="crumb">كَلِّمْني <ChevronLeft size={14}/><b>{nav.find(x=>x[1]===tab)?.[0]||'الرئيسية'}</b></div><div className="top-actions"><button className="icon-button" onClick={()=>setDark(!dark)} aria-label="تغيير المظهر">{dark?<Sun size={18}/>:<Moon size={18}/>}</button><div className="top-xp"><Zap size={16}/>{xp} <small>XP</small></div><button className="top-avatar" onClick={()=>setModal('profile')}>{name.slice(0,1)}</button></div></header><section className="page-content">{content()}</section><footer>مصمّم بحب للمتعلّمين في ليبيا <span>✦</span></footer></main>{toast&&<div className="toast" onClick={()=>setToast('')}>{toast}</div>}{modal&&<div className="modal-backdrop" onClick={()=>setModal('')}><div className="modal" onClick={e=>e.stopPropagation()}><button className="modal-close" onClick={()=>setModal('')}><X/></button>{modal.startsWith('lesson:')?<LessonModal title={modal.split(':')[1]} onFinish={()=>finish(modal.split(':')[1])} speak={speak}/>:modal.startsWith('dialogue:')?<DialogueModal title={modal.split(':')[1]} speak={speak} onClose={()=>setModal('')}/>:modal.startsWith('levelup:')?<LevelUpModal lv={modal.split(':')[1]} onCert={()=>setModal('cert:'+modal.split(':')[1])} onClose={()=>setModal('')}/>:modal.startsWith('cert:')?<Certificate lv={modal.split(':')[1]} name={name}/>:modal==='done'?<div className="done-modal"><div className="done-icon">🎉</div><h2>{awarded?'ممتاز، كملت الدرس!':'راجعت الدرس من جديد'}</h2><p>{awarded?'خطوة حلوة في رحلتك. كسبت ٢٥ نقطة.':'المراجعة تنفع، بس النقاط تتحسب مرة وحدة لكل درس.'}</p><div className="xp-reward">{awarded?<><Zap/> +٢٥ XP</>:<>مراجعة</>}</div><button className="primary-btn" onClick={()=>setModal('')}>كمّل رحلتك <ArrowLeft size={16}/></button></div>:modal==='profile'?<><h2>أهلاً بيك في كَلِّمْني</h2><p className="muted">شنو تحب نناديك؟</p><input className="name-input" value={name} onChange={e=>setName(e.target.value)} placeholder="اسمك"/><p className="storage-note">تقدمك محفوظ في متصفحك بس. لو مسحت بيانات المتصفح أو فتحت الموقع من جهاز ثاني، النقاط والدروس يرجعوا من الأول — ماكو حساب ولا سيرفر.</p><button className="primary-btn full" onClick={()=>setModal('')}>حفظ <Check size={16}/></button></>:modal==='goal'?<><h2>هدفك اليومي</h2><p className="muted">اختار الوقت اللي يناسبك كل يوم.</p><div className="goal-options">{[10,20,30].map(n=><button key={n} className={goalMin===n?'active':''} onClick={()=>{setGoalMin(n);setModal('')}}>{n} دقيقة</button>)}</div></>:<div className="done-modal"><h2>أهلاً بيك!</h2><p>يلا نبدأوا أول درس إنجليزي.</p><button className="primary-btn" onClick={()=>{setModal('');setTab('learn')}}>ابدأ التعلّم <ArrowLeft size={16}/></button></div>}</div></div>}</div>}
 function ListeningSection({speak,addXP}:{speak:(s:string)=>void,addXP:(id:number)=>void}){const [i,setI]=useState(0),[answer,setAnswer]=useState(-1),item=listeningItems[i],opts=[item[2],listeningItems[(i+2)%listeningItems.length][2],listeningItems[(i+5)%listeningItems.length][2]];return <><Heading title="تمارين الاستماع" subtitle="١٥ مقطعاً متدرجاً. شغّل الجملة وحاول تلتقط معناها."/><div className="listen-card"><div className="listen-icon"><Headphones/></div><span className="tag">{item[0]} · {i+1} / {listeningItems.length}</span><h2>اسمع واختار</h2><p>اسمع الجملة أكثر من مرة إذا احتجت.</p><button className="play-large" onClick={()=>speak(item[1])}><Play fill="currentColor"/> شغّل الجملة</button><div className="speed">تسجيل صوتي مرفق مع الموقع · يشتغل بدون إنترنت خارجي</div></div><div className="quiz-card"><h3>شن معناها الجملة؟</h3>{opts.map((x,j)=><button key={j} className={'answer-option '+(answer===j?(j===0?'correct':'wrong'):'')} onClick={()=>{setAnswer(j);if(j===0&&answer!==0)addXP(i)}} dir="auto">{x}{answer===j&&j===0&&<Check size={16}/>}</button>)}<button className="text-button" style={{marginTop:12}} onClick={()=>{setI((i+1)%listeningItems.length);setAnswer(-1)}}>الجملة التالية <ArrowLeft size={14}/></button></div></>}
 function Heading({title,subtitle}:{title:string,subtitle:string}){return <div className="page-heading"><h1>{title}</h1><p>{subtitle}</p></div>}
@@ -90,7 +90,7 @@ function DialogueModal({title,speak,onClose}:{title:string,speak:(s:string)=>voi
         <div className="role-actions">
           {!shown&&<button className="primary" onClick={()=>{setShown(true);speak(cur[1])}}>شوف الجملة واسمعها</button>}
           {shown&&ti<userTurns.length-1&&<button className="primary" onClick={()=>{setTi(ti+1);setShown(false)}}>الدور اللي بعده</button>}
-          {shown&&ti>=userTurns.length-1&&<button className="primary" onClick={onClose}>خلصت، ارجع للدروس</button>}
+          {shown&&ti>=userTurns.length-1&&<button className="primary" onClick={onClose}>كمّلت، ارجع للدروس</button>}
           <button onClick={()=>setMode('listen')}>رجوع للحوار كامل</button>
         </div>
       </div>
@@ -135,7 +135,7 @@ function LevelUpModal({lv,onCert,onClose}:{lv:string,onCert:()=>void,onClose:()=
   return <div className="levelup-modal">
     <div className="levelup-icon">{LEVEL_ICON[l.id]||'🏆'}</div>
     <span className="levelup-tag">مستوى مكتمل · {l.id}</span>
-    <h2>خلصت مستوى {l.id} كامل!</h2>
+    <h2>كمّلت مستوى {l.id} كامل!</h2>
     <p className="levelup-name">{l.name}</p>
     <p className="levelup-can">{l.goal}</p>
     <div className="xp-reward"><Zap/> +١٠٠ نقطة زيادة</div>
@@ -144,44 +144,78 @@ function LevelUpModal({lv,onCert,onClose}:{lv:string,onCert:()=>void,onClose:()=
     <button className="text-button" onClick={onClose}>كمّل رحلتك <ArrowLeft size={16}/></button>
   </div>;
 }
+const LEVEL_EN:Record<string,string>={A0:'Beginner',A1:'Elementary',A2:'Pre-Intermediate',B1:'Intermediate',B2:'Upper-Intermediate',C1:'Advanced'};
+function certNo(lv:string,name:string,d:Date){const base=name+'|'+lv+'|'+d.toDateString();let h=2166136261;for(const ch of base){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return 'KLM-'+lv+'-'+d.getFullYear()+'-'+String(h%10000).padStart(4,'0')}
 function Certificate({lv,name}:{lv:string,name:string}){
   const l=levels.find(x=>x.id===lv)||levels[0];
   const d=new Date();const months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   const ar=(n:number)=>String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+c]);
   const dateStr=ar(d.getDate())+' '+months[d.getMonth()]+' '+ar(d.getFullYear());
+  const no=certNo(l.id,name,d);
+  const en=LEVEL_EN[l.id]||'';
   const save=async()=>{
     try{await (document as any).fonts?.ready}catch{}
-    const c=document.createElement('canvas');c.width=1080;c.height=1350;const g=c.getContext('2d');if(!g)return;
-    const grad=g.createLinearGradient(0,0,1080,1350);grad.addColorStop(0,'#4539c7');grad.addColorStop(.5,'#5b4ee0');grad.addColorStop(1,'#766df0');
-    g.fillStyle=grad;g.fillRect(0,0,1080,1350);
-    g.fillStyle='#fff';g.beginPath();
-    const r=56,x=54,y=54,w=972,h=1242;
-    g.moveTo(x+r,y);g.lineTo(x+w-r,y);g.quadraticCurveTo(x+w,y,x+w,y+r);g.lineTo(x+w,y+h-r);g.quadraticCurveTo(x+w,y+h,x+w-r,y+h);g.lineTo(x+r,y+h);g.quadraticCurveTo(x,y+h,x,y+h-r);g.lineTo(x,y+r);g.quadraticCurveTo(x,y,x+r,y);g.closePath();g.fill();
+    const c=document.createElement('canvas');c.width=1080;c.height=1400;const g=c.getContext('2d');if(!g)return;
+    g.fillStyle='#f7f8fc';g.fillRect(0,0,1080,1400);
+    g.fillStyle='#ffffff';g.fillRect(28,28,1024,1344);
+    g.strokeStyle='#5145d8';g.lineWidth=6;g.strokeRect(56,56,968,1288);
+    g.strokeStyle='#c9c4f5';g.lineWidth=2;g.strokeRect(76,76,928,1248);
+    // corner marks
+    g.fillStyle='#5145d8';[[56,56],[1024,56],[56,1344],[1024,1344]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,9,0,7);g.fill()});
     g.direction='rtl';g.textAlign='center';
-    g.fillStyle='#6459e6';g.font='700 64px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',540,230);
-    g.fillStyle='#5a6480';g.font='400 32px "IBM Plex Sans Arabic",sans-serif';g.fillText('ENGLISH, YOUR WAY',540,285);
-    g.fillStyle='#182033';g.font='700 72px "IBM Plex Sans Arabic",sans-serif';g.fillText('شهادة إتمام مستوى',540,430);
-    g.fillStyle='#5145d8';g.font='700 150px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(l.id,540,610);
-    g.fillStyle='#182033';g.font='600 56px "IBM Plex Sans Arabic",sans-serif';g.fillText(l.name,540,710);
-    g.fillStyle='#5a6480';g.font='400 40px "IBM Plex Sans Arabic",sans-serif';g.fillText('تشهد أن',540,810);
-    g.fillStyle='#182033';g.font='700 68px "IBM Plex Sans Arabic",sans-serif';g.fillText(name,540,900);
-    g.fillStyle='#5a6480';g.font='400 38px "IBM Plex Sans Arabic",sans-serif';
-    g.fillText('أكمل كل دروس هذا المستوى في تعلّم الإنجليزية',540,975);
-    g.strokeStyle='#e3e6f2';g.lineWidth=3;g.beginPath();g.moveTo(300,1050);g.lineTo(780,1050);g.stroke();
-    g.fillText(dateStr,540,1150);
-    const a=document.createElement('a');a.download='kalimni-'+l.id+'.png';a.href=c.toDataURL('image/png');a.click();
+    g.fillStyle='#6459e6';g.font='700 58px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',540,180);
+    g.fillStyle='#8b93a8';g.font='400 24px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText('E N G L I S H ,   Y O U R   W A Y',540,220);
+    g.fillStyle='#182033';g.font='700 40px "Inter",sans-serif';g.fillText('CERTIFICATE OF COMPLETION',540,320);
+    g.fillStyle='#5145d8';g.font='600 34px "IBM Plex Sans Arabic",sans-serif';g.fillText('شهادة إتمام مستوى',540,375);
+    g.fillStyle='#5a6480';g.font='400 28px "IBM Plex Sans Arabic",sans-serif';g.fillText('تشهد منصة كَلِّمْني أن',540,455);
+    g.fillStyle='#182033';g.font='700 62px "IBM Plex Sans Arabic",sans-serif';g.fillText(name,540,545);
+    g.fillStyle='#5a6480';g.font='400 26px "IBM Plex Sans Arabic",sans-serif';g.fillText('أكمل بنجاح كل دروس المستوى التالي',540,600);
+    g.fillStyle='#5145d8';g.font='700 96px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(l.id,540,710);
+    g.fillStyle='#182033';g.font='600 34px "IBM Plex Sans Arabic",sans-serif';g.fillText(l.name+' · '+en,540,765);
+    g.fillStyle='#5a6480';g.font='400 24px "Inter",sans-serif';g.fillText('has completed all lessons of this level on كَلِّمْني',540,810);
+    g.strokeStyle='#e3e6f2';g.lineWidth=2;g.beginPath();g.moveTo(180,860);g.lineTo(900,860);g.stroke();
+    // seal
+    g.save();g.translate(810,1010);g.rotate(-0.12);
+    g.strokeStyle='#5145d8';g.lineWidth=4;g.beginPath();g.arc(0,0,86,0,7);g.stroke();
+    g.strokeStyle='#a9a2ee';g.lineWidth=2;g.beginPath();g.arc(0,0,70,0,7);g.stroke();
+    g.fillStyle='#5145d8';g.font='700 34px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',0,-6);
+    g.fillStyle='#7b74d9';g.font='400 16px "Inter",sans-serif';g.fillText('CERTIFIED',0,26);
+    g.fillStyle='#9aa1b5';g.font='400 14px "Inter",sans-serif';g.fillText(no,0,48);
+    g.restore();
+    // signature
+    g.direction='rtl';g.textAlign='center';
+    g.strokeStyle='#9aa1b5';g.lineWidth=2;g.beginPath();g.moveTo(150,1080);g.lineTo(470,1080);g.stroke();
+    g.fillStyle='#182033';g.font='italic 700 40px "IBM Plex Sans Arabic",sans-serif';g.fillText('محمد',310,1060);
+    g.fillStyle='#5a6480';g.font='400 22px "IBM Plex Sans Arabic",sans-serif';g.fillText('التوقيع · مؤسس كَلِّمْني',310,1112);
+    g.textAlign='right';g.fillStyle='#182033';g.font='600 26px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(no,540,970);
+    g.fillStyle='#5a6480';g.font='400 22px "IBM Plex Sans Arabic",sans-serif';g.fillText('رقم الشهادة',540,1002);
+    g.fillStyle='#182033';g.font='600 26px "IBM Plex Sans Arabic",sans-serif';g.fillText(dateStr,540,1060);
+    g.fillStyle='#5a6480';g.font='400 22px "IBM Plex Sans Arabic",sans-serif';g.fillText('تاريخ الإصدار',540,1092);
+    g.textAlign='center';g.fillStyle='#8b93a8';g.font='400 18px "IBM Plex Sans Arabic",sans-serif';
+    g.fillText('شهادة صادرة من منصة كَلِّمْني لتعلّم الإنجليزية — لا تمثّل أي جهة أكاديمية معتمدة',540,1230);
+    g.fillText('kalimni.github.io',540,1262);
+    const a=document.createElement('a');a.download='kalimni-certificate-'+l.id+'.png';a.href=c.toDataURL('image/png');a.click();
   };
   return <div className="cert-wrap">
     <div className="cert-card">
-      <div className="cert-brand">كَلِّمْني<small>ENGLISH, YOUR WAY</small></div>
-      <div className="cert-title">شهادة إتمام مستوى</div>
-      <div className="cert-level">{l.id}</div>
-      <div className="cert-name-label">تشهد أن</div>
-      <div className="cert-name">{name}</div>
-      <p className="cert-line">أكمل كل دروس هذا المستوى في تعلّم الإنجليزية</p>
-      <div className="cert-foot">{dateStr}</div>
+      <div className="cert-inner">
+        <div className="cert-brand">كَلِّمْني<small>ENGLISH, YOUR WAY</small></div>
+        <div className="cert-en">CERTIFICATE OF COMPLETION</div>
+        <div className="cert-title">شهادة إتمام مستوى</div>
+        <p className="cert-line">تشهد منصة كَلِّمْني أن</p>
+        <div className="cert-name">{name}</div>
+        <p className="cert-line">أكمل بنجاح كل دروس المستوى التالي</p>
+        <div className="cert-level">{l.id}</div>
+        <div className="cert-level-name">{l.name} · {en}</div>
+        <div className="cert-meta"><div><b>{no}</b><small>رقم الشهادة</small></div><div><b>{dateStr}</b><small>تاريخ الإصدار</small></div></div>
+        <div className="cert-foot">
+          <div className="cert-sign"><b>محمد</b><small>التوقيع · مؤسس كَلِّمْني</small></div>
+          <div className="cert-seal">كَلِّمْني<small>CERTIFIED</small></div>
+        </div>
+        <p className="cert-note">شهادة صادرة من منصة كَلِّمْني — لا تمثّل جهة أكاديمية معتمدة</p>
+      </div>
     </div>
     <button className="primary-btn full" onClick={save}>حفظ الشهادة كصورة</button>
-    <p className="muted cert-hint">تنزل صورة PNG تقدر تحفظها أو تبعتها.</p>
+    <p className="muted cert-hint">تنزل صورة PNG بحجم ١٠٨٠×١٤٠٠ تقدر تحفظها أو تبعتها.</p>
   </div>;
 }

@@ -107,3 +107,29 @@
 .cert-foot{font-size:11px;opacity:.7;border-top:1px solid rgba(255,255,255,.25);padding-top:8px}
 .cert-hint{font-size:12px;text-align:center;margin:0}
 .goal-options button.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* official-looking certificate */
+.cert-card{background:#f7f8fc;border-radius:20px;padding:10px;border:1px solid #e3e6f2}
+.cert-inner{background:#fff;border:3px solid var(--primary);border-radius:12px;padding:18px 16px 14px;text-align:center;position:relative}
+.cert-inner:after{content:"";position:absolute;inset:6px;border:1px solid #d9d5f7;border-radius:8px;pointer-events:none}
+.cert-brand{font-weight:700;font-size:19px;color:var(--primary2);display:flex;flex-direction:column;align-items:center;gap:1px}
+.cert-brand small{font-size:8px;letter-spacing:2px;color:#8b93a8;font-weight:500}
+.cert-en{font-size:11px;letter-spacing:2px;color:var(--ink);font-weight:700;margin-top:12px}
+.cert-title{font-size:13px;color:var(--primary);font-weight:600;margin-top:2px}
+.cert-line{font-size:11px;color:#5a6480;margin:10px 0 2px}
+.cert-name{font-size:23px;font-weight:700;color:var(--ink);margin:2px 0 4px}
+.cert-level{font-size:38px;font-weight:700;color:var(--primary);line-height:1.05}
+.cert-level-name{font-size:11px;color:var(--ink);font-weight:600}
+.cert-meta{display:flex;justify-content:space-around;gap:8px;margin:12px 0 6px;border-top:1px solid #eef0f7;border-bottom:1px solid #eef0f7;padding:8px 0}
+.cert-meta b{display:block;font-size:11px;color:var(--ink);direction:ltr}
+.cert-meta small{font-size:9px;color:#8b93a8}
+.cert-foot{display:flex;align-items:flex-end;justify-content:space-between;margin-top:6px}
+.cert-sign{text-align:center;flex:1}
+.cert-sign b{display:block;font-size:18px;font-style:italic;color:var(--ink);border-bottom:1px solid #9aa1b5;padding-bottom:3px;margin:0 12px}
+.cert-sign small{font-size:9px;color:#8b93a8}
+.cert-seal{width:64px;height:64px;border-radius:50%;border:2px solid var(--primary);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--primary);font-weight:700;font-size:13px;transform:rotate(-9deg);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px #a9a2ee}
+.cert-seal small{font-size:6px;letter-spacing:1px;color:#7b74d9;font-weight:600}
+.cert-note{font-size:8px;color:#8b93a8;margin:10px 0 0;line-height:1.5}
+.dark .cert-card{background:#171926;border-color:#2a2e42}
+.dark .cert-inner{background:#1d2033}
+.dark .cert-name,.dark .cert-en,.dark .cert-meta b{color:#eef0f7}

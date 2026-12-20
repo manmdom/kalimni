@@ -1,0 +1,6097 @@
+{
+  "id": "B2",
+  "name": "فوق المتوسط",
+  "goal": "تتكلم بدقة عن مواقف معقدة، وتدير نقاش وتكتب رسالة رسمية وتفهم النصوص الطويلة",
+  "lessons": [
+    {
+      "title": "الماضي التام المستمر",
+      "topic": "had been + ing",
+      "minutes": 13,
+      "goal": "تحكي عن نشاط كان مستمر قبل حدث ماضي وتشرح سببه.",
+      "steps": [
+        {
+          "title": "نشاط قبل حدث",
+          "examples": [
+            {
+              "en": "I had been waiting for an hour when the bus arrived.",
+              "ar": "كنت نستنى ساعة كي وصلت الحافلة."
+            },
+            {
+              "en": "She had been working there for years before she resigned.",
+              "ar": "كانت تشتغل هناك سنين قبل ما تستقيل."
+            },
+            {
+              "en": "They had been arguing all morning.",
+              "ar": "كانوا يتناقشوا بحدة الصبح كامل."
+            }
+          ],
+          "note": "had been + ing لنشاط مستمر قبل حدث ماضي. نستخدمه لما نبي نوضح المدة أو السبب.",
+          "quiz": {
+            "q": "I ___ waiting for an hour when the bus arrived.",
+            "opts": [
+              "had been",
+              "have been",
+              "was"
+            ],
+            "correct": 0,
+            "why": "نشاط مستمر قبل حدث ماضي: had been waiting.",
+            "whyWrong": [
+              "صح: had been waiting.",
+              "خطأ: have been حاضر تام.",
+              "خطأ: was waiting ممكن بس ما توضحش المدة بنفس القوة."
+            ]
+          }
+        },
+        {
+          "title": "السبب",
+          "examples": [
+            {
+              "en": "The ground was wet because it had been raining.",
+              "ar": "الأرض كانت مبلولة لأنها كانت تمطر."
+            },
+            {
+              "en": "He was tired because he had been driving all day.",
+              "ar": "كان تعبان لأنه كان يسوق اليوم كامل."
+            },
+            {
+              "en": "Her eyes were red because she had been crying.",
+              "ar": "عينيها كانت حمرا لأنها كانت تبكي."
+            }
+          ],
+          "note": "had been + ing يشرح سبب حالة في الماضي: wet, tired, red.",
+          "quiz": {
+            "q": "The ground was wet because it ___ raining.",
+            "opts": [
+              "had been",
+              "has been",
+              "was being"
+            ],
+            "correct": 0,
+            "why": "سبب حالة ماضية بنشاط مستمر: had been raining.",
+            "whyWrong": [
+              "صح: had been raining.",
+              "خطأ: has been حاضر تام.",
+              "خطأ: was being غير مناسبة هنا."
+            ]
+          }
+        },
+        {
+          "title": "الفرق مع had + تصريف ثالث",
+          "examples": [
+            {
+              "en": "She had painted the room.",
+              "ar": "كانت صبغت الغرفة (خلصت)."
+            },
+            {
+              "en": "She had been painting the room.",
+              "ar": "كانت تصبغ في الغرفة (مازال الأثر)."
+            },
+            {
+              "en": "I had read the book before the film.",
+              "ar": "كنت قريت الكتاب قبل الفيلم."
+            }
+          ],
+          "note": "had + تصريف ثالث = النتيجة كاملة. had been + ing = النشاط نفسه أو أثره مستمر.",
+          "quiz": {
+            "q": "She was out of breath because she ___ .",
+            "opts": [
+              "had run",
+              "had been running",
+              "ran"
+            ],
+            "correct": 1,
+            "why": "أثر النشاط المستمر واضح عليها: had been running.",
+            "whyWrong": [
+              "خطأ: had run تعني خلص الجري.",
+              "صح: had been running.",
+              "خطأ: ran ماضي بسيط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "fatigued",
+          "ar": "متعب بزاف",
+          "example": "I was fatigued after the long shift.",
+          "exAr": "كنت متعب بزاف بعد الوردية الطويلة.",
+          "category": "الصحة"
+        },
+        {
+          "en": "setback",
+          "ar": "انتكاسة",
+          "example": "The storm was a setback for the project.",
+          "exAr": "العاصفة كانت انتكاسة للمشروع.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "argue",
+          "ar": "يتجادل",
+          "example": "They argued about the budget.",
+          "exAr": "تجادلوا على الميزانية.",
+          "category": "أفعال"
+        },
+        {
+          "en": "subsequently",
+          "ar": "بعدها",
+          "example": "He left, and subsequently moved abroad.",
+          "exAr": "خرج، وبعدها انتقل للخارج.",
+          "category": "الوقت"
+        },
+        {
+          "en": "constant",
+          "ar": "مستمر",
+          "example": "The constant noise gave me a headache.",
+          "exAr": "الضجة المستمرة عطتني صداع.",
+          "category": "الصفات"
+        },
+        {
+          "en": "patience",
+          "ar": "صبر",
+          "example": "You need patience for this job.",
+          "exAr": "تحتاج صبر لهذا الشغل.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "stamina",
+          "ar": "تحمّل",
+          "example": "You need stamina for night shifts.",
+          "exAr": "تحتاج تحمّل لورديات الليل.",
+          "category": "الصحة"
+        },
+        {
+          "en": "burnout",
+          "ar": "إنهاك",
+          "example": "Burnout is common in this job.",
+          "exAr": "الإنهاك شائع في هذا الشغل.",
+          "category": "الصحة"
+        }
+      ],
+      "listening": {
+        "en": "I had been driving for six hours, so I was exhausted when I arrived.",
+        "ar": "كنت نسوق ست ساعات، فكنت منهك كي وصلت."
+      },
+      "patterns": [
+        {
+          "en": "I had been waiting for an hour when the bus arrived.",
+          "ar": "كنت نستنى ساعة كي وصلت الحافلة.",
+          "use": "تحكي عن نشاط مستمر قبل حدث"
+        },
+        {
+          "en": "The ground was wet because it had been raining.",
+          "ar": "الأرض كانت مبلولة لأنها كانت تمطر.",
+          "use": "تشرح سبب حالة"
+        }
+      ],
+      "dialogue": {
+        "title": "تأخير طويل",
+        "desc": "تحكيوا علاش تأخرتوا",
+        "lines": [
+          [
+            "Sorry I'm late.",
+            "سامحني تأخرت."
+          ],
+          [
+            "What happened? I had been waiting for an hour.",
+            "شن صار؟ كنت نستنى ساعة."
+          ],
+          [
+            "I had been queuing at the bank, and the system was down.",
+            "كنت في طابور في المصرف، والنظام كان طايح."
+          ],
+          [
+            "That explains it. You look exhausted.",
+            "هذا يفسر. تبان منهك."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "المستقبل التام والمستمر",
+      "topic": "will have done / will be doing",
+      "minutes": 13,
+      "goal": "تحكي عن شي باش يكون كمّل قبل وقت معين، وعن نشاط باش يكون جاري.",
+      "steps": [
+        {
+          "title": "will have + تصريف ثالث",
+          "examples": [
+            {
+              "en": "By next June, I'll have finished the course.",
+              "ar": "بحلول يونيو الجاي، نكون كمّلت الدورة."
+            },
+            {
+              "en": "She'll have left before we arrive.",
+              "ar": "باش تكون خرجت قبل ما نوصلوا."
+            },
+            {
+              "en": "By 2030, the city will have changed completely.",
+              "ar": "بحلول 2030، المدينة تكون تبدلت كامل."
+            }
+          ],
+          "note": "will have + تصريف ثالث للحدث اللي باش يخلص قبل نقطة في المستقبل. مع by + وقت.",
+          "quiz": {
+            "q": "By next June, I ___ finished the course.",
+            "opts": [
+              "will have",
+              "will be",
+              "have"
+            ],
+            "correct": 0,
+            "why": "حدث باش يخلص قبل وقت مستقبلي: will have finished.",
+            "whyWrong": [
+              "صح: will have finished.",
+              "خطأ: will be finished معناها مختلف.",
+              "خطأ: have finished حاضر تام."
+            ]
+          }
+        },
+        {
+          "title": "will be + ing",
+          "examples": [
+            {
+              "en": "At eight tomorrow, I'll be driving to work.",
+              "ar": "الساعة ثمانية بكرة، باش نكون نسوق للشغل."
+            },
+            {
+              "en": "Don't call at nine, we'll be having dinner.",
+              "ar": "ما تكلمش الساعة تسعة، باش نكونوا نتعشّوا."
+            },
+            {
+              "en": "This time next week, she'll be flying to Cairo.",
+              "ar": "نفس هذا الوقت الأسبوع الجاي، باش تكون طالعة القاهرة."
+            }
+          ],
+          "note": "will be + ing لنشاط باش يكون جاري في وقت محدد في المستقبل.",
+          "quiz": {
+            "q": "Don't call at nine, we ___ having dinner.",
+            "opts": [
+              "will be",
+              "will have",
+              "are"
+            ],
+            "correct": 0,
+            "why": "نشاط جاري في وقت مستقبلي: will be having.",
+            "whyWrong": [
+              "صح: will be having.",
+              "خطأ: will have having غلط.",
+              "خطأ: are having حاضر، ما يوضحش الوقت المستقبلي."
+            ]
+          }
+        },
+        {
+          "title": "الفرق بينهم",
+          "examples": [
+            {
+              "en": "By Friday, I'll have sent the report.",
+              "ar": "بحلول الجمعة، نكون بعثت التقرير."
+            },
+            {
+              "en": "On Friday, I'll be sending the report.",
+              "ar": "يوم الجمعة، باش نكون نبعث في التقرير."
+            },
+            {
+              "en": "They'll have arrived by midnight.",
+              "ar": "باش يكونوا وصلوا قبل نص الليل."
+            }
+          ],
+          "note": "التام = النتيجة كاملة قبل الوقت. المستمر = النشاط جاري في ذلك الوقت.",
+          "quiz": {
+            "q": "By Friday, I ___ sent the report.",
+            "opts": [
+              "will be",
+              "will have",
+              "am"
+            ],
+            "correct": 1,
+            "why": "النتيجة كاملة قبل الجمعة: will have sent.",
+            "whyWrong": [
+              "خطأ: will be sent مبني للمجهول.",
+              "صح: will have sent.",
+              "خطأ: am sent غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "timetable",
+          "ar": "جدول زمني",
+          "example": "The timetable is fixed.",
+          "exAr": "الجدول الزمني ثابت.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "schedule",
+          "ar": "جدول زمني",
+          "example": "The schedule is tight this month.",
+          "exAr": "الجدول الزمني ضيق هذا الشهر.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "milestone",
+          "ar": "محطة مهمة",
+          "example": "Signing the contract was a milestone.",
+          "exAr": "توقيع العقد كان محطة مهمة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "projection",
+          "ar": "تقدير مستقبلي",
+          "example": "The projection shows slower growth.",
+          "exAr": "التقدير يوضح نمو أبطأ.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "estimate",
+          "ar": "يقدّر",
+          "example": "We estimate two weeks of work.",
+          "exAr": "نقدروا أسبوعين شغل.",
+          "category": "أفعال"
+        },
+        {
+          "en": "momentum",
+          "ar": "زخم",
+          "example": "The project has momentum now.",
+          "exAr": "المشروع عندو زخم توا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "reschedule",
+          "ar": "يعيد الجدولة",
+          "example": "They rescheduled the meeting.",
+          "exAr": "أعادوا جدولة الاجتماع.",
+          "category": "أفعال"
+        },
+        {
+          "en": "grace period",
+          "ar": "فترة سماح",
+          "example": "We got a short grace period.",
+          "exAr": "خذينا فترة سماح قصيرة.",
+          "category": "العمل والدراسة"
+        }
+      ],
+      "listening": {
+        "en": "By the end of the month, we'll have completed the first stage, and in April we'll be testing the system.",
+        "ar": "بنهاية الشهر، نكونوا كمّلنا المرحلة الأولى، وفي أبريل باش نكونوا نجربوا النظام."
+      },
+      "patterns": [
+        {
+          "en": "By next June, I'll have finished the course.",
+          "ar": "بحلول يونيو الجاي، نكون كمّلت الدورة.",
+          "use": "تحكي عن نتيجة قبل وقت"
+        },
+        {
+          "en": "At eight tomorrow, I'll be driving to work.",
+          "ar": "الساعة ثمانية بكرة، باش نكون نسوق للشغل.",
+          "use": "تحكي عن نشاط جاري"
+        }
+      ],
+      "dialogue": {
+        "title": "خطة المشروع",
+        "desc": "تخططوا مراحل المشروع",
+        "lines": [
+          [
+            "Where will we be at the end of the month?",
+            "وين باش نكونوا بنهاية الشهر؟"
+          ],
+          [
+            "We'll have finished the first stage.",
+            "باش نكونوا كمّلنا المرحلة الأولى."
+          ],
+          [
+            "And in April?",
+            "وفي أبريل؟"
+          ],
+          [
+            "In April we'll be testing the system, so we'll need the team.",
+            "في أبريل باش نكونوا نجربوا النظام، فبنحتاجوا الفريق."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الشرط الثالث",
+      "topic": "if + had + would have",
+      "minutes": 13,
+      "goal": "تتكلم عن ماضٍ ما صارش وشن كان باش يصير لو صار.",
+      "steps": [
+        {
+          "title": "ندم على الماضي",
+          "examples": [
+            {
+              "en": "If I had studied, I would have passed.",
+              "ar": "لو قريت، كنت نجحت."
+            },
+            {
+              "en": "If we had left earlier, we wouldn't have missed the flight.",
+              "ar": "لو خرجنا بكري، ما فوّتناش الرحلة."
+            },
+            {
+              "en": "She would have come if you had invited her.",
+              "ar": "كانت جات لو عزمتها."
+            }
+          ],
+          "note": "الشرط الثالث: if + had + تصريف ثالث، والنتيجة would have + تصريف ثالث. موقف ماضي ما صارش.",
+          "quiz": {
+            "q": "If I ___ studied, I would have passed.",
+            "opts": [
+              "have",
+              "had",
+              "would have"
+            ],
+            "correct": 1,
+            "why": "بعد if في الشرط الثالث: had studied.",
+            "whyWrong": [
+              "خطأ: have studied حاضر تام.",
+              "صح: had studied.",
+              "خطأ: would have بعد if غلط."
+            ]
+          }
+        },
+        {
+          "title": "النفي",
+          "examples": [
+            {
+              "en": "If you hadn't helped me, I wouldn't have finished.",
+              "ar": "لو ما عونتنيش، ما كنتش كمّلت."
+            },
+            {
+              "en": "We wouldn't have known if she hadn't called.",
+              "ar": "ما كناش نعرفوا لو ما كلمتش."
+            },
+            {
+              "en": "If he hadn't been so tired, he would have driven.",
+              "ar": "لو ما كانش تعبان هكي، كان ساق."
+            }
+          ],
+          "note": "النفي في الشرط: hadn't + تصريف ثالث. والنفي في النتيجة: wouldn't have.",
+          "quiz": {
+            "q": "If you hadn't helped me, I ___ finished.",
+            "opts": [
+              "wouldn't have",
+              "won't have",
+              "didn't"
+            ],
+            "correct": 0,
+            "why": "نتيجة منفية في الشرط الثالث: wouldn't have finished.",
+            "whyWrong": [
+              "صح: wouldn't have finished.",
+              "خطأ: won't have للمستقبل.",
+              "خطأ: didn't finished غلط."
+            ]
+          }
+        },
+        {
+          "title": "معنى الندم",
+          "examples": [
+            {
+              "en": "I regret not taking that job.",
+              "ar": "نندم إني ما خذيتش ذلك الشغل."
+            },
+            {
+              "en": "If only I had listened to you.",
+              "ar": "يا ريتني سمعت كلامك."
+            },
+            {
+              "en": "It would have been better to wait.",
+              "ar": "كان أحسن نستنّوا."
+            }
+          ],
+          "note": "if only + had للندم القوي. regret + ing للندم العادي. both تعني «ما صارش».",
+          "quiz": {
+            "q": "If only I ___ listened to you.",
+            "opts": [
+              "have",
+              "had",
+              "would"
+            ],
+            "correct": 1,
+            "why": "الندم على الماضي: if only I had listened.",
+            "whyWrong": [
+              "خطأ: have listened حاضر تام.",
+              "صح: had listened.",
+              "خطأ: would listened غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "regret",
+          "ar": "يندم",
+          "example": "I regret leaving so early.",
+          "exAr": "نندم إني خرجت بكري.",
+          "category": "أفعال"
+        },
+        {
+          "en": "consequence",
+          "ar": "نتيجة / تبعة",
+          "example": "Every choice has consequences.",
+          "exAr": "كل اختيار عندو تبعات.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "judgement",
+          "ar": "حكم / تقدير",
+          "example": "It was a poor judgement.",
+          "exAr": "كان تقدير خايب.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "repercussion",
+          "ar": "تبعة",
+          "example": "The decision had serious repercussions.",
+          "exAr": "القرار كان ليه تبعات خطيرة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "blame",
+          "ar": "يلوم",
+          "example": "Don't blame yourself.",
+          "exAr": "ما تلومش روحك.",
+          "category": "أفعال"
+        },
+        {
+          "en": "prospect",
+          "ar": "احتمال / فرصة مستقبلية",
+          "example": "The prospect of moving excited her.",
+          "exAr": "احتمال النقلة حمّسها.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "avoidable",
+          "ar": "كان ينفع نتجنبه",
+          "example": "It was an avoidable mistake.",
+          "exAr": "كان غلط ينفع نتجنبه.",
+          "category": "الصفات"
+        },
+        {
+          "en": "fortunately",
+          "ar": "لحسن الحظ",
+          "example": "Fortunately, nobody was hurt.",
+          "exAr": "لحسن الحظ، حتى حد ما تصاب.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "If we had left earlier, we wouldn't have missed the flight.",
+        "ar": "لو خرجنا بكري، ما فوّتناش الرحلة."
+      },
+      "patterns": [
+        {
+          "en": "If I had studied, I would have passed.",
+          "ar": "لو قريت، كنت نجحت.",
+          "use": "تحكي عن ماضي ما صارش"
+        },
+        {
+          "en": "If only I had listened to you.",
+          "ar": "يا ريتني سمعت كلامك.",
+          "use": "تعبر عن ندم"
+        }
+      ],
+      "dialogue": {
+        "title": "ندم على قرار",
+        "desc": "تحكيوا على قرار قديم",
+        "lines": [
+          [
+            "Why didn't you take the job?",
+            "علاش ما خذيتش الشغل؟"
+          ],
+          [
+            "I wasn't sure about moving. If I had known, I would have accepted.",
+            "ما كنتش متأكد من النقلة. لو عرفت، كنت قبلت."
+          ],
+          [
+            "Would it have been better?",
+            "كان باش يكون أحسن؟"
+          ],
+          [
+            "Much better. If only I had listened to my father.",
+            "أحسن بزاف. يا ريتني سمعت كلام أبوي."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "التخمين في الماضي",
+      "topic": "must have / might have / can't have",
+      "minutes": 12,
+      "goal": "تستنتج شن صار في الماضي من آثار أو معلومات.",
+      "steps": [
+        {
+          "title": "متأكد: must have",
+          "examples": [
+            {
+              "en": "The road is wet. It must have rained.",
+              "ar": "الطريق مبلول. لازم تكون أمطرت."
+            },
+            {
+              "en": "She looks happy. She must have got the job.",
+              "ar": "تبان فرحانة. لازم تكون خذت الشغل."
+            },
+            {
+              "en": "They must have left early; the office is empty.",
+              "ar": "لازم يكونوا خرجوا بكري؛ المكتب فاضي."
+            }
+          ],
+          "note": "must have + تصريف ثالث لاستنتاج قوي على الماضي.",
+          "quiz": {
+            "q": "The road is wet. It ___ rained.",
+            "opts": [
+              "must have",
+              "must",
+              "should have"
+            ],
+            "correct": 0,
+            "why": "استنتاج على الماضي: must have rained.",
+            "whyWrong": [
+              "صح: must have rained.",
+              "خطأ: must rain للمستقبل/الحاضر.",
+              "خطأ: should have تعني «كان المفروض»."
+            ]
+          }
+        },
+        {
+          "title": "محتمل: might have",
+          "examples": [
+            {
+              "en": "He might have forgotten the meeting.",
+              "ar": "يمكن يكون نسى الاجتماع."
+            },
+            {
+              "en": "She may have taken the wrong bus.",
+              "ar": "يمكن تكون خذت الحافلة الغلط."
+            },
+            {
+              "en": "They could have gone home early.",
+              "ar": "يمكن يكونوا مشوا للبيت بكري."
+            }
+          ],
+          "note": "might / may / could + have + تصريف ثالث لاحتمال في الماضي.",
+          "quiz": {
+            "q": "He ___ forgotten the meeting; I'm not sure.",
+            "opts": [
+              "must have",
+              "might have",
+              "can't have"
+            ],
+            "correct": 1,
+            "why": "عدم التأكد ياخذ might have.",
+            "whyWrong": [
+              "خطأ: must have تعني متأكد.",
+              "صح: might have forgotten.",
+              "خطأ: can't have تعني مستحيل."
+            ]
+          }
+        },
+        {
+          "title": "مستحيل: can't have",
+          "examples": [
+            {
+              "en": "She can't have finished already; it's too early.",
+              "ar": "ما يمكنش تكون كمّلت من توا؛ بكري بزاف."
+            },
+            {
+              "en": "They can't have seen us; we were behind the wall.",
+              "ar": "ما يمكنش يكونوا شافونا؛ كنا ورا الحيط."
+            },
+            {
+              "en": "He couldn't have done it alone.",
+              "ar": "ما كانش يقدر يديرها وحدو."
+            }
+          ],
+          "note": "can't have / couldn't have للاستنتاج المستحيل في الماضي.",
+          "quiz": {
+            "q": "She ___ finished already; it's too early.",
+            "opts": [
+              "mustn't have",
+              "can't have",
+              "shouldn't have"
+            ],
+            "correct": 1,
+            "why": "الاستنتاج المستحيل ياخذ can't have.",
+            "whyWrong": [
+              "خطأ: mustn't have غير مستعملة في هذا المعنى.",
+              "صح: can't have finished.",
+              "خطأ: shouldn't have تعني «كان المفروض ما»."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "proof",
+          "ar": "إثبات",
+          "example": "There's no proof of that.",
+          "exAr": "مافيش إثبات على ذلك.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "assume",
+          "ar": "يفترض",
+          "example": "Don't assume he's guilty.",
+          "exAr": "ما تفترضش إنه مذنب.",
+          "category": "أفعال"
+        },
+        {
+          "en": "conclude",
+          "ar": "يستنتج",
+          "example": "We concluded that he had left.",
+          "exAr": "استنتجنا إنه خرج.",
+          "category": "أفعال"
+        },
+        {
+          "en": "evidently",
+          "ar": "كما يبدو",
+          "example": "Evidently, he had already left.",
+          "exAr": "كما يبدو، كان خرج من قبل.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "certainty",
+          "ar": "يقين",
+          "example": "There's no certainty about the cause.",
+          "exAr": "مافيش يقين على السبب.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "suspicious",
+          "ar": "مريب",
+          "example": "The story sounds suspicious.",
+          "exAr": "الحكاية تبان مريبة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "explanation",
+          "ar": "تفسير",
+          "example": "That's a reasonable explanation.",
+          "exAr": "هذا تفسير معقول.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "coincidence",
+          "ar": "مصادفة",
+          "example": "It was pure coincidence.",
+          "exAr": "كانت مصادفة بحتة.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "The lights are off and the car is gone, so they must have left early.",
+        "ar": "الضويات مطفية والعربية مش موجودة، فلازم يكونوا خرجوا بكري."
+      },
+      "patterns": [
+        {
+          "en": "It must have rained last night.",
+          "ar": "لازم تكون أمطرت البارح.",
+          "use": "تستنتج من دليل"
+        },
+        {
+          "en": "She can't have finished already.",
+          "ar": "ما يمكنش تكون كمّلت من توا.",
+          "use": "تنفي استنتاج مستحيل"
+        }
+      ],
+      "dialogue": {
+        "title": "شن صار بالضبط؟",
+        "desc": "تحاولوا تفسروا موقف",
+        "lines": [
+          [
+            "Why is the office empty?",
+            "علاش المكتب فاضي؟"
+          ],
+          [
+            "They must have left early. The lights are off.",
+            "لازم يكونوا خرجوا بكري. الضويات مطفية."
+          ],
+          [
+            "But the meeting was at four.",
+            "بس الاجتماع كان أربعة."
+          ],
+          [
+            "Then they can't have finished it. They might have moved it.",
+            "إذن ما يمكنش يكونوا كمّلوه. يمكن بدّلوه."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "المبني للمجهول المتقدم",
+      "topic": "passive مع الناقص والتام",
+      "minutes": 13,
+      "goal": "تستخدم المبني للمجهول في الأزمنة المركبة والتقارير الرسمية.",
+      "steps": [
+        {
+          "title": "مع الأفعال الناقصة",
+          "examples": [
+            {
+              "en": "The report must be sent today.",
+              "ar": "التقرير لازم يتبعت اليوم."
+            },
+            {
+              "en": "The form should have been signed yesterday.",
+              "ar": "الاستمارة كان المفروض تتوقع البارح."
+            },
+            {
+              "en": "The building might be sold next year.",
+              "ar": "يمكن المبنى يتباع العام الجاي."
+            }
+          ],
+          "note": "modal + be + تصريف ثالث. ومع التام: modal + have been + تصريف ثالث.",
+          "quiz": {
+            "q": "The form should ___ signed yesterday.",
+            "opts": [
+              "be",
+              "have been",
+              "has been"
+            ],
+            "correct": 1,
+            "why": "مع الماضي بعد modal: should have been signed.",
+            "whyWrong": [
+              "خطأ: should be signed تخص الحاضر.",
+              "صح: should have been signed.",
+              "خطأ: has been بعد should غلط."
+            ]
+          }
+        },
+        {
+          "title": "التام والمستقبل",
+          "examples": [
+            {
+              "en": "The results have been published.",
+              "ar": "النتائج اتنشرت."
+            },
+            {
+              "en": "The road will have been repaired by June.",
+              "ar": "الطريق باش يكون اتصح بحلول يونيو."
+            },
+            {
+              "en": "The decision is being reviewed.",
+              "ar": "القرار تتراجع فيه توا."
+            }
+          ],
+          "note": "have been / will have been / is being + تصريف ثالث. التركيز على العملية نفسها.",
+          "quiz": {
+            "q": "The results ___ published.",
+            "opts": [
+              "have been",
+              "has been",
+              "are been"
+            ],
+            "correct": 0,
+            "why": "results جمع، فالمضارع التام المبني للمجهول: have been published.",
+            "whyWrong": [
+              "صح: have been published.",
+              "خطأ: has been مع الجمع غلط.",
+              "خطأ: are been غلط."
+            ]
+          }
+        },
+        {
+          "title": "it is said that",
+          "examples": [
+            {
+              "en": "It is said that the company will close.",
+              "ar": "يقال إن الشركة باش تقفل."
+            },
+            {
+              "en": "He is believed to be abroad.",
+              "ar": "يُعتقد إنه في الخارج."
+            },
+            {
+              "en": "The building is thought to be very old.",
+              "ar": "يُظن إن المبنى قديم بزاف."
+            }
+          ],
+          "note": "it is said / believed / thought that... صيغة رسمية للكلام غير المؤكد.",
+          "quiz": {
+            "q": "It ___ said that the company will close.",
+            "opts": [
+              "is",
+              "has",
+              "does"
+            ],
+            "correct": 0,
+            "why": "التركيبة: it is said that.",
+            "whyWrong": [
+              "صح: it is said.",
+              "خطأ: it has said غلط.",
+              "خطأ: it does said غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "declare",
+          "ar": "يعلن رسمياً",
+          "example": "They declared the results public.",
+          "exAr": "أعلنوا النتائج رسمياً.",
+          "category": "أفعال"
+        },
+        {
+          "en": "publish",
+          "ar": "ينشر",
+          "example": "The report was published online.",
+          "exAr": "التقرير اتنشر أونلاين.",
+          "category": "أفعال"
+        },
+        {
+          "en": "approve",
+          "ar": "يوافق على",
+          "example": "The budget was approved.",
+          "exAr": "الميزانية اتوافق عليها.",
+          "category": "أفعال"
+        },
+        {
+          "en": "withdraw",
+          "ar": "يسحب",
+          "example": "The offer was withdrawn.",
+          "exAr": "العرض اتسحب.",
+          "category": "أفعال"
+        },
+        {
+          "en": "authority",
+          "ar": "سلطة / جهة",
+          "example": "The local authority approved the plan.",
+          "exAr": "الجهة المحلية وافقت على الخطة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "official",
+          "ar": "رسمي",
+          "example": "We need an official letter.",
+          "exAr": "نحتاجوا خطاب رسمي.",
+          "category": "الصفات"
+        },
+        {
+          "en": "document",
+          "ar": "مستند",
+          "example": "The document was signed by both sides.",
+          "exAr": "المستند وقعه الطرفين.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "procedure",
+          "ar": "إجراء",
+          "example": "The procedure must be followed.",
+          "exAr": "الإجراء لازم يتبع.",
+          "category": "العمل والدراسة"
+        }
+      ],
+      "listening": {
+        "en": "The new rules have been approved and will be published next week.",
+        "ar": "القواعد الجديدة اتوافق عليها وباش تنشر الأسبوع الجاي."
+      },
+      "patterns": [
+        {
+          "en": "The report must be sent today.",
+          "ar": "التقرير لازم يتبعت اليوم.",
+          "use": "تعطي تعليمات رسمية"
+        },
+        {
+          "en": "It is said that the company will close.",
+          "ar": "يقال إن الشركة باش تقفل.",
+          "use": "تنقل معلومة غير مؤكدة"
+        }
+      ],
+      "dialogue": {
+        "title": "قرار رسمي",
+        "desc": "تتناقشوا قرار اتخذ",
+        "lines": [
+          [
+            "Has the decision been announced?",
+            "القرار اعلن؟"
+          ],
+          [
+            "Not yet. It should have been announced yesterday.",
+            "مازال. كان المفروض يعلن البارح."
+          ],
+          [
+            "Why the delay?",
+            "علاش التأخير؟"
+          ],
+          [
+            "It is said that the manager wants more time.",
+            "يقال إن المدير يبي وقت أكثر."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الكلام المنقول المتقدم",
+      "topic": "reported speech في النصوص الطويلة",
+      "minutes": 12,
+      "goal": "تنقل كلام معقد وتختار بين نقل حرفي أو تلخيص.",
+      "steps": [
+        {
+          "title": "أفعال النقل",
+          "examples": [
+            {
+              "en": "He claimed that he had never seen the document.",
+              "ar": "زعم إنه عمرو ما شاف المستند."
+            },
+            {
+              "en": "She admitted that she had made a mistake.",
+              "ar": "اعترفت إنها غلطت."
+            },
+            {
+              "en": "They denied having received the money.",
+              "ar": "أنكروا إنهم خذوا الفلوس."
+            }
+          ],
+          "note": "claim / admit / deny / insist أفعال نقل قوية تعطي رأي المتكلم في الكلام.",
+          "quiz": {
+            "q": "He claimed that he ___ never seen the document.",
+            "opts": [
+              "has",
+              "had",
+              "have"
+            ],
+            "correct": 1,
+            "why": "بعد claim في الكلام المنقول نرجع الزمن: had seen.",
+            "whyWrong": [
+              "خطأ: has seen حاضر تام.",
+              "صح: had seen.",
+              "خطأ: have مع he غلط."
+            ]
+          }
+        },
+        {
+          "title": "بنية الفعل",
+          "examples": [
+            {
+              "en": "She suggested that we should wait.",
+              "ar": "اقترحت إننا نستنّوا."
+            },
+            {
+              "en": "He warned us not to sign anything.",
+              "ar": "حذرنا ما نوقعوا حتى حاجة."
+            },
+            {
+              "en": "They refused to comment.",
+              "ar": "رفضوا يعلقوا."
+            }
+          ],
+          "note": "suggest + that + should، warn + شخص + not to، refuse + to. كل فعل وبنية.",
+          "quiz": {
+            "q": "He warned us ___ anything.",
+            "opts": [
+              "not to sign",
+              "to not sign",
+              "not sign"
+            ],
+            "correct": 0,
+            "why": "التركيبة: warn + شخص + not to + مصدر.",
+            "whyWrong": [
+              "صح: not to sign.",
+              "خطأ: to not sign أقل قياسية.",
+              "خطأ: not sign بلا to غلط."
+            ]
+          }
+        },
+        {
+          "title": "تلخيص الكلام",
+          "examples": [
+            {
+              "en": "She explained why the plan had failed.",
+              "ar": "وضحت علاش الخطة فشلت."
+            },
+            {
+              "en": "He described how the accident had happened.",
+              "ar": "وصف كيف صار الحادث."
+            },
+            {
+              "en": "The report states that costs have risen.",
+              "ar": "التقرير يذكر إن التكاليف زادت."
+            }
+          ],
+          "note": "explain why / describe how / state that: صيغ تلخيص رسمية تصلح للتقارير.",
+          "quiz": {
+            "q": "She explained ___ the plan had failed.",
+            "opts": [
+              "why",
+              "what",
+              "that"
+            ],
+            "correct": 0,
+            "why": "explain why للسبب.",
+            "whyWrong": [
+              "صح: explained why.",
+              "خطأ: explain what يحتاج مفعول.",
+              "خطأ: explain that ممكن بس ما تشرحش السبب."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "statement",
+          "ar": "بيان",
+          "example": "The company issued a statement.",
+          "exAr": "الشركة أصدرت بيان.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "comment",
+          "ar": "تعليق",
+          "example": "He refused to comment.",
+          "exAr": "رفض يعلق.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "accuse",
+          "ar": "يتهم",
+          "example": "They accused him of lying.",
+          "exAr": "اتهموه بالكذب.",
+          "category": "أفعال"
+        },
+        {
+          "en": "verify",
+          "ar": "يتحقق",
+          "example": "Please verify the details.",
+          "exAr": "تحقق من التفاصيل، لو سمحت.",
+          "category": "أفعال"
+        },
+        {
+          "en": "refute",
+          "ar": "يدحض",
+          "example": "He refuted the claim.",
+          "exAr": "دحض الادعاء.",
+          "category": "أفعال"
+        },
+        {
+          "en": "source",
+          "ar": "مصدر",
+          "example": "The source asked to stay anonymous.",
+          "exAr": "المصدر طلب يبقى مجهول.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "quote",
+          "ar": "يقتبس",
+          "example": "She quoted the manager directly.",
+          "exAr": "اقتبست كلام المدير حرفياً.",
+          "category": "أفعال"
+        },
+        {
+          "en": "summary",
+          "ar": "ملخص",
+          "example": "Give me a short summary.",
+          "exAr": "عطيني ملخص قصير.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "He denied receiving the money, and he claimed that the document had been signed by someone else.",
+        "ar": "أنكر إنه خذ الفلوس، وزعم إن المستند وقعه حد ثاني."
+      },
+      "patterns": [
+        {
+          "en": "He claimed that he had never seen the document.",
+          "ar": "زعم إنه عمرو ما شاف المستند.",
+          "use": "تنقل كلام مع تشكيك"
+        },
+        {
+          "en": "She explained why the plan had failed.",
+          "ar": "وضحت علاش الخطة فشلت.",
+          "use": "تلخص تفسير"
+        }
+      ],
+      "dialogue": {
+        "title": "تصريح للصحافة",
+        "desc": "تنقلوا تصريح رسمي",
+        "lines": [
+          [
+            "What did the manager say?",
+            "شن قال المدير؟"
+          ],
+          [
+            "He denied that the company had lost money.",
+            "أنكر إن الشركة خسرت فلوس."
+          ],
+          [
+            "Did he explain why?",
+            "وضح علاش؟"
+          ],
+          [
+            "He explained why the numbers looked different, but he didn't comment on the rest.",
+            "وضح علاش الأرقام تبان مختلفة، بس ما علقش على الباقي."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "التوكيد والقلب",
+      "topic": "inversion و cleft sentences",
+      "minutes": 13,
+      "goal": "توكد جزء من الجملة بأسلوب قوي ومتنوع.",
+      "steps": [
+        {
+          "title": "القلب بعد النفي",
+          "examples": [
+            {
+              "en": "Never have I seen such a mess.",
+              "ar": "عمري ما شفت هكي فوضى."
+            },
+            {
+              "en": "Rarely does he arrive late.",
+              "ar": "نادراً يتأخر."
+            },
+            {
+              "en": "Not only did she finish early, but she also helped us.",
+              "ar": "مش بس كمّلت بكري، حتى عاوتنا."
+            }
+          ],
+          "note": "بعد never / rarely / not only نقلب الفعل المساعد قبل الفاعل: have I seen, does he arrive.",
+          "quiz": {
+            "q": "Never ___ I seen such a mess.",
+            "opts": [
+              "have",
+              "I have",
+              "did"
+            ],
+            "correct": 0,
+            "why": "بعد Never نقلب: Never have I seen.",
+            "whyWrong": [
+              "صح: Never have I seen.",
+              "خطأ: Never I have غلط.",
+              "خطأ: did seen غلط."
+            ]
+          }
+        },
+        {
+          "title": "التوكيد بـwhat",
+          "examples": [
+            {
+              "en": "What I need is more time.",
+              "ar": "اللي نحتاجه هو وقت أكثر."
+            },
+            {
+              "en": "What surprised me was his reaction.",
+              "ar": "اللي فاجأني هو ردة فعله."
+            },
+            {
+              "en": "It was the price that worried us.",
+              "ar": "السعر هو اللي قلّقنا."
+            }
+          ],
+          "note": "What ... is/was وIt was ... that صيغ توكيد تركز على المعلومة المهمة.",
+          "quiz": {
+            "q": "What I need ___ more time.",
+            "opts": [
+              "is",
+              "are",
+              "be"
+            ],
+            "correct": 0,
+            "why": "What I need is more time: الفعل يطابق الجزء الثاني.",
+            "whyWrong": [
+              "صح: is more time.",
+              "خطأ: are غلط مع more time.",
+              "خطأ: be بلا to غلط."
+            ]
+          }
+        },
+        {
+          "title": "التوكيد بـdo",
+          "examples": [
+            {
+              "en": "I do understand your point.",
+              "ar": "أنا فعلاً فاهم وجهة نظرك."
+            },
+            {
+              "en": "She did call you yesterday.",
+              "ar": "هي فعلاً كلمتك البارح."
+            },
+            {
+              "en": "We do need more staff.",
+              "ar": "أحنا فعلاً نحتاجوا موظفين أكثر."
+            }
+          ],
+          "note": "do/does/did + الفعل الأصلي للتوكيد في الجمل المثبتة.",
+          "quiz": {
+            "q": "I ___ understand your point.",
+            "opts": [
+              "do",
+              "am",
+              "have"
+            ],
+            "correct": 0,
+            "why": "التوكيد في الحاضر: do + الفعل الأصلي.",
+            "whyWrong": [
+              "صح: I do understand.",
+              "خطأ: am understand غلط.",
+              "خطأ: have understand غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "emphasis",
+          "ar": "توكيد",
+          "example": "He put emphasis on safety.",
+          "exAr": "ركّز على السلامة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "reaction",
+          "ar": "ردة فعل",
+          "example": "Her reaction was calm.",
+          "exAr": "ردة فعلها كانت هادية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "rarely",
+          "ar": "نادراً",
+          "example": "He rarely complains.",
+          "exAr": "نادراً ما يشكي.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "hardly",
+          "ar": "بالكاد",
+          "example": "I hardly slept last night.",
+          "exAr": "بالكاد رقدت البارح.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "emphasise",
+          "ar": "يشدد على",
+          "example": "She emphasised the deadline.",
+          "exAr": "شدّدت على الموعد النهائي.",
+          "category": "أفعال"
+        },
+        {
+          "en": "convincing",
+          "ar": "مقنع",
+          "example": "That's a convincing argument.",
+          "exAr": "هذي حجة مقنعة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "remark",
+          "ar": "ملاحظة / تعليق",
+          "example": "He made an interesting remark.",
+          "exAr": "قال ملاحظة مثيرة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "uncertainty",
+          "ar": "عدم يقين",
+          "example": "There's uncertainty about the date.",
+          "exAr": "في عدم يقين على التاريخ.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "Never have I seen such a busy market, and what surprised me was the noise.",
+        "ar": "عمري ما شفت سوق مزدحم هكي، واللي فاجأني هو الضجة."
+      },
+      "patterns": [
+        {
+          "en": "Never have I seen such a mess.",
+          "ar": "عمري ما شفت هكي فوضى.",
+          "use": "توكد بقلب الجملة"
+        },
+        {
+          "en": "What I need is more time.",
+          "ar": "اللي نحتاجه هو وقت أكثر.",
+          "use": "توكد المعلومة المهمة"
+        }
+      ],
+      "dialogue": {
+        "title": "توكيد الرأي",
+        "desc": "توكدوا وجهة نظركم",
+        "lines": [
+          [
+            "Do you really think the plan will work?",
+            "بجد تشوف الخطة باش تنجح؟"
+          ],
+          [
+            "I do think so. What we need is patience.",
+            "أي، نشوف. اللي نحتاجوه هو صبر."
+          ],
+          [
+            "Rarely do we have enough time.",
+            "نادراً ما يكون عندنا وقت كفاية."
+          ],
+          [
+            "True, but never have we been this ready.",
+            "صحيح، بس عمري ما كنا جاهزين هكي."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الشرط المختلط والتمني",
+      "topic": "mixed conditionals / wish / if only",
+      "minutes": 13,
+      "goal": "تربط ماضي بحاضر وتعبّر عن تمني واقعي أو مستحيل.",
+      "steps": [
+        {
+          "title": "ماضي في الشرط، حاضر في النتيجة",
+          "examples": [
+            {
+              "en": "If I had studied medicine, I would be a doctor now.",
+              "ar": "لو قريت طب، كنت طبيب توا."
+            },
+            {
+              "en": "If we hadn't moved, we would still live in Misrata.",
+              "ar": "لو ما انتقلناش، مازلنا نسكنوا في مصراتة."
+            },
+            {
+              "en": "If she had taken the job, she would be in Dubai now.",
+              "ar": "لو خذت الشغل، كانت في دبي توا."
+            }
+          ],
+          "note": "الشرط المختلط: if + had + تصريف ثالث (ماضي)، والنتيجة would + مصدر (حاضر).",
+          "quiz": {
+            "q": "If I had studied medicine, I ___ a doctor now.",
+            "opts": [
+              "would be",
+              "would have been",
+              "will be"
+            ],
+            "correct": 0,
+            "why": "النتيجة في الحاضر: would be.",
+            "whyWrong": [
+              "صح: would be a doctor now.",
+              "خطأ: would have been للماضي.",
+              "خطأ: will be للمستقبل."
+            ]
+          }
+        },
+        {
+          "title": "wish + ماضي",
+          "examples": [
+            {
+              "en": "I wish I had more time.",
+              "ar": "نتمنى عندي وقت أكثر."
+            },
+            {
+              "en": "I wish I spoke French.",
+              "ar": "نتمنى نتكلم فرنسي."
+            },
+            {
+              "en": "She wishes she lived closer.",
+              "ar": "تتمنى تسكن أقرب."
+            }
+          ],
+          "note": "wish + ماضي بسيط للتمني في الحاضر (وهو غير واقع). wish + had + تصريف ثالث للندم على الماضي.",
+          "quiz": {
+            "q": "I wish I ___ more time.",
+            "opts": [
+              "have",
+              "had",
+              "will have"
+            ],
+            "correct": 1,
+            "why": "التمني في الحاضر ياخذ الماضي: wish I had.",
+            "whyWrong": [
+              "خطأ: wish I have غلط.",
+              "صح: wish I had.",
+              "خطأ: will have غلط بعد wish."
+            ]
+          }
+        },
+        {
+          "title": "if only",
+          "examples": [
+            {
+              "en": "If only I had listened.",
+              "ar": "يا ريتني سمعت."
+            },
+            {
+              "en": "If only we had more staff.",
+              "ar": "يا ريت عندنا موظفين أكثر."
+            },
+            {
+              "en": "If only it would stop raining.",
+              "ar": "يا ريت المطر يوقف."
+            }
+          ],
+          "note": "if only أقوى من wish. مع would للتمني في المستقبل.",
+          "quiz": {
+            "q": "If only it ___ stop raining.",
+            "opts": [
+              "will",
+              "would",
+              "did"
+            ],
+            "correct": 1,
+            "why": "التمني في المستقبل بـwould: if only it would stop.",
+            "whyWrong": [
+              "خطأ: will بعد if only غلط.",
+              "صح: would stop.",
+              "خطأ: did stop غلط هنا."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "ambition",
+          "ar": "طموح",
+          "example": "Her ambition is to open a clinic.",
+          "exAr": "طموحها تفتح عيادة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "circumstances",
+          "ar": "ظروف",
+          "example": "Under different circumstances, I would have said yes.",
+          "exAr": "في ظروف مختلفة، كنت قلت أي.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "alternative",
+          "ar": "بديل",
+          "example": "We had no alternative.",
+          "exAr": "ما كانش عندنا بديل.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "ideal",
+          "ar": "مثالي",
+          "example": "It's not the ideal solution.",
+          "exAr": "مش الحل المثالي.",
+          "category": "الصفات"
+        },
+        {
+          "en": "reality",
+          "ar": "واقع",
+          "example": "The reality is different.",
+          "exAr": "الواقع مختلف.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "satisfied",
+          "ar": "راضٍ",
+          "example": "I'm not satisfied with the result.",
+          "exAr": "ما نيش راضي بالنتيجة.",
+          "category": "المشاعر"
+        },
+        {
+          "en": "envisage",
+          "ar": "يتصور",
+          "example": "I can't envisage that happening.",
+          "exAr": "ما نقدرش نتصور هذا يصير.",
+          "category": "أفعال"
+        },
+        {
+          "en": "sacrifice",
+          "ar": "تضحية",
+          "example": "It was a big sacrifice.",
+          "exAr": "كانت تضحية كبيرة.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "If I had taken that job, I would be living abroad now, but I don't regret it.",
+        "ar": "لو خذيت ذلك الشغل، كنت نسكن في الخارج توا، بس ما نندمش."
+      },
+      "patterns": [
+        {
+          "en": "If I had studied medicine, I would be a doctor now.",
+          "ar": "لو قريت طب، كنت طبيب توا.",
+          "use": "تربط ماضي بحاضر"
+        },
+        {
+          "en": "I wish I had more time.",
+          "ar": "نتمنى عندي وقت أكثر.",
+          "use": "تعبّر عن تمني"
+        }
+      ],
+      "dialogue": {
+        "title": "لو كان",
+        "desc": "تتناقشوا قرارات قديمة وأثرها",
+        "lines": [
+          [
+            "Do you regret not moving abroad?",
+            "تندم إنك ما انتقلتش للخارج؟"
+          ],
+          [
+            "Sometimes. If I had moved, I would be earning more now.",
+            "أحياناً. لو انتقلت، كنت نكسب أكثر توا."
+          ],
+          [
+            "But you'd be far from your family.",
+            "بس كنت بعيد من عايلتك."
+          ],
+          [
+            "Exactly. I wish I had both, but that's impossible.",
+            "بالضبط. نتمنى نجمع الاثنين، بس هذا مستحيل."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "أدوات الخطاب",
+      "topic": "however / whereas / nevertheless / on the other hand",
+      "minutes": 12,
+      "goal": "تربط أفكار طويلة بأدوات خطاب دقيقة وتنوع أسلوبك.",
+      "steps": [
+        {
+          "title": "التناقض الرسمي",
+          "examples": [
+            {
+              "en": "The plan is expensive. Nevertheless, it's the best option.",
+              "ar": "الخطة غالية. مع ذلك، هي أحسن خيار."
+            },
+            {
+              "en": "Sales rose. However, profits fell.",
+              "ar": "المبيعات زادت. بس الأرباح طاحت."
+            },
+            {
+              "en": "Whereas the north is humid, the south is dry.",
+              "ar": "بينما الشمال رطب، الجنوب جاف."
+            }
+          ],
+          "note": "however وnevertheless يبداو جملة جديدة. whereas تربط جملتين داخل جملة واحدة للمقارنة.",
+          "quiz": {
+            "q": "Sales rose. ___ , profits fell.",
+            "opts": [
+              "However",
+              "Whereas",
+              "Although"
+            ],
+            "correct": 0,
+            "why": "however تبدا جملة جديدة للتناقض.",
+            "whyWrong": [
+              "صح: However, profits fell.",
+              "خطأ: whereas تربط داخل جملة واحدة.",
+              "خطأ: although تحتاج جملة تابعة."
+            ]
+          }
+        },
+        {
+          "title": "الإضافة والتوضيح",
+          "examples": [
+            {
+              "en": "Moreover, the cost will rise next year.",
+              "ar": "زيادة على هذا، التكلفة باش تزيد العام الجاي."
+            },
+            {
+              "en": "In other words, we need more time.",
+              "ar": "بعبارة أخرى، نحتاجوا وقت أكثر."
+            },
+            {
+              "en": "For instance, the airport project was delayed.",
+              "ar": "مثلاً، مشروع المطار تأخر."
+            }
+          ],
+          "note": "moreover للإضافة الرسمية، in other words للتوضيح، for instance للمثال.",
+          "quiz": {
+            "q": "___ , the airport project was delayed.",
+            "opts": [
+              "For instance",
+              "Nevertheless",
+              "Whereas"
+            ],
+            "correct": 0,
+            "why": "for instance تعطي مثال.",
+            "whyWrong": [
+              "صح: For instance.",
+              "خطأ: nevertheless للتناقض.",
+              "خطأ: whereas للمقارنة داخل جملة."
+            ]
+          }
+        },
+        {
+          "title": "الترتيب والنتيجة",
+          "examples": [
+            {
+              "en": "Firstly, we need a budget. Secondly, we need a team.",
+              "ar": "أولاً، نحتاجوا ميزانية. ثانياً، نحتاجوا فريق."
+            },
+            {
+              "en": "As a result, the project stopped.",
+              "ar": "نتيجة لذلك، المشروع وقف."
+            },
+            {
+              "en": "To sum up, the plan needs work.",
+              "ar": "في الخلاصة، الخطة تحتاج شغل."
+            }
+          ],
+          "note": "firstly/secondly للترتيب، as a result للنتيجة، to sum up للختام.",
+          "quiz": {
+            "q": "___ , the project stopped.",
+            "opts": [
+              "As a result",
+              "For instance",
+              "Whereas"
+            ],
+            "correct": 0,
+            "why": "as a result تعطي نتيجة.",
+            "whyWrong": [
+              "صح: As a result.",
+              "خطأ: for instance للمثال.",
+              "خطأ: whereas للمقارنة."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "nevertheless",
+          "ar": "مع ذلك",
+          "example": "It was late; nevertheless, we continued.",
+          "exAr": "كان متأخر؛ مع ذلك كمّلنا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "furthermore",
+          "ar": "علاوة على ذلك",
+          "example": "Furthermore, the cost is rising.",
+          "exAr": "علاوة على ذلك، التكلفة تزيد.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "consequently",
+          "ar": "بالتالي",
+          "example": "He was late; consequently, he missed the start.",
+          "exAr": "تأخر؛ بالتالي فاته البدا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "discrepancy",
+          "ar": "تفاوت",
+          "example": "There's a discrepancy between the figures.",
+          "exAr": "في تفاوت بين الأرقام.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "reasoning",
+          "ar": "منطق الحجة",
+          "example": "His reasoning was clear.",
+          "exAr": "منطق حجته كان واضح.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "paragraph",
+          "ar": "فقرة",
+          "example": "Start a new paragraph here.",
+          "exAr": "ابدا فقرة جديدة هنا.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "recap",
+          "ar": "تلخيص سريع",
+          "example": "Here's a quick recap.",
+          "exAr": "هذا تلخيص سريع.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "structure",
+          "ar": "بنية",
+          "example": "The essay has a clear structure.",
+          "exAr": "المقال عنده بنية واضحة.",
+          "category": "العمل والدراسة"
+        }
+      ],
+      "listening": {
+        "en": "The plan is expensive; nevertheless, it's the only option we have.",
+        "ar": "الخطة غالية؛ مع ذلك، هي الخيار الوحيد اللي عندنا."
+      },
+      "patterns": [
+        {
+          "en": "Sales rose. However, profits fell.",
+          "ar": "المبيعات زادت. بس الأرباح طاحت.",
+          "use": "تربط تناقض"
+        },
+        {
+          "en": "To sum up, the plan needs work.",
+          "ar": "في الخلاصة، الخطة تحتاج شغل.",
+          "use": "تختم كلامك"
+        }
+      ],
+      "dialogue": {
+        "title": "مناقشة تقرير",
+        "desc": "تناقشوا تقرير بأسلوب رسمي",
+        "lines": [
+          [
+            "What do you think of the report?",
+            "شن رأيك في التقرير؟"
+          ],
+          [
+            "The structure is clear. However, the conclusion is weak.",
+            "البنية واضحة. بس الخلاصة ضعيفة."
+          ],
+          [
+            "Furthermore, they don't mention the cost.",
+            "علاوة على ذلك، ما يذكروش التكلفة."
+          ],
+          [
+            "To sum up, it needs another revision.",
+            "في الخلاصة، يحتاج مراجعة ثانية."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الأفعال المركبة",
+      "topic": "phrasal verbs: فصل وعدم فصل",
+      "minutes": 13,
+      "goal": "تستخدم الأفعال المركبة الشائعة بشكل صحيح وتعرف وين يجي المفعول.",
+      "steps": [
+        {
+          "title": "أفعال ما تنفصلش",
+          "examples": [
+            {
+              "en": "I'm looking after my nephew this week.",
+              "ar": "نعتني بوليد أخوي هذا الأسبوع."
+            },
+            {
+              "en": "We ran into an old friend at the market.",
+              "ar": "صادفنا صاحب قديم في السوق."
+            },
+            {
+              "en": "The meeting was called off at the last minute.",
+              "ar": "الاجتماع تلغى في آخر لحظة."
+            }
+          ],
+          "note": "look after / run into / call off: المفعول يجي بعد الفعل المركب كامل، ما يتقسّمش.",
+          "quiz": {
+            "q": "I'm looking ___ my nephew this week.",
+            "opts": [
+              "after",
+              "for",
+              "up"
+            ],
+            "correct": 0,
+            "why": "look after = يعتني بـ.",
+            "whyWrong": [
+              "صح: looking after.",
+              "خطأ: look for = يبحث عن.",
+              "خطأ: look up = يبحث عن معلومة."
+            ]
+          }
+        },
+        {
+          "title": "أفعال تنفصل",
+          "examples": [
+            {
+              "en": "Please turn the music down.",
+              "ar": "نزّل الصوت، لو سمحت."
+            },
+            {
+              "en": "Please turn it down.",
+              "ar": "نزّله، لو سمحت."
+            },
+            {
+              "en": "They put the meeting off until Monday.",
+              "ar": "أجّلوا الاجتماع للأحد."
+            }
+          ],
+          "note": "الأفعال القابلة للفصل: الاسم يقدر يجي بعد الفعل أو بينه وبين الحرف، أما الضمير لازم يجي في النص: turn it down، مش turn down it.",
+          "quiz": {
+            "q": "Please turn ___ down.",
+            "opts": [
+              "the music",
+              "it",
+              "down it"
+            ],
+            "correct": 1,
+            "why": "الضمير يجي بين الفعل والحرف: turn it down.",
+            "whyWrong": [
+              "خطأ: turn the music down صح، بس السؤال يبي ضمير.",
+              "صح: turn it down.",
+              "خطأ: turn down it غلط."
+            ]
+          }
+        },
+        {
+          "title": "المعنى يتبدل",
+          "examples": [
+            {
+              "en": "I gave up smoking last year.",
+              "ar": "وقفت التدخين العام اللي فات."
+            },
+            {
+              "en": "We gave away the old furniture.",
+              "ar": "عطينا الأثاث القديم."
+            },
+            {
+              "en": "The car broke down on the road.",
+              "ar": "العربية خربت في الطريق."
+            }
+          ],
+          "note": "نفس الفعل مع حرف مختلف يعطي معنى جديد: give up / give away / give out.",
+          "quiz": {
+            "q": "I gave ___ smoking last year.",
+            "opts": [
+              "up",
+              "away",
+              "out"
+            ],
+            "correct": 0,
+            "why": "give up = يوقف عادة.",
+            "whyWrong": [
+              "صح: gave up smoking.",
+              "خطأ: give away = يعطي بلا مقابل.",
+              "خطأ: give out = يوزع/ينتهي."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "run out of",
+          "ar": "ينفد منه",
+          "example": "We ran out of petrol.",
+          "exAr": "نفد منّا البنزين.",
+          "category": "أفعال"
+        },
+        {
+          "en": "put up with",
+          "ar": "يتحمل",
+          "example": "I can't put up with the noise.",
+          "exAr": "ما نقدرش نتحمل الضجة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "come up with",
+          "ar": "يبتكر / يقترح",
+          "example": "She came up with a good idea.",
+          "exAr": "طلعت بفكرة مليحة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "sort out",
+          "ar": "يحل / يرتب",
+          "example": "I'll sort out the problem.",
+          "exAr": "نحل المشكلة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "take over",
+          "ar": "يتولى",
+          "example": "A new manager took over.",
+          "exAr": "مدير جديد تولى.",
+          "category": "أفعال"
+        },
+        {
+          "en": "bring up",
+          "ar": "يربي / يطرح موضوع",
+          "example": "He brought up the subject politely.",
+          "exAr": "طرح الموضوع بأدب.",
+          "category": "أفعال"
+        },
+        {
+          "en": "get on with",
+          "ar": "يتفاهم مع",
+          "example": "I get on with my colleagues.",
+          "exAr": "نتفاهم مع زملائي.",
+          "category": "أفعال"
+        },
+        {
+          "en": "look forward to",
+          "ar": "يتطلع لـ",
+          "example": "I look forward to hearing from you.",
+          "exAr": "نتطلع نسمع منك.",
+          "category": "أفعال"
+        }
+      ],
+      "listening": {
+        "en": "We ran out of time, so we put the meeting off until Monday.",
+        "ar": "نفد منّا الوقت، فأجلنا الاجتماع للأحد."
+      },
+      "patterns": [
+        {
+          "en": "Please turn it down.",
+          "ar": "نزّله، لو سمحت.",
+          "use": "تطلب بفعل مركب مع ضمير"
+        },
+        {
+          "en": "I look forward to hearing from you.",
+          "ar": "نتطلع نسمع منك.",
+          "use": "تختم رسالة رسمية"
+        }
+      ],
+      "dialogue": {
+        "title": "تنظيم اجتماع",
+        "desc": "تحلوا مشكلة موعد",
+        "lines": [
+          [
+            "Can we meet today?",
+            "نقدروا نتلاقوا اليوم؟"
+          ],
+          [
+            "We've run out of time, so let's put it off until Monday.",
+            "نفد منّا الوقت، فخلّينا نأجلوه للأحد."
+          ],
+          [
+            "Who will sort out the room?",
+            "من باش يرتب القاعة؟"
+          ],
+          [
+            "Sara will take over. She'll come up with a plan.",
+            "سارة باش تتولى. باش تجيب خطة."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الفعل + المفعول + to",
+      "topic": "verb + object + infinitive",
+      "minutes": 12,
+      "goal": "تستخدم الأفعال اللي تحتاج مفعول قبل to بشكل صحيح.",
+      "steps": [
+        {
+          "title": "أفعال مع مفعول + to",
+          "examples": [
+            {
+              "en": "She asked me to wait outside.",
+              "ar": "طلبت مني نستنى برا."
+            },
+            {
+              "en": "They persuaded him to apply.",
+              "ar": "أقنعوه يتقدم."
+            },
+            {
+              "en": "I reminded her to bring the keys.",
+              "ar": "فكرتها تجيب المفاتيح."
+            }
+          ],
+          "note": "ask / persuade / remind / tell / want + مفعول + to + مصدر.",
+          "quiz": {
+            "q": "She asked me ___ outside.",
+            "opts": [
+              "wait",
+              "to wait",
+              "waiting"
+            ],
+            "correct": 1,
+            "why": "ask + مفعول + to + مصدر.",
+            "whyWrong": [
+              "خطأ: ask me wait غلط.",
+              "صح: to wait.",
+              "خطأ: waiting غلط."
+            ]
+          }
+        },
+        {
+          "title": "أفعال بلا to",
+          "examples": [
+            {
+              "en": "Let me explain.",
+              "ar": "خلّيني نوضح."
+            },
+            {
+              "en": "I saw him leave the building.",
+              "ar": "شفتُه يخرج من المبنى."
+            },
+            {
+              "en": "She made me repeat the question.",
+              "ar": "خلاتني نعيد السؤال."
+            }
+          ],
+          "note": "let / make / see / hear + مفعول + مصدر بلا to.",
+          "quiz": {
+            "q": "She made me ___ the question.",
+            "opts": [
+              "to repeat",
+              "repeat",
+              "repeating"
+            ],
+            "correct": 1,
+            "why": "make + مفعول + مصدر بلا to.",
+            "whyWrong": [
+              "خطأ: made me to repeat غلط.",
+              "صح: made me repeat.",
+              "خطأ: repeating غلط."
+            ]
+          }
+        },
+        {
+          "title": "الأفعال المركبة مع that",
+          "examples": [
+            {
+              "en": "I advised him to take the job.",
+              "ar": "نصحته ياخذ الشغل."
+            },
+            {
+              "en": "We encouraged them to stay.",
+              "ar": "شجعناهم يبقوا."
+            },
+            {
+              "en": "He warned me not to drive fast.",
+              "ar": "حذرني ما نسوقش بسرعة."
+            }
+          ],
+          "note": "advise / encourage / warn + مفعول + to (+ not to) + مصدر.",
+          "quiz": {
+            "q": "He warned me ___ drive fast.",
+            "opts": [
+              "not to",
+              "to not",
+              "don't"
+            ],
+            "correct": 0,
+            "why": "warn + مفعول + not to + مصدر.",
+            "whyWrong": [
+              "صح: not to drive.",
+              "خطأ: to not drive أقل قياسية.",
+              "خطأ: don't drive غلط بعد warn me."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "persuade",
+          "ar": "يقنع",
+          "example": "I persuaded him to come.",
+          "exAr": "أقنعته يجي.",
+          "category": "أفعال"
+        },
+        {
+          "en": "encourage",
+          "ar": "يشجع",
+          "example": "They encouraged me to try.",
+          "exAr": "شجعوني نجرب.",
+          "category": "أفعال"
+        },
+        {
+          "en": "urge",
+          "ar": "يحث",
+          "example": "They urged him to apply.",
+          "exAr": "حثوه يتقدم.",
+          "category": "أفعال"
+        },
+        {
+          "en": "allow",
+          "ar": "يسمح",
+          "example": "They don't allow us to park here.",
+          "exAr": "ما يسمحولناش نوقفوا هنا.",
+          "category": "أفعال"
+        },
+        {
+          "en": "force",
+          "ar": "يجبر",
+          "example": "The rain forced us to stay.",
+          "exAr": "المطر جبرنا نبقوا.",
+          "category": "أفعال"
+        },
+        {
+          "en": "invite",
+          "ar": "يدعو",
+          "example": "She invited me to speak.",
+          "exAr": "عزمتني نتكلم.",
+          "category": "أفعال"
+        },
+        {
+          "en": "expect",
+          "ar": "يتوقع",
+          "example": "We expect them to arrive at six.",
+          "exAr": "نتوقعوا يوصلوا الساعة ستة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "caution",
+          "ar": "ينبّه",
+          "example": "I cautioned her against signing.",
+          "exAr": "نبهتها من التوقيع.",
+          "category": "أفعال"
+        }
+      ],
+      "listening": {
+        "en": "She persuaded me to apply, and she reminded me to bring my CV.",
+        "ar": "أقنعتني نتقدم، وفكرتني نجيب سيرتي الذاتية."
+      },
+      "patterns": [
+        {
+          "en": "She asked me to wait outside.",
+          "ar": "طلبت مني نستنى برا.",
+          "use": "تنقل طلب"
+        },
+        {
+          "en": "She made me repeat the question.",
+          "ar": "خلاتني نعيد السؤال.",
+          "use": "تحكي عن إجبار"
+        }
+      ],
+      "dialogue": {
+        "title": "طلب مساعدة",
+        "desc": "تطلبوا من بعض حاجات",
+        "lines": [
+          [
+            "Can you help me with the form?",
+            "ممكن تعاوني في الاستمارة؟"
+          ],
+          [
+            "Sure. Did they ask you to bring your passport?",
+            "أكيد. طلبوا منك تجيب جوازك؟"
+          ],
+          [
+            "Yes, and they warned me not to be late.",
+            "أي، وحذروني ما نتأخرش."
+          ],
+          [
+            "Then let me check the details for you.",
+            "خلّيني نتحقق من التفاصيل ليك."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "المصدر كفاعل",
+      "topic": "gerund as subject و after prepositions",
+      "minutes": 12,
+      "goal": "تبدا جملة بالمصدر وتستخدم ing بعد حروف الجر.",
+      "steps": [
+        {
+          "title": "المصدر فاعل",
+          "examples": [
+            {
+              "en": "Swimming is good exercise.",
+              "ar": "العوم رياضة مليحة."
+            },
+            {
+              "en": "Learning a language takes time.",
+              "ar": "تعلم لغة ياخذ وقت."
+            },
+            {
+              "en": "Driving at night is dangerous.",
+              "ar": "السواقة في الليل خطيرة."
+            }
+          ],
+          "note": "الفعل في بداية الجملة كفاعل ياخذ ing، والفعل يبقى مفرد: Swimming is.",
+          "quiz": {
+            "q": "___ a language takes time.",
+            "opts": [
+              "Learn",
+              "Learning",
+              "To learn"
+            ],
+            "correct": 1,
+            "why": "المصدر كفاعل ياخذ ing: Learning.",
+            "whyWrong": [
+              "خطأ: Learn بلا ing غلط في البداية.",
+              "صح: Learning a language.",
+              "خطأ: To learn ممكن بس مش الأفصح هنا."
+            ]
+          }
+        },
+        {
+          "title": "بعد حروف الجر",
+          "examples": [
+            {
+              "en": "I'm interested in learning Spanish.",
+              "ar": "مهتم بتعلم الإسباني."
+            },
+            {
+              "en": "She's good at solving problems.",
+              "ar": "شاطرة في حل المشاكل."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ar": "شكراً على مساعدتك."
+            }
+          ],
+          "note": "بعد حرف الجر الفعل ياخذ ing دايماً: interested in learning، good at solving.",
+          "quiz": {
+            "q": "I'm interested in ___ Spanish.",
+            "opts": [
+              "learn",
+              "learning",
+              "to learn"
+            ],
+            "correct": 1,
+            "why": "بعد in الفعل ياخذ ing.",
+            "whyWrong": [
+              "خطأ: in learn غلط.",
+              "صح: in learning.",
+              "خطأ: in to learn غلط."
+            ]
+          }
+        },
+        {
+          "title": "الملكية + ing",
+          "examples": [
+            {
+              "en": "I don't mind his coming late.",
+              "ar": "ما نمانعش إنه يجي متأخر."
+            },
+            {
+              "en": "Her being late annoyed everyone.",
+              "ar": "تأخرها زعف الكل."
+            },
+            {
+              "en": "I appreciate your helping us.",
+              "ar": "نقدر مساعدتك لينا."
+            }
+          ],
+          "note": "في الأسلوب الرسمي نستخدم my/your/his + ing: his coming, your helping.",
+          "quiz": {
+            "q": "I appreciate ___ helping us.",
+            "opts": [
+              "you",
+              "your",
+              "yours"
+            ],
+            "correct": 1,
+            "why": "قبل ing نستخدم الملكية: your helping.",
+            "whyWrong": [
+              "خطأ: you helping أقل رسمية.",
+              "صح: your helping.",
+              "خطأ: yours helping غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "upside",
+          "ar": "إيجابية",
+          "example": "The upside is the flexibility.",
+          "exAr": "الإيجابية هي المرونة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "drawback",
+          "ar": "عيب",
+          "example": "The main drawback is the cost.",
+          "exAr": "العيب الأساسي هو التكلفة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "benefit",
+          "ar": "فائدة",
+          "example": "Exercise has many benefits.",
+          "exAr": "الرياضة عندها فوائد بزاف.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "discipline",
+          "ar": "انتظام",
+          "example": "Discipline matters more than motivation.",
+          "exAr": "الانتظام أهم من الحماس.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "competence",
+          "ar": "كفاءة",
+          "example": "Competence comes with practice.",
+          "exAr": "الكفاءة تجي مع التمرين.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "perseverance",
+          "ar": "مثابرة",
+          "example": "Perseverance is the key to progress.",
+          "exAr": "المثابرة مفتاح التقدم.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "hazard",
+          "ar": "خطر",
+          "example": "Driving fast is a real hazard.",
+          "exAr": "السواقة بسرعة خطر حقيقي.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "consistency",
+          "ar": "استمرارية",
+          "example": "Consistency beats intensity.",
+          "exAr": "الاستمرارية تغلب الشدة.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "Learning English takes time, but practising every day makes a big difference.",
+        "ar": "تعلم الإنجليزية ياخذ وقت، بس التمرين كل يوم يعمل فرق كبير."
+      },
+      "patterns": [
+        {
+          "en": "Learning a language takes time.",
+          "ar": "تعلم لغة ياخذ وقت.",
+          "use": "تعطي رأي عام"
+        },
+        {
+          "en": "I'm interested in learning Spanish.",
+          "ar": "مهتم بتعلم الإسباني.",
+          "use": "تحكي عن اهتمامك"
+        }
+      ],
+      "dialogue": {
+        "title": "نصيحة للتعلم",
+        "desc": "تتناقشوا طريقة تعلم أحسن",
+        "lines": [
+          [
+            "Is learning a language hard?",
+            "تعلم اللغة صعب؟"
+          ],
+          [
+            "It takes time. Practising every day helps a lot.",
+            "ياخذ وقت. التمرين كل يوم يعاون بزاف."
+          ],
+          [
+            "What about watching films?",
+            "والتفرج على الأفلام؟"
+          ],
+          [
+            "That's useful too. Being consistent matters most.",
+            "هذا مفيد بعد. الاستمرارية هي الأهم."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "أدوات التعريف المتقدمة",
+      "topic": "articles مع الأسماء المجردة",
+      "minutes": 12,
+      "goal": "تستخدم a/the أو بلا أداة مع الأسماء المجردة والعامة بشكل صحيح.",
+      "steps": [
+        {
+          "title": "بلا أداة للكلام العام",
+          "examples": [
+            {
+              "en": "Life is short.",
+              "ar": "الحياة قصيرة."
+            },
+            {
+              "en": "Education changes people.",
+              "ar": "التعليم يبدل الناس."
+            },
+            {
+              "en": "Money doesn't buy happiness.",
+              "ar": "الفلوس ما تشريش السعادة."
+            }
+          ],
+          "note": "الأسماء المجردة في الكلام العام بلا أداة: life, education, money.",
+          "quiz": {
+            "q": "___ is short, so enjoy it.",
+            "opts": [
+              "Life",
+              "The life",
+              "A life"
+            ],
+            "correct": 0,
+            "why": "الكلام العام بلا أداة: Life is short.",
+            "whyWrong": [
+              "صح: Life is short.",
+              "خطأ: the life تعني حياة معينة.",
+              "خطأ: a life تعني حياة واحدة محددة."
+            ]
+          }
+        },
+        {
+          "title": "the للتعريف",
+          "examples": [
+            {
+              "en": "The education I received was excellent.",
+              "ar": "التعليم اللي خذيتُه كان ممتاز."
+            },
+            {
+              "en": "The life of a sailor is hard.",
+              "ar": "حياة البحار صعبة."
+            },
+            {
+              "en": "The money you lent me was enough.",
+              "ar": "الفلوس اللي عيرتني كانت كفاية."
+            }
+          ],
+          "note": "لما نحدد أي تعليم أو أي حياة نستخدم the: the education I received.",
+          "quiz": {
+            "q": "___ education I received was excellent.",
+            "opts": [
+              "Education",
+              "The education",
+              "An education"
+            ],
+            "correct": 1,
+            "why": "التعريف بالجملة الوصلية يحتاج the.",
+            "whyWrong": [
+              "خطأ: education بلا أداة في كلام محدد غلط.",
+              "صح: The education I received.",
+              "خطأ: an education غلط هنا."
+            ]
+          }
+        },
+        {
+          "title": "a للوصف",
+          "examples": [
+            {
+              "en": "It was a difficult decision.",
+              "ar": "كان قرار صعب."
+            },
+            {
+              "en": "She has a good understanding of the market.",
+              "ar": "عندها فهم مليح للسوق."
+            },
+            {
+              "en": "That's an interesting idea.",
+              "ar": "هذي فكرة مثيرة."
+            }
+          ],
+          "note": "a/an مع الاسم المجرد اللي نوصفه بصفة: a difficult decision, a good understanding.",
+          "quiz": {
+            "q": "It was ___ difficult decision.",
+            "opts": [
+              "a",
+              "the",
+              "—"
+            ],
+            "correct": 0,
+            "why": "وصف بصفة يحتاج a: a difficult decision.",
+            "whyWrong": [
+              "صح: a difficult decision.",
+              "خطأ: the decision تعني قرار معروف.",
+              "خطأ: بلا أداة غلط مع اسم مفرد."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "freedom",
+          "ar": "حرية",
+          "example": "Freedom comes with responsibility.",
+          "exAr": "الحرية تجي مع مسؤولية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "justice",
+          "ar": "عدالة",
+          "example": "Justice takes time.",
+          "exAr": "العدالة تاخذ وقت.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "poverty",
+          "ar": "فقر",
+          "example": "Poverty is a global issue.",
+          "exAr": "الفقر قضية عالمية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "wealth",
+          "ar": "ثروة",
+          "example": "Wealth is not the same as happiness.",
+          "exAr": "الثروة مش نفس السعادة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "advancement",
+          "ar": "تطور",
+          "example": "Advancement depends on research.",
+          "exAr": "التطور يعتمد على البحث.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "wisdom",
+          "ar": "حكمة",
+          "example": "Wisdom comes with age.",
+          "exAr": "الحكمة تجي مع العمر.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "maturity",
+          "ar": "نضج",
+          "example": "Maturity is not about age.",
+          "exAr": "النضج مش مرتبط بالعمر.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "culture",
+          "ar": "ثقافة",
+          "example": "Culture shapes the way we speak.",
+          "exAr": "الثقافة تشكل طريقة كلامنا.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "Education is important, but the education you get at home shapes you more.",
+        "ar": "التعليم مهم، بس التعليم اللي تاخذه في البيت يشكلك أكثر."
+      },
+      "patterns": [
+        {
+          "en": "Money doesn't buy happiness.",
+          "ar": "الفلوس ما تشريش السعادة.",
+          "use": "تعطي رأي عام"
+        },
+        {
+          "en": "It was a difficult decision.",
+          "ar": "كان قرار صعب.",
+          "use": "توصف موقف"
+        }
+      ],
+      "dialogue": {
+        "title": "رأي في التعليم",
+        "desc": "تتناقشوا التعليم والفرص",
+        "lines": [
+          [
+            "Do you think education is the answer?",
+            "تشوف التعليم هو الحل؟"
+          ],
+          [
+            "Education helps, but the education you get at home shapes you more.",
+            "التعليم يعاون، بس التعليم اللي تاخذه في البيت يشكلك أكثر."
+          ],
+          [
+            "And money?",
+            "والفلوس؟"
+          ],
+          [
+            "Money doesn't buy happiness, but poverty limits choices.",
+            "الفلوس ما تشريش السعادة، بس الفقر يحد الخيارات."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "المقارنة والعلاقات النسبية",
+      "topic": "the more ... the more / twice as ... as",
+      "minutes": 12,
+      "goal": "تقارن بأسلوب متقدم يوضح العلاقة بين متغيرين.",
+      "steps": [
+        {
+          "title": "the more ... the more",
+          "examples": [
+            {
+              "en": "The more you practise, the better you become.",
+              "ar": "قد ما تمرن أكثر، تولي أحسن."
+            },
+            {
+              "en": "The harder I try, the less I succeed.",
+              "ar": "قد ما نحاول أكثر، أقل ما ننجح."
+            },
+            {
+              "en": "The more expensive it is, the better the quality.",
+              "ar": "قد ما يكون غالي، جودته أحسن."
+            }
+          ],
+          "note": "the + مقارنة ... the + مقارنة: علاقة طردية أو عكسية بين شيئين.",
+          "quiz": {
+            "q": "The more you practise, ___ you become.",
+            "opts": [
+              "the better",
+              "better",
+              "the good"
+            ],
+            "correct": 0,
+            "why": "التركيبة: the more ... the better.",
+            "whyWrong": [
+              "صح: the better you become.",
+              "خطأ: better بلا the غلط.",
+              "خطأ: the good ليست مقارنة."
+            ]
+          }
+        },
+        {
+          "title": "مضاعفات",
+          "examples": [
+            {
+              "en": "This flat is twice as big as mine.",
+              "ar": "هذي الشقة ضعف شقتي."
+            },
+            {
+              "en": "The trip took three times as long as we planned.",
+              "ar": "الرحلة خذت ثلاث أضعاف اللي خططنا."
+            },
+            {
+              "en": "It's half the price of the other one.",
+              "ar": "سعرها نص سعر الثانية."
+            }
+          ],
+          "note": "twice / three times / half + as ... as. half ما تاخذش as: half the price.",
+          "quiz": {
+            "q": "This flat is twice ___ big as mine.",
+            "opts": [
+              "as",
+              "more",
+              "than"
+            ],
+            "correct": 0,
+            "why": "التركيبة: twice as big as.",
+            "whyWrong": [
+              "صح: twice as big as.",
+              "خطأ: twice more big غلط.",
+              "خطأ: twice than غلط."
+            ]
+          }
+        },
+        {
+          "title": "التخفيف والتقوية",
+          "examples": [
+            {
+              "en": "It's by far the best option.",
+              "ar": "هو أحسن خيار بفارق كبير."
+            },
+            {
+              "en": "It's slightly cheaper than the other.",
+              "ar": "أرخص شوية من الثاني."
+            },
+            {
+              "en": "The situation is far more complicated.",
+              "ar": "الموقف معقد بزاف أكثر."
+            }
+          ],
+          "note": "by far مع التفضيل، far / slightly مع المقارنة.",
+          "quiz": {
+            "q": "It's by ___ the best option.",
+            "opts": [
+              "far",
+              "much",
+              "more"
+            ],
+            "correct": 0,
+            "why": "التركيبة: by far the best.",
+            "whyWrong": [
+              "صح: by far the best.",
+              "خطأ: by much غلط.",
+              "خطأ: by more غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "proportion",
+          "ar": "نسبة",
+          "example": "A large proportion of students work.",
+          "exAr": "نسبة كبيرة من الطلبة يشتغلوا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "rate",
+          "ar": "معدل",
+          "example": "The rate of change is increasing.",
+          "exAr": "معدل التغيير يزيد.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "figure",
+          "ar": "رقم",
+          "example": "The figures show a clear rise.",
+          "exAr": "الأرقام توضح زيادة واضحة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "decline",
+          "ar": "انخفاض",
+          "example": "There was a sharp decline in sales.",
+          "exAr": "كان انخفاض حاد في المبيعات.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "significant",
+          "ar": "مهم / ملحوظ",
+          "example": "There's a significant difference.",
+          "exAr": "في فرق ملحوظ.",
+          "category": "الصفات"
+        },
+        {
+          "en": "gradual",
+          "ar": "تدريجي",
+          "example": "It was a gradual improvement.",
+          "exAr": "كان تحسن تدريجي.",
+          "category": "الصفات"
+        },
+        {
+          "en": "roughly",
+          "ar": "تقريباً",
+          "example": "Roughly half agreed.",
+          "exAr": "تقريباً النص وافقوا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "double",
+          "ar": "ضعف",
+          "example": "The price doubled in a year.",
+          "exAr": "السعر ولّى ضعف في سنة.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "The more people use public transport, the less traffic we have.",
+        "ar": "قد ما الناس يستخدموا النقل العام أكثر، الزحمة تقل."
+      },
+      "patterns": [
+        {
+          "en": "The more you practise, the better you become.",
+          "ar": "قد ما تمرن أكثر، تولي أحسن.",
+          "use": "تربط متغيرين"
+        },
+        {
+          "en": "This flat is twice as big as mine.",
+          "ar": "هذي الشقة ضعف شقتي.",
+          "use": "تقارن بالمضاعف"
+        }
+      ],
+      "dialogue": {
+        "title": "أرقام ومقارنة",
+        "desc": "تقارنوا بيانات",
+        "lines": [
+          [
+            "How much did prices rise?",
+            "قداش زادت الأسعار؟"
+          ],
+          [
+            "Roughly double in two years.",
+            "تقريباً الضعف في سنتين."
+          ],
+          [
+            "That's a significant change.",
+            "هذا تبديل ملحوظ."
+          ],
+          [
+            "Yes, and the more it rises, the harder life gets.",
+            "أي، وقد ما تزيد، الحياة تصعب."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الغرض والتنازل",
+      "topic": "in order to / so as to / despite",
+      "minutes": 12,
+      "goal": "تشرح هدفك وتتنازل عن معلومة بأسلوب رسمي.",
+      "steps": [
+        {
+          "title": "الغرض",
+          "examples": [
+            {
+              "en": "I called in order to confirm the time.",
+              "ar": "كلمت باش نأكد الوقت."
+            },
+            {
+              "en": "She left early so as to avoid the traffic.",
+              "ar": "خرجت بكري باش تتجنب الزحمة."
+            },
+            {
+              "en": "We saved money in order to buy a car.",
+              "ar": "وفرنا فلوس باش نشروا عربية."
+            }
+          ],
+          "note": "in order to / so as to + مصدر للغرض الرسمي. النفي: in order not to.",
+          "quiz": {
+            "q": "I called in order ___ confirm the time.",
+            "opts": [
+              "to",
+              "for",
+              "that"
+            ],
+            "correct": 0,
+            "why": "in order to + مصدر.",
+            "whyWrong": [
+              "صح: in order to confirm.",
+              "خطأ: in order for confirm غلط.",
+              "خطأ: in order that تحتاج جملة كاملة."
+            ]
+          }
+        },
+        {
+          "title": "التنازل",
+          "examples": [
+            {
+              "en": "Despite the delay, we finished on time.",
+              "ar": "رغم التأخير، كمّلنا في الوقت."
+            },
+            {
+              "en": "In spite of the rain, the match continued.",
+              "ar": "رغم المطر، المباراة كملت."
+            },
+            {
+              "en": "Although it was expensive, we bought it.",
+              "ar": "مع إنه كان غالي، شريناه."
+            }
+          ],
+          "note": "despite / in spite of + اسم أو ing. although + جملة كاملة.",
+          "quiz": {
+            "q": "___ the delay, we finished on time.",
+            "opts": [
+              "Despite",
+              "Although",
+              "However"
+            ],
+            "correct": 0,
+            "why": "بعدها اسم (the delay)، فنستخدم Despite.",
+            "whyWrong": [
+              "صح: Despite the delay.",
+              "خطأ: Although تحتاج جملة.",
+              "خطأ: However ما تجيش قبل اسم."
+            ]
+          }
+        },
+        {
+          "title": "الغرض المنفي",
+          "examples": [
+            {
+              "en": "I left early in order not to miss the bus.",
+              "ar": "خرجت بكري باش ما تفوتنيش الحافلة."
+            },
+            {
+              "en": "She spoke slowly so as not to confuse us.",
+              "ar": "تكلمت ببطء باش ما تحيرناش."
+            },
+            {
+              "en": "We hid it so that he wouldn't worry.",
+              "ar": "خبيناه باش ما يقلقش."
+            }
+          ],
+          "note": "in order not to / so as not to + مصدر. أو so that + جملة.",
+          "quiz": {
+            "q": "I left early in order ___ miss the bus.",
+            "opts": [
+              "not to",
+              "to not",
+              "don't"
+            ],
+            "correct": 0,
+            "why": "الغرض المنفي: in order not to + مصدر.",
+            "whyWrong": [
+              "صح: in order not to miss.",
+              "خطأ: in order to not أقل قياسية.",
+              "خطأ: don't miss غلط هنا."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "aim",
+          "ar": "هدف",
+          "example": "The aim of the visit was clear.",
+          "exAr": "هدف الزيارة كان واضح.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "motive",
+          "ar": "دافع",
+          "example": "His motive was simple.",
+          "exAr": "دافعه كان بسيط.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "obstacle",
+          "ar": "عائق",
+          "example": "The main obstacle is the cost.",
+          "exAr": "العائق الأساسي هو التكلفة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "objective",
+          "ar": "هدف",
+          "example": "Our objective is clear.",
+          "exAr": "هدفنا واضح.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "regardless",
+          "ar": "بغض النظر",
+          "example": "Regardless of the cost, we'll do it.",
+          "exAr": "بغض النظر على التكلفة، باش نديروه.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "prevent",
+          "ar": "يمنع",
+          "example": "Good planning prevents problems.",
+          "exAr": "التخطيط المليح يمنع المشاكل.",
+          "category": "أفعال"
+        },
+        {
+          "en": "attain",
+          "ar": "يبلغ",
+          "example": "We attained our objective.",
+          "exAr": "بلغنا هدفنا.",
+          "category": "أفعال"
+        },
+        {
+          "en": "priority",
+          "ar": "أولوية",
+          "example": "Safety is our first priority.",
+          "exAr": "السلامة أولويتنا الأولى.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "In order to avoid the traffic, we left early, and despite the rain we arrived on time.",
+        "ar": "باش نتجنبوا الزحمة، خرجنا بكري، ورغم المطر وصلنا في الوقت."
+      },
+      "patterns": [
+        {
+          "en": "I called in order to confirm the time.",
+          "ar": "كلمت باش نأكد الوقت.",
+          "use": "تشرح الغرض"
+        },
+        {
+          "en": "Despite the delay, we finished on time.",
+          "ar": "رغم التأخير، كمّلنا في الوقت.",
+          "use": "تعترف بعائق وتكمل"
+        }
+      ],
+      "dialogue": {
+        "title": "خطة عمل",
+        "desc": "تشرحوا الغرض والعوائق",
+        "lines": [
+          [
+            "Why did you change the plan?",
+            "علاش بدلتوا الخطة؟"
+          ],
+          [
+            "In order to avoid the extra cost.",
+            "باش نتجنبوا التكلفة الزايدة."
+          ],
+          [
+            "And the deadline?",
+            "والموعد النهائي؟"
+          ],
+          [
+            "Despite the changes, we'll finish on time.",
+            "رغم التبديلات، باش نكمّلوا في الوقت."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الاقتصاد والعمل",
+      "topic": "مفردات الاقتصاد والأعمال",
+      "minutes": 13,
+      "goal": "تتكلم عن الاقتصاد والسوق والشغل بمصطلحات دقيقة.",
+      "steps": [
+        {
+          "title": "السوق",
+          "examples": [
+            {
+              "en": "Prices have risen sharply this year.",
+              "ar": "الأسعار زادت بحدة هذا العام."
+            },
+            {
+              "en": "Demand for housing is growing.",
+              "ar": "الطلب على السكن يزيد."
+            },
+            {
+              "en": "The market is very competitive.",
+              "ar": "السوق تنافسي بزاف."
+            }
+          ],
+          "note": "rise / fall للأسعار، demand for + اسم، competitive للسوق.",
+          "quiz": {
+            "q": "Demand ___ housing is growing.",
+            "opts": [
+              "of",
+              "for",
+              "on"
+            ],
+            "correct": 1,
+            "why": "التركيبة: demand for.",
+            "whyWrong": [
+              "خطأ: demand of غلط.",
+              "صح: demand for housing.",
+              "خطأ: demand on غلط."
+            ]
+          }
+        },
+        {
+          "title": "الشغل",
+          "examples": [
+            {
+              "en": "The company hired twenty new employees.",
+              "ar": "الشركة وظفت عشرين موظف جديد."
+            },
+            {
+              "en": "Unemployment fell last quarter.",
+              "ar": "البطالة طاحت الربع الأخير."
+            },
+            {
+              "en": "They offered him a permanent contract.",
+              "ar": "عرضوا عليه عقد دائم."
+            }
+          ],
+          "note": "hire / employ للتوظيف، unemployment البطالة، permanent / temporary contract.",
+          "quiz": {
+            "q": "The company ___ twenty new employees.",
+            "opts": [
+              "hired",
+              "rented",
+              "employed to"
+            ],
+            "correct": 0,
+            "why": "hire = يوظف.",
+            "whyWrong": [
+              "صح: hired employees.",
+              "خطأ: rented للمكان.",
+              "خطأ: employed to غلط."
+            ]
+          }
+        },
+        {
+          "title": "الاستثمار",
+          "examples": [
+            {
+              "en": "The government invested in infrastructure.",
+              "ar": "الحكومة استثمرت في البنية التحتية."
+            },
+            {
+              "en": "Small businesses need support.",
+              "ar": "الشركات الصغيرة تحتاج دعم."
+            },
+            {
+              "en": "The economy is recovering slowly.",
+              "ar": "الاقتصاد يتعافى ببطء."
+            }
+          ],
+          "note": "invest in، support، recover. كلمات أساسية في أخبار الاقتصاد.",
+          "quiz": {
+            "q": "The government invested ___ infrastructure.",
+            "opts": [
+              "on",
+              "in",
+              "at"
+            ],
+            "correct": 1,
+            "why": "التركيبة: invest in.",
+            "whyWrong": [
+              "خطأ: invest on غلط.",
+              "صح: invested in infrastructure.",
+              "خطأ: invest at غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "inflation",
+          "ar": "تضخم",
+          "example": "Inflation reached ten percent.",
+          "exAr": "التضخم وصل عشرة بالمئة.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "economy",
+          "ar": "اقتصاد",
+          "example": "The economy is growing.",
+          "exAr": "الاقتصاد ينمو.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "investment",
+          "ar": "استثمار",
+          "example": "Foreign investment is welcome.",
+          "exAr": "الاستثمار الأجنبي مرحب بيه.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "revenue",
+          "ar": "إيرادات",
+          "example": "Revenue rose by five percent.",
+          "exAr": "الإيرادات زادت خمسة بالمئة.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "profit",
+          "ar": "ربح",
+          "example": "The company made a small profit.",
+          "exAr": "الشركة عملت ربح صغير.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "loss",
+          "ar": "خسارة",
+          "example": "They reported a big loss.",
+          "exAr": "أعلنوا خسارة كبيرة.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "tax",
+          "ar": "ضريبة",
+          "example": "Taxes will rise next year.",
+          "exAr": "الضرايب باش تزيد العام الجاي.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "wages",
+          "ar": "أجور",
+          "example": "Wages have not changed.",
+          "exAr": "الأجور ما تبدلتش.",
+          "category": "الاقتصاد"
+        }
+      ],
+      "listening": {
+        "en": "Inflation has risen, wages haven't changed, and demand for housing is still growing.",
+        "ar": "التضخم زاد، الأجور ما تبدلتش، والطلب على السكن مازال يزيد."
+      },
+      "patterns": [
+        {
+          "en": "Prices have risen sharply this year.",
+          "ar": "الأسعار زادت بحدة هذا العام.",
+          "use": "تحكي عن تغير اقتصادي"
+        },
+        {
+          "en": "The government invested in infrastructure.",
+          "ar": "الحكومة استثمرت في البنية التحتية.",
+          "use": "تذكر قرار اقتصادي"
+        }
+      ],
+      "dialogue": {
+        "title": "أخبار الاقتصاد",
+        "desc": "تتناقشوا أخبار اقتصادية",
+        "lines": [
+          [
+            "Did you read the news about inflation?",
+            "قريت الخبر على التضخم؟"
+          ],
+          [
+            "Yes. Prices have risen sharply, and wages haven't changed.",
+            "أي. الأسعار زادت بحدة، والأجور ما تبدلتش."
+          ],
+          [
+            "What should the government do?",
+            "شن لازم تدير الحكومة؟"
+          ],
+          [
+            "Invest in small businesses and support wages.",
+            "تستثمر في الشركات الصغيرة وتدعم الأجور."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الإعلام والإعلان",
+      "topic": "تحليل الرسائل الإعلامية",
+      "minutes": 12,
+      "goal": "تحلل خبر أو إعلان وتفرّق بين الحقيقة والرأي.",
+      "steps": [
+        {
+          "title": "الحقيقة والرأي",
+          "examples": [
+            {
+              "en": "The report claims that prices will fall.",
+              "ar": "التقرير يزعم إن الأسعار باش تطيح."
+            },
+            {
+              "en": "According to the survey, most people agree.",
+              "ar": "حسب الاستطلاع، أغلب الناس يوافقوا."
+            },
+            {
+              "en": "In my view, the headline is misleading.",
+              "ar": "في رأيي، العنوان مضلل."
+            }
+          ],
+          "note": "claims / according to / in my view: أدوات تفصل بين المعلومة والرأي.",
+          "quiz": {
+            "q": "___ the survey, most people agree.",
+            "opts": [
+              "According to",
+              "Because of",
+              "In spite of"
+            ],
+            "correct": 0,
+            "why": "التركيبة: according to + مصدر المعلومة.",
+            "whyWrong": [
+              "صح: According to the survey.",
+              "خطأ: because of للسبب.",
+              "خطأ: in spite of للتنازل."
+            ]
+          }
+        },
+        {
+          "title": "الإعلان",
+          "examples": [
+            {
+              "en": "The advert targets young people.",
+              "ar": "الإعلان يستهدف الشباب."
+            },
+            {
+              "en": "It exaggerates the benefits.",
+              "ar": "يبالغ في الفوائد."
+            },
+            {
+              "en": "The price is hidden in small print.",
+              "ar": "السعر مخبي في الخط الصغير."
+            }
+          ],
+          "note": "target / exaggerate / small print: مصطلحات تحليل الإعلانات.",
+          "quiz": {
+            "q": "The advert ___ young people.",
+            "opts": [
+              "targets",
+              "aims",
+              "points"
+            ],
+            "correct": 0,
+            "why": "target = يستهدف.",
+            "whyWrong": [
+              "صح: targets young people.",
+              "خطأ: aims يحتاج at.",
+              "خطأ: points يحتاج to."
+            ]
+          }
+        },
+        {
+          "title": "المصداقية",
+          "examples": [
+            {
+              "en": "The source is not reliable.",
+              "ar": "المصدر مش موثوق."
+            },
+            {
+              "en": "The story was shared widely.",
+              "ar": "الخبر انتشر بزاف."
+            },
+            {
+              "en": "It turned out to be false.",
+              "ar": "طلع كاذب."
+            }
+          ],
+          "note": "reliable / widely / turn out to be: كلمات تقييم المصداقية.",
+          "quiz": {
+            "q": "The source is not ___ .",
+            "opts": [
+              "reliable",
+              "rely",
+              "reliably"
+            ],
+            "correct": 0,
+            "why": "بعد is نستخدم الصفة: reliable.",
+            "whyWrong": [
+              "صح: not reliable.",
+              "خطأ: rely فعل.",
+              "خطأ: reliably ظرف."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "caption",
+          "ar": "تعليق مصوّر",
+          "example": "The caption explains the photo.",
+          "exAr": "التعليق يشرح الصورة.",
+          "category": "الإعلام"
+        },
+        {
+          "en": "advert",
+          "ar": "إعلان",
+          "example": "The advert was everywhere.",
+          "exAr": "الإعلان كان في كل مكان.",
+          "category": "الإعلام"
+        },
+        {
+          "en": "viewership",
+          "ar": "عدد المشاهدين",
+          "example": "Viewership doubled this year.",
+          "exAr": "عدد المشاهدين تضاعف هذا العام.",
+          "category": "الإعلام"
+        },
+        {
+          "en": "bias",
+          "ar": "تحيّز",
+          "example": "The report shows a clear bias.",
+          "exAr": "التقرير يوضح تحيّز واضح.",
+          "category": "الإعلام"
+        },
+        {
+          "en": "misleading",
+          "ar": "مضلل",
+          "example": "That number is misleading.",
+          "exAr": "ذلك الرقم مضلل.",
+          "category": "الصفات"
+        },
+        {
+          "en": "credible",
+          "ar": "ذو مصداقية",
+          "example": "The witness is credible.",
+          "exAr": "الشاهد ذو مصداقية.",
+          "category": "الصفات"
+        },
+        {
+          "en": "survey",
+          "ar": "استطلاع",
+          "example": "The survey covered 500 people.",
+          "exAr": "الاستطلاع شمل 500 شخص.",
+          "category": "الإعلام"
+        },
+        {
+          "en": "coverage",
+          "ar": "تغطية",
+          "example": "The coverage was balanced.",
+          "exAr": "التغطية كانت متوازنة.",
+          "category": "الإعلام"
+        }
+      ],
+      "listening": {
+        "en": "According to the survey, most people don't trust the headline, and they think the advert is misleading.",
+        "ar": "حسب الاستطلاع، أغلب الناس ما يثقوش في العنوان، ويشوفوا الإعلان مضلل."
+      },
+      "patterns": [
+        {
+          "en": "According to the survey, most people agree.",
+          "ar": "حسب الاستطلاع، أغلب الناس يوافقوا.",
+          "use": "تنقل معلومة من مصدر"
+        },
+        {
+          "en": "In my view, the headline is misleading.",
+          "ar": "في رأيي، العنوان مضلل.",
+          "use": "تعطي رأيك في خبر"
+        }
+      ],
+      "dialogue": {
+        "title": "خبر وإعلان",
+        "desc": "تحللوا خبر وإعلان",
+        "lines": [
+          [
+            "Did you see that advert?",
+            "شفت ذلك الإعلان؟"
+          ],
+          [
+            "Yes. It targets young people and exaggerates the benefits.",
+            "أي. يستهدف الشباب ويبالغ في الفوائد."
+          ],
+          [
+            "And the price is in small print.",
+            "والسعر في الخط الصغير."
+          ],
+          [
+            "Exactly. According to the survey, most people don't trust it.",
+            "بالضبط. حسب الاستطلاع، أغلب الناس ما يثقوش فيه."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "العلوم والتكنولوجيا",
+      "topic": "شرح فكرة علمية ببساطة",
+      "minutes": 12,
+      "goal": "تشرح فكرة تقنية أو علمية وتناقش فوائدها ومخاطرها.",
+      "steps": [
+        {
+          "title": "شرح الفكرة",
+          "examples": [
+            {
+              "en": "This app allows users to track their spending.",
+              "ar": "هذا التطبيق يسمح للمستخدمين يتابعوا مصاريفهم."
+            },
+            {
+              "en": "The device works by measuring your heart rate.",
+              "ar": "الجهاز يشتغل بقياس نبضك."
+            },
+            {
+              "en": "It's designed to save time.",
+              "ar": "مصمم باش يوفر وقت."
+            }
+          ],
+          "note": "allow + شخص + to، works by + ing، be designed to + مصدر.",
+          "quiz": {
+            "q": "This app allows users ___ their spending.",
+            "opts": [
+              "track",
+              "to track",
+              "tracking"
+            ],
+            "correct": 1,
+            "why": "allow + مفعول + to + مصدر.",
+            "whyWrong": [
+              "خطأ: allows users track غلط.",
+              "صح: to track.",
+              "خطأ: tracking غلط."
+            ]
+          }
+        },
+        {
+          "title": "الفوائد والمخاطر",
+          "examples": [
+            {
+              "en": "The main benefit is efficiency.",
+              "ar": "الفائدة الأساسية هي الكفاءة."
+            },
+            {
+              "en": "One risk is the loss of privacy.",
+              "ar": "خطر من الخاطر هو فقدان الخصوصية."
+            },
+            {
+              "en": "It could replace some jobs.",
+              "ar": "يمكن يستبدل شوية وظائف."
+            }
+          ],
+          "note": "benefit / risk / replace: مفردات النقاش التقني.",
+          "quiz": {
+            "q": "One risk is the loss ___ privacy.",
+            "opts": [
+              "of",
+              "for",
+              "in"
+            ],
+            "correct": 0,
+            "why": "التركيبة: the loss of privacy.",
+            "whyWrong": [
+              "صح: loss of privacy.",
+              "خطأ: loss for غلط.",
+              "خطأ: loss in غلط هنا."
+            ]
+          }
+        },
+        {
+          "title": "الرأي المتوازن",
+          "examples": [
+            {
+              "en": "On the one hand, it saves time; on the other hand, it costs money.",
+              "ar": "من جهة يوفر وقت؛ من جهة ثانية يكلف فلوس."
+            },
+            {
+              "en": "While it's useful, it isn't perfect.",
+              "ar": "مع إنه مفيد، مش كامل."
+            },
+            {
+              "en": "It depends on how we use it.",
+              "ar": "يعتمد على كيف نستخدموه."
+            }
+          ],
+          "note": "on the one hand / on the other hand للتوازن، while للتنازل.",
+          "quiz": {
+            "q": "On the one hand it's fast; on the other ___ it's expensive.",
+            "opts": [
+              "hand",
+              "side",
+              "way"
+            ],
+            "correct": 0,
+            "why": "التركيبة: on the other hand.",
+            "whyWrong": [
+              "صح: on the other hand.",
+              "خطأ: on the other side معناها مكاني.",
+              "خطأ: on the other way غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "innovation",
+          "ar": "ابتكار",
+          "example": "Innovation drives growth.",
+          "exAr": "الابتكار يحرك النمو.",
+          "category": "التكنولوجيا"
+        },
+        {
+          "en": "artificial",
+          "ar": "اصطناعي",
+          "example": "Artificial intelligence is changing work.",
+          "exAr": "الذكاء الاصطناعي يبدل الشغل.",
+          "category": "التكنولوجيا"
+        },
+        {
+          "en": "efficiency",
+          "ar": "كفاءة",
+          "example": "Efficiency improved after the change.",
+          "exAr": "الكفاءة تحسنت بعد التبديل.",
+          "category": "التكنولوجيا"
+        },
+        {
+          "en": "replace",
+          "ar": "يستبدل",
+          "example": "Machines can't replace teachers.",
+          "exAr": "الماكينات ما تقدرش تستبدل الأساتذة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "confidentiality",
+          "ar": "سرية",
+          "example": "Confidentiality must be protected.",
+          "exAr": "السرية لازم تتحمى.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "dependable",
+          "ar": "يُعتمد عليه",
+          "example": "The system is dependable.",
+          "exAr": "النظام يُعتمد عليه.",
+          "category": "الصفات"
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "example": "The data is stored safely.",
+          "exAr": "البيانات محفوظة بأمان.",
+          "category": "التكنولوجيا"
+        },
+        {
+          "en": "experiment",
+          "ar": "تجربة علمية",
+          "example": "The experiment failed twice.",
+          "exAr": "التجربة فشلت مرتين.",
+          "category": "التكنولوجيا"
+        }
+      ],
+      "listening": {
+        "en": "The device is designed to save time, but one risk is the loss of privacy.",
+        "ar": "الجهاز مصمم يوفر وقت، بس خطر من الخاطر هو فقدان الخصوصية."
+      },
+      "patterns": [
+        {
+          "en": "This app allows users to track their spending.",
+          "ar": "هذا التطبيق يسمح للمستخدمين يتابعوا مصاريفهم.",
+          "use": "تشرح وظيفة تطبيق"
+        },
+        {
+          "en": "On the one hand it saves time; on the other hand it costs money.",
+          "ar": "من جهة يوفر وقت؛ من جهة ثانية يكلف فلوس.",
+          "use": "تعطي رأي متوازن"
+        }
+      ],
+      "dialogue": {
+        "title": "نقاش تقني",
+        "desc": "تناقشوا فائدة ومخاطر تطبيق",
+        "lines": [
+          [
+            "Do you use the new app?",
+            "تستخدم التطبيق الجديد؟"
+          ],
+          [
+            "Yes. It allows me to track my spending easily.",
+            "أي. يسمح لي نتابع مصاريفي بسهولة."
+          ],
+          [
+            "Isn't privacy a problem?",
+            "الخصوصية مش مشكلة؟"
+          ],
+          [
+            "On the one hand it's convenient; on the other hand, the data is stored online.",
+            "من جهة مريح؛ من جهة ثانية، البيانات محفوظة أونلاين."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "أفعال مع حروف الجر",
+      "topic": "dependent prepositions",
+      "minutes": 12,
+      "goal": "تحفظ الحرف الصح مع الفعل والصفة وتستخدمهم بثقة.",
+      "steps": [
+        {
+          "title": "أفعال ثابتة",
+          "examples": [
+            {
+              "en": "It depends on the weather.",
+              "ar": "يعتمد على الجو."
+            },
+            {
+              "en": "We're looking forward to the holiday.",
+              "ar": "نتطلعوا للعطلة."
+            },
+            {
+              "en": "He apologised for being late.",
+              "ar": "اعتذر على التأخير."
+            }
+          ],
+          "note": "depend on / look forward to / apologise for: الحرف جزء من الفعل، ما يتبدلش.",
+          "quiz": {
+            "q": "It depends ___ the weather.",
+            "opts": [
+              "of",
+              "on",
+              "in"
+            ],
+            "correct": 1,
+            "why": "التركيبة: depend on.",
+            "whyWrong": [
+              "خطأ: depend of غلط.",
+              "صح: depends on.",
+              "خطأ: depend in غلط."
+            ]
+          }
+        },
+        {
+          "title": "صفات مع حروف",
+          "examples": [
+            {
+              "en": "I'm worried about the exam.",
+              "ar": "قلقان على الامتحان."
+            },
+            {
+              "en": "She's responsible for the budget.",
+              "ar": "هي مسؤولة على الميزانية."
+            },
+            {
+              "en": "They're interested in history.",
+              "ar": "مهتمين بالتاريخ."
+            }
+          ],
+          "note": "worried about / responsible for / interested in: الصفة تجي مع حرف ثابت.",
+          "quiz": {
+            "q": "I'm worried ___ the exam.",
+            "opts": [
+              "about",
+              "of",
+              "on"
+            ],
+            "correct": 0,
+            "why": "التركيبة: worried about.",
+            "whyWrong": [
+              "صح: worried about.",
+              "خطأ: worried of غلط.",
+              "خطأ: worried on غلط."
+            ]
+          }
+        },
+        {
+          "title": "حرف يبدل المعنى",
+          "examples": [
+            {
+              "en": "I'm thinking about moving.",
+              "ar": "نفكر ننتقل."
+            },
+            {
+              "en": "I'm thinking of a name.",
+              "ar": "نفكر في اسم."
+            },
+            {
+              "en": "She agreed to the plan.",
+              "ar": "وافقت على الخطة."
+            }
+          ],
+          "note": "think about = يفكر في موضوع، think of = يتذكر أو يقترح. agree to للخطة، agree with للشخص.",
+          "quiz": {
+            "q": "She agreed ___ the plan.",
+            "opts": [
+              "with",
+              "to",
+              "on"
+            ],
+            "correct": 1,
+            "why": "agree to + خطة أو اقتراح.",
+            "whyWrong": [
+              "خطأ: agree with للشخص.",
+              "صح: agreed to the plan.",
+              "خطأ: agree on للموضوع المتفق عليه بين طرفين."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "complain about",
+          "ar": "يشكي من",
+          "example": "They complained about the noise.",
+          "exAr": "شكوا من الضجة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "suffer from",
+          "ar": "يعاني من",
+          "example": "He suffers from headaches.",
+          "exAr": "يعاني من صداع.",
+          "category": "أفعال"
+        },
+        {
+          "en": "belong to",
+          "ar": "ينتمي إلى",
+          "example": "This bag belongs to Sara.",
+          "exAr": "هذي الشنطة لسارة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "rely on",
+          "ar": "يعتمد على",
+          "example": "We rely on public transport.",
+          "exAr": "نعتمدوا على النقل العام.",
+          "category": "أفعال"
+        },
+        {
+          "en": "focus on",
+          "ar": "يركز على",
+          "example": "Focus on the main idea.",
+          "exAr": "ركز على الفكرة الأساسية.",
+          "category": "أفعال"
+        },
+        {
+          "en": "capable of",
+          "ar": "قادر على",
+          "example": "She's capable of doing it alone.",
+          "exAr": "هي قادرة تديرها وحدها.",
+          "category": "الصفات"
+        },
+        {
+          "en": "aware of",
+          "ar": "واعي بـ",
+          "example": "I'm aware of the risk.",
+          "exAr": "أنا واعي بالخطر.",
+          "category": "الصفات"
+        },
+        {
+          "en": "similar to",
+          "ar": "مشابه لـ",
+          "example": "This is similar to the other one.",
+          "exAr": "هذا مشابه للثاني.",
+          "category": "الصفات"
+        }
+      ],
+      "listening": {
+        "en": "It depends on the price, and I'm worried about the delivery time.",
+        "ar": "يعتمد على السعر، وأنا قلقان على وقت التوصيل."
+      },
+      "patterns": [
+        {
+          "en": "It depends on the weather.",
+          "ar": "يعتمد على الجو.",
+          "use": "تربط قرار بشرط"
+        },
+        {
+          "en": "I'm worried about the exam.",
+          "ar": "قلقان على الامتحان.",
+          "use": "تعبّر عن قلق"
+        }
+      ],
+      "dialogue": {
+        "title": "قرار مشترك",
+        "desc": "تتناقشوا قرار بالتفاصيل",
+        "lines": [
+          [
+            "Shall we go on Friday?",
+            "نمشوا الجمعة؟"
+          ],
+          [
+            "It depends on the weather.",
+            "يعتمد على الجو."
+          ],
+          [
+            "Are you worried about the drive?",
+            "قلقان على المشوار؟"
+          ],
+          [
+            "A bit. I'm not used to driving at night.",
+            "شوية. ما نيش متعود نسوق في الليل."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الوصف الدقيق",
+      "topic": "ترتيب الصفات والصفات المركبة",
+      "minutes": 12,
+      "goal": "توصف شي بدقة وبترتيب صحيح للصفات.",
+      "steps": [
+        {
+          "title": "ترتيب الصفات",
+          "examples": [
+            {
+              "en": "It's a small old wooden table.",
+              "ar": "هي طاولة خشبية قديمة صغيرة."
+            },
+            {
+              "en": "She bought a beautiful long red dress.",
+              "ar": "شرت فستان أحمر طويل جميل."
+            },
+            {
+              "en": "We stayed in a lovely little hotel.",
+              "ar": "قعدنا في فندق صغير جميل."
+            }
+          ],
+          "note": "الترتيب المعتاد: رأي ← حجم ← عمر ← لون ← مادة ← اسم: lovely little old red wooden.",
+          "quiz": {
+            "q": "It's a ___ table.",
+            "opts": [
+              "small old wooden",
+              "wooden old small",
+              "old wooden small"
+            ],
+            "correct": 0,
+            "why": "الترتيب: حجم ← عمر ← مادة.",
+            "whyWrong": [
+              "صح: small old wooden.",
+              "خطأ: wooden old small ترتيب مقلوب.",
+              "خطأ: old wooden small ترتيب مقلوب."
+            ]
+          }
+        },
+        {
+          "title": "صفات مركبة",
+          "examples": [
+            {
+              "en": "He's a well-known writer.",
+              "ar": "هو كاتب معروف."
+            },
+            {
+              "en": "It was a last-minute decision.",
+              "ar": "كان قرار في آخر لحظة."
+            },
+            {
+              "en": "She's a hard-working student.",
+              "ar": "هي طالبة مجتهدة."
+            }
+          ],
+          "note": "الصفات المركبة فيها شرطة: well-known, last-minute, hard-working، وما تاخذش جمع.",
+          "quiz": {
+            "q": "It was a ___ decision.",
+            "opts": [
+              "last-minute",
+              "last minutes",
+              "last minute's"
+            ],
+            "correct": 0,
+            "why": "الصفة المركبة بالشرطة: last-minute.",
+            "whyWrong": [
+              "صح: a last-minute decision.",
+              "خطأ: last minutes غلط كصفة.",
+              "خطأ: last minute's ملكية، مش صفة."
+            ]
+          }
+        },
+        {
+          "title": "التوصيف بالمصدر",
+          "examples": [
+            {
+              "en": "It's a book worth reading.",
+              "ar": "هو كتاب يستاهل القراية."
+            },
+            {
+              "en": "It's a difficult problem to solve.",
+              "ar": "هي مشكلة صعبة الحل."
+            },
+            {
+              "en": "He's easy to work with.",
+              "ar": "سهل تشتغل معاه."
+            }
+          ],
+          "note": "صيغ الوصف: worth + ing، صفة + to + مصدر، easy to work with.",
+          "quiz": {
+            "q": "He's easy to work ___ .",
+            "opts": [
+              "with",
+              "for",
+              "by"
+            ],
+            "correct": 0,
+            "why": "التركيبة: easy to work with.",
+            "whyWrong": [
+              "صح: work with.",
+              "خطأ: work for = يشتغل عند.",
+              "خطأ: work by غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "elegant",
+          "ar": "أنيق",
+          "example": "She wore an elegant dress.",
+          "exAr": "لبست فستان أنيق.",
+          "category": "الصفات"
+        },
+        {
+          "en": "shabby",
+          "ar": "مهترئ",
+          "example": "The building looks shabby.",
+          "exAr": "المبنى يبان مهترئ.",
+          "category": "الصفات"
+        },
+        {
+          "en": "sturdy",
+          "ar": "متين",
+          "example": "It's a sturdy table.",
+          "exAr": "هي طاولة متينة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "narrow",
+          "ar": "ضيق",
+          "example": "The street is very narrow.",
+          "exAr": "الشارع ضيق بزاف.",
+          "category": "الصفات"
+        },
+        {
+          "en": "roomy",
+          "ar": "فسيح",
+          "example": "The flat is roomy and bright.",
+          "exAr": "الشقة فسيحة ومضية.",
+          "category": "الصفات"
+        },
+        {
+          "en": "handmade",
+          "ar": "مصنوع يدوياً",
+          "example": "These are handmade shoes.",
+          "exAr": "هذا صباط مصنوع يدوياً.",
+          "category": "الصفات"
+        },
+        {
+          "en": "faded",
+          "ar": "باهت",
+          "example": "The curtains are faded.",
+          "exAr": "الستائر باهتة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "smooth",
+          "ar": "ناعم",
+          "example": "The surface is smooth.",
+          "exAr": "السطح ناعم.",
+          "category": "الصفات"
+        }
+      ],
+      "listening": {
+        "en": "We rented a lovely little old house with a narrow garden.",
+        "ar": "كريينا بيت صغير قديم جميل بحديقة ضيقة."
+      },
+      "patterns": [
+        {
+          "en": "It's a small old wooden table.",
+          "ar": "هي طاولة خشبية قديمة صغيرة.",
+          "use": "توصف شي بترتيب صحيح"
+        },
+        {
+          "en": "It's a book worth reading.",
+          "ar": "هو كتاب يستاهل القراية.",
+          "use": "توصي بشي"
+        }
+      ],
+      "dialogue": {
+        "title": "وصف بيت",
+        "desc": "توصفوا بيت شفتوه",
+        "lines": [
+          [
+            "What was the house like?",
+            "كيف كان البيت؟"
+          ],
+          [
+            "It was a lovely little old house with a narrow garden.",
+            "كان بيت صغير قديم جميل بحديقة ضيقة."
+          ],
+          [
+            "Was it expensive?",
+            "كان غالي؟"
+          ],
+          [
+            "Surprisingly cheap, but the furniture was shabby.",
+            "رخيص بشكل مفاجئ، بس الأثاث كان مهترئ."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الصحة النفسية",
+      "topic": "التوتر والراحة",
+      "minutes": 12,
+      "goal": "تتكلم عن التوتر والراحة وتنصح بأساليب مفيدة.",
+      "steps": [
+        {
+          "title": "وصف الحالة",
+          "examples": [
+            {
+              "en": "I've been feeling stressed lately.",
+              "ar": "نحس روحي متوتر مؤخراً."
+            },
+            {
+              "en": "He finds it hard to switch off.",
+              "ar": "صعب عليه يفصل ذهنه عن الشغل."
+            },
+            {
+              "en": "She's under a lot of pressure.",
+              "ar": "هي تحت ضغط كبير."
+            }
+          ],
+          "note": "feel stressed / switch off / under pressure: تعبيرات شائعة للتوتر.",
+          "quiz": {
+            "q": "She's ___ a lot of pressure.",
+            "opts": [
+              "under",
+              "in",
+              "on"
+            ],
+            "correct": 0,
+            "why": "التركيبة: under pressure.",
+            "whyWrong": [
+              "صح: under pressure.",
+              "خطأ: in pressure غلط.",
+              "خطأ: on pressure غلط."
+            ]
+          }
+        },
+        {
+          "title": "النصيحة",
+          "examples": [
+            {
+              "en": "It might help to take regular breaks.",
+              "ar": "يمكن يعاون تاخذ راحات منتظمة."
+            },
+            {
+              "en": "You should try to get some fresh air.",
+              "ar": "لازم تحاول تاخذ هوا نقي."
+            },
+            {
+              "en": "Have you considered talking to someone?",
+              "ar": "فكرت تحكي مع حد؟"
+            }
+          ],
+          "note": "it might help to، should try to، have you considered + ing: نصائح متنوعة ولبقة.",
+          "quiz": {
+            "q": "Have you considered ___ to someone?",
+            "opts": [
+              "talk",
+              "talking",
+              "to talk"
+            ],
+            "correct": 1,
+            "why": "بعد consider الفعل ياخذ ing.",
+            "whyWrong": [
+              "خطأ: considered talk غلط.",
+              "صح: considered talking.",
+              "خطأ: considered to talk غلط."
+            ]
+          }
+        },
+        {
+          "title": "التوازن",
+          "examples": [
+            {
+              "en": "It's important to keep a balance.",
+              "ar": "مهم تحافظ على توازن."
+            },
+            {
+              "en": "I've started going to bed earlier.",
+              "ar": "بديت نرقد بكري."
+            },
+            {
+              "en": "I make sure I see my friends.",
+              "ar": "نتأكد إني نشوف أصحابي."
+            }
+          ],
+          "note": "keep a balance، start + ing، make sure + جملة.",
+          "quiz": {
+            "q": "I've started ___ to bed earlier.",
+            "opts": [
+              "go",
+              "going",
+              "to go"
+            ],
+            "correct": 1,
+            "why": "start + ing شائعة جداً: started going.",
+            "whyWrong": [
+              "خطأ: started go غلط.",
+              "صح: started going.",
+              "خطأ: started to go صح بس مش الأنسب هنا."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "tension",
+          "ar": "توتر",
+          "example": "Tension builds up over weeks.",
+          "exAr": "التوتر يتراكم على مدى أسابيع.",
+          "category": "الصحة"
+        },
+        {
+          "en": "wellbeing",
+          "ar": "رفاهية صحية",
+          "example": "Sleep is essential for wellbeing.",
+          "exAr": "النوم ضروري للرفاهية.",
+          "category": "الصحة"
+        },
+        {
+          "en": "overwhelmed",
+          "ar": "غارق / مغلوب",
+          "example": "I felt overwhelmed by the work.",
+          "exAr": "حسيت روحي غارق في الشغل.",
+          "category": "المشاعر"
+        },
+        {
+          "en": "therapy",
+          "ar": "علاج نفسي",
+          "example": "Therapy helped him a lot.",
+          "exAr": "العلاج النفسي عاونه بزاف.",
+          "category": "الصحة"
+        },
+        {
+          "en": "supportive",
+          "ar": "داعم",
+          "example": "My family is very supportive.",
+          "exAr": "عايلتي داعمة بزاف.",
+          "category": "الصفات"
+        },
+        {
+          "en": "bedtime",
+          "ar": "وقت النوم",
+          "example": "A fixed bedtime improves sleep.",
+          "exAr": "وقت نوم ثابت يحسن النوم.",
+          "category": "الصحة"
+        },
+        {
+          "en": "unwind",
+          "ar": "يرتاح / يفك",
+          "example": "I unwind by walking by the sea.",
+          "exAr": "نرتاح بالمشي جنب البحر.",
+          "category": "أفعال"
+        },
+        {
+          "en": "counsellor",
+          "ar": "مرشد نفسي",
+          "example": "She spoke to a counsellor.",
+          "exAr": "تكلمت مع مرشد نفسي.",
+          "category": "الصحة"
+        }
+      ],
+      "listening": {
+        "en": "I've been feeling overwhelmed, so I've started taking short breaks and going to bed earlier.",
+        "ar": "نحس روحي غارق، فبديت ناخذ راحات قصيرة ونرقد بكري."
+      },
+      "patterns": [
+        {
+          "en": "I've been feeling stressed lately.",
+          "ar": "نحس روحي متوتر مؤخراً.",
+          "use": "تتكلم عن حالتك"
+        },
+        {
+          "en": "It might help to take regular breaks.",
+          "ar": "يمكن يعاون تاخذ راحات منتظمة.",
+          "use": "تنصح بلطف"
+        }
+      ],
+      "dialogue": {
+        "title": "حديث عن التوتر",
+        "desc": "تحكيوا على ضغط الشغل",
+        "lines": [
+          [
+            "You look tired. Everything okay?",
+            "تبان تعبان. كل شي مليح؟"
+          ],
+          [
+            "I've been feeling overwhelmed lately.",
+            "نحس روحي غارق مؤخراً."
+          ],
+          [
+            "It might help to take regular breaks.",
+            "يمكن يعاون تاخذ راحات منتظمة."
+          ],
+          [
+            "I've started doing that, and I sleep better now.",
+            "بديت ندير هكي، ونرقد أحسن توا."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الدراسة في الخارج",
+      "topic": "التقديم والقرار",
+      "minutes": 12,
+      "goal": "تتكلم عن خطة دراسة في الخارج ومتطلباتها.",
+      "steps": [
+        {
+          "title": "المتطلبات",
+          "examples": [
+            {
+              "en": "You need to meet the entry requirements.",
+              "ar": "لازم تلبي شروط القبول."
+            },
+            {
+              "en": "They require proof of English.",
+              "ar": "يطلبوا إثبات في الإنجليزية."
+            },
+            {
+              "en": "The application deadline is in March.",
+              "ar": "آخر موعد للتقديم في مارس."
+            }
+          ],
+          "note": "meet requirements / require / deadline: مفردات التقديم الرسمي.",
+          "quiz": {
+            "q": "You need to meet the entry ___ .",
+            "opts": [
+              "requirements",
+              "needs",
+              "orders"
+            ],
+            "correct": 0,
+            "why": "التركيبة: entry requirements.",
+            "whyWrong": [
+              "صح: entry requirements.",
+              "خطأ: entry needs غلط.",
+              "خطأ: entry orders غلط."
+            ]
+          }
+        },
+        {
+          "title": "القرار",
+          "examples": [
+            {
+              "en": "I'm considering applying for a scholarship.",
+              "ar": "نفكر نقدم على منحة."
+            },
+            {
+              "en": "It would be a great opportunity.",
+              "ar": "باش تكون فرصة كبيرة."
+            },
+            {
+              "en": "I'm not sure I can afford it.",
+              "ar": "ما نيش متأكد نقدر على مصاريفها."
+            }
+          ],
+          "note": "consider + ing، would be للاحتمال، afford للقدرة المالية.",
+          "quiz": {
+            "q": "I'm considering ___ for a scholarship.",
+            "opts": [
+              "apply",
+              "applying",
+              "to apply"
+            ],
+            "correct": 1,
+            "why": "بعد consider: ing.",
+            "whyWrong": [
+              "خطأ: considering apply غلط.",
+              "صح: considering applying.",
+              "خطأ: considering to apply غلط."
+            ]
+          }
+        },
+        {
+          "title": "التجربة",
+          "examples": [
+            {
+              "en": "Living abroad changes your perspective.",
+              "ar": "السكن في الخارج يبدل نظرتك."
+            },
+            {
+              "en": "You get used to being independent.",
+              "ar": "تتعود تكون مستقل."
+            },
+            {
+              "en": "It can be lonely at first.",
+              "ar": "يمكن تحس بالوحدة في البداية."
+            }
+          ],
+          "note": "get used to + ing، can be + صفة للاحتمال.",
+          "quiz": {
+            "q": "You get used to ___ independent.",
+            "opts": [
+              "be",
+              "being",
+              "been"
+            ],
+            "correct": 1,
+            "why": "بعد used to (بمعنى متعود) نستخدم ing.",
+            "whyWrong": [
+              "خطأ: used to be هنا تعني «كان في الماضي».",
+              "صح: used to being.",
+              "خطأ: used to been غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "scholarship",
+          "ar": "منحة دراسية",
+          "example": "She won a full scholarship.",
+          "exAr": "ربحت منحة كاملة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "tuition",
+          "ar": "رسوم الدراسة",
+          "example": "Tuition fees are high.",
+          "exAr": "رسوم الدراسة عالية.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "enrol",
+          "ar": "يسجل",
+          "example": "I enrolled in a language course.",
+          "exAr": "سجلت في دورة لغة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "qualification",
+          "ar": "مؤهل",
+          "example": "What qualifications do you have?",
+          "exAr": "شن المؤهلات اللي عندك؟",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "campus",
+          "ar": "حرم الجامعة",
+          "example": "The campus is outside the city.",
+          "exAr": "الحرم الجامعي برا المدينة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "dormitory",
+          "ar": "سكن طلابي",
+          "example": "The dormitory is on campus.",
+          "exAr": "السكن الطلابي داخل الحرم.",
+          "category": "السفر"
+        },
+        {
+          "en": "orientation",
+          "ar": "أسبوع تعريفي",
+          "example": "Orientation starts in September.",
+          "exAr": "الأسبوع التعريفي يبدا في سبتمبر.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "homesick",
+          "ar": "مشتاق للوطن",
+          "example": "I felt homesick in the first month.",
+          "exAr": "حسيت بشوق للوطن في الشهر الأول.",
+          "category": "المشاعر"
+        }
+      ],
+      "listening": {
+        "en": "The tuition is high, but a scholarship would cover most of it, and living on campus helps you settle.",
+        "ar": "الرسوم عالية، بس المنحة تغطي أغلبها، والسكن في الحرم يعاونك تتأقلم."
+      },
+      "patterns": [
+        {
+          "en": "I'm considering applying for a scholarship.",
+          "ar": "نفكر نقدم على منحة.",
+          "use": "تحكي عن خطة"
+        },
+        {
+          "en": "You get used to being independent.",
+          "ar": "تتعود تكون مستقل.",
+          "use": "تتكلم عن التعود"
+        }
+      ],
+      "dialogue": {
+        "title": "قرار الدراسة",
+        "desc": "تتناقشوا خطة دراسة في الخارج",
+        "lines": [
+          [
+            "Are you applying to study abroad?",
+            "تقدم تقرا في الخارج؟"
+          ],
+          [
+            "I'm considering it, but the tuition is high.",
+            "نفكر، بس الرسوم عالية."
+          ],
+          [
+            "What about a scholarship?",
+            "والمنحة؟"
+          ],
+          [
+            "I'll apply. If I get one, it would cover most of it.",
+            "باش نقدم. لو خذيتها، تغطي أغلبها."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الفنون والثقافة",
+      "topic": "التقييم والوصف",
+      "minutes": 12,
+      "goal": "تقيّم عمل فني وتشرح أثره عليك.",
+      "steps": [
+        {
+          "title": "الوصف",
+          "examples": [
+            {
+              "en": "The painting shows a market scene.",
+              "ar": "اللوحة توري مشهد سوق."
+            },
+            {
+              "en": "It's made of simple materials.",
+              "ar": "مصنوعة من مواد بسيطة."
+            },
+            {
+              "en": "The colours are warm and vivid.",
+              "ar": "الألوان دافية وحيوية."
+            }
+          ],
+          "note": "be made of + مادة، تصف المشهد والألوان بصفات دقيقة.",
+          "quiz": {
+            "q": "It's made ___ simple materials.",
+            "opts": [
+              "of",
+              "from",
+              "with"
+            ],
+            "correct": 0,
+            "why": "be made of لما المادة تبقى ظاهرة.",
+            "whyWrong": [
+              "صح: made of materials.",
+              "خطأ: made from لما المادة تتبدل.",
+              "خطأ: made with للأداة."
+            ]
+          }
+        },
+        {
+          "title": "الأثر",
+          "examples": [
+            {
+              "en": "It reminded me of my grandmother's house.",
+              "ar": "فكرتني في بيت جدتي."
+            },
+            {
+              "en": "I found it deeply moving.",
+              "ar": "حسيتها مؤثرة بزاف."
+            },
+            {
+              "en": "The music made me feel calm.",
+              "ar": "الموسيقى خلتني نحس بالهدوء."
+            }
+          ],
+          "note": "remind of، find it + صفة، make someone feel.",
+          "quiz": {
+            "q": "It reminded me ___ my grandmother's house.",
+            "opts": [
+              "of",
+              "about",
+              "to"
+            ],
+            "correct": 0,
+            "why": "التركيبة: remind someone of something.",
+            "whyWrong": [
+              "صح: reminded me of.",
+              "خطأ: remind about أقل قياسية.",
+              "خطأ: remind to للتنبيه على عمل."
+            ]
+          }
+        },
+        {
+          "title": "التقييم",
+          "examples": [
+            {
+              "en": "In my view, it's overrated.",
+              "ar": "في رأيي، مبالغ في تقييمه."
+            },
+            {
+              "en": "It's not my taste, but it's well done.",
+              "ar": "مش ذوقي، بس معمول مليح."
+            },
+            {
+              "en": "I'd recommend it to anyone interested in history.",
+              "ar": "نوصي بيه أي حد مهتم بالتاريخ."
+            }
+          ],
+          "note": "overrated / well done / recommend to: تقييم متوازن ومؤدب.",
+          "quiz": {
+            "q": "I'd recommend it ___ anyone interested in art.",
+            "opts": [
+              "for",
+              "to",
+              "with"
+            ],
+            "correct": 1,
+            "why": "التركيبة: recommend something to someone.",
+            "whyWrong": [
+              "خطأ: recommend for غلط هنا.",
+              "صح: recommend to anyone.",
+              "خطأ: recommend with غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "exhibition",
+          "ar": "معرض",
+          "example": "The exhibition opens on Sunday.",
+          "exAr": "المعرض يفتح الأحد.",
+          "category": "الترفيه"
+        },
+        {
+          "en": "sculpture",
+          "ar": "منحوتة",
+          "example": "The sculpture is made of stone.",
+          "exAr": "المنحوتة معمولة من حجر.",
+          "category": "الترفيه"
+        },
+        {
+          "en": "vivid",
+          "ar": "حيوي",
+          "example": "The colours are vivid.",
+          "exAr": "الألوان حيوية.",
+          "category": "الصفات"
+        },
+        {
+          "en": "heritage",
+          "ar": "تراث",
+          "example": "The old city is part of our heritage.",
+          "exAr": "المدينة القديمة جزء من تراثنا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "craft",
+          "ar": "حرفة",
+          "example": "Pottery is a traditional craft.",
+          "exAr": "الفخار حرفة تقليدية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "authentic",
+          "ar": "أصيل",
+          "example": "It's an authentic piece.",
+          "exAr": "هي قطعة أصيلة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "admire",
+          "ar": "يعجب بـ",
+          "example": "I admire traditional crafts.",
+          "exAr": "نعجب بالحرف التقليدية.",
+          "category": "أفعال"
+        },
+        {
+          "en": "overrated",
+          "ar": "مبالغ في تقييمه",
+          "example": "The film is overrated.",
+          "exAr": "الفيلم مبالغ في تقييمه.",
+          "category": "الصفات"
+        }
+      ],
+      "listening": {
+        "en": "The exhibition shows traditional crafts, and the colours are vivid and authentic.",
+        "ar": "المعرض يوري حرف تقليدية، والألوان حيوية وأصيلة."
+      },
+      "patterns": [
+        {
+          "en": "It reminded me of my grandmother's house.",
+          "ar": "فكرتني في بيت جدتي.",
+          "use": "تشرح أثر عمل فني"
+        },
+        {
+          "en": "In my view, it's overrated.",
+          "ar": "في رأيي، مبالغ في تقييمه.",
+          "use": "تقيّم بصراحة"
+        }
+      ],
+      "dialogue": {
+        "title": "بعد المعرض",
+        "desc": "تقيّموا معرض فنون",
+        "lines": [
+          [
+            "What did you think of the exhibition?",
+            "شن رأيك في المعرض؟"
+          ],
+          [
+            "The crafts were authentic, and the colours were vivid.",
+            "الحرف كانت أصيلة، والألوان حيوية."
+          ],
+          [
+            "Was it busy?",
+            "كان مزدحم؟"
+          ],
+          [
+            "Very. Some pieces are overrated, but overall it's worth a visit.",
+            "بزاف. شوية قطع مبالغ في تقييمها، بس عموماً يستاهل الزيارة."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "المدينة والتنمية",
+      "topic": "التخطيط الحضري",
+      "minutes": 12,
+      "goal": "تناقش تنمية المدينة وتوازن النمو مع جودة الحياة.",
+      "steps": [
+        {
+          "title": "النمو",
+          "examples": [
+            {
+              "en": "The city has expanded rapidly.",
+              "ar": "المدينة توسعت بسرعة."
+            },
+            {
+              "en": "New neighbourhoods are being built.",
+              "ar": "أحياء جديدة تتبنى."
+            },
+            {
+              "en": "The population has doubled in ten years.",
+              "ar": "عدد السكان تضاعف في عشر سنين."
+            }
+          ],
+          "note": "expand / be built (مبني للمجهول مستمر) / double: مفردات النمو الحضري.",
+          "quiz": {
+            "q": "New neighbourhoods ___ being built.",
+            "opts": [
+              "are",
+              "is",
+              "have"
+            ],
+            "correct": 0,
+            "why": "الجمع ياخذ are في المبني للمجهول المستمر: are being built.",
+            "whyWrong": [
+              "صح: are being built.",
+              "خطأ: is مع الجمع غلط.",
+              "خطأ: have being built غلط."
+            ]
+          }
+        },
+        {
+          "title": "المشاكل",
+          "examples": [
+            {
+              "en": "There's a shortage of green spaces.",
+              "ar": "في نقص في المساحات الخضرا."
+            },
+            {
+              "en": "Public services can't keep up.",
+              "ar": "الخدمات العامة ما تلحقش."
+            },
+            {
+              "en": "Housing has become unaffordable.",
+              "ar": "السكن ولّى غالي على القدرة."
+            }
+          ],
+          "note": "shortage of، keep up، unaffordable: كلمات نقاش التخطيط.",
+          "quiz": {
+            "q": "There's a shortage ___ green spaces.",
+            "opts": [
+              "of",
+              "in",
+              "for"
+            ],
+            "correct": 0,
+            "why": "التركيبة: a shortage of.",
+            "whyWrong": [
+              "صح: shortage of.",
+              "خطأ: shortage in أقل قياسية.",
+              "خطأ: shortage for غلط."
+            ]
+          }
+        },
+        {
+          "title": "الحلول",
+          "examples": [
+            {
+              "en": "The council should invest in transport.",
+              "ar": "المجلس لازم يستثمر في النقل."
+            },
+            {
+              "en": "New parks would improve the area.",
+              "ar": "حدائق جديدة تحسن المنطقة."
+            },
+            {
+              "en": "We need a long-term plan.",
+              "ar": "نحتاجوا خطة طويلة المدى."
+            }
+          ],
+          "note": "council / would improve / long-term plan: اقتراحات سياسة محلية.",
+          "quiz": {
+            "q": "We need a long-___ plan.",
+            "opts": [
+              "term",
+              "time",
+              "period"
+            ],
+            "correct": 0,
+            "why": "التركيبة: long-term plan.",
+            "whyWrong": [
+              "صح: long-term plan.",
+              "خطأ: long-time plan غير مستعملة.",
+              "خطأ: long-period غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "urban",
+          "ar": "حضري",
+          "example": "Urban growth is fast here.",
+          "exAr": "النمو الحضري سريع هنا.",
+          "category": "البيئة"
+        },
+        {
+          "en": "expansion",
+          "ar": "توسع",
+          "example": "The expansion changed the area.",
+          "exAr": "التوسع بدل المنطقة.",
+          "category": "البيئة"
+        },
+        {
+          "en": "infrastructure",
+          "ar": "بنية تحتية",
+          "example": "The infrastructure needs repair.",
+          "exAr": "البنية التحتية تحتاج صيانة.",
+          "category": "البيئة"
+        },
+        {
+          "en": "shortage",
+          "ar": "نقص",
+          "example": "There's a shortage of water.",
+          "exAr": "في نقص في الماء.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "residents",
+          "ar": "سكان",
+          "example": "Residents complained about the noise.",
+          "exAr": "السكان شكوا من الضجة.",
+          "category": "الناس"
+        },
+        {
+          "en": "sustainable",
+          "ar": "مستدام",
+          "example": "We need sustainable solutions.",
+          "exAr": "نحتاجوا حلول مستدامة.",
+          "category": "البيئة"
+        },
+        {
+          "en": "congestion",
+          "ar": "اختناق مروري",
+          "example": "Congestion is worse in the morning.",
+          "exAr": "الاختناق أسوأ في الصبح.",
+          "category": "السفر"
+        },
+        {
+          "en": "amenities",
+          "ar": "خدمات ومرافق",
+          "example": "The area has good amenities.",
+          "exAr": "المنطقة عندها خدمات مليحة.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "The city has expanded quickly, but public services can't keep up and there's a shortage of green spaces.",
+        "ar": "المدينة توسعت بسرعة، بس الخدمات العامة ما تلحقش، وفي نقص في المساحات الخضرا."
+      },
+      "patterns": [
+        {
+          "en": "The city has expanded rapidly.",
+          "ar": "المدينة توسعت بسرعة.",
+          "use": "توصف نمو"
+        },
+        {
+          "en": "We need a long-term plan.",
+          "ar": "نحتاجوا خطة طويلة المدى.",
+          "use": "تقترح حل"
+        }
+      ],
+      "dialogue": {
+        "title": "تنمية المدينة",
+        "desc": "تناقشوا نمو المدينة ومشاكلها",
+        "lines": [
+          [
+            "Has the city changed much?",
+            "المدينة تبدلت بزاف؟"
+          ],
+          [
+            "It has expanded rapidly, and the population has doubled.",
+            "توسعت بسرعة، وعدد السكان تضاعف."
+          ],
+          [
+            "Are services keeping up?",
+            "الخدمات تلحق؟"
+          ],
+          [
+            "Not really. There's a shortage of green spaces, so we need a long-term plan.",
+            "مش بالضبط. في نقص في المساحات الخضرا، فنحتاجوا خطة طويلة المدى."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "ريادة الأعمال",
+      "topic": "العمل الحر والمشاريع",
+      "minutes": 12,
+      "goal": "تتكلم عن فكرة مشروع ومخاطره وخطوات بدايته.",
+      "steps": [
+        {
+          "title": "الفكرة",
+          "examples": [
+            {
+              "en": "I came up with an idea for a delivery service.",
+              "ar": "جبت فكرة لخدمة توصيل."
+            },
+            {
+              "en": "The market needs a cheaper option.",
+              "ar": "السوق يحتاج خيار أرخص."
+            },
+            {
+              "en": "It targets small shops.",
+              "ar": "يستهدف المحلات الصغيرة."
+            }
+          ],
+          "note": "come up with = يبتكر فكرة، target = يستهدف، need = يحتاج.",
+          "quiz": {
+            "q": "I ___ up with an idea for a service.",
+            "opts": [
+              "came",
+              "got",
+              "made"
+            ],
+            "correct": 0,
+            "why": "التركيبة: come up with an idea.",
+            "whyWrong": [
+              "صح: came up with.",
+              "خطأ: got up with غلط.",
+              "خطأ: made up with معناها مختلف."
+            ]
+          }
+        },
+        {
+          "title": "المخاطر",
+          "examples": [
+            {
+              "en": "The main risk is the initial cost.",
+              "ar": "الخطر الأساسي هو التكلفة الأولية."
+            },
+            {
+              "en": "It could fail in the first year.",
+              "ar": "يمكن يفشل في السنة الأولى."
+            },
+            {
+              "en": "I'd need a small loan to start.",
+              "ar": "نحتاج قرض صغير باش نبدا."
+            }
+          ],
+          "note": "initial cost / fail / loan: مفردات المخاطرة والتمويل.",
+          "quiz": {
+            "q": "The main risk is the ___ cost.",
+            "opts": [
+              "initial",
+              "beginning",
+              "first time"
+            ],
+            "correct": 0,
+            "why": "التركيبة: initial cost.",
+            "whyWrong": [
+              "صح: initial cost.",
+              "خطأ: beginning cost غير مستعملة.",
+              "خطأ: first time cost غلط."
+            ]
+          }
+        },
+        {
+          "title": "الخطوات",
+          "examples": [
+            {
+              "en": "First, I'd test the idea with a few clients.",
+              "ar": "الأول، نختبر الفكرة مع شوية عملاء."
+            },
+            {
+              "en": "Then I'd register the business.",
+              "ar": "بعدها نسجل النشاط."
+            },
+            {
+              "en": "Finally, I'd look for funding.",
+              "ar": "وأخيراً، ندور على تمويل."
+            }
+          ],
+          "note": "first / then / finally للخطوات، would + مصدر للخطة المحتملة.",
+          "quiz": {
+            "q": "Then I'd ___ the business.",
+            "opts": [
+              "register",
+              "registration",
+              "registered"
+            ],
+            "correct": 0,
+            "why": "بعد would يجي المصدر: would register.",
+            "whyWrong": [
+              "صح: register.",
+              "خطأ: registration اسم.",
+              "خطأ: registered ماضي."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "entrepreneur",
+          "ar": "رائد أعمال",
+          "example": "She's a young entrepreneur.",
+          "exAr": "هي رائدة أعمال شابة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "startup",
+          "ar": "شركة ناشئة",
+          "example": "The startup grew quickly.",
+          "exAr": "الشركة الناشئة كبرت بسرعة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "funding",
+          "ar": "تمويل",
+          "example": "They need funding to expand.",
+          "exAr": "يحتاجوا تمويل باش يتوسعوا.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "client",
+          "ar": "عميل",
+          "example": "Our first client was a small shop.",
+          "exAr": "أول عميل كان محل صغير.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "profit margin",
+          "ar": "هامش ربح",
+          "example": "The profit margin is small.",
+          "exAr": "هامش الربح صغير.",
+          "category": "الاقتصاد"
+        },
+        {
+          "en": "competitor",
+          "ar": "منافس",
+          "example": "Our competitor is cheaper.",
+          "exAr": "منافسنا أرخص.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "feasible",
+          "ar": "قابل للتنفيذ",
+          "example": "The plan is feasible.",
+          "exAr": "الخطة قابلة للتنفيذ.",
+          "category": "الصفات"
+        },
+        {
+          "en": "launch",
+          "ar": "إطلاق",
+          "example": "We launch next month.",
+          "exAr": "نطلقوا الشهر الجاي.",
+          "category": "العمل والدراسة"
+        }
+      ],
+      "listening": {
+        "en": "The idea is feasible, but the initial cost is high and we have a strong competitor.",
+        "ar": "الفكرة قابلة للتنفيذ، بس التكلفة الأولية عالية وعندنا منافس قوي."
+      },
+      "patterns": [
+        {
+          "en": "I came up with an idea for a delivery service.",
+          "ar": "جبت فكرة لخدمة توصيل.",
+          "use": "تقدم فكرة مشروع"
+        },
+        {
+          "en": "The main risk is the initial cost.",
+          "ar": "الخطر الأساسي هو التكلفة الأولية.",
+          "use": "تحلل مخاطر"
+        }
+      ],
+      "dialogue": {
+        "title": "فكرة مشروع",
+        "desc": "تتناقشوا فكرة مشروع صغير",
+        "lines": [
+          [
+            "What's your idea?",
+            "شن فكرتك؟"
+          ],
+          [
+            "A delivery service for small shops. The market needs a cheaper option.",
+            "خدمة توصيل للمحلات الصغيرة. السوق يحتاج خيار أرخص."
+          ],
+          [
+            "Is it feasible?",
+            "قابلة للتنفيذ؟"
+          ],
+          [
+            "I think so, but the initial cost is high and the profit margin is small.",
+            "نشوف أي، بس التكلفة الأولية عالية وهامش الربح صغير."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الحقوق والقانون",
+      "topic": "المصطلحات القانونية الأساسية",
+      "minutes": 12,
+      "goal": "تفهم حقك وتشرح إجراء قانوني بجمل واضحة.",
+      "steps": [
+        {
+          "title": "الحقوق",
+          "examples": [
+            {
+              "en": "You have the right to remain silent.",
+              "ar": "عندك الحق تبقى ساكت."
+            },
+            {
+              "en": "Employees are entitled to paid leave.",
+              "ar": "الموظفين عندهم حق إجازة مدفوعة."
+            },
+            {
+              "en": "The law protects consumers.",
+              "ar": "القانون يحمي المستهلكين."
+            }
+          ],
+          "note": "have the right to / be entitled to / the law protects: صيغ الحقوق.",
+          "quiz": {
+            "q": "Employees are entitled ___ paid leave.",
+            "opts": [
+              "to",
+              "for",
+              "of"
+            ],
+            "correct": 0,
+            "why": "التركيبة: entitled to.",
+            "whyWrong": [
+              "صح: entitled to paid leave.",
+              "خطأ: entitled for غلط.",
+              "خطأ: entitled of غلط."
+            ]
+          }
+        },
+        {
+          "title": "الإجراءات",
+          "examples": [
+            {
+              "en": "You must file a complaint within thirty days.",
+              "ar": "لازم تقدم شكوى في ثلاثين يوم."
+            },
+            {
+              "en": "The case was taken to court.",
+              "ar": "القضية اترفعت للمحكمة."
+            },
+            {
+              "en": "He signed a legal agreement.",
+              "ar": "وقع اتفاق قانوني."
+            }
+          ],
+          "note": "file a complaint / take to court / legal agreement: إجراءات رسمية.",
+          "quiz": {
+            "q": "You must file a ___ within thirty days.",
+            "opts": [
+              "complaint",
+              "complain",
+              "complaining"
+            ],
+            "correct": 0,
+            "why": "file a complaint: الشكوى اسم.",
+            "whyWrong": [
+              "صح: file a complaint.",
+              "خطأ: file a complain غلط.",
+              "خطأ: file a complaining غلط."
+            ]
+          }
+        },
+        {
+          "title": "النصيحة القانونية",
+          "examples": [
+            {
+              "en": "You should get legal advice first.",
+              "ar": "لازم تاخذ استشارة قانونية الأول."
+            },
+            {
+              "en": "Don't sign anything before reading it.",
+              "ar": "ما توقعش حتى حاجة قبل ما تقراها."
+            },
+            {
+              "en": "It's better to keep a copy.",
+              "ar": "أحسن تحتفظ بنسخة."
+            }
+          ],
+          "note": "legal advice / keep a copy / don't sign before reading: نصائح عملية.",
+          "quiz": {
+            "q": "You should get legal ___ first.",
+            "opts": [
+              "advice",
+              "advise",
+              "advices"
+            ],
+            "correct": 0,
+            "why": "advice اسم غير معدود.",
+            "whyWrong": [
+              "صح: legal advice.",
+              "خطأ: advise فعل.",
+              "خطأ: advices جمع غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "agreement",
+          "ar": "اتفاق",
+          "example": "Read the agreement before signing.",
+          "exAr": "اقرا الاتفاق قبل التوقيع.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "clause",
+          "ar": "بند",
+          "example": "This clause is important.",
+          "exAr": "هذا البند مهم.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "lawsuit",
+          "ar": "دعوى قضائية",
+          "example": "They filed a lawsuit.",
+          "exAr": "رفعوا دعوى قضائية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "witness",
+          "ar": "شاهد",
+          "example": "The witness gave a statement.",
+          "exAr": "الشاهد أدلى ببيان.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "illegal",
+          "ar": "غير قانوني",
+          "example": "That's illegal here.",
+          "exAr": "هذا غير قانوني هنا.",
+          "category": "الصفات"
+        },
+        {
+          "en": "compensation",
+          "ar": "تعويض",
+          "example": "They asked for compensation.",
+          "exAr": "طلبوا تعويض.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "liability",
+          "ar": "مسؤولية قانونية",
+          "example": "The company accepted liability.",
+          "exAr": "الشركة قبلت المسؤولية القانونية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "violate",
+          "ar": "ينتهك",
+          "example": "They violated the agreement.",
+          "exAr": "انتهكوا الاتفاق.",
+          "category": "أفعال"
+        }
+      ],
+      "listening": {
+        "en": "You have the right to ask for a copy, and you must file a complaint within thirty days.",
+        "ar": "عندك الحق تطلب نسخة، ولازم تقدم شكوى في ثلاثين يوم."
+      },
+      "patterns": [
+        {
+          "en": "You have the right to remain silent.",
+          "ar": "عندك الحق تبقى ساكت.",
+          "use": "تشرح حق"
+        },
+        {
+          "en": "You should get legal advice first.",
+          "ar": "لازم تاخذ استشارة قانونية الأول.",
+          "use": "تنصح في موقف قانوني"
+        }
+      ],
+      "dialogue": {
+        "title": "شكوى رسمية",
+        "desc": "تشرحوا إجراء شكوى",
+        "lines": [
+          [
+            "They didn't respect the contract.",
+            "ما احترموش العقد."
+          ],
+          [
+            "You have the right to complain. File a complaint within thirty days.",
+            "عندك الحق تشكي. قدم شكوى في ثلاثين يوم."
+          ],
+          [
+            "Should I sign anything?",
+            "لازم نوقع حاجة؟"
+          ],
+          [
+            "Not before you get legal advice. Keep a copy of everything.",
+            "لا قبل ما تاخذ استشارة قانونية. احتفظ بنسخة من كل شي."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الوقت والانتباه",
+      "topic": "التركيز في عصر الشاشات",
+      "minutes": 12,
+      "goal": "تتكلم عن إدارة وقتك وتأثير التطبيقات على تركيزك.",
+      "steps": [
+        {
+          "title": "المشكلة",
+          "examples": [
+            {
+              "en": "I keep checking my phone without thinking.",
+              "ar": "نظل نتفقد تليفوني بلا ما نفكر."
+            },
+            {
+              "en": "Notifications break my concentration.",
+              "ar": "الإشعارات تقطع تركيزي."
+            },
+            {
+              "en": "I end up wasting an hour a day.",
+              "ar": "في الآخر نضيع ساعة في اليوم."
+            }
+          ],
+          "note": "keep + ing / break concentration / end up + ing: تعبيرات عن العادة.",
+          "quiz": {
+            "q": "Notifications ___ my concentration.",
+            "opts": [
+              "break",
+              "cut",
+              "stop"
+            ],
+            "correct": 0,
+            "why": "التركيبة: break concentration.",
+            "whyWrong": [
+              "صح: break my concentration.",
+              "خطأ: cut concentration غير مستعملة.",
+              "خطأ: stop concentration غلط هنا."
+            ]
+          }
+        },
+        {
+          "title": "الحل",
+          "examples": [
+            {
+              "en": "I've turned off most notifications.",
+              "ar": "طفيت أغلب الإشعارات."
+            },
+            {
+              "en": "I set a timer and work for 25 minutes.",
+              "ar": "نحط مؤقت ونشتغل 25 دقيقة."
+            },
+            {
+              "en": "I leave my phone in another room.",
+              "ar": "نخلي تليفوني في غرفة ثانية."
+            }
+          ],
+          "note": "turn off / set a timer / leave in another room: حلول عملية.",
+          "quiz": {
+            "q": "I've turned ___ most notifications.",
+            "opts": [
+              "off",
+              "down",
+              "out"
+            ],
+            "correct": 0,
+            "why": "turn off = يطفي.",
+            "whyWrong": [
+              "صح: turned off.",
+              "خطأ: turn down = ينزل الصوت.",
+              "خطأ: turn out = يطلع/ينتهي."
+            ]
+          }
+        },
+        {
+          "title": "النتيجة",
+          "examples": [
+            {
+              "en": "As a result, I finish my work earlier.",
+              "ar": "نتيجة لذلك، نكمل شغلي بكري."
+            },
+            {
+              "en": "I feel less tired in the evening.",
+              "ar": "نحس روحي أقل تعب في الليل."
+            },
+            {
+              "en": "It's worth trying for a week.",
+              "ar": "يستاهل تجربه لأسبوع."
+            }
+          ],
+          "note": "as a result / less tired / worth trying: نتيجة وتقييم.",
+          "quiz": {
+            "q": "It's worth ___ for a week.",
+            "opts": [
+              "trying",
+              "to try",
+              "try"
+            ],
+            "correct": 0,
+            "why": "worth + ing.",
+            "whyWrong": [
+              "صح: worth trying.",
+              "خطأ: worth to try غلط.",
+              "خطأ: worth try غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "concentration",
+          "ar": "تركيز",
+          "example": "My concentration is better in the morning.",
+          "exAr": "تركيزي أحسن في الصبح.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "notification",
+          "ar": "إشعار",
+          "example": "Turn off notifications while studying.",
+          "exAr": "طفي الإشعارات وأنت تقرا.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "distracted",
+          "ar": "مشتت",
+          "example": "I get distracted easily.",
+          "exAr": "نتشتت بسهولة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "time limit",
+          "ar": "حد زمني",
+          "example": "There's a strict time limit.",
+          "exAr": "في حد زمني صارم.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "productive",
+          "ar": "منتج",
+          "example": "It was a productive day.",
+          "exAr": "كان يوم منتج.",
+          "category": "الصفات"
+        },
+        {
+          "en": "procrastinate",
+          "ar": "يسوّف",
+          "example": "I procrastinate when the task is hard.",
+          "exAr": "نسوّف كي تكون المهمة صعبة.",
+          "category": "أفعال"
+        },
+        {
+          "en": "to-do list",
+          "ar": "قائمة مهام",
+          "example": "I start with a short to-do list.",
+          "exAr": "نبدا بقائمة مهام قصيرة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "pause",
+          "ar": "توقف قصير",
+          "example": "Take a short pause every hour.",
+          "exAr": "خُذ توقف قصير كل ساعة.",
+          "category": "كلمات مهمة"
+        }
+      ],
+      "listening": {
+        "en": "I've turned off notifications and set a timer, so I finish earlier and feel less tired.",
+        "ar": "طفيت الإشعارات وحطيت مؤقت، فنكمل بكري ونحس أقل تعب."
+      },
+      "patterns": [
+        {
+          "en": "Notifications break my concentration.",
+          "ar": "الإشعارات تقطع تركيزي.",
+          "use": "توصف مشكلة"
+        },
+        {
+          "en": "It's worth trying for a week.",
+          "ar": "يستاهل تجربه لأسبوع.",
+          "use": "توصي بحل"
+        }
+      ],
+      "dialogue": {
+        "title": "إدارة الوقت",
+        "desc": "تتناقشوا كيف تركزوا أكثر",
+        "lines": [
+          [
+            "How do you finish work so early?",
+            "كيف تكمّل شغلك بكري هكي؟"
+          ],
+          [
+            "I've turned off notifications and I work in 25-minute blocks.",
+            "طفيت الإشعارات ونشتغل في فترات 25 دقيقة."
+          ],
+          [
+            "Doesn't that feel strict?",
+            "ما تحسش إنه صارم؟"
+          ],
+          [
+            "A bit, but it's worth trying. I'm more productive now.",
+            "شوية، بس يستاهل التجربة. ولّيت أكثر إنتاجية."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "الرياضة والعمل الجماعي",
+      "topic": "الفريق والمنافسة",
+      "minutes": 12,
+      "goal": "تتكلم عن فريق وروح المجموعة ودروس الرياضة للحياة.",
+      "steps": [
+        {
+          "title": "الفريق",
+          "examples": [
+            {
+              "en": "The team works well together.",
+              "ar": "الفريق يشتغل مليح مع بعض."
+            },
+            {
+              "en": "Everyone has a clear role.",
+              "ar": "كل واحد عندو دور واضح."
+            },
+            {
+              "en": "The coach trusts the younger players.",
+              "ar": "المدرب يثق في اللاعبين الصغار."
+            }
+          ],
+          "note": "work together / have a role / trust someone: مفردات الفريق.",
+          "quiz": {
+            "q": "Everyone has a clear ___ in the team.",
+            "opts": [
+              "role",
+              "place",
+              "part time"
+            ],
+            "correct": 0,
+            "why": "التركيبة: have a clear role.",
+            "whyWrong": [
+              "صح: a clear role.",
+              "خطأ: clear place غير مستعملة.",
+              "خطأ: part time غلط."
+            ]
+          }
+        },
+        {
+          "title": "المنافسة",
+          "examples": [
+            {
+              "en": "They lost, but they played well.",
+              "ar": "خسروا، بس لعبوا مليح."
+            },
+            {
+              "en": "Competition makes players better.",
+              "ar": "المنافسة تخلي اللاعبين أحسن."
+            },
+            {
+              "en": "It was a fair match.",
+              "ar": "كانت مباراة عادلة."
+            }
+          ],
+          "note": "lose / play well / fair: كلمات المباراة.",
+          "quiz": {
+            "q": "It was a ___ match.",
+            "opts": [
+              "fair",
+              "justly",
+              "equal to"
+            ],
+            "correct": 0,
+            "why": "الصفة fair = عادل.",
+            "whyWrong": [
+              "صح: a fair match.",
+              "خطأ: justly ظرف.",
+              "خطأ: equal to غلط هنا."
+            ]
+          }
+        },
+        {
+          "title": "الدروس",
+          "examples": [
+            {
+              "en": "Sport teaches you to accept defeat.",
+              "ar": "الرياضة تعلمك تقبل الخسارة."
+            },
+            {
+              "en": "You learn to support your teammates.",
+              "ar": "تتعلم تدعم زملاءك."
+            },
+            {
+              "en": "Hard work matters more than talent.",
+              "ar": "الاجتهاد أهم من الموهبة."
+            }
+          ],
+          "note": "accept defeat / support teammates / hard work matters: دروس الحياة من الرياضة.",
+          "quiz": {
+            "q": "Sport teaches you to accept ___ .",
+            "opts": [
+              "defeat",
+              "lose",
+              "losing"
+            ],
+            "correct": 0,
+            "why": "accept + اسم: defeat.",
+            "whyWrong": [
+              "صح: accept defeat.",
+              "خطأ: accept lose غلط.",
+              "خطأ: accept losing ممكن بس accept defeat أنسب."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "teammate",
+          "ar": "زميل في الفريق",
+          "example": "My teammates supported me.",
+          "exAr": "زملائي في الفريق دعموني.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "coach",
+          "ar": "مدرب",
+          "example": "The coach changed the plan.",
+          "exAr": "المدرب بدل الخطة.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "defeat",
+          "ar": "خسارة",
+          "example": "They accepted defeat calmly.",
+          "exAr": "قبلوا الخسارة بهدوء.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "tournament",
+          "ar": "بطولة",
+          "example": "The tournament starts in May.",
+          "exAr": "البطولة تبدا في مايو.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "team spirit",
+          "ar": "روح الفريق",
+          "example": "Team spirit matters more than talent.",
+          "exAr": "روح الفريق أهم من الموهبة.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "dedication",
+          "ar": "تفانٍ",
+          "example": "His dedication impressed the coach.",
+          "exAr": "تفانيه أعجب المدرب.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "encouragement",
+          "ar": "تشجيع",
+          "example": "The fans gave the team encouragement.",
+          "exAr": "الجماهير عطت الفريق تشجيع.",
+          "category": "الرياضة"
+        },
+        {
+          "en": "accomplish",
+          "ar": "ينجز",
+          "example": "They accomplished their goal.",
+          "exAr": "أنجزوا هدفهم.",
+          "category": "أفعال"
+        }
+      ],
+      "listening": {
+        "en": "They lost the match, but the coach said the effort and discipline were excellent.",
+        "ar": "خسروا المباراة، بس المدرب قال إن المجهود والانضباط كانوا ممتازين."
+      },
+      "patterns": [
+        {
+          "en": "The team works well together.",
+          "ar": "الفريق يشتغل مليح مع بعض.",
+          "use": "توصف فريق"
+        },
+        {
+          "en": "Sport teaches you to accept defeat.",
+          "ar": "الرياضة تعلمك تقبل الخسارة.",
+          "use": "تعطي درس من تجربة"
+        }
+      ],
+      "dialogue": {
+        "title": "بعد المباراة",
+        "desc": "تحكيوا مباراة خسرها فريقكم",
+        "lines": [
+          [
+            "Did you watch the match?",
+            "شفت المباراة؟"
+          ],
+          [
+            "Yes. They lost, but they played well.",
+            "أي. خسروا، بس لعبوا مليح."
+          ],
+          [
+            "What did the coach say?",
+            "شن قال المدرب؟"
+          ],
+          [
+            "That the effort and discipline were excellent, and defeat teaches you more.",
+            "إن المجهود والانضباط كانوا ممتازين، والخسارة تعلمك أكثر."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "البريد الرسمي",
+      "topic": "الرسائل الرسمية والمهنية",
+      "minutes": 12,
+      "goal": "تكتب إيميل رسمي واضح ومهذب وتفهم الردود الرسمية.",
+      "steps": [
+        {
+          "title": "البداية",
+          "examples": [
+            {
+              "en": "Dear Mr Hassan,",
+              "ar": "عزيزي السيد حسن،"
+            },
+            {
+              "en": "I am writing to ask about the position.",
+              "ar": "أكتب لأسأل عن الوظيفة."
+            },
+            {
+              "en": "Thank you for your email.",
+              "ar": "شكراً على إيميلك."
+            }
+          ],
+          "note": "I am writing to + مصدر: بداية رسمية واضحة. Dear + اللقب.",
+          "quiz": {
+            "q": "I am writing ___ ask about the position.",
+            "opts": [
+              "to",
+              "for",
+              "that"
+            ],
+            "correct": 0,
+            "why": "التركيبة: I am writing to + مصدر.",
+            "whyWrong": [
+              "صح: writing to ask.",
+              "خطأ: writing for ask غلط.",
+              "خطأ: writing that ask غلط."
+            ]
+          }
+        },
+        {
+          "title": "الطلب",
+          "examples": [
+            {
+              "en": "I would be grateful if you could confirm the date.",
+              "ar": "نكون شاكر لو تأكد التاريخ."
+            },
+            {
+              "en": "Could you please send the documents?",
+              "ar": "ممكن تبعث المستندات؟"
+            },
+            {
+              "en": "I would appreciate a quick reply.",
+              "ar": "نقدر رد سريع."
+            }
+          ],
+          "note": "I would be grateful if / could you please / I would appreciate: طلبات رسمية مهذبة.",
+          "quiz": {
+            "q": "I would be grateful if you ___ confirm the date.",
+            "opts": [
+              "could",
+              "can",
+              "will"
+            ],
+            "correct": 0,
+            "why": "الصيغة الرسمية: if you could confirm.",
+            "whyWrong": [
+              "صح: if you could confirm.",
+              "خطأ: if you can أقل رسمية.",
+              "خطأ: if you will confirm غلط هنا."
+            ]
+          }
+        },
+        {
+          "title": "الخاتمة",
+          "examples": [
+            {
+              "en": "I look forward to hearing from you.",
+              "ar": "نتطلع نسمع منك."
+            },
+            {
+              "en": "Please do not hesitate to contact me.",
+              "ar": "لا تتردد في التواصل معي."
+            },
+            {
+              "en": "Yours sincerely,",
+              "ar": "مع تحياتي،"
+            }
+          ],
+          "note": "I look forward to + ing، please do not hesitate to، yours sincerely في الختام.",
+          "quiz": {
+            "q": "I look forward to ___ from you.",
+            "opts": [
+              "hear",
+              "hearing",
+              "heard"
+            ],
+            "correct": 1,
+            "why": "بعد look forward to نستخدم ing.",
+            "whyWrong": [
+              "خطأ: look forward to hear غلط.",
+              "صح: to hearing.",
+              "خطأ: to heard غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "attach",
+          "ar": "يرفق",
+          "example": "I attach my CV.",
+          "exAr": "نرفق سيرتي الذاتية.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "regards",
+          "ar": "تحيات",
+          "example": "Kind regards, Sara.",
+          "exAr": "مع التحيات، سارة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "enquiry",
+          "ar": "استفسار",
+          "example": "Thank you for your enquiry.",
+          "exAr": "شكراً على استفسارك.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "regarding",
+          "ar": "بخصوص",
+          "example": "I am writing regarding the invoice.",
+          "exAr": "أكتب بخصوص الفاتورة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "grateful",
+          "ar": "شاكر",
+          "example": "I'd be grateful for your help.",
+          "exAr": "نكون شاكر على مساعدتك.",
+          "category": "المشاعر"
+        },
+        {
+          "en": "formal",
+          "ar": "رسمي",
+          "example": "Use a formal tone in this email.",
+          "exAr": "استخدم أسلوب رسمي في هذا الإيميل.",
+          "category": "الصفات"
+        },
+        {
+          "en": "acknowledgement",
+          "ar": "إقرار بالاستلام",
+          "example": "I'm waiting for an acknowledgement.",
+          "exAr": "نستنى إقرار بالاستلام.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "applicant",
+          "ar": "متقدم للوظيفة",
+          "example": "Each applicant must send a CV.",
+          "exAr": "كل متقدم لازم يبعث سيرة ذاتية.",
+          "category": "العمل والدراسة"
+        }
+      ],
+      "listening": {
+        "en": "I am writing regarding my application, and I would be grateful if you could confirm the interview date.",
+        "ar": "أكتب بخصوص طلبي، ونكون شاكر لو تأكد تاريخ المقابلة."
+      },
+      "patterns": [
+        {
+          "en": "I am writing to ask about the position.",
+          "ar": "أكتب لأسأل عن الوظيفة.",
+          "use": "تبدا إيميل رسمي"
+        },
+        {
+          "en": "Please do not hesitate to contact me.",
+          "ar": "لا تتردد في التواصل معي.",
+          "use": "تختم إيميل رسمي"
+        }
+      ],
+      "dialogue": {
+        "title": "إيميل رسمي",
+        "desc": "تراجعوا إيميل قبل الإرسال",
+        "lines": [
+          [
+            "Can you check this email?",
+            "ممكن تراجع هذا الإيميل؟"
+          ],
+          [
+            "It's clear. Start with 'I am writing to ask about the position'.",
+            "واضح. ابدا بـ«أكتب لأسأل عن الوظيفة»."
+          ],
+          [
+            "Should I attach my CV?",
+            "لازم نرفق سيرتي الذاتية؟"
+          ],
+          [
+            "Yes, and finish with 'I look forward to hearing from you'.",
+            "أي، واختم بـ«نتطلع نسمع منك»."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "مراجعة B2",
+      "topic": "مراجعة المستوى في مواقف كاملة",
+      "minutes": 15,
+      "goal": "تجمع قواعد B2 ومفرداتها في مواقف كاملة وتطلع منها واثق.",
+      "steps": [
+        {
+          "title": "الافتراض والتخمين",
+          "examples": [
+            {
+              "en": "If we had planned better, we wouldn't be in this situation.",
+              "ar": "لو خططنا أحسن، ما كناش في هذا الموقف."
+            },
+            {
+              "en": "They must have misunderstood the instructions.",
+              "ar": "لازم يكونوا فهموا التعليمات غلط."
+            },
+            {
+              "en": "It might have been a simple mistake.",
+              "ar": "يمكن كان غلط بسيط."
+            }
+          ],
+          "note": "شرط مختلط + استنتاج في الماضي: أدوات B2 الأساسية في تحليل موقف.",
+          "quiz": {
+            "q": "They must ___ misunderstood the instructions.",
+            "opts": [
+              "have",
+              "has",
+              "had"
+            ],
+            "correct": 0,
+            "why": "must have + تصريف ثالث للاستنتاج في الماضي.",
+            "whyWrong": [
+              "صح: must have misunderstood.",
+              "خطأ: must has غلط.",
+              "خطأ: must had غلط."
+            ]
+          }
+        },
+        {
+          "title": "التقرير والرأي",
+          "examples": [
+            {
+              "en": "According to the report, costs have risen sharply.",
+              "ar": "حسب التقرير، التكاليف زادت بحدة."
+            },
+            {
+              "en": "However, the figures are not reliable.",
+              "ar": "بس الأرقام مش موثوقة."
+            },
+            {
+              "en": "In conclusion, we need a clearer plan.",
+              "ar": "في الخلاصة، نحتاجوا خطة أوضح."
+            }
+          ],
+          "note": "according to / however / in conclusion: بنية تقرير رسمي.",
+          "quiz": {
+            "q": "In ___ , we need a clearer plan.",
+            "opts": [
+              "conclusion",
+              "concluding",
+              "conclude"
+            ],
+            "correct": 0,
+            "why": "التركيبة: in conclusion.",
+            "whyWrong": [
+              "صح: in conclusion.",
+              "خطأ: in concluding غلط.",
+              "خطأ: in conclude غلط."
+            ]
+          }
+        },
+        {
+          "title": "التفاوض",
+          "examples": [
+            {
+              "en": "I see your point, but the price is too high.",
+              "ar": "نفهم وجهة نظرك، بس السعر عالي بزاف."
+            },
+            {
+              "en": "Would you consider a smaller order?",
+              "ar": "تمانع تفكر في طلب أصغر؟"
+            },
+            {
+              "en": "If you could reduce it by ten percent, we'd sign today.",
+              "ar": "لو تقلل عشرة بالمئة، نوقعوا اليوم."
+            }
+          ],
+          "note": "I see your point / would you consider / if you could: تفاوض مهذب وفعال.",
+          "quiz": {
+            "q": "Would you consider ___ a smaller order?",
+            "opts": [
+              "place",
+              "placing",
+              "to place"
+            ],
+            "correct": 1,
+            "why": "بعد consider نستخدم ing.",
+            "whyWrong": [
+              "خطأ: consider place غلط.",
+              "صح: consider placing.",
+              "خطأ: consider to place غلط."
+            ]
+          }
+        }
+      ],
+      "words": [
+        {
+          "en": "negotiate",
+          "ar": "يتفاوض",
+          "example": "We negotiated a better price.",
+          "exAr": "تفاوضنا على سعر أحسن.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "compromise",
+          "ar": "حل وسط",
+          "example": "We reached a compromise.",
+          "exAr": "وصلنا لحل وسط.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "perspective",
+          "ar": "منظور",
+          "example": "From my perspective, it's fair.",
+          "exAr": "من منظوري، هو عادل.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "insight",
+          "ar": "رؤية / فهم عميق",
+          "example": "The report gave useful insights.",
+          "exAr": "التقرير عطى رؤى مفيدة.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "accurate",
+          "ar": "دقيق",
+          "example": "The figures are accurate.",
+          "exAr": "الأرقام دقيقة.",
+          "category": "الصفات"
+        },
+        {
+          "en": "justify",
+          "ar": "يبرر",
+          "example": "Can you justify the cost?",
+          "exAr": "تقدر تبرر التكلفة؟",
+          "category": "أفعال"
+        },
+        {
+          "en": "settlement",
+          "ar": "تسوية",
+          "example": "They reached a settlement.",
+          "exAr": "وصلوا لتسوية.",
+          "category": "كلمات مهمة"
+        },
+        {
+          "en": "strategy",
+          "ar": "استراتيجية",
+          "example": "We need a clear strategy.",
+          "exAr": "نحتاجوا استراتيجية واضحة.",
+          "category": "العمل والدراسة"
+        }
+      ],
+      "listening": {
+        "en": "According to the report, costs have risen, so we need to negotiate a better price or find another supplier.",
+        "ar": "حسب التقرير، التكاليف زادت، فلازم نتفاوضوا على سعر أحسن ولا ندوروا على مورد ثاني."
+      },
+      "patterns": [
+        {
+          "en": "If we had planned better, we wouldn't be in this situation.",
+          "ar": "لو خططنا أحسن، ما كناش في هذا الموقف.",
+          "use": "تحلل موقف حاضر بسببه الماضي"
+        },
+        {
+          "en": "I see your point, but the price is too high.",
+          "ar": "نفهم وجهة نظرك، بس السعر عالي بزاف.",
+          "use": "تتفاوض بأدب"
+        }
+      ],
+      "dialogue": {
+        "title": "تفاوض على عقد",
+        "desc": "تفاوضوا على سعر وشروط",
+        "lines": [
+          [
+            "The price is higher than we expected.",
+            "السعر أعلى من اللي توقعنا."
+          ],
+          [
+            "I see your point, but costs have risen.",
+            "نفهم وجهة نظرك، بس التكاليف زادت."
+          ],
+          [
+            "Would you consider reducing it by ten percent?",
+            "تمانع تفكر تقلله عشرة بالمئة؟"
+          ],
+          [
+            "If you sign today, we could agree on five percent.",
+            "لو توقعوا اليوم، نقدروا نتفقوا على خمسة بالمئة."
+          ]
+        ]
+      }
+    }
+  ]
+}

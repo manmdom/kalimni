@@ -57,7 +57,7 @@ self.addEventListener('activate', event => {
 
 const isOnDemand = url => url.pathname.includes('/audio/') || url.pathname.includes('/pdf/');
 const isAsset = url =>
-  url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/');
+  url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/') || url.pathname.includes('/fonts/');
 
 self.addEventListener('fetch', event => {
   const req = event.request;

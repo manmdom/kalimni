@@ -54,8 +54,9 @@ self.addEventListener('activate', event => {
   })());
 });
 
+const isAudio = url => url.pathname.includes('/audio/');
 const isAsset = url =>
-  url.pathname.includes('/audio/') || url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/');
+  url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/');
 
 self.addEventListener('fetch', event => {
   const req = event.request;
@@ -77,6 +78,21 @@ self.addEventListener('fetch', event => {
         const cache = await caches.open(CACHE);
         return (await cache.match(SHELL_FALLBACK)) || (await cache.match(req)) || Response.error();
       }
+    })());
+    return;
+  }
+
+  // Audio: a media element asks for byte ranges, and a 206 response cannot be cached.
+  // So on a miss fetch the whole clip once, store it under its path, and serve that.
+  if (isAudio(url)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const key = url.pathname;
+      const hit = await cache.match(key);
+      if (hit) return hit;
+      const res = await fetch(key);
+      if (res && res.status === 200) { try { await cache.put(key, res.clone()); } catch (e) {} }
+      return res;
     })());
     return;
   }

@@ -182,4 +182,185 @@ export const lessonContent: Record<string, LessonContent> = {
       },
     ],
   },
+
+  'عائلتي وأصدقائي': {
+    goal: 'تتكلم عن عيلتك وأصحابك، وتقول حق مين الشي.',
+    steps: [
+      {
+        title: 'أفراد العيلة',
+        examples: [
+          { en: 'This is my mother.', ar: 'هذي أمي.' },
+          { en: 'He is my brother.', ar: 'هذا أخوي.' },
+          { en: 'They are my friends.', ar: 'هذولا أصحابي.' },
+        ],
+        note: 'my = حقي، your = حقك، his = حقه، her = حقها، our = حقنا، their = حقهم. تجي قبل الاسم دايماً.',
+        quiz: {
+          q: 'شن معنى This is my sister؟',
+          opts: ['هذي أختي', 'هذا أخوي', 'هذي أمي'],
+          correct: 0,
+          why: 'sister = أخت، و my = حقي.',
+        },
+      },
+      {
+        title: "الملكية بـ 's",
+        examples: [
+          { en: "Ali's car", ar: 'سيارة علي' },
+          { en: "my father's phone", ar: 'تلفون أبوي' },
+          { en: 'their house', ar: 'بيتهم' },
+        ],
+        note: "لما يكون الصاحب اسم (مش ضمير) نزيد 's: Ali's car. مع الضمائر (my, his, her) ما نزيدش 's.",
+        quiz: {
+          q: 'كيف تقول «بيت أحمد»؟',
+          opts: ['Ahmed house', "Ahmed's house", "house Ahmed's"],
+          correct: 1,
+          why: "الصاحب اسم، فنزيد 's على الاسم: Ahmed's house.",
+        },
+      },
+    ],
+  },
+
+  'روتيني اليومي': {
+    goal: 'تحكي عن يومك، وتقول كم مرة تسوي الشي.',
+    steps: [
+      {
+        title: 'المضارع البسيط',
+        examples: [
+          { en: 'I wake up at seven.', ar: 'نفيق الساعة سبعة.' },
+          { en: 'She works in a hospital.', ar: 'هي تخدم في مستشفى.' },
+          { en: 'We study every evening.', ar: 'نتعلّم كل مسا.' },
+        ],
+        note: 'مع he / she / it نزيد s على الفعل: works, studies, goes. مع I / you / we / they الفعل يبقى زي ما هو.',
+        quiz: {
+          q: 'اختار الصح: He ___ to work by bus.',
+          opts: ['go', 'goes', 'going'],
+          correct: 1,
+          why: 'مع he نزيد s: goes.',
+        },
+      },
+      {
+        title: 'كم مرة؟',
+        examples: [
+          { en: 'I always drink tea.', ar: 'ديماً نشرب شاي.' },
+          { en: 'She sometimes walks to work.', ar: 'بعض المرات تمشي للشغل.' },
+          { en: 'We never eat late.', ar: 'عمرنا ما ناكل متأخر.' },
+        ],
+        note: 'always (ديماً) و usually (غالباً) و sometimes (بعض المرات) و never (عمرك ما) تجي قبل الفعل الأساسي، وبعد فعل be.',
+        quiz: {
+          q: 'وين مكان usually الصح؟',
+          opts: ['قبل الفعل: I usually walk', 'بعد الفعل: I walk usually', 'آخر الجملة: I walk to work usually'],
+          correct: 0,
+          why: 'ظروف التكرار تجي قبل الفعل الأساسي.',
+        },
+      },
+    ],
+  },
+
+  'في السوق': {
+    goal: 'تسأل عن السعر والمقاس، وتتفق على الكمية.',
+    steps: [
+      {
+        title: 'السعر',
+        examples: [
+          { en: 'How much is this jacket?', ar: 'بكم هذي الجاكيت؟' },
+          { en: 'It is one hundred dinars.', ar: 'مية دينار.' },
+          { en: 'That is expensive.', ar: 'هذا غالي.' },
+        ],
+        note: 'How much للسعر (شي واحد). How many للعدد: How many kilos? و one hundred = مية.',
+        quiz: {
+          q: 'كيف تسأل عن سعر تذكرة؟',
+          opts: ['How many is the ticket?', 'How much is the ticket?', 'What is the ticket?'],
+          correct: 1,
+          why: 'السعر نسأل عليه بـ How much.',
+        },
+      },
+      {
+        title: 'المقاس والكمية',
+        examples: [
+          { en: 'Do you have a larger size?', ar: 'عندك مقاس أكبر؟' },
+          { en: 'I need two kilos.', ar: 'نبي كيلوين.' },
+          { en: 'Can I pay by card?', ar: 'نقدر نخلص بالبطاقة؟' },
+        ],
+        note: 'larger = أكبر، smaller = أصغر. by card = بالبطاقة، in cash = كاش.',
+        quiz: {
+          q: 'كيف تقول «نبي ثلاثة كيلو»؟',
+          opts: ['I need three kilos.', 'I need three kilo.', 'I need kilos three.'],
+          correct: 0,
+          why: 'العدد قبل الاسم، والجمع ياخذ s: three kilos.',
+        },
+      },
+    ],
+  },
+
+  'اسأل عن الطريق': {
+    goal: 'تسأل عن الطريق وتفهم الاتجاهات.',
+    steps: [
+      {
+        title: 'كيف تسأل',
+        examples: [
+          { en: 'Excuse me, where is the pharmacy?', ar: 'لو سمحت، وين الصيدلية؟' },
+          { en: 'How do I get to the old city?', ar: 'كيف نوصل للمدينة القديمة؟' },
+          { en: 'Is it far from here?', ar: 'بعيدة من هنا؟' },
+        ],
+        note: 'ابدأ بـ Excuse me قبل ما تسأل واحد ما تعرفه. Where is = وين.',
+        quiz: {
+          q: 'أدب طريقة تسأل عن الطريق؟',
+          opts: ['Pharmacy where?', 'Excuse me, where is the pharmacy?', 'Give me pharmacy.'],
+          correct: 1,
+          why: 'Excuse me تفتح الكلام بأدب، وبعدها السؤال كامل.',
+        },
+      },
+      {
+        title: 'الاتجاهات',
+        examples: [
+          { en: 'Turn left at the light.', ar: 'خذ يسار عند الإشارة.' },
+          { en: 'It is next to the bank.', ar: 'جنب المصرف.' },
+          { en: 'Go straight for ten minutes.', ar: 'امشي على طول عشر دقايق.' },
+        ],
+        note: 'left يسار، right يمين، straight on طول، next to جنب، opposite قبلة، behind ورا.',
+        quiz: {
+          q: 'شن معنى It is opposite the bank؟',
+          opts: ['جنب المصرف', 'قبلة المصرف', 'ورا المصرف'],
+          correct: 1,
+          why: 'opposite = قبلة / مقابل.',
+        },
+      },
+    ],
+  },
+
+  'موعد عند الطبيب': {
+    goal: 'تحجز موعد عند الطبيب وتشرح عرضك ببساطة.',
+    steps: [
+      {
+        title: 'احجز واشرح',
+        examples: [
+          { en: 'I would like to book an appointment.', ar: 'نبي نحجز موعد.' },
+          { en: 'I have a headache.', ar: 'عندي صداع.' },
+          { en: 'I have a sore throat.', ar: 'حلقي يعورني.' },
+        ],
+        note: 'للأعراض نستخدم have: I have a headache / a fever / a cough. وللحلق والأسنان: sore throat, toothache.',
+        quiz: {
+          q: 'كيف تقول «عندي حرارة»؟',
+          opts: ['I have a fever.', 'I am fever.', 'I have fever the.'],
+          correct: 0,
+          why: 'a قبل الاسم المفرد: a fever.',
+        },
+      },
+      {
+        title: 'في العيادة',
+        examples: [
+          { en: 'How long have you had it?', ar: 'من إمتى وهو معاك؟' },
+          { en: 'You should rest and drink water.', ar: 'لازم ترتاح وتشرب ماء.' },
+          { en: 'Take this twice a day.', ar: 'خذ هذا مرتين في اليوم.' },
+        ],
+        note: 'should = لازم / الأفضل. twice a day = مرتين في اليوم، once = مرة.',
+        quiz: {
+          q: 'شن معنى You should rest؟',
+          opts: ['لازم ترتاح', 'تقدر ترتاح', 'ما ترتاحش'],
+          correct: 0,
+          why: 'should تعني نصيحة قوية: لازم / الأفضل.',
+        },
+      },
+    ],
+  },
+
 };

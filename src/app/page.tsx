@@ -146,11 +146,13 @@ function LevelUpModal({lv,onCert,onClose}:{lv:string,onCert:()=>void,onClose:()=
 }
 const LEVEL_EN:Record<string,string>={A0:'Beginner',A1:'Elementary',A2:'Pre-Intermediate',B1:'Intermediate',B2:'Upper-Intermediate',C1:'Advanced'};
 function certNo(lv:string,name:string,d:Date){const base=name+'|'+lv+'|'+d.toDateString();let h=2166136261;for(const ch of base){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return 'KLM-'+lv+'-'+d.getFullYear()+'-'+String(h%10000).padStart(4,'0')}
+const SIGNATURE_PHOTO:string|null=null; // drop a data URL or /kalimni/signature.png here when his handwritten signature arrives
+const signatureSvg=(color:string)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120"><g fill="none" stroke="${color}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 78C30 30 52 26 62 62c8 30 18 34 30 6 9-21 22-20 28 6"/><path d="M136 66c8-28 30-26 36 2 5 24-18 28-26 10"/><path d="M196 70c10-30 34-26 40 2 4 22-20 28-28 10"/><path d="M262 64c14-30 38-24 40 4"/><path d="M24 96c78 14 200 12 292-6"/></g><text x="170" y="46" text-anchor="middle" font-family="'IBM Plex Sans Arabic',sans-serif" font-style="italic" font-weight="700" font-size="34" fill="${color}" transform="rotate(-5 170 46)">محمد منصور</text></svg>`;
 function Certificate({lv,name}:{lv:string,name:string}){
   const l=levels.find(x=>x.id===lv)||levels[0];
   const d=new Date();const months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   const enMonths=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  const ar=(n:number)=>String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+n]);
+  const ar=(n:number)=>String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+c]);
   const dateStr=ar(d.getDate())+' '+months[d.getMonth()]+' '+ar(d.getFullYear());
   const enDate=d.getDate()+' '+enMonths[d.getMonth()]+' '+d.getFullYear();
   const no=certNo(l.id,name,d);
@@ -177,7 +179,7 @@ function Certificate({lv,name}:{lv:string,name:string}){
     g.fillStyle='#5145d8';g.font='700 92px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(l.id,540,665);
     g.fillStyle='#182033';g.font='600 32px "IBM Plex Sans Arabic",sans-serif';g.fillText(l.name+' · '+en,540,715);
     // full english sentence, one LTR line, name and date included
-    g.direction='ltr';g.fillStyle='#5a6480';g.font='400 23px "Inter","IBM Plex Sans Arabic",sans-serif';
+    g.direction='ltr';g.fillStyle='#5a6480';g.font='400 21px "Inter","IBM Plex Sans Arabic",sans-serif';
     g.fillText('This is to certify that '+name+' has completed all lessons of level '+l.id+' on '+enDate+'.',540,772);
     g.strokeStyle='#e3e6f2';g.lineWidth=2;g.beginPath();g.moveTo(150,820);g.lineTo(930,820);g.stroke();
     // number and date, two separate columns
@@ -186,8 +188,8 @@ function Certificate({lv,name}:{lv:string,name:string}){
     g.fillStyle='#182033';g.font='600 24px "IBM Plex Sans Arabic",sans-serif';g.fillText(dateStr,780,900);
     g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('تاريخ الإصدار',780,932);
     // signature block (left) and seal (right), no overlap
-    g.strokeStyle='#9aa1b5';g.lineWidth=2;g.beginPath();g.moveTo(150,1150);g.lineTo(460,1150);g.stroke();
-    g.fillStyle='#182033';g.font='italic 700 38px "IBM Plex Sans Arabic",sans-serif';g.fillText('محمد',305,1128);
+    const sigSrc=SIGNATURE_PHOTO?SIGNATURE_PHOTO:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(signatureSvg('#182033'));
+    await new Promise<void>(res=>{const img=new Image();img.onload=()=>{const w=340,h=120,scale=Math.min(330/w,110/h);g.drawImage(img,305-(w*scale)/2,1140-h*scale,w*scale,h*scale);res()};img.onerror=()=>res();img.src=sigSrc});
     g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('التوقيع · مؤسس كَلِّمْني',305,1184);
     g.save();g.translate(830,1110);g.rotate(-0.1);
     g.strokeStyle='#5145d8';g.lineWidth=4;g.beginPath();g.arc(0,0,84,0,7);g.stroke();
@@ -214,7 +216,7 @@ function Certificate({lv,name}:{lv:string,name:string}){
         <div className="cert-level-name">{l.name} · {en}</div>
         <div className="cert-meta"><div><b>{no}</b><small>رقم الشهادة</small></div><div><b>{dateStr}</b><small>تاريخ الإصدار</small></div></div>
         <div className="cert-foot">
-          <div className="cert-sign"><b>محمد</b><small>التوقيع · مؤسس كَلِّمْني</small></div>
+          <div className="cert-sign"><img className="cert-sign-img" alt="توقيع" src={"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(SIGNATURE_PHOTO?signatureSvg("#182033"):signatureSvg("#182033"))}/><small>التوقيع · مؤسس كَلِّمْني</small></div>
           <div className="cert-seal">كَلِّمْني<small>CERTIFIED</small></div>
         </div>
         <p className="cert-note">شهادة صادرة من منصة كَلِّمْني — لا تمثّل جهة أكاديمية معتمدة</p>

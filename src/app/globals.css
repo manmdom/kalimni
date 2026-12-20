@@ -133,3 +133,8 @@
 .dark .cert-card{background:#171926;border-color:#2a2e42}
 .dark .cert-inner{background:#1d2033}
 .dark .cert-name,.dark .cert-en,.dark .cert-meta b{color:#eef0f7}
+
+/* certificate modal: keep the close button above the frame */
+.modal .modal-close{position:relative;z-index:8}
+.cert-wrap{padding-top:6px}
+.cert-sign-img{width:150px;height:auto;display:block;margin:0 auto 2px}

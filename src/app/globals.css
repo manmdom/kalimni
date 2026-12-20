@@ -172,3 +172,6 @@
 .cert-sign-col .cert-sign-img{height:58px}
 .cert-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:10px;border-top:none;padding-top:0}
 .cert-col b{font-size:9.5px}
+.level-open-btn{margin-inline-start:auto;background:rgba(81,69,216,.08);color:var(--primary);border:1px solid rgba(81,69,216,.25);border-radius:999px;font-family:inherit;font-size:11px;font-weight:700;padding:6px 12px;cursor:pointer}
+.level-open-btn:hover{background:rgba(81,69,216,.14)}
+.dark .level-open-btn{background:rgba(138,128,255,.14);color:#b9b3ff;border-color:rgba(138,128,255,.3)}

@@ -1,0 +1,5287 @@
+{
+ "id": "A0",
+ "name": "الصفر",
+ "goal": "من الحروف والأصوات لأول محادثة كاملة: تعرّف بنفسك، تسأل، تفهم، وتطلب",
+ "lessons": [
+  {
+   "title": "الحروف والأصوات",
+   "topic": "الحروف وأسماؤها والفرق بين الاسم والصوت",
+   "minutes": 9,
+   "goal": "تعرف الحروف الإنجليزية الستة والعشرين، تفرّق بين اسم الحرف وصوته، وتهجّي اسمك.",
+   "steps": [
+    {
+     "title": "٢٦ حرفاً: اسم وصوت",
+     "examples": [
+      {
+       "en": "B",
+       "ar": "اسمها «بي»، وصوتها في الكلمة «ب»"
+      },
+      {
+       "en": "E",
+       "ar": "اسمها «إي»، وصوتها «إ» قصيرة"
+      },
+      {
+       "en": "Y",
+       "ar": "اسمها «واي»، وتنطق صوتين مختلفين"
+      }
+     ],
+     "note": "الإنجليزية فيها ٢٦ حرفاً: ٥ متحركة (a, e, i, o, u) والباقي سواكن. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب». الحروف المتحركة هي اللي تعطي الكلمة صوتها الطويل.",
+     "quiz": {
+      "q": "أي مجموعة كلها حروف متحركة؟",
+      "opts": [
+       "A, E, I, O, U",
+       "B, C, D, F, G",
+       "A, B, C, D, E"
+      ],
+      "correct": 0,
+      "why": "المتحركة خمسة فقط: a, e, i, o, u. الباقي واحد وعشرين ساكناً."
+     }
+    },
+    {
+     "title": "تهجّي اسمك",
+     "examples": [
+      {
+       "en": "How do you spell your name?",
+       "ar": "كيف تتهجّى اسمك؟"
+      },
+      {
+       "en": "M-O-H-A-M-M-E-D",
+       "ar": "إم، أو، إتش، إيه... حرف حرف"
+      },
+      {
+       "en": "Can you spell that, please?",
+       "ar": "ممكن تتهجّاه، لو سمحت؟"
+      }
+     ],
+     "note": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين.",
+     "quiz": {
+      "q": "كيف تسمّي الحرف B؟",
+      "opts": [
+       "«بي»",
+       "«ب» فقط",
+       "«بيت»"
+      ],
+      "correct": 0,
+      "why": "اسم الحرف «بي». أما صوته داخل الكلمة فهو «ب»، مثل book."
+     }
+    },
+    {
+     "title": "الحرف الكبير والصغير",
+     "examples": [
+      {
+       "en": "Ali",
+       "ar": "اسم شخص: يبدأ بحرف كبير"
+      },
+      {
+       "en": "Libya",
+       "ar": "اسم بلد: يبدأ بحرف كبير"
+      },
+      {
+       "en": "teacher",
+       "ar": "اسم عام: كله حروف صغيرة"
+      }
+     ],
+     "note": "كل حرف له شكلين: كبير (A) وصغير (a). نبدأ الجملة، وأسماء الناس والبلاد والمدن والأيام والشهور، بحرف كبير. باقي الكلام صغير.",
+     "quiz": {
+      "q": "أي جملة مكتوبة صح؟",
+      "opts": [
+       "i am from libya.",
+       "I am from Libya.",
+       "I Am From Libya."
+      ],
+      "correct": 1,
+      "why": "أول الجملة واسم البلد بحرف كبير، وباقي الكلمات صغيرة."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "letter",
+     "ar": "حرف",
+     "example": "The letter B is easy.",
+     "exAr": "الحرف B سهل.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "name",
+     "ar": "اسم",
+     "example": "My name is Mohammed.",
+     "exAr": "اسمي محمد.",
+     "category": "الناس"
+    },
+    {
+     "en": "spell",
+     "ar": "يتهجّى",
+     "example": "Spell your name, please.",
+     "exAr": "تهجّى اسمك، لو سمحت.",
+     "category": "أفعال"
+    },
+    {
+     "en": "word",
+     "ar": "كلمة",
+     "example": "This word is new.",
+     "exAr": "هذي الكلمة جديدة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "English",
+     "ar": "الإنجليزية",
+     "example": "I learn English every day.",
+     "exAr": "نتعلّم إنجليزي كل يوم.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "alphabet",
+     "ar": "الأبجدية",
+     "example": "The English alphabet has 26 letters.",
+     "exAr": "الأبجدية الإنجليزية فيها ٢٦ حرفاً.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "vowel",
+     "ar": "حرف متحرك",
+     "example": "A, E, I, O and U are vowels.",
+     "exAr": "A وE وI وO وU حروف متحركة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "capital",
+     "ar": "حرف كبير",
+     "example": "Start the sentence with a capital letter.",
+     "exAr": "ابدا الجملة بحرف كبير.",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "My name is Omar. How do you spell your name?",
+    "ar": "اسمي عمر. كيف تتهجّى اسمك؟"
+   },
+   "dialogue": {
+    "title": "تهجّي الاسم في الاستقبال",
+    "desc": "تعطي اسمك في الاستقبال وتتأكد إنه كتبوه صح",
+    "lines": [
+     [
+      "Good morning. What is your name, please?",
+      "صباح الخير. شن اسمك، لو سمحت؟"
+     ],
+     [
+      "My name is Mohammed.",
+      "اسمي محمد."
+     ],
+     [
+      "How do you spell that?",
+      "كيف تتهجّاه؟"
+     ],
+     [
+      "M-O-H-A-M-M-E-D.",
+      "إم، أو، إتش، إيه، إم، إم، إي، دي."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "أهلاً وسهلاً",
+   "topic": "التحيات حسب الوقت والرد عليها",
+   "minutes": 8,
+   "goal": "تسلّم على الناس حسب الوقت، وتسأل «كيف حالك؟» وترد عليها.",
+   "steps": [
+    {
+     "title": "التحية حسب الوقت",
+     "examples": [
+      {
+       "en": "Good morning.",
+       "ar": "صباح الخير (من الصبح للظهر)"
+      },
+      {
+       "en": "Good afternoon.",
+       "ar": "مساء الخير (بعد الظهر للعصر)"
+      },
+      {
+       "en": "Good evening.",
+       "ar": "مساء الخير (بعد العصر لآخر الليل)"
+      }
+     ],
+     "note": "Hello تنفع أي وقت وفي أي موقف، وهي الأسهل. Good morning من الصبح للظهر، Good afternoon بعد الظهر للعصر، Good evening بعد العصر. Good night ما هي تحية، هي «تصبح على خير» قبل النوم.",
+     "quiz": {
+      "q": "الساعة ٩ الصبح، شن تقول؟",
+      "opts": [
+       "Good night",
+       "Good morning",
+       "Good evening"
+      ],
+      "correct": 1,
+      "why": "الصبح Good morning. Good night تقال قبل النوم فقط."
+     }
+    },
+    {
+     "title": "كيف حالك؟ والرد",
+     "examples": [
+      {
+       "en": "How are you?",
+       "ar": "كيف حالك؟"
+      },
+      {
+       "en": "I'm fine, thank you.",
+       "ar": "أنا بخير، شكراً."
+      },
+      {
+       "en": "Not bad, thanks. And you?",
+       "ar": "ما بأس، شكراً. وأنت؟"
+      }
+     ],
+     "note": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة.",
+     "quiz": {
+      "q": "واحد قال لك How are you? شن أحسن رد؟",
+      "opts": [
+       "My name is Ali.",
+       "I'm fine, thanks. And you?",
+       "I am from Libya."
+      ],
+      "correct": 1,
+      "why": "السؤال عن الحال، فالرد عن الحال وبعدها ترجع تسأله And you?"
+     }
+    },
+    {
+     "title": "تشرفت بمعرفتك",
+     "examples": [
+      {
+       "en": "Nice to meet you.",
+       "ar": "تشرفت بمعرفتك."
+      },
+      {
+       "en": "Nice to meet you too.",
+       "ar": "وأنا كذلك."
+      },
+      {
+       "en": "See you tomorrow.",
+       "ar": "نشوفك بكرة."
+      }
+     ],
+     "note": "Nice to meet you تقال أول مرة تقابل فيها شخص. الرد عليها Nice to meet you too. لما تفارق تقول See you أو Goodbye، وSee you tomorrow إذا بتشوفه بكرة.",
+     "quiz": {
+      "q": "تقابل واحد أول مرة. شن تقول؟",
+      "opts": [
+       "Nice to meet you.",
+       "Good night.",
+       "How much is it?"
+      ],
+      "correct": 0,
+      "why": "Nice to meet you للتعارف الأول. Good night قبل النوم، والثالثة سؤال عن السعر."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "hello",
+     "ar": "أهلاً",
+     "example": "Hello, my name is Ali.",
+     "exAr": "أهلاً، اسمي علي.",
+     "category": "التحيات"
+    },
+    {
+     "en": "good morning",
+     "ar": "صباح الخير",
+     "example": "Good morning, teacher.",
+     "exAr": "صباح الخير يا أستاذ.",
+     "category": "التحيات"
+    },
+    {
+     "en": "good evening",
+     "ar": "مساء الخير",
+     "example": "Good evening, Mr Ali.",
+     "exAr": "مساء الخير يا أستاذ علي.",
+     "category": "التحيات"
+    },
+    {
+     "en": "fine",
+     "ar": "بخير",
+     "example": "I'm fine, thank you.",
+     "exAr": "أنا بخير، شكراً.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "thanks",
+     "ar": "شكراً",
+     "example": "Thanks for your help.",
+     "exAr": "شكراً على مساعدتك.",
+     "category": "التحيات"
+    },
+    {
+     "en": "goodbye",
+     "ar": "مع السلامة",
+     "example": "Goodbye, see you tomorrow.",
+     "exAr": "مع السلامة، نشوفك بكرة.",
+     "category": "التحيات"
+    },
+    {
+     "en": "meet",
+     "ar": "يقابل",
+     "example": "Nice to meet you.",
+     "exAr": "تشرفت بمعرفتك.",
+     "category": "أفعال"
+    },
+    {
+     "en": "see you",
+     "ar": "نشوفك",
+     "example": "See you later.",
+     "exAr": "نشوفك بعدين.",
+     "category": "التحيات"
+    }
+   ],
+   "listening": {
+    "en": "Good morning. How are you today?",
+    "ar": "صباح الخير. كيف حالك اليوم؟"
+   },
+   "dialogue": {
+    "title": "أول لقاء في العمل",
+    "desc": "تسلّم على زميل جديد وتتعارف",
+    "lines": [
+     [
+      "Good morning. I'm Nadia.",
+      "صباح الخير. أنا نادية."
+     ],
+     [
+      "Good morning. I'm Mohammed. Nice to meet you.",
+      "صباح الخير. أنا محمد. تشرفت بمعرفتك."
+     ],
+     [
+      "Nice to meet you too. How are you?",
+      "وأنا كذلك. كيف حالك؟"
+     ],
+     [
+      "I'm fine, thanks. And you?",
+      "أنا بخير، شكراً. وأنت؟"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "من أنا؟",
+   "topic": "الضمائر وفعل be: إثبات ونفي وسؤال",
+   "minutes": 9,
+   "goal": "تستخدم am / is / are صح مع الضمائر، وتنفي، وتسأل سؤال بسيط.",
+   "steps": [
+    {
+     "title": "I am / you are / he is",
+     "examples": [
+      {
+       "en": "I am a student.",
+       "ar": "أنا طالب."
+      },
+      {
+       "en": "You are my friend.",
+       "ar": "أنت صاحبي."
+      },
+      {
+       "en": "She is a doctor.",
+       "ar": "هي طبيبة."
+      }
+     ],
+     "note": "فعل be يتغير مع الضمير: I am، you are، he/she/it is، we/they are. في الكلام نختصره: I'm، you're، he's، she's. ما نقولش I is ولا he are.",
+     "quiz": {
+      "q": "He ___ a teacher.",
+      "opts": [
+       "am",
+       "is",
+       "are"
+      ],
+      "correct": 1,
+      "why": "مع he/she/it نستخدم is دائماً."
+     }
+    },
+    {
+     "title": "النفي: ما هو...",
+     "examples": [
+      {
+       "en": "I'm not from Egypt.",
+       "ar": "أنا مش من مصر."
+      },
+      {
+       "en": "He isn't a doctor.",
+       "ar": "هو مش طبيب."
+      },
+      {
+       "en": "They aren't here.",
+       "ar": "هم مش هنا."
+      }
+     ],
+     "note": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل.",
+     "quiz": {
+      "q": "أي جملة نفيها صح؟",
+      "opts": [
+       "She no is a nurse.",
+       "She isn't a nurse.",
+       "She don't a nurse."
+      ],
+      "correct": 1,
+      "why": "النفي يكون على فعل be نفسه: isn't. الباقي تركيبات ما توجدش في الإنجليزية."
+     }
+    },
+    {
+     "title": "السؤال والجواب القصير",
+     "examples": [
+      {
+       "en": "Are you from Libya?",
+       "ar": "أنت من ليبيا؟"
+      },
+      {
+       "en": "Yes, I am. / No, I'm not.",
+       "ar": "أي، أنا. / لا، مش أنا."
+      },
+      {
+       "en": "Is he a student?",
+       "ar": "هو طالب؟"
+      }
+     ],
+     "note": "في السؤال نقلب: فعل be يجي قبل الضمير. Are you...? Is she...? والجواب القصير يعيد نفس الفعل: Yes, I am. No, she isn't. ما نجاوبوش بـ yes بس.",
+     "quiz": {
+      "q": "Are you a teacher? — الجواب القصير الصح:",
+      "opts": [
+       "Yes, I am.",
+       "Yes, I do.",
+       "Yes, I is."
+      ],
+      "correct": 0,
+      "why": "السؤال بفعل be، فالجواب يرجع be: Yes, I am."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "I",
+     "ar": "أنا",
+     "example": "I am from Libya.",
+     "exAr": "أنا من ليبيا.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "you",
+     "ar": "أنت",
+     "example": "You are my friend.",
+     "exAr": "أنت صاحبي.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "he",
+     "ar": "هو",
+     "example": "He is a driver.",
+     "exAr": "هو سوّاق.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "she",
+     "ar": "هي",
+     "example": "She is a nurse.",
+     "exAr": "هي ممرضة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "student",
+     "ar": "طالب",
+     "example": "I am a student.",
+     "exAr": "أنا طالب.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "teacher",
+     "ar": "معلّم",
+     "example": "He is a teacher.",
+     "exAr": "هو معلّم.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "doctor",
+     "ar": "طبيب",
+     "example": "She is a doctor.",
+     "exAr": "هي طبيبة.",
+     "category": "الصحة"
+    },
+    {
+     "en": "not",
+     "ar": "ليس / مش",
+     "example": "I am not a driver.",
+     "exAr": "أنا مش سوّاق.",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "I am a student and my brother is a doctor.",
+    "ar": "أنا طالب وأخوي طبيب."
+   },
+   "dialogue": {
+    "title": "من أنت؟ في الصف",
+    "desc": "المعلّم يسأل الطالب عن نفسه",
+    "lines": [
+     [
+      "Are you a new student?",
+      "أنت طالب جديد؟"
+     ],
+     [
+      "Yes, I am. My name is Salem.",
+      "أي، أنا. اسمي سالم."
+     ],
+     [
+      "Are you from Tripoli?",
+      "أنت من طرابلس؟"
+     ],
+     [
+      "No, I'm not. I'm from Misrata.",
+      "لا، مش أنا. أنا من مصراتة."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الأرقام والسن",
+   "topic": "الأعداد من صفر لمية والسؤال عن السن",
+   "minutes": 8,
+   "goal": "تعدّ من صفر لمية، وتسأل عن السن وتجاوب.",
+   "steps": [
+    {
+     "title": "من صفر لاثنعش",
+     "examples": [
+      {
+       "en": "zero, one, two, three",
+       "ar": "صفر، واحد، اثنين، ثلاثة"
+      },
+      {
+       "en": "seven, eight, nine, ten",
+       "ar": "سبعة، ثمانية، تسعة، عشرة"
+      },
+      {
+       "en": "eleven, twelve",
+       "ar": "أحد عشر، اثنا عشر"
+      }
+     ],
+     "note": "أول اثنعش رقم تحفظهم بالسمع. انتبه: three فيها صوت «ث»، وeight ما فيها صوت «غ»: تنطق «إيت». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار.",
+     "quiz": {
+      "q": "شن هو الرقم 8؟",
+      "opts": [
+       "eight",
+       "eighty",
+       "eighteen"
+      ],
+      "correct": 0,
+      "why": "eight = ٨. eighty = ٨٠، وeighteen = ١٨."
+     }
+    },
+    {
+     "title": "من ١٣ للمية",
+     "examples": [
+      {
+       "en": "thirteen, fourteen, fifteen",
+       "ar": "١٣، ١٤، ١٥"
+      },
+      {
+       "en": "twenty, thirty, forty",
+       "ar": "٢٠، ٣٠، ٤٠"
+      },
+      {
+       "en": "twenty-one, ninety-nine, one hundred",
+       "ar": "٢١، ٩٩، ١٠٠"
+      }
+     ],
+     "note": "الأرقام من ١٣ لـ١٩ تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل ٢١ تنكتب بشرطة: twenty-one.",
+     "quiz": {
+      "q": "شن الفرق بين thirteen وthirty؟",
+      "opts": [
+       "الأولى ٣٠ والثانية ١٣",
+       "الأولى ١٣ والثانية ٣٠",
+       "مافيهمش فرق"
+      ],
+      "correct": 1,
+      "why": "‎-teen للعمر الصغير (١٣)، و‎-ty للعشرات (٣٠)."
+     }
+    },
+    {
+     "title": "كم عمرك؟",
+     "examples": [
+      {
+       "en": "How old are you?",
+       "ar": "كم عمرك؟"
+      },
+      {
+       "en": "I'm twenty-nine years old.",
+       "ar": "عمري تسعة وعشرين سنة."
+      },
+      {
+       "en": "He is thirty-five.",
+       "ar": "هو خمسة وثلاثين."
+      }
+     ],
+     "note": "السؤال عن السن ثابت: How old are you? والجواب I'm + الرقم، وتزيد years old إذا تحب. ما تقولش How many years you have؟ — هذي ترجمة حرفية ما تنفع.",
+     "quiz": {
+      "q": "كيف تسأل واحد عن عمره؟",
+      "opts": [
+       "How old are you?",
+       "How much are you?",
+       "What is your name?"
+      ],
+      "correct": 0,
+      "why": "How old are you? هي الصيغة الثابتة للسؤال عن العمر."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "one",
+     "ar": "واحد",
+     "example": "I have one brother.",
+     "exAr": "عندي أخ واحد.",
+     "category": "الأرقام"
+    },
+    {
+     "en": "three",
+     "ar": "ثلاثة",
+     "example": "Three cups of tea, please.",
+     "exAr": "ثلاثة كاسات شاي، لو سمحت.",
+     "category": "الأرقام"
+    },
+    {
+     "en": "ten",
+     "ar": "عشرة",
+     "example": "Ten minutes, please.",
+     "exAr": "عشر دقايق، لو سمحت.",
+     "category": "الأرقام"
+    },
+    {
+     "en": "twenty",
+     "ar": "عشرين",
+     "example": "My brother is twenty.",
+     "exAr": "أخوي عمره عشرين.",
+     "category": "الأرقام"
+    },
+    {
+     "en": "hundred",
+     "ar": "مية",
+     "example": "It is one hundred dinars.",
+     "exAr": "هي مية دينار.",
+     "category": "الأرقام"
+    },
+    {
+     "en": "old",
+     "ar": "عمر / قديم",
+     "example": "How old are you?",
+     "exAr": "كم عمرك؟",
+     "category": "الصفات"
+    },
+    {
+     "en": "year",
+     "ar": "سنة",
+     "example": "I am twenty-nine years old.",
+     "exAr": "عمري تسعة وعشرين سنة.",
+     "category": "الوقت"
+    },
+    {
+     "en": "number",
+     "ar": "رقم",
+     "example": "What is your phone number?",
+     "exAr": "شن رقم تلفونك؟",
+     "category": "الأرقام"
+    }
+   ],
+   "listening": {
+    "en": "My sister is eighteen years old and my brother is thirty.",
+    "ar": "أختي عمرها ثمانية عشر وأخوي ثلاثين."
+   },
+   "dialogue": {
+    "title": "تسجيل في نادي",
+    "desc": "تعطي اسمك وعمرك في استمارة",
+    "lines": [
+     [
+      "How old are you?",
+      "كم عمرك؟"
+     ],
+     [
+      "I'm twenty-nine.",
+      "عمري تسعة وعشرين."
+     ],
+     [
+      "And your brother? Is he eighteen?",
+      "وأخوك؟ عمره ثمانية عشر؟"
+     ],
+     [
+      "No, he is twenty-one.",
+      "لا، عمره واحد وعشرين."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الألوان والأشياء",
+   "topic": "الألوان مع this / that و a / an",
+   "minutes": 9,
+   "goal": "تسمّي الألوان، وتشير لشي قريب أو بعيد، وتستخدم a و an صح.",
+   "steps": [
+    {
+     "title": "الألوان الأساسية",
+     "examples": [
+      {
+       "en": "red, blue, green",
+       "ar": "أحمر، أزرق، أخضر"
+      },
+      {
+       "en": "black, white, yellow",
+       "ar": "أسود، أبيض، أصفر"
+      },
+      {
+       "en": "brown, grey, orange",
+       "ar": "بني، رمادي، برتقالي"
+      }
+     ],
+     "note": "اللون يجي قبل الاسم: a red car، ما نقولش a car red. وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ.",
+     "quiz": {
+      "q": "أي تركيب صح؟",
+      "opts": [
+       "a car red",
+       "a red car",
+       "red a car"
+      ],
+      "correct": 1,
+      "why": "في الإنجليزية الصفة (اللون) تجي قبل الاسم: a red car."
+     }
+    },
+    {
+     "title": "this / that / a / an",
+     "examples": [
+      {
+       "en": "This is a pen.",
+       "ar": "هذا قلم (قريب مني)."
+      },
+      {
+       "en": "That is a car.",
+       "ar": "تلك عربية (بعيدة)."
+      },
+      {
+       "en": "This is an apple.",
+       "ar": "هذه تفاحة."
+      }
+     ],
+     "note": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق).",
+     "quiz": {
+      "q": "أي واحدة صح؟",
+      "opts": [
+       "a apple",
+       "an apple",
+       "an book"
+      ],
+      "correct": 1,
+      "why": "apple تبدأ بصوت متحرك، فنستخدم an. book تبدأ بساكن فنستخدم a."
+     }
+    },
+    {
+     "title": "شن لون...؟",
+     "examples": [
+      {
+       "en": "What colour is this?",
+       "ar": "شن لون هذا؟"
+      },
+      {
+       "en": "It is blue.",
+       "ar": "هو أزرق."
+      },
+      {
+       "en": "What colour are your shoes?",
+       "ar": "شن لون صباطك؟"
+      }
+     ],
+     "note": "السؤال عن اللون: What colour is this? والجواب It is + اللون. مع الجمع نستخدم are: What colour are they?",
+     "quiz": {
+      "q": "What colour is your bag? — الجواب الصح:",
+      "opts": [
+       "It is black.",
+       "They are black.",
+       "I am black."
+      ],
+      "correct": 0,
+      "why": "bag مفرد، فنرجع بالضمير it."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "red",
+     "ar": "أحمر",
+     "example": "My phone is red.",
+     "exAr": "تلفوني أحمر.",
+     "category": "الألوان"
+    },
+    {
+     "en": "blue",
+     "ar": "أزرق",
+     "example": "The sea is blue.",
+     "exAr": "البحر أزرق.",
+     "category": "الألوان"
+    },
+    {
+     "en": "green",
+     "ar": "أخضر",
+     "example": "This is a green book.",
+     "exAr": "هذا كتاب أخضر.",
+     "category": "الألوان"
+    },
+    {
+     "en": "black",
+     "ar": "أسود",
+     "example": "I have a black bag.",
+     "exAr": "عندي شنطة سودا.",
+     "category": "الألوان"
+    },
+    {
+     "en": "white",
+     "ar": "أبيض",
+     "example": "The car is white.",
+     "exAr": "العربية بيضا.",
+     "category": "الألوان"
+    },
+    {
+     "en": "this",
+     "ar": "هذا / هذه",
+     "example": "This is my book.",
+     "exAr": "هذا كتابي.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "that",
+     "ar": "ذلك / تلك",
+     "example": "That is your seat.",
+     "exAr": "تلك كرسيك.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "colour",
+     "ar": "لون",
+     "example": "What colour is your car?",
+     "exAr": "شن لون عربيتك؟",
+     "category": "الصفات"
+    }
+   ],
+   "listening": {
+    "en": "This is a red bag and that is a black car.",
+    "ar": "هذي شنطة حمرا وتلك عربية سودا."
+   },
+   "dialogue": {
+    "title": "اختيار لون في المحل",
+    "desc": "تسأل عن لون شي وتختار",
+    "lines": [
+     [
+      "What colour is this bag?",
+      "شن لون هذي الشنطة؟"
+     ],
+     [
+      "It is black. We also have a red one.",
+      "سودا. وعندنا حمرا بعد."
+     ],
+     [
+      "The red one, please.",
+      "نبي الحمرا، لو سمحت."
+     ],
+     [
+      "Good choice. It is a nice colour.",
+      "اختيار مليح. لون حلو."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "البلدان والجنسيات",
+   "topic": "من وين أنت؟ والجنسية",
+   "minutes": 9,
+   "goal": "تسأل الناس من وين، وتقول من وين أنت وجنسيتك، وتفرّق بين البلد والجنسية.",
+   "steps": [
+    {
+     "title": "Where are you from?",
+     "examples": [
+      {
+       "en": "Where are you from?",
+       "ar": "من وين أنت؟"
+      },
+      {
+       "en": "I'm from Libya.",
+       "ar": "أنا من ليبيا."
+      },
+      {
+       "en": "She is from Egypt.",
+       "ar": "هي من مصر."
+      }
+     ],
+     "note": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة.",
+     "quiz": {
+      "q": "___ are you from?",
+      "opts": [
+       "Where",
+       "What",
+       "Who"
+      ],
+      "correct": 0,
+      "why": "Where للسؤال عن المكان. What للشي، وWho للشخص."
+     }
+    },
+    {
+     "title": "البلد والجنسية",
+     "examples": [
+      {
+       "en": "Libya — Libyan",
+       "ar": "ليبيا — ليبي"
+      },
+      {
+       "en": "Egypt — Egyptian",
+       "ar": "مصر — مصري"
+      },
+      {
+       "en": "Britain — British",
+       "ar": "بريطانيا — بريطاني"
+      }
+     ],
+     "note": "البلد اسم، والجنسية صفة تبدأ بحرف كبير: Libya / Libyan. أغلب الجنسيات تنتهي بـ-ian أو -ish أو -ese، وما فيهاش قاعدة واحدة، فتحفظها مع البلد.",
+     "quiz": {
+      "q": "شن جنسية واحد من ليبيا؟",
+      "opts": [
+       "Libya",
+       "Libyan",
+       "Libic"
+      ],
+      "correct": 1,
+      "why": "Libya بلد، وLibyan جنسية الشخص."
+     }
+    },
+    {
+     "title": "أسأل عن غيره",
+     "examples": [
+      {
+       "en": "Is she from Tunisia?",
+       "ar": "هي من تونس؟"
+      },
+      {
+       "en": "Yes, she is. / No, she isn't.",
+       "ar": "أي، هي. / لا، مش هي."
+      },
+      {
+       "en": "Are they Libyan?",
+       "ar": "هم ليبيين؟"
+      }
+     ],
+     "note": "نفس قاعدة فعل be: السؤال يبدأ بـIs/Are، والجواب القصير يرجع نفس الفعل. لاحظ إن الجنسية تجي بعد be مباشرة: She is Libyan.",
+     "quiz": {
+      "q": "Are they from Libya? — الجواب القصير:",
+      "opts": [
+       "Yes, they are.",
+       "Yes, they is.",
+       "Yes, they do."
+      ],
+      "correct": 0,
+      "why": "they معها are، فالجواب Yes, they are."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "country",
+     "ar": "بلد",
+     "example": "Libya is a big country.",
+     "exAr": "ليبيا بلد كبير.",
+     "category": "السفر"
+    },
+    {
+     "en": "from",
+     "ar": "من",
+     "example": "I am from Benghazi.",
+     "exAr": "أنا من بنغازي.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "city",
+     "ar": "مدينة",
+     "example": "Tripoli is a city.",
+     "exAr": "طرابلس مدينة.",
+     "category": "السفر"
+    },
+    {
+     "en": "Libyan",
+     "ar": "ليبي",
+     "example": "My friend is Libyan.",
+     "exAr": "صاحبي ليبي.",
+     "category": "السفر"
+    },
+    {
+     "en": "Egyptian",
+     "ar": "مصري",
+     "example": "Her mother is Egyptian.",
+     "exAr": "أمها مصرية.",
+     "category": "السفر"
+    },
+    {
+     "en": "where",
+     "ar": "وين",
+     "example": "Where do you live?",
+     "exAr": "وين تسكن؟",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "live",
+     "ar": "يسكن / يعيش",
+     "example": "I live in Tripoli.",
+     "exAr": "نسكن في طرابلس.",
+     "category": "أفعال"
+    },
+    {
+     "en": "friend",
+     "ar": "صاحب",
+     "example": "He is my friend.",
+     "exAr": "هو صاحبي.",
+     "category": "الناس"
+    }
+   ],
+   "listening": {
+    "en": "My father is Libyan and my mother is Egyptian.",
+    "ar": "أبوي ليبي وأمي مصرية."
+   },
+   "dialogue": {
+    "title": "من وين أنت؟ في الفندق",
+    "desc": "موظف الاستقبال يسأل عن البلد والسكن",
+    "lines": [
+     [
+      "Where are you from?",
+      "من وين أنت؟"
+     ],
+     [
+      "I'm from Libya. I live in Tripoli.",
+      "أنا من ليبيا. نسكن في طرابلس."
+     ],
+     [
+      "Is your friend Libyan too?",
+      "صاحبك ليبي هو بعد؟"
+     ],
+     [
+      "No, he isn't. He is Egyptian.",
+      "لا، مش هو. هو مصري."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "عائلتي",
+   "topic": "أفراد العائلة و my / your / his / her",
+   "minutes": 9,
+   "goal": "تسمّي أفراد عائلتك، وتستخدم my و your و his و her صح.",
+   "steps": [
+    {
+     "title": "أفراد العائلة",
+     "examples": [
+      {
+       "en": "mother, father",
+       "ar": "أم، أب"
+      },
+      {
+       "en": "brother, sister",
+       "ar": "أخ، أخت"
+      },
+      {
+       "en": "son, daughter",
+       "ar": "ابن، بنت"
+      }
+     ],
+     "note": "mother وfather رسميتين، وفي الكلام اليومي mum وdad. brother أخ أو أخو، وsister أخت. son ابنك أنت، وdaughter بنتك.",
+     "quiz": {
+      "q": "شن معنى sister؟",
+      "opts": [
+       "أخ",
+       "أخت",
+       "بنت"
+      ],
+      "correct": 1,
+      "why": "sister = أخت. daughter = بنت. brother = أخ."
+     }
+    },
+    {
+     "title": "my / your / his / her",
+     "examples": [
+      {
+       "en": "This is my father.",
+       "ar": "هذا أبوي."
+      },
+      {
+       "en": "Is this your sister?",
+       "ar": "هذي أختك؟"
+      },
+      {
+       "en": "Her name is Sara.",
+       "ar": "اسمها سارة."
+      }
+     ],
+     "note": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة.",
+     "quiz": {
+      "q": "This is Ali. ___ sister is a nurse.",
+      "opts": [
+       "His",
+       "Her",
+       "Your"
+      ],
+      "correct": 0,
+      "why": "Ali رجل، فالملكية له his."
+     }
+    },
+    {
+     "title": "عندي / عندك",
+     "examples": [
+      {
+       "en": "I have two brothers.",
+       "ar": "عندي أخوين."
+      },
+      {
+       "en": "She has one son.",
+       "ar": "عندها ولد واحد."
+      },
+      {
+       "en": "Do you have sisters?",
+       "ar": "عندك خوات؟"
+      }
+     ],
+     "note": "have مع I/you/we/they، وhas مع he/she/it. السؤال Do you have...? والجواب Yes, I do / No, I don't. الأعداد تجي قبل الاسم: two brothers.",
+     "quiz": {
+      "q": "She ___ two daughters.",
+      "opts": [
+       "have",
+       "has",
+       "is"
+      ],
+      "correct": 1,
+      "why": "مع she نستخدم has."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "family",
+     "ar": "عائلة",
+     "example": "My family is small.",
+     "exAr": "عائلتي صغيرة.",
+     "category": "الناس"
+    },
+    {
+     "en": "mother",
+     "ar": "أم",
+     "example": "My mother is a teacher.",
+     "exAr": "أمي معلّمة.",
+     "category": "الناس"
+    },
+    {
+     "en": "father",
+     "ar": "أب",
+     "example": "His father works here.",
+     "exAr": "أبوه يشتغل هنا.",
+     "category": "الناس"
+    },
+    {
+     "en": "brother",
+     "ar": "أخ",
+     "example": "I have one brother.",
+     "exAr": "عندي أخ واحد.",
+     "category": "الناس"
+    },
+    {
+     "en": "sister",
+     "ar": "أخت",
+     "example": "My sister is ten.",
+     "exAr": "أختي عمرها عشرة.",
+     "category": "الناس"
+    },
+    {
+     "en": "son",
+     "ar": "ابن",
+     "example": "Their son is a student.",
+     "exAr": "ولدهم طالب.",
+     "category": "الناس"
+    },
+    {
+     "en": "daughter",
+     "ar": "بنت",
+     "example": "Her daughter is small.",
+     "exAr": "بنتها صغيرة.",
+     "category": "الناس"
+    },
+    {
+     "en": "have",
+     "ar": "عنده",
+     "example": "I have two sisters.",
+     "exAr": "عندي أختين.",
+     "category": "أفعال"
+    }
+   ],
+   "listening": {
+    "en": "I have two brothers and one sister.",
+    "ar": "عندي أخوين وأخت واحدة."
+   },
+   "dialogue": {
+    "title": "صورة العائلة",
+    "desc": "تعرف بعائلتك من صورة في تلفونك",
+    "lines": [
+     [
+      "Is this your family?",
+      "هذي عائلتك؟"
+     ],
+     [
+      "Yes, this is my father and my mother.",
+      "أي، هذا أبوي وأمي."
+     ],
+     [
+      "Do you have brothers or sisters?",
+      "عندك خوان ولا خوات؟"
+     ],
+     [
+      "I have one brother and two sisters.",
+      "عندي أخ واحد وأختين."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الأيام والشهور والوقت",
+   "topic": "أيام الأسبوع والشهور والساعة",
+   "minutes": 10,
+   "goal": "تسمّي أيام الأسبوع والشهور، وتسأل عن الوقت وتقول الساعة.",
+   "steps": [
+    {
+     "title": "أيام الأسبوع",
+     "examples": [
+      {
+       "en": "Sunday, Monday, Tuesday",
+       "ar": "الأحد، الاثنين، الثلاثاء"
+      },
+      {
+       "en": "Wednesday, Thursday",
+       "ar": "الأربعاء، الخميس"
+      },
+      {
+       "en": "Friday, Saturday",
+       "ar": "الجمعة، السبت"
+      }
+     ],
+     "note": "أيام الأسبوع تبدأ بحرف كبير دائماً. في ليبيا الأسبوع يبدأ بالسبت أو الأحد حسب الجهة، لكن في الإنجليزية عادةً يبدأ الأحد. on + اليوم: on Monday.",
+     "quiz": {
+      "q": "شن اليوم اللي بعد Tuesday؟",
+      "opts": [
+       "Monday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "correct": 1,
+      "why": "الترتيب: Monday، Tuesday، Wednesday."
+     }
+    },
+    {
+     "title": "الشهور",
+     "examples": [
+      {
+       "en": "January, February, March",
+       "ar": "يناير، فبراير، مارس"
+      },
+      {
+       "en": "April, May, June",
+       "ar": "أبريل، مايو، يونيو"
+      },
+      {
+       "en": "July, August, September",
+       "ar": "يوليو، أغسطس، سبتمبر"
+      }
+     ],
+     "note": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December.",
+     "quiz": {
+      "q": "شن الشهر اللي بعد September؟",
+      "opts": [
+       "October",
+       "August",
+       "November"
+      ],
+      "correct": 0,
+      "why": "بعد سبتمبر يجي أكتوبر، وبعده نوفمبر، وبعده ديسمبر."
+     }
+    },
+    {
+     "title": "كم الساعة؟",
+     "examples": [
+      {
+       "en": "What time is it?",
+       "ar": "كم الساعة؟"
+      },
+      {
+       "en": "It's seven o'clock.",
+       "ar": "الساعة سبعة."
+      },
+      {
+       "en": "It's half past six.",
+       "ar": "الساعة ستة ونص."
+      }
+     ],
+     "note": "o'clock لما تكون الساعة بالضبط. half past = والنص. quarter past = والربع، quarter to = إلا ربع. نقول at + الوقت: at seven o'clock.",
+     "quiz": {
+      "q": "6:30 — شن تقول؟",
+      "opts": [
+       "half past six",
+       "six past half",
+       "quarter to six"
+      ],
+      "correct": 0,
+      "why": "النص = half past + الساعة اللي فاتت، يعني half past six."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "day",
+     "ar": "يوم",
+     "example": "Friday is my day off.",
+     "exAr": "الجمعة يوم راحتي.",
+     "category": "الوقت"
+    },
+    {
+     "en": "week",
+     "ar": "أسبوع",
+     "example": "I work five days a week.",
+     "exAr": "نشتغل خمس أيام في الأسبوع.",
+     "category": "الوقت"
+    },
+    {
+     "en": "month",
+     "ar": "شهر",
+     "example": "December is a busy month.",
+     "exAr": "ديسمبر شهر مشغول.",
+     "category": "الوقت"
+    },
+    {
+     "en": "today",
+     "ar": "اليوم",
+     "example": "Today is Monday.",
+     "exAr": "اليوم الاثنين.",
+     "category": "الوقت"
+    },
+    {
+     "en": "tomorrow",
+     "ar": "بكرة",
+     "example": "See you tomorrow.",
+     "exAr": "نشوفك بكرة.",
+     "category": "الوقت"
+    },
+    {
+     "en": "time",
+     "ar": "وقت",
+     "example": "What time is it?",
+     "exAr": "كم الساعة؟",
+     "category": "الوقت"
+    },
+    {
+     "en": "morning",
+     "ar": "الصبح",
+     "example": "I study in the morning.",
+     "exAr": "نتعلّم في الصبح.",
+     "category": "الوقت"
+    },
+    {
+     "en": "evening",
+     "ar": "المساء",
+     "example": "We meet in the evening.",
+     "exAr": "نتلاقوا في المساء.",
+     "category": "الوقت"
+    }
+   ],
+   "listening": {
+    "en": "The class starts at nine o'clock on Monday.",
+    "ar": "الحصة تبدأ الساعة تسعة يوم الاثنين."
+   },
+   "dialogue": {
+    "title": "موعد في العيادة",
+    "desc": "تسأل عن الوقت وتحدد يوم",
+    "lines": [
+     [
+      "What time is your appointment?",
+      "كم الساعة موعدك؟"
+     ],
+     [
+      "It's at half past four on Tuesday.",
+      "الساعة أربعة ونص يوم الثلاثاء."
+     ],
+     [
+      "Is the clinic open on Friday?",
+      "العيادة مفتوحة يوم الجمعة؟"
+     ],
+     [
+      "No, it opens on Saturday morning.",
+      "لا، تفتح السبت الصبح."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "في المقهى",
+   "topic": "الطلب بأدب و I'd like",
+   "minutes": 9,
+   "goal": "تطلب قهوة أو شاي بأدب، وتضيف طلبات صغيرة، وتطلب الحساب.",
+   "steps": [
+    {
+     "title": "I'd like... please",
+     "examples": [
+      {
+       "en": "I'd like a coffee, please.",
+       "ar": "نبي قهوة، لو سمحت."
+      },
+      {
+       "en": "Can I have a tea, please?",
+       "ar": "ممكن شاي، لو سمحت؟"
+      },
+      {
+       "en": "A glass of water, please.",
+       "ar": "كاس ماء، لو سمحت."
+      }
+     ],
+     "note": "I'd like معناها «نبي» بأدب، وهي أرقى من I want. معناها I would like. الـplease تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب.",
+     "quiz": {
+      "q": "شن أحسن طريقة تطلب بيها قهوة؟",
+      "opts": [
+       "Give me coffee.",
+       "I'd like a coffee, please.",
+       "Coffee now."
+      ],
+      "correct": 1,
+      "why": "I'd like + please هي الصيغة المؤدبة. الأولى أمر، والثالثة ما فيهاش أدب."
+     }
+    },
+    {
+     "title": "تفاصيل الطلب",
+     "examples": [
+      {
+       "en": "With milk, please.",
+       "ar": "بالحليب، لو سمحت."
+      },
+      {
+       "en": "Without sugar, please.",
+       "ar": "بلا سكر، لو سمحت."
+      },
+      {
+       "en": "One coffee and two teas, please.",
+       "ar": "قهوة واحدة وشايين، لو سمحت."
+      }
+     ],
+     "note": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea.",
+     "quiz": {
+      "q": "كيف تقول «بلا سكر»؟",
+      "opts": [
+       "with sugar",
+       "without sugar",
+       "no please sugar"
+      ],
+      "correct": 1,
+      "why": "without = بلا. with = مع."
+     }
+    },
+    {
+     "title": "الحساب",
+     "examples": [
+      {
+       "en": "How much is it?",
+       "ar": "بكم؟"
+      },
+      {
+       "en": "It's five dinars.",
+       "ar": "خمسة دينار."
+      },
+      {
+       "en": "Here you are. Thank you.",
+       "ar": "خُذ. شكراً."
+      }
+     ],
+     "note": "لما تعطي فلوس تقول Here you are. ولما تاخذ شي من حد تقول Thank you. الحساب في المطعم يسمى the bill، وفي المقهى عادةً تدفع عند الكاشير.",
+     "quiz": {
+      "q": "بكم القهوة؟ — كيف تسأل؟",
+      "opts": [
+       "How much is it?",
+       "How many is it?",
+       "What time is it?"
+      ],
+      "correct": 0,
+      "why": "السعر بكم = How much. How many للعدد اللي نعده."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "coffee",
+     "ar": "قهوة",
+     "example": "I'd like a coffee, please.",
+     "exAr": "نبي قهوة، لو سمحت.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "tea",
+     "ar": "شاي",
+     "example": "Two teas, please.",
+     "exAr": "شايين، لو سمحت.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "water",
+     "ar": "ماء",
+     "example": "A glass of water, please.",
+     "exAr": "كاس ماء، لو سمحت.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "milk",
+     "ar": "حليب",
+     "example": "Coffee with milk, please.",
+     "exAr": "قهوة بالحليب، لو سمحت.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "sugar",
+     "ar": "سكر",
+     "example": "Without sugar, please.",
+     "exAr": "بلا سكر، لو سمحت.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "please",
+     "ar": "لو سمحت",
+     "example": "A tea, please.",
+     "exAr": "شاي، لو سمحت.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "cafe",
+     "ar": "مقهى",
+     "example": "The cafe is next to the bank.",
+     "exAr": "المقهى جنب المصرف.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "bill",
+     "ar": "الحساب",
+     "example": "The bill, please.",
+     "exAr": "الحساب، لو سمحت.",
+     "category": "الأكل والشرب"
+    }
+   ],
+   "listening": {
+    "en": "I'd like a tea with milk, please.",
+    "ar": "نبي شاي بالحليب، لو سمحت."
+   },
+   "dialogue": {
+    "title": "طلب في المقهى",
+    "desc": "تطلب قهوة وتحدد التفاصيل وتدفع",
+    "lines": [
+     [
+      "Good morning. What would you like?",
+      "صباح الخير. شن تحب تطلب؟"
+     ],
+     [
+      "I'd like a coffee with milk, please.",
+      "نبي قهوة بالحليب، لو سمحت."
+     ],
+     [
+      "Anything else?",
+      "شي ثاني؟"
+     ],
+     [
+      "No, thank you. How much is it?",
+      "لا، شكراً. بكم؟"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الأسعار والأعداد",
+   "topic": "من ٢١ لـ١٠٠ والسؤال عن السعر",
+   "minutes": 9,
+   "goal": "تعدّ للماية، وتسأل بكم الشي، وتفهم السعر وتدفع.",
+   "steps": [
+    {
+     "title": "العشرات والمركبات",
+     "examples": [
+      {
+       "en": "twenty, thirty, forty",
+       "ar": "٢٠، ٣٠، ٤٠"
+      },
+      {
+       "en": "fifty, sixty, seventy",
+       "ar": "٥٠، ٦٠، ٧٠"
+      },
+      {
+       "en": "eighty, ninety, one hundred",
+       "ar": "٨٠، ٩٠، ١٠٠"
+      }
+     ],
+     "note": "العشرات كلها تنتهي بـ-ty، والفرق بينها في البداية فقط. المركب مثل ٢٥ = twenty-five، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة.",
+     "quiz": {
+      "q": "شن الرقم ٤٥؟",
+      "opts": [
+       "forty-five",
+       "fifty-four",
+       "four-five"
+      ],
+      "correct": 0,
+      "why": "٤٥ = forty (٤٠) + five (٥) = forty-five."
+     }
+    },
+    {
+     "title": "بكم هذا؟",
+     "examples": [
+      {
+       "en": "How much is this?",
+       "ar": "بكم هذا؟"
+      },
+      {
+       "en": "It's forty-five dinars.",
+       "ar": "خمسة وأربعين دينار."
+      },
+      {
+       "en": "That's expensive.",
+       "ar": "هذا غالي."
+      }
+     ],
+     "note": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it.",
+     "quiz": {
+      "q": "___ is this shirt?",
+      "opts": [
+       "How much",
+       "How many",
+       "How old"
+      ],
+      "correct": 0,
+      "why": "السعر بـHow much. How many للعدد، وHow old للعمر."
+     }
+    },
+    {
+     "title": "غالي ورخيص",
+     "examples": [
+      {
+       "en": "That's very expensive.",
+       "ar": "هذا غالي بزاف."
+      },
+      {
+       "en": "This one is cheap.",
+       "ar": "هذا رخيص."
+      },
+      {
+       "en": "Do you have a cheaper one?",
+       "ar": "عندك واحد أرخص؟"
+      }
+     ],
+     "note": "cheap رخيص، expensive غالي. للمقارنة نزيد -er: cheaper. very تجي قبل الصفة: very expensive، وما نجمعهاش مع cheap في نفس الجملة.",
+     "quiz": {
+      "q": "شن عكس expensive؟",
+      "opts": [
+       "cheap",
+       "big",
+       "new"
+      ],
+      "correct": 0,
+      "why": "expensive غالي، وعكسها cheap رخيص."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "price",
+     "ar": "سعر",
+     "example": "What is the price?",
+     "exAr": "شن السعر؟",
+     "category": "التسوّق"
+    },
+    {
+     "en": "dinar",
+     "ar": "دينار",
+     "example": "It is ten dinars.",
+     "exAr": "عشرة دينار.",
+     "category": "التسوّق"
+    },
+    {
+     "en": "expensive",
+     "ar": "غالي",
+     "example": "This phone is expensive.",
+     "exAr": "هذا التلفون غالي.",
+     "category": "التسوّق"
+    },
+    {
+     "en": "cheap",
+     "ar": "رخيص",
+     "example": "The tea here is cheap.",
+     "exAr": "الشاي هنا رخيص.",
+     "category": "التسوّق"
+    },
+    {
+     "en": "money",
+     "ar": "فلوس",
+     "example": "I have no money today.",
+     "exAr": "ما عنديش فلوس اليوم.",
+     "category": "المال"
+    },
+    {
+     "en": "buy",
+     "ar": "يشتري",
+     "example": "I want to buy this book.",
+     "exAr": "نبي نشري هذا الكتاب.",
+     "category": "أفعال"
+    },
+    {
+     "en": "pay",
+     "ar": "يدفع",
+     "example": "Can I pay by card?",
+     "exAr": "نقدر ندفع بالبطاقة؟",
+     "category": "المال"
+    },
+    {
+     "en": "shop",
+     "ar": "محل",
+     "example": "The shop is open.",
+     "exAr": "المحل مفتوح.",
+     "category": "التسوّق"
+    }
+   ],
+   "listening": {
+    "en": "This bag is forty dinars and that one is twenty-five.",
+    "ar": "هذي الشنطة بأربعين دينار وتلك بخمسة وعشرين."
+   },
+   "dialogue": {
+    "title": "شراء شنطة في السوق",
+    "desc": "تسأل عن السعر وتقارن بين اثنين",
+    "lines": [
+     [
+      "How much is this bag?",
+      "بكم هذي الشنطة؟"
+     ],
+     [
+      "It's forty-five dinars.",
+      "خمسة وأربعين دينار."
+     ],
+     [
+      "That's expensive. Do you have a cheaper one?",
+      "هذا غالي. عندك واحد أرخص؟"
+     ],
+     [
+      "Yes, this one is twenty-five.",
+      "أي، هذا بخمسة وعشرين."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الأشياء اليومية والجمع",
+   "topic": "أشياء نستخدمها كل يوم وصيغة الجمع",
+   "minutes": 9,
+   "goal": "تسمّي الأشياء اللي حولك، وتفرّق بين الواحد والجمع، وتستخدم this وthese.",
+   "steps": [
+    {
+     "title": "أشياء في الشنطة",
+     "examples": [
+      {
+       "en": "a phone, a key, a pen",
+       "ar": "تلفون، مفتاح، قلم"
+      },
+      {
+       "en": "a book, a bag, a bottle",
+       "ar": "كتاب، شنطة، قارورة"
+      },
+      {
+       "en": "a wallet, glasses, a charger",
+       "ar": "محفظة، نظارة، شاحن"
+      }
+     ],
+     "note": "كل هذي أشياء نستخدمها كل يوم. قبل الاسم المفرد نستخدم a: a pen. glasses دايم جمع لأنها قطعتين، فما نقولش a glasses.",
+     "quiz": {
+      "q": "أي واحدة صح؟",
+      "opts": [
+       "a glasses",
+       "glasses",
+       "a glassess"
+      ],
+      "correct": 1,
+      "why": "glasses جمع دائماً، فما نستخدم معاها a."
+     }
+    },
+    {
+     "title": "الواحد والجمع",
+     "examples": [
+      {
+       "en": "one book — two books",
+       "ar": "كتاب واحد — كتابين"
+      },
+      {
+       "en": "one box — three boxes",
+       "ar": "صندوق — ثلاثة صناديق"
+      },
+      {
+       "en": "one key — four keys",
+       "ar": "مفتاح — أربع مفاتيح"
+      }
+     ],
+     "note": "الجمع غالباً بزيادة s. لو الكلمة تنتهي بـs, sh, ch, x نزيد es: boxes. ولو تنتهي بحرف ساكن + y نقلبها ies: city — cities.",
+     "quiz": {
+      "q": "شن جمع box؟",
+      "opts": [
+       "boxs",
+       "boxes",
+       "boxies"
+      ],
+      "correct": 1,
+      "why": "box تنتهي بـx، فنزيد es: boxes."
+     }
+    },
+    {
+     "title": "this / these",
+     "examples": [
+      {
+       "en": "This is my key.",
+       "ar": "هذا مفتاحي (واحد)."
+      },
+      {
+       "en": "These are my keys.",
+       "ar": "هذي مفاتيحي (جمع)."
+      },
+      {
+       "en": "Those are my books.",
+       "ar": "تلك كتبي (بعيدة)."
+      }
+     ],
+     "note": "this للمفرد القريب، these للجمع القريب، that للمفرد البعيد، those للجمع البعيد. مع الجمع نستخدم are، ومع المفرد is.",
+     "quiz": {
+      "q": "___ are my books.",
+      "opts": [
+       "This",
+       "These",
+       "That"
+      ],
+      "correct": 1,
+      "why": "books جمع، فنستخدم These مع are."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "phone",
+     "ar": "تلفون",
+     "example": "My phone is new.",
+     "exAr": "تلفوني جديد.",
+     "category": "التقنية"
+    },
+    {
+     "en": "key",
+     "ar": "مفتاح",
+     "example": "I have two keys.",
+     "exAr": "عندي مفتاحين.",
+     "category": "البيت"
+    },
+    {
+     "en": "pen",
+     "ar": "قلم",
+     "example": "This is a blue pen.",
+     "exAr": "هذا قلم أزرق.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "bag",
+     "ar": "شنطة",
+     "example": "My bag is black.",
+     "exAr": "شنطتي سودا.",
+     "category": "التسوّق"
+    },
+    {
+     "en": "bottle",
+     "ar": "قارورة",
+     "example": "Two bottles of water, please.",
+     "exAr": "قارورتين ماء، لو سمحت.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "book",
+     "ar": "كتاب",
+     "example": "These are my books.",
+     "exAr": "هذي كتبي.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "chair",
+     "ar": "كرسي",
+     "example": "That chair is free.",
+     "exAr": "تلك الكرسي فاضي.",
+     "category": "البيت"
+    },
+    {
+     "en": "table",
+     "ar": "طاولة",
+     "example": "The keys are on the table.",
+     "exAr": "المفاتيح على الطاولة.",
+     "category": "البيت"
+    }
+   ],
+   "listening": {
+    "en": "These are my keys and that is my phone.",
+    "ar": "هذي مفاتيحي وتلك تلفوني."
+   },
+   "dialogue": {
+    "title": "نسيت شنطتك",
+    "desc": "توصف أغراضك عشان تعرف شنطتك",
+    "lines": [
+     [
+      "Is this your bag?",
+      "هذي شنطتك؟"
+     ],
+     [
+      "No, my bag is black.",
+      "لا، شنطتي سودا."
+     ],
+     [
+      "What is inside?",
+      "شن فيها؟"
+     ],
+     [
+      "Two books, a phone and a bottle of water.",
+      "كتابين، تلفون وقارورة ماء."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الصفات البسيطة",
+   "topic": "وصف الأشياء بـbig / small / hot / cold",
+   "minutes": 8,
+   "goal": "توصف شي بصفة بسيطة، وتستخدم very وquite، وتعرف عكس الصفات.",
+   "steps": [
+    {
+     "title": "صفات أساسية",
+     "examples": [
+      {
+       "en": "big / small",
+       "ar": "كبير / صغير"
+      },
+      {
+       "en": "hot / cold",
+       "ar": "حار / بارد"
+      },
+      {
+       "en": "new / old",
+       "ar": "جديد / قديم"
+      }
+     ],
+     "note": "الصفة تجي قبل الاسم: a big house. أو بعد فعل be: The house is big. الصفة ما تتغير مع الجمع: two big houses، ما نقولش bigs.",
+     "quiz": {
+      "q": "أي جملة صح؟",
+      "opts": [
+       "The house big is.",
+       "The house is big.",
+       "The big is house."
+      ],
+      "correct": 1,
+      "why": "مع فعل be الترتيب: اسم + be + صفة."
+     }
+    },
+    {
+     "title": "very / quite / a little",
+     "examples": [
+      {
+       "en": "The tea is very hot.",
+       "ar": "الشاي حار بزاف."
+      },
+      {
+       "en": "The room is quite small.",
+       "ar": "الغرفة صغيرة شوية."
+      },
+      {
+       "en": "It's a little cold today.",
+       "ar": "الجو بارد شوية اليوم."
+      }
+     ],
+     "note": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم.",
+     "quiz": {
+      "q": "شن معنى quite small؟",
+      "opts": [
+       "صغير بزاف",
+       "صغير شوية",
+       "كبير شوية"
+      ],
+      "correct": 1,
+      "why": "quite تخفف الصفة: صغير شوية، مش بزاف."
+     }
+    },
+    {
+     "title": "وصف المكان",
+     "examples": [
+      {
+       "en": "It's a nice city.",
+       "ar": "مدينة حلوة."
+      },
+      {
+       "en": "The streets are clean.",
+       "ar": "الشوارع نظيفة."
+      },
+      {
+       "en": "The food is very good.",
+       "ar": "الأكل مليح بزاف."
+      }
+     ],
+     "note": "nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is.",
+     "quiz": {
+      "q": "The streets ___ clean.",
+      "opts": [
+       "is",
+       "are",
+       "am"
+      ],
+      "correct": 1,
+      "why": "streets جمع، فنستخدم are."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "big",
+     "ar": "كبير",
+     "example": "Tripoli is a big city.",
+     "exAr": "طرابلس مدينة كبيرة.",
+     "category": "الصفات"
+    },
+    {
+     "en": "small",
+     "ar": "صغير",
+     "example": "My room is small.",
+     "exAr": "غرفتي صغيرة.",
+     "category": "الصفات"
+    },
+    {
+     "en": "hot",
+     "ar": "حار",
+     "example": "The tea is hot.",
+     "exAr": "الشاي حار.",
+     "category": "الصفات"
+    },
+    {
+     "en": "cold",
+     "ar": "بارد",
+     "example": "The water is cold.",
+     "exAr": "الماء بارد.",
+     "category": "الصفات"
+    },
+    {
+     "en": "new",
+     "ar": "جديد",
+     "example": "This is a new phone.",
+     "exAr": "هذا تلفون جديد.",
+     "category": "الصفات"
+    },
+    {
+     "en": "good",
+     "ar": "مليح",
+     "example": "The food is very good.",
+     "exAr": "الأكل مليح بزاف.",
+     "category": "الصفات"
+    },
+    {
+     "en": "nice",
+     "ar": "حلو / لطيف",
+     "example": "She is a nice person.",
+     "exAr": "هي إنسانة لطيفة.",
+     "category": "الصفات"
+    },
+    {
+     "en": "very",
+     "ar": "بزاف",
+     "example": "It is very hot today.",
+     "exAr": "الجو حار بزاف اليوم.",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "The room is small but it is very clean.",
+    "ar": "الغرفة صغيرة بس نظيفة بزاف."
+   },
+   "dialogue": {
+    "title": "تشوف غرفة للإيجار",
+    "desc": "توصف الغرفة وتسأل عن صفاتها",
+    "lines": [
+     [
+      "This is the room.",
+      "هذي الغرفة."
+     ],
+     [
+      "It's quite small. Is it hot in summer?",
+      "صغيرة شوية. تكون حارة في الصيف؟"
+     ],
+     [
+      "Yes, but it has a big window.",
+      "أي، بس فيها شباك كبير."
+     ],
+     [
+      "Nice. The price is good too.",
+      "حلو. والسعر مليح هو بعد."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "أفعالي اليومية",
+   "topic": "I go / I eat / I drink في الحاضر",
+   "minutes": 9,
+   "goal": "تحكي عن يومك بأفعال بسيطة في الحاضر، وتنفي ب don't.",
+   "steps": [
+    {
+     "title": "أفعال نستخدمها كل يوم",
+     "examples": [
+      {
+       "en": "I work in an office.",
+       "ar": "نشتغل في مكتب."
+      },
+      {
+       "en": "I eat breakfast at home.",
+       "ar": "نتفطّر في البيت."
+      },
+      {
+       "en": "I drink tea in the morning.",
+       "ar": "نشرب شاي في الصبح."
+      }
+     ],
+     "note": "مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة.",
+     "quiz": {
+      "q": "أي جملة صح؟",
+      "opts": [
+       "I works here.",
+       "I work here.",
+       "I working here."
+      ],
+      "correct": 1,
+      "why": "مع I الفعل بلا s: I work."
+     }
+    },
+    {
+     "title": "أفعال يومية أخرى",
+     "examples": [
+      {
+       "en": "I study English at night.",
+       "ar": "نتعلّم إنجليزي في الليل."
+      },
+      {
+       "en": "I sleep early.",
+       "ar": "نرقد بكري."
+      },
+      {
+       "en": "I go to work by car.",
+       "ar": "نمشي للشغل بالعربية."
+      }
+     ],
+     "note": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح.",
+     "quiz": {
+      "q": "I go ___ work at eight.",
+      "opts": [
+       "to",
+       "in",
+       "at"
+      ],
+      "correct": 0,
+      "why": "مع go نستخدم to: go to work."
+     }
+    },
+    {
+     "title": "النفي ب don't",
+     "examples": [
+      {
+       "en": "I don't work on Friday.",
+       "ar": "ما نشتغلش يوم الجمعة."
+      },
+      {
+       "en": "I don't drink coffee.",
+       "ar": "ما نشربش قهوة."
+      },
+      {
+       "en": "I don't eat meat.",
+       "ar": "ما ناكلش لحمة."
+      }
+     ],
+     "note": "النفي مع I/you/we/they بـdon't + الفعل الأصلي: I don't work. الفعل يرجع بلا أي إضافة بعد don't.",
+     "quiz": {
+      "q": "أي نفي صح؟",
+      "opts": [
+       "I don't works here.",
+       "I not work here.",
+       "I don't work here."
+      ],
+      "correct": 2,
+      "why": "don't + الفعل الأصلي بلا s."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "work",
+     "ar": "يشتغل",
+     "example": "I work in a bank.",
+     "exAr": "نشتغل في مصرف.",
+     "category": "أفعال"
+    },
+    {
+     "en": "eat",
+     "ar": "ياكل",
+     "example": "I eat lunch at two.",
+     "exAr": "نتغدّى الساعة ثنتين.",
+     "category": "أفعال"
+    },
+    {
+     "en": "drink",
+     "ar": "يشرب",
+     "example": "I drink tea every day.",
+     "exAr": "نشرب شاي كل يوم.",
+     "category": "أفعال"
+    },
+    {
+     "en": "go",
+     "ar": "يمشي",
+     "example": "I go to work by bus.",
+     "exAr": "نمشي للشغل بالحافلة.",
+     "category": "أفعال"
+    },
+    {
+     "en": "study",
+     "ar": "يتعلّم / يدرس",
+     "example": "I study English at night.",
+     "exAr": "نتعلّم إنجليزي في الليل.",
+     "category": "أفعال"
+    },
+    {
+     "en": "sleep",
+     "ar": "ينام",
+     "example": "I sleep at eleven.",
+     "exAr": "نرقد الساعة حداش.",
+     "category": "أفعال"
+    },
+    {
+     "en": "breakfast",
+     "ar": "فطور",
+     "example": "I eat breakfast at seven.",
+     "exAr": "نتفطّر الساعة سبعة.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "every day",
+     "ar": "كل يوم",
+     "example": "I drink water every day.",
+     "exAr": "نشرب ماء كل يوم.",
+     "category": "الوقت"
+    }
+   ],
+   "listening": {
+    "en": "I work in the morning and I study English at night.",
+    "ar": "نشتغل في الصبح ونتعلّم إنجليزي في الليل."
+   },
+   "dialogue": {
+    "title": "كيف يومك؟",
+    "desc": "تحكي عن روتينك وتسأل عن روتين غيرك",
+    "lines": [
+     [
+      "What do you do every day?",
+      "شن تدير كل يوم؟"
+     ],
+     [
+      "I go to work at eight and I eat lunch at two.",
+      "نمشي للشغل الساعة ثمانية ونتغدّى الساعة ثنتين."
+     ],
+     [
+      "Do you work on Friday?",
+      "تشتغل يوم الجمعة؟"
+     ],
+     [
+      "No, I don't. I sleep and study English.",
+      "لا، ما نشتغلش. نرقد ونتعلّم إنجليزي."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الأوامر والطلبات في الصف",
+   "topic": "افتح، اقفل، أعِد، و I don't understand",
+   "minutes": 9,
+   "goal": "تفهم أوامر الصف، وتطلب من حد يعيد أو يتكلم أبطأ، وتقول إنك ما فهمت.",
+   "steps": [
+    {
+     "title": "أوامر الصف",
+     "examples": [
+      {
+       "en": "Open your book.",
+       "ar": "افتح كتابك."
+      },
+      {
+       "en": "Listen and repeat.",
+       "ar": "اسمع وأعِد."
+      },
+      {
+       "en": "Write your name.",
+       "ar": "اكتب اسمك."
+      }
+     ],
+     "note": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please.",
+     "quiz": {
+      "q": "كيف تقول «اقفل الكتاب»؟",
+      "opts": [
+       "You close the book.",
+       "Close the book.",
+       "Closing the book."
+      ],
+      "correct": 1,
+      "why": "الأمر يبدأ بالفعل مباشرة بلا you."
+     }
+    },
+    {
+     "title": "طلبات مؤدبة",
+     "examples": [
+      {
+       "en": "Could you repeat that, please?",
+       "ar": "ممكن تعيد، لو سمحت؟"
+      },
+      {
+       "en": "Can you speak more slowly?",
+       "ar": "ممكن تحكي أبطأ؟"
+      },
+      {
+       "en": "Could you help me, please?",
+       "ar": "ممكن تعاوني، لو سمحت؟"
+      }
+     ],
+     "note": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat.",
+     "quiz": {
+      "q": "شن أحسن طلب مؤدب؟",
+      "opts": [
+       "Repeat!",
+       "Could you repeat that, please?",
+       "You repeat now."
+      ],
+      "correct": 1,
+      "why": "Could you + please هي الصيغة المؤدبة."
+     }
+    },
+    {
+     "title": "ما فهمتش",
+     "examples": [
+      {
+       "en": "I don't understand.",
+       "ar": "ما فهمتش."
+      },
+      {
+       "en": "What does this word mean?",
+       "ar": "شن معنى هذي الكلمة؟"
+      },
+      {
+       "en": "How do you say this in English?",
+       "ar": "كيف تقول هذا بالإنجليزي؟"
+      }
+     ],
+     "note": "هذي أهم ثلاث جمل في التعلم. ما تخافش تقولها، لأنها اللي توقف المحادثة وتخلي الطرف الثاني يعاود. What does ... mean? للسؤال عن المعنى.",
+     "quiz": {
+      "q": "ما فهمت كلمة. شن تسأل؟",
+      "opts": [
+       "What does this word mean?",
+       "How old are you?",
+       "Where are you from?"
+      ],
+      "correct": 0,
+      "why": "What does ... mean? تسأل عن معنى كلمة."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "open",
+     "ar": "يفتح",
+     "example": "Open the window, please.",
+     "exAr": "افتح الشباك، لو سمحت.",
+     "category": "أفعال"
+    },
+    {
+     "en": "close",
+     "ar": "يقفل",
+     "example": "Close the door, please.",
+     "exAr": "اقفل الباب، لو سمحت.",
+     "category": "أفعال"
+    },
+    {
+     "en": "listen",
+     "ar": "يسمع",
+     "example": "Listen to the teacher.",
+     "exAr": "اسمع المعلّم.",
+     "category": "أفعال"
+    },
+    {
+     "en": "repeat",
+     "ar": "يعيد",
+     "example": "Repeat after me.",
+     "exAr": "أعِد وراي.",
+     "category": "أفعال"
+    },
+    {
+     "en": "write",
+     "ar": "يكتب",
+     "example": "Write your name here.",
+     "exAr": "اكتب اسمك هنا.",
+     "category": "أفعال"
+    },
+    {
+     "en": "understand",
+     "ar": "يفهم",
+     "example": "I don't understand this word.",
+     "exAr": "ما فهمتش هذي الكلمة.",
+     "category": "أفعال"
+    },
+    {
+     "en": "slowly",
+     "ar": "بشوية / ببطء",
+     "example": "Please speak slowly.",
+     "exAr": "احكي بشوية، لو سمحت.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "question",
+     "ar": "سؤال",
+     "example": "I have a question.",
+     "exAr": "عندي سؤال.",
+     "category": "العمل والدراسة"
+    }
+   ],
+   "listening": {
+    "en": "Open your book and listen, please.",
+    "ar": "افتح كتابك واسمع، لو سمحت."
+   },
+   "dialogue": {
+    "title": "في الصف: ما فهمتش",
+    "desc": "تطلب من المعلّم يعيد ويشرح",
+    "lines": [
+     [
+      "Open your books at page ten.",
+      "افتحوا كتبكم صفحة عشرة."
+     ],
+     [
+      "Sorry, I don't understand. Could you repeat that, please?",
+      "سامحني، ما فهمتش. ممكن تعيد، لو سمحت؟"
+     ],
+     [
+      "Of course. Page ten. Do you have a question?",
+      "أكيد. صفحة عشرة. عندك سؤال؟"
+     ],
+     [
+      "Yes. What does this word mean?",
+      "أي. شن معنى هذي الكلمة؟"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "أول محادثة كاملة",
+   "topic": "مراجعة A0: تعارف، طلب، وسؤال",
+   "minutes": 10,
+   "goal": "تجمع كل اللي تعلمته في محادثة كاملة: تعرّف بنفسك، تسأل، تطلب، وتشكر.",
+   "steps": [
+    {
+     "title": "التعارف الكامل",
+     "examples": [
+      {
+       "en": "Hello. I'm Mohammed. What's your name?",
+       "ar": "أهلاً. أنا محمد. شن اسمك؟"
+      },
+      {
+       "en": "I'm from Libya. Where are you from?",
+       "ar": "أنا من ليبيا. وأنت من وين؟"
+      },
+      {
+       "en": "Nice to meet you. See you tomorrow.",
+       "ar": "تشرفت بمعرفتك. نشوفك بكرة."
+      }
+     ],
+     "note": "التعارف أربع خطوات: تحية، اسم، بلد، وشكر. الرد يرجع بنفس الترتيب ويسأل نفس السؤال. هذا اللي يخلي المحادثة تكمل.",
+     "quiz": {
+      "q": "شن ترتيب التعارف الصح؟",
+      "opts": [
+       "الاسم، التحية، البلد",
+       "التحية، الاسم، البلد، ثم نشوفك",
+       "البلد، الاسم، التحية"
+      ],
+      "correct": 1,
+      "why": "نبدأ بالتحية، بعدها الاسم، بعدها البلد، وننهي بـNice to meet you أو See you."
+     }
+    },
+    {
+     "title": "طلب في مقهى",
+     "examples": [
+      {
+       "en": "I'd like a coffee with milk, please.",
+       "ar": "نبي قهوة بالحليب، لو سمحت."
+      },
+      {
+       "en": "How much is it? — It's five dinars.",
+       "ar": "بكم؟ — خمسة دينار."
+      },
+      {
+       "en": "Here you are. Thank you very much.",
+       "ar": "خُذ. شكراً بزاف."
+      }
+     ],
+     "note": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر.",
+     "quiz": {
+      "q": "بعد ما تاخذ القهوة، شن تقول؟",
+      "opts": [
+       "Thank you.",
+       "How much?",
+       "What's your name?"
+      ],
+      "correct": 0,
+      "why": "بعد الاستلام نشكر: Thank you."
+     }
+    },
+    {
+     "title": "أسئلة أساسية",
+     "examples": [
+      {
+       "en": "What's your name?",
+       "ar": "شن اسمك؟"
+      },
+      {
+       "en": "How old are you?",
+       "ar": "كم عمرك؟"
+      },
+      {
+       "en": "Where do you live?",
+       "ar": "وين تسكن؟"
+      }
+     ],
+     "note": "هذي أربع أسئلة تسمعها في أي تعارف: الاسم، العمر، البلد، والسكن. حفظها زي ما هي وترتاح في أي محادثة أولى.",
+     "quiz": {
+      "q": "شن السؤال عن السكن؟",
+      "opts": [
+       "Where do you live?",
+       "How old are you?",
+       "What's your name?"
+      ],
+      "correct": 0,
+      "why": "Where do you live? تسأل عن مكان السكن."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "welcome",
+     "ar": "أهلاً وسهلاً",
+     "example": "Welcome to Libya.",
+     "exAr": "أهلاً وسهلاً في ليبيا.",
+     "category": "التحيات"
+    },
+    {
+     "en": "sorry",
+     "ar": "آسف",
+     "example": "Sorry, I am late.",
+     "exAr": "سامحني، تأخرت.",
+     "category": "التحيات"
+    },
+    {
+     "en": "excuse me",
+     "ar": "عفواً / بعد إذنك",
+     "example": "Excuse me, where is the bank?",
+     "exAr": "بعد إذنك، وين المصرف؟",
+     "category": "التحيات"
+    },
+    {
+     "en": "again",
+     "ar": "مرة ثانية",
+     "example": "Please say it again.",
+     "exAr": "قُلها مرة ثانية، لو سمحت.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "ready",
+     "ar": "جاهز",
+     "example": "I am ready.",
+     "exAr": "أنا جاهز.",
+     "category": "الصفات"
+    },
+    {
+     "en": "speak",
+     "ar": "يتكلم",
+     "example": "I speak a little English.",
+     "exAr": "نتكلم إنجليزي شوية.",
+     "category": "أفعال"
+    },
+    {
+     "en": "little",
+     "ar": "شوية",
+     "example": "I speak a little English.",
+     "exAr": "نتكلم إنجليزي شوية.",
+     "category": "الصفات"
+    },
+    {
+     "en": "help",
+     "ar": "يساعد",
+     "example": "Can you help me, please?",
+     "exAr": "ممكن تعاوني، لو سمحت؟",
+     "category": "أفعال"
+    }
+   ],
+   "listening": {
+    "en": "Hello, I'm Salem. I'm from Libya and I speak a little English.",
+    "ar": "أهلاً، أنا سالم. أنا من ليبيا ونتكلم إنجليزي شوية."
+   },
+   "dialogue": {
+    "title": "أول محادثة: تعارف ثم قهوة",
+    "desc": "تعارف كامل ثم طلب في المقهى",
+    "lines": [
+     [
+      "Hello. I'm Nadia. What's your name?",
+      "أهلاً. أنا نادية. شن اسمك؟"
+     ],
+     [
+      "I'm Mohammed. Nice to meet you.",
+      "أنا محمد. تشرفت بمعرفتك."
+     ],
+     [
+      "Where are you from, Mohammed?",
+      "من وين أنت يا محمد؟"
+     ],
+     [
+      "I'm from Libya. And you?",
+      "أنا من ليبيا. وأنت؟"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الملابس والأحجام",
+   "topic": "أسماء الملابس والمقاس واللون",
+   "minutes": 9,
+   "goal": "تسمّي ملابسك، وتطلب مقاس معين، وتوصف اللون والمقاس في نفس الجملة.",
+   "steps": [
+    {
+     "title": "ملابس أساسية",
+     "examples": [
+      {
+       "en": "a shirt, a T-shirt",
+       "ar": "قميص، تي شيرت"
+      },
+      {
+       "en": "trousers, a jacket",
+       "ar": "بنطلون، جاكيت"
+      },
+      {
+       "en": "shoes, socks",
+       "ar": "صباط، دِلاع"
+      }
+     ],
+     "note": "trousers وshoes وsocks دايم جمع في الإنجليزية، حتى لو تقصد قطعة واحدة. ما نقولش a trousers، نقول a pair of trousers (زوج بنطلون).",
+     "quiz": {
+      "q": "أي واحدة صح؟",
+      "opts": [
+       "a shoes",
+       "a pair of shoes",
+       "one shoes"
+      ],
+      "correct": 1,
+      "why": "shoes جمع دائماً، فنقول a pair of shoes."
+     }
+    },
+    {
+     "title": "المقاس",
+     "examples": [
+      {
+       "en": "What size are you?",
+       "ar": "شن مقاسك؟"
+      },
+      {
+       "en": "I'm a medium.",
+       "ar": "أنا مقاس وسط."
+      },
+      {
+       "en": "Do you have a larger size?",
+       "ar": "عندك مقاس أكبر؟"
+      }
+     ],
+     "note": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller.",
+     "quiz": {
+      "q": "كيف تسأل عن المقاس؟",
+      "opts": [
+       "What size are you?",
+       "How much are you?",
+       "How old are you?"
+      ],
+      "correct": 0,
+      "why": "What size are you? هي السؤال عن المقاس."
+     }
+    },
+    {
+     "title": "أوصف اللي نبي",
+     "examples": [
+      {
+       "en": "I'd like a black jacket, size large.",
+       "ar": "نبي جاكيت أسود، مقاس كبير."
+      },
+      {
+       "en": "This shirt is too small.",
+       "ar": "هذا القميص صغير بزاف."
+      },
+      {
+       "en": "That one is nice.",
+       "ar": "ذاك حلو."
+      }
+     ],
+     "note": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير بزاف ما ينفعش.",
+     "quiz": {
+      "q": "This jacket is ___ small for me.",
+      "opts": [
+       "too",
+       "very much",
+       "more"
+      ],
+      "correct": 0,
+      "why": "too small = صغير أكثر من اللازم. very small تعني صغير فقط بلا معنى «ما ينفعش»."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "shirt",
+     "ar": "قميص",
+     "example": "This shirt is white.",
+     "exAr": "هذا القميص أبيض.",
+     "category": "الملابس"
+    },
+    {
+     "en": "trousers",
+     "ar": "بنطلون",
+     "example": "These trousers are black.",
+     "exAr": "هذا البنطلون أسود.",
+     "category": "الملابس"
+    },
+    {
+     "en": "jacket",
+     "ar": "جاكيت",
+     "example": "I'd like a blue jacket.",
+     "exAr": "نبي جاكيت أزرق.",
+     "category": "الملابس"
+    },
+    {
+     "en": "shoes",
+     "ar": "صباط",
+     "example": "My shoes are new.",
+     "exAr": "صباطي جديد.",
+     "category": "الملابس"
+    },
+    {
+     "en": "size",
+     "ar": "مقاس",
+     "example": "What size are you?",
+     "exAr": "شن مقاسك؟",
+     "category": "التسوّق"
+    },
+    {
+     "en": "large",
+     "ar": "كبير",
+     "example": "Do you have a large size?",
+     "exAr": "عندك مقاس كبير؟",
+     "category": "الصفات"
+    },
+    {
+     "en": "medium",
+     "ar": "وسط",
+     "example": "I'm a medium.",
+     "exAr": "أنا وسط.",
+     "category": "الصفات"
+    },
+    {
+     "en": "wear",
+     "ar": "يلبس",
+     "example": "I wear a shirt at work.",
+     "exAr": "نلبس قميص في الشغل.",
+     "category": "أفعال"
+    }
+   ],
+   "listening": {
+    "en": "Do you have this shirt in a large size?",
+    "ar": "عندك هذا القميص بمقاس كبير؟"
+   },
+   "dialogue": {
+    "title": "شراء قميص",
+    "desc": "تطلب مقاس وتجرب لونين",
+    "lines": [
+     [
+      "Can I help you?",
+      "نقدر نعاونك؟"
+     ],
+     [
+      "I'd like this shirt in a large size, please.",
+      "نبي هذا القميص بمقاس كبير، لو سمحت."
+     ],
+     [
+      "Here you are. Do you like the blue one?",
+      "خُذ. تحب الأزرق؟"
+     ],
+     [
+      "Yes, but it is too small. Do you have a larger size?",
+      "أي، بس صغير بزاف. عندك مقاس أكبر؟"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "في البيت",
+   "topic": "غرف البيت والأثاث و in / on / under",
+   "minutes": 9,
+   "goal": "تسمّي غرف البيت وأثاثه، وتقول وين الشي بالضبط.",
+   "steps": [
+    {
+     "title": "غرف البيت",
+     "examples": [
+      {
+       "en": "a kitchen, a bedroom",
+       "ar": "مطبخ، غرفة نوم"
+      },
+      {
+       "en": "a bathroom, a living room",
+       "ar": "حمام، صالة"
+      },
+      {
+       "en": "a door, a window",
+       "ar": "باب، شباك"
+      }
+     ],
+     "note": "كل غرفة لها اسم مركب أحياناً: bedroom من bed + room. living room هي الصالة اللي نقعدوا فيها. bathroom فيها الحمام.",
+     "quiz": {
+      "q": "وين نطبخ؟",
+      "opts": [
+       "in the bedroom",
+       "in the kitchen",
+       "in the bathroom"
+      ],
+      "correct": 1,
+      "why": "الطبخ في المطبخ kitchen."
+     }
+    },
+    {
+     "title": "in / on / under",
+     "examples": [
+      {
+       "en": "The keys are on the table.",
+       "ar": "المفاتيح على الطاولة."
+      },
+      {
+       "en": "The cat is under the chair.",
+       "ar": "القطة تحت الكرسي."
+      },
+      {
+       "en": "My phone is in my bag.",
+       "ar": "تلفوني في شنطتي."
+      }
+     ],
+     "note": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت).",
+     "quiz": {
+      "q": "The milk is ___ the fridge.",
+      "opts": [
+       "on",
+       "in",
+       "under"
+      ],
+      "correct": 1,
+      "why": "الحليب داخل الثلاجة، فنستخدم in."
+     }
+    },
+    {
+     "title": "وصف البيت",
+     "examples": [
+      {
+       "en": "It's a small flat.",
+       "ar": "شقة صغيرة."
+      },
+      {
+       "en": "The kitchen is next to the bathroom.",
+       "ar": "المطبخ جنب الحمام."
+      },
+      {
+       "en": "My room is very nice.",
+       "ar": "غرفتي حلوة بزاف."
+      }
+     ],
+     "note": "flat شقة (بريطاني)، apartment أمريكي. next to = جنب. نقول my room، his room، her room حسب صاحب الغرفة.",
+     "quiz": {
+      "q": "شن معنى next to؟",
+      "opts": [
+       "جنب",
+       "فوق",
+       "بعيد"
+      ],
+      "correct": 0,
+      "why": "next to = جنب / بجانب."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "house",
+     "ar": "بيت",
+     "example": "My house is near the sea.",
+     "exAr": "بيتي قريب من البحر.",
+     "category": "البيت"
+    },
+    {
+     "en": "room",
+     "ar": "غرفة",
+     "example": "This room is small.",
+     "exAr": "هذي الغرفة صغيرة.",
+     "category": "البيت"
+    },
+    {
+     "en": "kitchen",
+     "ar": "مطبخ",
+     "example": "The kitchen is clean.",
+     "exAr": "المطبخ نظيف.",
+     "category": "البيت"
+    },
+    {
+     "en": "bedroom",
+     "ar": "غرفة نوم",
+     "example": "My bedroom is upstairs.",
+     "exAr": "غرفة نومي في الطابق العلوي.",
+     "category": "البيت"
+    },
+    {
+     "en": "door",
+     "ar": "باب",
+     "example": "Close the door, please.",
+     "exAr": "اقفل الباب، لو سمحت.",
+     "category": "البيت"
+    },
+    {
+     "en": "window",
+     "ar": "شباك",
+     "example": "Open the window, please.",
+     "exAr": "افتح الشباك، لو سمحت.",
+     "category": "البيت"
+    },
+    {
+     "en": "in",
+     "ar": "في / داخل",
+     "example": "The keys are in my bag.",
+     "exAr": "المفاتيح في شنطتي.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "on",
+     "ar": "على",
+     "example": "The book is on the table.",
+     "exAr": "الكتاب على الطاولة.",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "The keys are on the table in the kitchen.",
+    "ar": "المفاتيح على الطاولة في المطبخ."
+   },
+   "dialogue": {
+    "title": "وين المفاتيح؟",
+    "desc": "تدور على شي في البيت وتسأل وينه",
+    "lines": [
+     [
+      "Where are my keys?",
+      "وين مفاتيحي؟"
+     ],
+     [
+      "They are on the table in the kitchen.",
+      "على الطاولة في المطبخ."
+     ],
+     [
+      "No, they aren't there. Is my bag in the bedroom?",
+      "لا، مش ثمة. شنطتي في غرفة النوم؟"
+     ],
+     [
+      "Yes, it is. Your keys are in the bag.",
+      "أي، هي. مفاتيحك في الشنطة."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الجسم والوجه",
+   "topic": "أعضاء الجسم ووصف بسيط",
+   "minutes": 8,
+   "goal": "تسمّي أعضاء الجسم الأساسية، وتقول عندك ألم بجملة بسيطة.",
+   "steps": [
+    {
+     "title": "الوجه والجسم",
+     "examples": [
+      {
+       "en": "a head, a face, hair",
+       "ar": "راس، وجه، شعر"
+      },
+      {
+       "en": "an eye, a nose, a mouth",
+       "ar": "عين، منخر، فم"
+      },
+      {
+       "en": "a hand, an arm, a leg",
+       "ar": "يد، ذراع، رجل"
+      }
+     ],
+     "note": "hair ما تُجمع في هذا المعنى: my hair is black. an eye لأنها تبدأ بصوت متحرك، وa head لأنها تبدأ بساكن.",
+     "quiz": {
+      "q": "أي واحدة صح؟",
+      "opts": [
+       "a eye",
+       "an eye",
+       "an eyes"
+      ],
+      "correct": 1,
+      "why": "eye تبدأ بصوت متحرك، فنستخدم an، وهي مفردة هنا."
+     }
+    },
+    {
+     "title": "عندي ألم",
+     "examples": [
+      {
+       "en": "I have a headache.",
+       "ar": "عندي صداع."
+      },
+      {
+       "en": "My head hurts.",
+       "ar": "راسي يوجعني."
+      },
+      {
+       "en": "I have a pain in my back.",
+       "ar": "عندي وجع في ظهري."
+      }
+     ],
+     "note": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain.",
+     "quiz": {
+      "q": "كيف تقول «عندي وجع في ضرسي»؟",
+      "opts": [
+       "I have a toothache.",
+       "My tooth is pain.",
+       "I am toothache."
+      ],
+      "correct": 0,
+      "why": "الوجع في الضرس اسمه toothache، ونقول I have a toothache."
+     }
+    },
+    {
+     "title": "أوصف نفسي",
+     "examples": [
+      {
+       "en": "I am tall.",
+       "ar": "أنا طويل."
+      },
+      {
+       "en": "She has long hair.",
+       "ar": "عندها شعر طويل."
+      },
+      {
+       "en": "He has brown eyes.",
+       "ar": "عنده عيون بنية."
+      }
+     ],
+     "note": "للوصف العام نستخدم be: I am tall. ولو نصف جزء من الجسم نستخدم have: I have brown eyes. الجمع eyes يأخذ صفة بلا s: brown eyes.",
+     "quiz": {
+      "q": "She ___ long hair.",
+      "opts": [
+       "is",
+       "has",
+       "have"
+      ],
+      "correct": 1,
+      "why": "الشعر جزء من الجسم، فنستخدم has مع she."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "head",
+     "ar": "راس",
+     "example": "My head hurts.",
+     "exAr": "راسي يوجعني.",
+     "category": "الجسم"
+    },
+    {
+     "en": "eye",
+     "ar": "عين",
+     "example": "I have brown eyes.",
+     "exAr": "عندي عيون بنية.",
+     "category": "الجسم"
+    },
+    {
+     "en": "hand",
+     "ar": "يد",
+     "example": "Wash your hands, please.",
+     "exAr": "اغسل يديك، لو سمحت.",
+     "category": "الجسم"
+    },
+    {
+     "en": "leg",
+     "ar": "رجل",
+     "example": "My leg hurts.",
+     "exAr": "رجلي توجعني.",
+     "category": "الجسم"
+    },
+    {
+     "en": "hair",
+     "ar": "شعر",
+     "example": "Her hair is long.",
+     "exAr": "شعرها طويل.",
+     "category": "الجسم"
+    },
+    {
+     "en": "pain",
+     "ar": "وجع",
+     "example": "I have a pain in my back.",
+     "exAr": "عندي وجع في ظهري.",
+     "category": "الصحة"
+    },
+    {
+     "en": "tall",
+     "ar": "طويل",
+     "example": "My brother is tall.",
+     "exAr": "أخوي طويل.",
+     "category": "الصفات"
+    },
+    {
+     "en": "short",
+     "ar": "قصير",
+     "example": "She has short hair.",
+     "exAr": "عندها شعر قصير.",
+     "category": "الصفات"
+    }
+   ],
+   "listening": {
+    "en": "I have a headache and my legs hurt.",
+    "ar": "عندي صداع ورجلياي توجعاني."
+   },
+   "dialogue": {
+    "title": "في الصيدلية",
+    "desc": "تشرح وجع بسيط وتطلب دواء",
+    "lines": [
+     [
+      "How can I help you?",
+      "كيف نقدر نعاونك؟"
+     ],
+     [
+      "I have a headache.",
+      "عندي صداع."
+     ],
+     [
+      "Do you have a pain in your eyes too?",
+      "عندك وجع في عيونك بعد؟"
+     ],
+     [
+      "No, just my head.",
+      "لا، راسي بس."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الجو والفصول",
+   "topic": "It's hot / cold والطقس",
+   "minutes": 8,
+   "goal": "تحكي عن الجو والفصول، وتفهم نشرة جو بسيطة.",
+   "steps": [
+    {
+     "title": "الجو اليوم",
+     "examples": [
+      {
+       "en": "It's hot today.",
+       "ar": "الجو حار اليوم."
+      },
+      {
+       "en": "It's cold in the morning.",
+       "ar": "الجو بارد في الصبح."
+      },
+      {
+       "en": "It's very nice today.",
+       "ar": "الجو حلو بزاف اليوم."
+      }
+     ],
+     "note": "عن الجو نبدأ بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً.",
+     "quiz": {
+      "q": "___ very hot today.",
+      "opts": [
+       "It's",
+       "He's",
+       "They're"
+      ],
+      "correct": 0,
+      "why": "الجو يبدأ بـIt's دائماً."
+     }
+    },
+    {
+     "title": "الفصول",
+     "examples": [
+      {
+       "en": "summer, winter",
+       "ar": "الصيف، الشتا"
+      },
+      {
+       "en": "spring, autumn",
+       "ar": "الربيع، الخريف"
+      },
+      {
+       "en": "It's hot in summer.",
+       "ar": "الجو حار في الصيف."
+      }
+     ],
+     "note": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer.",
+     "quiz": {
+      "q": "شن الفصل اللي بعد spring؟",
+      "opts": [
+       "winter",
+       "summer",
+       "autumn"
+      ],
+      "correct": 1,
+      "why": "الترتيب: spring، summer، autumn، winter."
+     }
+    },
+    {
+     "title": "مطر وشمس",
+     "examples": [
+      {
+       "en": "It's raining now.",
+       "ar": "الدُنيا تمطر توا."
+      },
+      {
+       "en": "The sun is very strong.",
+       "ar": "الشمس قوية بزاف."
+      },
+      {
+       "en": "Take a jacket. It's cold.",
+       "ar": "خُذ جاكيت. الجو بارد."
+      }
+     ],
+     "note": "It's raining = تمطر توا. It's sunny = مشمس. It's windy = فيه ريح. نقول take an umbrella لما تمطر.",
+     "quiz": {
+      "q": "It's raining. شن تاخذ معاك؟",
+      "opts": [
+       "an umbrella",
+       "a book",
+       "a chair"
+      ],
+      "correct": 0,
+      "why": "لما تمطر تاخذ umbrella (مظلة)."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "weather",
+     "ar": "جو / طقس",
+     "example": "The weather is nice today.",
+     "exAr": "الجو حلو اليوم.",
+     "category": "الوقت"
+    },
+    {
+     "en": "season",
+     "ar": "فصل",
+     "example": "Summer is my favourite season.",
+     "exAr": "الصيف فصلي المفضل.",
+     "category": "الوقت"
+    },
+    {
+     "en": "windy",
+     "ar": "فيه ريح",
+     "example": "It's windy today.",
+     "exAr": "فيه ريح اليوم.",
+     "category": "الوقت"
+    },
+    {
+     "en": "rain",
+     "ar": "مطر",
+     "example": "It's raining now.",
+     "exAr": "الدُنيا تمطر توا.",
+     "category": "الوقت"
+    },
+    {
+     "en": "sun",
+     "ar": "شمس",
+     "example": "The sun is strong today.",
+     "exAr": "الشمس قوية اليوم.",
+     "category": "الوقت"
+    },
+    {
+     "en": "summer",
+     "ar": "الصيف",
+     "example": "I like summer.",
+     "exAr": "نحب الصيف.",
+     "category": "الوقت"
+    },
+    {
+     "en": "winter",
+     "ar": "الشتا",
+     "example": "Winter is cold here.",
+     "exAr": "الشتا بارد هنا.",
+     "category": "الوقت"
+    },
+    {
+     "en": "umbrella",
+     "ar": "مظلة",
+     "example": "Take an umbrella.",
+     "exAr": "خُذ مظلة.",
+     "category": "الوقت"
+    }
+   ],
+   "listening": {
+    "en": "It's very hot today, but it's cold at night.",
+    "ar": "الجو حار بزاف اليوم، بس بارد في الليل."
+   },
+   "dialogue": {
+    "title": "نتكلموا على الجو",
+    "desc": "محادثة قصيرة عن الجو والفصل",
+    "lines": [
+     [
+      "It's very hot today.",
+      "الجو حار بزاف اليوم."
+     ],
+     [
+      "Yes. Is it always hot in summer here?",
+      "أي. ديما حار في الصيف هنا؟"
+     ],
+     [
+      "Yes, but it's cold at night.",
+      "أي، بس بارد في الليل."
+     ],
+     [
+      "Then I need a jacket for the evening.",
+      "إذن نحتاج جاكيت للمساء."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "وسائل المواصلات",
+   "topic": "by bus / by car / on foot",
+   "minutes": 9,
+   "goal": "تسمّي وسائل النقل، وتقول كيف تمشي لمكان، وتسأل عن الوقت اللي ياخذه الطريق.",
+   "steps": [
+    {
+     "title": "وسائل النقل",
+     "examples": [
+      {
+       "en": "a bus, a car, a taxi",
+       "ar": "حافلة، عربية، تاكسي"
+      },
+      {
+       "en": "a plane, a train, a boat",
+       "ar": "طيارة، قطار، قارب"
+      },
+      {
+       "en": "a bicycle, a motorbike",
+       "ar": "دراجة، دراجة نارية"
+      }
+     ],
+     "note": "وسيلة النقل بعد by تكون بلا a: by bus، by car، by taxi. لكن لما نقول شي معين نستخدم a: I take a bus at eight.",
+     "quiz": {
+      "q": "I go to work ___ bus.",
+      "opts": [
+       "by",
+       "with",
+       "on"
+      ],
+      "correct": 0,
+      "why": "وسيلة النقل بـby: by bus, by car."
+     }
+    },
+    {
+     "title": "كم ياخذ الطريق؟",
+     "examples": [
+      {
+       "en": "It takes ten minutes.",
+       "ar": "ياخذ عشر دقايق."
+      },
+      {
+       "en": "The airport is far from here.",
+       "ar": "المطار بعيد من هنا."
+      },
+      {
+       "en": "The market is near.",
+       "ar": "السوق قريب."
+      }
+     ],
+     "note": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة.",
+     "quiz": {
+      "q": "كيف تسأل «كم ياخذ الطريق»؟",
+      "opts": [
+       "How long does it take?",
+       "How much is it?",
+       "How old is it?"
+      ],
+      "correct": 0,
+      "why": "How long للمدة الزمنية."
+     }
+    },
+    {
+     "title": "على قدمي",
+     "examples": [
+      {
+       "en": "I go on foot.",
+       "ar": "نمشي على قدمي."
+      },
+      {
+       "en": "I walk to the mosque.",
+       "ar": "نمشي للجامع."
+      },
+      {
+       "en": "The bus stop is near my house.",
+       "ar": "موقف الحافلة قريب من بيتي."
+      }
+     ],
+     "note": "on foot تعني ماشي، وما نقولش by foot. walk فعل يعني «يمشي». bus stop = موقف الحافلة.",
+     "quiz": {
+      "q": "كيف تقول «نمشي على قدمي»؟",
+      "opts": [
+       "I go by foot.",
+       "I go on foot.",
+       "I go with foot."
+      ],
+      "correct": 1,
+      "why": "التعبير الثابت on foot، مش by foot."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "bus",
+     "ar": "حافلة",
+     "example": "I take the bus to work.",
+     "exAr": "ناخذ الحافلة للشغل.",
+     "category": "المواصلات"
+    },
+    {
+     "en": "car",
+     "ar": "عربية",
+     "example": "My car is white.",
+     "exAr": "عربيتي بيضا.",
+     "category": "المواصلات"
+    },
+    {
+     "en": "taxi",
+     "ar": "تاكسي",
+     "example": "We need a taxi.",
+     "exAr": "نحتاجوا تاكسي.",
+     "category": "المواصلات"
+    },
+    {
+     "en": "train",
+     "ar": "قطار",
+     "example": "The train is late.",
+     "exAr": "القطار متأخر.",
+     "category": "المواصلات"
+    },
+    {
+     "en": "plane",
+     "ar": "طيارة",
+     "example": "The plane leaves at six.",
+     "exAr": "الطيارة تنطلق الساعة ستة.",
+     "category": "السفر"
+    },
+    {
+     "en": "walk",
+     "ar": "يمشي",
+     "example": "I walk to the shop.",
+     "exAr": "نمشي للمحل.",
+     "category": "أفعال"
+    },
+    {
+     "en": "far",
+     "ar": "بعيد",
+     "example": "The airport is far.",
+     "exAr": "المطار بعيد.",
+     "category": "الصفات"
+    },
+    {
+     "en": "near",
+     "ar": "قريب",
+     "example": "The market is near.",
+     "exAr": "السوق قريب.",
+     "category": "الصفات"
+    }
+   ],
+   "listening": {
+    "en": "The airport is far. It takes forty minutes by car.",
+    "ar": "المطار بعيد. ياخذ أربعين دقيقة بالعربية."
+   },
+   "dialogue": {
+    "title": "كيف نوصل للمطار؟",
+    "desc": "تسأل عن وسيلة النقل والوقت",
+    "lines": [
+     [
+      "How do I get to the airport?",
+      "كيف نوصل للمطار؟"
+     ],
+     [
+      "You can take a taxi. It takes forty minutes.",
+      "تاخذ تاكسي. ياخذ أربعين دقيقة."
+     ],
+     [
+      "Is there a bus?",
+      "في حافلة؟"
+     ],
+     [
+      "Yes, but it is slow. The bus stop is near.",
+      "أي، بس بطيئة. موقف الحافلة قريب."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الأكل والشرب",
+   "topic": "أطعمة أساسية و I like / I don't like",
+   "minutes": 9,
+   "goal": "تسمّي أطعمة ومشروبات، وتقول شن تحب وشن ما تحبش.",
+   "steps": [
+    {
+     "title": "أكل كل يوم",
+     "examples": [
+      {
+       "en": "bread, rice, pasta",
+       "ar": "خبز، أرز، مكرونة"
+      },
+      {
+       "en": "chicken, meat, fish",
+       "ar": "دجاج، لحمة، سمك"
+      },
+      {
+       "en": "vegetables, fruit, salad",
+       "ar": "خضرة، فواكه، سلطة"
+      }
+     ],
+     "note": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple.",
+     "quiz": {
+      "q": "أي واحدة صح؟",
+      "opts": [
+       "a bread",
+       "some bread",
+       "an bread"
+      ],
+      "correct": 1,
+      "why": "bread غير معدود، فنقول some bread."
+     }
+    },
+    {
+     "title": "I like / I don't like",
+     "examples": [
+      {
+       "en": "I like fish.",
+       "ar": "نحب السمك."
+      },
+      {
+       "en": "I don't like coffee.",
+       "ar": "ما نحبش القهوة."
+      },
+      {
+       "en": "I like tea very much.",
+       "ar": "نحب الشاي بزاف."
+      }
+     ],
+     "note": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea.",
+     "quiz": {
+      "q": "أي جملة صح؟",
+      "opts": [
+       "I no like fish.",
+       "I don't like fish.",
+       "I not like fish."
+      ],
+      "correct": 1,
+      "why": "النفي في الحاضر بـdon't + الفعل."
+     }
+    },
+    {
+     "title": "وجبات اليوم",
+     "examples": [
+      {
+       "en": "breakfast, lunch, dinner",
+       "ar": "فطور، غدا، عشا"
+      },
+      {
+       "en": "I have breakfast at seven.",
+       "ar": "نتفطّر الساعة سبعة."
+      },
+      {
+       "en": "We have dinner at nine.",
+       "ar": "نتعشّوا الساعة تسعة."
+      }
+     ],
+     "note": "الوجبات: breakfast، lunch (وقت الغدا)، dinner (العشا). الفعل معاها يكون have: have breakfast. at + الساعة.",
+     "quiz": {
+      "q": "الوجبة اللي في وسط النهار؟",
+      "opts": [
+       "breakfast",
+       "lunch",
+       "dinner"
+      ],
+      "correct": 1,
+      "why": "lunch هي وجبة وسط النهار."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "bread",
+     "ar": "خبز",
+     "example": "I buy bread every morning.",
+     "exAr": "نشري خبز كل صباح.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "rice",
+     "ar": "أرز",
+     "example": "We eat rice with chicken.",
+     "exAr": "ناكلوا أرز بالدجاج.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "chicken",
+     "ar": "دجاج",
+     "example": "I like chicken.",
+     "exAr": "نحب الدجاج.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "fish",
+     "ar": "سمك",
+     "example": "Fish is good for you.",
+     "exAr": "السمك مليح ليك.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "vegetables",
+     "ar": "خضرة",
+     "example": "I eat vegetables every day.",
+     "exAr": "ناكل خضرة كل يوم.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "fruit",
+     "ar": "فواكه",
+     "example": "Fruit is sweet.",
+     "exAr": "الفواكه حلوة.",
+     "category": "الأكل والشرب"
+    },
+    {
+     "en": "like",
+     "ar": "يحب",
+     "example": "I like tea.",
+     "exAr": "نحب الشاي.",
+     "category": "أفعال"
+    },
+    {
+     "en": "lunch",
+     "ar": "غدا",
+     "example": "Lunch is at two.",
+     "exAr": "الغدا الساعة ثنتين.",
+     "category": "الأكل والشرب"
+    }
+   ],
+   "listening": {
+    "en": "I like chicken and rice, but I don't like fish.",
+    "ar": "نحب الدجاج والأرز، بس ما نحبش السمك."
+   },
+   "dialogue": {
+    "title": "شن تحب تاكل؟",
+    "desc": "تتكلم على الأكل اللي تحبه واللي ما تحبه",
+    "lines": [
+     [
+      "What do you like to eat?",
+      "شن تحب تاكل؟"
+     ],
+     [
+      "I like rice and chicken. And you?",
+      "نحب الأرز والدجاج. وأنت؟"
+     ],
+     [
+      "I like fish, but I don't like meat.",
+      "نحب السمك، بس ما نحبش اللحمة."
+     ],
+     [
+      "Then we can have fish and rice tonight.",
+      "إذن ناكلوا سمك وأرز الليلة."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "الحيوانات",
+   "topic": "أسماء الحيوانات و it / they",
+   "minutes": 8,
+   "goal": "تسمّي حيوانات شائعة، وتوصفها بالضمير الصح، وتستخدم مفرد وجمع.",
+   "steps": [
+    {
+     "title": "حيوانات قريبة",
+     "examples": [
+      {
+       "en": "a cat, a dog",
+       "ar": "قطة، كلب"
+      },
+      {
+       "en": "a bird, a fish",
+       "ar": "طير، سمكة"
+      },
+      {
+       "en": "a horse, a cow, a sheep",
+       "ar": "حصان، بقرة، خروف"
+      }
+     ],
+     "note": "الحيوان في الإنجليزية نستخدم له it إذا ما نعرفوش جنسه: It's a cat. لو نعرفوه نستخدم he/she.",
+     "quiz": {
+      "q": "الضمير الصح لكلب:",
+      "opts": [
+       "it",
+       "they",
+       "we"
+      ],
+      "correct": 0,
+      "why": "الحيوان المفرد نستخدم له it."
+     }
+    },
+    {
+     "title": "جمع غير منتظم",
+     "examples": [
+      {
+       "en": "one fish — two fish",
+       "ar": "سمكة — سمكتين"
+      },
+      {
+       "en": "one sheep — three sheep",
+       "ar": "خروف — ثلاثة خرفان"
+      },
+      {
+       "en": "one mouse — two mice",
+       "ar": "فار — فارين"
+      }
+     ],
+     "note": "بعض الجموع ما تاخذ s: fish، sheep. وبعضها يتغير كامل: mouse — mice، child — children. تُحفظ حفظ.",
+     "quiz": {
+      "q": "شن جمع sheep؟",
+      "opts": [
+       "sheeps",
+       "sheep",
+       "sheepes"
+      ],
+      "correct": 1,
+      "why": "sheep مفرد وجمع بنفس الشكل."
+     }
+    },
+    {
+     "title": "وين يعيشوا",
+     "examples": [
+      {
+       "en": "The cat is in the house.",
+       "ar": "القطة في البيت."
+      },
+      {
+       "en": "Birds are in the tree.",
+       "ar": "الطيور في الشجرة."
+      },
+      {
+       "en": "My dog is very small.",
+       "ar": "كلبي صغير بزاف."
+      }
+     ],
+     "note": "لما نتكلم على حيوان معين نستخدم the: the cat، the dog. my dog يعني كلبي أنا. الجمع ياخذ are.",
+     "quiz": {
+      "q": "Birds ___ in the tree.",
+      "opts": [
+       "is",
+       "are",
+       "am"
+      ],
+      "correct": 1,
+      "why": "birds جمع، فنستخدم are."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "cat",
+     "ar": "قطة",
+     "example": "The cat is small.",
+     "exAr": "القطة صغيرة.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "dog",
+     "ar": "كلب",
+     "example": "My dog is black.",
+     "exAr": "كلبي أسود.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "bird",
+     "ar": "طير",
+     "example": "A bird is in the tree.",
+     "exAr": "طير في الشجرة.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "horse",
+     "ar": "حصان",
+     "example": "The horse is very big.",
+     "exAr": "الحصان كبير بزاف.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "cow",
+     "ar": "بقرة",
+     "example": "The cow is on the farm.",
+     "exAr": "البقرة في المزرعة.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "sheep",
+     "ar": "خروف",
+     "example": "Two sheep are near the road.",
+     "exAr": "خروفين قريبين من الطريق.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "tree",
+     "ar": "شجرة",
+     "example": "The tree is in the garden.",
+     "exAr": "الشجرة في الحديقة.",
+     "category": "البيت"
+    },
+    {
+     "en": "animal",
+     "ar": "حيوان",
+     "example": "I like animals.",
+     "exAr": "نحب الحيوانات.",
+     "category": "الحيوانات"
+    }
+   ],
+   "listening": {
+    "en": "My cat is small and my dog is very big.",
+    "ar": "قطتي صغيرة وكلبي كبير بزاف."
+   },
+   "dialogue": {
+    "title": "عندك حيوانات؟",
+    "desc": "تتكلم على الحيوانات في البيت",
+    "lines": [
+     [
+      "Do you have animals at home?",
+      "عندك حيوانات في البيت؟"
+     ],
+     [
+      "Yes, I have a cat and two birds.",
+      "أي، عندي قطة وطيرين."
+     ],
+     [
+      "Is the cat big?",
+      "القطة كبيرة؟"
+     ],
+     [
+      "No, it is very small.",
+      "لا، صغيرة بزاف."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "المشاعر والحاجات",
+   "topic": "I'm happy / tired / hungry / thirsty",
+   "minutes": 8,
+   "goal": "تقول كيف تحس، وتفهم لما حد يقول لك إنه تعبان أو جيعان.",
+   "steps": [
+    {
+     "title": "كيف تحس",
+     "examples": [
+      {
+       "en": "I'm happy.",
+       "ar": "أنا مبسوط."
+      },
+      {
+       "en": "I'm tired.",
+       "ar": "أنا تعبان."
+      },
+      {
+       "en": "I'm sad.",
+       "ar": "أنا حزين."
+      }
+     ],
+     "note": "المشاعر تاخذ فعل be: I'm happy. ما نقولش I have happy. happy مبسوط، tired تعبان، sad حزين، angry غضبان.",
+     "quiz": {
+      "q": "I ___ very happy today.",
+      "opts": [
+       "am",
+       "have",
+       "do"
+      ],
+      "correct": 0,
+      "why": "المشاعر مع فعل be: I am happy."
+     }
+    },
+    {
+     "title": "جيعان وعطشان",
+     "examples": [
+      {
+       "en": "I'm hungry.",
+       "ar": "أنا جيعان."
+      },
+      {
+       "en": "I'm thirsty.",
+       "ar": "أنا عطشان."
+      },
+      {
+       "en": "I'm very tired.",
+       "ar": "أنا تعبان بزاف."
+      }
+     ],
+     "note": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية.",
+     "quiz": {
+      "q": "شن معنى I'm thirsty؟",
+      "opts": [
+       "أنا جيعان",
+       "أنا عطشان",
+       "أنا تعبان"
+      ],
+      "correct": 1,
+      "why": "thirsty = عطشان، hungry = جيعان."
+     }
+    },
+    {
+     "title": "أسأل عن الحال",
+     "examples": [
+      {
+       "en": "Are you OK?",
+       "ar": "أنت مليح؟"
+      },
+      {
+       "en": "What's wrong?",
+       "ar": "شن فيه؟"
+      },
+      {
+       "en": "I'm fine, but I'm tired.",
+       "ar": "أنا مليح، بس تعبان."
+      }
+     ],
+     "note": "Are you OK? للسؤال إذا حد تعبان أو متضايق. What's wrong? تسأل شن المشكلة. الرد يكون I'm + المشاعر.",
+     "quiz": {
+      "q": "واحد يبان تعبان. شن تسأله؟",
+      "opts": [
+       "What's your name?",
+       "Are you OK?",
+       "How much is it?"
+      ],
+      "correct": 1,
+      "why": "Are you OK? تسأل عن حاله إذا فيه شي."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "happy",
+     "ar": "مبسوط",
+     "example": "I am happy today.",
+     "exAr": "أنا مبسوط اليوم.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "sad",
+     "ar": "حزين",
+     "example": "She is sad.",
+     "exAr": "هي حزينة.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "tired",
+     "ar": "تعبان",
+     "example": "I am very tired.",
+     "exAr": "أنا تعبان بزاف.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "hungry",
+     "ar": "جيعان",
+     "example": "The children are hungry.",
+     "exAr": "الدراري جيعانين.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "thirsty",
+     "ar": "عطشان",
+     "example": "I am thirsty. I need water.",
+     "exAr": "أنا عطشان. نحتاج ماء.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "angry",
+     "ar": "غضبان",
+     "example": "He is not angry.",
+     "exAr": "هو مش غضبان.",
+     "category": "المشاعر"
+    },
+    {
+     "en": "feel",
+     "ar": "يحس",
+     "example": "I feel tired today.",
+     "exAr": "نحس روحي تعبان اليوم.",
+     "category": "أفعال"
+    },
+    {
+     "en": "need",
+     "ar": "يحتاج",
+     "example": "I need water.",
+     "exAr": "نحتاج ماء.",
+     "category": "أفعال"
+    }
+   ],
+   "listening": {
+    "en": "I am tired and hungry. I need food.",
+    "ar": "أنا تعبان وجيعان. نحتاج أكل."
+   },
+   "dialogue": {
+    "title": "تعبان في الشغل",
+    "desc": "زميلك يسأل عن حالك",
+    "lines": [
+     [
+      "Are you OK?",
+      "أنت مليح؟"
+     ],
+     [
+      "I'm fine, but I'm very tired.",
+      "أنا مليح، بس تعبان بزاف."
+     ],
+     [
+      "Are you hungry too?",
+      "جيعان بعد؟"
+     ],
+     [
+      "Yes. Let's have lunch now.",
+      "أي. يلا نتغدّوا توا."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "التلفون والعنوان",
+   "topic": "رقم التلفون والسكن",
+   "minutes": 9,
+   "goal": "تعطي رقم تلفونك وعنوانك، وتسأل حد عن رقمه.",
+   "steps": [
+    {
+     "title": "رقم التلفون",
+     "examples": [
+      {
+       "en": "What's your phone number?",
+       "ar": "شن رقم تلفونك؟"
+      },
+      {
+       "en": "It's 091 234 5678.",
+       "ar": "رقمه ٠٩١ ٢٣٤ ٥٦٧٨."
+      },
+      {
+       "en": "My number is in your phone.",
+       "ar": "رقمي في تلفونك."
+      }
+     ],
+     "note": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678.",
+     "quiz": {
+      "q": "كيف تسأل عن رقم التلفون؟",
+      "opts": [
+       "What's your phone number?",
+       "How old is your phone?",
+       "Where is your phone?"
+      ],
+      "correct": 0,
+      "why": "What's your phone number? هي السؤال الصحيح."
+     }
+    },
+    {
+     "title": "العنوان",
+     "examples": [
+      {
+       "en": "Where do you live?",
+       "ar": "وين تسكن؟"
+      },
+      {
+       "en": "I live in Omar Mukhtar Street.",
+       "ar": "نسكن في شارع عمر المختار."
+      },
+      {
+       "en": "My house is near the mosque.",
+       "ar": "بيتي قريب من الجامع."
+      }
+     ],
+     "note": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من.",
+     "quiz": {
+      "q": "كيف تقول «نسكن في شارع عمر المختار»؟",
+      "opts": [
+       "I live on Omar Mukhtar Street.",
+       "I live in Omar Mukhtar Street.",
+       "I live at Omar Mukhtar Street."
+      ],
+      "correct": 1,
+      "why": "مع الشارع في هذا التركيب نستخدم in. ومع الرقم نستخدم at: at number 12."
+     }
+    },
+    {
+     "title": "اتصال بسيط",
+     "examples": [
+      {
+       "en": "Hello, this is Mohammed.",
+       "ar": "أهلاً، أنا محمد."
+      },
+      {
+       "en": "Is Ali there, please?",
+       "ar": "علي موجود، لو سمحت؟"
+      },
+      {
+       "en": "Sorry, wrong number.",
+       "ar": "سامحني، رقم غلط."
+      }
+     ],
+     "note": "في التلفون ما نقولش I am Mohammed، نقول This is Mohammed. ولما تسأل على حد: Is Ali there? ولو الرقم غلط: Sorry, wrong number.",
+     "quiz": {
+      "q": "في التلفون، كيف تعرّف بنفسك؟",
+      "opts": [
+       "I am Ali.",
+       "This is Ali.",
+       "Here is Ali."
+      ],
+      "correct": 1,
+      "why": "في التلفون نستخدم This is + الاسم."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "phone number",
+     "ar": "رقم تلفون",
+     "example": "What's your phone number?",
+     "exAr": "شن رقم تلفونك؟",
+     "category": "التقنية"
+    },
+    {
+     "en": "address",
+     "ar": "عنوان",
+     "example": "What's your address?",
+     "exAr": "شن عنوانك؟",
+     "category": "البيت"
+    },
+    {
+     "en": "street",
+     "ar": "شارع",
+     "example": "I live in this street.",
+     "exAr": "نسكن في هذا الشارع.",
+     "category": "البيت"
+    },
+    {
+     "en": "message",
+     "ar": "رسالة",
+     "example": "I have a message for you.",
+     "exAr": "عندي رسالة ليك.",
+     "category": "التقنية"
+    },
+    {
+     "en": "call",
+     "ar": "يتصل",
+     "example": "Call me tomorrow.",
+     "exAr": "اتصل بي بكرة.",
+     "category": "أفعال"
+    },
+    {
+     "en": "mobile",
+     "ar": "موبايل",
+     "example": "My mobile is new.",
+     "exAr": "موبايلي جديد.",
+     "category": "التقنية"
+    },
+    {
+     "en": "wrong",
+     "ar": "غلط",
+     "example": "Sorry, wrong number.",
+     "exAr": "سامحني، رقم غلط.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "here",
+     "ar": "هنا",
+     "example": "Is Ali here?",
+     "exAr": "علي هنا؟",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "Hello, this is Nadia. Is Mohammed there, please?",
+    "ar": "أهلاً، أنا نادية. محمد موجود، لو سمحت؟"
+   },
+   "dialogue": {
+    "title": "مكالمة قصيرة",
+    "desc": "تتصل وتطلب رقم وتعرّف بنفسك",
+    "lines": [
+     [
+      "Hello?",
+      "أهلاً؟"
+     ],
+     [
+      "Hello, this is Salem. Is Ali there, please?",
+      "أهلاً، أنا سالم. علي موجود، لو سمحت؟"
+     ],
+     [
+      "No, he isn't. Can I take your number?",
+      "لا، مش موجود. ناخذ رقمك؟"
+     ],
+     [
+      "Yes, it's 091 234 5678.",
+      "أي، رقمه ٠٩١ ٢٣٤ ٥٦٧٨."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "العائلة الكبيرة والأصدقاء",
+   "topic": "عم، خال، ولد العم، وصاحبي",
+   "minutes": 9,
+   "goal": "تسمّي أفراد العائلة الممتدة وأصدقاءك، وتفرّق بين his وher في الكلام عنهم.",
+   "steps": [
+    {
+     "title": "العائلة الممتدة",
+     "examples": [
+      {
+       "en": "an uncle, an aunt",
+       "ar": "عم أو خال، عمّة أو خالة"
+      },
+      {
+       "en": "a cousin",
+       "ar": "ولد عم أو خال"
+      },
+      {
+       "en": "a grandfather, a grandmother",
+       "ar": "جد، جدة"
+      }
+     ],
+     "note": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين uncle، وكذلك aunt للعمة والخالة. cousin للولد أو البنت معاً.",
+     "quiz": {
+      "q": "شن معنى cousin؟",
+      "opts": [
+       "عم",
+       "ولد العم أو الخال",
+       "جد"
+      ],
+      "correct": 1,
+      "why": "cousin هو ولد أو بنت العم/الخال/العمة/الخالة."
+     }
+    },
+    {
+     "title": "his / her / their",
+     "examples": [
+      {
+       "en": "His uncle lives in Benghazi.",
+       "ar": "عمه يسكن في بنغازي."
+      },
+      {
+       "en": "Her cousin is a doctor.",
+       "ar": "ولد خالتها طبيب."
+      },
+      {
+       "en": "Their grandfather is old.",
+       "ar": "جدهم كبير في السن."
+      }
+     ],
+     "note": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال).",
+     "quiz": {
+      "q": "Sara has a brother. ___ brother is a student.",
+      "opts": [
+       "His",
+       "Her",
+       "Their"
+      ],
+      "correct": 1,
+      "why": "Sara بنت، فالملكية لها her."
+     }
+    },
+    {
+     "title": "أصحابي",
+     "examples": [
+      {
+       "en": "This is my best friend.",
+       "ar": "هذا أعز صاحبي."
+      },
+      {
+       "en": "We are friends from school.",
+       "ar": "احنا أصحاب من المدرسة."
+      },
+      {
+       "en": "My friends are here.",
+       "ar": "أصحابي هنا."
+      }
+     ],
+     "note": "friend صاحب، best friend أعز صاحب. الجمع friends ياخذ are: My friends are here. we = احنا.",
+     "quiz": {
+      "q": "My friends ___ here.",
+      "opts": [
+       "is",
+       "are",
+       "am"
+      ],
+      "correct": 1,
+      "why": "friends جمع، فنستخدم are."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "uncle",
+     "ar": "عم / خال",
+     "example": "My uncle is a teacher.",
+     "exAr": "عمي معلّم.",
+     "category": "الناس"
+    },
+    {
+     "en": "aunt",
+     "ar": "عمة / خالة",
+     "example": "My aunt lives in Misrata.",
+     "exAr": "خالتي تسكن في مصراتة.",
+     "category": "الناس"
+    },
+    {
+     "en": "cousin",
+     "ar": "ولد العم / الخال",
+     "example": "My cousin is my friend.",
+     "exAr": "ولد عمي صاحبي.",
+     "category": "الناس"
+    },
+    {
+     "en": "grandfather",
+     "ar": "جد",
+     "example": "My grandfather is eighty.",
+     "exAr": "جدي عمره ثمانين.",
+     "category": "الناس"
+    },
+    {
+     "en": "grandmother",
+     "ar": "جدة",
+     "example": "My grandmother cooks very well.",
+     "exAr": "جدتي تطبخ مليح بزاف.",
+     "category": "الناس"
+    },
+    {
+     "en": "parents",
+     "ar": "والدين",
+     "example": "My parents live in Tripoli.",
+     "exAr": "والدي يسكنوا في طرابلس.",
+     "category": "الناس"
+    },
+    {
+     "en": "people",
+     "ar": "ناس",
+     "example": "Many people live here.",
+     "exAr": "ناس بزاف يسكنوا هنا.",
+     "category": "الناس"
+    },
+    {
+     "en": "together",
+     "ar": "مع بعض",
+     "example": "We study together.",
+     "exAr": "نتعلّموا مع بعض.",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "My uncle and my cousin live in Benghazi.",
+    "ar": "عمي وولد عمي يسكنوا في بنغازي."
+   },
+   "dialogue": {
+    "title": "صورة العائلة الكبيرة",
+    "desc": "تعرف بأفراد عائلتك الممتدة",
+    "lines": [
+     [
+      "Who is this man?",
+      "شن هذا الرجال؟"
+     ],
+     [
+      "He is my uncle. He lives in Benghazi.",
+      "هذا عمي. يسكن في بنغازي."
+     ],
+     [
+      "And this boy?",
+      "وهذا الولد؟"
+     ],
+     [
+      "He is my cousin. He is a student.",
+      "هذا ولد عمي. هو طالب."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "في المحل",
+   "topic": "Do you have...? و I'm looking for...",
+   "minutes": 9,
+   "goal": "تسأل عن شي في المحل، وتطلب تشوفه، وتشكر وتخرج.",
+   "steps": [
+    {
+     "title": "Do you have...?",
+     "examples": [
+      {
+       "en": "Do you have this in blue?",
+       "ar": "عندك هذا بالأزرق؟"
+      },
+      {
+       "en": "Do you have a bigger size?",
+       "ar": "عندك مقاس أكبر؟"
+      },
+      {
+       "en": "Yes, we do. / No, we don't.",
+       "ar": "أي، عندنا. / لا، ما عندناش."
+      }
+     ],
+     "note": "السؤال Do you have...? والجواب القصير Yes, we do / No, we don't. ما نجاوبوش بـYes, we have. في المحل البائع يقول we يعني المحل.",
+     "quiz": {
+      "q": "Do you have this in black? — الجواب القصير:",
+      "opts": [
+       "Yes, we do.",
+       "Yes, we have.",
+       "Yes, we are."
+      ],
+      "correct": 0,
+      "why": "السؤال بـdo، فالجواب القصير يرجع do: Yes, we do."
+     }
+    },
+    {
+     "title": "ندور على شي",
+     "examples": [
+      {
+       "en": "I'm looking for a charger.",
+       "ar": "ندور على شاحن."
+      },
+      {
+       "en": "It's for my phone.",
+       "ar": "هو لتلفوني."
+      },
+      {
+       "en": "Where can I find it?",
+       "ar": "وين نلقاه؟"
+      }
+     ],
+     "note": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي.",
+     "quiz": {
+      "q": "كيف تقول «ندور على شاحن»؟",
+      "opts": [
+       "I look a charger.",
+       "I'm looking for a charger.",
+       "I find a charger."
+      ],
+      "correct": 1,
+      "why": "التعبير الثابت: I'm looking for + الشي."
+     }
+    },
+    {
+     "title": "قبل ما تخرج",
+     "examples": [
+      {
+       "en": "I'll take it.",
+       "ar": "ناخذه."
+      },
+      {
+       "en": "Thank you. Have a nice day.",
+       "ar": "شكراً. نهارك سعيد."
+      },
+      {
+       "en": "You too.",
+       "ar": "وأنت كذلك."
+      }
+     ],
+     "note": "لما تقرر تشري تقول I'll take it. ولما تخرج: Thank you, have a nice day، والرد You too. هذي جملة تسمعها في كل محل.",
+     "quiz": {
+      "q": "البائع قال Have a nice day. شن ترد؟",
+      "opts": [
+       "You too.",
+       "Me too.",
+       "Yes, please."
+      ],
+      "correct": 0,
+      "why": "الرد المعتاد You too (وأنت كذلك)."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "cash",
+     "ar": "كاش",
+     "example": "Can I pay in cash?",
+     "exAr": "نقدر ندفع كاش؟",
+     "category": "المال"
+    },
+    {
+     "en": "charger",
+     "ar": "شاحن",
+     "example": "I need a charger for my phone.",
+     "exAr": "نحتاج شاحن لتلفوني.",
+     "category": "التقنية"
+    },
+    {
+     "en": "look for",
+     "ar": "يدور على",
+     "example": "I'm looking for a bag.",
+     "exAr": "ندور على شنطة.",
+     "category": "أفعال"
+    },
+    {
+     "en": "find",
+     "ar": "يلقى",
+     "example": "I can't find my keys.",
+     "exAr": "ما نلقاش مفاتيحي.",
+     "category": "أفعال"
+    },
+    {
+     "en": "take",
+     "ar": "ياخذ",
+     "example": "I'll take this one.",
+     "exAr": "ناخذ هذا.",
+     "category": "أفعال"
+    },
+    {
+     "en": "bigger",
+     "ar": "أكبر",
+     "example": "Do you have a bigger size?",
+     "exAr": "عندك مقاس أكبر؟",
+     "category": "الصفات"
+    },
+    {
+     "en": "card",
+     "ar": "بطاقة",
+     "example": "I pay by card.",
+     "exAr": "ندفع بالبطاقة.",
+     "category": "المال"
+    },
+    {
+     "en": "closed",
+     "ar": "مقفول",
+     "example": "The shop is closed today.",
+     "exAr": "المحل مقفول اليوم.",
+     "category": "الصفات"
+    }
+   ],
+   "listening": {
+    "en": "I'm looking for a charger for my phone.",
+    "ar": "ندور على شاحن لتلفوني."
+   },
+   "dialogue": {
+    "title": "ندور على شاحن",
+    "desc": "تسأل البائع عن شي مو موجود قدامك",
+    "lines": [
+     [
+      "Can I help you?",
+      "نقدر نعاونك؟"
+     ],
+     [
+      "Yes, I'm looking for a charger for my phone.",
+      "أي، ندور على شاحن لتلفوني."
+     ],
+     [
+      "We have this one. Do you like it?",
+      "عندنا هذا. يعجبك؟"
+     ],
+     [
+      "Yes, I'll take it. Thank you.",
+      "أي، ناخذه. شكراً."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "يسار ويمين",
+   "topic": "الاتجاهات: left, right, straight",
+   "minutes": 9,
+   "goal": "تسأل عن مكان، وتفهم الاتجاهات، وتعطيها لغيرك.",
+   "steps": [
+    {
+     "title": "Where is...?",
+     "examples": [
+      {
+       "en": "Where is the bank?",
+       "ar": "وين المصرف؟"
+      },
+      {
+       "en": "Excuse me, where is the pharmacy?",
+       "ar": "بعد إذنك، وين الصيدلية؟"
+      },
+      {
+       "en": "Is it near here?",
+       "ar": "قريب من هنا؟"
+      }
+     ],
+     "note": "السؤال يبدأ بـExcuse me عشان تلفت النظر بأدب، وبعدها Where is...? للمفرد. للجمع Where are...?",
+     "quiz": {
+      "q": "كيف تبدأ السؤال بأدب لواحد ما تعرفه؟",
+      "opts": [
+       "Hey you,",
+       "Excuse me,",
+       "Give me,"
+      ],
+      "correct": 1,
+      "why": "Excuse me هي الافتتاحية المؤدبة."
+     }
+    },
+    {
+     "title": "الاتجاهات",
+     "examples": [
+      {
+       "en": "Turn left.",
+       "ar": "خُذ يسار."
+      },
+      {
+       "en": "Turn right at the traffic light.",
+       "ar": "خُذ يمين عند إشارة المرور."
+      },
+      {
+       "en": "Go straight ahead.",
+       "ar": "امشي على طول."
+      }
+     ],
+     "note": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to.",
+     "quiz": {
+      "q": "شن معنى Go straight ahead؟",
+      "opts": [
+       "ارجع ورا",
+       "امشي على طول",
+       "خُذ يسار"
+      ],
+      "correct": 1,
+      "why": "straight ahead = على طول للأمام."
+     }
+    },
+    {
+     "title": "قريب ولا بعيد",
+     "examples": [
+      {
+       "en": "It's on the right.",
+       "ar": "هو على اليمين."
+      },
+      {
+       "en": "It's next to the mosque.",
+       "ar": "جنب الجامع."
+      },
+      {
+       "en": "It's about five minutes on foot.",
+       "ar": "حوالي خمس دقايق مشي."
+      }
+     ],
+     "note": "on the right / on the left تعني على اليمين / على اليسار. next to جنب، opposite قبال. about = حوالي.",
+     "quiz": {
+      "q": "شن معنى opposite؟",
+      "opts": [
+       "قبال",
+       "جنب",
+       "ورا"
+      ],
+      "correct": 0,
+      "why": "opposite = قبال / في الجهة المقابلة."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "left",
+     "ar": "يسار",
+     "example": "Turn left at the bank.",
+     "exAr": "خُذ يسار عند المصرف.",
+     "category": "الاتجاهات"
+    },
+    {
+     "en": "right",
+     "ar": "يمين",
+     "example": "The shop is on the right.",
+     "exAr": "المحل على اليمين.",
+     "category": "الاتجاهات"
+    },
+    {
+     "en": "straight",
+     "ar": "على طول",
+     "example": "Go straight ahead.",
+     "exAr": "امشي على طول.",
+     "category": "الاتجاهات"
+    },
+    {
+     "en": "turn",
+     "ar": "يلف",
+     "example": "Turn right here.",
+     "exAr": "خُذ يمين هنا.",
+     "category": "أفعال"
+    },
+    {
+     "en": "road",
+     "ar": "طريق",
+     "example": "The road is long.",
+     "exAr": "الطريق طويل.",
+     "category": "المواصلات"
+    },
+    {
+     "en": "bank",
+     "ar": "مصرف",
+     "example": "The bank is closed.",
+     "exAr": "المصرف مقفول.",
+     "category": "المال"
+    },
+    {
+     "en": "pharmacy",
+     "ar": "صيدلية",
+     "example": "The pharmacy is near.",
+     "exAr": "الصيدلية قريبة.",
+     "category": "الصحة"
+    },
+    {
+     "en": "opposite",
+     "ar": "قبال",
+     "example": "It's opposite the cafe.",
+     "exAr": "هو قبال المقهى.",
+     "category": "الاتجاهات"
+    }
+   ],
+   "listening": {
+    "en": "Go straight and turn left at the pharmacy.",
+    "ar": "امشي على طول وخُذ يسار عند الصيدلية."
+   },
+   "dialogue": {
+    "title": "وين الصيدلية؟",
+    "desc": "تسأل عن الطريق وتفهم الاتجاه",
+    "lines": [
+     [
+      "Excuse me, where is the pharmacy?",
+      "بعد إذنك، وين الصيدلية؟"
+     ],
+     [
+      "Go straight, then turn left at the bank.",
+      "امشي على طول، وبعدين خُذ يسار عند المصرف."
+     ],
+     [
+      "Is it far?",
+      "بعيدة؟"
+     ],
+     [
+      "No, about five minutes on foot.",
+      "لا، حوالي خمس دقايق مشي."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "المواعيد وساعات العمل",
+   "topic": "opens at / closes at / on Monday",
+   "minutes": 9,
+   "goal": "تسأل عن موعد أو ساعة فتح، وتفهم الجواب، وتحدد موعد بسيط.",
+   "steps": [
+    {
+     "title": "يفتح ويقفل",
+     "examples": [
+      {
+       "en": "The shop opens at nine.",
+       "ar": "المحل يفتح الساعة تسعة."
+      },
+      {
+       "en": "It closes at eight.",
+       "ar": "يقفل الساعة ثمانية."
+      },
+      {
+       "en": "It's closed on Friday.",
+       "ar": "مقفول يوم الجمعة."
+      }
+     ],
+     "note": "opens at + الساعة، on + اليوم. closed on Friday يعني مقفول أيام الجمعة. open (فعل) و open (صفة) نفس الكلمة.",
+     "quiz": {
+      "q": "The shop ___ at nine in the morning.",
+      "opts": [
+       "opens",
+       "open",
+       "opening"
+      ],
+      "correct": 0,
+      "why": "مع he/she/it نزيد s: the shop opens."
+     }
+    },
+    {
+     "title": "تحديد موعد",
+     "examples": [
+      {
+       "en": "Can I have an appointment on Monday?",
+       "ar": "نقدر ناخذ موعد يوم الاثنين؟"
+      },
+      {
+       "en": "What time is good for you?",
+       "ar": "شن الوقت المناسب ليك؟"
+      },
+      {
+       "en": "Ten o'clock is fine.",
+       "ar": "الساعة عشرة مليحة."
+      }
+     ],
+     "note": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب.",
+     "quiz": {
+      "q": "كيف تطلب موعد؟",
+      "opts": [
+       "Can I have an appointment, please?",
+       "Give me an appointment.",
+       "Where is the appointment?"
+      ],
+      "correct": 0,
+      "why": "Can I have ... please? هي الصيغة المؤدبة لطلب موعد."
+     }
+    },
+    {
+     "title": "متأخر وبكري",
+     "examples": [
+      {
+       "en": "Sorry, I'm late.",
+       "ar": "سامحني، تأخرت."
+      },
+      {
+       "en": "It's early.",
+       "ar": "بكري."
+      },
+      {
+       "en": "See you at six.",
+       "ar": "نشوفك الساعة ستة."
+      }
+     ],
+     "note": "late متأخر، early بكري. See you at + الساعة. نقول at مع الساعة، on مع اليوم، in مع الشهر.",
+     "quiz": {
+      "q": "___ you at six o'clock.",
+      "opts": [
+       "See",
+       "Look",
+       "Watch"
+      ],
+      "correct": 0,
+      "why": "التعبير الثابت: See you at + الوقت."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "appointment",
+     "ar": "موعد",
+     "example": "I have an appointment at ten.",
+     "exAr": "عندي موعد الساعة عشرة.",
+     "category": "الصحة"
+    },
+    {
+     "en": "clock",
+     "ar": "ساعة (حائط)",
+     "example": "The clock is on the wall.",
+     "exAr": "الساعة على الحيط.",
+     "category": "الوقت"
+    },
+    {
+     "en": "night",
+     "ar": "ليل",
+     "example": "The shop closes at night.",
+     "exAr": "المحل يقفل في الليل.",
+     "category": "الوقت"
+    },
+    {
+     "en": "late",
+     "ar": "متأخر",
+     "example": "Sorry, I'm late.",
+     "exAr": "سامحني، تأخرت.",
+     "category": "الوقت"
+    },
+    {
+     "en": "early",
+     "ar": "بكري",
+     "example": "I am early today.",
+     "exAr": "أنا بكري اليوم.",
+     "category": "الوقت"
+    },
+    {
+     "en": "minute",
+     "ar": "دقيقة",
+     "example": "Five minutes, please.",
+     "exAr": "خمس دقايق، لو سمحت.",
+     "category": "الوقت"
+    },
+    {
+     "en": "hour",
+     "ar": "ساعة (مدة)",
+     "example": "The class is one hour.",
+     "exAr": "الحصة ساعة واحدة.",
+     "category": "الوقت"
+    },
+    {
+     "en": "busy",
+     "ar": "مشغول",
+     "example": "I am busy today.",
+     "exAr": "أنا مشغول اليوم.",
+     "category": "الصفات"
+    }
+   ],
+   "listening": {
+    "en": "The pharmacy opens at eight and closes at nine.",
+    "ar": "الصيدلية تفتح الساعة ثمانية وتقفل الساعة تسعة."
+   },
+   "dialogue": {
+    "title": "حجز موعد في العيادة",
+    "desc": "تطلب موعد وتتفق على يوم وساعة",
+    "lines": [
+     [
+      "Good morning. Can I have an appointment, please?",
+      "صباح الخير. نقدر ناخذ موعد، لو سمحت؟"
+     ],
+     [
+      "Yes. What time is good for you?",
+      "أي. شن الوقت المناسب ليك؟"
+     ],
+     [
+      "Monday at ten o'clock.",
+      "الاثنين الساعة عشرة."
+     ],
+     [
+      "The clinic opens at nine, so ten is fine.",
+      "العيادة تفتح الساعة تسعة، فعشرة مليحة."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "أسئلة التعارف الموسعة",
+   "topic": "What's your job? / favourite / how do you spell",
+   "minutes": 9,
+   "goal": "تسأل وتجاوب على أسئلة التعارف الأساسية كلها بثقة.",
+   "steps": [
+    {
+     "title": "شن شغلك؟",
+     "examples": [
+      {
+       "en": "What's your job?",
+       "ar": "شن شغلك؟"
+      },
+      {
+       "en": "I'm a driver.",
+       "ar": "أنا سوّاق."
+      },
+      {
+       "en": "Where do you work?",
+       "ar": "وين تشتغل؟"
+      }
+     ],
+     "note": "What's your job? والجواب I'm a + المهنة. Where do you work? والجواب I work at/in + المكان. ما نقولش My job is driver بلا a.",
+     "quiz": {
+      "q": "What's your job? — الجواب الصح:",
+      "opts": [
+       "I'm a teacher.",
+       "I'm teacher.",
+       "My job teacher."
+      ],
+      "correct": 0,
+      "why": "المهن تاخذ a/an: I'm a teacher."
+     }
+    },
+    {
+     "title": "المفضل عندك",
+     "examples": [
+      {
+       "en": "What's your favourite colour?",
+       "ar": "شن لونك المفضل؟"
+      },
+      {
+       "en": "What's your favourite food?",
+       "ar": "شن أكلك المفضل؟"
+      },
+      {
+       "en": "My favourite colour is blue.",
+       "ar": "لوني المفضل أزرق."
+      }
+     ],
+     "note": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب.",
+     "quiz": {
+      "q": "كيف تسأل عن الأكل المفضل؟",
+      "opts": [
+       "What's your favourite food?",
+       "What food you like?",
+       "Which is eat favourite?"
+      ],
+      "correct": 0,
+      "why": "الصيغة الثابتة: What's your favourite + الاسم."
+     }
+    },
+    {
+     "title": "أسئلة أخيرة",
+     "examples": [
+      {
+       "en": "How do you spell your name?",
+       "ar": "كيف تتهجّى اسمك؟"
+      },
+      {
+       "en": "Can you say that again, please?",
+       "ar": "ممكن تعيد، لو سمحت؟"
+      },
+      {
+       "en": "Nice talking to you.",
+       "ar": "كان حلو نتكلم معاك."
+      }
+     ],
+     "note": "Nice talking to you تقال في نهاية محادثة، وهي أرقى من Goodbye لما تكون المحادثة كانت حلوة. الرد: Nice talking to you too.",
+     "quiz": {
+      "q": "في نهاية محادثة حلوة، شن تقول؟",
+      "opts": [
+       "Nice talking to you.",
+       "How much is it?",
+       "I'm hungry."
+      ],
+      "correct": 0,
+      "why": "Nice talking to you = كان حلو نتكلم معاك."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "job",
+     "ar": "شغل",
+     "example": "What's your job?",
+     "exAr": "شن شغلك؟",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "driver",
+     "ar": "سوّاق",
+     "example": "My father is a driver.",
+     "exAr": "أبوي سوّاق.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "engineer",
+     "ar": "مهندس",
+     "example": "She is an engineer.",
+     "exAr": "هي مهندسة.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "nurse",
+     "ar": "ممرض",
+     "example": "My sister is a nurse.",
+     "exAr": "أختي ممرضة.",
+     "category": "الصحة"
+    },
+    {
+     "en": "favourite",
+     "ar": "مفضل",
+     "example": "My favourite food is rice.",
+     "exAr": "أكلي المفضل الأرز.",
+     "category": "الصفات"
+    },
+    {
+     "en": "hospital",
+     "ar": "مستشفى",
+     "example": "She works in a hospital.",
+     "exAr": "تشتغل في مستشفى.",
+     "category": "الصحة"
+    },
+    {
+     "en": "office",
+     "ar": "مكتب",
+     "example": "Her office is small.",
+     "exAr": "مكتبها صغير.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "company",
+     "ar": "شركة",
+     "example": "He works in a big company.",
+     "exAr": "يشتغل في شركة كبيرة.",
+     "category": "العمل والدراسة"
+    }
+   ],
+   "listening": {
+    "en": "What's your job? — I'm a nurse and I work in a big hospital.",
+    "ar": "شن شغلك؟ — أنا ممرضة ونشتغل في مستشفى كبير."
+   },
+   "dialogue": {
+    "title": "تعارف في مناسبة",
+    "desc": "أسئلة التعارف الكاملة: الشغل والمفضل",
+    "lines": [
+     [
+      "What's your job?",
+      "شن شغلك؟"
+     ],
+     [
+      "I'm a driver. And you?",
+      "أنا سوّاق. وأنت؟"
+     ],
+     [
+      "I'm a nurse. What's your favourite food?",
+      "أنا ممرضة. شن أكلك المفضل؟"
+     ],
+     [
+      "Rice and fish. Nice talking to you.",
+      "أرز وسمك. كان حلو نتكلم معاك."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "مراجعة A0 الكبيرة",
+   "topic": "مراجعة كل المستوى: تعارف، طلب، سؤال، واتجاهات",
+   "minutes": 11,
+   "goal": "تجمع كل أساسيات A0 في ثلاث محادثات كاملة وتطلع منها واثق.",
+   "steps": [
+    {
+     "title": "التعارف كامل",
+     "examples": [
+      {
+       "en": "Hello. I'm Mohammed. What's your name?",
+       "ar": "أهلاً. أنا محمد. شن اسمك؟"
+      },
+      {
+       "en": "I'm from Libya. I live in Tripoli.",
+       "ar": "أنا من ليبيا. نسكن في طرابلس."
+      },
+      {
+       "en": "I'm a driver. What's your job?",
+       "ar": "أنا سوّاق. شن شغلك؟"
+      }
+     ],
+     "note": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول.",
+     "quiz": {
+      "q": "أي سؤال ما ينتميش للتعارف الأول؟",
+      "opts": [
+       "What's your name?",
+       "Where are you from?",
+       "How much is this?"
+      ],
+      "correct": 2,
+      "why": "How much is this? سؤال عن السعر، مش تعارف."
+     }
+    },
+    {
+     "title": "طلب وشراء",
+     "examples": [
+      {
+       "en": "I'd like a coffee with milk, please.",
+       "ar": "نبي قهوة بالحليب، لو سمحت."
+      },
+      {
+       "en": "How much is it? — It's five dinars.",
+       "ar": "بكم؟ — خمسة دينار."
+      },
+      {
+       "en": "Do you have a bigger size?",
+       "ar": "عندك مقاس أكبر؟"
+      }
+     ],
+     "note": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر.",
+     "quiz": {
+      "q": "شن أنسب بداية لطلب في محل؟",
+      "opts": [
+       "I'd like this one, please.",
+       "Give me this.",
+       "This one now."
+      ],
+      "correct": 0,
+      "why": "I'd like ... please هي الصيغة المؤدبة."
+     }
+    },
+    {
+     "title": "سؤال واتجاه",
+     "examples": [
+      {
+       "en": "Excuse me, where is the bank?",
+       "ar": "بعد إذنك، وين المصرف؟"
+      },
+      {
+       "en": "Go straight and turn right at the mosque.",
+       "ar": "امشي على طول وخُذ يمين عند الجامع."
+      },
+      {
+       "en": "Thank you very much. — You're welcome.",
+       "ar": "شكراً بزاف. — العفو."
+      }
+     ],
+     "note": "You're welcome هي الرد على Thank you. لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين.",
+     "quiz": {
+      "q": "واحد قال Thank you. شن ترد؟",
+      "opts": [
+       "You're welcome.",
+       "Please.",
+       "Sorry."
+      ],
+      "correct": 0,
+      "why": "الرد المعتاد على الشكر هو You're welcome."
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "well done",
+     "ar": "أحسنت",
+     "example": "Well done! That was good.",
+     "exAr": "أحسنت! هذا كان مليح.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "good luck",
+     "ar": "حظ سعيد",
+     "example": "Good luck with your test.",
+     "exAr": "حظ سعيد في اختبارك.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "thank you",
+     "ar": "شكراً",
+     "example": "Thank you very much.",
+     "exAr": "شكراً بزاف.",
+     "category": "التحيات"
+    },
+    {
+     "en": "maybe",
+     "ar": "يمكن",
+     "example": "Maybe tomorrow.",
+     "exAr": "يمكن بكرة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "sure",
+     "ar": "أكيد",
+     "example": "Sure, no problem.",
+     "exAr": "أكيد، مافي مشكلة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "of course",
+     "ar": "أكيد",
+     "example": "Of course, no problem.",
+     "exAr": "أكيد، مافي مشكلة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "no problem",
+     "ar": "مافي مشكلة",
+     "example": "No problem at all.",
+     "exAr": "مافي مشكلة أبداً.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "really",
+     "ar": "بجد",
+     "example": "Really? That is nice.",
+     "exAr": "بجد؟ هذا حلو.",
+     "category": "كلمات مهمة"
+    }
+   ],
+   "listening": {
+    "en": "Excuse me, where is the bank? — Go straight and turn right.",
+    "ar": "بعد إذنك، وين المصرف؟ — امشي على طول وخُذ يمين."
+   },
+   "dialogue": {
+    "title": "مراجعة: تعارف وطلب واتجاه",
+    "desc": "محادثة تجمع كل أساسيات المستوى",
+    "lines": [
+     [
+      "Hello. I'm Nadia. What's your name?",
+      "أهلاً. أنا نادية. شن اسمك؟"
+     ],
+     [
+      "I'm Mohammed. I'm from Libya. Nice to meet you.",
+      "أنا محمد. أنا من ليبيا. تشرفت بمعرفتك."
+     ],
+     [
+      "Would you like a coffee?",
+      "تحب قهوة؟"
+     ],
+     [
+      "Yes, please. And where is the pharmacy?",
+      "أي، لو سمحت. ووين الصيدلية؟"
+     ]
+    ]
+   }
+  }
+ ]
+}

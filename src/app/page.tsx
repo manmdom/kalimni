@@ -149,8 +149,10 @@ function certNo(lv:string,name:string,d:Date){const base=name+'|'+lv+'|'+d.toDat
 function Certificate({lv,name}:{lv:string,name:string}){
   const l=levels.find(x=>x.id===lv)||levels[0];
   const d=new Date();const months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-  const ar=(n:number)=>String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+c]);
+  const enMonths=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const ar=(n:number)=>String(n).replace(/[0-9]/g,c=>'٠١٢٣٤٥٦٧٨٩'[+n]);
   const dateStr=ar(d.getDate())+' '+months[d.getMonth()]+' '+ar(d.getFullYear());
+  const enDate=d.getDate()+' '+enMonths[d.getMonth()]+' '+d.getFullYear();
   const no=certNo(l.id,name,d);
   const en=LEVEL_EN[l.id]||'';
   const save=async()=>{
@@ -160,40 +162,43 @@ function Certificate({lv,name}:{lv:string,name:string}){
     g.fillStyle='#ffffff';g.fillRect(28,28,1024,1344);
     g.strokeStyle='#5145d8';g.lineWidth=6;g.strokeRect(56,56,968,1288);
     g.strokeStyle='#c9c4f5';g.lineWidth=2;g.strokeRect(76,76,928,1248);
-    // corner marks
     g.fillStyle='#5145d8';[[56,56],[1024,56],[56,1344],[1024,1344]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,9,0,7);g.fill()});
+    // header
     g.direction='rtl';g.textAlign='center';
-    g.fillStyle='#6459e6';g.font='700 58px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',540,180);
-    g.fillStyle='#8b93a8';g.font='400 24px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText('E N G L I S H ,   Y O U R   W A Y',540,220);
-    g.fillStyle='#182033';g.font='700 40px "Inter",sans-serif';g.fillText('CERTIFICATE OF COMPLETION',540,320);
-    g.fillStyle='#5145d8';g.font='600 34px "IBM Plex Sans Arabic",sans-serif';g.fillText('شهادة إتمام مستوى',540,375);
-    g.fillStyle='#5a6480';g.font='400 28px "IBM Plex Sans Arabic",sans-serif';g.fillText('تشهد منصة كَلِّمْني أن',540,455);
-    g.fillStyle='#182033';g.font='700 62px "IBM Plex Sans Arabic",sans-serif';g.fillText(name,540,545);
-    g.fillStyle='#5a6480';g.font='400 26px "IBM Plex Sans Arabic",sans-serif';g.fillText('أكمل بنجاح كل دروس المستوى التالي',540,600);
-    g.fillStyle='#5145d8';g.font='700 96px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(l.id,540,710);
-    g.fillStyle='#182033';g.font='600 34px "IBM Plex Sans Arabic",sans-serif';g.fillText(l.name+' · '+en,540,765);
-    g.fillStyle='#5a6480';g.font='400 24px "Inter",sans-serif';g.fillText('has completed all lessons of this level on كَلِّمْني',540,810);
-    g.strokeStyle='#e3e6f2';g.lineWidth=2;g.beginPath();g.moveTo(180,860);g.lineTo(900,860);g.stroke();
-    // seal
-    g.save();g.translate(810,1010);g.rotate(-0.12);
-    g.strokeStyle='#5145d8';g.lineWidth=4;g.beginPath();g.arc(0,0,86,0,7);g.stroke();
-    g.strokeStyle='#a9a2ee';g.lineWidth=2;g.beginPath();g.arc(0,0,70,0,7);g.stroke();
-    g.fillStyle='#5145d8';g.font='700 34px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',0,-6);
-    g.fillStyle='#7b74d9';g.font='400 16px "Inter",sans-serif';g.fillText('CERTIFIED',0,26);
-    g.fillStyle='#9aa1b5';g.font='400 14px "Inter",sans-serif';g.fillText(no,0,48);
+    g.fillStyle='#6459e6';g.font='700 56px "IBM Plex Sans Arabic",sans-serif';g.fillText('كَلِّمْني',540,175);
+    g.direction='ltr';
+    g.fillStyle='#8b93a8';g.font='400 22px "Inter",sans-serif';g.fillText('E N G L I S H ,   Y O U R   W A Y',540,212);
+    g.fillStyle='#182033';g.font='700 38px "Inter",sans-serif';g.fillText('CERTIFICATE OF COMPLETION',540,300);
+    g.direction='rtl';
+    g.fillStyle='#5145d8';g.font='600 32px "IBM Plex Sans Arabic",sans-serif';g.fillText('شهادة إتمام مستوى',540,350);
+    g.fillStyle='#5a6480';g.font='400 26px "IBM Plex Sans Arabic",sans-serif';g.fillText('تشهد منصة كَلِّمْني أن',540,425);
+    g.fillStyle='#182033';g.font='700 60px "IBM Plex Sans Arabic",sans-serif';g.fillText(name,540,510);
+    g.fillStyle='#5a6480';g.font='400 25px "IBM Plex Sans Arabic",sans-serif';g.fillText('أكمل بنجاح كل دروس المستوى التالي',540,562);
+    g.fillStyle='#5145d8';g.font='700 92px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(l.id,540,665);
+    g.fillStyle='#182033';g.font='600 32px "IBM Plex Sans Arabic",sans-serif';g.fillText(l.name+' · '+en,540,715);
+    // full english sentence, one LTR line, name and date included
+    g.direction='ltr';g.fillStyle='#5a6480';g.font='400 23px "Inter","IBM Plex Sans Arabic",sans-serif';
+    g.fillText('This is to certify that '+name+' has completed all lessons of level '+l.id+' on '+enDate+'.',540,772);
+    g.strokeStyle='#e3e6f2';g.lineWidth=2;g.beginPath();g.moveTo(150,820);g.lineTo(930,820);g.stroke();
+    // number and date, two separate columns
+    g.direction='ltr';g.fillStyle='#182033';g.font='600 24px "Inter",sans-serif';g.fillText(no,300,900);
+    g.direction='rtl';g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('رقم الشهادة',300,932);
+    g.fillStyle='#182033';g.font='600 24px "IBM Plex Sans Arabic",sans-serif';g.fillText(dateStr,780,900);
+    g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('تاريخ الإصدار',780,932);
+    // signature block (left) and seal (right), no overlap
+    g.strokeStyle='#9aa1b5';g.lineWidth=2;g.beginPath();g.moveTo(150,1150);g.lineTo(460,1150);g.stroke();
+    g.fillStyle='#182033';g.font='italic 700 38px "IBM Plex Sans Arabic",sans-serif';g.fillText('محمد',305,1128);
+    g.fillStyle='#8b93a8';g.font='400 19px "IBM Plex Sans Arabic",sans-serif';g.fillText('التوقيع · مؤسس كَلِّمْني',305,1184);
+    g.save();g.translate(830,1110);g.rotate(-0.1);
+    g.strokeStyle='#5145d8';g.lineWidth=4;g.beginPath();g.arc(0,0,84,0,7);g.stroke();
+    g.strokeStyle='#a9a2ee';g.lineWidth=2;g.beginPath();g.arc(0,0,68,0,7);g.stroke();
+    g.fillStyle='#5145d8';g.font='700 32px "IBM Plex Sans Arabic",sans-serif';g.textAlign='center';g.fillText('كَلِّمْني',0,-8);
+    g.fillStyle='#7b74d9';g.font='400 15px "Inter",sans-serif';g.fillText('CERTIFIED',0,22);
+    g.fillStyle='#9aa1b5';g.font='400 13px "Inter",sans-serif';g.fillText(no,0,44);
     g.restore();
-    // signature
-    g.direction='rtl';g.textAlign='center';
-    g.strokeStyle='#9aa1b5';g.lineWidth=2;g.beginPath();g.moveTo(150,1080);g.lineTo(470,1080);g.stroke();
-    g.fillStyle='#182033';g.font='italic 700 40px "IBM Plex Sans Arabic",sans-serif';g.fillText('محمد',310,1060);
-    g.fillStyle='#5a6480';g.font='400 22px "IBM Plex Sans Arabic",sans-serif';g.fillText('التوقيع · مؤسس كَلِّمْني',310,1112);
-    g.textAlign='right';g.fillStyle='#182033';g.font='600 26px "Inter","IBM Plex Sans Arabic",sans-serif';g.fillText(no,540,970);
-    g.fillStyle='#5a6480';g.font='400 22px "IBM Plex Sans Arabic",sans-serif';g.fillText('رقم الشهادة',540,1002);
-    g.fillStyle='#182033';g.font='600 26px "IBM Plex Sans Arabic",sans-serif';g.fillText(dateStr,540,1060);
-    g.fillStyle='#5a6480';g.font='400 22px "IBM Plex Sans Arabic",sans-serif';g.fillText('تاريخ الإصدار',540,1092);
-    g.textAlign='center';g.fillStyle='#8b93a8';g.font='400 18px "IBM Plex Sans Arabic",sans-serif';
-    g.fillText('شهادة صادرة من منصة كَلِّمْني لتعلّم الإنجليزية — لا تمثّل أي جهة أكاديمية معتمدة',540,1230);
-    g.fillText('kalimni.github.io',540,1262);
+    g.textAlign='center';g.fillStyle='#8b93a8';g.font='400 17px "IBM Plex Sans Arabic",sans-serif';
+    g.fillText('شهادة صادرة من منصة كَلِّمْني لتعلّم الإنجليزية — لا تمثّل أي جهة أكاديمية معتمدة',540,1250);
+    g.direction='ltr';g.fillText('kalimni.github.io',540,1278);
     const a=document.createElement('a');a.download='kalimni-certificate-'+l.id+'.png';a.href=c.toDataURL('image/png');a.click();
   };
   return <div className="cert-wrap">

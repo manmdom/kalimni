@@ -224,10 +224,14 @@
 .hx-eyebrow{font-size:11px;color:#6b6685;font-weight:500}
 .app.dark .hx-eyebrow{color:#a9a3c4}
 .hx-greet h1{font-size:21px;font-weight:700;margin-top:3px;color:var(--ink)}
-.hx-stage{position:absolute;left:-4px;bottom:8px;width:132px;height:132px;border-radius:50%;background:rgba(255,255,255,.55);display:grid;place-items:center;overflow:hidden}
-.app.dark .hx-stage{background:rgba(255,255,255,.07)}
-.hx-stage canvas{width:132px;height:132px;display:block}
-.hx-stage:after{content:'المجسم 3D';position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:9px;color:#8b83b8;letter-spacing:.3px}
+.hx-stage{position:absolute;left:-14px;bottom:0px;width:184px;height:184px;display:grid;place-items:center;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;overflow:visible}
+.hx-stage:focus-visible{outline:2px solid #7C4DFF;outline-offset:2px;border-radius:12px}
+.hx-shadow{position:absolute;left:50%;bottom:4px;width:112px;height:18px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse at center,rgba(76,52,150,.22),rgba(76,52,150,.10) 55%,rgba(76,52,150,0) 72%);filter:blur(2px);pointer-events:none}
+.app.dark .hx-shadow{background:radial-gradient(ellipse at center,rgba(0,0,0,.45),rgba(0,0,0,.18) 55%,rgba(0,0,0,0) 72%)}
+.hx-stage canvas{width:184px;height:184px;display:block;position:relative;z-index:1}
+.hx-stage .hx-poster{width:160px;height:160px;object-fit:contain;display:block;position:relative;z-index:1}
+.hx-stage canvas{filter:drop-shadow(0 8px 12px rgba(60,40,120,.14))}
+.hx-stage:after{content:'';display:none}
 .hx-stage.loaded:after{display:none}
 .hx-bubble{position:relative;margin-top:10px;max-width:196px;background:var(--surface);border-radius:14px;padding:8px 11px;font-size:11.5px;line-height:1.6;color:var(--ink);box-shadow:0 6px 14px rgba(29,32,72,.08);font-weight:500}
 .hx-bubble:after{content:'';position:absolute;left:-6px;bottom:10px;width:12px;height:12px;background:inherit;border-radius:3px;transform:rotate(45deg)}
@@ -332,3 +336,7 @@
 .profile-mini:active{transform:scale(.99)}
 .sidebar{overflow-y:auto;max-height:100vh}
 .sidebar nav{padding-bottom:2px}
+
+footer .credit{display:block;margin-top:6px;font-size:10.5px;line-height:1.7;color:#8b83b8}
+footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted currentColor}
+.app.dark footer .credit{color:#8f89ad}

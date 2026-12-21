@@ -15,6 +15,8 @@ import {lessonProduction,type ProductionItem} from './production';
 import {ReviewToday} from '../components/kalimni/ReviewToday';
 import {WordOfDay} from '../components/kalimni/WordOfDay';
 import {MistakesNotebook} from '../components/kalimni/MistakesNotebook';
+import {emitMascot,getMascotMoment,MOMENT_MS} from '../components/kalimni/mascotBus';
+import type {MascotMoment} from '../components/kalimni/mascotBus';
 import dynamic from 'next/dynamic';
 const Mascot3D=dynamic(()=>import('../components/kalimni/Mascot3D').then(m=>m.Mascot3D),{ssr:false});
 
@@ -37,7 +39,9 @@ const perm=(n:number,seed:string)=>{let h=2166136261;for(const ch of seed){h^=ch
 const audioSlug=(t:string)=>{const b=new TextEncoder().encode(t);let h=2166136261;for(const x of b){h^=x;h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,'0')};
 const sayFallback=(text:string)=>{if('speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.82;speechSynthesis.speak(u)}};
 const mascotTalk=(on:boolean)=>{try{window.dispatchEvent(new CustomEvent('kalimni:talk',{detail:{on}}))}catch{}};
-const mascotMood=(mood:'happy'|'sad')=>{try{window.dispatchEvent(new CustomEvent('kalimni:mood',{detail:{mood}}))}catch{}};
+// every screen reports what just happened here; the hero bubble and the 3D
+// character both read it, so the mascot never lags behind the app
+const mascotMood=(mood:'happy'|'sad'|'celebrate')=>{emitMascot(mood==='sad'?'oops':mood==='celebrate'?'celebrate':'cheer')};
 const addMistake=(m:any)=>{mascotMood('sad');return addMistakeRaw(m)};
 const playOne=(text:string)=>{const a=new Audio(BASE+'/audio/'+audioSlug(text)+'.mp3');mascotTalk(true);a.onended=()=>mascotTalk(false);a.onerror=()=>{mascotTalk(false);sayFallback(text)};a.play().catch(()=>{mascotTalk(false);sayFallback(text)});return a};
 const speak=(text:string)=>{try{playOne(text)}catch{sayFallback(text)}};
@@ -45,12 +49,39 @@ const speakSeq=(lines:string[])=>{let i=0;const next=()=>{if(i>=lines.length){ma
 
 const nav=[['الرئيسية','dashboard',Home],['مسار التعلّم','learn',BookOpen],['المفردات','vocabulary',Library],['الأنماط','patterns',Languages],['الاستماع','listening',Headphones],['المحادثة','dialogues',MessageCircle],['مكتبة الفيديو','videos',Play],['تحديد المستوى','placement',Target],['إنجازاتي','achievements',Trophy]] as const;
 const lessons=[{n:'أهلاً وسهلاً',sub:'التحيات والتعارف',level:'A0',time:'5 د',type:'درس تفاعلي',done:true},{n:'من أنا؟',sub:'الضمائر وفعل be',level:'A0',time:'8 د',type:'قواعد',done:false},{n:'في المقهى',sub:'اطلب قهوتك بالإنجليزي',level:'A1',time:'6 د',type:'موقف واقعي',done:false},{n:'يومي العادي',sub:'المضارع البسيط',level:'A1',time:'10 د',type:'قواعد',done:false}];
-export default function App(){useKalimniStoreVersion();const [importGate,setImportGate]=useState(false);const [offlineTick,setOfflineTick]=useState(0);const [mounted,setMounted]=useState(false);useEffect(()=>{setMounted(true);installLinkHandler()},[]);const [tab,setTab]=useState('dashboard'),[xp,setXp]=useState(0),[streak,setStreak]=useState(0),[done,setDone]=useState<string[]>([]),[modal,setModal]=useState(''),[dark,setDark]=useState(false),[wordIndex,setWordIndex]=useState(0),[vocabLevel,setVocabLevel]=useState(''),[certName,setCertName]=useState(''),[openLevels,setOpenLevels]=useState<string[]>([]),[hw,setHw]=useState<Record<string,{score:number;passed:boolean;attempts:number;remPassed?:boolean;remAttempts?:number}>>({}),[lastLesson,setLastLesson]=useState(''),[flipped,setFlipped]=useState(false),[quiz,setQuiz]=useState(0),[quizAnswer,setQuizAnswer]=useState(''),[name,setName]=useState('صديقي'),[onboard,setOnboard]=useState(false),[mobileOpen,setMobileOpen]=useState(false),[level,setLevel]=useState<LevelId|null>(null),[placementAt,setPlacementAt]=useState(0),[placementScore,setPlacementScore]=useState(0),[placementFinished,setPlacementFinished]=useState(false),[placementAnswer,setPlacementAnswer]=useState<number|null>(null),[selectedLevel,setSelectedLevel]=useState<LevelId>('A0'),[reviewDue,setReviewDue]=useState<Record<string,number>>({}),[dailyMin,setDailyMin]=useState(0),[lastDay,setLastDay]=useState(''),[today,setToday]=useState(''),[toast,setToast]=useState(''),[awarded,setAwarded]=useState(true),[placementList,setPlacementList]=useState<number[]>(placementQuestions.map((_,i)=>i)),[placementPer,setPlacementPer]=useState<number[]>([0,0,0,0,0,0]),[placementIndex,setPlacementIndex]=useState(0),[goalMin,setGoalMin]=useState(20),[goalAlt,setGoalAlt]=useState(0),[goalAltDay,setGoalAltDay]=useState(''),[weekLog,setWeekLog]=useState<Record<string,{l:number;w:number;m:number}>>({}),[nameGate,setNameGate]=useState(false),[gateName,setGateName]=useState(''),[levelDone,setLevelDone]=useState<string[]>([]),[learned,setLearned]=useState<string[]>([]),[listenDone,setListenDone]=useState<string[]>([]),[dailyDay,setDailyDay]=useState('');
+export default function App(){useKalimniStoreVersion();const [mascotMoment,setMascotMoment]=useState<MascotMoment|null>(null);const [importGate,setImportGate]=useState(false);const [offlineTick,setOfflineTick]=useState(0);const [mounted,setMounted]=useState(false);useEffect(()=>{setMounted(true);installLinkHandler()},[]);const [tab,setTab]=useState('dashboard'),[xp,setXp]=useState(0),[streak,setStreak]=useState(0),[done,setDone]=useState<string[]>([]),[modal,setModal]=useState(''),[dark,setDark]=useState(false),[wordIndex,setWordIndex]=useState(0),[vocabLevel,setVocabLevel]=useState(''),[certName,setCertName]=useState(''),[openLevels,setOpenLevels]=useState<string[]>([]),[hw,setHw]=useState<Record<string,{score:number;passed:boolean;attempts:number;remPassed?:boolean;remAttempts?:number}>>({}),[lastLesson,setLastLesson]=useState(''),[flipped,setFlipped]=useState(false),[quiz,setQuiz]=useState(0),[quizAnswer,setQuizAnswer]=useState(''),[name,setName]=useState('صديقي'),[onboard,setOnboard]=useState(false),[mobileOpen,setMobileOpen]=useState(false),[level,setLevel]=useState<LevelId|null>(null),[placementAt,setPlacementAt]=useState(0),[placementScore,setPlacementScore]=useState(0),[placementFinished,setPlacementFinished]=useState(false),[placementAnswer,setPlacementAnswer]=useState<number|null>(null),[selectedLevel,setSelectedLevel]=useState<LevelId>('A0'),[reviewDue,setReviewDue]=useState<Record<string,number>>({}),[dailyMin,setDailyMin]=useState(0),[lastDay,setLastDay]=useState(''),[today,setToday]=useState(''),[toast,setToast]=useState(''),[awarded,setAwarded]=useState(true),[placementList,setPlacementList]=useState<number[]>(placementQuestions.map((_,i)=>i)),[placementPer,setPlacementPer]=useState<number[]>([0,0,0,0,0,0]),[placementIndex,setPlacementIndex]=useState(0),[goalMin,setGoalMin]=useState(20),[goalAlt,setGoalAlt]=useState(0),[goalAltDay,setGoalAltDay]=useState(''),[weekLog,setWeekLog]=useState<Record<string,{l:number;w:number;m:number}>>({}),[nameGate,setNameGate]=useState(false),[gateName,setGateName]=useState(''),[levelDone,setLevelDone]=useState<string[]>([]),[learned,setLearned]=useState<string[]>([]),[listenDone,setListenDone]=useState<string[]>([]),[dailyDay,setDailyDay]=useState('');
 useEffect(()=>{try{const d=JSON.parse(localStorage.getItem('kalimni')||'{}');if(d.xp)setXp(d.xp);if(d.done)setDone(d.done);if(d.name)setName(d.name);if(d.streak)setStreak(d.streak);if(d.level)setLevel(d.level);if(d.dailyDay!==undefined&&d.dailyDay!==dayKey(0)){setDailyMin(0)}else if(typeof d.dailyMin==='number')setDailyMin(d.dailyMin);if(d.dailyDay)setDailyDay(d.dailyDay);if(typeof d.goalMin==='number')setGoalMin(d.goalMin);if(d.weekLog)setWeekLog(d.weekLog);if(IS_APP&&!localStorage.getItem('kalimni'))setImportGate(true);if(!d.name||d.name==='صديقي')setNameGate(true);if(typeof d.goalAlt==='number')setGoalAlt(d.goalAlt);if(d.goalAltDay)setGoalAltDay(d.goalAltDay);if(d.levelDone)setLevelDone(d.levelDone);if(d.learned)setLearned(d.learned);if(d.listenDone)setListenDone(d.listenDone);if(d.reviewDue)setReviewDue(d.reviewDue);if(d.openLevels)setOpenLevels(d.openLevels);if(d.certName)setCertName(d.certName);if(d.hw)setHw(d.hw);if(typeof d.dark==='boolean')setDark(d.dark);if(d.lastDay)setLastDay(d.lastDay)}catch{}},[]);
 useEffect(()=>{localStorage.setItem('kalimni',JSON.stringify({xp,done,name,streak,level,reviewDue,dailyMin,lastDay,goalMin,levelDone,learned,listenDone,dailyDay,hw,dark,openLevels,certName,goalAlt,goalAltDay,weekLog}))},[xp,done,name,streak,level,reviewDue,dailyMin,lastDay,goalMin,levelDone,learned,listenDone,dailyDay,hw,dark,openLevels,certName,goalAlt,goalAltDay,weekLog]);
 useEffect(()=>{const d=new Date();const days=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];const months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];setToday(days[d.getDay()]+'، '+arNum(d.getDate())+' '+months[d.getMonth()]+' '+arNum(d.getFullYear()))},[]);
 useEffect(()=>{if(dailyMin<goalMin)return;const t=dayKey(0);if(goalAltDay===t)return;setGoalAlt(a=>a?0:1);setGoalAltDay(t)},[dailyMin,goalMin,goalAltDay]);
 useEffect(()=>{if(!toast)return;const t=setTimeout(()=>setToast(''),5000);return()=>clearTimeout(t)},[toast]);
+// the hero bubble follows the last mascot moment from any screen, then falls back
+useEffect(()=>{
+  let clearT:any=0;
+  const onMoment=(e:any)=>{const d=e&&e.detail;if(!d)return;setMascotMoment(d);if(clearT)clearTimeout(clearT);clearT=setTimeout(()=>setMascotMoment(null),MOMENT_MS)};
+  window.addEventListener('kalimni:mascot',onMoment as any);
+  setMascotMoment(getMascotMoment());
+  return()=>{window.removeEventListener('kalimni:mascot',onMoment as any);if(clearT)clearTimeout(clearT)};
+},[]);
+// a small hop when any real button is pressed (throttled, never on the mascot itself)
+useEffect(()=>{
+  let last=0;
+  const onClick=(e:MouseEvent)=>{
+    const t=e.target as HTMLElement|null;if(!t)return;
+    const b=t.closest('button');if(!b||b.id==='kalimni-mascot-stage')return;
+    const now=Date.now();if(now-last<900)return;last=now;
+    emitMascot('press');
+  };
+  document.addEventListener('click',onClick,true);
+  return()=>document.removeEventListener('click',onClick,true);
+},[]);
+// finishing the daily goal is celebrated once per day, from whatever screen did it
+useEffect(()=>{
+  if(dailyMin<goalMin)return;
+  const t=dayKey(0);
+  try{if(localStorage.getItem('kalimni:mascotGoalDay')===t)return;localStorage.setItem('kalimni:mascotGoalDay',t)}catch{}
+  emitMascot('celebrate');
+},[dailyMin,goalMin]);
 const dayKey=(off=0)=>{const d=new Date();d.setDate(d.getDate()-off);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 const goMission=(t:string)=>{
   if(t==='complete-lesson'){setModal('lesson:'+nextUp.title);return}
@@ -141,7 +172,7 @@ return <>
   <div className="hx-greet"><h1>أهلاً بيك، {name}!</h1></div>
   <div className="hx-mascot-row">
     <Mascot3D/>
-    <div className="hx-bubble">{heroLine}</div>
+    <div className={"hx-bubble"+(mascotMoment?" hx-bubble-live":"")}>{mascotMoment?mascotMoment.line:heroLine}</div>
   </div>
   <div className="hx-goal">
     <div className="hx-goal-top"><span>هدف اليوم</span><b>{arNum(dailyMin)} من {arNum(goalMin)} دقيقة</b></div>

@@ -458,3 +458,14 @@ footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted cur
 /* the close button is absolutely positioned and the header starts below it */
 .modal .modal-close{position:absolute;top:10px;left:10px;width:44px;height:44px;z-index:8}
 .modal{padding-top:72px}
+
+/* mascot: poster stays until the first 3D frame is on screen, then cross-fades */
+.hx-stage>.hx-poster,.hx-stage>canvas{grid-area:1/1}
+.hx-canvas{opacity:0;transition:opacity .3s ease}
+.hx-canvas-in{opacity:1}
+.hx-poster-live{transition:opacity .3s ease}
+.hx-poster-out{opacity:0;pointer-events:none}
+.hx-bubble-live{background:linear-gradient(180deg,#fbf9ff,#f3eeff);box-shadow:0 6px 16px rgba(88,60,170,.14);animation:hx-bubble-in .28s ease}
+.app.dark .hx-bubble-live{background:linear-gradient(180deg,#2b3150,#262c46)}
+@keyframes hx-bubble-in{from{transform:translateY(3px) scale(.985);opacity:.4}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion: reduce){.hx-bubble-live{animation:none}}

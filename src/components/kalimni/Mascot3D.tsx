@@ -2,20 +2,26 @@
 import {useEffect,useRef,useState} from 'react';
 
 import { BASE } from '../../app/base';
+import { MascotMotion, findMascotBones } from './mascotMotion';
+import type { MascotState } from './mascotBus';
 const GLB=BASE+'/models/kallimni-bunny.glb';
 const POSTER=BASE+'/models/bunny-hero.png';
 const SIZE=184;
 
+// clip per state; several states share a clip at a different speed
 const CLIP:Record<string,string>={
-  idle:'01-Idle', wave:'Wave', talk:'Talk',
-  happy:'03-Jump_Full', sad:'08-Damage', offline:'Offline',
+  idle:'01-Idle', greet:'Wave', talk:'Talk',
+  cheer:'03-Jump_Full', celebrate:'03-Jump_Full',
+  oops:'08-Damage', offline:'Offline',
 };
-const ONESHOT=new Set(['wave','happy','sad']);
+const SPEED:Record<string,number>={cheer:1.15,celebrate:1.3,oops:0.85,greet:0.9,talk:1,idle:1,offline:1};
+const ONESHOT=new Set(['greet','cheer','oops','celebrate']);
 
 export function Mascot3D(){
   const host=useRef<HTMLButtonElement|null>(null);
   const canvasRef=useRef<HTMLCanvasElement|null>(null);
   const [poster,setPoster]=useState(false);
+  const [ready,setReady]=useState(false);
 
   useEffect(()=>{
     const hostEl=host.current, canvas=canvasRef.current;
@@ -26,113 +32,172 @@ export function Mascot3D(){
 
     let disposed=false, raf=0, mixer:any=null, actions:any={}, current:any=null, state='idle';
     let scene:any, camera:any, renderer:any, root:any, grp:any, clock:any, backTimer:any=0;
-    let shake=0, clockT=0;
+    let motion:MascotMotion|null=null;
+    let clockT=0, leanT=0, scrollTimer:any=0, fpsT=0, fpsN=0, lowQ=false, started=false;
+    let tick:(()=>void)|null=null;
 
-    const play=(name:string, fade=0.25)=>{
+    const play=(name:string, fade=0.24)=>{
       const a=actions[name]; if(!a) return;
       a.reset(); a.setEffectiveWeight(1); a.play();
       if(current&&current!==a) current.crossFadeTo(a,fade,false);
       current=a;
     };
     const idleState=()=>navigator.onLine?'idle':'offline';
-    const setState=(next:string, hold=0)=>{
+
+    // one place that owns "which state are we in, and when do we fall back"
+    const go=(next:string, hold=0)=>{
       if(backTimer){ clearTimeout(backTimer); backTimer=0; }
-      if(next!==state||ONESHOT.has(next)){
-        state=next;
-        play(CLIP[next]||CLIP.idle, next==='talk'?0.15:0.28);
-        const spd:Record<string,number>={happy:0.72,sad:0.7,wave:0.85,talk:1,idle:1,offline:1};
-        if(current) current.timeScale=spd[next]||1;
+      const changed=next!==state||ONESHOT.has(next);
+      state=next;
+      if(changed){
+        play(CLIP[next]||CLIP.idle, next==='talk'?0.15:0.24);
+        const spd=SPEED[next]||1;
+        if(current) current.timeScale=spd;
         hostEl.dataset.mascotState=next;
+        if(next==='cheer'||next==='celebrate') motion&&motion.hop();
+        if(next==='oops') motion&&motion.twitch();
       }
       if(ONESHOT.has(next)||next==='talk'){
-        const wait=hold||(next==='happy'?2400:next==='sad'?2300:2200);
-        backTimer=setTimeout(()=>{ backTimer=0; state=''; setState(idleState()); },wait) as any;
+        const clipMs=current&&current.getClip?current.getClip().duration*1000/(SPEED[next]||1):2200;
+        const wait=hold||Math.max(700,clipMs-120);
+        backTimer=setTimeout(()=>{ backTimer=0; go(idleState()); },wait) as any;
       }
     };
-    const poke=()=>{ shake=1; setState('wave'); };
 
-    const boot=async()=>{
-      const THREE=await import('three');
-      const {GLTFLoader}=await import('three/examples/jsm/loaders/GLTFLoader.js');
-      if(disposed) return;
-      renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'low-power'});
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-      renderer.setSize(SIZE,SIZE,false);
-      renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.15;
-      renderer.outputColorSpace=THREE.SRGBColorSpace;
-      scene=new THREE.Scene();
-      scene.add(new THREE.HemisphereLight(0xffffff,0xE4DFF3,1.0));
-      const key=new THREE.DirectionalLight(0xffffff,3.2); key.position.set(2.6,4.0,3.2); scene.add(key);
-      const fill=new THREE.DirectionalLight(0xF3F0FF,0.5); fill.position.set(-3.4,1.8,2.4); scene.add(fill);
-      const rim=new THREE.DirectionalLight(0xffffff,2.4); rim.position.set(-0.6,2.6,-3.4); scene.add(rim);
-      camera=new THREE.PerspectiveCamera(27,1,0.01,60);
-      clock=new THREE.Clock();
-      new GLTFLoader().load(GLB,(gltf:any)=>{
+    const poke=()=>{ motion&&motion.hop(); go('greet'); };
+
+    const boot=()=>{
+      if(disposed||started) return; started=true;
+      import('three').then(async(THREE)=>{
+        const {GLTFLoader}=await import('three/examples/jsm/loaders/GLTFLoader.js');
         if(disposed) return;
-        root=gltf.scene;
-        root.traverse((o:any)=>{ if(o.isMesh){ o.frustumCulled=false; if(o.material&&'roughness' in o.material) o.material.roughness=Math.min(0.9,o.material.roughness??0.5); } });
-        root.updateMatrixWorld(true);
-        const box=new THREE.Box3().setFromObject(root);
-        const c=box.getCenter(new THREE.Vector3()); const size=box.getSize(new THREE.Vector3());
-        root.position.sub(c);
-        grp=new THREE.Group(); grp.add(root); scene.add(grp);
-        const d=Math.max(size.x,size.y,size.z)*2.55;
-        camera.position.set(0.18*d,0.10*d,d); camera.lookAt(0,-0.02,0);
-        mixer=new THREE.AnimationMixer(root);
-        for(const clip of gltf.animations){
-          const a=mixer.clipAction(clip);
-          if(clip.name==='Wave'||clip.name==='03-Jump_Full'||clip.name==='08-Damage'){ a.setLoop(THREE.LoopOnce,1); a.clampWhenFinished=true; }
-          actions[clip.name]=a;
-        }
-        mixer.addEventListener('finished',(e:any)=>{ if(current&&e.action===current&&backTimer){ clearTimeout(backTimer); backTimer=0; state=''; setState(idleState()); } });
-        play(CLIP.idle,0);
-        hostEl.classList.add('loaded');
-        setTimeout(()=>{ if(!disposed&&state==='idle') setState('wave'); },600);
-        const loop=()=>{
+        renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'low-power'});
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+        renderer.setSize(SIZE,SIZE,false);
+        renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.15;
+        renderer.outputColorSpace=THREE.SRGBColorSpace;
+        scene=new THREE.Scene();
+        scene.add(new THREE.HemisphereLight(0xffffff,0xE4DFF3,1.0));
+        const key=new THREE.DirectionalLight(0xffffff,3.2); key.position.set(2.6,4.0,3.2); scene.add(key);
+        const fill=new THREE.DirectionalLight(0xF3F0FF,0.5); fill.position.set(-3.4,1.8,2.4); scene.add(fill);
+        const rim=new THREE.DirectionalLight(0xffffff,2.4); rim.position.set(-0.6,2.6,-3.4); scene.add(rim);
+        camera=new THREE.PerspectiveCamera(27,1,0.01,60);
+        clock=new THREE.Clock();
+        new GLTFLoader().load(GLB,(gltf:any)=>{
           if(disposed) return;
-          raf=requestAnimationFrame(loop);
-          if(document.hidden) return;
-          const dt=Math.min(clock.getDelta(),0.05); clockT+=dt;
-          if(mixer) mixer.update(dt);
-          if(grp){
-            if(shake>0){ shake=Math.max(0,shake-dt*2.2); grp.rotation.z=Math.sin(shake*Math.PI*6)*0.06*shake; }
-            else grp.rotation.z=0;
-            grp.position.y=Math.sin(clockT*1.4)*0.004;
+          root=gltf.scene;
+          root.traverse((o:any)=>{ if(o.isMesh){ o.frustumCulled=false; if(o.material&&'roughness' in o.material) o.material.roughness=Math.min(0.9,o.material.roughness??0.5); } });
+          root.updateMatrixWorld(true);
+          const box=new THREE.Box3().setFromObject(root);
+          const c=box.getCenter(new THREE.Vector3()); const size=box.getSize(new THREE.Vector3());
+          root.position.sub(c);
+          grp=new THREE.Group(); grp.add(root); scene.add(grp);
+          const d=Math.max(size.x,size.y,size.z)*2.55;
+          camera.position.set(0.18*d,0.10*d,d); camera.lookAt(0,-0.02,0);
+          mixer=new THREE.AnimationMixer(root);
+          const animated=new Set<string>();
+          for(const clip of gltf.animations){
+            for(const tr of clip.tracks){
+              const m=/^([^.]+)\./.exec(tr.name);
+              if(m) animated.add(m[1]);
+            }
+            const a=mixer.clipAction(clip);
+            if(clip.name==='Wave'||clip.name==='03-Jump_Full'||clip.name==='08-Damage'){ a.setLoop(THREE.LoopOnce,1); a.clampWhenFinished=true; }
+            actions[clip.name]=a;
           }
-          renderer.render(scene,camera);
-        };
-        loop();
-      },undefined,()=>{ if(!disposed) setPoster(true); });
+          motion=new MascotMotion(findMascotBones(root),animated);
+          mixer.addEventListener('finished',(e:any)=>{ if(current&&e.action===current&&backTimer){ clearTimeout(backTimer); backTimer=0; go(idleState()); } });
+          play(CLIP.idle,0);
+          hostEl.classList.add('loaded');
+          setReady(true);
+          // greeting waits until the page is quiet, never during first paint
+          setTimeout(()=>{ if(!disposed&&state==='idle') go('greet'); },900);
+
+          const loop=()=>{
+            if(disposed) return;
+            raf=requestAnimationFrame(loop);
+            if(document.hidden) return;
+            const dt=Math.min(clock.getDelta(),0.05); clockT+=dt;
+            if(mixer) mixer.update(dt);
+            if(motion) motion.update(dt,clockT);
+            if(grp){
+              grp.rotation.z=Math.sin(clockT*0.9)*0.004+leanT*0.03;
+              grp.position.y=Math.sin(clockT*1.4)*0.004+(motion?motion.popHeight():0);
+            }
+            renderer.render(scene,camera);
+            // adaptive quality: if the device cannot hold ~40fps, drop the extras
+            fpsT+=dt; fpsN++;
+            if(fpsT>1.6){
+              const fps=fpsN/fpsT; fpsT=0; fpsN=0;
+              if(!lowQ&&fps<40){ lowQ=true; motion&&motion.setLowQuality(true); try{renderer.setPixelRatio(1)}catch{} }
+            }
+          };
+          tick=loop;
+          loop();
+        },undefined,()=>{ if(!disposed) setPoster(true); });
+      }).catch(()=>{ if(!disposed) setPoster(true); });
     };
 
-    const onMood=(e:any)=>{
-      const m=e&&e.detail&&e.detail.mood;
-      if(m==='happy') setState('happy'); else if(m==='sad') setState('sad');
+    // start after the page is interactive and the mascot is near the viewport
+    const startWhenQuiet=()=>{
+      const idle=(cb:any)=>('requestIdleCallback' in window)?(window as any).requestIdleCallback(cb,{timeout:1200}):setTimeout(cb,260);
+      idle(boot);
     };
-    const onTalk=(e:any)=>{ const on=!!(e&&e.detail&&e.detail.on); if(on) setState('talk'); else setState(idleState()); };
-    const onNet=()=>{ if(state!=='talk') setState(idleState()); };
+    const afterLoad=()=>{ if(document.readyState==='complete') startWhenQuiet(); else window.addEventListener('load',startWhenQuiet,{once:true}); };
+    let io:any=null;
+    if('IntersectionObserver' in window){
+      io=new IntersectionObserver(es=>{ if(es.some((x:any)=>x.isIntersecting)){ io.disconnect(); afterLoad(); } },{rootMargin:'120px'});
+      io.observe(hostEl);
+    } else afterLoad();
+
+    const onMoment=(e:any)=>{
+      const s=e&&e.detail&&e.detail.state as MascotState|undefined;
+      if(!s) return;
+      if(s==='press'){ motion&&motion.hop(); return; }
+      if(s==='talk'||s==='idle'){ go(s); return; }
+      if(s==='scroll') return;
+      go(s);
+    };
+    const onMood=(e:any)=>{ const m=e&&e.detail&&e.detail.mood; if(m==='happy') go('cheer'); else if(m==='sad') go('oops'); };
+    const onTalk=(e:any)=>{ const on=!!(e&&e.detail&&e.detail.on); if(on) go('talk'); else go(idleState()); };
+    const onNet=()=>{ if(state!=='talk') go(idleState()); };
     const onClick=()=>{ if(!poster) poke(); };
+    // lean with the page: the character reacts to scrolling instead of looping
+    let lastScrollY=-1;
+    const onScroll=()=>{
+      const y=window.scrollY||document.documentElement.scrollTop||0;
+      if(lastScrollY<0) lastScrollY=y;
+      const dy=y-lastScrollY; lastScrollY=y;
+      if(Math.abs(dy)>0.5){ leanT=Math.max(-1,Math.min(1,dy/40)); if(motion) motion.setLean(leanT); }
+      if(scrollTimer) clearTimeout(scrollTimer);
+      scrollTimer=setTimeout(()=>{ leanT=0; motion&&motion.setLean(0); },1200);
+    };
+    // the loop stops completely while the tab is hidden, and picks up again on return
+    const onVis=()=>{
+      if(document.hidden){ if(raf) cancelAnimationFrame(raf); raf=0; return; }
+      if(!raf&&tick){ if(clock) clock.getDelta(); tick(); }
+    };
+    window.addEventListener('kalimni:mascot',onMoment as any);
     window.addEventListener('kalimni:mood',onMood as any);
     window.addEventListener('kalimni:talk',onTalk as any);
     window.addEventListener('online',onNet); window.addEventListener('offline',onNet);
+    window.addEventListener('scroll',onScroll,{passive:true});
+    document.addEventListener('visibilitychange',onVis);
     hostEl.addEventListener('click',onClick);
-    (window as any).__kalimniMascot={setState,poke};
-
-    const idleCb=(cb:any)=>('requestIdleCallback' in window)?(window as any).requestIdleCallback(cb,{timeout:1500}):setTimeout(cb,300);
-    let io:any=null;
-    if('IntersectionObserver' in window){
-      io=new IntersectionObserver(es=>{ if(es.some((x:any)=>x.isIntersecting)){ io.disconnect(); idleCb(boot); } },{rootMargin:'120px'});
-      io.observe(hostEl);
-    } else idleCb(boot);
+    (window as any).__kalimniMascot={go,poke};
 
     return ()=>{
       disposed=true;
       if(raf) cancelAnimationFrame(raf);
       if(backTimer) clearTimeout(backTimer);
+      if(scrollTimer) clearTimeout(scrollTimer);
       if(io) io.disconnect();
+      window.removeEventListener('kalimni:mascot',onMoment as any);
       window.removeEventListener('kalimni:mood',onMood as any);
       window.removeEventListener('kalimni:talk',onTalk as any);
       window.removeEventListener('online',onNet); window.removeEventListener('offline',onNet);
+      window.removeEventListener('scroll',onScroll);
+      document.removeEventListener('visibilitychange',onVis);
       hostEl.removeEventListener('click',onClick);
       try{ renderer&&renderer.dispose(); }catch{}
       try{ (window as any).__kalimniMascot=null; }catch{}
@@ -145,7 +210,11 @@ export function Mascot3D(){
       <span className="hx-shadow" aria-hidden="true"/>
       {poster
         ? <img src={POSTER} alt="" className="hx-poster"/>
-        : <canvas id="kalimni-mascot" ref={canvasRef} width={SIZE*2} height={SIZE*2} role="img" aria-label="شخصية كَلِّمْني"/>}
+        : <>
+            <img src={POSTER} alt="" aria-hidden="true" className={'hx-poster hx-poster-live'+(ready?' hx-poster-out':'')}/>
+            <canvas id="kalimni-mascot" ref={canvasRef} width={SIZE*2} height={SIZE*2} role="img" aria-label="شخصية كَلِّمْني"
+              className={'hx-canvas'+(ready?' hx-canvas-in':'')}/>
+          </>}
     </button>
   );
 }

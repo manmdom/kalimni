@@ -258,40 +258,74 @@
    "why": "«surname» = لقب"
   }
  ],
- "أصوات ماكو في العربي": [
+ "أصوات مافيش في العربي": [
   {
    "type": "choice",
    "prompt": "شن معنى هذه الجملة؟",
-   "sentence": "He wears a cap.",
+   "sentence": "The van is outside.",
    "options": [
-    "اقعد هنا، لو سمحت.",
-    "السفينة في الميناء.",
-    "هو لابس طاقية."
+    "هو لابس طاقية.",
+    "العربة برا.",
+    "الكلب ينبح في الليل."
    ],
-   "answer": "هو لابس طاقية.",
-   "why": "«cap» = طاقية"
+   "answer": "العربة برا.",
+   "why": "«van» = عربة"
   },
   {
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "a",
-    "cab",
-    "to",
-    "airport",
-    "took",
-    "We",
-    "the"
+    "dog",
+    "at",
+    "barks",
+    "night",
+    "The"
    ],
-   "answer": "We took a cab to the airport",
+   "answer": "The dog barks at night",
+   "why": "«bark» = ينبح"
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "He ___ a cap",
+   "options": [
+    "a",
+    "He",
+    "wears"
+   ],
+   "answer": "wears",
+   "why": "الجملة كاملة: «He wears a cap» — هو لابس طاقية. «cap» = طاقية"
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "خذينا تاكسي للمطار.",
+   "options": [
+    "He wears a cap.",
+    "We took a cab to the airport.",
+    "The van is outside."
+   ],
+   "answer": "We took a cab to the airport.",
    "why": "«cab» = تاكسي"
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "on",
+    "fan",
+    "the",
+    "Turn"
+   ],
+   "answer": "Turn on the fan",
+   "why": "«fan» = مروحة"
   },
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The ___ is in the port",
    "options": [
-    "is",
+    "port",
     "ship",
     "the"
    ],
@@ -301,47 +335,11 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "العربة برا.",
-   "options": [
-    "We took a cab to the airport.",
-    "The van is outside.",
-    "The dog barks at night."
-   ],
-   "answer": "The van is outside.",
-   "why": "«van» = عربة"
-  },
-  {
-   "type": "order",
-   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
-   "options": [
-    "the",
-    "fan",
-    "on",
-    "Turn"
-   ],
-   "answer": "Turn on the fan",
-   "why": "«fan» = مروحة"
-  },
-  {
-   "type": "fill",
-   "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "The dog ___ at night",
-   "options": [
-    "at",
-    "night",
-    "barks"
-   ],
-   "answer": "barks",
-   "why": "الجملة كاملة: «The dog barks at night» — الكلب ينبح في الليل. «bark» = ينبح"
-  },
-  {
-   "type": "choice",
-   "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "اقعد هنا، لو سمحت.",
    "options": [
     "The ship is in the port.",
-    "The van is outside.",
-    "Sit here, please."
+    "Sit here, please.",
+    "The dog barks at night."
    ],
    "answer": "Sit here, please.",
    "why": "«sit» = يقعد"

@@ -85,7 +85,7 @@ export function ReviewToday() {
           </ul>
         ) : (
           <div className={styles.empty}>
-            <p>ماكو عناصر مستحقة توا. أحسنت!</p>
+            <p>مافيش عناصر مستحقة توا. أحسنت!</p>
             {nextUpcoming ? (
               <p>
                 المراجعة الجاية بتاريخ{" "}

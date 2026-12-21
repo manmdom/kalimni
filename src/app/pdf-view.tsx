@@ -20,7 +20,7 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
   };
 
   useEffect(() => {
-    if (!file) { setStatus('ماكو ملف محدد.'); return; }
+    if (!file) { setStatus('مافيش ملف محدد.'); return; }
     let dead = false;
     nlog('pdf open start ' + file);
     const watchdog = setTimeout(() => {

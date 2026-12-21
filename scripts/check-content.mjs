@@ -53,7 +53,7 @@ for (const file of files) {
         missing.push(`${level} · ${lesson.title}: بند بلا id`);
       }
       for (const field of ['cue', 'answer', 'accepted', 'hint', 'why']) {
-        if (!(field in item)) missing.push(`${item.id || '(بلا id)'}: ماكو حقل ${field}`);
+        if (!(field in item)) missing.push(`${item.id || '(بلا id)'}: مافيش حقل ${field}`);
         else if (field !== 'accepted' && !String(item[field] || '').trim()) missing.push(`${item.id || '(بلا id)'}: ${field} فاضي`);
       }
     }

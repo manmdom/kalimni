@@ -2,13 +2,13 @@
 export type Pattern={en:string;ar:string;use:string;level:string;lesson:string};
 export const patterns:Pattern[]=[
 {en:"How many letters are in your name?",ar:"قداش حرف في اسمك؟",use:"تسأل عن عدد الحروف",level:"A0",lesson:"الحروف: اسم وصوت"},
-{en:"A is a vowel, and B is a consonant.",ar:"A متحرك، وB ساكن.",use:"تفرّق بين المتحرك والساكن",level:"A0",lesson:"الحروف: اسم وصوت"},
+{en:"A is a vowel, and B is a consonant.",ar:"«A» متحرك، و«B» ساكن.",use:"تفرّق بين المتحرك والساكن",level:"A0",lesson:"الحروف: اسم وصوت"},
 {en:"Write it in capital letters, please.",ar:"اكتبه بحروف كبيرة، لو سمحت.",use:"في الفورم والأوراق الرسمية",level:"A0",lesson:"الحرف الكبير والصغير"},
 {en:"Start the sentence with a capital letter.",ar:"ابدا الجملة بحرف كبير.",use:"قاعدة الكتابة الأساسية",level:"A0",lesson:"الحرف الكبير والصغير"},
 {en:"How do you spell your name?",ar:"كيف تتهجّى اسمك؟",use:"لما تعطي اسمك في مكان رسمي أو في التلفون",level:"A0",lesson:"تهجّي اسمك"},
 {en:"Could you spell that, please?",ar:"ممكن تتهجّاه، لو سمحت؟",use:"لما ما تفهمش اسم حد وتحتاج تكتبه",level:"A0",lesson:"تهجّي اسمك"},
-{en:"It is \"ship\", with a short i.",ar:"هي ship، بحركة قصيرة.",use:"توضح الفرق في النطق",level:"A0",lesson:"أصوات ماكو في العربي"},
-{en:"Say it with a long \"ee\".",ar:"انطقها بحركة طويلة.",use:"تصحح نطق حد بلطف",level:"A0",lesson:"أصوات ماكو في العربي"},
+{en:"It is \"ship\", with a short i.",ar:"هي «ship» /ʃɪp/، بحركة قصيرة /ɪ/.",use:"توضح الفرق في النطق",level:"A0",lesson:"أصوات ماكو في العربي"},
+{en:"Say it with a long \"ee\".",ar:"انطقها بحركة طويلة /iː/.",use:"تصحح نطق حد بلطف",level:"A0",lesson:"أصوات ماكو في العربي"},
 {en:"How are you? — I'm fine, thanks. And you?",ar:"كيف حالك؟ — بخير، شكراً. وأنت؟",use:"أول ما تقابل حد، وفي بداية أي مكالمة",level:"A0",lesson:"أهلاً وسهلاً"},
 {en:"Nice to meet you.",ar:"تشرفت بمعرفتك.",use:"أول مرة تقابل فيها شخص",level:"A0",lesson:"أهلاً وسهلاً"},
 {en:"I'm a student.",ar:"أنا طالب.",use:"تعريف بنفسك بأول لقاء",level:"A0",lesson:"من أنا؟"},

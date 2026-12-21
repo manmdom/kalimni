@@ -165,7 +165,7 @@ export function certificateSvg(o: CertArt): string {
   <!-- navy ground -->
   <rect x="0" y="0" width="${W}" height="${H}" fill="url(#navy)"/>
   <!-- second, lighter navy wave in the top right corner -->
-  <path d="M772,158 C900,128 1060,58 1200,-30 L1200,176 L772,168 Z" fill="url(#navyLight)"/>
+  <path d="M772,158 C900,128 1060,58 1200,-30 L1200,205 C1100,199 900,181 772,168 Z" fill="url(#navyLight)"/>
   <path d="M772,158 C900,128 1060,58 1200,-30" fill="none" stroke="#101c30" stroke-opacity="0.5" stroke-width="3"/>
   <!-- soft shadow under the paper edge -->
   <path d="M0,${WAVE[0][1]} ${waveForward()}" fill="none" stroke="#0b1322" stroke-opacity="0.45" stroke-width="9"/>
@@ -214,7 +214,6 @@ export function certificateSvg(o: CertArt): string {
     <text x="69" y="127" font-size="86">C</text>
     <text x="135" y="127" font-size="76" letter-spacing="-0.5">ERTIFICATE</text>
   </g>
-  <path d="M128,80 C152,68 176,62 200,60 L201,64 C178,66 154,72 130,86 Z" fill="url(#goldText)"/>
   <text x="70" y="167" font-family="CertSans" font-weight="500" font-size="25" letter-spacing="2.6" fill="#f4f5f8" opacity="0.94">OF ACHIEVEMENT</text>
 
   <!-- ================= the presentation block ================= -->
@@ -291,7 +290,7 @@ export function certificateSvg(o: CertArt): string {
 
   <!-- ================= foot ================= -->
   <text x="600" y="816" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="0.5" fill="#8d94a1">Issued by the Kalimni platform · kalimni.github.io</text>
-  <text x="40" y="816" font-family="CertSans" font-weight="600" font-size="10" letter-spacing="0.8" fill="#a7adb8">No. ${esc(o.number)}</text>
+  <text x="150" y="808" font-family="CertSans" font-weight="600" font-size="9.5" letter-spacing="0.7" fill="#d3dae7">No. ${esc(o.number)}</text>
   
 
   <!-- hairline frame -->

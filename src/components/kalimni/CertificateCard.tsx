@@ -1,5 +1,5 @@
 'use client';
-import {useMemo,useState} from 'react';
+import {useEffect,useMemo,useState} from 'react';
 import {BASE} from '../../app/base';
 import qrcode from 'qrcode-generator';
 import {certificateSvg} from './certificate-art';
@@ -26,6 +26,17 @@ const CERT_OUTCOMES:Record<string,string[]>={
   C1:['Uses inversion and cleft sentences for emphasis.','Writes with parallelism, contrast and nominalization.','Manages hedging, formality and academic linking.','Uses idioms and three-part phrasal verbs precisely.'],
 };
 const VERIFY_BASE='https://manmdom.github.io/kalimni/verify/';
+
+// A certificate is issued once and then kept: the sheet, the QR and the verify
+// page all read this same record, so the printed number and date never drift.
+type CertRecord={id:string;level:string;name:string;cefr:string;course:string;issued:string;hours:string;assessment:string;outcomes:string[];createdAt:number};
+const REC_KEY='kalimni:cert-records';
+function readRecords():Record<string,CertRecord>{
+  try{const v=JSON.parse(localStorage.getItem(REC_KEY)||'{}');return v&&typeof v==='object'?v:{}}catch{return {}}
+}
+function storeRecord(r:CertRecord){
+  try{const all=readRecords();all[r.id]=r;localStorage.setItem(REC_KEY,JSON.stringify(all))}catch{}
+}
 
 function b64url(s:string):string{
   const bytes=new TextEncoder().encode(s);
@@ -157,9 +168,25 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
   const levelName=CERT_LEVEL_EN[level]||'';
   const cefr=CERT_CEFR[level]||level;
   const course='English Language Fundamentals — Level '+level;
-  const date=issued||new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
-  const qr=useMemo(()=>qrPath(VERIFY_BASE+'#'+b64url(JSON.stringify({n:name,l:level,c:cefr,d:date,i:number}))),[name,level,cefr,date,number]);
-  const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number,signature,course,cefr,hours:hours||'—',assessment:assessment||'—',issued:date,outcomes:CERT_OUTCOMES[level]||CERT_OUTCOMES.A0,qr,studentSignature:studentSignature||null,studentName:name}),[name,level,levelName,desc,number,signature,course,cefr,hours,assessment,date,qr,studentSignature]);
+  const outcomes=CERT_OUTCOMES[level]||CERT_OUTCOMES.A0;
+  const [record,setRecord]=useState<CertRecord|null>(null);
+  useEffect(()=>{
+    const hrs=hours||'—';
+    const assess=assessment||'—';
+    const all=readRecords();
+    const same=(r:CertRecord)=>r.level===level&&r.name===name&&r.hours===hrs&&r.assessment===assess;
+    const mine=Object.values(all).filter(same).sort((a,b)=>b.createdAt-a.createdAt)[0];
+    if(mine){setRecord(mine);return}
+    let id=number,n=2;
+    while(all[id]&&!same(all[id])){id=number+'-'+n;n++}
+    const rec:CertRecord={id,level,name,cefr,course,issued:issued||new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}),hours:hrs,assessment:assess,outcomes,createdAt:Date.now()};
+    storeRecord(rec);
+    setRecord(rec);
+  },[level,name,number,hours,assessment,issued,cefr,course,outcomes]);
+  const certId=record?record.id:number;
+  const date=record?record.issued:(issued||new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}));
+  const qr=useMemo(()=>qrPath(VERIFY_BASE+'#'+b64url(JSON.stringify({n:name,l:level,c:cefr,d:date,i:certId}))),[name,level,cefr,date,certId]);
+  const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number:certId,signature,course,cefr,hours:hours||'—',assessment:assessment||'—',issued:date,outcomes,qr,studentSignature:studentSignature||null,studentName:name}),[name,level,levelName,desc,certId,signature,course,cefr,hours,assessment,date,qr,studentSignature,outcomes]);
   const save=async()=>{
     if(busy) return;
     setBusy(true);setMsg('');

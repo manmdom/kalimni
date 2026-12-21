@@ -601,3 +601,10 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .lesson-modal-top .tag{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lesson-top-end{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;white-space:nowrap}
 .lesson-top-end .pdf-chip{margin:0}
+
+/* Android edge-to-edge: nothing may sit under the system navigation bar */
+.app{padding-bottom:max(76px, calc(env(safe-area-inset-bottom) + 44px))}
+.page-content{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+.sidebar{padding-bottom:max(14px, env(safe-area-inset-bottom))}
+.modal{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.lesson-actions{padding-bottom:calc(12px + env(safe-area-inset-bottom))}

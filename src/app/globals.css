@@ -536,3 +536,12 @@ html,body{overflow-x:hidden}
 .app.dark .placement-count .mini-progress{background:#2b3049}
 .ex-en[dir="ltr"]{justify-content:flex-end}
 @media(min-width:900px){.lesson-row-wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}}
+
+/* muse/claude review: dark lesson progress, visible close button, tighter sidebar */
+.dark .lesson-progress{background:var(--line,#303449)}
+.dark .lesson-progress i{background:#9a8cff}
+body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
+.dark .modal-close{background:#303449;color:#eef0f8;border-color:#454b66}
+@media(min-width:821px){.sidebar{padding-top:12px;padding-bottom:10px;scrollbar-width:thin}.sidebar .brand{padding-bottom:10px}.sidebar .profile-mini{margin-bottom:10px}.sidebar .sidebar-promo{margin-bottom:8px;padding:12px}.sidebar nav{gap:3px}}
+.lesson-actions .primary-btn{min-height:44px}
+.page-content .lesson-actions{padding-bottom:calc(14px + env(safe-area-inset-bottom))}

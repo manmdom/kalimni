@@ -118,3 +118,25 @@ export async function removeOffline(id: string): Promise<void> {
   }
   writeOffline({ ...st, items: st.items.filter((x) => x.id !== id) });
 }
+
+// External links leave the app cleanly; unknown schemes are ignored instead of crashing the activity.
+export function installLinkHandler(): void {
+  if (typeof document === 'undefined' || (window as any).__kalimniLinks) return;
+  (window as any).__kalimniLinks = true;
+  document.addEventListener('click', (ev) => {
+    const a = (ev.target as HTMLElement | null)?.closest?.('a') as HTMLAnchorElement | null;
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    if (!href || href.startsWith('#')) return;
+    const external = /^(https?:)?\/\//i.test(href) || /^(mailto|tel|sms):/i.test(href);
+    if (!external) return;
+    try {
+      const u = new URL(href, location.href);
+      if (u.host === location.host) return;
+      ev.preventDefault();
+      const c = cap();
+      if (c && typeof c.isNativePlatform === 'function' && c.isNativePlatform()) window.open(u.href, '_system');
+      else window.open(u.href, '_blank', 'noopener');
+    } catch { ev.preventDefault(); }
+  }, true);
+}

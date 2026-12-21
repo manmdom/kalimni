@@ -595,3 +595,9 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .sidebar-foot button{min-height:44px}
 .close-menu{min-width:44px;min-height:44px}
 .modal-close{width:44px;height:44px}
+
+/* lesson header: the PDF chip belongs with the step counter, the badge stays on its own side */
+.lesson-modal-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:nowrap}
+.lesson-modal-top .tag{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lesson-top-end{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;white-space:nowrap}
+.lesson-top-end .pdf-chip{margin:0}

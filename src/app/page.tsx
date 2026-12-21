@@ -333,7 +333,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   const st=data.steps[step];
   const last=step===data.steps.length-1;
   return <div className="lesson-modal">
-    <div className="lesson-modal-top"><span className="tag">درس تفاعلي · {lvl}</span>{data.id&&<a className={'pdf-chip'+(offlinePdfIds.includes('pdf:'+data.id)?' saved':'')} href={IS_APP?BASE+'/pdfviewer/?f='+encodeURIComponent(mediaUrl('pdf',data.id+'.pdf'))+'&t='+encodeURIComponent(title):BASE+'/pdf/'+data.id+'.pdf'} {...(IS_APP?{}:{download:true})}>{offlinePdfIds.includes('pdf:'+data.id)?'PDF ✓':'PDF'}</a>}<span dir="ltr">{arNum(step+1)} / {arNum(data.steps.length)}</span></div>
+    <div className="lesson-modal-top"><span className="tag">درس تفاعلي · {lvl}</span><span className="lesson-top-end">{data.id&&<a className={'pdf-chip'+(offlinePdfIds.includes('pdf:'+data.id)?' saved':'')} href={IS_APP?BASE+'/pdfviewer/?f='+encodeURIComponent(mediaUrl('pdf',data.id+'.pdf'))+'&t='+encodeURIComponent(title):BASE+'/pdf/'+data.id+'.pdf'} {...(IS_APP?{}:{download:true})}>{offlinePdfIds.includes('pdf:'+data.id)?'PDF ✓':'PDF'}</a>}<span dir="ltr">{arNum(step+1)} / {arNum(data.steps.length)}</span></span></div>
     <div className="lesson-progress"><i style={{width:((step+1)/data.steps.length*100)+'%'}}/></div>
     <p className="eyebrow">{title}</p>
     <h2>{st.title}</h2>

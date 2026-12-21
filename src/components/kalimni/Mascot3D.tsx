@@ -30,6 +30,9 @@ export function Mascot3D(){
   useEffect(()=>{
     const hostEl=host.current;
     if(!hostEl) return;
+    // the app ships the still frame only: WebGL on a phone's software/virtual GPU froze the
+    // whole page for minutes, and no animation is worth a splash that never leaves
+    if(IS_APP&&!/[?&]mascot3d=1/.test(location.search)){ nlog('mascot off: app build, poster only'); setPoster(true); return; }
     const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canWebGL=(()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch{return false}})();
     if(reduce||!canWebGL){nlog('mascot poster: no webgl');setPoster(true);return}

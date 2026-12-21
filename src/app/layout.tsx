@@ -45,7 +45,7 @@ const boot = `(function(){
     if(t){failed.push(t);} else {errs.push((e&&e.message)||'error');}
   },true);
   window.addEventListener('unhandledrejection',function(e){errs.push('promise: '+((e&&e.reason&&(e.reason.message||e.reason))||''))});
-  function hide(){ if(!l||!l.parentNode) return; l.classList.add('launch-hide'); setTimeout(function(){ l.parentNode&&l.parentNode.removeChild(l); },460); }
+  function hide(){ if(!l||!l.parentNode) return; try{ window.KalimniNative&&window.KalimniNative.log&&window.KalimniNative.log('splash hidden'); }catch(e){} l.classList.add('launch-hide'); setTimeout(function(){ l.parentNode&&l.parentNode.removeChild(l); },460); }
   if(l&&!keep){
     // never wait for the load event: one slow external file must not hold the splash
     if(document.readyState!=='loading'){ setTimeout(hide,120); }

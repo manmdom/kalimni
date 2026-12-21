@@ -633,3 +633,28 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 
 /* the in-app PDF viewer takes the whole screen instead of navigating away */
 .pdfview-overlay{position:fixed;inset:0;z-index:90;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch}
+
+/* الشهادة: مودال بعد آخر درس + مساحة سفلية كافية على 390×844 */
+.cert-fresh{background:linear-gradient(145deg,#4539c7,#5b4ee0 60%,#766df0);color:#fff;border-radius:16px;padding:14px 16px;text-align:center}
+.cert-fresh-top{font-weight:700;font-size:16px;line-height:1.5}
+.cert-fresh-sub{font-size:12px;opacity:.88;margin-top:4px}
+.cert-actions{display:flex;gap:8px;align-items:center}
+.cert-actions>*{height:44px}
+.cert-actions .primary-btn{flex:1;box-shadow:none;background:var(--primary);color:#fff}
+.cert-ach{border:1px solid var(--line);border-radius:10px;padding:0 16px;justify-content:center;background:var(--surface);color:var(--primary);font-weight:700;font-size:12px;white-space:nowrap}
+.app.dark .cert-ach{background:var(--surface);color:#b9b3ff;border-color:var(--line)}
+.cert-wrap{padding-bottom:14px}
+@media(max-height:900px){
+  .modal.cert-modal{padding-top:56px;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+  .cert-sheet{padding:14px 13px 12px}
+  .cert-head{font-size:23px}
+  .cert-name-en{font-size:23px;margin:2px 0 4px}
+  .cert-level-en{font-size:18px}
+  .cert-gold-rule{margin:6px 0}
+  .cert-present{font-size:11px;margin:6px 0 0}
+  .cert-sign-col{margin-top:10px;padding-top:8px}
+  .cert-sign-col .cert-sign-img{height:46px}
+  .cert-bottom{margin-top:6px}
+  .cert-disc{margin:8px 0 0}
+  .cert-wrap{gap:10px}
+}

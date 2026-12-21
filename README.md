@@ -24,7 +24,20 @@ Open http://localhost:3000. `npm run build` runs the production TypeScript/build
 
 ## Export
 
-`npm run build` writes the static export to `out/`. GitHub Pages serves the repository root, so `bash scripts/sync-export.sh` copies `out/` over the root after every change and that copy is what goes live. The bundle that goes inside the Android app is built separately with `node scripts/build-app.mjs` (basePath `""`, no service worker, media shipped as two zips).
+## Build and deploy
+
+`npm run build` writes the static export to `out/`.
+
+GitHub Pages serves the **`gh-pages` branch**, not `main`. `bash scripts/publish.sh` builds and
+force-pushes the export (plus `audio/` and a `.nojekyll`) to that branch; Pages rebuilds it in
+about a minute. So the published site only ever contains the built output — `src/`, `scripts/`,
+`content/` and the diagnostics never appear under the public URL.
+
+The bundle that goes inside the Android app is built separately with `node scripts/build-app.mjs`
+(basePath `""`, no service worker, media shipped as two zips).
+
+`scripts/sync-export.sh` is the old flow that copied `out/` over the repository root; nothing
+serves that copy any more. It is kept only because the root copy is still in `main` as a fallback.
 
 ## Product notes
 

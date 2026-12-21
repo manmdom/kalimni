@@ -507,3 +507,5 @@ footer .credit a,.credit{color:#4f479f}
 .app.dark .hx-stage canvas{filter:drop-shadow(0 12px 22px rgba(0,0,0,.55)) saturate(1.05) contrast(1.06)}
 @media(max-width:379px){.hx-mascot-row{gap:16px}.hx-stage{--hx:150px}}
 .hx-stage canvas{width:100%!important;height:100%!important;max-width:100%;max-height:100%}
+.hx-stage canvas{width:var(--hx)!important;height:var(--hx)!important}
+.hx-stage .hx-poster{width:calc(var(--hx) * .87)!important;height:calc(var(--hx) * .87)!important}

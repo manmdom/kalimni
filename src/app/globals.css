@@ -615,3 +615,15 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 @font-face{font-family:'CertCond';font-style:normal;font-weight:200 700;font-display:swap;src:url('/kalimni/fonts/Oswald-latin.woff2') format('woff2')}
 @font-face{font-family:'CertSans';font-style:normal;font-weight:500;font-display:swap;src:url('/kalimni/fonts/IBMPlexSansArabic-500-latin.woff2') format('woff2')}
 @font-face{font-family:'CertSans';font-style:normal;font-weight:600;font-display:swap;src:url('/kalimni/fonts/IBMPlexSansArabic-600-latin.woff2') format('woff2')}
+
+/* توقيع الطالب: رفع صورة في «حسابي» تنعكس في الشهادة */
+.sign-box{margin-top:14px;border:1px solid #e3e6ef;border-radius:12px;padding:12px;display:grid;gap:8px;background:#fafbff}
+.sign-head b{display:block;font-size:13px}
+.sign-head small,.sign-note{font-size:11.5px;color:#6b7280;line-height:1.5}
+.sign-file{display:inline-flex;justify-content:center;border:1px dashed #b9c0d4;border-radius:10px;padding:9px 12px;cursor:pointer;font-size:12.5px;font-weight:700;color:#5145d8;position:relative;overflow:hidden}
+.sign-file input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.sign-preview{display:grid;gap:6px;justify-items:start}
+.sign-preview img{max-width:200px;max-height:80px;background:#fff;border:1px solid #e6e8f0;border-radius:8px;padding:4px}
+.sign-btns{display:flex;gap:8px;flex-wrap:wrap}
+.app.dark .sign-box{background:#232842;border-color:#333a58}
+.app.dark .sign-note,.app.dark .sign-head small{color:#9aa3bd}

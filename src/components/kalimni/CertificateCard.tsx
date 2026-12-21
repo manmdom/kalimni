@@ -79,8 +79,43 @@ async function renderPng(markup:string,signatureUrl:string):Promise<string>{
   }
 }
 
-export function CertificateCard({name,level,number,fresh,onAchievements}:{
+// Shrink an uploaded signature to a light PNG data URI: max 420px wide, and a
+// white background becomes transparent so the ink sits on the paper naturally.
+export async function prepareSignature(file:File):Promise<string>{
+  const buf=await new Promise<string>((res,rej)=>{
+    const fr=new FileReader();fr.onload=()=>res(String(fr.result));fr.onerror=()=>rej(new Error('read'));fr.readAsDataURL(file);
+  });
+  const img=new Image();
+  await new Promise<void>((res,rej)=>{img.onload=()=>res();img.onerror=()=>rej(new Error('img'));img.src=buf;});
+  const maxW=420;
+  const scale=Math.min(1,maxW/(img.naturalWidth||maxW));
+  const w=Math.max(1,Math.round((img.naturalWidth||maxW)*scale));
+  const h=Math.max(1,Math.round((img.naturalHeight||maxW)*scale));
+  const c=document.createElement('canvas');c.width=w;c.height=h;
+  const g=c.getContext('2d');
+  if(!g) return buf;
+  g.drawImage(img,0,0,w,h);
+  try{
+    const d=g.getImageData(0,0,w,h);
+    const px=d.data;
+    // only treat it as ink-on-white when the corners are near white
+    const corner=[0,(w-1)*4,((h-1)*w)*4,((h-1)*w+(w-1))*4];
+    const white=corner.every(i=>(px[i]+px[i+1]+px[i+2])/3>232);
+    if(white){
+      for(let i=0;i<px.length;i+=4){
+        const luma=0.299*px[i]+0.587*px[i+1]+0.114*px[i+2];
+        px[i+3]=Math.max(0,Math.min(255,Math.round(255-luma)));
+        px[i]=Math.min(px[i],60);px[i+1]=Math.min(px[i+1],60);px[i+2]=Math.min(px[i+2],60);
+      }
+      g.putImageData(d,0,0);
+    }
+  }catch{}
+  return c.toDataURL('image/png');
+}
+
+export function CertificateCard({name,level,number,fresh,studentSignature,onAchievements}:{
   name:string;level:string;number:string;
+  studentSignature?:string;
   fresh?:{title:string,sub:string};
   onAchievements?:()=>void;
 }){
@@ -89,7 +124,7 @@ export function CertificateCard({name,level,number,fresh,onAchievements}:{
   const signature=BASE+'/signature.png';
   const desc=CERT_DESC[level]||CERT_DESC.A0;
   const levelName=CERT_LEVEL_EN[level]||'';
-  const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number,signature}),[name,level,levelName,number,signature]);
+  const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number,signature,studentSignature:studentSignature||null,studentName:name}),[name,level,levelName,number,signature,studentSignature]);
   const save=async()=>{
     if(busy) return;
     setBusy(true);setMsg('');

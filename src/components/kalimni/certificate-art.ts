@@ -11,6 +11,8 @@ export type CertArt = {
   desc: string[];        // two short lines about the level
   number: string;        // "KLM-A0-2026-0421"
   signature: string;     // data URI of the founder's signature
+  studentSignature?: string | null; // data URI uploaded by the learner
+  studentName?: string;             // fallback: the learner's name in script
 };
 
 const W = 1200;
@@ -230,51 +232,39 @@ export function certificateSvg(o: CertArt): string {
   <!-- ================= signature row ================= -->
   <line x1="439" y1="742" x2="624" y2="742" stroke="#3a4152" stroke-width="1.3"/>
   <line x1="931" y1="742" x2="1116" y2="742" stroke="#3a4152" stroke-width="1.3"/>
-  <image href="${o.signature}" x="498" y="664" width="68" height="78" preserveAspectRatio="xMidYMax meet"/>
-  <g transform="translate(1023,706)">
-    <circle r="36" fill="#16233a"/>
-    <circle r="36" fill="none" stroke="#c9a45c" stroke-width="2"/>
-    <circle r="31" fill="none" stroke="#c9a45c" stroke-width="0.8" opacity="0.7"/>
-    <text y="-3" text-anchor="middle" font-family="CertSerif" font-size="13" letter-spacing="0.6" fill="#e6cc8e">KALIMNI</text>
-    <text y="10" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6" letter-spacing="1.2" fill="#c9a45c">CERTIFIED</text>
-    <text y="21" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6.5" letter-spacing="1" fill="#8fa0b8">LEVEL ${esc(o.level)}</text>
+  <!-- director: the founder's signature, with the Kalimni stamp pressed on top of it -->
+  <image href="${o.signature}" x="472" y="652" width="120" height="84" preserveAspectRatio="xMidYMax meet"/>
+  <g transform="translate(532,700)" opacity="0.42">
+    <circle r="39" fill="none" stroke="#9c2b25" stroke-width="2.4"/>
+    <circle r="33" fill="none" stroke="#9c2b25" stroke-width="0.9"/>
+    <circle r="39" fill="none" stroke="#9c2b25" stroke-width="1" stroke-dasharray="1 3.2"/>
+    <text y="-6" text-anchor="middle" font-family="CertSerif" font-size="13.5" letter-spacing="0.8" fill="#9c2b25">KALIMNI</text>
+    <text y="7" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6" letter-spacing="1.6" fill="#9c2b25">CERTIFIED</text>
+    <text y="19" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6.5" letter-spacing="1.1" fill="#9c2b25">LEVEL ${esc(o.level)}</text>
   </g>
-  <g font-family="CertSans" font-weight="600" font-size="12.5" letter-spacing="2.6" fill="#3a4152" text-anchor="middle">
-    <text x="532" y="772">SIGNATURE</text>
-    <text x="1023" y="772">SIGNATURE</text>
+  <!-- student: the uploaded signature, or the name in script until one is uploaded -->
+  ${o.studentSignature
+    ? `<image href="${o.studentSignature}" x="963" y="652" width="120" height="84" preserveAspectRatio="xMidYMax meet"/>`
+    : `<text x="1023" y="726" text-anchor="middle" font-family="CertScript" font-size="31" fill="#20283a">${esc(o.studentName || o.name)}</text>`}
+  <g font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="2.2" fill="#3a4152" text-anchor="middle">
+    <text x="532" y="772">DIRECTOR&#8217;S SIGNATURE</text>
+    <text x="1023" y="772">STUDENT SIGNATURE</text>
   </g>
 
-  <!-- ================= the two small emblems ================= -->
-  <g fill="#2f3237">
-    <!-- laurel stamp -->
-    <g transform="translate(711,700)">
-      <g>
-        ${laurel(0, 0, 33, 33, 10, -1)}
-        ${laurel(0, 0, 33, 33, 10, 1)}
-      </g>
-      <path d="M-10,-33 L-7.4,-25.5 L-2.8,-30 L0,-23.5 L2.8,-30 L7.4,-25.5 L10,-33 Z"/>
-      <rect x="-25" y="-23" width="50" height="10.5" rx="1"/>
-      <text y="-15" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6.2" letter-spacing="0.45" fill="#e9e6e0">GUARANTEED</text>
-      <rect x="-21" y="-8.5" width="42" height="1.5"/>
-      <circle cx="-13" cy="-2" r="1.6"/><circle cx="-6.5" cy="-2" r="1.6"/><circle cx="0" cy="-2" r="1.6"/><circle cx="6.5" cy="-2" r="1.6"/><circle cx="13" cy="-2" r="1.6"/>
-      <path d="M-18,9 L18,9 L13,19 L-13,19 Z"/>
-      <path d="M-18,9 L-25,15 L-18,21 Z"/><path d="M18,9 L25,15 L18,21 Z"/>
+  <!-- ================= the wax seal between the two signatures ================= -->
+  <g fill="#2f3237" transform="translate(777,712) scale(0.86)">
+    <g>
+      ${laurel(0, 2, 30, 30, 11, -1)}
+      ${laurel(0, 2, 30, 30, 11, 1)}
     </g>
-    <!-- wax seal on a ribbon -->
-    <g transform="translate(833,700)">
-      <g>
-        ${laurel(0, 2, 30, 30, 11, -1)}
-        ${laurel(0, 2, 30, 30, 11, 1)}
-      </g>
-      <g>
-        <path d="M-14,-24 C-15,-38 -6,-45 2,-44 C11,-43 17,-34 14,-24 C11,-14 2,-10 -3,-12 C-9,-14 -13,-18 -14,-24 Z" fill="#8e2b26"/>
-        <path d="M-10,-28 C-9,-36 -3,-40 2,-39 C8,-38 12,-32 10,-26 C8,-19 2,-16 -3,-18 C-7,-20 -10,-24 -10,-28 Z" fill="#a83a33" opacity="0.7"/>
-        <path d="M-4,-31 L-1,-24 L-4,-20 L-1,-16" fill="none" stroke="#6d1c18" stroke-width="1.5"/>
-      </g>
-      <rect x="-29" y="16" width="58" height="9" rx="1"/>
-      <text y="23" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="5.8" letter-spacing="0.6" fill="#e9e6e0">KALIMNI</text>
-      <path d="M-29,16 L-37,10 L-37,28 L-29,25 Z"/><path d="M29,16 L37,10 L37,28 L29,25 Z"/>
+    <g>
+      <path d="M-14,-24 C-15,-38 -6,-45 2,-44 C11,-43 17,-34 14,-24 C11,-14 2,-10 -3,-12 C-9,-14 -13,-18 -14,-24 Z" fill="#8e2b26"/>
+      <path d="M-10,-28 C-9,-36 -3,-40 2,-39 C8,-38 12,-32 10,-26 C8,-19 2,-16 -3,-18 C-7,-20 -10,-24 -10,-28 Z" fill="#a83a33" opacity="0.7"/>
+      <path d="M-4,-31 L-1,-24 L-4,-20 L-1,-16" fill="none" stroke="#6d1c18" stroke-width="1.5"/>
     </g>
+    <rect x="-29" y="16" width="58" height="9" rx="1"/>
+    <text y="23" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="5.8" letter-spacing="0.6" fill="#e9e6e0">KALIMNI</text>
+    <path d="M-29,16 L-37,10 L-37,28 L-29,25 Z"/><path d="M29,16 L37,10 L37,28 L29,25 Z"/>
   </g>
 
   <!-- ================= foot ================= -->

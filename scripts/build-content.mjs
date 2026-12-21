@@ -76,6 +76,18 @@ for (const lv of levels) {
         if (!Array.isArray(ln) || ln.length !== 2 || !ln[0] || !ln[1]) fail(`${tag}: dialogue line ${li + 1} needs [en, ar]`);
       });
     }
+    const prod = l.production || [];
+    if (!prod.length) fail(`${tag}: needs at least one production item`);
+    const prodIds = new Set();
+    prod.forEach((p, pi) => {
+      const pt = `${tag} production ${pi + 1}`;
+      if (!p.id || !p.type || !p.cue || !p.answer || !p.why) fail(`${pt}: needs id/type/cue/answer/why`);
+      if (!['type_word', 'spell', 'translate'].includes(p.type)) fail(`${pt}: unknown type ${p.type}`);
+      if (p.type === 'spell' && !p.word) fail(`${pt}: spell needs word`);
+      if (p.accepted !== undefined && !Array.isArray(p.accepted)) fail(`${pt}: accepted must be an array`);
+      if (prodIds.has(p.id)) fail(`${pt}: duplicate id ${p.id}`);
+      prodIds.add(p.id);
+    });
     const patterns = l.patterns || [];
     patterns.forEach((p) => {
       if (!p.en || !p.ar || !p.use) fail(`${tag}: pattern missing en/ar/use`);
@@ -110,15 +122,6 @@ const shuffle = (arr, seed) => {
   }
   return a;
 };
-const maskWord = (sentence) => {
-  const words = sentence.replace(/[.?!,]$/, '').split(' ');
-  let best = 0;
-  for (let i = 1; i < words.length; i++) if (words[i].length > words[best].length) best = i;
-  const answer = words[best];
-  const masked = words.map((w, i) => (i === best ? '___' : w)).join(' ');
-  return { masked, answer };
-};
-
 // ---------- placement questions (kept from the original app) ----------
 const placement = [
   { level: 0, q: 'Which letter comes after B?', opts: ['A', 'C', 'D'], correct: 1, skill: 'الحروف' },
@@ -167,120 +170,135 @@ export const dialogueAr:Record<string,string[]>=${JSON.stringify(dialogueAr)};
 // same level. Never from another level: a beginner option must never appear in an
 // advanced question.
 const exOf = (lesson) => lesson.steps.flatMap((s) => s.examples);
+const cleanEnd = (s) => String(s).replace(/[.?!]$/, '').trim();
+const wordCount = (s) => cleanEnd(s).split(/\s+/).filter(Boolean).length;
+const hasToken = (s) => /\{\{/.test(String(s));
+// An ordering or gap exercise needs a real sentence: a pair like "leaf — leave"
+// or a list like "a, e, i, o, u" is not one.
+const sentenceLike = (s) => {
+  const w = cleanEnd(s).split(/\s+/).filter(Boolean);
+  if (w.length < 3) return false;
+  if (/[—–\/]/.test(s)) return false;
+  const short = w.filter((x) => x.replace(/[^A-Za-z0-9']/g, '').length <= 1).length;
+  return short / w.length <= 0.34;
+};
+// A meaning question needs a translation on the other side, not a teaching note.
+const NOTE_AR = /(سؤال:|جملة عادية|تنتهي بـ|توضح|نفس الحرف)/;
+
+// The gap must sit inside a real sentence: masking a one-word example ("Y")
+// left a bare "___" with meaningless options (review, 21 Dec 2026).
+const maskWord = (sentence) => {
+  const words = cleanEnd(sentence).split(/\s+/).filter(Boolean);
+  if (words.length < 4) return null;
+  let best = 0;
+  for (let i = 1; i < words.length; i++) if (words[i].length > words[best].length) best = i;
+  const answer = words[best].replace(/^["'«(]+|["'»).,]+$/g, '');
+  if (!answer || hasToken(answer)) return null;
+  const masked = words.map((w, i) => (i === best ? '___' : w)).join(' ');
+  return { masked, answer };
+};
 
 function homeworkFor(l, li, lv) {
   const lvId = lv.id;
-  const ownEx = exOf(l);
-  const levelEx = lv.lessons.filter((x) => x !== l).flatMap(exOf);
-  const pickDistract = (correct, field, salt) => {
-    const out = [];
-    for (const e of shuffle(ownEx.filter((e) => e[field] !== correct), seedSalt(l, li, salt + 'own'))) {
-      if (!out.includes(e[field])) out.push(e[field]);
-      if (out.length === 2) return out;
+  const seed = lvId + li + l.title;
+  const saltOf = (salt) => lvId + li + l.title + salt;
+  const clean = (x) => String(x).replace(/[.?!]$/, '').trim();
+  const wc = (x) => clean(x).split(/\s+/).filter(Boolean).length;
+  // Usable = a real sentence with a real translation. A pronunciation pair
+  // ("leaf — leave") teaches nothing as a meaning question.
+  const usable = (e) => !hasToken(e.en) && !hasToken(e.ar) && !NOTE_AR.test(e.ar) && !/[—–\/]/.test(e.en) && sentenceLike(e.en);
+
+  const own = l.steps.flatMap((st) => st.examples.map((e) => ({ en: e.en, ar: e.ar, note: st.note })));
+  const extra = (l.words || []).map((w) => ({ en: w.example, ar: w.exAr, note: `«${w.en}» = ${w.ar}` }));
+  const ownPool = own.filter(usable);
+  const extraPool = extra.filter(usable);
+  const allPool = ownPool.concat(extraPool);
+
+  const used = new Set();
+  const take = (filter, salt) => {
+    for (const source of [ownPool, extraPool]) {
+      const list = source.filter((e) => !used.has(e.en) && filter(e));
+      if (!list.length) continue;
+      const pick = shuffle(list, saltOf(salt))[0];
+      used.add(pick.en);
+      return pick;
     }
-    for (const e of shuffle(levelEx.filter((e) => e[field] !== correct), seedSalt(l, li, salt + 'lv'))) {
+    return null;
+  };
+  const distract = (field, correct, salt) => {
+    const out = [];
+    for (const e of shuffle(allPool.filter((e) => e[field] !== correct), saltOf(salt))) {
       if (!out.includes(e[field])) out.push(e[field]);
-      if (out.length === 2) return out;
+      if (out.length === 2) break;
+    }
+    for (const e of shuffle(lv.lessons.filter((x) => x !== l).flatMap(exOf), saltOf(salt + 'lv'))) {
+      if (out.length === 2) break;
+      if (hasToken(e[field]) || out.includes(e[field]) || e[field] === correct) continue;
+      out.push(e[field]);
     }
     return out;
   };
-  const seed = lvId + li + l.title;
-  const seedSalt = (lesson, index, salt) => lvId + index + lesson.title + salt;
-  const distractAr = (correct) => pickDistract(correct, 'ar', 'ar');
-  const distractEn = (correct) => pickDistract(correct, 'en', 'en');
   const fillOptions = (sentence, answer, salt) => {
-    const words = sentence.replace(/[.?!]$/, '').split(' ').filter((w) => w && w !== answer);
+    const words = clean(sentence).split(/\s+/).filter((w) => w && w !== answer);
     const uniq = [...new Set(words)];
-    const extra = [...new Set(lv.lessons.flatMap(exOf).flatMap((e) => e.en.replace(/[.?!]$/, '').split(' ')))]
+    const more = [...new Set(allPool.flatMap((e) => clean(e.en).split(/\s+/)))]
       .filter((w) => w && w !== answer && !uniq.includes(w));
-    const picks = [...shuffle(uniq, seedSalt(l, li, salt + 'a')), ...shuffle(extra, seedSalt(l, li, salt + 'b'))].slice(0, 2);
-    return shuffle([answer, ...picks], seedSalt(l, li, salt + 'o'));
+    const picks = [...shuffle(uniq, saltOf(salt + 'a')), ...shuffle(more, saltOf(salt + 'b'))].slice(0, 2);
+    return shuffle([answer, ...picks], saltOf(salt + 'o'));
   };
 
-  const picks = [l.steps[0].examples[0], l.steps[0].examples[1], l.steps[0].examples[2], l.steps[1].examples[0], l.steps[1].examples[1], l.steps[1].examples[2]];
-  const notes = [l.steps[0].note, l.steps[0].note, l.steps[0].note, l.steps[1].note, l.steps[1].note, l.steps[1].note];
-  const items = [];
-  // 1. meaning of a sentence
-  items.push({
-    type: 'choice',
-    prompt: 'شن معنى هذه الجملة؟',
-    sentence: picks[0].en,
-    options: shuffle([picks[0].ar, ...distractAr(picks[0].ar)], seed + 'q1'),
-    answer: picks[0].ar,
-    why: notes[0],
-  });
-  // Sentences long enough to be worth reordering (a single word or letter is
-  // not an ordering task), each with the note of the step it came from.
-  const orderPool = [];
-  for (const st of l.steps) {
-    for (const e of st.examples) {
-      const clean = String(e.en).replace(/[.?!]$/, '');
-      if (clean.split(/\s+/).filter(Boolean).length >= 3) orderPool.push({ en: clean, why: st.note });
-    }
-  }
-  const orderSeeds = shuffle([...new Set(orderPool.map((o) => o.en))], seed + 'ord');
-  const orderItem = (i, salt) => {
-    const en = orderSeeds[i];
-    if (!en) return null;
-    const src = orderPool.find((o) => o.en === en);
-    return {
-      type: 'order',
-      prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
-      options: shuffle(en.split(' '), seed + salt),
-      answer: en,
-      why: src.why,
-    };
-  };
-  const meaningItem = (ex, note, salt) => ({
+  const meaningItem = (ex, salt) => ex && {
     type: 'choice',
     prompt: 'شن معنى هذه الجملة؟',
     sentence: ex.en,
-    options: shuffle([ex.ar, ...distractAr(ex.ar)], seed + salt),
+    options: shuffle([ex.ar, ...distract('ar', ex.ar, salt)], seed + salt),
     answer: ex.ar,
-    why: note,
-  });
-  // 2. order the words
-  items.push(orderItem(0, 'q2') || meaningItem(picks[1], notes[1], 'q2'));
-  // 3. fill the gap
-  const g1 = maskWord(picks[2].en);
-  items.push({
-    type: 'fill',
-    prompt: 'كمّل الفراغ بالكلمة الصح.',
-    sentence: g1.masked,
-    options: fillOptions(picks[2].en, g1.answer, 'q3'),
-    answer: g1.answer,
-    why: notes[2],
-  });
-  // 4. say it in English
-  items.push({
+    why: ex.note,
+  };
+  const sayItem = (ex, salt) => ex && {
     type: 'choice',
     prompt: 'كيف تقول هذا بالإنجليزي؟',
-    sentence: picks[3].ar,
-    options: shuffle([picks[3].en, ...distractEn(picks[3].en)], seed + 'q4'),
-    answer: picks[3].en,
-    why: notes[3],
-  });
-  // 5. order the words (second step)
-  items.push(orderItem(1, 'q5') || meaningItem(picks[4], notes[4], 'q5'));
-  // 6. fill the gap (second step)
-  const g2 = maskWord(picks[5].en);
-  items.push({
-    type: 'fill',
-    prompt: 'كمّل الفراغ بالكلمة الصح.',
-    sentence: g2.masked,
-    options: fillOptions(picks[5].en, g2.answer, 'q6'),
-    answer: g2.answer,
-    why: notes[5],
-  });
-  // 7. say it in English (second step, last example)
-  items.push({
-    type: 'choice',
-    prompt: 'كيف تقول هذا بالإنجليزي؟',
-    sentence: l.steps[1].examples[2].ar,
-    options: shuffle([l.steps[1].examples[2].en, ...distractEn(l.steps[1].examples[2].en)], seed + 'q7'),
-    answer: l.steps[1].examples[2].en,
-    why: notes[5],
-  });
+    sentence: ex.ar,
+    options: shuffle([ex.en, ...distract('en', ex.en, salt)], seed + salt),
+    answer: ex.en,
+    why: ex.note,
+  };
+  const orderItem = (ex, salt) => ex && {
+    type: 'order',
+    prompt: 'رتّب الكلمات لتكوين جملة صحيحة.',
+    options: shuffle(clean(ex.en).split(/\s+/).filter(Boolean), seed + salt),
+    answer: clean(ex.en),
+    why: ex.note,
+  };
+  const fillItem = (ex, salt) => {
+    if (!ex) return null;
+    const g = maskWord(ex.en);
+    if (!g) return null;
+    return {
+      type: 'fill',
+      prompt: 'كمّل الفراغ بالكلمة الصح.',
+      sentence: g.masked,
+      options: fillOptions(ex.en, g.answer, salt),
+      answer: g.answer,
+      // Feedback teaches the whole sentence, not just the missing word.
+      why: `الجملة كاملة: «${clean(ex.en)}» — ${String(ex.ar).replace(/[.؟!]+$/, '')}. ${ex.note}`,
+    };
+  };
+
+  const items = [];
+  const add = (item) => { if (item) items.push(item); };
+  add(meaningItem(take(() => true, 'q1'), 'q1'));
+  add(orderItem(take((e) => wc(e.en) >= 3, 'q2'), 'q2'));
+  add(fillItem(take((e) => wc(e.en) >= 4, 'q3'), 'q3'));
+  add(sayItem(take(() => true, 'q4'), 'q4'));
+  add(orderItem(take((e) => wc(e.en) >= 3, 'q5'), 'q5'));
+  add(fillItem(take((e) => wc(e.en) >= 4, 'q6'), 'q6'));
+  add(sayItem(take(() => true, 'q7'), 'q7'));
+  let k = 0;
+  while (items.length < 5 && k < 12) {
+    k += 1;
+    add(items.length % 2 === 0 ? meaningItem(take(() => true, 'top' + k), 'top' + k) : sayItem(take(() => true, 'top' + k), 'top' + k));
+  }
   return items;
 }
 
@@ -337,6 +355,34 @@ fs.mkdirSync(hwOut, { recursive: true });
 const hwAll = {};
 for (const lv of levels) lv.lessons.forEach((l) => (hwAll[l.title] = homeworkFor(l, lv.lessons.indexOf(l), lv)));
 fs.writeFileSync(path.join(hwOut, 'homework.json'), JSON.stringify(hwAll, null, 1));
+
+// ---------- emit production.ts ----------
+const productionBlocks = levels.flatMap((lv) =>
+  lv.lessons.map((l) => `  ${q(l.title)}: ${JSON.stringify(l.production)}`)
+);
+const productionTs = `// GENERATED by scripts/build-content.mjs from content/levels/*.json — do not edit by hand.
+// Production exercises: the learner writes English instead of picking an option.
+// Schema, grading and the feedback flow: content/PRODUCTION_SPEC.md.
+export type ProductionType = 'type_word' | 'spell' | 'translate';
+export type ProductionItem = {
+  id: string;
+  type: ProductionType;
+  cue: string;
+  answer: string;
+  accepted: string[];
+  hint?: string;
+  word?: string;
+  why: string;
+};
+export const lessonProduction: Record<string, ProductionItem[]> = {
+${productionBlocks.join(',\n')},
+};
+`;
+fs.writeFileSync(path.join(outDir, 'production.ts'), productionTs);
+
+const prodOut = {};
+for (const lv of levels) lv.lessons.forEach((l) => (prodOut[l.title] = l.production));
+fs.writeFileSync(path.join(hwOut, 'production.json'), JSON.stringify(prodOut, null, 1));
 
 fs.writeFileSync(path.join(outDir, 'curriculum.ts'), curriculumTs);
 fs.writeFileSync(path.join(outDir, 'lessons.ts'), lessonsTs);

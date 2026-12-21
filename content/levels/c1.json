@@ -204,210 +204,292 @@
             "لو رفضوا، باش نضطروا نتفاوضوا مرة ثانية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-01-p1",
+          "type": "type_word",
+          "cue": "احتياط",
+          "answer": "contingency",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 11 حروف",
+          "why": "«contingency» معناها «احتياط». مثال: We have a contingency plan. — عندنا خطة احتياطية."
+        },
+        {
+          "id": "c1-01-p2",
+          "type": "type_word",
+          "cue": "شرط مسبق",
+          "answer": "prerequisite",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 12 حروف",
+          "why": "«prerequisite» معناها «شرط مسبق». مثال: Experience is a prerequisite. — الخبرة شرط مسبق."
+        },
+        {
+          "id": "c1-01-p3",
+          "type": "spell",
+          "cue": "بند / توفير",
+          "word": "provision",
+          "answer": "provision",
+          "accepted": [],
+          "hint": "فيها 9 حروف",
+          "why": "provision تتهجّى P-R-O-V-I-S-I-O-N. فيها حرف مكرر، نطقه مرتين: I، O."
+        },
+        {
+          "id": "c1-01-p4",
+          "type": "translate",
+          "cue": "عندنا خطة احتياطية.",
+          "answer": "We have a contingency plan.",
+          "accepted": [
+            "We have a contingency plan"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «We have a contingency plan.» — يعني: «عندنا خطة احتياطية.»"
+        }
+      ]
     },
     {
-      "title": "الجمل المشقوقة",
-      "topic": "cleft و pseudo-cleft",
+      "title": "التوازي والتباين في الكتابة",
+      "topic": "parallelism و antithesis و tricolon",
       "minutes": 13,
-      "goal": "توكد جزء معين من الجملة ببنية مشقوقة دقيقة.",
+      "goal": "تبني جملاً متوازية التركيب، وتستخدم التضاد والتثليث لتقوية الحجة.",
       "steps": [
         {
-          "title": "It was ... that",
+          "title": "التوازي: نفس الشكل",
           "examples": [
             {
-              "en": "It was the price that convinced me.",
-              "ar": "السعر هو اللي أقنعني."
+              "en": "The plan is clear, cheap, and fast.",
+              "ar": "الخطة واضحة ورخيصة وسريعة: ثلاث صفات بنفس الشكل"
             },
             {
-              "en": "It was in 2019 that we met.",
-              "ar": "في 2019 اللي تلاقينا."
+              "en": "She came to listen, to learn, and to argue.",
+              "ar": "جات تسمع، وتتعلم، وتناقش: to + فعل في الثلاثة"
             },
             {
-              "en": "It wasn't the money that mattered.",
-              "ar": "مش الفلوس اللي كانت مهمة."
+              "en": "Reading is easier than writing.",
+              "ar": "القراية أسهل من الكتابة: اسم مقابل اسم"
             }
           ],
-          "note": "It + be + الجزء المؤكد + that: توكد الفاعل أو الوقت أو المكان.",
+          "note": "التوازي: العناصر اللي في نفس القائمة تكون بنفس الشكل النحوي. لو بدّلت الشكل، الجملة تطلع مكسورة: The plan is clear, cheap, and it is fast — غلط. التوازي يخلي الكتابة أسرع في القراية وأقوى.",
           "quiz": {
-            "q": "It was the price ___ convinced me.",
+            "q": "أي جملة متوازية؟",
             "opts": [
-              "that",
-              "what",
-              "which was"
+              "The job needs patience, accuracy, and to be careful.",
+              "The job needs patience, accuracy, and care.",
+              "The job needs patience, accuracy, and being careful."
             ],
-            "correct": 0,
-            "why": "البنية: It was X that ...",
+            "correct": 1,
+            "why": "العناصر الثلاثة لازم نفس الشكل: patience, accuracy, care — ثلاث أسماء. الاثنين الباقيين يخلطوا اسم مع فعل.",
             "whyWrong": [
-              "صح: that convinced me.",
-              "خطأ: what ما تجيش هنا.",
-              "خطأ: which was يخرب البنية."
+              "خطأ: خلط بين أسماء (patience, accuracy) وفعل (to be careful).",
+              "صح: الثلاثة أسماء بنفس الشكل.",
+              "خطأ: خلط بين أسماء و-ing."
             ]
           }
         },
         {
-          "title": "What ... is",
+          "title": "التضاد: فكرتين متقابلتين",
           "examples": [
             {
-              "en": "What convinced me was the price.",
-              "ar": "اللي أقنعني هو السعر."
+              "en": "Not because it is easy, but because it is hard.",
+              "ar": "مش لأنه ساهل، بل لأنه صعب"
             },
             {
-              "en": "What we need is a clear plan.",
-              "ar": "اللي نحتاجوه هو خطة واضحة."
+              "en": "Ask what you can do, not what you can get.",
+              "ar": "اسأل شن تقدر تدير، مش شن تقدر تاخذ"
             },
             {
-              "en": "What annoys me is the noise.",
-              "ar": "اللي يزعجني هو الضجة."
+              "en": "It sounds simple; in practice, it is not.",
+              "ar": "يبدو ساهل، وفي التطبيق لا"
             }
           ],
-          "note": "What + جملة + be: توكد الفاعل أو المفعول، وتنفع في الكلام الرسمي.",
+          "note": "التضاد: تحط فكرتين متقابلتين بنفس التركيب عشان الفرق يبان. الأدوات: not ... but، rather than، whereas. تنفع في المقال وفي الحجة، وتخلي موقفك واضح.",
           "quiz": {
-            "q": "What convinced me ___ the price.",
+            "q": "أي جملة فيها تضاد؟",
             "opts": [
-              "was",
-              "is being",
-              "were"
+              "Not cheaper, but faster.",
+              "Cheaper and faster.",
+              "Cheaper because it is faster."
             ],
             "correct": 0,
-            "why": "What convinced me was the price.",
+            "why": "التضاد يحط فكرتين متقابلتين بنفس التركيب: not ... but. الثانية إضافة، والثالثة سبب.",
             "whyWrong": [
-              "صح: was the price.",
-              "خطأ: is being غلط هنا.",
-              "خطأ: were مع مفرد غلط."
+              "صح: not cheaper, but faster — تقابل واضح.",
+              "خطأ: هذي إضافة، مش تضاد.",
+              "خطأ: هذي سبب ونتيجة."
             ]
           }
         },
         {
-          "title": "All ... is",
+          "title": "التثليث: ثلاث عناصر ورا بعض",
           "examples": [
             {
-              "en": "All I need is a quiet room.",
-              "ar": "كل اللي نحتاجه غرفة هادية."
+              "en": "We came, we saw, we changed the plan.",
+              "ar": "جينا، وشوفنا، وبدّلنا الخطة"
             },
             {
-              "en": "All she asked for was an apology.",
-              "ar": "كل اللي طلبته كان اعتذار."
+              "en": "It is faster, cheaper, and safer.",
+              "ar": "أسرع، وأرخص، وأأمن"
             },
             {
-              "en": "The thing that matters is trust.",
-              "ar": "الشي المهم هو الثقة."
+              "en": "First we listen, then we decide, and finally we act.",
+              "ar": "أول نسمعوا، وبعدها نقرروا، وفي الآخر ننفذوا"
             }
           ],
-          "note": "All + جملة + be للتوكيد المحدود: All I need is...",
+          "note": "التثليث: ثلاث عناصر متوازية ورا بعض، تعطي الجملة إيقاع وتخليها تتذكر. استعمله في الختام ولا في النقطة المهمة، مش في كل جملة.",
           "quiz": {
-            "q": "All I need ___ a quiet room.",
+            "q": "أي جملة فيها تثليث متوازي؟",
             "opts": [
-              "is",
-              "are",
-              "be"
+              "We planned, we tested, we delivered.",
+              "We planned and then we tested the plan and delivered it.",
+              "We planned; delivery followed testing."
             ],
             "correct": 0,
-            "why": "All I need is: الفعل يطابق الجزء الثاني.",
+            "why": "ثلاث جمل قصيرة بنفس التركيب ورا بعض: we + فعل في الماضي.",
             "whyWrong": [
-              "صح: is a quiet room.",
-              "خطأ: are غلط.",
-              "خطأ: be بلا to غلط."
+              "صح: ثلاث جمل متوازية ورا بعض.",
+              "خطأ: طويلة ومكسورة، ما فيهاش إيقاع.",
+              "خطأ: تركيبها مختلف، مش متوازي."
             ]
           }
         }
       ],
       "words": [
         {
-          "en": "prominence",
-          "ar": "بروز",
-          "example": "The issue gained prominence recently.",
-          "exAr": "المسألة خذت بروز مؤخراً.",
-          "category": "كلمات مهمة"
+          "en": "parallel",
+          "ar": "متوازي",
+          "example": "The two lists should be parallel.",
+          "exAr": "القائمتين لازم يكونوا متوازيين.",
+          "category": "الكتابة"
         },
         {
-          "en": "convey",
-          "ar": "ينقل / يعبر عن",
-          "example": "The tone conveys respect.",
-          "exAr": "النبرة تعبر عن احترام.",
+          "en": "rhythm",
+          "ar": "إيقاع",
+          "example": "The sentence has a good rhythm.",
+          "exAr": "الجملة فيها إيقاع مليح.",
+          "category": "الكتابة"
+        },
+        {
+          "en": "balance",
+          "ar": "توازن",
+          "example": "Keep a balance between the two ideas.",
+          "exAr": "خلي توازن بين الفكرتين.",
+          "category": "الكتابة"
+        },
+        {
+          "en": "redundant",
+          "ar": "زايد عن الحاجة",
+          "example": "The second sentence is redundant.",
+          "exAr": "الجملة الثانية زايدة عن الحاجة.",
+          "category": "الكتابة"
+        },
+        {
+          "en": "sentence",
+          "ar": "جملة",
+          "example": "This sentence is too long.",
+          "exAr": "هذي الجملة طويلة هلبا.",
+          "category": "الكتابة"
+        },
+        {
+          "en": "item",
+          "ar": "عنصر",
+          "example": "Make all three items nouns.",
+          "exAr": "خلي الثلاثة عناصر أسماء.",
+          "category": "الكتابة"
+        },
+        {
+          "en": "draft",
+          "ar": "مسودة",
+          "example": "Send me the first draft.",
+          "exAr": "ابعتلي أول مسودة.",
+          "category": "العمل والدراسة"
+        },
+        {
+          "en": "edit",
+          "ar": "يعدّل",
+          "example": "I need to edit this paragraph.",
+          "exAr": "نحتاج نعدّل هذي الفقرة.",
           "category": "أفعال"
-        },
-        {
-          "en": "nuance",
-          "ar": "فرق دقيق",
-          "example": "There's a nuance in meaning.",
-          "exAr": "في فرق دقيق في المعنى.",
-          "category": "كلمات مهمة"
-        },
-        {
-          "en": "rhetoric",
-          "ar": "بلاغة / خطابة",
-          "example": "His rhetoric was powerful.",
-          "exAr": "بلاغته كانت قوية.",
-          "category": "كلمات مهمة"
-        },
-        {
-          "en": "assertion",
-          "ar": "تأكيد / ادعاء",
-          "example": "That's a strong assertion.",
-          "exAr": "هذا تأكيد قوي.",
-          "category": "كلمات مهمة"
-        },
-        {
-          "en": "clarity",
-          "ar": "وضوح",
-          "example": "Clarity matters in writing.",
-          "exAr": "الوضوح مهم في الكتابة.",
-          "category": "كلمات مهمة"
-        },
-        {
-          "en": "coherent",
-          "ar": "متماسك",
-          "example": "The argument is coherent.",
-          "exAr": "الحجة متماسكة.",
-          "category": "الصفات"
-        },
-        {
-          "en": "persuasive",
-          "ar": "مقنع",
-          "example": "That was a persuasive speech.",
-          "exAr": "كان خطاب مقنع.",
-          "category": "الصفات"
         }
       ],
       "listening": {
-        "en": "What convinced the committee was not the price but the plan.",
-        "ar": "اللي أقنع اللجنة مش السعر، بس الخطة."
+        "en": "Good writing is clear, concise, and consistent.",
+        "ar": "الكتابة المليحة واضحة ومختصرة ومتسقة."
+      },
+      "dialogue": {
+        "title": "مراجعة نص قبل النشر",
+        "desc": "تناقشوا تركيب الجملة وتوازيها",
+        "lines": [
+          [
+            "This sentence feels unbalanced.",
+            "هذي الجملة تركيبها مكسور."
+          ],
+          [
+            "Because the list mixes nouns and verbs?",
+            "لأن القائمة تخلط أسماء وأفعال؟"
+          ],
+          [
+            "Exactly. Make all three items nouns.",
+            "بالضبط. خلي الثلاثة أسماء."
+          ],
+          [
+            "Then it reads better.",
+            "توا تتقرا أحسن."
+          ]
+        ]
       },
       "patterns": [
         {
-          "en": "It was the price that convinced me.",
-          "ar": "السعر هو اللي أقنعني.",
-          "use": "توكد عنصر في الجملة"
+          "en": "Make the items parallel.",
+          "ar": "خلي العناصر متوازية.",
+          "use": "مراجعة قائمة أو جملة طويلة"
         },
         {
-          "en": "All I need is a quiet room.",
-          "ar": "كل اللي نحتاجه غرفة هادية.",
-          "use": "تحدد طلبك بدقة"
+          "en": "Not because it is easy, but because it is hard.",
+          "ar": "مش لأنه ساهل، بل لأنه صعب.",
+          "use": "تضاد يوضح موقفك"
         }
       ],
-      "dialogue": {
-        "title": "شن أقنع اللجنة",
-        "desc": "توكدوا أسباب القرار",
-        "lines": [
-          [
-            "What convinced the committee?",
-            "شن أقنع اللجنة؟"
+      "production": [
+        {
+          "id": "c1-02-p1",
+          "type": "type_word",
+          "cue": "متوازي",
+          "answer": "parallel",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 8 حروف",
+          "why": "«parallel» معناها «متوازي». مثال: The two lists should be parallel. — القائمتين لازم يكونوا متوازيين."
+        },
+        {
+          "id": "c1-02-p2",
+          "type": "type_word",
+          "cue": "إيقاع",
+          "answer": "rhythm",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 6 حروف",
+          "why": "«rhythm» معناها «إيقاع». مثال: The sentence has a good rhythm. — الجملة فيها إيقاع مليح."
+        },
+        {
+          "id": "c1-02-p3",
+          "type": "spell",
+          "cue": "توازن",
+          "word": "balance",
+          "answer": "balance",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "balance تتهجّى B-A-L-A-N-C-E. فيها حرف مكرر، نطقه مرتين: A."
+        },
+        {
+          "id": "c1-02-p4",
+          "type": "translate",
+          "cue": "الجملة الثانية زايدة عن الحاجة.",
+          "answer": "The second sentence is redundant.",
+          "accepted": [
+            "The second sentence is redundant"
           ],
-          [
-            "It wasn't the price that convinced them; it was the plan.",
-            "مش السعر اللي أقنعهم؛ كانت الخطة."
-          ],
-          [
-            "And what do they need now?",
-            "وشن يحتاجوا توا؟"
-          ],
-          [
-            "All they need is a clear timetable.",
-            "كل اللي يحتاجوه جدول زمني واضح."
-          ]
-        ]
-      }
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The second sentence is redundant.» — يعني: «الجملة الثانية زايدة عن الحاجة.»"
+        }
+      ]
     },
     {
       "title": "الشرط المخفي والرسمي",
@@ -610,7 +692,48 @@
             "من الضروري إن الكل يحضر، وكل الاستمارات لازم تتوقع."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-03-p1",
+          "type": "type_word",
+          "cue": "إلزامي",
+          "answer": "mandatory",
+          "accepted": [],
+          "hint": "تبدأ بـ M وفيها 9 حروف",
+          "why": "«mandatory» معناها «إلزامي». مثال: Training is mandatory for all staff. — التدريب إلزامي لكل الموظفين."
+        },
+        {
+          "id": "c1-03-p2",
+          "type": "type_word",
+          "cue": "تقدير شخصي",
+          "answer": "discretion",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 10 حروف",
+          "why": "«discretion» معناها «تقدير شخصي». مثال: It's at the manager's discretion. — هذا بتقدير المدير."
+        },
+        {
+          "id": "c1-03-p3",
+          "type": "spell",
+          "cue": "يصادق",
+          "word": "ratify",
+          "answer": "ratify",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "ratify تتهجّى R-A-T-I-F-Y. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "c1-03-p4",
+          "type": "translate",
+          "cue": "هذا بتقدير المدير.",
+          "answer": "It's at the manager's discretion.",
+          "accepted": [
+            "It's at the manager's discretion"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «It's at the manager's discretion.» — يعني: «هذا بتقدير المدير.»"
+        }
+      ]
     },
     {
       "title": "الجمل الوصلية المختصرة",
@@ -813,7 +936,48 @@
             "بعد ما شفت المخططات، نشوف باش يولّي معلم."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-04-p1",
+          "type": "type_word",
+          "cue": "يتدهور",
+          "answer": "deteriorate",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 11 حروف",
+          "why": "«deteriorate» معناها «يتدهور». مثال: The building has deteriorated. — المبنى تدهور."
+        },
+        {
+          "id": "c1-04-p2",
+          "type": "type_word",
+          "cue": "يرمم",
+          "answer": "restore",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 7 حروف",
+          "why": "«restore» معناها «يرمم». مثال: They restored the old house. — رموا البيت القديم."
+        },
+        {
+          "id": "c1-04-p3",
+          "type": "spell",
+          "cue": "يحافظ على",
+          "word": "preserve",
+          "answer": "preserve",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "preserve تتهجّى P-R-E-S-E-R-V-E. فيها حرف مكرر، نطقه مرتين: E، R."
+        },
+        {
+          "id": "c1-04-p4",
+          "type": "translate",
+          "cue": "رموا البيت القديم.",
+          "answer": "They restored the old house.",
+          "accepted": [
+            "They restored the old house"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «They restored the old house.» — يعني: «رموا البيت القديم.»"
+        }
+      ]
     },
     {
       "title": "التخفيف والتحوط",
@@ -1016,7 +1180,48 @@
             "إلى حد ما. في أغلب الحالات صغير، بس يمكن القول إنه مهم."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-05-p1",
+          "type": "type_word",
+          "cue": "معقول",
+          "answer": "plausible",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 9 حروف",
+          "why": "«plausible» معناها «معقول». مثال: That's a plausible explanation. — هذا تفسير معقول."
+        },
+        {
+          "id": "c1-05-p2",
+          "type": "type_word",
+          "cue": "مبدئي",
+          "answer": "tentative",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 9 حروف",
+          "why": "«tentative» معناها «مبدئي». مثال: These are tentative conclusions. — هذي استنتاجات مبدئية."
+        },
+        {
+          "id": "c1-05-p3",
+          "type": "spell",
+          "cue": "ارتباط",
+          "word": "correlation",
+          "answer": "correlation",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "correlation تتهجّى C-O-R-R-E-L-A-T-I-O-N. فيها حرف مكرر، نطقه مرتين: O، R."
+        },
+        {
+          "id": "c1-05-p4",
+          "type": "translate",
+          "cue": "الأرقام تشير لانخفاض.",
+          "answer": "The figures indicate a decline.",
+          "accepted": [
+            "The figures indicate a decline"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The figures indicate a decline.» — يعني: «الأرقام تشير لانخفاض.»"
+        }
+      ]
     },
     {
       "title": "الاسمية في الكتابة",
@@ -1219,7 +1424,48 @@
             "خليت الأفعال الأساسية قوية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-06-p1",
+          "type": "type_word",
+          "cue": "تنفيذ",
+          "answer": "implementation",
+          "accepted": [],
+          "hint": "تبدأ بـ I وفيها 14 حروف",
+          "why": "«implementation» معناها «تنفيذ». مثال: The implementation of the plan starts in May. — تنفيذ الخطة يبدا في مايو."
+        },
+        {
+          "id": "c1-06-p2",
+          "type": "type_word",
+          "cue": "تقييم",
+          "answer": "assessment",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 10 حروف",
+          "why": "«assessment» معناها «تقييم». مثال: The assessment took two weeks. — التقييم خذ أسبوعين."
+        },
+        {
+          "id": "c1-06-p3",
+          "type": "spell",
+          "cue": "تخصيص",
+          "word": "allocation",
+          "answer": "allocation",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "allocation تتهجّى A-L-L-O-C-A-T-I-O-N. فيها حرف مكرر، نطقه مرتين: A، L، O."
+        },
+        {
+          "id": "c1-06-p4",
+          "type": "translate",
+          "cue": "التقييم خذ أسبوعين.",
+          "answer": "The assessment took two weeks.",
+          "accepted": [
+            "The assessment took two weeks"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The assessment took two weeks.» — يعني: «التقييم خذ أسبوعين.»"
+        }
+      ]
     },
     {
       "title": "أدوات الربط الأكاديمية",
@@ -1422,7 +1668,48 @@
             "whereas أكثر رسمية من while."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-07-p1",
+          "type": "type_word",
+          "cue": "وبذلك",
+          "answer": "thereby",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 7 حروف",
+          "why": "«thereby» معناها «وبذلك». مثال: He resigned, thereby ending the dispute. — استقال، وبذلك أنهى الخلاف."
+        },
+        {
+          "id": "c1-07-p2",
+          "type": "type_word",
+          "cue": "الذي بموجبه",
+          "answer": "whereby",
+          "accepted": [],
+          "hint": "تبدأ بـ W وفيها 7 حروف",
+          "why": "«whereby» معناها «الذي بموجبه». مثال: An agreement whereby both sides share costs. — اتفاق يتشاركوا بيه الطرفين التكاليف."
+        },
+        {
+          "id": "c1-07-p3",
+          "type": "spell",
+          "cue": "من هنا / لذلك",
+          "word": "hence",
+          "answer": "hence",
+          "accepted": [],
+          "hint": "فيها 5 حروف",
+          "why": "hence تتهجّى H-E-N-C-E. فيها حرف مكرر، نطقه مرتين: E."
+        },
+        {
+          "id": "c1-07-p4",
+          "type": "translate",
+          "cue": "بغض النظر عن المخاطر، كمّلوا.",
+          "answer": "Notwithstanding the risks, they proceeded.",
+          "accepted": [
+            "Notwithstanding the risks, they proceeded"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Notwithstanding the risks, they proceeded.» — يعني: «بغض النظر عن المخاطر، كمّلوا.»"
+        }
+      ]
     },
     {
       "title": "الأسئلة غير المباشرة",
@@ -1625,7 +1912,48 @@
             "أكيد. باش نأكد بالإيميل."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-08-p1",
+          "type": "type_word",
+          "cue": "يوضح بالتفصيل",
+          "answer": "elucidate",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 9 حروف",
+          "why": "«elucidate» معناها «يوضح بالتفصيل». مثال: Could you elucidate the second point? — ممكن توضح النقطة الثانية بالتفصيل؟"
+        },
+        {
+          "id": "c1-08-p2",
+          "type": "type_word",
+          "cue": "يحدد",
+          "answer": "specify",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 7 حروف",
+          "why": "«specify» معناها «يحدد». مثال: Please specify the date. — حدد التاريخ، لو سمحت."
+        },
+        {
+          "id": "c1-08-p3",
+          "type": "spell",
+          "cue": "استفسار",
+          "word": "inquiry",
+          "answer": "inquiry",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "inquiry تتهجّى I-N-Q-U-I-R-Y. فيها حرف مكرر، نطقه مرتين: I."
+        },
+        {
+          "id": "c1-08-p4",
+          "type": "translate",
+          "cue": "تابع الطلب، لو سمحت.",
+          "answer": "Please proceed with the application.",
+          "accepted": [
+            "Please proceed with the application"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Please proceed with the application.» — يعني: «تابع الطلب، لو سمحت.»"
+        }
+      ]
     },
     {
       "title": "الأفعال المركبة الثلاثية",
@@ -1638,7 +1966,7 @@
           "examples": [
             {
               "en": "I can't put up with the noise any longer.",
-              "ar": "ما نقدرش نتحمل الضجة أكثر."
+              "ar": "ما نقدرش نتحمل الدوشة أكثر."
             },
             {
               "en": "He got away with cheating.",
@@ -1798,7 +2126,7 @@
       "patterns": [
         {
           "en": "I can't put up with the noise any longer.",
-          "ar": "ما نقدرش نتحمل الضجة أكثر.",
+          "ar": "ما نقدرش نتحمل الدوشة أكثر.",
           "use": "تعبر عن حدود تحملك"
         },
         {
@@ -1828,7 +2156,48 @@
             "نتحققوا في السبب، وباش نعوضوا العملاء."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-09-p1",
+          "type": "type_word",
+          "cue": "يتحمل",
+          "answer": "tolerate",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 8 حروف",
+          "why": "«tolerate» معناها «يتحمل». مثال: I can't tolerate this behaviour. — ما نقدرش نتحمل هذا السلوك."
+        },
+        {
+          "id": "c1-09-p2",
+          "type": "type_word",
+          "cue": "يؤجل",
+          "answer": "defer",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 5 حروف",
+          "why": "«defer» معناها «يؤجل». مثال: They deferred the decision. — أجلوا القرار."
+        },
+        {
+          "id": "c1-09-p3",
+          "type": "spell",
+          "cue": "يحقق في",
+          "word": "investigate",
+          "answer": "investigate",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "investigate تتهجّى I-N-V-E-S-T-I-G-A-T-E. فيها حرف مكرر، نطقه مرتين: E، I، T."
+        },
+        {
+          "id": "c1-09-p4",
+          "type": "translate",
+          "cue": "ما نقدرش نتحمل هذا السلوك.",
+          "answer": "I can't tolerate this behaviour.",
+          "accepted": [
+            "I can't tolerate this behaviour"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «I can't tolerate this behaviour.» — يعني: «ما نقدرش نتحمل هذا السلوك.»"
+        }
+      ]
     },
     {
       "title": "التعابير الاصطلاحية",
@@ -2031,7 +2400,48 @@
             "بالأرقام. هذي القطرة اللي طاحت الكاس للعميل."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-10-p1",
+          "type": "type_word",
+          "cue": "حرفياً",
+          "answer": "literally",
+          "accepted": [],
+          "hint": "تبدأ بـ L وفيها 9 حروف",
+          "why": "«literally» معناها «حرفياً». مثال: Don't take it literally. — ما تاخذهاش حرفياً."
+        },
+        {
+          "id": "c1-10-p2",
+          "type": "type_word",
+          "cue": "مجازي",
+          "answer": "figurative",
+          "accepted": [],
+          "hint": "تبدأ بـ F وفيها 10 حروف",
+          "why": "«figurative» معناها «مجازي». مثال: That's a figurative expression. — هذا تعبير مجازي."
+        },
+        {
+          "id": "c1-10-p3",
+          "type": "spell",
+          "cue": "سياق",
+          "word": "context",
+          "answer": "context",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "context تتهجّى C-O-N-T-E-X-T. فيها حرف مكرر، نطقه مرتين: T."
+        },
+        {
+          "id": "c1-10-p4",
+          "type": "translate",
+          "cue": "السياق يبدل المعنى.",
+          "answer": "The context changes the meaning.",
+          "accepted": [
+            "The context changes the meaning"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The context changes the meaning.» — يعني: «السياق يبدل المعنى.»"
+        }
+      ]
     },
     {
       "title": "الأخلاق والقيم",
@@ -2234,7 +2644,48 @@
             "في المحصلة، المخاطر أكثر من الفوائد على سمعتنا."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-11-p1",
+          "type": "type_word",
+          "cue": "نزاهة",
+          "answer": "integrity",
+          "accepted": [],
+          "hint": "تبدأ بـ I وفيها 9 حروف",
+          "why": "«integrity» معناها «نزاهة». مثال: He acted with integrity. — تصرف بنزاهة."
+        },
+        {
+          "id": "c1-11-p2",
+          "type": "type_word",
+          "cue": "شفافية",
+          "answer": "transparency",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 12 حروف",
+          "why": "«transparency» معناها «شفافية». مثال: Transparency builds trust. — الشفافية تبني الثقة."
+        },
+        {
+          "id": "c1-11-p3",
+          "type": "spell",
+          "cue": "مأزق أخلاقي",
+          "word": "dilemma",
+          "answer": "dilemma",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "dilemma تتهجّى D-I-L-E-M-M-A. فيها حرف مكرر، نطقه مرتين: M."
+        },
+        {
+          "id": "c1-11-p4",
+          "type": "translate",
+          "cue": "هي مسألة مبدأ.",
+          "answer": "It's a matter of principle.",
+          "accepted": [
+            "It's a matter of principle"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «It's a matter of principle.» — يعني: «هي مسألة مبدأ.»"
+        }
+      ]
     },
     {
       "title": "العلم والبحث",
@@ -2437,7 +2888,48 @@
             "تشير لنمط، بس العينة صغيرة، فما ينفعش تعمم."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-12-p1",
+          "type": "type_word",
+          "cue": "فرضية",
+          "answer": "hypothesis",
+          "accepted": [],
+          "hint": "تبدأ بـ H وفيها 10 حروف",
+          "why": "«hypothesis» معناها «فرضية». مثال: The hypothesis was tested twice. — الفرضية تجربت مرتين."
+        },
+        {
+          "id": "c1-12-p2",
+          "type": "type_word",
+          "cue": "منهجية",
+          "answer": "methodology",
+          "accepted": [],
+          "hint": "تبدأ بـ M وفيها 11 حروف",
+          "why": "«methodology» معناها «منهجية». مثال: The methodology is described clearly. — المنهجية موصوفة بوضوح."
+        },
+        {
+          "id": "c1-12-p3",
+          "type": "spell",
+          "cue": "عينة",
+          "word": "sample",
+          "answer": "sample",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "sample تتهجّى S-A-M-P-L-E. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "c1-12-p4",
+          "type": "translate",
+          "cue": "الفرضية تجربت مرتين.",
+          "answer": "The hypothesis was tested twice.",
+          "accepted": [
+            "The hypothesis was tested twice"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The hypothesis was tested twice.» — يعني: «الفرضية تجربت مرتين.»"
+        }
+      ]
     },
     {
       "title": "الإعلام الرقمي",
@@ -2640,7 +3132,48 @@
             "لقيت التقرير الأصلي. المصدر مش موثوق."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-13-p1",
+          "type": "type_word",
+          "cue": "معلومات مضللة",
+          "answer": "misinformation",
+          "accepted": [],
+          "hint": "تبدأ بـ M وفيها 14 حروف",
+          "why": "«misinformation» معناها «معلومات مضللة». مثال: Misinformation spreads quickly. — المعلومات المضللة تنتشر بسرعة."
+        },
+        {
+          "id": "c1-13-p2",
+          "type": "type_word",
+          "cue": "تضليل متعمد",
+          "answer": "disinformation",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 14 حروف",
+          "why": "«disinformation» معناها «تضليل متعمد». مثال: It was deliberate disinformation. — كان تضليل متعمد."
+        },
+        {
+          "id": "c1-13-p3",
+          "type": "spell",
+          "cue": "يفند",
+          "word": "debunk",
+          "answer": "debunk",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "debunk تتهجّى D-E-B-U-N-K. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "c1-13-p4",
+          "type": "translate",
+          "cue": "الصور تنتلاعب بيها بسهولة.",
+          "answer": "Images can be manipulated easily.",
+          "accepted": [
+            "Images can be manipulated easily"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Images can be manipulated easily.» — يعني: «الصور تنتلاعب بيها بسهولة.»"
+        }
+      ]
     },
     {
       "title": "التعليم ومستقبل العمل",
@@ -2653,7 +3186,7 @@
           "examples": [
             {
               "en": "Many routine jobs could be automated.",
-              "ar": "وظائف روتينية بزاف يمكن تتأتمت."
+              "ar": "وظائف روتينية هلبا يمكن تتأتمت."
             },
             {
               "en": "The demand for digital skills is rising.",
@@ -2813,7 +3346,7 @@
       "patterns": [
         {
           "en": "Many routine jobs could be automated.",
-          "ar": "وظائف روتينية بزاف يمكن تتأتمت.",
+          "ar": "وظائف روتينية هلبا يمكن تتأتمت.",
           "use": "تناقش أثر التكنولوجيا"
         },
         {
@@ -2843,7 +3376,48 @@
             "التفكير النقدي والقدرة على التكيف. تعلم كيف تتعلم هو الأهم."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-14-p1",
+          "type": "type_word",
+          "cue": "يؤتمت",
+          "answer": "automate",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 8 حروف",
+          "why": "«automate» معناها «يؤتمت». مثال: The factory automated half its lines. — المصنع أتمت نص خطوطه."
+        },
+        {
+          "id": "c1-14-p2",
+          "type": "type_word",
+          "cue": "منهج",
+          "answer": "curriculum",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 10 حروف",
+          "why": "«curriculum» معناها «منهج». مثال: The curriculum was redesigned. — المنهج اتعاد تصميمه."
+        },
+        {
+          "id": "c1-14-p3",
+          "type": "spell",
+          "cue": "مهني",
+          "word": "vocational",
+          "answer": "vocational",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "vocational تتهجّى V-O-C-A-T-I-O-N-A-L. فيها حرف مكرر، نطقه مرتين: A، O."
+        },
+        {
+          "id": "c1-14-p4",
+          "type": "translate",
+          "cue": "القدرة على التكيف مهارة أساسية.",
+          "answer": "Adaptability is a key skill.",
+          "accepted": [
+            "Adaptability is a key skill"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Adaptability is a key skill.» — يعني: «القدرة على التكيف مهارة أساسية.»"
+        }
+      ]
     },
     {
       "title": "البيئة والمناخ",
@@ -3046,7 +3620,48 @@
             "الانتقال لازم يكون عادل للعمال، وإلا باش يفشل."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-15-p1",
+          "type": "type_word",
+          "cue": "انبعاثات",
+          "answer": "emissions",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 9 حروف",
+          "why": "«emissions» معناها «انبعاثات». مثال: Emissions must fall quickly. — الانبعاثات لازم تطيح بسرعة."
+        },
+        {
+          "id": "c1-15-p2",
+          "type": "type_word",
+          "cue": "جفاف",
+          "answer": "drought",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 7 حروف",
+          "why": "«drought» معناها «جفاف». مثال: The drought lasted two years. — الجفاف خذ سنتين."
+        },
+        {
+          "id": "c1-15-p3",
+          "type": "spell",
+          "cue": "دعم مالي",
+          "word": "subsidy",
+          "answer": "subsidy",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "subsidy تتهجّى S-U-B-S-I-D-Y. فيها حرف مكرر، نطقه مرتين: S."
+        },
+        {
+          "id": "c1-15-p4",
+          "type": "translate",
+          "cue": "الجفاف خذ سنتين.",
+          "answer": "The drought lasted two years.",
+          "accepted": [
+            "The drought lasted two years"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The drought lasted two years.» — يعني: «الجفاف خذ سنتين.»"
+        }
+      ]
     },
     {
       "title": "الفنون والهوية",
@@ -3249,7 +3864,48 @@
             "أي، بس الرمزية دقيقة. النقد عادل بس ناقص."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-16-p1",
+          "type": "type_word",
+          "cue": "هوية",
+          "answer": "identity",
+          "accepted": [],
+          "hint": "تبدأ بـ I وفيها 8 حروف",
+          "why": "«identity» معناها «هوية». مثال: Language is part of identity. — اللغة جزء من الهوية."
+        },
+        {
+          "id": "c1-16-p2",
+          "type": "type_word",
+          "cue": "إرث",
+          "answer": "legacy",
+          "accepted": [],
+          "hint": "تبدأ بـ L وفيها 6 حروف",
+          "why": "«legacy» معناها «إرث». مثال: The city has a rich legacy. — المدينة عندها إرث غني."
+        },
+        {
+          "id": "c1-16-p3",
+          "type": "spell",
+          "cue": "جمالي",
+          "word": "aesthetic",
+          "answer": "aesthetic",
+          "accepted": [],
+          "hint": "فيها 9 حروف",
+          "why": "aesthetic تتهجّى A-E-S-T-H-E-T-I-C. فيها حرف مكرر، نطقه مرتين: E، T."
+        },
+        {
+          "id": "c1-16-p4",
+          "type": "translate",
+          "cue": "اللغة جزء من الهوية.",
+          "answer": "Language is part of identity.",
+          "accepted": [
+            "Language is part of identity"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Language is part of identity.» — يعني: «اللغة جزء من الهوية.»"
+        }
+      ]
     },
     {
       "title": "العدالة الاجتماعية",
@@ -3452,7 +4108,48 @@
             "الدعم الموجه يعاون، بس المشاكل البنيوية تحتاج حلول بنيوية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-17-p1",
+          "type": "type_word",
+          "cue": "عدم مساواة",
+          "answer": "inequality",
+          "accepted": [],
+          "hint": "تبدأ بـ I وفيها 10 حروف",
+          "why": "«inequality» معناها «عدم مساواة». مثال: Inequality affects health. — عدم المساواة يأثر على الصحة."
+        },
+        {
+          "id": "c1-17-p2",
+          "type": "type_word",
+          "cue": "حرمان",
+          "answer": "deprivation",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 11 حروف",
+          "why": "«deprivation» معناها «حرمان». مثال: The area suffers from deprivation. — المنطقة تعاني من حرمان."
+        },
+        {
+          "id": "c1-17-p3",
+          "type": "spell",
+          "cue": "مهمّش",
+          "word": "marginalised",
+          "answer": "marginalised",
+          "accepted": [],
+          "hint": "فيها 12 حروف",
+          "why": "marginalised تتهجّى M-A-R-G-I-N-A-L-I-S-E-D. فيها حرف مكرر، نطقه مرتين: A، I."
+        },
+        {
+          "id": "c1-17-p4",
+          "type": "translate",
+          "cue": "المنطقة تعاني من حرمان.",
+          "answer": "The area suffers from deprivation.",
+          "accepted": [
+            "The area suffers from deprivation"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The area suffers from deprivation.» — يعني: «المنطقة تعاني من حرمان.»"
+        }
+      ]
     },
     {
       "title": "العولمة والاقتصاد",
@@ -3539,7 +4236,7 @@
             },
             {
               "en": "It's a question of how, not whether.",
-              "ar": "المسألة كيفاش، مش إذا."
+              "ar": "المسألة كيف، مش إذا."
             }
           ],
           "note": "unevenly distributed / vulnerable sectors / how not whether: صيغ حكم متوازن.",
@@ -3630,7 +4327,7 @@
         },
         {
           "en": "It's a question of how, not whether.",
-          "ar": "المسألة كيفاش، مش إذا.",
+          "ar": "المسألة كيف، مش إذا.",
           "use": "تنقل النقاش لمستوى التنفيذ"
         }
       ],
@@ -3655,7 +4352,48 @@
             "فتح تدريجي مع دعم للقطاعات الهشة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-18-p1",
+          "type": "type_word",
+          "cue": "رسوم جمركية",
+          "answer": "tariff",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 6 حروف",
+          "why": "«tariff» معناها «رسوم جمركية». مثال: New tariffs raised import costs. — رسوم جديدة زادت تكاليف الاستيراد."
+        },
+        {
+          "id": "c1-18-p2",
+          "type": "type_word",
+          "cue": "الاستعانة بمصادر خارجية",
+          "answer": "outsourcing",
+          "accepted": [],
+          "hint": "تبدأ بـ O وفيها 11 حروف",
+          "why": "«outsourcing» معناها «الاستعانة بمصادر خارجية». مثال: Outsourcing cut costs but lost jobs. — الاستعانة الخارجية خفضت التكاليف بس ضيعت وظائف."
+        },
+        {
+          "id": "c1-18-p3",
+          "type": "spell",
+          "cue": "يعيد الأموال للخارج",
+          "word": "repatriate",
+          "answer": "repatriate",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "repatriate تتهجّى R-E-P-A-T-R-I-A-T-E. فيها حرف مكرر، نطقه مرتين: A، E، R، T."
+        },
+        {
+          "id": "c1-18-p4",
+          "type": "translate",
+          "cue": "رسوم جديدة زادت تكاليف الاستيراد.",
+          "answer": "New tariffs raised import costs.",
+          "accepted": [
+            "New tariffs raised import costs"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «New tariffs raised import costs.» — يعني: «رسوم جديدة زادت تكاليف الاستيراد.»"
+        }
+      ]
     },
     {
       "title": "اللغة والهوية",
@@ -3858,7 +4596,48 @@
             "الاثنين عندهم مكانهم. الاختيار يعتمد على السياق."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-19-p1",
+          "type": "type_word",
+          "cue": "لهجة",
+          "answer": "dialect",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 7 حروف",
+          "why": "«dialect» معناها «لهجة». مثال: Every region has its dialect. — كل منطقة عندها لهجتها."
+        },
+        {
+          "id": "c1-19-p2",
+          "type": "type_word",
+          "cue": "معيار لغوي",
+          "answer": "norm",
+          "accepted": [],
+          "hint": "تبدأ بـ N وفيها 4 حروف",
+          "why": "«norm» معناها «معيار لغوي». مثال: The written norm is stable. — المعيار المكتوب ثابت."
+        },
+        {
+          "id": "c1-19-p3",
+          "type": "spell",
+          "cue": "ثنائي اللغة",
+          "word": "bilingual",
+          "answer": "bilingual",
+          "accepted": [],
+          "hint": "فيها 9 حروف",
+          "why": "bilingual تتهجّى B-I-L-I-N-G-U-A-L. فيها حرف مكرر، نطقه مرتين: I، L."
+        },
+        {
+          "id": "c1-19-p4",
+          "type": "translate",
+          "cue": "كل منطقة عندها لهجتها.",
+          "answer": "Every region has its dialect.",
+          "accepted": [
+            "Every region has its dialect"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Every region has its dialect.» — يعني: «كل منطقة عندها لهجتها.»"
+        }
+      ]
     },
     {
       "title": "الصحة العامة",
@@ -4061,7 +4840,48 @@
             "صحيح، فنحتاجوا إجراءات مجدية وتواصل واضح."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-20-p1",
+          "type": "type_word",
+          "cue": "تطعيم",
+          "answer": "vaccination",
+          "accepted": [],
+          "hint": "تبدأ بـ V وفيها 11 حروف",
+          "why": "«vaccination» معناها «تطعيم». مثال: Vaccination rates are rising. — نسب التطعيم تزيد."
+        },
+        {
+          "id": "c1-20-p2",
+          "type": "type_word",
+          "cue": "فحص مبكر",
+          "answer": "screening",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 9 حروف",
+          "why": "«screening» معناها «فحص مبكر». مثال: Screening detects problems early. — الفحص المبكر يكشف المشاكل بكري."
+        },
+        {
+          "id": "c1-20-p3",
+          "type": "spell",
+          "cue": "تفشي",
+          "word": "outbreak",
+          "answer": "outbreak",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "outbreak تتهجّى O-U-T-B-R-E-A-K. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "c1-20-p4",
+          "type": "translate",
+          "cue": "الالتزام بالعلاج ضعيف.",
+          "answer": "Adherence to treatment is low.",
+          "accepted": [
+            "Adherence to treatment is low"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Adherence to treatment is low.» — يعني: «الالتزام بالعلاج ضعيف.»"
+        }
+      ]
     },
     {
       "title": "القيادة والإدارة",
@@ -4264,7 +5084,48 @@
             "تشاور مع الفريق، وبعدها تحمل المسؤولية. القرارات لازم تكون مبنية على أدلة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-21-p1",
+          "type": "type_word",
+          "cue": "يمكّن",
+          "answer": "empower",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 7 حروف",
+          "why": "«empower» معناها «يمكّن». مثال: Good leaders empower their teams. — القادة المليحين يمكّنوا فرقهم."
+        },
+        {
+          "id": "c1-21-p2",
+          "type": "type_word",
+          "cue": "مسؤول أمام",
+          "answer": "accountable",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 11 حروف",
+          "why": "«accountable» معناها «مسؤول أمام». مثال: Managers are accountable for results. — المدراء مسؤولين على النتائج."
+        },
+        {
+          "id": "c1-21-p3",
+          "type": "spell",
+          "cue": "مبادرة",
+          "word": "initiative",
+          "answer": "initiative",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "initiative تتهجّى I-N-I-T-I-A-T-I-V-E. فيها حرف مكرر، نطقه مرتين: I، T."
+        },
+        {
+          "id": "c1-21-p4",
+          "type": "translate",
+          "cue": "القادة المليحين يمكّنوا فرقهم.",
+          "answer": "Good leaders empower their teams.",
+          "accepted": [
+            "Good leaders empower their teams"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Good leaders empower their teams.» — يعني: «القادة المليحين يمكّنوا فرقهم.»"
+        }
+      ]
     },
     {
       "title": "التفاوض المتقدم",
@@ -4281,7 +5142,7 @@
             },
             {
               "en": "What would a fair agreement look like?",
-              "ar": "كيفاش باش يكون اتفاق عادل؟"
+              "ar": "كيف يكون اتفاق عادل؟"
             },
             {
               "en": "Both sides need a reason to say yes.",
@@ -4467,7 +5328,48 @@
             "جدول أطول وزيادة سعر واحدة. مافيش حاجة ملزمة قبل التوقيع."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-22-p1",
+          "type": "type_word",
+          "cue": "نفوذ تفاوضي",
+          "answer": "leverage",
+          "accepted": [],
+          "hint": "تبدأ بـ L وفيها 8 حروف",
+          "why": "«leverage» معناها «نفوذ تفاوضي». مثال: We have little leverage here. — عندنا نفوذ تفاوضي قليل هنا."
+        },
+        {
+          "id": "c1-22-p2",
+          "type": "type_word",
+          "cue": "مقايضة",
+          "answer": "trade-off",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 9 حروف",
+          "why": "«trade-off» معناها «مقايضة». مثال: Every deal involves a trade-off. — كل اتفاق فيه مقايضة."
+        },
+        {
+          "id": "c1-22-p3",
+          "type": "spell",
+          "cue": "طريق مسدود",
+          "word": "deadlock",
+          "answer": "deadlock",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "deadlock تتهجّى D-E-A-D-L-O-C-K. فيها حرف مكرر، نطقه مرتين: D."
+        },
+        {
+          "id": "c1-22-p4",
+          "type": "translate",
+          "cue": "عندنا نفوذ تفاوضي قليل هنا.",
+          "answer": "We have little leverage here.",
+          "accepted": [
+            "We have little leverage here"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «We have little leverage here.» — يعني: «عندنا نفوذ تفاوضي قليل هنا.»"
+        }
+      ]
     },
     {
       "title": "الكتابة الأكاديمية",
@@ -4546,7 +5448,7 @@
           "examples": [
             {
               "en": "Critics may argue that the cost is too high.",
-              "ar": "المنتقدين يمكن يقولوا إن التكلفة عالية بزاف."
+              "ar": "المنتقدين يمكن يقولوا إن التكلفة عالية هلبا."
             },
             {
               "en": "This objection is valid but not decisive.",
@@ -4670,7 +5572,48 @@
             "أكيد. قول إنها صحيحة بس مش حاسمة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-23-p1",
+          "type": "type_word",
+          "cue": "أطروحة",
+          "answer": "thesis",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 6 حروف",
+          "why": "«thesis» معناها «أطروحة». مثال: The thesis is stated clearly. — الأطروحة موضوعة بوضوح."
+        },
+        {
+          "id": "c1-23-p2",
+          "type": "type_word",
+          "cue": "منظم",
+          "answer": "structured",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 10 حروف",
+          "why": "«structured» معناها «منظم». مثال: Keep the argument structured. — خلي الحجة منظمة."
+        },
+        {
+          "id": "c1-23-p3",
+          "type": "spell",
+          "cue": "إحالة مرجعية",
+          "word": "citation",
+          "answer": "citation",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "citation تتهجّى C-I-T-A-T-I-O-N. فيها حرف مكرر، نطقه مرتين: I، T."
+        },
+        {
+          "id": "c1-23-p4",
+          "type": "translate",
+          "cue": "الأطروحة موضوعة بوضوح.",
+          "answer": "The thesis is stated clearly.",
+          "accepted": [
+            "The thesis is stated clearly"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The thesis is stated clearly.» — يعني: «الأطروحة موضوعة بوضوح.»"
+        }
+      ]
     },
     {
       "title": "العرض التقديمي",
@@ -4873,7 +5816,48 @@
             "قول إنه سؤال عادل وإنك باش تتابع. خليك موجز."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-24-p1",
+          "type": "type_word",
+          "cue": "شريحة عرض",
+          "answer": "slide",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 5 حروف",
+          "why": "«slide» معناها «شريحة عرض». مثال: The slide shows the figures. — الشريحة توري الأرقام."
+        },
+        {
+          "id": "c1-24-p2",
+          "type": "type_word",
+          "cue": "حاضرين",
+          "answer": "attendees",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 9 حروف",
+          "why": "«attendees» معناها «حاضرين». مثال: The attendees asked good questions. — الحاضرين سألوا أسئلة مليحة."
+        },
+        {
+          "id": "c1-24-p3",
+          "type": "spell",
+          "cue": "ورقة توزيع",
+          "word": "handout",
+          "answer": "handout",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "handout تتهجّى H-A-N-D-O-U-T. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "c1-24-p4",
+          "type": "translate",
+          "cue": "الشريحة توري الأرقام.",
+          "answer": "The slide shows the figures.",
+          "accepted": [
+            "The slide shows the figures"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The slide shows the figures.» — يعني: «الشريحة توري الأرقام.»"
+        }
+      ]
     },
     {
       "title": "الاختلاف الثقافي",
@@ -4890,7 +5874,7 @@
             },
             {
               "en": "Cultural norms vary widely.",
-              "ar": "الأعراف الثقافية تختلف بزاف."
+              "ar": "الأعراف الثقافية تختلف هلبا."
             },
             {
               "en": "Intentions are often misread.",
@@ -5041,7 +6025,7 @@
       ],
       "listening": {
         "en": "Cultural norms vary widely, so it's worth observing before acting and asking rather than assuming.",
-        "ar": "الأعراف الثقافية تختلف بزاف، فيستاهل تراقب قبل ما تتصرف وتسأل بدل ما تفترض."
+        "ar": "الأعراف الثقافية تختلف هلبا، فيستاهل تراقب قبل ما تتصرف وتسأل بدل ما تفترض."
       },
       "patterns": [
         {
@@ -5076,7 +6060,48 @@
             "أي. اتفقنا نسألوا بدل ما نفترضوا المرة الجاية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-25-p1",
+          "type": "type_word",
+          "cue": "عرف اجتماعي",
+          "answer": "custom",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 6 حروف",
+          "why": "«custom» معناها «عرف اجتماعي». مثال: Customs differ between regions. — الأعراف تختلف بين المناطق."
+        },
+        {
+          "id": "c1-25-p2",
+          "type": "type_word",
+          "cue": "آداب التعامل",
+          "answer": "etiquette",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 9 حروف",
+          "why": "«etiquette» معناها «آداب التعامل». مثال: Business etiquette differs. — آداب العمل تختلف."
+        },
+        {
+          "id": "c1-25-p3",
+          "type": "spell",
+          "cue": "يندمج",
+          "word": "integrate",
+          "answer": "integrate",
+          "accepted": [],
+          "hint": "فيها 9 حروف",
+          "why": "integrate تتهجّى I-N-T-E-G-R-A-T-E. فيها حرف مكرر، نطقه مرتين: E، T."
+        },
+        {
+          "id": "c1-25-p4",
+          "type": "translate",
+          "cue": "كان سوء فهم بسيط.",
+          "answer": "It was a simple misunderstanding.",
+          "accepted": [
+            "It was a simple misunderstanding"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «It was a simple misunderstanding.» — يعني: «كان سوء فهم بسيط.»"
+        }
+      ]
     },
     {
       "title": "الذكاء الاصطناعي",
@@ -5089,7 +6114,7 @@
           "examples": [
             {
               "en": "AI can process data far faster than people.",
-              "ar": "الذكاء الاصطناعي يعالج البيانات أسرع بزاف من الناس."
+              "ar": "الذكاء الاصطناعي يعالج البيانات أسرع هلبا من الناس."
             },
             {
               "en": "It could improve medical diagnosis.",
@@ -5249,7 +6274,7 @@
       "patterns": [
         {
           "en": "AI can process data far faster than people.",
-          "ar": "الذكاء الاصطناعي يعالج البيانات أسرع بزاف من الناس.",
+          "ar": "الذكاء الاصطناعي يعالج البيانات أسرع هلبا من الناس.",
           "use": "تذكر فائدة تقنية"
         },
         {
@@ -5279,7 +6304,48 @@
             "شفافية وإشراف بشري. المساءلة لازم تكون واضحة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-26-p1",
+          "type": "type_word",
+          "cue": "نموذج",
+          "answer": "model",
+          "accepted": [],
+          "hint": "تبدأ بـ M وفيها 5 حروف",
+          "why": "«model» معناها «نموذج». مثال: The model was trained on old data. — النموذج تدرب على بيانات قديمة."
+        },
+        {
+          "id": "c1-26-p2",
+          "type": "type_word",
+          "cue": "أتمتة",
+          "answer": "automation",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 10 حروف",
+          "why": "«automation» معناها «أتمتة». مثال: Automation changed the process. — الأتمتة بدلت العملية."
+        },
+        {
+          "id": "c1-26-p3",
+          "type": "spell",
+          "cue": "إشراف",
+          "word": "oversight",
+          "answer": "oversight",
+          "accepted": [],
+          "hint": "فيها 9 حروف",
+          "why": "oversight تتهجّى O-V-E-R-S-I-G-H-T. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "c1-26-p4",
+          "type": "translate",
+          "cue": "التزييف العميق صعب يكشف.",
+          "answer": "Deepfakes are hard to detect.",
+          "accepted": [
+            "Deepfakes are hard to detect"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Deepfakes are hard to detect.» — يعني: «التزييف العميق صعب يكشف.»"
+        }
+      ]
     },
     {
       "title": "المدينة المستدامة",
@@ -5482,7 +6548,48 @@
             "تطوير مختلط ونقل أحسن. والسكان لازم يشاركوا من البداية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-27-p1",
+          "type": "type_word",
+          "cue": "تمدد حضري",
+          "answer": "sprawl",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 6 حروف",
+          "why": "«sprawl» معناها «تمدد حضري». مثال: Urban sprawl is hard to reverse. — التمدد الحضري صعب يتراجع."
+        },
+        {
+          "id": "c1-27-p2",
+          "type": "type_word",
+          "cue": "كثافة",
+          "answer": "density",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 7 حروف",
+          "why": "«density» معناها «كثافة». مثال: Higher density can reduce costs. — الكثافة الأعلى تقدر تقلل التكاليف."
+        },
+        {
+          "id": "c1-27-p3",
+          "type": "spell",
+          "cue": "تنقل يومي",
+          "word": "commute",
+          "answer": "commute",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "commute تتهجّى C-O-M-M-U-T-E. فيها حرف مكرر، نطقه مرتين: M."
+        },
+        {
+          "id": "c1-27-p4",
+          "type": "translate",
+          "cue": "الكثافة الأعلى تقدر تقلل التكاليف.",
+          "answer": "Higher density can reduce costs.",
+          "accepted": [
+            "Higher density can reduce costs"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Higher density can reduce costs.» — يعني: «الكثافة الأعلى تقدر تقلل التكاليف.»"
+        }
+      ]
     },
     {
       "title": "الدبلوماسية والعلاقات",
@@ -5685,7 +6792,48 @@
             "البيان ما وصلش لحد الاعتذار، بس يعترف بالقلق."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-28-p1",
+          "type": "type_word",
+          "cue": "مفاوضات",
+          "answer": "negotiation",
+          "accepted": [],
+          "hint": "تبدأ بـ N وفيها 11 حروف",
+          "why": "«negotiation» معناها «مفاوضات». مثال: Negotiations lasted three weeks. — المفاوضات خذت ثلاث أسابيع."
+        },
+        {
+          "id": "c1-28-p2",
+          "type": "type_word",
+          "cue": "معاهدة",
+          "answer": "treaty",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 6 حروف",
+          "why": "«treaty» معناها «معاهدة». مثال: The treaty was signed in 1995. — المعاهدة اتوقعت في 1995."
+        },
+        {
+          "id": "c1-28-p3",
+          "type": "spell",
+          "cue": "سيادة",
+          "word": "sovereignty",
+          "answer": "sovereignty",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "sovereignty تتهجّى S-O-V-E-R-E-I-G-N-T-Y. فيها حرف مكرر، نطقه مرتين: E."
+        },
+        {
+          "id": "c1-28-p4",
+          "type": "translate",
+          "cue": "الوسيط اقترح حل وسط.",
+          "answer": "The mediator proposed a compromise.",
+          "accepted": [
+            "The mediator proposed a compromise"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The mediator proposed a compromise.» — يعني: «الوسيط اقترح حل وسط.»"
+        }
+      ]
     },
     {
       "title": "القراءة النقدية",
@@ -5826,7 +6974,7 @@
           "en": "inference",
           "ar": "استنتاج",
           "example": "That inference is too strong.",
-          "exAr": "هذا الاستنتاج قوي بزاف.",
+          "exAr": "هذا الاستنتاج قوي هلبا.",
           "category": "كلمات مهمة"
         },
         {
@@ -5888,7 +7036,48 @@
             "أوسع من الأدلة، مع إن النبرة متزنة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-29-p1",
+          "type": "type_word",
+          "cue": "أساس منطقي",
+          "answer": "underpinning",
+          "accepted": [],
+          "hint": "تبدأ بـ U وفيها 12 حروف",
+          "why": "«underpinning» معناها «أساس منطقي». مثال: The underpinning of the argument is weak. — الأساس المنطقي للحجة ضعيف."
+        },
+        {
+          "id": "c1-29-p2",
+          "type": "type_word",
+          "cue": "جدلي",
+          "answer": "polemical",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 9 حروف",
+          "why": "«polemical» معناها «جدلي». مثال: The tone is polemical. — النبرة جدلية."
+        },
+        {
+          "id": "c1-29-p3",
+          "type": "spell",
+          "cue": "ادعاء / زعم",
+          "word": "contention",
+          "answer": "contention",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "contention تتهجّى C-O-N-T-E-N-T-I-O-N. فيها حرف مكرر، نطقه مرتين: N، O، T."
+        },
+        {
+          "id": "c1-29-p4",
+          "type": "translate",
+          "cue": "الادعاء الأساسي عليه نقاش.",
+          "answer": "The main contention is debatable.",
+          "accepted": [
+            "The main contention is debatable"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The main contention is debatable.» — يعني: «الادعاء الأساسي عليه نقاش.»"
+        }
+      ]
     },
     {
       "title": "مراجعة C1",
@@ -6091,7 +7280,48 @@
             "لو البيانات اتحققت، كان اتنبّه له بكري."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "c1-30-p1",
+          "type": "type_word",
+          "cue": "دقة منهجية",
+          "answer": "rigour",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 6 حروف",
+          "why": "«rigour» معناها «دقة منهجية». مثال: The analysis lacks rigour. — التحليل ينقصه دقة منهجية."
+        },
+        {
+          "id": "c1-30-p2",
+          "type": "type_word",
+          "cue": "قابل للتنفيذ",
+          "answer": "workable",
+          "accepted": [],
+          "hint": "تبدأ بـ W وفيها 8 حروف",
+          "why": "«workable» معناها «قابل للتنفيذ». مثال: The proposal is workable. — الاقتراح قابل للتنفيذ."
+        },
+        {
+          "id": "c1-30-p3",
+          "type": "spell",
+          "cue": "بشرط",
+          "word": "provided",
+          "answer": "provided",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "provided تتهجّى P-R-O-V-I-D-E-D. فيها حرف مكرر، نطقه مرتين: D."
+        },
+        {
+          "id": "c1-30-p4",
+          "type": "translate",
+          "cue": "عبرت على المشكلة بوضوح.",
+          "answer": "She articulated the problem well.",
+          "accepted": [
+            "She articulated the problem well"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «She articulated the problem well.» — يعني: «عبرت على المشكلة بوضوح.»"
+        }
+      ]
     }
   ]
 }

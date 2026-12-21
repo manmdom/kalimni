@@ -46,6 +46,8 @@ def collect(only=None):
             for line in lesson["dialogue"]["lines"]:
                 texts.append(line[0])
             for w in lesson["words"]:
+                # The vocabulary card and the word of the day speak the bare word.
+                texts.append(w["en"])
                 texts.append(w["example"])
             for pat in lesson.get("patterns", []):
                 texts.append(pat["en"])
@@ -53,7 +55,9 @@ def collect(only=None):
     seen, out = set(), []
     for t in texts:
         t = t.strip()
-        if not t or t in seen:
+        # Placeholders ({{NAME_EN}}, {{SPELL}}) are filled with the learner's own
+        # name at runtime, so a pre-generated file could never match the hash.
+        if not t or t in seen or "{{" in t:
             continue
         seen.add(t)
         out.append(t)

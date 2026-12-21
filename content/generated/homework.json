@@ -7,7 +7,7 @@
    "options": [
     "الأبجدية الإنجليزية فيها 26 حرفاً.",
     "كيف تنطق هذي الكلمة؟",
-    "الـe في name ما تنطقش."
+    "حرف «e» في «name» ما ينطقش."
    ],
    "answer": "كيف تنطق هذي الكلمة؟",
    "why": "«pronounce» = ينطق"
@@ -36,12 +36,12 @@
     "of"
    ],
    "answer": "sound",
-   "why": "الجملة كاملة: «The sound of B is \"b\"» — صوت B هو «ب». «sound» = صوت"
+   "why": "الجملة كاملة: «The sound of B is \"b\"» — صوت «B» هو /b/. «sound» = صوت"
   },
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "كلمة letter فيها مقطعين.",
+   "sentence": "كلمة «letter» فيها مقطعين.",
    "options": [
     "The English alphabet has 26 letters.",
     "The sound of B is \"b\".",
@@ -74,7 +74,7 @@
     "B"
    ],
    "answer": "letter",
-   "why": "الجملة كاملة: «The letter B is easy» — الحرف B سهل. «letter» = حرف"
+   "why": "الجملة كاملة: «The letter B is easy» — الحرف «B» سهل. «letter» = حرف"
   }
  ],
  "الحرف الكبير والصغير": [
@@ -84,11 +84,11 @@
    "sentence": "Yes, I am.",
    "options": [
     "استعمل حرف كبير لأول حرف.",
-    "ما تنساش الفاصلة العلوية في don't.",
-    "فاصلة بعد yes، وبعدها نكمل الجملة"
+    "ما تنساش الفاصلة العلوية في «don't».",
+    "فاصلة بعد «yes»، وبعدها نكمل الجملة"
    ],
-   "answer": "فاصلة بعد yes، وبعدها نكمل الجملة",
-   "why": "النقطة (.) تنهي الجملة العادية، وعلامة السؤال (?) تنهي السؤال. الفاصلة (,) وقفة قصيرة: بعد yes وno، وبين عناصر القائمة. الجملة اللي بعد النقطة أو علامة السؤال تبدأ بحرف كبير."
+   "answer": "فاصلة بعد «yes»، وبعدها نكمل الجملة",
+   "why": "النقطة (.) تنهي الجملة العادية، وعلامة السؤال (?) تنهي السؤال. الفاصلة (,) وقفة قصيرة: بعد «yes» و«no»، وبين عناصر القائمة. الجملة اللي بعد النقطة أو علامة السؤال تبدأ بحرف كبير."
   },
   {
    "type": "order",
@@ -115,7 +115,7 @@
     "comma"
    ],
    "answer": "comma",
-   "why": "الجملة كاملة: «Add a comma after \"yes\"» — زيد فاصلة بعد yes. «comma» = فاصلة"
+   "why": "الجملة كاملة: «Add a comma after \"yes\"» — زيد فاصلة بعد «yes». «comma» = فاصلة"
   },
   {
    "type": "choice",
@@ -159,7 +159,7 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "ما تنساش الفاصلة العلوية في don't.",
+   "sentence": "ما تنساش الفاصلة العلوية في «don't».",
    "options": [
     "Use an exclamation mark for strong feelings.",
     "The rest of the word is lowercase.",
@@ -206,7 +206,7 @@
     "of"
    ],
    "answer": "S-A-L-E-M",
-   "why": "الجملة كاملة: «The spelling of Salem is S-A-L-E-M» — تهجّي Salem هو S-A-L-E-M. «spelling» = التهجّي"
+   "why": "الجملة كاملة: «The spelling of Salem is S-A-L-E-M» — تهجّي «Salem» هو «S-A-L-E-M». «spelling» = التهجّي"
   },
   {
    "type": "choice",
@@ -358,7 +358,7 @@
     "أنا بخير، شكراً."
    ],
    "answer": "أنا بخير، شكراً.",
-   "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+   "why": "«How are you?» سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: «I'm fine, thank you» أو «I'm good, thanks.» وبعدها ترجع السؤال: «And you?» عشان ما توقف المحادثة."
   },
   {
    "type": "order",
@@ -370,7 +370,7 @@
     "Nice"
    ],
    "answer": "Nice to meet you",
-   "why": "Nice to meet you تقال أول مرة تقابل فيها شخص. الرد عليها Nice to meet you too. لما تفارق تقول See you أو Goodbye، وSee you tomorrow إذا بتشوفه بكرة."
+   "why": "«Nice to meet you» تقال أول مرة تقابل فيها شخص. الرد عليها «Nice to meet you too.» لما تفارق تقول «See you» أو «Goodbye»، و«See you tomorrow» إذا بتشوفه بكرة."
   },
   {
    "type": "fill",
@@ -382,7 +382,7 @@
     "And"
    ],
    "answer": "thanks",
-   "why": "الجملة كاملة: «Not bad, thanks. And you» — ما بأس، شكراً. وأنت. How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+   "why": "الجملة كاملة: «Not bad, thanks. And you» — ما بأس، شكراً. وأنت. «How are you?» سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: «I'm fine, thank you» أو «I'm good, thanks.» وبعدها ترجع السؤال: «And you?» عشان ما توقف المحادثة."
   },
   {
    "type": "choice",
@@ -394,7 +394,7 @@
     "Nice to meet you too."
    ],
    "answer": "Nice to meet you too.",
-   "why": "Nice to meet you تقال أول مرة تقابل فيها شخص. الرد عليها Nice to meet you too. لما تفارق تقول See you أو Goodbye، وSee you tomorrow إذا بتشوفه بكرة."
+   "why": "«Nice to meet you» تقال أول مرة تقابل فيها شخص. الرد عليها «Nice to meet you too.» لما تفارق تقول «See you» أو «Goodbye»، و«See you tomorrow» إذا بتشوفه بكرة."
   },
   {
    "type": "order",
@@ -405,7 +405,7 @@
     "tomorrow"
    ],
    "answer": "See you tomorrow",
-   "why": "Nice to meet you تقال أول مرة تقابل فيها شخص. الرد عليها Nice to meet you too. لما تفارق تقول See you أو Goodbye، وSee you tomorrow إذا بتشوفه بكرة."
+   "why": "«Nice to meet you» تقال أول مرة تقابل فيها شخص. الرد عليها «Nice to meet you too.» لما تفارق تقول «See you» أو «Goodbye»، و«See you tomorrow» إذا بتشوفه بكرة."
   },
   {
    "type": "fill",
@@ -429,7 +429,7 @@
     "Hello, my name is Ali."
    ],
    "answer": "How are you?",
-   "why": "How are you? سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: I'm fine, thank you أو I'm good, thanks. وبعدها ترجع السؤال: And you? عشان ما توقف المحادثة."
+   "why": "«How are you?» سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: «I'm fine, thank you» أو «I'm good, thanks.» وبعدها ترجع السؤال: «And you?» عشان ما توقف المحادثة."
   }
  ],
  "من أنا؟": [
@@ -443,7 +443,7 @@
     "هو مش طبيب."
    ],
    "answer": "أنت من ليبيا؟",
-   "why": "في السؤال نقلب: فعل be يجي قبل الضمير. Are you...? Is she...? والجواب القصير يعيد نفس الفعل: Yes, I am. No, she isn't. ما نجاوبوش بـ yes بس."
+   "why": "في السؤال نقلب: فعل «be» يجي قبل الضمير. «Are you...?» «Is she...?» والجواب القصير يعيد نفس الفعل: «Yes, I am.» «No, she isn't.» ما نجاوبوش بـ «yes» بس."
   },
   {
    "type": "order",
@@ -455,7 +455,7 @@
     "I'm"
    ],
    "answer": "I'm not from Egypt",
-   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+   "why": "النفي بسيط: زيد «not» بعد فعل «be». «I'm not»، «he isn't» («is not»)، «they aren't» («are not»). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
   },
   {
    "type": "fill",
@@ -467,7 +467,7 @@
     "doctor"
    ],
    "answer": "doctor",
-   "why": "الجملة كاملة: «She is a doctor» — هي طبيبة. فعل be يتغير مع الضمير: I am، you are، he/she/it is، we/they are. في الكلام نختصره: I'm، you're، he's، she's. ما نقولش I is ولا he are."
+   "why": "الجملة كاملة: «She is a doctor» — هي طبيبة. فعل «be» يتغير مع الضمير: «I am»، «you are»، «he/she/it is»، «we/they are.» في الكلام نختصره: «I'm»، «you're»، «he's»، «she's». ما نقولش «I is» ولا «he are.»"
   },
   {
    "type": "choice",
@@ -479,7 +479,7 @@
     "He isn't a doctor."
    ],
    "answer": "He isn't a doctor.",
-   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+   "why": "النفي بسيط: زيد «not» بعد فعل «be». «I'm not»، «he isn't» («is not»)، «they aren't» («are not»). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
   },
   {
    "type": "order",
@@ -491,7 +491,7 @@
     "Is"
    ],
    "answer": "Is he a student",
-   "why": "في السؤال نقلب: فعل be يجي قبل الضمير. Are you...? Is she...? والجواب القصير يعيد نفس الفعل: Yes, I am. No, she isn't. ما نجاوبوش بـ yes بس."
+   "why": "في السؤال نقلب: فعل «be» يجي قبل الضمير. «Are you...?» «Is she...?» والجواب القصير يعيد نفس الفعل: «Yes, I am.» «No, she isn't.» ما نجاوبوش بـ «yes» بس."
   },
   {
    "type": "fill",
@@ -503,7 +503,7 @@
     "friend"
    ],
    "answer": "friend",
-   "why": "الجملة كاملة: «You are my friend» — أنت صاحبي. فعل be يتغير مع الضمير: I am، you are، he/she/it is، we/they are. في الكلام نختصره: I'm، you're، he's، she's. ما نقولش I is ولا he are."
+   "why": "الجملة كاملة: «You are my friend» — أنت صاحبي. فعل «be» يتغير مع الضمير: «I am»، «you are»، «he/she/it is»، «we/they are.» في الكلام نختصره: «I'm»، «you're»، «he's»، «she's». ما نقولش «I is» ولا «he are.»"
   },
   {
    "type": "choice",
@@ -515,7 +515,7 @@
     "They aren't here."
    ],
    "answer": "They aren't here.",
-   "why": "النفي بسيط: زيد not بعد فعل be. I'm not، he isn't (is not)، they aren't (are not). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
+   "why": "النفي بسيط: زيد «not» بعد فعل «be». «I'm not»، «he isn't» («is not»)، «they aren't» («are not»). الاختصار هو اللي تسمعه في الكلام أكثر من الشكل الكامل."
   }
  ],
  "الأرقام والسن": [
@@ -529,7 +529,7 @@
     "شن رقم تلفونك؟"
    ],
    "answer": "13، 14، 15",
-   "why": "الأرقام من 13 لـ19 تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: twenty-one."
+   "why": "الأرقام من 13 لـ19 تنتهي بـ«-teen»، والعشرات تنتهي بـ«-ty: thirteen / thirty.» الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: «twenty-one»."
   },
   {
    "type": "order",
@@ -541,7 +541,7 @@
     "seven,"
    ],
    "answer": "seven, eight, nine, ten",
-   "why": "أول اثنعش رقم تحفظهم بالسمع. انتبه: three فيها صوت «ث»، وeight ما فيها صوت «غ»: تنطق «إيت». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار."
+   "why": "أول اثنعش رقم تحفظهم بالسمع. انتبه: «three» /θriː/ فيها صوت /θ/ («ث»)، و«eight» /eɪt/ ما فيها صوت «غ». راجعهم بصوت عالي، الأرقام تُحفظ بالتكرار."
   },
   {
    "type": "fill",
@@ -553,7 +553,7 @@
     "ninety-nine,"
    ],
    "answer": "ninety-nine",
-   "why": "الجملة كاملة: «twenty-one, ninety-nine, one hundred» — 21، 99، 100. الأرقام من 13 لـ19 تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: twenty-one."
+   "why": "الجملة كاملة: «twenty-one, ninety-nine, one hundred» — 21، 99، 100. الأرقام من 13 لـ19 تنتهي بـ«-teen»، والعشرات تنتهي بـ«-ty: thirteen / thirty.» الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: «twenty-one»."
   },
   {
    "type": "choice",
@@ -565,7 +565,7 @@
     "He is thirty-five."
    ],
    "answer": "He is thirty-five.",
-   "why": "السؤال عن السن ثابت: How old are you? والجواب I'm + الرقم، وتزيد years old إذا تحب. ما تقولش How many years you have؟ — هذي ترجمة حرفية ما تنفع."
+   "why": "السؤال عن السن ثابت: «How old are you?» والجواب «I'm» + الرقم، وتزيد «years old» إذا تحب. ما تقولش «How many years you have»؟ — هذي ترجمة حرفية ما تنفع."
   },
   {
    "type": "order",
@@ -576,7 +576,7 @@
     "twenty,"
    ],
    "answer": "twenty, thirty, forty",
-   "why": "الأرقام من 13 لـ19 تنتهي بـ-teen، والعشرات تنتهي بـ-ty: thirteen / thirty. الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: twenty-one."
+   "why": "الأرقام من 13 لـ19 تنتهي بـ«-teen»، والعشرات تنتهي بـ«-ty: thirteen / thirty.» الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: «twenty-one»."
   },
   {
    "type": "fill",
@@ -588,7 +588,7 @@
     "How"
    ],
    "answer": "How",
-   "why": "الجملة كاملة: «How old are you» — كم عمرك. السؤال عن السن ثابت: How old are you? والجواب I'm + الرقم، وتزيد years old إذا تحب. ما تقولش How many years you have؟ — هذي ترجمة حرفية ما تنفع."
+   "why": "الجملة كاملة: «How old are you» — كم عمرك. السؤال عن السن ثابت: «How old are you?» والجواب «I'm» + الرقم، وتزيد «years old» إذا تحب. ما تقولش «How many years you have»؟ — هذي ترجمة حرفية ما تنفع."
   },
   {
    "type": "choice",
@@ -600,7 +600,7 @@
     "twenty, thirty, forty"
    ],
    "answer": "I'm twenty-nine years old.",
-   "why": "السؤال عن السن ثابت: How old are you? والجواب I'm + الرقم، وتزيد years old إذا تحب. ما تقولش How many years you have؟ — هذي ترجمة حرفية ما تنفع."
+   "why": "السؤال عن السن ثابت: «How old are you?» والجواب «I'm» + الرقم، وتزيد «years old» إذا تحب. ما تقولش «How many years you have»؟ — هذي ترجمة حرفية ما تنفع."
   }
  ],
  "الألوان والأشياء": [
@@ -614,7 +614,7 @@
     "هذا كتاب أخضر."
    ],
    "answer": "هذه تفاحة.",
-   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+   "why": "«this» للقريب و«that» للبعيد. «a» قبل الكلمة اللي تبدأ بصوت ساكن، و«an» قبل الصوت المتحرك: «a book»، «an apple»، «an hour» (حرف «h» في «hour» ما ينطقش: /ˈaʊə(r)/)."
   },
   {
    "type": "order",
@@ -625,7 +625,7 @@
     "black,"
    ],
    "answer": "black, white, yellow",
-   "why": "اللون يجي قبل الاسم: a red car، ما نقولش a car red. وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
+   "why": "اللون يجي قبل الاسم: «a red car»، ما نقولش «a car red.» وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
   },
   {
    "type": "fill",
@@ -637,7 +637,7 @@
     "That"
    ],
    "answer": "That",
-   "why": "الجملة كاملة: «That is a car» — تلك عربية (بعيدة). this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+   "why": "الجملة كاملة: «That is a car» — تلك عربية (بعيدة). «this» للقريب و«that» للبعيد. «a» قبل الكلمة اللي تبدأ بصوت ساكن، و«an» قبل الصوت المتحرك: «a book»، «an apple»، «an hour» (حرف «h» في «hour» ما ينطقش: /ˈaʊə(r)/)."
   },
   {
    "type": "choice",
@@ -649,7 +649,7 @@
     "This is a pen."
    ],
    "answer": "What colour are your shoes?",
-   "why": "السؤال عن اللون: What colour is this? والجواب It is + اللون. مع الجمع نستخدم are: What colour are they?"
+   "why": "السؤال عن اللون: «What colour is this?» والجواب «It is» + اللون. مع الجمع نستخدم «are: What colour are they?»"
   },
   {
    "type": "order",
@@ -661,7 +661,7 @@
     "This"
    ],
    "answer": "This is a pen",
-   "why": "this للقريب وthat للبعيد. a قبل الكلمة اللي تبدأ بصوت ساكن، وan قبل الصوت المتحرك: a book، an apple، an hour (لأن h ما تنطق)."
+   "why": "«this» للقريب و«that» للبعيد. «a» قبل الكلمة اللي تبدأ بصوت ساكن، و«an» قبل الصوت المتحرك: «a book»، «an apple»، «an hour» (حرف «h» في «hour» ما ينطقش: /ˈaʊə(r)/)."
   },
   {
    "type": "fill",
@@ -673,7 +673,7 @@
     "is"
    ],
    "answer": "colour",
-   "why": "الجملة كاملة: «What colour is this» — شن لون هذا. السؤال عن اللون: What colour is this? والجواب It is + اللون. مع الجمع نستخدم are: What colour are they?"
+   "why": "الجملة كاملة: «What colour is this» — شن لون هذا. السؤال عن اللون: «What colour is this?» والجواب «It is» + اللون. مع الجمع نستخدم «are: What colour are they?»"
   },
   {
    "type": "choice",
@@ -685,7 +685,7 @@
     "This is an apple."
    ],
    "answer": "brown, grey, orange",
-   "why": "اللون يجي قبل الاسم: a red car، ما نقولش a car red. وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
+   "why": "اللون يجي قبل الاسم: «a red car»، ما نقولش «a car red.» وفي العربي نقول «عربية حمرا» فالترتيب مختلف، وهذي من أشهر أخطاء المبتدئ."
   }
  ],
  "البلدان والجنسيات": [
@@ -699,7 +699,7 @@
     "أنا من ليبيا."
    ],
    "answer": "أنا من ليبيا.",
-   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+   "why": "السؤال «Where are you from?» والجواب «I'm from» + البلد. انتبه: «from» تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
   },
   {
    "type": "order",
@@ -711,7 +711,7 @@
     "She"
    ],
    "answer": "She is from Egypt",
-   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+   "why": "السؤال «Where are you from?» والجواب «I'm from» + البلد. انتبه: «from» تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
   },
   {
    "type": "fill",
@@ -723,7 +723,7 @@
     "from"
    ],
    "answer": "Tunisia",
-   "why": "الجملة كاملة: «Is she from Tunisia» — هي من تونس. نفس قاعدة فعل be: السؤال يبدأ بـIs/Are، والجواب القصير يرجع نفس الفعل. لاحظ إن الجنسية تجي بعد be مباشرة: She is Libyan."
+   "why": "الجملة كاملة: «Is she from Tunisia» — هي من تونس. نفس قاعدة فعل «be»: السؤال يبدأ بـ«Is/Are»، والجواب القصير يرجع نفس الفعل. لاحظ إن الجنسية تجي بعد «be» مباشرة: «She is Libyan.»"
   },
   {
    "type": "choice",
@@ -735,7 +735,7 @@
     "He is my friend."
    ],
    "answer": "Are they Libyan?",
-   "why": "نفس قاعدة فعل be: السؤال يبدأ بـIs/Are، والجواب القصير يرجع نفس الفعل. لاحظ إن الجنسية تجي بعد be مباشرة: She is Libyan."
+   "why": "نفس قاعدة فعل «be»: السؤال يبدأ بـ«Is/Are»، والجواب القصير يرجع نفس الفعل. لاحظ إن الجنسية تجي بعد «be» مباشرة: «She is Libyan.»"
   },
   {
    "type": "order",
@@ -747,7 +747,7 @@
     "Where"
    ],
    "answer": "Where are you from",
-   "why": "السؤال Where are you from? والجواب I'm from + البلد. انتبه: from تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
+   "why": "السؤال «Where are you from?» والجواب «I'm from» + البلد. انتبه: «from» تنطق «فرُم» خفيفة، وليست «فروم» بواو طويلة."
   },
   {
    "type": "fill",
@@ -785,7 +785,7 @@
     "هذي أختك؟"
    ],
    "answer": "هذي أختك؟",
-   "why": "my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+   "why": "«my» لي، «your» لك، «his» له، «her» لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: «my brother» و«my sister»، نفس الكلمة."
   },
   {
    "type": "order",
@@ -797,7 +797,7 @@
     "I"
    ],
    "answer": "I have two brothers",
-   "why": "have مع I/you/we/they، وhas مع he/she/it. السؤال Do you have...? والجواب Yes, I do / No, I don't. الأعداد تجي قبل الاسم: two brothers."
+   "why": "«have» مع «I/you/we/they»، و«has» مع «he/she/it». السؤال «Do you have...?» والجواب «Yes, I do / No, I don't.» الأعداد تجي قبل الاسم: «two brothers.»"
   },
   {
    "type": "fill",
@@ -809,7 +809,7 @@
     "Her"
    ],
    "answer": "name",
-   "why": "الجملة كاملة: «Her name is Sara» — اسمها سارة. my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+   "why": "الجملة كاملة: «Her name is Sara» — اسمها سارة. «my» لي، «your» لك، «his» له، «her» لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: «my brother» و«my sister»، نفس الكلمة."
   },
   {
    "type": "choice",
@@ -821,7 +821,7 @@
     "She has one son."
    ],
    "answer": "She has one son.",
-   "why": "have مع I/you/we/they، وhas مع he/she/it. السؤال Do you have...? والجواب Yes, I do / No, I don't. الأعداد تجي قبل الاسم: two brothers."
+   "why": "«have» مع «I/you/we/they»، و«has» مع «he/she/it». السؤال «Do you have...?» والجواب «Yes, I do / No, I don't.» الأعداد تجي قبل الاسم: «two brothers.»"
   },
   {
    "type": "order",
@@ -833,7 +833,7 @@
     "Do"
    ],
    "answer": "Do you have sisters",
-   "why": "have مع I/you/we/they، وhas مع he/she/it. السؤال Do you have...? والجواب Yes, I do / No, I don't. الأعداد تجي قبل الاسم: two brothers."
+   "why": "«have» مع «I/you/we/they»، و«has» مع «he/she/it». السؤال «Do you have...?» والجواب «Yes, I do / No, I don't.» الأعداد تجي قبل الاسم: «two brothers.»"
   },
   {
    "type": "fill",
@@ -845,7 +845,7 @@
     "This"
    ],
    "answer": "father",
-   "why": "الجملة كاملة: «This is my father» — هذا أبوي. my لي، your لك، his له، her لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: my brother وmy sister، نفس الكلمة."
+   "why": "الجملة كاملة: «This is my father» — هذا أبوي. «my» لي، «your» لك، «his» له، «her» لها. هذي كلمات الملكية وما تتغير مع الاسم اللي بعدها: «my brother» و«my sister»، نفس الكلمة."
   },
   {
    "type": "choice",
@@ -871,7 +871,7 @@
     "كم الساعة؟"
    ],
    "answer": "أبريل، مايو، يونيو",
-   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: «October»، «November»، «December». نقول «in» + الشهر: «in December»، و«on» + التاريخ: «on 20 December.»"
   },
   {
    "type": "order",
@@ -882,7 +882,7 @@
     "February,"
    ],
    "answer": "January, February, March",
-   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: «October»، «November»، «December». نقول «in» + الشهر: «in December»، و«on» + التاريخ: «on 20 December.»"
   },
   {
    "type": "fill",
@@ -894,7 +894,7 @@
     "past"
    ],
    "answer": "It's",
-   "why": "الجملة كاملة: «It's half past six» — الساعة ستة ونص. o'clock لما تكون الساعة بالضبط. half past = والنص. quarter past = والربع، quarter to = إلا ربع. نقول at + الوقت: at seven o'clock."
+   "why": "الجملة كاملة: «It's half past six» — الساعة ستة ونص. «o'clock» لما تكون الساعة بالضبط. «half past» = والنص. «quarter past» = والربع، «quarter to» = إلا ربع. نقول «at» + الوقت: «at seven o'clock.»"
   },
   {
    "type": "choice",
@@ -906,7 +906,7 @@
     "January, February, March"
    ],
    "answer": "What time is it?",
-   "why": "o'clock لما تكون الساعة بالضبط. half past = والنص. quarter past = والربع، quarter to = إلا ربع. نقول at + الوقت: at seven o'clock."
+   "why": "«o'clock» لما تكون الساعة بالضبط. «half past» = والنص. «quarter past» = والربع، «quarter to» = إلا ربع. نقول «at» + الوقت: «at seven o'clock.»"
   },
   {
    "type": "order",
@@ -917,7 +917,7 @@
     "July,"
    ],
    "answer": "July, August, September",
-   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: October، November، December. نقول in + الشهر: in December، وon + التاريخ: on 20 December."
+   "why": "اثنا عشر شهراً، كلها تبدأ بحرف كبير. الباقي: «October»، «November»، «December». نقول «in» + الشهر: «in December»، و«on» + التاريخ: «on 20 December.»"
   },
   {
    "type": "fill",
@@ -941,7 +941,7 @@
     "It's seven o'clock."
    ],
    "answer": "It's seven o'clock.",
-   "why": "o'clock لما تكون الساعة بالضبط. half past = والنص. quarter past = والربع، quarter to = إلا ربع. نقول at + الوقت: at seven o'clock."
+   "why": "«o'clock» لما تكون الساعة بالضبط. «half past» = والنص. «quarter past» = والربع، «quarter to» = إلا ربع. نقول «at» + الوقت: «at seven o'clock.»"
   }
  ],
  "في المقهى": [
@@ -955,7 +955,7 @@
     "ممكن شاي، لو سمحت؟"
    ],
    "answer": "ممكن شاي، لو سمحت؟",
-   "why": "I'd like معناها «نبي» بأدب، وهي أرقى من I want. معناها I would like. الـplease تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
+   "why": "«I'd like» معناها «نبي» بأدب، وهي أرقى من «I want.» معناها «I would like.» الـ«please» تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
   },
   {
    "type": "order",
@@ -968,7 +968,7 @@
     "glass"
    ],
    "answer": "A glass of water, please",
-   "why": "I'd like معناها «نبي» بأدب، وهي أرقى من I want. معناها I would like. الـplease تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
+   "why": "«I'd like» معناها «نبي» بأدب، وهي أرقى من «I want.» معناها «I would like.» الـ«please» تجي في الآخر دائماً، وهي اللي تخلي الطلب مؤدب."
   },
   {
    "type": "fill",
@@ -980,7 +980,7 @@
     "two"
    ],
    "answer": "coffee",
-   "why": "الجملة كاملة: «One coffee and two teas, please» — قهوة واحدة وشايين، لو سمحت. with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
+   "why": "الجملة كاملة: «One coffee and two teas, please» — قهوة واحدة وشايين، لو سمحت. «with» = مع، «without» = بلا. الجمع: «tea» تصير «teas»، و«coffee» عادةً ما تُجمع في الطلب. نقول «two teas» بس، أو «two cups of tea.»"
   },
   {
    "type": "choice",
@@ -992,7 +992,7 @@
     "The cafe is next to the bank."
    ],
    "answer": "Without sugar, please.",
-   "why": "with = مع، without = بلا. الجمع: tea تصير teas، وcoffee عادةً ما تُجمع في الطلب. نقول two teas بس، أو two cups of tea."
+   "why": "«with» = مع، «without» = بلا. الجمع: «tea» تصير «teas»، و«coffee» عادةً ما تُجمع في الطلب. نقول «two teas» بس، أو «two cups of tea.»"
   },
   {
    "type": "order",
@@ -1005,7 +1005,7 @@
     "you"
    ],
    "answer": "Here you are. Thank you",
-   "why": "لما تعطي فلوس تقول Here you are. ولما تاخذ شي من حد تقول Thank you. الحساب في المطعم يسمى the bill، وفي المقهى عادةً تدفع عند الكاشير."
+   "why": "لما تعطي فلوس تقول «Here you are.» ولما تاخذ شي من حد تقول «Thank you.» الحساب في المطعم يسمى «the bill»، وفي المقهى عادةً تدفع عند الكاشير."
   },
   {
    "type": "fill",
@@ -1017,7 +1017,7 @@
     "much"
    ],
    "answer": "much",
-   "why": "الجملة كاملة: «How much is it» — بكم. لما تعطي فلوس تقول Here you are. ولما تاخذ شي من حد تقول Thank you. الحساب في المطعم يسمى the bill، وفي المقهى عادةً تدفع عند الكاشير."
+   "why": "الجملة كاملة: «How much is it» — بكم. لما تعطي فلوس تقول «Here you are.» ولما تاخذ شي من حد تقول «Thank you.» الحساب في المطعم يسمى «the bill»، وفي المقهى عادةً تدفع عند الكاشير."
   },
   {
    "type": "choice",
@@ -1029,7 +1029,7 @@
     "Coffee with milk, please."
    ],
    "answer": "It's five dinars.",
-   "why": "لما تعطي فلوس تقول Here you are. ولما تاخذ شي من حد تقول Thank you. الحساب في المطعم يسمى the bill، وفي المقهى عادةً تدفع عند الكاشير."
+   "why": "لما تعطي فلوس تقول «Here you are.» ولما تاخذ شي من حد تقول «Thank you.» الحساب في المطعم يسمى «the bill»، وفي المقهى عادةً تدفع عند الكاشير."
   }
  ],
  "الأسعار والأعداد": [
@@ -1043,7 +1043,7 @@
     "80، 90، 100"
    ],
    "answer": "50، 60، 70",
-   "why": "العشرات كلها تنتهي بـ-ty، والفرق بينها في البداية فقط. المركب مثل 25 = twenty-five، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
+   "why": "العشرات كلها تنتهي بـ«-ty»، والفرق بينها في البداية فقط. المركب مثل 25 = «twenty-five»، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
   },
   {
    "type": "order",
@@ -1055,7 +1055,7 @@
     "How"
    ],
    "answer": "How much is this",
-   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+   "why": "«How much» للشي الواحد والسعر. «How many» للعدد: «How many books?» لاحظ إن السعر يجي بعد «It's»، وليس بعد «is it.»"
   },
   {
    "type": "fill",
@@ -1067,7 +1067,7 @@
     "one"
    ],
    "answer": "cheap",
-   "why": "الجملة كاملة: «This one is cheap» — هذا رخيص. cheap رخيص، expensive غالي. للمقارنة نزيد -er: cheaper. very تجي قبل الصفة: very expensive، وما نجمعهاش مع cheap في نفس الجملة."
+   "why": "الجملة كاملة: «This one is cheap» — هذا رخيص. «cheap» رخيص، «expensive» غالي. للمقارنة نزيد «-er: cheaper.» «very» تجي قبل الصفة: «very expensive»، وما نجمعهاش مع «cheap» في نفس الجملة."
   },
   {
    "type": "choice",
@@ -1079,7 +1079,7 @@
     "Do you have a cheaper one?"
    ],
    "answer": "It's forty-five dinars.",
-   "why": "How much للشي الواحد والسعر. How many للعدد: How many books? لاحظ إن السعر يجي بعد It's، وليس بعد is it."
+   "why": "«How much» للشي الواحد والسعر. «How many» للعدد: «How many books?» لاحظ إن السعر يجي بعد «It's»، وليس بعد «is it.»"
   },
   {
    "type": "order",
@@ -1090,7 +1090,7 @@
     "expensive"
    ],
    "answer": "That's very expensive",
-   "why": "cheap رخيص، expensive غالي. للمقارنة نزيد -er: cheaper. very تجي قبل الصفة: very expensive، وما نجمعهاش مع cheap في نفس الجملة."
+   "why": "«cheap» رخيص، «expensive» غالي. للمقارنة نزيد «-er: cheaper.» «very» تجي قبل الصفة: «very expensive»، وما نجمعهاش مع «cheap» في نفس الجملة."
   },
   {
    "type": "fill",
@@ -1102,7 +1102,7 @@
     "a"
    ],
    "answer": "cheaper",
-   "why": "الجملة كاملة: «Do you have a cheaper one» — عندك واحد أرخص. cheap رخيص، expensive غالي. للمقارنة نزيد -er: cheaper. very تجي قبل الصفة: very expensive، وما نجمعهاش مع cheap في نفس الجملة."
+   "why": "الجملة كاملة: «Do you have a cheaper one» — عندك واحد أرخص. «cheap» رخيص، «expensive» غالي. للمقارنة نزيد «-er: cheaper.» «very» تجي قبل الصفة: «very expensive»، وما نجمعهاش مع «cheap» في نفس الجملة."
   },
   {
    "type": "choice",
@@ -1114,7 +1114,7 @@
     "eighty, ninety, one hundred"
    ],
    "answer": "eighty, ninety, one hundred",
-   "why": "العشرات كلها تنتهي بـ-ty، والفرق بينها في البداية فقط. المركب مثل 25 = twenty-five، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
+   "why": "العشرات كلها تنتهي بـ«-ty»، والفرق بينها في البداية فقط. المركب مثل 25 = «twenty-five»، بشرطة بينهم. راجعها بالعد بصوت عالي عشرة عشرة."
   }
  ],
  "الأشياء اليومية والجمع": [
@@ -1128,7 +1128,7 @@
     "قارورتين ماء، لو سمحت."
    ],
    "answer": "تلك كتبي (بعيدة).",
-   "why": "this للمفرد القريب، these للجمع القريب، that للمفرد البعيد، those للجمع البعيد. مع الجمع نستخدم are، ومع المفرد is."
+   "why": "«this» للمفرد القريب، «these» للجمع القريب، «that» للمفرد البعيد، «those» للجمع البعيد. مع الجمع نستخدم «are»، ومع المفرد «is»."
   },
   {
    "type": "order",
@@ -1140,7 +1140,7 @@
     "These"
    ],
    "answer": "These are my keys",
-   "why": "this للمفرد القريب، these للجمع القريب، that للمفرد البعيد، those للجمع البعيد. مع الجمع نستخدم are، ومع المفرد is."
+   "why": "«this» للمفرد القريب، «these» للجمع القريب، «that» للمفرد البعيد، «those» للجمع البعيد. مع الجمع نستخدم «are»، ومع المفرد «is»."
   },
   {
    "type": "fill",
@@ -1152,7 +1152,7 @@
     "This"
    ],
    "answer": "This",
-   "why": "الجملة كاملة: «This is my key» — هذا مفتاحي (واحد). this للمفرد القريب، these للجمع القريب، that للمفرد البعيد، those للجمع البعيد. مع الجمع نستخدم are، ومع المفرد is."
+   "why": "الجملة كاملة: «This is my key» — هذا مفتاحي (واحد). «this» للمفرد القريب، «these» للجمع القريب، «that» للمفرد البعيد، «those» للجمع البعيد. مع الجمع نستخدم «are»، ومع المفرد «is»."
   },
   {
    "type": "choice",
@@ -1215,7 +1215,7 @@
     "الغرفة صغيرة شوية."
    ],
    "answer": "الغرفة صغيرة شوية.",
-   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+   "why": "«very» تقوّي الصفة، «quite» تخففها شوية، «a little» تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
   },
   {
    "type": "order",
@@ -1228,7 +1228,7 @@
     "It's"
    ],
    "answer": "It's a little cold today",
-   "why": "very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+   "why": "«very» تقوّي الصفة، «quite» تخففها شوية، «a little» تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
   },
   {
    "type": "fill",
@@ -1240,7 +1240,7 @@
     "city"
    ],
    "answer": "It's",
-   "why": "الجملة كاملة: «It's a nice city» — مدينة حلوة. nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is."
+   "why": "الجملة كاملة: «It's a nice city» — مدينة حلوة. «nice» و«good» و«clean» و«beautiful» من أكثر صفات المدح. مع الجمع نستخدم «are: The streets are clean.» ومع المفرد «is»."
   },
   {
    "type": "choice",
@@ -1252,7 +1252,7 @@
     "The streets are clean."
    ],
    "answer": "The streets are clean.",
-   "why": "nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is."
+   "why": "«nice» و«good» و«clean» و«beautiful» من أكثر صفات المدح. مع الجمع نستخدم «are: The streets are clean.» ومع المفرد «is»."
   },
   {
    "type": "order",
@@ -1265,7 +1265,7 @@
     "good"
    ],
    "answer": "The food is very good",
-   "why": "nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is."
+   "why": "«nice» و«good» و«clean» و«beautiful» من أكثر صفات المدح. مع الجمع نستخدم «are: The streets are clean.» ومع المفرد «is»."
   },
   {
    "type": "fill",
@@ -1277,7 +1277,7 @@
     "is"
    ],
    "answer": "very",
-   "why": "الجملة كاملة: «The tea is very hot» — الشاي حار هلبا. very تقوّي الصفة، quite تخففها شوية، a little تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
+   "why": "الجملة كاملة: «The tea is very hot» — الشاي حار هلبا. «very» تقوّي الصفة، «quite» تخففها شوية، «a little» تعني «شوية». كلها تجي قبل الصفة مباشرة، وما تجيش قبل الاسم."
   },
   {
    "type": "choice",
@@ -1303,7 +1303,7 @@
     "نرقد بكري."
    ],
    "answer": "نتفطّر في البيت.",
-   "why": "مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة."
+   "why": "مع «I» الفعل يجي زي ما هو، بلا أي زيادة: «I work»، «I eat.» ما نقولش «I works» ولا «I eating.» الترتيب: «I» + الفعل + باقي الجملة."
   },
   {
    "type": "order",
@@ -1317,7 +1317,7 @@
     "I"
    ],
    "answer": "I go to work by car",
-   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+   "why": "«go to» + مكان: «go to work»، «go to the market.» «by car / by bus / on foot» للمواصلة. «at night» في الليل، «in the morning» في الصبح."
   },
   {
    "type": "fill",
@@ -1329,7 +1329,7 @@
     "tea"
    ],
    "answer": "morning",
-   "why": "الجملة كاملة: «I drink tea in the morning» — نشرب شاي في الصبح. مع I الفعل يجي زي ما هو، بلا أي زيادة: I work، I eat. ما نقولش I works ولا I eating. الترتيب: I + الفعل + باقي الجملة."
+   "why": "الجملة كاملة: «I drink tea in the morning» — نشرب شاي في الصبح. مع «I» الفعل يجي زي ما هو، بلا أي زيادة: «I work»، «I eat.» ما نقولش «I works» ولا «I eating.» الترتيب: «I» + الفعل + باقي الجملة."
   },
   {
    "type": "choice",
@@ -1341,7 +1341,7 @@
     "I study English at night."
    ],
    "answer": "I study English at night.",
-   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+   "why": "«go to» + مكان: «go to work»، «go to the market.» «by car / by bus / on foot» للمواصلة. «at night» في الليل، «in the morning» في الصبح."
   },
   {
    "type": "order",
@@ -1352,7 +1352,7 @@
     "sleep"
    ],
    "answer": "I sleep early",
-   "why": "go to + مكان: go to work، go to the market. by car / by bus / on foot للمواصلة. at night في الليل، in the morning في الصبح."
+   "why": "«go to» + مكان: «go to work»، «go to the market.» «by car / by bus / on foot» للمواصلة. «at night» في الليل، «in the morning» في الصبح."
   },
   {
    "type": "fill",
@@ -1364,7 +1364,7 @@
     "Friday"
    ],
    "answer": "Friday",
-   "why": "الجملة كاملة: «I don't work on Friday» — ما نشتغلش يوم الجمعة. النفي مع I/you/we/they بـdon't + الفعل الأصلي: I don't work. الفعل يرجع بلا أي إضافة بعد don't."
+   "why": "الجملة كاملة: «I don't work on Friday» — ما نشتغلش يوم الجمعة. النفي مع «I/you/we/they» بـ«don't» + الفعل الأصلي: «I don't work.» الفعل يرجع بلا أي إضافة بعد «don't»."
   },
   {
    "type": "choice",
@@ -1376,7 +1376,7 @@
     "I drink tea in the morning."
    ],
    "answer": "I don't drink coffee.",
-   "why": "النفي مع I/you/we/they بـdon't + الفعل الأصلي: I don't work. الفعل يرجع بلا أي إضافة بعد don't."
+   "why": "النفي مع «I/you/we/they» بـ«don't» + الفعل الأصلي: «I don't work.» الفعل يرجع بلا أي إضافة بعد «don't»."
   }
  ],
  "الأوامر والطلبات في الصف": [
@@ -1390,7 +1390,7 @@
     "ممكن تعاوني، لو سمحت؟"
    ],
    "answer": "كيف تقول هذا بالإنجليزي؟",
-   "why": "هذي أهم ثلاث جمل في التعلم. ما تخافش تقولها، لأنها اللي توقف المحادثة وتخلي الطرف الثاني يعاود. What does ... mean? للسؤال عن المعنى."
+   "why": "هذي أهم ثلاث جمل في التعلم. ما تخافش تقولها، لأنها اللي توقف المحادثة وتخلي الطرف الثاني يعاود. «What does» ... «mean»? للسؤال عن المعنى."
   },
   {
    "type": "order",
@@ -1403,7 +1403,7 @@
     "slowly"
    ],
    "answer": "Can you speak more slowly",
-   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+   "why": "«Could you...?» أرقى من «Can you...?» والاثنين ينفعوا. بعد «could you» يجي الفعل بلا «to: Could you repeat?» ما نقولش «Could you to repeat.»"
   },
   {
    "type": "fill",
@@ -1415,7 +1415,7 @@
     "What"
    ],
    "answer": "What",
-   "why": "الجملة كاملة: «What does this word mean» — شن معنى هذي الكلمة. هذي أهم ثلاث جمل في التعلم. ما تخافش تقولها، لأنها اللي توقف المحادثة وتخلي الطرف الثاني يعاود. What does ... mean? للسؤال عن المعنى."
+   "why": "الجملة كاملة: «What does this word mean» — شن معنى هذي الكلمة. هذي أهم ثلاث جمل في التعلم. ما تخافش تقولها، لأنها اللي توقف المحادثة وتخلي الطرف الثاني يعاود. «What does» ... «mean»? للسؤال عن المعنى."
   },
   {
    "type": "choice",
@@ -1427,7 +1427,7 @@
     "Listen and repeat."
    ],
    "answer": "Write your name.",
-   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
+   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: «Open, Close, Listen, Write.» ما نقولش «You open.» وكلمة «please» تخلي الأمر مؤدب: «Open your book, please.»"
   },
   {
    "type": "order",
@@ -1438,7 +1438,7 @@
     "and"
    ],
    "answer": "Listen and repeat",
-   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: Open, Close, Listen, Write. ما نقولش You open. وكلمة please تخلي الأمر مؤدب: Open your book, please."
+   "why": "الأمر في الإنجليزية يبدأ بالفعل مباشرة بلا فاعل: «Open, Close, Listen, Write.» ما نقولش «You open.» وكلمة «please» تخلي الأمر مؤدب: «Open your book, please.»"
   },
   {
    "type": "fill",
@@ -1450,7 +1450,7 @@
     "you"
    ],
    "answer": "please",
-   "why": "الجملة كاملة: «Could you help me, please» — ممكن تعاوني، لو سمحت. Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+   "why": "الجملة كاملة: «Could you help me, please» — ممكن تعاوني، لو سمحت. «Could you...?» أرقى من «Can you...?» والاثنين ينفعوا. بعد «could you» يجي الفعل بلا «to: Could you repeat?» ما نقولش «Could you to repeat.»"
   },
   {
    "type": "choice",
@@ -1462,7 +1462,7 @@
     "Could you repeat that, please?"
    ],
    "answer": "Could you repeat that, please?",
-   "why": "Could you...? أرقى من Can you...? والاثنين ينفعوا. بعد could you يجي الفعل بلا to: Could you repeat? ما نقولش Could you to repeat."
+   "why": "«Could you...?» أرقى من «Can you...?» والاثنين ينفعوا. بعد «could you» يجي الفعل بلا «to: Could you repeat?» ما نقولش «Could you to repeat.»"
   }
  ],
  "أول محادثة كاملة": [
@@ -1491,7 +1491,7 @@
     "I'd"
    ],
    "answer": "I'd like a coffee with milk, please",
-   "why": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+   "why": "الطلب الكامل: «I'd like» + الشي + «please». بعدها السؤال عن السعر، وبعدها الدفع مع «Here you are.» ما تنساش «Thank you» في الآخر."
   },
   {
    "type": "fill",
@@ -1503,7 +1503,7 @@
     "very"
    ],
    "answer": "Thank",
-   "why": "الجملة كاملة: «Here you are. Thank you very much» — خُذ. شكراً هلبا. الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر."
+   "why": "الجملة كاملة: «Here you are. Thank you very much» — خُذ. شكراً هلبا. الطلب الكامل: «I'd like» + الشي + «please». بعدها السؤال عن السعر، وبعدها الدفع مع «Here you are.» ما تنساش «Thank you» في الآخر."
   },
   {
    "type": "choice",
@@ -1565,7 +1565,7 @@
     "هذا القميص صغير هلبا."
    ],
    "answer": "هذا القميص صغير هلبا.",
-   "why": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير هلبا ما ينفعش."
+   "why": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: «a black jacket, size large.» «too» + صفة يعني «أكثر من اللازم»: «too small» صغير هلبا ما ينفعش."
   },
   {
    "type": "order",
@@ -1577,7 +1577,7 @@
     "That"
    ],
    "answer": "That one is nice",
-   "why": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير هلبا ما ينفعش."
+   "why": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: «a black jacket, size large.» «too» + صفة يعني «أكثر من اللازم»: «too small» صغير هلبا ما ينفعش."
   },
   {
    "type": "fill",
@@ -1589,7 +1589,7 @@
     "size"
    ],
    "answer": "larger",
-   "why": "الجملة كاملة: «Do you have a larger size» — عندك مقاس أكبر. المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+   "why": "الجملة كاملة: «Do you have a larger size» — عندك مقاس أكبر. المقاسات: «small» («S»)، «medium» («M»)، «large» («L»). السؤال «What size are you?» والجواب «I'm a» + المقاس. أكبر «larger»، أصغر «smaller»."
   },
   {
    "type": "choice",
@@ -1601,7 +1601,7 @@
     "This shirt is too small."
    ],
    "answer": "What size are you?",
-   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+   "why": "المقاسات: «small» («S»)، «medium» («M»)، «large» («L»). السؤال «What size are you?» والجواب «I'm a» + المقاس. أكبر «larger»، أصغر «smaller»."
   },
   {
    "type": "order",
@@ -1612,7 +1612,7 @@
     "I'm"
    ],
    "answer": "I'm a medium",
-   "why": "المقاسات: small (S)، medium (M)، large (L). السؤال What size are you? والجواب I'm a + المقاس. أكبر larger، أصغر smaller."
+   "why": "المقاسات: «small» («S»)، «medium» («M»)، «large» («L»). السؤال «What size are you?» والجواب «I'm a» + المقاس. أكبر «larger»، أصغر «smaller»."
   },
   {
    "type": "fill",
@@ -1624,7 +1624,7 @@
     "jacket"
    ],
    "answer": "jacket",
-   "why": "الجملة كاملة: «I'd like a black jacket, size large» — نبي جاكيت أسود، مقاس كبير. ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير هلبا ما ينفعش."
+   "why": "الجملة كاملة: «I'd like a black jacket, size large» — نبي جاكيت أسود، مقاس كبير. ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: «a black jacket, size large.» «too» + صفة يعني «أكثر من اللازم»: «too small» صغير هلبا ما ينفعش."
   },
   {
    "type": "choice",
@@ -1636,7 +1636,7 @@
     "trousers, a jacket"
    ],
    "answer": "trousers, a jacket",
-   "why": "trousers وshoes وsocks دايم جمع في الإنجليزية، حتى لو تقصد قطعة واحدة. ما نقولش a trousers، نقول a pair of trousers (زوج بنطلون)."
+   "why": "«trousers» و«shoes» و«socks» دايم جمع في الإنجليزية، حتى لو تقصد قطعة واحدة. ما نقولش «a trousers»، نقول «a pair of trousers» (زوج بنطلون)."
   }
  ],
  "في البيت": [
@@ -1650,7 +1650,7 @@
     "المطبخ جنب الحمام."
    ],
    "answer": "القطة تحت الكرسي.",
-   "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+   "why": "«on» = على سطح، «in» = داخل، «under» = تحت. نقول «on the table» (ملامس للسطح)، «in the bag» (داخل)، «under the bed» (تحت)."
   },
   {
    "type": "order",
@@ -1664,7 +1664,7 @@
     "my"
    ],
    "answer": "My phone is in my bag",
-   "why": "on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+   "why": "«on» = على سطح، «in» = داخل، «under» = تحت. نقول «on the table» (ملامس للسطح)، «in the bag» (داخل)، «under the bed» (تحت)."
   },
   {
    "type": "fill",
@@ -1676,7 +1676,7 @@
     "small"
    ],
    "answer": "small",
-   "why": "الجملة كاملة: «It's a small flat» — شقة صغيرة. flat شقة (بريطاني)، apartment أمريكي. next to = جنب. نقول my room، his room، her room حسب صاحب الغرفة."
+   "why": "الجملة كاملة: «It's a small flat» — شقة صغيرة. «flat» شقة (بريطاني)، «apartment» أمريكي. «next to» = جنب. نقول «my room»، «his room»، «her room» حسب صاحب الغرفة."
   },
   {
    "type": "choice",
@@ -1688,7 +1688,7 @@
     "This room is small."
    ],
    "answer": "My room is very nice.",
-   "why": "flat شقة (بريطاني)، apartment أمريكي. next to = جنب. نقول my room، his room، her room حسب صاحب الغرفة."
+   "why": "«flat» شقة (بريطاني)، «apartment» أمريكي. «next to» = جنب. نقول «my room»، «his room»، «her room» حسب صاحب الغرفة."
   },
   {
    "type": "order",
@@ -1703,7 +1703,7 @@
     "next"
    ],
    "answer": "The kitchen is next to the bathroom",
-   "why": "flat شقة (بريطاني)، apartment أمريكي. next to = جنب. نقول my room، his room، her room حسب صاحب الغرفة."
+   "why": "«flat» شقة (بريطاني)، «apartment» أمريكي. «next to» = جنب. نقول «my room»، «his room»، «her room» حسب صاحب الغرفة."
   },
   {
    "type": "fill",
@@ -1715,7 +1715,7 @@
     "are"
    ],
    "answer": "table",
-   "why": "الجملة كاملة: «The keys are on the table» — المفاتيح على الطاولة. on = على سطح، in = داخل، under = تحت. نقول on the table (ملامس للسطح)، in the bag (داخل)، under the bed (تحت)."
+   "why": "الجملة كاملة: «The keys are on the table» — المفاتيح على الطاولة. «on» = على سطح، «in» = داخل، «under» = تحت. نقول «on the table» (ملامس للسطح)، «in the bag» (داخل)، «under the bed» (تحت)."
   },
   {
    "type": "choice",
@@ -1741,7 +1741,7 @@
     "راسي يوجعني."
    ],
    "answer": "عندها شعر طويل.",
-   "why": "للوصف العام نستخدم be: I am tall. ولو نصف جزء من الجسم نستخدم have: I have brown eyes. الجمع eyes ياخذ صفة بلا s: brown eyes."
+   "why": "للوصف العام نستخدم «be: I am tall.» ولو نصف جزء من الجسم نستخدم «have: I have brown eyes.» الجمع «eyes» ياخذ صفة بلا «s: brown eyes.»"
   },
   {
    "type": "order",
@@ -1753,7 +1753,7 @@
     "He"
    ],
    "answer": "He has brown eyes",
-   "why": "للوصف العام نستخدم be: I am tall. ولو نصف جزء من الجسم نستخدم have: I have brown eyes. الجمع eyes ياخذ صفة بلا s: brown eyes."
+   "why": "للوصف العام نستخدم «be: I am tall.» ولو نصف جزء من الجسم نستخدم «have: I have brown eyes.» الجمع «eyes» ياخذ صفة بلا «s: brown eyes.»"
   },
   {
    "type": "fill",
@@ -1765,7 +1765,7 @@
     "hand"
    ],
    "answer": "hand",
-   "why": "الجملة كاملة: «a hand, an arm, a leg» — يد، ذراع، رجل. hair ما تُجمع في هذا المعنى: my hair is black. an eye لأنها تبدأ بصوت متحرك، وa head لأنها تبدأ بساكن."
+   "why": "الجملة كاملة: «a hand, an arm, a leg» — يد، ذراع، رجل. «hair» ما تُجمع في هذا المعنى: «my hair is black.» «an eye» لأنها تبدأ بصوت متحرك، و«a head» لأنها تبدأ بساكن."
   },
   {
    "type": "choice",
@@ -1777,7 +1777,7 @@
     "I have brown eyes."
    ],
    "answer": "My head hurts.",
-   "why": "طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+   "why": "طريقتين للألم: «I have a» + الوجع («headache, toothache, stomachache»)، أو «My» + العضو + «hurts». ما نقولش «My head is pain.»"
   },
   {
    "type": "order",
@@ -1788,7 +1788,7 @@
     "am"
    ],
    "answer": "I am tall",
-   "why": "للوصف العام نستخدم be: I am tall. ولو نصف جزء من الجسم نستخدم have: I have brown eyes. الجمع eyes ياخذ صفة بلا s: brown eyes."
+   "why": "للوصف العام نستخدم «be: I am tall.» ولو نصف جزء من الجسم نستخدم «have: I have brown eyes.» الجمع «eyes» ياخذ صفة بلا «s: brown eyes.»"
   },
   {
    "type": "fill",
@@ -1800,7 +1800,7 @@
     "a"
    ],
    "answer": "have",
-   "why": "الجملة كاملة: «I have a pain in my back» — عندي وجع في ظهري. طريقتين للألم: I have a + الوجع (headache, toothache, stomachache)، أو My + العضو + hurts. ما نقولش My head is pain."
+   "why": "الجملة كاملة: «I have a pain in my back» — عندي وجع في ظهري. طريقتين للألم: «I have a» + الوجع («headache, toothache, stomachache»)، أو «My» + العضو + «hurts». ما نقولش «My head is pain.»"
   },
   {
    "type": "choice",
@@ -1812,7 +1812,7 @@
     "an eye, a nose, a mouth"
    ],
    "answer": "an eye, a nose, a mouth",
-   "why": "hair ما تُجمع في هذا المعنى: my hair is black. an eye لأنها تبدأ بصوت متحرك، وa head لأنها تبدأ بساكن."
+   "why": "«hair» ما تُجمع في هذا المعنى: «my hair is black.» «an eye» لأنها تبدأ بصوت متحرك، و«a head» لأنها تبدأ بساكن."
   }
  ],
  "الجو والفصول": [
@@ -1826,7 +1826,7 @@
     "الجو بارد في الصبح."
    ],
    "answer": "الجو حلو هلبا اليوم.",
-   "why": "عن الجو نبدا بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+   "why": "عن الجو نبدا بـ«It's» دائماً، حتى لو ما فيه فاعل حقيقي: «It's hot.» ما نقولش «The weather is hot» كل مرة، لكنها صح أيضاً."
   },
   {
    "type": "order",
@@ -1839,7 +1839,7 @@
     "in"
    ],
    "answer": "It's cold in the morning",
-   "why": "عن الجو نبدا بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+   "why": "عن الجو نبدا بـ«It's» دائماً، حتى لو ما فيه فاعل حقيقي: «It's hot.» ما نقولش «The weather is hot» كل مرة، لكنها صح أيضاً."
   },
   {
    "type": "fill",
@@ -1851,7 +1851,7 @@
     "strong"
    ],
    "answer": "strong",
-   "why": "الجملة كاملة: «The sun is very strong» — الشمس قوية هلبا. It's raining = تمطر توا. It's sunny = مشمس. It's windy = فيه ريح. نقول take an umbrella لما تمطر."
+   "why": "الجملة كاملة: «The sun is very strong» — الشمس قوية هلبا. «It's raining» = تمطر توا. «It's sunny» = مشمس. «It's windy» = فيه ريح. نقول «take an umbrella» لما تمطر."
   },
   {
    "type": "choice",
@@ -1863,7 +1863,7 @@
     "It's raining now."
    ],
    "answer": "It's hot in summer.",
-   "why": "أربعة فصول: spring, summer, autumn (أو fall في أمريكا), winter. مع الفصول نستخدم in: in summer."
+   "why": "أربعة فصول: «spring, summer, autumn» (أو «fall» في أمريكا), «winter». مع الفصول نستخدم «in: in summer.»"
   },
   {
    "type": "order",
@@ -1874,7 +1874,7 @@
     "It's"
    ],
    "answer": "It's raining now",
-   "why": "It's raining = تمطر توا. It's sunny = مشمس. It's windy = فيه ريح. نقول take an umbrella لما تمطر."
+   "why": "«It's raining» = تمطر توا. «It's sunny» = مشمس. «It's windy» = فيه ريح. نقول «take an umbrella» لما تمطر."
   },
   {
    "type": "fill",
@@ -1886,7 +1886,7 @@
     "It's"
    ],
    "answer": "jacket",
-   "why": "الجملة كاملة: «Take a jacket. It's cold» — خُذ جاكيت. الجو بارد. It's raining = تمطر توا. It's sunny = مشمس. It's windy = فيه ريح. نقول take an umbrella لما تمطر."
+   "why": "الجملة كاملة: «Take a jacket. It's cold» — خُذ جاكيت. الجو بارد. «It's raining» = تمطر توا. «It's sunny» = مشمس. «It's windy» = فيه ريح. نقول «take an umbrella» لما تمطر."
   },
   {
    "type": "choice",
@@ -1898,7 +1898,7 @@
     "It's hot today."
    ],
    "answer": "It's hot today.",
-   "why": "عن الجو نبدا بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً."
+   "why": "عن الجو نبدا بـ«It's» دائماً، حتى لو ما فيه فاعل حقيقي: «It's hot.» ما نقولش «The weather is hot» كل مرة، لكنها صح أيضاً."
   }
  ],
  "وسائل المواصلات": [
@@ -1912,7 +1912,7 @@
     "السوق قريب."
    ],
    "answer": "السوق قريب.",
-   "why": "It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+   "why": "«It takes» + الوقت: «It takes ten minutes.» «far» = بعيد، «near» = قريب. نقول «how long does it take?» للسؤال عن المدة."
   },
   {
    "type": "order",
@@ -1924,7 +1924,7 @@
     "I"
    ],
    "answer": "I go on foot",
-   "why": "on foot تعني ماشي، وما نقولش by foot. walk فعل يعني «يمشي». bus stop = موقف الحافلة."
+   "why": "«on foot» تعني ماشي، وما نقولش «by foot.» «walk» فعل يعني «يمشي». «bus stop» = موقف الحافلة."
   },
   {
    "type": "fill",
@@ -1936,7 +1936,7 @@
     "far"
    ],
    "answer": "airport",
-   "why": "الجملة كاملة: «The airport is far from here» — المطار بعيد من هنا. It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+   "why": "الجملة كاملة: «The airport is far from here» — المطار بعيد من هنا. «It takes» + الوقت: «It takes ten minutes.» «far» = بعيد، «near» = قريب. نقول «how long does it take?» للسؤال عن المدة."
   },
   {
    "type": "choice",
@@ -1948,7 +1948,7 @@
     "I walk to the shop."
    ],
    "answer": "I walk to the mosque.",
-   "why": "on foot تعني ماشي، وما نقولش by foot. walk فعل يعني «يمشي». bus stop = موقف الحافلة."
+   "why": "«on foot» تعني ماشي، وما نقولش «by foot.» «walk» فعل يعني «يمشي». «bus stop» = موقف الحافلة."
   },
   {
    "type": "order",
@@ -1963,7 +1963,7 @@
     "The"
    ],
    "answer": "The bus stop is near my house",
-   "why": "on foot تعني ماشي، وما نقولش by foot. walk فعل يعني «يمشي». bus stop = موقف الحافلة."
+   "why": "«on foot» تعني ماشي، وما نقولش «by foot.» «walk» فعل يعني «يمشي». «bus stop» = موقف الحافلة."
   },
   {
    "type": "fill",
@@ -1975,7 +1975,7 @@
     "minutes"
    ],
    "answer": "minutes",
-   "why": "الجملة كاملة: «It takes ten minutes» — ياخذ عشر دقايق. It takes + الوقت: It takes ten minutes. far = بعيد، near = قريب. نقول how long does it take? للسؤال عن المدة."
+   "why": "الجملة كاملة: «It takes ten minutes» — ياخذ عشر دقايق. «It takes» + الوقت: «It takes ten minutes.» «far» = بعيد، «near» = قريب. نقول «how long does it take?» للسؤال عن المدة."
   },
   {
    "type": "choice",
@@ -2001,7 +2001,7 @@
     "دجاج، لحمة، سمك"
    ],
    "answer": "دجاج، لحمة، سمك",
-   "why": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple."
+   "why": "أسماء الأكل غير المعدود مثل «bread» و«rice» ما تاخذ «a»: نقول «some bread.» المعدود مثل «apple» و«egg» ياخذ «a: an apple.»"
   },
   {
    "type": "order",
@@ -2012,7 +2012,7 @@
     "salad"
    ],
    "answer": "vegetables, fruit, salad",
-   "why": "أسماء الأكل غير المعدود مثل bread وrice ما تاخذ a: نقول some bread. المعدود مثل apple وegg ياخذ a: an apple."
+   "why": "أسماء الأكل غير المعدود مثل «bread» و«rice» ما تاخذ «a»: نقول «some bread.» المعدود مثل «apple» و«egg» ياخذ «a: an apple.»"
   },
   {
    "type": "fill",
@@ -2024,7 +2024,7 @@
     "tea"
    ],
    "answer": "like",
-   "why": "الجملة كاملة: «I like tea very much» — نحب الشاي هلبا. like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+   "why": "الجملة كاملة: «I like tea very much» — نحب الشاي هلبا. «like» + اسم أو فعل بـ«-ing». النفي «don't like.» «very much» في آخر الجملة. ما نقولش «I like very much tea.»"
   },
   {
    "type": "choice",
@@ -2036,7 +2036,7 @@
     "vegetables, fruit, salad"
    ],
    "answer": "I have breakfast at seven.",
-   "why": "الوجبات: breakfast، lunch (وقت الغدا)، dinner (العشا). الفعل معاها يكون have: have breakfast. at + الساعة."
+   "why": "الوجبات: «breakfast»، «lunch» (وقت الغدا)، «dinner» (العشا). الفعل معاها يكون «have: have breakfast.» «at» + الساعة."
   },
   {
    "type": "order",
@@ -2047,7 +2047,7 @@
     "I"
    ],
    "answer": "I like fish",
-   "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+   "why": "«like» + اسم أو فعل بـ«-ing». النفي «don't like.» «very much» في آخر الجملة. ما نقولش «I like very much tea.»"
   },
   {
    "type": "fill",
@@ -2059,7 +2059,7 @@
     "dinner"
    ],
    "answer": "dinner",
-   "why": "الجملة كاملة: «We have dinner at nine» — نتعشّوا الساعة تسعة. الوجبات: breakfast، lunch (وقت الغدا)، dinner (العشا). الفعل معاها يكون have: have breakfast. at + الساعة."
+   "why": "الجملة كاملة: «We have dinner at nine» — نتعشّوا الساعة تسعة. الوجبات: «breakfast»، «lunch» (وقت الغدا)، «dinner» (العشا). الفعل معاها يكون «have: have breakfast.» «at» + الساعة."
   },
   {
    "type": "choice",
@@ -2071,7 +2071,7 @@
     "I don't like coffee."
    ],
    "answer": "I don't like coffee.",
-   "why": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea."
+   "why": "«like» + اسم أو فعل بـ«-ing». النفي «don't like.» «very much» في آخر الجملة. ما نقولش «I like very much tea.»"
   }
  ],
  "الحيوانات": [
@@ -2085,7 +2085,7 @@
     "نحب الحيوانات."
    ],
    "answer": "كلبي صغير هلبا.",
-   "why": "لما نتكلم على حيوان معين نستخدم the: the cat، the dog. my dog يعني كلبي أنا. الجمع ياخذ are."
+   "why": "لما نتكلم على حيوان معين نستخدم «the: the cat»، «the dog.» «my dog» يعني كلبي أنا. الجمع ياخذ «are»."
   },
   {
    "type": "order",
@@ -2098,7 +2098,7 @@
     "Birds"
    ],
    "answer": "Birds are in the tree",
-   "why": "لما نتكلم على حيوان معين نستخدم the: the cat، the dog. my dog يعني كلبي أنا. الجمع ياخذ are."
+   "why": "لما نتكلم على حيوان معين نستخدم «the: the cat»، «the dog.» «my dog» يعني كلبي أنا. الجمع ياخذ «are»."
   },
   {
    "type": "fill",
@@ -2110,7 +2110,7 @@
     "the"
    ],
    "answer": "house",
-   "why": "الجملة كاملة: «The cat is in the house» — القطة في البيت. لما نتكلم على حيوان معين نستخدم the: the cat، the dog. my dog يعني كلبي أنا. الجمع ياخذ are."
+   "why": "الجملة كاملة: «The cat is in the house» — القطة في البيت. لما نتكلم على حيوان معين نستخدم «the: the cat»، «the dog.» «my dog» يعني كلبي أنا. الجمع ياخذ «are»."
   },
   {
    "type": "choice",
@@ -2174,7 +2174,7 @@
     "أنا مبسوط اليوم."
    ],
    "answer": "أنا مليح، بس تعبان.",
-   "why": "Are you OK? للسؤال إذا حد تعبان أو متضايق. What's wrong? تسأل شن المشكلة. الرد يكون I'm + المشاعر."
+   "why": "«Are you OK?» للسؤال إذا حد تعبان أو متضايق. «What's wrong?» تسأل شن المشكلة. الرد يكون «I'm» + المشاعر."
   },
   {
    "type": "order",
@@ -2185,7 +2185,7 @@
     "OK"
    ],
    "answer": "Are you OK",
-   "why": "Are you OK? للسؤال إذا حد تعبان أو متضايق. What's wrong? تسأل شن المشكلة. الرد يكون I'm + المشاعر."
+   "why": "«Are you OK?» للسؤال إذا حد تعبان أو متضايق. «What's wrong?» تسأل شن المشكلة. الرد يكون «I'm» + المشاعر."
   },
   {
    "type": "fill",
@@ -2209,7 +2209,7 @@
     "I'm very tired."
    ],
    "answer": "I'm very tired.",
-   "why": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية."
+   "why": "«hungry» جيعان، «thirsty» عطشان. نستخدم معاها «be: I'm hungry.» ما نقولش «I have hunger» — هذي ترجمة حرفية."
   },
   {
    "type": "order",
@@ -2258,7 +2258,7 @@
     "نسكن في هذا الشارع."
    ],
    "answer": "علي موجود، لو سمحت؟",
-   "why": "في التلفون ما نقولش I am Mohammed، نقول This is Mohammed. ولما تسأل على حد: Is Ali there? ولو الرقم غلط: Sorry, wrong number."
+   "why": "في التلفون ما نقولش «I am Mohammed»، نقول «This is Mohammed.» ولما تسأل على حد: «Is Ali there?» ولو الرقم غلط: «Sorry, wrong number.»"
   },
   {
    "type": "order",
@@ -2272,7 +2272,7 @@
     "is"
    ],
    "answer": "My house is near the mosque",
-   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+   "why": "العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. «street» = شارع، «near» = قريب من."
   },
   {
    "type": "fill",
@@ -2284,7 +2284,7 @@
     "live"
    ],
    "answer": "Mukhtar",
-   "why": "الجملة كاملة: «I live in Omar Mukhtar Street» — نسكن في شارع عمر المختار. العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+   "why": "الجملة كاملة: «I live in Omar Mukhtar Street» — نسكن في شارع عمر المختار. العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. «street» = شارع، «near» = قريب من."
   },
   {
    "type": "choice",
@@ -2296,7 +2296,7 @@
     "I live in this street."
    ],
    "answer": "It's 091 234 5678.",
-   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
+   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول «zero» أو «oh» للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
   },
   {
    "type": "order",
@@ -2310,7 +2310,7 @@
     "My"
    ],
    "answer": "My number is in your phone",
-   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول zero أو oh للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
+   "why": "الأرقام في التلفون تنقرأ واحدة واحدة، وبنُقول «zero» أو «oh» للصفر. المجموعات تنفصل بوقفة صغيرة: 091 — 234 — 5678."
   },
   {
    "type": "fill",
@@ -2322,7 +2322,7 @@
     "do"
    ],
    "answer": "Where",
-   "why": "الجملة كاملة: «Where do you live» — وين تسكن. العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. street = شارع، near = قريب من."
+   "why": "الجملة كاملة: «Where do you live» — وين تسكن. العنوان يبدأ بالتفصيل الصغير للكبير في الإنجليزية: رقم، شارع، مدينة، بلد. «street» = شارع، «near» = قريب من."
   },
   {
    "type": "choice",
@@ -2334,7 +2334,7 @@
     "It's 091 234 5678."
    ],
    "answer": "Sorry, wrong number.",
-   "why": "في التلفون ما نقولش I am Mohammed، نقول This is Mohammed. ولما تسأل على حد: Is Ali there? ولو الرقم غلط: Sorry, wrong number."
+   "why": "في التلفون ما نقولش «I am Mohammed»، نقول «This is Mohammed.» ولما تسأل على حد: «Is Ali there?» ولو الرقم غلط: «Sorry, wrong number.»"
   }
  ],
  "العائلة الكبيرة والأصدقاء": [
@@ -2348,7 +2348,7 @@
     "جدهم كبير في السن."
    ],
    "answer": "هذا أعز صاحبي.",
-   "why": "friend صاحب، best friend أعز صاحب. الجمع friends ياخذ are: My friends are here. we = احنا."
+   "why": "«friend» صاحب، «best friend» أعز صاحب. الجمع «friends» ياخذ «are: My friends are here.» «we» = احنا."
   },
   {
    "type": "order",
@@ -2361,7 +2361,7 @@
     "are"
    ],
    "answer": "We are friends from school",
-   "why": "friend صاحب، best friend أعز صاحب. الجمع friends ياخذ are: My friends are here. we = احنا."
+   "why": "«friend» صاحب، «best friend» أعز صاحب. الجمع «friends» ياخذ «are: My friends are here.» «we» = احنا."
   },
   {
    "type": "fill",
@@ -2373,7 +2373,7 @@
     "friends"
    ],
    "answer": "friends",
-   "why": "الجملة كاملة: «My friends are here» — أصحابي هنا. friend صاحب، best friend أعز صاحب. الجمع friends ياخذ are: My friends are here. we = احنا."
+   "why": "الجملة كاملة: «My friends are here» — أصحابي هنا. «friend» صاحب، «best friend» أعز صاحب. الجمع «friends» ياخذ «are: My friends are here.» «we» = احنا."
   },
   {
    "type": "choice",
@@ -2385,7 +2385,7 @@
     "My friends are here."
    ],
    "answer": "Her cousin is a doctor.",
-   "why": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+   "why": "«his» له، «her» لها، «their» لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: «Her cousin» (هي عندها ولد خال)."
   },
   {
    "type": "order",
@@ -2398,7 +2398,7 @@
     "uncle"
    ],
    "answer": "His uncle lives in Benghazi",
-   "why": "his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+   "why": "«his» له، «her» لها، «their» لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: «Her cousin» (هي عندها ولد خال)."
   },
   {
    "type": "fill",
@@ -2410,7 +2410,7 @@
     "grandfather"
    ],
    "answer": "grandfather",
-   "why": "الجملة كاملة: «Their grandfather is old» — جدهم كبير في السن. his له، her لها، their لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: Her cousin (هي عندها ولد خال)."
+   "why": "الجملة كاملة: «Their grandfather is old» — جدهم كبير في السن. «his» له، «her» لها، «their» لهم. نختار الضمير حسب صاحب العلاقة، مش حسب الشخص اللي نتكلم عليه: «Her cousin» (هي عندها ولد خال)."
   },
   {
    "type": "choice",
@@ -2422,7 +2422,7 @@
     "an uncle, an aunt"
    ],
    "answer": "an uncle, an aunt",
-   "why": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين uncle، وكذلك aunt للعمة والخالة. cousin للولد أو البنت معاً."
+   "why": "الإنجليزية ما تفرّقش بين العم والخال: الاثنين «uncle»، وكذلك «aunt» للعمة والخالة. «cousin» للولد أو البنت معاً."
   }
  ],
  "في المحل": [
@@ -2436,7 +2436,7 @@
     "نقدر ندفع كاش؟"
    ],
    "answer": "شكراً. نهارك سعيد.",
-   "why": "لما تقرر تشري تقول I'll take it. ولما تخرج: Thank you, have a nice day، والرد You too. هذي جملة تسمعها في كل محل."
+   "why": "لما تقرر تشري تقول «I'll take it.» ولما تخرج: «Thank you, have a nice day»، والرد «You too.» هذي جملة تسمعها في كل محل."
   },
   {
    "type": "order",
@@ -2449,7 +2449,7 @@
     "looking"
    ],
    "answer": "I'm looking for a charger",
-   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+   "why": "«I'm looking for» = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. «It's for...» تقول لغرض الشي."
   },
   {
    "type": "fill",
@@ -2461,7 +2461,7 @@
     "a"
    ],
    "answer": "bigger",
-   "why": "الجملة كاملة: «Do you have a bigger size» — عندك مقاس أكبر. السؤال Do you have...? والجواب القصير Yes, we do / No, we don't. ما نجاوبوش بـYes, we have. في المحل البائع يقول we يعني المحل."
+   "why": "الجملة كاملة: «Do you have a bigger size» — عندك مقاس أكبر. السؤال «Do you have...?» والجواب القصير «Yes, we do / No, we don't.» ما نجاوبوش بـ«Yes, we have.» في المحل البائع يقول «we» يعني المحل."
   },
   {
    "type": "choice",
@@ -2473,7 +2473,7 @@
     "Do you have a bigger size?"
    ],
    "answer": "It's for my phone.",
-   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+   "why": "«I'm looking for» = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. «It's for...» تقول لغرض الشي."
   },
   {
    "type": "order",
@@ -2486,7 +2486,7 @@
     "Where"
    ],
    "answer": "Where can I find it",
-   "why": "I'm looking for = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. It's for... تقول لغرض الشي."
+   "why": "«I'm looking for» = ندور على. نستخدمها لما ما نعرفوش وين الشي بالضبط. «It's for...» تقول لغرض الشي."
   },
   {
    "type": "fill",
@@ -2498,7 +2498,7 @@
     "have"
    ],
    "answer": "have",
-   "why": "الجملة كاملة: «Do you have this in blue» — عندك هذا بالأزرق. السؤال Do you have...? والجواب القصير Yes, we do / No, we don't. ما نجاوبوش بـYes, we have. في المحل البائع يقول we يعني المحل."
+   "why": "الجملة كاملة: «Do you have this in blue» — عندك هذا بالأزرق. السؤال «Do you have...?» والجواب القصير «Yes, we do / No, we don't.» ما نجاوبوش بـ«Yes, we have.» في المحل البائع يقول «we» يعني المحل."
   },
   {
    "type": "choice",
@@ -2510,7 +2510,7 @@
     "Do you have a bigger size?"
    ],
    "answer": "I'll take it.",
-   "why": "لما تقرر تشري تقول I'll take it. ولما تخرج: Thank you, have a nice day، والرد You too. هذي جملة تسمعها في كل محل."
+   "why": "لما تقرر تشري تقول «I'll take it.» ولما تخرج: «Thank you, have a nice day»، والرد «You too.» هذي جملة تسمعها في كل محل."
   }
  ],
  "يسار ويمين": [
@@ -2524,7 +2524,7 @@
     "قريب من هنا؟"
    ],
    "answer": "قريب من هنا؟",
-   "why": "السؤال يبدأ بـExcuse me عشان تلفت النظر بأدب، وبعدها Where is...? للمفرد. للجمع Where are...?"
+   "why": "السؤال يبدأ بـ«Excuse me» عشان تلفت النظر بأدب، وبعدها «Where is...?» للمفرد. للجمع «Where are...?»"
   },
   {
    "type": "order",
@@ -2538,7 +2538,7 @@
     "where"
    ],
    "answer": "Excuse me, where is the pharmacy",
-   "why": "السؤال يبدأ بـExcuse me عشان تلفت النظر بأدب، وبعدها Where is...? للمفرد. للجمع Where are...?"
+   "why": "السؤال يبدأ بـ«Excuse me» عشان تلفت النظر بأدب، وبعدها «Where is...?» للمفرد. للجمع «Where are...?»"
   },
   {
    "type": "fill",
@@ -2550,7 +2550,7 @@
     "on"
    ],
    "answer": "minutes",
-   "why": "الجملة كاملة: «It's about five minutes on foot» — حوالي خمس دقايق مشي. on the right / on the left تعني على اليمين / على اليسار. next to جنب، opposite قبال. about = حوالي."
+   "why": "الجملة كاملة: «It's about five minutes on foot» — حوالي خمس دقايق مشي. «on the right / on the left» تعني على اليمين / على اليسار. «next to» جنب، «opposite» قبال. «about» = حوالي."
   },
   {
    "type": "choice",
@@ -2562,7 +2562,7 @@
     "Excuse me, where is the pharmacy?"
    ],
    "answer": "Go straight ahead.",
-   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+   "why": "«left» يسار، «right» يمين، «straight ahead» على طول. «traffic light» إشارة المرور. «turn» = يلف. نقول «turn left» بلا «to»."
   },
   {
    "type": "order",
@@ -2574,7 +2574,7 @@
     "It's"
    ],
    "answer": "It's on the right",
-   "why": "on the right / on the left تعني على اليمين / على اليسار. next to جنب، opposite قبال. about = حوالي."
+   "why": "«on the right / on the left» تعني على اليمين / على اليسار. «next to» جنب، «opposite» قبال. «about» = حوالي."
   },
   {
    "type": "fill",
@@ -2586,7 +2586,7 @@
     "next"
    ],
    "answer": "mosque",
-   "why": "الجملة كاملة: «It's next to the mosque» — جنب الجامع. on the right / on the left تعني على اليمين / على اليسار. next to جنب، opposite قبال. about = حوالي."
+   "why": "الجملة كاملة: «It's next to the mosque» — جنب الجامع. «on the right / on the left» تعني على اليمين / على اليسار. «next to» جنب، «opposite» قبال. «about» = حوالي."
   },
   {
    "type": "choice",
@@ -2598,7 +2598,7 @@
     "Excuse me, where is the pharmacy?"
    ],
    "answer": "Turn right at the traffic light.",
-   "why": "left يسار، right يمين، straight ahead على طول. traffic light إشارة المرور. turn = يلف. نقول turn left بلا to."
+   "why": "«left» يسار، «right» يمين، «straight ahead» على طول. «traffic light» إشارة المرور. «turn» = يلف. نقول «turn left» بلا «to»."
   }
  ],
  "المواعيد وساعات العمل": [
@@ -2612,7 +2612,7 @@
     "يقفل الساعة ثمانية."
    ],
    "answer": "يقفل الساعة ثمانية.",
-   "why": "opens at + الساعة، on + اليوم. closed on Friday يعني مقفول أيام الجمعة. open (فعل) و open (صفة) نفس الكلمة."
+   "why": "«opens at» + الساعة، «on» + اليوم. «closed on Friday» يعني مقفول أيام الجمعة. «open» (فعل) و «open» (صفة) نفس الكلمة."
   },
   {
    "type": "order",
@@ -2624,7 +2624,7 @@
     "Ten"
    ],
    "answer": "Ten o'clock is fine",
-   "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+   "why": "«appointment» = موعد (عند طبيب أو في عمل). «Can I have...?» طلب مؤدب. «What time is good for you?» تسأل عن الوقت المناسب."
   },
   {
    "type": "fill",
@@ -2636,7 +2636,7 @@
     "Friday"
    ],
    "answer": "closed",
-   "why": "الجملة كاملة: «It's closed on Friday» — مقفول يوم الجمعة. opens at + الساعة، on + اليوم. closed on Friday يعني مقفول أيام الجمعة. open (فعل) و open (صفة) نفس الكلمة."
+   "why": "الجملة كاملة: «It's closed on Friday» — مقفول يوم الجمعة. «opens at» + الساعة، «on» + اليوم. «closed on Friday» يعني مقفول أيام الجمعة. «open» (فعل) و «open» (صفة) نفس الكلمة."
   },
   {
    "type": "choice",
@@ -2648,7 +2648,7 @@
     "What time is good for you?"
    ],
    "answer": "Can I have an appointment on Monday?",
-   "why": "appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+   "why": "«appointment» = موعد (عند طبيب أو في عمل). «Can I have...?» طلب مؤدب. «What time is good for you?» تسأل عن الوقت المناسب."
   },
   {
    "type": "order",
@@ -2659,7 +2659,7 @@
     "Sorry,"
    ],
    "answer": "Sorry, I'm late",
-   "why": "late متأخر، early بكري. See you at + الساعة. نقول at مع الساعة، on مع اليوم، in مع الشهر."
+   "why": "«late» متأخر، «early» بكري. «See you at» + الساعة. نقول «at» مع الساعة، «on» مع اليوم، «in» مع الشهر."
   },
   {
    "type": "fill",
@@ -2671,7 +2671,7 @@
     "you"
    ],
    "answer": "What",
-   "why": "الجملة كاملة: «What time is good for you» — شن الوقت المناسب ليك. appointment = موعد (عند طبيب أو في عمل). Can I have...? طلب مؤدب. What time is good for you? تسأل عن الوقت المناسب."
+   "why": "الجملة كاملة: «What time is good for you» — شن الوقت المناسب ليك. «appointment» = موعد (عند طبيب أو في عمل). «Can I have...?» طلب مؤدب. «What time is good for you?» تسأل عن الوقت المناسب."
   },
   {
    "type": "choice",
@@ -2683,7 +2683,7 @@
     "Five minutes, please."
    ],
    "answer": "See you at six.",
-   "why": "late متأخر، early بكري. See you at + الساعة. نقول at مع الساعة، on مع اليوم، in مع الشهر."
+   "why": "«late» متأخر، «early» بكري. «See you at» + الساعة. نقول «at» مع الساعة، «on» مع اليوم، «in» مع الشهر."
   }
  ],
  "أسئلة التعارف الموسعة": [
@@ -2697,7 +2697,7 @@
     "مكتبها صغير."
    ],
    "answer": "أنا سوّاق.",
-   "why": "What's your job? والجواب I'm a + المهنة. Where do you work? والجواب I work at/in + المكان. ما نقولش My job is driver بلا a."
+   "why": "«What's your job?» والجواب «I'm a» + المهنة. «Where do you work?» والجواب «I work at/in» + المكان. ما نقولش «My job is driver» بلا «a»."
   },
   {
    "type": "order",
@@ -2709,7 +2709,7 @@
     "What's"
    ],
    "answer": "What's your favourite colour",
-   "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+   "why": "«favourite» = المفضل. السؤال «What's your favourite» + الشي؟ والجواب «My favourite» + الشي + «is» + الجواب."
   },
   {
    "type": "fill",
@@ -2721,7 +2721,7 @@
     "say"
    ],
    "answer": "again",
-   "why": "الجملة كاملة: «Can you say that again, please» — ممكن تعيد، لو سمحت. Nice talking to you تقال في نهاية محادثة، وهي أرقى من Goodbye لما تكون المحادثة كانت حلوة. الرد: Nice talking to you too."
+   "why": "الجملة كاملة: «Can you say that again, please» — ممكن تعيد، لو سمحت. «Nice talking to you» تقال في نهاية محادثة، وهي أرقى من «Goodbye» لما تكون المحادثة كانت حلوة. الرد: «Nice talking to you too.»"
   },
   {
    "type": "choice",
@@ -2733,7 +2733,7 @@
     "Where do you work?"
    ],
    "answer": "How do you spell your name?",
-   "why": "Nice talking to you تقال في نهاية محادثة، وهي أرقى من Goodbye لما تكون المحادثة كانت حلوة. الرد: Nice talking to you too."
+   "why": "«Nice talking to you» تقال في نهاية محادثة، وهي أرقى من «Goodbye» لما تكون المحادثة كانت حلوة. الرد: «Nice talking to you too.»"
   },
   {
    "type": "order",
@@ -2745,7 +2745,7 @@
     "Where"
    ],
    "answer": "Where do you work",
-   "why": "What's your job? والجواب I'm a + المهنة. Where do you work? والجواب I work at/in + المكان. ما نقولش My job is driver بلا a."
+   "why": "«What's your job?» والجواب «I'm a» + المهنة. «Where do you work?» والجواب «I work at/in» + المكان. ما نقولش «My job is driver» بلا «a»."
   },
   {
    "type": "fill",
@@ -2757,7 +2757,7 @@
     "favourite"
    ],
    "answer": "favourite",
-   "why": "الجملة كاملة: «My favourite colour is blue» — لوني المفضل أزرق. favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+   "why": "الجملة كاملة: «My favourite colour is blue» — لوني المفضل أزرق. «favourite» = المفضل. السؤال «What's your favourite» + الشي؟ والجواب «My favourite» + الشي + «is» + الجواب."
   },
   {
    "type": "choice",
@@ -2769,7 +2769,7 @@
     "What's your favourite food?"
    ],
    "answer": "What's your favourite food?",
-   "why": "favourite = المفضل. السؤال What's your favourite + الشي؟ والجواب My favourite + الشي + is + الجواب."
+   "why": "«favourite» = المفضل. السؤال «What's your favourite» + الشي؟ والجواب «My favourite» + الشي + «is» + الجواب."
   }
  ],
  "مراجعة A0 الكبيرة": [
@@ -2783,7 +2783,7 @@
     "عندك مقاس أكبر؟"
    ],
    "answer": "أنا سوّاق. شن شغلك؟",
-   "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
+   "why": "التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها «Nice to meet you.» خمس جمل بس، وتكفي لأي لقاء أول."
   },
   {
    "type": "order",
@@ -2799,7 +2799,7 @@
     "Go"
    ],
    "answer": "Go straight and turn right at the mosque",
-   "why": "You're welcome هي الرد على Thank you. لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين."
+   "why": "«You're welcome» هي الرد على «Thank you.» لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين."
   },
   {
    "type": "fill",
@@ -2811,7 +2811,7 @@
     "coffee"
    ],
    "answer": "coffee",
-   "why": "الجملة كاملة: «I'd like a coffee with milk, please» — نبي قهوة بالحليب، لو سمحت. كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
+   "why": "الجملة كاملة: «I'd like a coffee with milk, please» — نبي قهوة بالحليب، لو سمحت. كل الطلبات تبدأ بـ«I'd like» أو «Do you have»، وتنتهي بـ«please». وبعدها السؤال عن السعر، والدفع، والشكر."
   },
   {
    "type": "choice",
@@ -2823,7 +2823,7 @@
     "No problem at all."
    ],
    "answer": "Do you have a bigger size?",
-   "why": "كل الطلبات تبدأ بـI'd like أو Do you have، وتنتهي بـplease. وبعدها السؤال عن السعر، والدفع، والشكر."
+   "why": "كل الطلبات تبدأ بـ«I'd like» أو «Do you have»، وتنتهي بـ«please». وبعدها السؤال عن السعر، والدفع، والشكر."
   },
   {
    "type": "order",
@@ -2837,7 +2837,7 @@
     "Excuse"
    ],
    "answer": "Excuse me, where is the bank",
-   "why": "You're welcome هي الرد على Thank you. لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين."
+   "why": "«You're welcome» هي الرد على «Thank you.» لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين."
   },
   {
    "type": "fill",
@@ -2849,7 +2849,7 @@
     "from"
    ],
    "answer": "Tripoli",
-   "why": "الجملة كاملة: «I'm from Libya. I live in Tripoli» — أنا من ليبيا. نسكن في طرابلس. التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها Nice to meet you. خمس جمل بس، وتكفي لأي لقاء أول."
+   "why": "الجملة كاملة: «I'm from Libya. I live in Tripoli» — أنا من ليبيا. نسكن في طرابلس. التعارف الكامل: تحية، اسم، بلد وسكن، شغل، وبعدها «Nice to meet you.» خمس جمل بس، وتكفي لأي لقاء أول."
   },
   {
    "type": "choice",

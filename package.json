@@ -6,7 +6,8 @@
     "dev": "next dev -H 0.0.0.0",
     "build": "next build && node scripts/pwa.mjs",
     "start": "next start -H 0.0.0.0",
-    "check:content": "node scripts/check-content.mjs"
+    "check:content": "node scripts/check-content.mjs",
+    "test:browser": "node tests/run-all.mjs"
   },
   "dependencies": {
     "@types/three": "^0.169.0",

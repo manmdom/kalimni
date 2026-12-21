@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 
-const BASE='/kalimni';
+import { BASE } from '../../app/base';
 const GLB=BASE+'/models/kallimni-bunny.glb';
 const POSTER=BASE+'/models/bunny-hero.png';
 const SIZE=184;

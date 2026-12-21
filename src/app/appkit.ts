@@ -1,0 +1,120 @@
+// Native helpers for the Capacitor app build. On the web everything here
+// degrades to plain browser behaviour, so the site is unaffected.
+
+// ---- limits: change here only -------------------------------------------
+// The owner has not settled whether "3 offline" means per day or at the same
+// time. Both counters live here so the answer is a one-line change.
+export const OFFLINE = {
+  perDay: 3,     // downloads allowed in one day
+  stored: 3,     // items kept offline at the same time
+  dayCounts: true,
+  capCounts: true,
+};
+// -------------------------------------------------------------------------
+
+export const cap = (): any => (typeof window === 'undefined' ? null : (window as any).Capacitor || null);
+export const isNative = (): boolean => {
+  const c = cap();
+  return !!(c && typeof c.isNativePlatform === 'function' && c.isNativePlatform());
+};
+export const plugin = (name: string): any => {
+  const c = cap();
+  return c && c.Plugins ? c.Plugins[name] : null;
+};
+export const fileSrc = (uri: string): string => {
+  const c = cap();
+  return c && typeof c.convertFileSrc === 'function' ? c.convertFileSrc(uri) : uri;
+};
+
+export type OfflineItem = { id: string; kind: 'pdf' | 'video'; title: string; uri: string; at: number; bytes?: number };
+type OfflineState = { items: OfflineItem[]; day: string; count: number };
+
+const KEY = 'kalimni:offline';
+const today = (): string => {
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+};
+export const readOffline = (): OfflineState => {
+  try {
+    const raw = JSON.parse(localStorage.getItem(KEY) || '{}');
+    const st: OfflineState = { items: Array.isArray(raw.items) ? raw.items : [], day: raw.day || '', count: Number(raw.count) || 0 };
+    if (st.day !== today()) { st.day = today(); st.count = 0; }
+    return st;
+  } catch {
+    return { items: [], day: today(), count: 0 };
+  }
+};
+const writeOffline = (st: OfflineState) => localStorage.setItem(KEY, JSON.stringify(st));
+
+export const offlineLeft = (): number => {
+  const st = readOffline();
+  const byDay = OFFLINE.dayCounts ? Math.max(0, OFFLINE.perDay - st.count) : Infinity;
+  const byCap = OFFLINE.capCounts ? Math.max(0, OFFLINE.stored - st.items.length) : Infinity;
+  return Math.min(byDay, byCap);
+};
+export const offlineFind = (id: string): OfflineItem | undefined => readOffline().items.find((x) => x.id === id);
+
+const slug = (s: string): string => s.replace(/[^a-zA-Z0-9_-]+/g, '-').slice(0, 60);
+
+async function ensureDir(path: string) {
+  const fs = plugin('Filesystem');
+  try { await fs.mkdir({ path, directory: 'DATA', recursive: true }); } catch {}
+}
+
+async function saveBytes(name: string, base64: string) {
+  const fs = plugin('Filesystem');
+  await ensureDir('offline');
+  const path = 'offline/' + name;
+  await fs.writeFile({ path, data: base64, directory: 'DATA', recursive: true });
+  const { uri } = await fs.getUri({ path, directory: 'DATA' });
+  return uri as string;
+}
+
+const toBase64 = (buf: ArrayBuffer): string => {
+  const bytes = new Uint8Array(buf);
+  let out = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) out += String.fromCharCode.apply(null, Array.from(bytes.subarray(i, i + chunk)) as any);
+  return btoa(out);
+};
+
+export async function savePdfOffline(url: string, id: string, title: string): Promise<OfflineItem> {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error('fetch ' + res.status);
+  const b64 = toBase64(await res.arrayBuffer());
+  const uri = await saveBytes(slug(id) + '.pdf', b64);
+  const st = readOffline();
+  const item: OfflineItem = { id: 'pdf:' + id, kind: 'pdf', title, uri, at: Date.now() };
+  const items = st.items.filter((x) => x.id !== item.id);
+  items.unshift(item);
+  writeOffline({ items: items.slice(0, OFFLINE.stored), day: today(), count: st.count + 1 });
+  return item;
+}
+
+export async function saveVideoOffline(url: string, id: string, title: string): Promise<OfflineItem> {
+  const fs = plugin('Filesystem');
+  await ensureDir('offline');
+  const path = 'offline/' + slug(id) + '.mp4';
+  const res = await fs.downloadFile({ url, path, directory: 'DATA', progress: true });
+  if (res && res.path) {
+    const { uri } = await fs.getUri({ path, directory: 'DATA' });
+    const st = readOffline();
+    const item: OfflineItem = { id: 'video:' + id, kind: 'video', title, uri, at: Date.now() };
+    const items = st.items.filter((x) => x.id !== item.id);
+    items.unshift(item);
+    writeOffline({ items: items.slice(0, OFFLINE.stored), day: today(), count: st.count + 1 });
+    return item;
+  }
+  throw new Error('download failed');
+}
+
+export async function removeOffline(id: string): Promise<void> {
+  const st = readOffline();
+  const item = st.items.find((x) => x.id === id);
+  if (item) {
+    const fs = plugin('Filesystem');
+    const rel = item.uri.split('/offline/')[1];
+    if (rel) { try { await fs.deleteFile({ path: 'offline/' + rel, directory: 'DATA' }); } catch {} }
+  }
+  writeOffline({ ...st, items: st.items.filter((x) => x.id !== id) });
+}

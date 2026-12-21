@@ -2,8 +2,7 @@ import './globals.css';
 import './catalog.css';
 import './pwa.css';
 import type { Metadata, Viewport } from 'next';
-
-const base = '/kalimni';
+import { BASE as base, IS_APP } from './base';
 
 export const metadata: Metadata = {
   title: 'كَلِّمْني | تعلّم الإنجليزية',
@@ -49,9 +48,9 @@ const boot = `(function(){
     else { window.addEventListener('load',function(){ setTimeout(hide,120); }); }
     setTimeout(hide,3000);
   }
-  if('serviceWorker' in navigator){
+  if(!${IS_APP}&&'serviceWorker' in navigator){
     window.addEventListener('load',function(){
-      navigator.serviceWorker.register('/kalimni/sw.js',{scope:'/kalimni/',updateViaCache:'none'}).catch(function(){});
+      navigator.serviceWorker.register('${base}/sw.js',{scope:'${base}/',updateViaCache:'none'}).catch(function(){});
     });
   }
 })();`;

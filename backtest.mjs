@@ -1,0 +1,23 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/opt/google/chrome/chrome', args:['--no-sandbox','--disable-gpu'] });
+const c = await b.newContext({ viewport:{width:390,height:844}, isMobile:true, hasTouch:true });
+const p = await c.newPage();
+await p.addInitScript(()=>{ try{ localStorage.setItem('kalimni', JSON.stringify({name:'محمد',xp:340,streak:4,level:'A1'})); }catch(e){} });
+await p.goto(process.argv[2], { waitUntil:'networkidle' });
+await p.waitForTimeout(1200);
+const out={};
+out.bodyClass = await p.evaluate(()=>document.body.className);
+await p.evaluate(()=>{ [...document.querySelectorAll('.nav-link')].find(a=>a.textContent.includes('الأنماط'))?.click(); });
+await p.waitForTimeout(700);
+out.hashPatterns = await p.evaluate(()=>location.hash);
+out.patternsVisible = await p.evaluate(()=>!!document.querySelector('.page-content')?.textContent?.includes('الأنماط') || document.body.innerText.includes('أنماط'));
+await p.goBack();
+await p.waitForTimeout(700);
+out.afterBack = await p.evaluate(()=>location.hash);
+out.homeVisible = await p.evaluate(()=>!!document.querySelector('.hx-hero'));
+// bottom inset check on patterns page
+await p.evaluate(()=>{ [...document.querySelectorAll('.nav-link')].find(a=>a.textContent.includes('الأنماط'))?.click(); });
+await p.waitForTimeout(700);
+out.bottomPad = await p.evaluate(()=>{ const el=document.querySelector('.page-content'); return el?getComputedStyle(el).paddingBottom:null; });
+console.log(JSON.stringify(out));
+await b.close();

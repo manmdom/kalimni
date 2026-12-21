@@ -13,13 +13,23 @@ export default function PdfViewer() {
   const [saved, setSaved] = useState('');
   const wrap = useRef<HTMLDivElement | null>(null);
 
+  const nlog = (m: string) => { try { const n: any = (window as any).KalimniNative; if (n && n.log) n.log(m); } catch {} try { console.log('[KALIMNI] ' + m); } catch {} };
+  const [failed, setFailed] = useState('');
+  const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     const q = new URLSearchParams(location.search);
     const f = q.get('f') || '';
     setTitle(q.get('t') || 'الدرس');
     if (!f) { setStatus('ماكو ملف محدد.'); return; }
     setSrc(f);
+    nlog('pdf open start ' + f);
     let dead = false;
+    const watchdog = setTimeout(() => {
+      if (dead) return;
+      nlog('pdf open timeout after 9s');
+      setFailed('ما قدرناش نفتح الملف — خد وقت أكثر من اللازم.');
+      setStatus('');
+    }, 9000);
     (async () => {
       try {
         const mod: any = await (new Function('u', 'return import(u)') as any)(BASE + '/pdfjs/pdf.min.mjs');
@@ -34,6 +44,8 @@ export default function PdfViewer() {
           const vp = page.getViewport({ scale: 1 });
           out.push({ n, w: vp.width, h: vp.height });
         }
+        clearTimeout(watchdog);
+        nlog('pdf open ok pages=' + doc.numPages);
         setPages(out);
         await new Promise((r) => setTimeout(r, 30));
         for (const p of out) {
@@ -54,11 +66,14 @@ export default function PdfViewer() {
           await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
         }
       } catch (e: any) {
-        if (!dead) setStatus('ما قدرناش نفتح الملف: ' + (e && e.message ? e.message : 'خطأ'));
+        clearTimeout(watchdog);
+        const why = e && e.message ? e.message : 'خطأ';
+        nlog('pdf open failed ' + why);
+        if (!dead) { setStatus(''); setFailed(why); }
       }
     })();
-    return () => { dead = true; };
-  }, []);
+    return () => { dead = true; clearTimeout(watchdog); };
+  }, [attempt]);
 
   const save = async () => {
     if (!src) return;
@@ -91,6 +106,15 @@ export default function PdfViewer() {
       </header>
       {saved && <p className="pdfview-note">{saved}</p>}
       {status && <p className="pdfview-status">{status}</p>}
+      {failed && <div className="pdfview-fail" role="alert">
+        <b>ما قدرناش نفتح الـPDF</b>
+        <p>{failed}</p>
+        <div className="pdfview-fail-actions">
+          <button className="primary-btn" onClick={() => { setFailed(''); setStatus('جاري تحميل الملف…'); setAttempt(attempt + 1); }}>أعد المحاولة</button>
+          <button className="text-button" onClick={save}>حمّل الملف</button>
+          <button className="text-button" onClick={() => { history.length > 1 ? history.back() : (location.href = BASE + '/'); }}>رجوع</button>
+        </div>
+      </div>}
       <div className="pdfview-pages" ref={wrap}>
         {pages.map((p) => (
           <div className="pdfview-page" data-page={p.n} key={p.n} style={{ aspectRatio: p.w + ' / ' + p.h }} />

@@ -608,3 +608,17 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .sidebar{padding-bottom:max(14px, env(safe-area-inset-bottom))}
 .modal{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 .lesson-actions{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+
+/* the PDF viewer says what went wrong instead of showing a blank page */
+.pdfview-fail{max-width:520px;margin:26px auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;box-shadow:var(--shadow)}
+.pdfview-fail b{display:block;font-size:15px;margin-bottom:6px}
+.pdfview-fail p{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.8;word-break:break-word}
+.pdfview-fail-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+/* inside the app the WebView is edge-to-edge: sticky bars and pages need a real floor */
+.is-app .app{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.is-app .page-content{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+.is-app .lesson-actions{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+.is-app .topbar{padding-top:env(safe-area-inset-top)}
+.is-app .pdfview-bar{padding-top:calc(10px + env(safe-area-inset-top))}
+.is-app .pdfview-pages{padding-bottom:calc(40px + env(safe-area-inset-bottom))}

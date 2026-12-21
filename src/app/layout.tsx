@@ -120,7 +120,7 @@ const boot = `(function(){
 export default function RootLayout({children}:{children:React.ReactNode}) {
   return (
     <html lang="ar" dir="rtl">
-      <body>
+      <body className={IS_APP ? 'is-app' : undefined}>
         {/* the app has no loading screen at all: a blank page is more honest than a splash that hides a stall */}
         {!IS_APP && <div id="launch" className="launch" aria-hidden="true">
           <div className="launch-inner">

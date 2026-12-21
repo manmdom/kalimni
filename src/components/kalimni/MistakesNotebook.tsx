@@ -96,24 +96,24 @@ export function MistakesNotebook() {
                   </span>
 
                   <p className={styles.answerLine}>
-                    <strong>السؤال:</strong> {mistake.question}
+                    <strong>السؤال:</strong> <bdi dir="auto">{mistake.question}</bdi>
                   </p>
                   <p className={styles.answerLine}>
                     <strong>إجابتك:</strong>{" "}
                     <span className={styles.wrongAnswer}>
-                      {mistake.userAnswer}
+                      <bdi dir="auto">{mistake.userAnswer}</bdi>
                     </span>
                   </p>
                   <p className={styles.answerLine}>
                     <strong>الإجابة الصحيحة:</strong>{" "}
                     <span className={styles.correctAnswer}>
-                      {mistake.correctAnswer}
+                      <bdi dir="auto">{mistake.correctAnswer}</bdi>
                     </span>
                   </p>
 
                   {mistake.explanation ? (
                     <p className={styles.answerLine}>
-                      <strong>علاش؟</strong> {mistake.explanation}
+                      <strong>علاش؟</strong> <bdi dir="auto">{mistake.explanation}</bdi>
                     </p>
                   ) : null}
 

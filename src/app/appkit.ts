@@ -78,9 +78,15 @@ const toBase64 = (buf: ArrayBuffer): string => {
   return btoa(out);
 };
 
+export const httpMessage = (status: number): string =>
+  status === 404 ? 'الملف مش موجود (404)'
+  : status === 403 ? 'ما عندناش صلاحية للملف (403)'
+  : status >= 500 ? 'السيرفر مشغول توا (' + status + ') — جرّب بعد شوي'
+  : 'خطأ في التحميل (' + status + ')';
+
 export async function savePdfOffline(url: string, id: string, title: string): Promise<OfflineItem> {
   const res = await fetch(url);
-  if (!res.ok) throw new Error('fetch ' + res.status);
+  if (!res.ok) throw new Error(httpMessage(res.status));
   const b64 = toBase64(await res.arrayBuffer());
   const uri = await saveBytes(slug(id) + '.pdf', b64);
   const st = readOffline();

@@ -374,6 +374,8 @@ footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted cur
 .offline-row small{font-size:10px;color:#7e889d}
 .offline-msg{color:#b4552f!important}
 .offline-saved{margin:10px 0 0;font-size:11px;color:#17936c;font-weight:600}
+.offline-del{margin-inline-start:10px;border:0;background:none;color:#b4552f;font-size:11px;font-weight:600;min-height:44px;padding:0 6px;text-decoration:underline}
+.pdf-del{border:0;background:none;color:#b4552f;font-size:16px;font-weight:700;line-height:1;min-width:32px;min-height:32px;margin-inline-start:4px}
 .offline-sheet h2{margin:0 0 6px}
 .offline-list{margin-top:14px;display:grid;gap:9px}
 .offline-item{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface)}

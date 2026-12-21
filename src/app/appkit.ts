@@ -7,7 +7,9 @@
 export const OFFLINE = {
   perDay: 3,     // downloads allowed in one day
   stored: 3,     // items kept offline at the same time
-  dayCounts: true,
+  // Settled: the limit is "three kept at the same time". Deleting one gives the slot back,
+  // so the number the learner sees always matches the files in offline/.
+  dayCounts: false,
   capCounts: true,
 };
 // -------------------------------------------------------------------------
@@ -193,6 +195,8 @@ export function installLinkHandler(): void {
       const u = new URL(href, location.href);
       if (u.host === location.host) return;
       ev.preventDefault();
+      const n: any = (window as any).KalimniNative;
+      if (isNative() && n && n.openExternal) { n.openExternal(u.href); return; }
       const c = cap();
       if (c && typeof c.isNativePlatform === 'function' && c.isNativePlatform()) window.open(u.href, '_system');
       else window.open(u.href, '_blank', 'noopener');

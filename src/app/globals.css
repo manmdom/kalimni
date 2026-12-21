@@ -670,3 +670,12 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .app.dark .skel-bar{background:linear-gradient(90deg,#2b2f45 25%,#353a52 37%,#2b2f45 63%);background-size:400% 100%}
 @keyframes skelShine{0%{background-position:100% 0}100%{background-position:-100% 0}}
 @media (prefers-reduced-motion:reduce){.skel-bar{animation:none}}
+
+/* تذكير يومي في «حسابي» */
+.reminder-box{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:12px 13px;background:var(--surface)}
+.reminder-head b{font-size:13px}
+.reminder-head small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+.reminder-controls{display:flex;gap:8px;margin-top:10px;align-items:stretch}
+.reminder-time{flex:1;margin:0;padding:9px 11px;font:inherit;font-size:13px}
+.reminder-toggle{border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:10px;padding:0 14px;font-family:inherit;font-size:12px;font-weight:700}
+.reminder-toggle.on{background:var(--primary);border-color:var(--primary);color:#fff}

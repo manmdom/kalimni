@@ -1,0 +1,14 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/opt/google/chrome/chrome', args: ['--no-sandbox','--disable-gpu'] });
+const c = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+const p = await c.newPage();
+await p.addInitScript(() => { try{ localStorage.setItem('kalimni', JSON.stringify({name:'محمد',xp:120,streak:3,goalMin:20})); }catch(e){} });
+await p.goto(process.argv[2], { waitUntil: 'networkidle' });
+await p.waitForTimeout(1000);
+await p.evaluate(() => { const n=[...document.querySelectorAll('.nav-link')].find(a=>a.textContent.includes('المحادثة')); n&&n.click(); });
+await p.waitForTimeout(1200);
+await p.screenshot({ path: '/downloads/kalimni-design/round5-390-dialogues.png' });
+const icons = await p.evaluate(() => [...document.querySelectorAll('.scenario')].slice(0,6).map(s => (s.querySelector('.scenario-icon')?.textContent||'')+' '+(s.querySelector('b')?.textContent||'')));
+const taps = await p.evaluate(() => { const q = s => { const e=document.querySelector(s); if(!e) return null; const r=e.getBoundingClientRect(); return [Math.round(r.width),Math.round(r.height)]; }; return { menu:q('.menu-btn'), chip:q('.chip'), audio:q('.audio-btn'), primary:q('.primary-btn') }; });
+console.log(JSON.stringify({ icons, taps }));
+await b.close();

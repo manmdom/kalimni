@@ -31,7 +31,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The ___ of B is \"b\"",
    "options": [
-    "B",
+    "is",
     "sound",
     "of"
    ],
@@ -81,25 +81,64 @@
   {
    "type": "choice",
    "prompt": "شن معنى هذه الجملة؟",
-   "sentence": "Yes, I am.",
+   "sentence": "Use uppercase for the first letter.",
    "options": [
-    "استعمل حرف كبير لأول حرف.",
-    "ما تنساش الفاصلة العلوية في «don't».",
-    "فاصلة بعد «yes»، وبعدها نكمل الجملة"
+    "باقي الكلمة حروف صغيرة.",
+    "استعمل علامة تعجب للمشاعر القوية.",
+    "استعمل حرف كبير لأول حرف."
    ],
-   "answer": "فاصلة بعد «yes»، وبعدها نكمل الجملة",
-   "why": "النقطة (.) تنهي الجملة العادية، وعلامة السؤال (?) تنهي السؤال. الفاصلة (,) وقفة قصيرة: بعد «yes» و«no»، وبين عناصر القائمة. الجملة اللي بعد النقطة أو علامة السؤال تبدأ بحرف كبير."
+   "answer": "استعمل حرف كبير لأول حرف.",
+   "why": "«uppercase» = حروف كبيرة"
   },
   {
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
+    "the",
+    "sentence",
+    "with",
+    "full",
+    "a",
+    "stop",
+    "End"
+   ],
+   "answer": "End the sentence with a full stop",
+   "why": "«full stop» = نقطة"
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "Every ___ ends with a question mark",
+   "options": [
+    "mark",
+    "a",
+    "question"
+   ],
+   "answer": "question",
+   "why": "الجملة كاملة: «Every question ends with a question mark» — كل سؤال ينتهي بعلامة سؤال. «question mark» = علامة سؤال"
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "استعمل علامة تعجب للمشاعر القوية.",
+   "options": [
+    "Every question ends with a question mark.",
+    "Use an exclamation mark for strong feelings.",
+    "End the sentence with a full stop."
+   ],
+   "answer": "Use an exclamation mark for strong feelings.",
+   "why": "«exclamation mark» = علامة تعجب"
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "word",
+    "is",
+    "the",
+    "lowercase",
     "rest",
     "of",
-    "the",
-    "is",
-    "word",
-    "lowercase",
     "The"
    ],
    "answer": "The rest of the word is lowercase",
@@ -108,65 +147,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "Add a ___ after \"yes\"",
+   "sentence": "Write your name in ___ letters",
    "options": [
-    "a",
-    "after",
-    "comma"
+    "your",
+    "capital",
+    "letters"
    ],
-   "answer": "comma",
-   "why": "الجملة كاملة: «Add a comma after \"yes\"» — زيد فاصلة بعد «yes». «comma» = فاصلة"
-  },
-  {
-   "type": "choice",
-   "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "كل سؤال ينتهي بعلامة سؤال.",
-   "options": [
-    "Use an exclamation mark for strong feelings.",
-    "Every question ends with a question mark.",
-    "Write your name in capital letters."
-   ],
-   "answer": "Every question ends with a question mark.",
-   "why": "«question mark» = علامة سؤال"
-  },
-  {
-   "type": "order",
-   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
-   "options": [
-    "for",
-    "strong",
-    "mark",
-    "feelings",
-    "an",
-    "exclamation",
-    "Use"
-   ],
-   "answer": "Use an exclamation mark for strong feelings",
-   "why": "«exclamation mark» = علامة تعجب"
-  },
-  {
-   "type": "fill",
-   "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "Use ___ for the first letter",
-   "options": [
-    "for",
-    "uppercase",
-    "letter"
-   ],
-   "answer": "uppercase",
-   "why": "الجملة كاملة: «Use uppercase for the first letter» — استعمل حرف كبير لأول حرف. «uppercase» = حروف كبيرة"
-  },
-  {
-   "type": "choice",
-   "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "ما تنساش الفاصلة العلوية في «don't».",
-   "options": [
-    "Use an exclamation mark for strong feelings.",
-    "The rest of the word is lowercase.",
-    "Do not forget the apostrophe in \"don't\"."
-   ],
-   "answer": "Do not forget the apostrophe in \"don't\".",
-   "why": "«apostrophe» = فاصلة علوية"
+   "answer": "capital",
+   "why": "الجملة كاملة: «Write your name in capital letters» — اكتب اسمك بحروف كبيرة. «capital» = حرف كبير"
   }
  ],
  "تهجّي اسمك": [
@@ -325,9 +313,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The ___ is in the port",
    "options": [
-    "port",
+    "is",
     "ship",
-    "the"
+    "port"
    ],
    "answer": "ship",
    "why": "الجملة كاملة: «The ship is in the port» — السفينة في الميناء. «ship» = سفينة"
@@ -375,9 +363,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Not bad, ___ And you",
    "options": [
-    "thanks.",
+    "And",
     "thanks",
-    "And"
+    "you"
    ],
    "answer": "thanks",
    "why": "الجملة كاملة: «Not bad, thanks. And you» — ما بأس، شكراً. وأنت. «How are you?» سؤال مجاملة، ما يحتاج جواب طويل. الرد المعتاد: «I'm fine, thank you» أو «I'm good, thanks.» وبعدها ترجع السؤال: «And you?» عشان ما توقف المحادثة."
@@ -410,9 +398,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Good ___ Mr Ali",
    "options": [
-    "Ali",
+    "Good",
     "evening",
-    "Mr"
+    "Ali"
    ],
    "answer": "evening",
    "why": "الجملة كاملة: «Good evening, Mr Ali» — مساء الخير يا أستاذ علي. «good evening» = مساء الخير"
@@ -546,9 +534,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "twenty-one, ___ one hundred",
    "options": [
-    "one",
+    "hundred",
     "ninety-nine",
-    "ninety-nine,"
+    "one"
    ],
    "answer": "ninety-nine",
    "why": "الجملة كاملة: «twenty-one, ninety-nine, one hundred» — 21، 99، 100. الأرقام من 13 لـ19 تنتهي بـ«-teen»، والعشرات تنتهي بـ«-ty: thirteen / thirty.» الفرق في النهاية بس، والناس تخلط بينهم كثير. الأرقام المركبة مثل 21 تنكتب بشرطة: «twenty-one»."
@@ -1184,7 +1172,7 @@
    "options": [
     "on",
     "table",
-    "the"
+    "are"
    ],
    "answer": "table",
    "why": "الجملة كاملة: «The keys are on the table» — المفاتيح على الطاولة. «table» = طاولة"
@@ -1617,8 +1605,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "I'd like a black ___ size large",
    "options": [
-    "jacket,",
-    "black",
+    "size",
+    "large",
     "jacket"
    ],
    "answer": "jacket",
@@ -1710,7 +1698,7 @@
    "options": [
     "keys",
     "table",
-    "are"
+    "on"
    ],
    "answer": "table",
    "why": "الجملة كاملة: «The keys are on the table» — المفاتيح على الطاولة. «on» = على سطح، «in» = داخل، «under» = تحت. نقول «on the table» (ملامس للسطح)، «in the bag» (داخل)، «under the bed» (تحت)."
@@ -1758,8 +1746,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "a ___ an arm, a leg",
    "options": [
-    "hand,",
-    "leg",
+    "an",
+    "arm,",
     "hand"
    ],
    "answer": "hand",
@@ -1879,9 +1867,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Take a ___ It's cold",
    "options": [
-    "jacket.",
+    "It's",
     "jacket",
-    "It's"
+    "cold"
    ],
    "answer": "jacket",
    "why": "الجملة كاملة: «Take a jacket. It's cold» — خُذ جاكيت. الجو بارد. «It's raining» = تمطر توا. «It's sunny» = مشمس. «It's windy» = فيه ريح. نقول «take an umbrella» لما تمطر."
@@ -2103,9 +2091,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The cat is in the ___",
    "options": [
-    "cat",
+    "is",
     "house",
-    "the"
+    "in"
    ],
    "answer": "house",
    "why": "الجملة كاملة: «The cat is in the house» — القطة في البيت. لما نتكلم على حيوان معين نستخدم «the: the cat»، «the dog.» «my dog» يعني كلبي أنا. الجمع ياخذ «are»."
@@ -2141,8 +2129,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The cow is on the ___",
    "options": [
-    "cow",
     "is",
+    "on",
     "farm"
    ],
    "answer": "farm",
@@ -2716,7 +2704,7 @@
    "options": [
     "that",
     "again",
-    "say"
+    "you"
    ],
    "answer": "again",
    "why": "الجملة كاملة: «Can you say that again, please» — ممكن تعيد، لو سمحت. «Nice talking to you» تقال في نهاية محادثة، وهي أرقى من «Goodbye» لما تكون المحادثة كانت حلوة. الرد: «Nice talking to you too.»"
@@ -2982,7 +2970,7 @@
    "sentence": "He's ___ with short black hair",
    "options": [
     "with",
-    "short",
+    "black",
     "tall"
    ],
    "answer": "tall",
@@ -3865,7 +3853,7 @@
    "sentence": "For the main ___ chicken and rice",
    "options": [
     "the",
-    "and",
+    "main",
     "course"
    ],
    "answer": "course",
@@ -4216,7 +4204,7 @@
    "sentence": "I'm ___ I can't. I'm busy",
    "options": [
     "I",
-    "can't.",
+    "busy",
     "sorry"
    ],
    "answer": "sorry",
@@ -4747,8 +4735,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The room is on the ___ floor",
    "options": [
-    "room",
     "is",
+    "on",
     "third"
    ],
    "answer": "third",
@@ -4875,9 +4863,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Can I have a ___ please",
    "options": [
-    "a",
+    "please",
     "refund",
-    "refund,"
+    "I"
    ],
    "answer": "refund",
    "why": "الجملة كاملة: «Can I have a refund, please» — ممكن ترجّعولي الفلوس. exchange = يبدّل، refund = يرجّع الفلوس. السؤال المؤدب: Can I have a refund? refund هنا اسم، مش فعل."
@@ -4928,7 +4916,7 @@
    "sentence": "Hold on a ___ please",
    "options": [
     "on",
-    "moment,",
+    "a",
     "moment"
    ],
    "answer": "moment",
@@ -5764,7 +5752,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The phone is ___ I'll answer it",
    "options": [
-    "it",
+    "I'll",
     "ringing",
     "phone"
    ],
@@ -6445,7 +6433,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "If you ___ you'll pass the exam",
    "options": [
-    "pass",
+    "you",
     "study",
     "you'll"
    ],
@@ -6486,7 +6474,7 @@
    "options": [
     "you",
     "help",
-    "need"
+    "me"
    ],
    "answer": "help",
    "why": "الجملة كاملة: «If you need help, call me» — لو تحتاج مساعدة، كلمني. في الشرط نقدر نستخدم الأمر بدل will: If you need help, call me. الاثنين ينفعوا."
@@ -6510,9 +6498,9 @@
    "prompt": "شن معنى هذه الجملة؟",
    "sentence": "I lost the key that opens this door.",
    "options": [
-    "خلّيني نشرح القاعدة.",
+    "شخص يعرف المدينة يقدر يعاون.",
     "ضيّعت المفتاح اللي يفتح هذا الباب.",
-    "تقدر توصف الرجال؟"
+    "الناس اللي يسافروا يتعلموا هلبا."
    ],
    "answer": "ضيّعت المفتاح اللي يفتح هذا الباب.",
    "why": "which وthat للأشياء. that أكثر شيوعاً في الكلام، وwhich أكثر في الكتابة الرسمية."
@@ -6548,7 +6536,7 @@
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "هذا الكتاب اللي قلت لك عليه.",
    "options": [
-    "I need something that works.",
+    "She's the teacher who helped me.",
     "This is the book which I told you about.",
     "I lost the key that opens this door."
    ],
@@ -6586,9 +6574,9 @@
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "مدينة كل شي فيها قريب.",
    "options": [
-    "This is the book which I told you about.",
+    "Can you describe the man?",
     "It's a city where everything is close.",
-    "I lost the key that opens this door."
+    "The book which I read was good."
    ],
    "answer": "It's a city where everything is close.",
    "why": "where تعود على المكان، وتغني عن in which. بعد where الجملة تكمل بدون in."
@@ -7464,7 +7452,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The match was ___ because of the rain",
    "options": [
-    "match",
+    "was",
     "cancelled",
     "because"
    ],
@@ -7515,9 +7503,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Be ___ you'll fall",
    "options": [
-    "fall",
+    "Be",
     "careful",
-    "careful,"
+    "you'll"
    ],
    "answer": "careful",
    "why": "الجملة كاملة: «Be careful, you'll fall» — خُذ بالك، باش تطيح. التحذير: Be careful + will (نتيجة). الطمأنة: Don't worry + will."
@@ -7640,9 +7628,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "___ sign in at the desk",
    "options": [
-    "in",
+    "desk",
     "First",
-    "the"
+    "at"
    ],
    "answer": "First",
    "why": "الجملة كاملة: «First, sign in at the desk» — الأول، وقّع عند المكتب. لشرح القواعد بالترتيب: first، after that، finally. سهلة وتنفع في أي شرح."
@@ -8543,7 +8531,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Look at those ___ It's going to rain",
    "options": [
-    "at",
+    "to",
     "It's",
     "clouds"
    ],
@@ -8638,9 +8626,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "If I have ___ I'll visit you",
    "options": [
-    "I'll",
+    "you",
     "time",
-    "you"
+    "I"
    ],
    "answer": "time",
    "why": "الجملة كاملة: «If I have time, I'll visit you» — لو عندي وقت، نزورك (ممكن). الأول: ممكن يصير. الثاني: ما يصيرش توا، خيال. الفرق في الفعل بعد if وفي النتيجة."
@@ -9193,9 +9181,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "My ___ who lives in Cairo, is a teacher",
    "options": [
-    "brother,",
+    "who",
     "brother",
-    "lives"
+    "in"
    ],
    "answer": "brother",
    "why": "الجملة كاملة: «My brother, who lives in Cairo, is a teacher» — أخوي، اللي يسكن في القاهرة، مدرس. الجملة الوصلية غير المعرّفة تجي بين فاصلتين وتعطي معلومة إضافية، ما تحتاجهاش باش تعرف الشخص. ما نستخدموش that فيها."
@@ -9253,9 +9241,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "“I saw him ___ he said. → He said he had seen him the day before",
    "options": [
-    "said.",
+    "him",
     "yesterday,”",
-    "he"
+    "before"
    ],
    "answer": "yesterday,”",
    "why": "الجملة كاملة: «“I saw him yesterday,” he said. → He said he had seen him the day before» — «شفتُه البارح»، قال. ← قال إنه شافه اليوم اللي قبله. tomorrow ← the next day، here ← there، yesterday ← the day before، today ← that day."
@@ -9296,7 +9284,7 @@
    "sentence": "She said she ___ call later",
    "options": [
     "said",
-    "she",
+    "call",
     "would"
    ],
    "answer": "would",
@@ -9627,7 +9615,7 @@
    "options": [
     "went",
     "didn't",
-    "home,"
+    "They"
    ],
    "answer": "didn't",
    "why": "الجملة كاملة: «They went home, didn't they» — مشوا للبيت، مش هكي. الجملة مثبتة تاخذ ذيل منفي: don't you, isn't she, didn't they. نستخدموا نفس الفعل المساعد."
@@ -9661,9 +9649,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "They ___ call, did they",
    "options": [
-    "did",
+    "call,",
     "didn't",
-    "they"
+    "did"
    ],
    "answer": "didn't",
    "why": "الجملة كاملة: «They didn't call, did they» — ما كلموش، صحيح. الجملة المنفية تاخذ ذيل مثبت: do you, is he, did they."
@@ -10023,7 +10011,7 @@
    "sentence": "In ___ we need more time",
    "options": [
     "time",
-    "need",
+    "more",
     "addition"
    ],
    "answer": "addition",
@@ -10571,9 +10559,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "In my ___ the ending was too long",
    "options": [
-    "was",
+    "ending",
     "opinion",
-    "my"
+    "was"
    ],
    "answer": "opinion",
    "why": "الجملة كاملة: «In my opinion, the ending was too long» — في رأيي، النهاية كانت طويلة هلبا. I found it + صفة، worth + ing، a bit / quite / really لتخفيف أو تقوية الرأي."
@@ -10990,8 +10978,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "She had been working there for years before she ___",
    "options": [
-    "she",
-    "for",
+    "years",
+    "there",
     "resigned"
    ],
    "answer": "resigned",
@@ -11031,9 +11019,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "He was tired ___ he had been driving all day",
    "options": [
-    "he",
+    "had",
     "because",
-    "driving"
+    "all"
    ],
    "answer": "because",
    "why": "الجملة كاملة: «He was tired because he had been driving all day» — كان تعبان لأنه كان يسوق اليوم كامل. had been + ing يشرح سبب حالة في الماضي: wet, tired, red."
@@ -11083,8 +11071,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "At eight ___ I'll be driving to work",
    "options": [
-    "be",
     "to",
+    "be",
     "tomorrow"
    ],
    "answer": "tomorrow",
@@ -11818,9 +11806,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The ___ was called off at the last minute",
    "options": [
-    "off",
+    "last",
     "meeting",
-    "was"
+    "at"
    ],
    "answer": "meeting",
    "why": "الجملة كاملة: «The meeting was called off at the last minute» — الاجتماع تلغى في آخر لحظة. look after / run into / call off: المفعول يجي بعد الفعل المركب كامل، ما يتقسّمش."
@@ -12176,7 +12164,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The harder I try, the less I ___",
    "options": [
-    "try,",
+    "less",
     "succeed",
     "I"
    ],
@@ -12218,9 +12206,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The more ___ it is, the better the quality",
    "options": [
-    "the",
+    "more",
     "expensive",
-    "is,"
+    "quality"
    ],
    "answer": "expensive",
    "why": "الجملة كاملة: «The more expensive it is, the better the quality» — قد ما يكون غالي، جودته أحسن. the + مقارنة ... the + مقارنة: علاقة طردية أو عكسية بين شيئين."
@@ -12427,7 +12415,7 @@
    "prompt": "شن معنى هذه الجملة؟",
    "sentence": "It turned out to be false.",
    "options": [
-    "الإعلان كان في كل مكان.",
+    "حسب الاستطلاع، أغلب الناس يوافقوا.",
     "طلع كاذب.",
     "الإعلان يستهدف الشباب."
    ],
@@ -12464,8 +12452,8 @@
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "حسب الاستطلاع، أغلب الناس يوافقوا.",
    "options": [
-    "That number is misleading.",
-    "The advert was everywhere.",
+    "The source is not reliable.",
+    "It exaggerates the benefits.",
     "According to the survey, most people agree."
    ],
    "answer": "According to the survey, most people agree.",
@@ -12501,9 +12489,9 @@
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "يبالغ في الفوائد.",
    "options": [
-    "According to the survey, most people agree.",
+    "The coverage was balanced.",
     "It exaggerates the benefits.",
-    "The advert targets young people."
+    "In my view, the headline is misleading."
    ],
    "answer": "It exaggerates the benefits.",
    "why": "target / exaggerate / small print: مصطلحات تحليل الإعلانات."
@@ -12542,9 +12530,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "It ___ on how we use it",
    "options": [
-    "it",
+    "on",
     "depends",
-    "we"
+    "how"
    ],
    "answer": "depends",
    "why": "الجملة كاملة: «It depends on how we use it» — يعتمد على كيف نستخدموه. on the one hand / on the other hand للتوازن، while للتنازل."
@@ -12990,9 +12978,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "It's not my ___ but it's well done",
    "options": [
-    "my",
+    "done",
     "taste",
-    "taste,"
+    "but"
    ],
    "answer": "taste",
    "why": "الجملة كاملة: «It's not my taste, but it's well done» — مش ذوقي، بس معمول مليح. overrated / well done / recommend to: تقييم متوازن ومؤدب."
@@ -13170,7 +13158,7 @@
    "options": [
     "risk",
     "initial",
-    "cost"
+    "is"
    ],
    "answer": "initial",
    "why": "الجملة كاملة: «The main risk is the initial cost» — الخطر الأساسي هو التكلفة الأولية. initial cost / fail / loan: مفردات المخاطرة والتمويل."
@@ -13381,8 +13369,8 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "As a ___ I finish my work earlier",
    "options": [
-    "finish",
-    "I",
+    "a",
+    "my",
     "result"
    ],
    "answer": "result",
@@ -13434,7 +13422,7 @@
    "options": [
     "trusts",
     "younger",
-    "the"
+    "players"
    ],
    "answer": "younger",
    "why": "الجملة كاملة: «The coach trusts the younger players» — المدرب يثق في اللاعبين الصغار. work together / have a role / trust someone: مفردات الفريق."
@@ -13708,9 +13696,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "Had we left ___ we wouldn't have missed it",
    "options": [
-    "wouldn't",
+    "we",
     "earlier",
-    "have"
+    "left"
    ],
    "answer": "earlier",
    "why": "الجملة كاملة: «Had we left earlier, we wouldn't have missed it» — لو خرجنا بكري، ما فوّتناهش. Had + فاعل + تصريف ثالث = If + had. صيغة رسمية للشرط الثالث، وتحذف if."
@@ -13803,7 +13791,7 @@
    "sentence": "She came to ___ to learn, and to argue",
    "options": [
     "came",
-    "listen,",
+    "to",
     "listen"
    ],
    "answer": "listen",
@@ -13844,9 +13832,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "We came, we saw, we ___ the plan",
    "options": [
-    "came,",
+    "plan",
     "changed",
-    "plan"
+    "the"
    ],
    "answer": "changed",
    "why": "الجملة كاملة: «We came, we saw, we changed the plan» — جينا، وشوفنا، وبدّلنا الخطة. التثليث: ثلاث عناصر متوازية ورا بعض، تعطي الجملة إيقاع وتخليها تتذكر. استعمله في الختام ولا في النقطة المهمة، مش في كل جملة."
@@ -14173,7 +14161,7 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The rapid growth of the city caused ___",
    "options": [
-    "the",
+    "city",
     "problems",
     "rapid"
    ],
@@ -14575,9 +14563,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "In formal ___ avoid idioms",
    "options": [
-    "avoid",
+    "idioms",
     "writing",
-    "writing,"
+    "formal"
    ],
    "answer": "writing",
    "why": "الجملة كاملة: «In formal writing, avoid idioms» — في الكتابة الرسمية، تجنب التعابير العامية. التعابير للكلام والكتابة غير الرسمية، وترجمتها الحرفية تطلع غلط."
@@ -15807,7 +15795,7 @@
    "options": [
     "the",
     "point",
-    "to"
+    "on"
    ],
    "answer": "point",
    "why": "الجملة كاملة: «Moving on to the second point..» — ننتقلوا للنقطة الثانية. moving on / this brings me to / to put it simply: أدوات انتقال."
@@ -15846,9 +15834,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "That's a fair ___ Let me address it",
    "options": [
-    "me",
+    "a",
     "question",
-    "address"
+    "it"
    ],
    "answer": "question",
    "why": "الجملة كاملة: «That's a fair question. Let me address it» — هذا سؤال عادل. خلّيني نجاوب عليه. a fair question / follow up / to summarise: إدارة الأسئلة والخاتمة."
@@ -16253,9 +16241,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "The ___ goes beyond the evidence",
    "options": [
-    "evidence",
+    "goes",
     "conclusion",
-    "the"
+    "evidence"
    ],
    "answer": "conclusion",
    "why": "الجملة كاملة: «The conclusion goes beyond the evidence» — الاستنتاج أوسع من الأدلة. persuasive but incomplete / go beyond the evidence: صيغ حكم نقدي."
@@ -16316,8 +16304,8 @@
    "prompt": "شن معنى هذه الجملة؟",
    "sentence": "What matters most is consistency.",
    "options": [
-    "باش نوافقوا بشرط الشروط تكون عادلة.",
-    "التحليل ينقصه دقة منهجية.",
+    "الاسمية تخليه كثيف بس أصعب في القراية.",
+    "نبرة التقرير متزنة وادعاءاته متحوط فيها.",
     "الأهم هو الاستمرارية."
    ],
    "answer": "الأهم هو الاستمرارية.",
@@ -16327,58 +16315,16 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "is",
-    "changes",
-    "the",
-    "with",
-    "workable",
-    "proposal",
-    "sum",
-    "two",
-    "To",
-    "up,"
-   ],
-   "answer": "To sum up, the proposal is workable with two changes",
-   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
-  },
-  {
-   "type": "fill",
-   "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "The ___ tone is measured and its claims are hedged",
-   "options": [
-    "hedged",
-    "report's",
-    "tone"
-   ],
-   "answer": "report's",
-   "why": "الجملة كاملة: «The report's tone is measured and its claims are hedged» — نبرة التقرير متزنة وادعاءاته متحوط فيها. الموازنة بين الكثافة والوضوح هي مهارة C1 الحقيقية."
-  },
-  {
-   "type": "choice",
-   "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "النتائج تشير لنمط مش لقاعدة.",
-   "options": [
-    "What matters most is consistency.",
-    "I would be grateful if you could confirm by Friday.",
-    "The findings suggest a pattern rather than a rule."
-   ],
-   "answer": "The findings suggest a pattern rather than a rule.",
-   "why": "شرط مقلوب + جملة مشقوقة + تحوط: أدوات C1 في جملة واحدة."
-  },
-  {
-   "type": "order",
-   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
-   "options": [
-    "could",
-    "grateful",
-    "would",
-    "confirm",
     "you",
     "Friday",
-    "be",
-    "I",
+    "grateful",
+    "confirm",
+    "could",
+    "if",
+    "would",
     "by",
-    "if"
+    "I",
+    "be"
    ],
    "answer": "I would be grateful if you could confirm by Friday",
    "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
@@ -16388,9 +16334,9 @@
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "We're ___ to adjust the timeline provided the budget is approved",
    "options": [
-    "budget",
+    "approved",
     "prepared",
-    "adjust"
+    "to"
    ],
    "answer": "prepared",
    "why": "الجملة كاملة: «We're prepared to adjust the timeline provided the budget is approved» — مستعدين نعدلوا الجدول بشرط توفق الميزانية. provided = بشرط. صيغ رسمية للطلب والخلاصة."
@@ -16398,13 +16344,55 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "في المحصلة، هو نص قوي.",
+   "sentence": "نبرة التقرير متزنة وادعاءاته متحوط فيها.",
    "options": [
-    "The report's tone is measured and its claims are hedged.",
-    "On balance, it's a strong piece of writing.",
-    "What matters most is consistency."
+    "To sum up, the proposal is workable with two changes.",
+    "The proposal is workable.",
+    "The report's tone is measured and its claims are hedged."
    ],
-   "answer": "On balance, it's a strong piece of writing.",
+   "answer": "The report's tone is measured and its claims are hedged.",
+   "why": "الموازنة بين الكثافة والوضوح هي مهارة C1 الحقيقية."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "workable",
+    "the",
+    "sum",
+    "with",
+    "is",
+    "changes",
+    "up,",
+    "To",
+    "two",
+    "proposal"
+   ],
+   "answer": "To sum up, the proposal is workable with two changes",
+   "why": "provided = بشرط. صيغ رسمية للطلب والخلاصة."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "On ___ it's a strong piece of writing",
+   "options": [
+    "of",
+    "balance",
+    "piece"
+   ],
+   "answer": "balance",
+   "why": "الجملة كاملة: «On balance, it's a strong piece of writing» — في المحصلة، هو نص قوي. الموازنة بين الكثافة والوضوح هي مهارة C1 الحقيقية."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "الاسمية تخليه كثيف بس أصعب في القراية.",
+   "options": [
+    "Be precise about dates.",
+    "Nominalisation makes it dense but harder to read.",
+    "She articulated the problem well."
+   ],
+   "answer": "Nominalisation makes it dense but harder to read.",
    "why": "الموازنة بين الكثافة والوضوح هي مهارة C1 الحقيقية."
   }
  ]

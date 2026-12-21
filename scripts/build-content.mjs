@@ -183,7 +183,7 @@ const sentenceLike = (s) => {
   return short / w.length <= 0.34;
 };
 // A meaning question needs a translation on the other side, not a teaching note.
-const NOTE_AR = /(سؤال:|جملة عادية|تنتهي بـ|توضح|نفس الحرف)/;
+const NOTE_AR = /(سؤال:|جملة عادية|تنتهي بـ|توضح|نفس الحرف|فاصلة|نكمل الجملة|ما تنساش|قاعدة|شرح)/;
 
 // The gap must sit inside a real sentence: masking a one-word example ("Y")
 // left a bare "___" with meaningless options (review, 21 Dec 2026).
@@ -225,24 +225,35 @@ function homeworkFor(l, li, lv) {
     }
     return null;
   };
+  const key = (x) => String(x).toLowerCase().replace(/[\s.،,!؟?؛;:'"«»]+/g, ' ').trim();
+  const pushUnique = (out, value, correct) => {
+    const k = key(value);
+    if (!k || k === key(correct)) return;
+    if (out.some((o) => key(o) === k)) return;
+    out.push(value);
+  };
   const distract = (field, correct, salt) => {
     const out = [];
-    for (const e of shuffle(allPool.filter((e) => e[field] !== correct), saltOf(salt))) {
-      if (!out.includes(e[field])) out.push(e[field]);
+    for (const e of shuffle(allPool.filter((e) => key(e[field]) !== key(correct)), saltOf(salt))) {
+      pushUnique(out, e[field], correct);
       if (out.length === 2) break;
     }
     for (const e of shuffle(lv.lessons.filter((x) => x !== l).flatMap(exOf), saltOf(salt + 'lv'))) {
       if (out.length === 2) break;
-      if (hasToken(e[field]) || out.includes(e[field]) || e[field] === correct) continue;
-      out.push(e[field]);
+      if (hasToken(e[field])) continue;
+      pushUnique(out, e[field], correct);
     }
     return out;
   };
   const fillOptions = (sentence, answer, salt) => {
     const words = clean(sentence).split(/\s+/).filter((w) => w && w !== answer);
-    const uniq = [...new Set(words)];
-    const more = [...new Set(allPool.flatMap((e) => clean(e.en).split(/\s+/)))]
-      .filter((w) => w && w !== answer && !uniq.includes(w));
+    const seen = new Set([key(answer)]);
+    const uniq = [];
+    for (const w of words) { const k = key(w); if (k && !seen.has(k)) { seen.add(k); uniq.push(w); } }
+    const more = [];
+    for (const w of allPool.flatMap((e) => clean(e.en).split(/\s+/))) {
+      const k = key(w); if (!k || seen.has(k)) continue; seen.add(k); more.push(w);
+    }
     const picks = [...shuffle(uniq, saltOf(salt + 'a')), ...shuffle(more, saltOf(salt + 'b'))].slice(0, 2);
     return shuffle([answer, ...picks], saltOf(salt + 'o'));
   };

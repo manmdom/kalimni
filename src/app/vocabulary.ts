@@ -137,7 +137,7 @@ export const words:Word[]=[
 {en:"understand",ar:"يفهم",example:"I don't understand this word.",exAr:"ما فهمتش هذي الكلمة.",category:"أفعال",level:"A0"},
 {en:"slowly",ar:"بشوية / ببطء",example:"Please speak slowly.",exAr:"احكي بشوية، لو سمحت.",category:"كلمات مهمة",level:"A0"},
 {en:"question",ar:"سؤال",example:"I have a question.",exAr:"عندي سؤال.",category:"العمل والدراسة",level:"A0"},
-{en:"welcome",ar:"هلا بيك",example:"Welcome to Libya.",exAr:"أهلاً وسهلاً في ليبيا.",category:"التحيات",level:"A0"},
+{en:"welcome",ar:"أهلاً وسهلاً",example:"Welcome to Libya.",exAr:"أهلاً وسهلاً في ليبيا.",category:"التحيات",level:"A0"},
 {en:"sorry",ar:"آسف",example:"Sorry, I am late.",exAr:"سامحني، تأخرت.",category:"التحيات",level:"A0"},
 {en:"excuse me",ar:"عفواً / بعد إذنك",example:"Excuse me, where is the bank?",exAr:"بعد إذنك، وين المصرف؟",category:"التحيات",level:"A0"},
 {en:"again",ar:"مرة ثانية",example:"Please say it again.",exAr:"قُلها مرة ثانية، لو سمحت.",category:"كلمات مهمة",level:"A0"},

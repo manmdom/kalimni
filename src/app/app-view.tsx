@@ -11,6 +11,7 @@ import {lessonIdByTitle} from '../lib/kalimni/content';
 import type {ProductionItem} from './production';
 import {patterns,lessonProduction,lessonContent,words,vocabWords,dataLoaded,loadData} from './data';
 import {PdfView} from './pdf-view';
+import {CertificateCard} from '../components/kalimni/CertificateCard';
 import {ReviewToday} from '../components/kalimni/ReviewToday';
 import {WordOfDay} from '../components/kalimni/WordOfDay';
 import {MistakesNotebook} from '../components/kalimni/MistakesNotebook';
@@ -523,129 +524,20 @@ function LevelUpModal({lv,onCert,onClose}:{lv:string,onCert:()=>void,onClose:()=
     <button className="text-button" onClick={onClose}>كمّل رحلتك <ArrowLeft size={16}/></button>
   </div>;
 }
-const LEVEL_EN:Record<string,string>={A0:'Beginner',A1:'Elementary',A2:'Pre-Intermediate',B1:'Intermediate',B2:'Upper-Intermediate',C1:'Advanced'};
 function certNo(lv:string,name:string,d:Date){const base=name+'|'+lv+'|'+d.toDateString();let h=2166136261;for(const ch of base){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return 'KLM-'+lv+'-'+d.getFullYear()+'-'+String(h%10000).padStart(4,'0')}
-const SIGNATURE_PHOTO:string|null=BASE+'/signature.png'; // his handwritten signature, cut from the photo he sent
-const signatureSvg=(color:string)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120"><g fill="none" stroke="${color}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 78C30 30 52 26 62 62c8 30 18 34 30 6 9-21 22-20 28 6"/><path d="M136 66c8-28 30-26 36 2 5 24-18 28-26 10"/><path d="M196 70c10-30 34-26 40 2 4 22-20 28-28 10"/><path d="M262 64c14-30 38-24 40 4"/><path d="M24 96c78 14 200 12 292-6"/></g><text x="170" y="46" text-anchor="middle" font-family="'IBM Plex Sans Arabic',sans-serif" font-style="italic" font-weight="700" font-size="34" fill="${color}" transform="rotate(-5 170 46)">محمد منصور</text></svg>`;
 const AR2LAT:Record<string,string>={'ا':'a','أ':'a','إ':'i','آ':'aa','ب':'b','ت':'t','ث':'th','ج':'j','ح':'h','خ':'kh','د':'d','ذ':'dh','ر':'r','ز':'z','س':'s','ش':'sh','ص':'s','ض':'d','ط':'t','ظ':'dh','ع':'a','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'ou','ي':'i','ى':'a','ة':'a','ء':'','ئ':'i','ؤ':'ou','ّ':'','َ':'a','ُ':'ou','ِ':'i','ْ':''};
 const NAME_LAT:Record<string,string>={'محمد':'Mohammed','أحمد':'Ahmed','على':'Ali','علي':'Ali','مصطفى':'Mustafa','عمر':'Omar','يوسف':'Yousef','خالد':'Khaled','سالم':'Salem','فاطمة':'Fatima','مريم':'Mariam','نور':'Noor','أمينة':'Amina','حسن':'Hassan','حسين':'Hussein','إبراهيم':'Ibrahim','عبدالله':'Abdullah','عبد الله':'Abdullah','منصور':'Mansour','عائشة':'Aisha','سارة':'Sara','هدى':'Huda','ليلى':'Layla','ريم':'Reem','طارق':'Tarek','ياسين':'Yaseen','أنس':'Anas','زياد':'Ziad','مالك':'Malek','إيمان':'Iman','أسماء':'Asma'};
 const translit=(n:string)=>n.trim().split(/\s+/).map(w=>{const known=NAME_LAT[w];if(known)return known;const t=[...w].map(ch=>AR2LAT[ch]!==undefined?AR2LAT[ch]:/[A-Za-z]/.test(ch)?ch:'').join('');return t?t.charAt(0).toUpperCase()+t.slice(1):''}).filter(Boolean).join(' ');
 const enName=(n:string)=>{const t=n.trim();if(/[A-Za-z]/.test(t))return t;return translit(t)||t};
-const EN_MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
-function drawSeal(g:CanvasRenderingContext2D,cx:number,cy:number,r:number){
-  g.save();
-  g.fillStyle='#a9852a';
-  g.beginPath();g.moveTo(cx-16,cy+r*0.7);g.lineTo(cx-50,cy+r*1.6);g.lineTo(cx-14,cy+r*1.42);g.closePath();g.fill();
-  g.beginPath();g.moveTo(cx+16,cy+r*0.7);g.lineTo(cx+50,cy+r*1.6);g.lineTo(cx+14,cy+r*1.42);g.closePath();g.fill();
-  const gold=g.createRadialGradient(cx-r*0.35,cy-r*0.35,r*0.1,cx,cy,r*1.05);
-  gold.addColorStop(0,'#fbf0c4');gold.addColorStop(.5,'#e4c56d');gold.addColorStop(1,'#b08e2e');
-  g.fillStyle=gold;g.beginPath();
-  for(let k=0;k<=56;k++){const a=k/56*Math.PI*2;const rr=k%2?r*0.93:r;const x=cx+Math.cos(a)*rr,y=cy+Math.sin(a)*rr;k?g.lineTo(x,y):g.moveTo(x,y)}
-  g.closePath();g.fill();
-  g.strokeStyle='#8d6f22';g.lineWidth=2;g.beginPath();g.arc(cx,cy,r*0.76,0,7);g.stroke();
-  g.textAlign='center';g.fillStyle='#3d2f0c';
-  g.font='700 19px Inter,Helvetica,Arial,sans-serif';g.fillText('KALIMNI',cx,cy-2);
-  g.font='600 10px Inter,Helvetica,Arial,sans-serif';g.fillText('CERTIFIED',cx,cy+16);
-  g.restore();
-}
-function goldRule(g:CanvasRenderingContext2D,cx:number,y:number,w:number){
-  const grad=g.createLinearGradient(cx-w/2,0,cx+w/2,0);
-  grad.addColorStop(0,'rgba(201,162,39,0)');grad.addColorStop(.2,'#c9a227');grad.addColorStop(.8,'#c9a227');grad.addColorStop(1,'rgba(201,162,39,0)');
-  g.strokeStyle=grad;g.lineWidth=2;g.beginPath();g.moveTo(cx-w/2,y);g.lineTo(cx+w/2,y);g.stroke();
-  g.fillStyle='#c9a227';g.beginPath();g.moveTo(cx,y-6);g.lineTo(cx+7,y);g.lineTo(cx,y+6);g.lineTo(cx-7,y);g.closePath();g.fill();
-}
 function Certificate({lv,name,certName,fresh,onAchievements}:{lv:string,name:string,certName:string,fresh?:boolean,onAchievements?:()=>void}){
-  const [certMsg,setCertMsg]=useState('');
   const l=levels.find(x=>x.id===lv)||levels[0];
   const nextLevel=levels[levels.findIndex(x=>x.id===l.id)+1];
-  const d=new Date();
-  const enDate=arNum(d.getDate())+' '+EN_MONTHS[d.getMonth()]+' '+arNum(d.getFullYear());
-  const no=certNo(l.id,name,d);
-  const lvlEn=LEVEL_EN[l.id]||'';
   const who=(certName.trim()||translit(name)||name);
-  const save=async()=>{
-    try{await (document as any).fonts?.ready}catch{}
-    const c=document.createElement('canvas');c.width=1080;c.height=1400;const g=c.getContext('2d');if(!g)return;
-    const navy=g.createLinearGradient(0,0,1080,1400);navy.addColorStop(0,'#101a30');navy.addColorStop(1,'#1d2a4a');
-    g.fillStyle=navy;g.fillRect(0,0,1080,1400);
-    g.strokeStyle='#c9a227';g.lineWidth=3;g.strokeRect(34,34,1012,1332);
-    g.strokeStyle='rgba(201,162,39,.45)';g.lineWidth=1.5;g.strokeRect(48,48,984,1304);
-    g.fillStyle='#fbf9f4';g.fillRect(84,84,912,1232);
-    g.strokeStyle='#c9a227';g.lineWidth=2;g.strokeRect(100,100,880,1200);
-    g.strokeStyle='rgba(201,162,39,.4)';g.lineWidth=1;g.strokeRect(110,110,860,1180);
-    // corner diamonds
-    g.fillStyle='#c9a227';[[100,100],[980,100],[100,1300],[980,1300]].forEach(([x,y])=>{g.beginPath();g.moveTo(x,y-9);g.lineTo(x+9,y);g.lineTo(x,y+9);g.lineTo(x-9,y);g.closePath();g.fill()});
-    g.textAlign='center';
-    g.fillStyle='#5145d8';g.font='700 44px Inter,Helvetica,Arial,sans-serif';g.fillText('KALIMNI',540,205);
-    g.fillStyle='#8d97ad';g.font='500 13px Inter,Helvetica,Arial,sans-serif';g.fillText('E N G L I S H ,   Y O U R   W A Y',540,238);
-    goldRule(g,540,282,420);
-    g.fillStyle='#16203a';g.font='700 62px Georgia,"Times New Roman",serif';g.fillText('CERTIFICATE',540,382);
-    g.fillStyle='#a9852a';g.font='600 20px Inter,Helvetica,Arial,sans-serif';g.fillText('O F   C O M P L E T I O N',540,420);
-    goldRule(g,540,458,420);
-    g.fillStyle='#5b6478';g.font='italic 24px Georgia,"Times New Roman",serif';g.fillText('This is to certify that',540,522);
-    g.fillStyle='#16203a';g.font='italic 66px Georgia,"Times New Roman",serif';g.fillText(who,540,610);
-    g.strokeStyle='rgba(201,162,39,.7)';g.lineWidth=1.5;g.beginPath();g.moveTo(320,640);g.lineTo(760,640);g.stroke();
-    g.fillStyle='#5b6478';g.font='italic 22px Georgia,"Times New Roman",serif';g.fillText('has successfully completed all lessons of',540,700);
-    g.fillStyle='#16203a';g.font='700 44px Inter,Helvetica,Arial,sans-serif';g.fillText('LEVEL '+l.id,540,772);
-    g.fillStyle='#a9852a';g.font='600 22px Inter,Helvetica,Arial,sans-serif';g.fillText(lvlEn.toUpperCase(),540,808);
-    g.fillStyle='#5b6478';g.font='italic 22px Georgia,"Times New Roman",serif';g.fillText('on '+enDate,540,858);
-    // signature
-    const sigSrc=SIGNATURE_PHOTO?SIGNATURE_PHOTO:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(signatureSvg('#16203a'));
-    await new Promise<void>(res=>{const img=new Image();img.onload=()=>{const hh=98,ww=img.width*(hh/img.height);g.drawImage(img,540-ww/2,1038-hh,ww,hh);res()};img.onerror=()=>res();img.src=sigSrc});
-    g.strokeStyle='#c9a227';g.lineWidth=1.5;g.beginPath();g.moveTo(400,1046);g.lineTo(680,1046);g.stroke();
-    g.fillStyle='#5b6478';g.font='500 14px Inter,Helvetica,Arial,sans-serif';g.fillText('MOHAMMED MANSOUR · FOUNDER, KALIMNI',540,1074);
-    drawSeal(g,846,1010,62);
-    g.fillStyle='#16203a';g.font='600 18px Inter,Helvetica,Arial,sans-serif';g.fillText(no,250,1010);
-    g.fillStyle='#8d97ad';g.font='500 12px Inter,Helvetica,Arial,sans-serif';g.fillText('CERTIFICATE No.',250,1032);
-    g.fillStyle='#8d97ad';g.font='400 15px Inter,Helvetica,Arial,sans-serif';
-    g.fillText('Issued by the Kalimni platform · Not an accredited academic body',540,1200);
-    g.fillStyle='#a9852a';g.font='500 13px Inter,Helvetica,Arial,sans-serif';g.fillText('kalimni.github.io',540,1228);
-    const png=c.toDataURL('image/png');
-    const nb=(window as any).KalimniNative;
-    if(nb&&typeof nb.saveFile==='function'){
-      let ok=false;
-      try{ok=nb.saveFile('kalimni-certificate-'+l.id+'.png',(png.split(',')[1]||''),'image/png',true)===true}catch(e){ok=false}
-      setCertMsg(ok?'حفظنا الشهادة في مجلد التنزيلات':'ما قدرناش نحفظ الشهادة في التنزيلات');
-      return;
-    }
-    const a=document.createElement('a');a.download='kalimni-certificate-'+l.id+'.png';a.href=png;a.click();
-  };
-  return <div className="cert-wrap" dir="ltr">
-    {fresh&&<div className="cert-fresh" dir="rtl">
-      <div className="cert-fresh-top">كمّلت مستوى {l.id} كامل 🎉</div>
-      <div className="cert-fresh-sub">مستوى {l.name} · +{arNum(100)} نقطة{nextLevel?' · فتح لك '+nextLevel.id:''}</div>
-    </div>}
-    <div className="cert-frame">
-      <div className="cert-sheet">
-        <div className="cert-brand-en">KALIMNI</div>
-        <div className="cert-brand-sub">ENGLISH, YOUR WAY</div>
-        <div className="cert-gold-rule"><i/></div>
-        <div className="cert-head">CERTIFICATE</div>
-        <div className="cert-head-sub">OF COMPLETION</div>
-        <div className="cert-gold-rule"><i/></div>
-        <p className="cert-present">This is to certify that</p>
-        <div className="cert-name-en">{who}</div>
-        <div className="cert-name-rule"/>
-        <p className="cert-present">has successfully completed all lessons of</p>
-        <div className="cert-level-en">LEVEL {l.id}</div>
-        <div className="cert-level-sub">{lvlEn.toUpperCase()}</div>
-        <p className="cert-present">on {enDate}</p>
-        <div className="cert-sign-col"><img className="cert-sign-img" alt="signature" src={SIGNATURE_PHOTO?SIGNATURE_PHOTO:"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(signatureSvg("#16203a"))}/><small>MOHAMMED MANSOUR · FOUNDER, KALIMNI</small></div>
-        <div className="cert-bottom">
-          <div className="cert-col"><b>{no}</b><small>CERTIFICATE No.</small></div>
-          <div className="cert-seal-en">KALIMNI<small>CERTIFIED</small></div>
-        </div>
-        <p className="cert-disc">Issued by the Kalimni platform · Not an accredited academic body</p>
-        <p className="cert-site">kalimni.github.io</p>
-      </div>
-    </div>
-    <div className="cert-actions">
-      <button className="primary-btn" onClick={save}>Save certificate</button>
-      {onAchievements&&<button className="text-button cert-ach" onClick={onAchievements}>إنجازاتك</button>}
-    </div>
-    {certMsg&&<p className="muted" role="status" aria-live="polite" style={{marginTop:8,textAlign:"center"}}>{certMsg}</p>}
-    <p className="muted cert-hint">Downloads a PNG image you can save or share.</p>
-  </div>;
+  const freshNote=fresh?{
+    title:'كمّلت مستوى '+l.id+' كامل 🎉',
+    sub:'مستوى '+l.name+' · +'+arNum(100)+' نقطة'+(nextLevel?' · فتح لك '+nextLevel.id:''),
+  }:undefined;
+  return <CertificateCard name={who} level={l.id} number={certNo(l.id,name,new Date())} fresh={freshNote} onAchievements={onAchievements}/>;
 }
 
 function ReviewModal({items,onGrade,onClose}:{items:{kind:'w'|'p';en:string;ar:string;use?:string}[];onGrade:(kind:'w'|'p',en:string,q:number)=>void;onClose:()=>void}){

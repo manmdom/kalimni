@@ -1,0 +1,289 @@
+// The Kalimni certificate, drawn as one SVG document.
+//
+// One function builds the whole card, and the same string is used for the screen
+// and for the PNG export (the exporter only adds base64 @font-face rules so the
+// picture is self-contained). Change the art here and both follow.
+
+export type CertArt = {
+  name: string;          // the learner's name in Latin letters
+  level: string;         // "A0"
+  levelName: string;     // "BEGINNER"
+  desc: string[];        // two short lines about the level
+  number: string;        // "KLM-A0-2026-0421"
+  signature: string;     // data URI of the founder's signature
+};
+
+const W = 1200;
+const H = 850;
+
+// palette sampled from the reference card
+const NAVY_0 = '#142138';
+const NAVY_1 = '#1d3149';
+const NAVY_2 = '#2b4460';
+const PAPER_1 = '#f4f1eb';
+const GOLD_0 = '#f6e8c2';
+const GOLD_1 = '#d9b878';
+const GOLD_2 = '#b18c46';
+const GOLD_3 = '#7d5f28';
+const INK = '#1c2434';
+const INK_SOFT = '#4d5464';
+
+const esc = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// The paper edge: a wave that enters at the left, lifts to the right and flattens
+// near the top. Break points are explicit so the navy panel and the gold swash
+// can share them.
+const WAVE: [number, number][] = [
+  [0, 472],
+  [121, 444],
+  [331, 347],
+  [430, 303],
+  [880, 156],
+  [1200, 152],
+];
+const WAVE_C: [number, number][][] = [
+  [[48, 466], [88, 452], [121, 444]],
+  [[200, 425], [262, 390], [331, 347]],
+  [[370, 330], [398, 316], [430, 303]],
+  [[560, 229], [700, 186], [880, 156]],
+  [[1010, 134], [1120, 137], [1200, 152]],
+];
+
+function waveForward(from = 0, to = WAVE.length - 1): string {
+  let d = '';
+  for (let i = from; i < to; i++) {
+    const c = WAVE_C[i];
+    d += `C${c[0][0]},${c[0][1]} ${c[1][0]},${c[1][1]} ${WAVE[i + 1][0]},${WAVE[i + 1][1]}`;
+  }
+  return d;
+}
+
+const PAPER_PATH = `M0,${WAVE[0][1]} ` + waveForward() + ` L${W} ${H} L0 ${H} Z`;
+
+const BAND_L = 121;
+const BAND_R = 331;
+
+// scalloped rosette edge
+function rosette(cx: number, cy: number, r: number, n: number, lift: number): string {
+  let d = '';
+  for (let i = 0; i < n; i++) {
+    const a0 = (i / n) * Math.PI * 2 - Math.PI / 2;
+    const a1 = ((i + 1) / n) * Math.PI * 2 - Math.PI / 2;
+    const am = (a0 + a1) / 2;
+    const p0 = [cx + Math.cos(a0) * r, cy + Math.sin(a0) * r];
+    const p1 = [cx + Math.cos(a1) * r, cy + Math.sin(a1) * r];
+    const pm = [cx + Math.cos(am) * r * lift, cy + Math.sin(am) * r * lift];
+    if (i === 0) d += `M${p0[0].toFixed(1)},${p0[1].toFixed(1)}`;
+    d += `Q${pm[0].toFixed(1)},${pm[1].toFixed(1)} ${p1[0].toFixed(1)},${p1[1].toFixed(1)}`;
+  }
+  return d + 'Z';
+}
+
+function rays(cx: number, cy: number, r0: number, r1: number, n: number): string {
+  let d = '';
+  for (let i = 0; i < n; i++) {
+    const a = (i / n) * Math.PI * 2;
+    d += `M${(cx + Math.cos(a) * r0).toFixed(1)},${(cy + Math.sin(a) * r0).toFixed(1)}` +
+      `L${(cx + Math.cos(a) * r1).toFixed(1)},${(cy + Math.sin(a) * r1).toFixed(1)}`;
+  }
+  return d;
+}
+
+// a laurel branch: leaves marching up one side of an ellipse, each one along the arc
+function laurel(cx: number, cy: number, rx: number, ry: number, n: number, side: number): string {
+  let g = '';
+  for (let i = 0; i < n; i++) {
+    const t = i / (n - 1);
+    const a = 0.18 + t * 1.72;                       // 0 = bottom, grows towards the top
+    const x = cx + side * rx * Math.sin(a);
+    const y = cy + ry * Math.cos(a);
+    const rot = (Math.atan2(-ry * Math.sin(a), side * rx * Math.cos(a)) * 180) / Math.PI;
+    g += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="7.2" ry="2.9" transform="rotate(${rot.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+  }
+  return g;
+}
+
+export function certificateSvg(o: CertArt): string {
+  const who = esc(o.name.trim() || 'KALIMNI LEARNER');
+  const nameSize = who.length > 21 ? 58 : who.length > 17 ? 68 : who.length > 13 ? 78 : 88;
+  const d1 = esc((o.desc[0] || '').toUpperCase());
+  const d2 = esc((o.desc[1] || '').toUpperCase());
+
+  const MX = 221, MY = 578, MR = 108;
+  const RX = 1120; // right margin of the text block
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Kalimni certificate">
+<defs>
+  <clipPath id="card"><rect x="0" y="0" width="${W}" height="${H}"/></clipPath>
+  <clipPath id="paperClip"><path d="${PAPER_PATH}"/></clipPath>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="0.8">
+    <stop offset="0" stop-color="${NAVY_0}"/><stop offset="0.5" stop-color="${NAVY_1}"/><stop offset="1" stop-color="${NAVY_2}"/>
+  </linearGradient>
+  <linearGradient id="navyLight" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22374f"/><stop offset="1" stop-color="#2e4864"/>
+  </linearGradient>
+  <linearGradient id="paperFill" x1="1" y1="0" x2="0.1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fdfcfa"/><stop offset="1" stop-color="${PAPER_1}"/>
+  </linearGradient>
+  <linearGradient id="goldText" x1="0.1" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="${GOLD_0}"/><stop offset="0.38" stop-color="${GOLD_1}"/><stop offset="0.72" stop-color="${GOLD_2}"/><stop offset="1" stop-color="${GOLD_3}"/>
+  </linearGradient>
+  <linearGradient id="goldSwash" x1="0.05" y1="0" x2="0.9" y2="1">
+    <stop offset="0" stop-color="#f8e8bb"/><stop offset="0.26" stop-color="#e2bb6b"/><stop offset="0.66" stop-color="#c08c36"/><stop offset="1" stop-color="#9d6a1c"/>
+  </linearGradient>
+  <radialGradient id="medalOuter" cx="0.36" cy="0.26" r="0.9">
+    <stop offset="0" stop-color="#fbeec6"/><stop offset="0.42" stop-color="#e7cc8c"/><stop offset="0.78" stop-color="#c8a356"/><stop offset="1" stop-color="#a17d34"/>
+  </radialGradient>
+  <radialGradient id="medalInner" cx="0.38" cy="0.3" r="0.82">
+    <stop offset="0" stop-color="#fdf4d7"/><stop offset="0.55" stop-color="#f0dba6"/><stop offset="1" stop-color="#dcc07f"/>
+  </radialGradient>
+  <linearGradient id="ribbon" x1="0" y1="0" x2="0.25" y2="1">
+    <stop offset="0" stop-color="#f2d99f"/><stop offset="0.42" stop-color="#d8ae63"/><stop offset="1" stop-color="#a1752a"/>
+  </linearGradient>
+  <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1a2941"/><stop offset="0.45" stop-color="#263a52"/><stop offset="1" stop-color="#192940"/>
+  </linearGradient>
+  <linearGradient id="pin" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8a6a2c"/><stop offset="0.35" stop-color="#e6cc8e"/><stop offset="0.62" stop-color="#c3a057"/><stop offset="1" stop-color="#87682a"/>
+  </linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.55"/>
+  </linearGradient>
+</defs>
+
+<g clip-path="url(#card)">
+  <!-- navy ground -->
+  <rect x="0" y="0" width="${W}" height="${H}" fill="url(#navy)"/>
+  <!-- second, lighter navy wave in the top right corner -->
+  <path d="M772,158 C900,128 1060,58 1200,-30 L1200,176 L772,168 Z" fill="url(#navyLight)"/>
+  <path d="M772,158 C900,128 1060,58 1200,-30" fill="none" stroke="#101c30" stroke-opacity="0.5" stroke-width="3"/>
+  <!-- soft shadow under the paper edge -->
+  <path d="M0,${WAVE[0][1]} ${waveForward()}" fill="none" stroke="#0b1322" stroke-opacity="0.45" stroke-width="9"/>
+  <!-- the paper -->
+  <path d="${PAPER_PATH}" fill="url(#paperFill)"/>
+  <!-- fine ripple texture, paper only -->
+  <g clip-path="url(#paperClip)" opacity="0.5">
+    ${Array.from({ length: 190 }, (_, i) => `<circle cx="-60" cy="470" r="${130 + i * 6.6}" fill="none" stroke="#e6e1d7" stroke-width="1"/>`).join('')}
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#fade)"/>
+  </g>
+  <!-- the vertical navy band with its gold pinstripes -->
+  <g clip-path="url(#paperClip)">
+    <rect x="${BAND_L}" y="300" width="${BAND_R - BAND_L}" height="${H - 300}" fill="url(#band)"/>
+    <rect x="${BAND_L - 2}" y="300" width="3.4" height="${H - 300}" fill="url(#pin)"/>
+    <rect x="${BAND_R - 1.4}" y="300" width="3.4" height="${H - 300}" fill="url(#pin)"/>
+  </g>
+  <!-- the gold swash riding the paper edge -->
+  <path d="M752,186 C830,168 930,156 1040,152 C1120,150 1170,152 1200,156 L1200,250 C1120,212 1040,193 950,184 C880,178 812,180 752,186 Z" fill="url(#goldSwash)"/>
+  <path d="M752,186 C830,168 930,156 1040,152 C1120,150 1170,152 1200,156" fill="none" stroke="#fdf2d4" stroke-opacity="0.55" stroke-width="1.6"/>
+  <path d="M1200,250 C1120,212 1040,193 950,184 C880,178 812,180 752,186" fill="none" stroke="#7d5314" stroke-opacity="0.3" stroke-width="1.4"/>
+
+  <!-- ================= medal ================= -->
+  <g>
+    <!-- the ribbon behind the rosette: two notched tails hanging from behind it -->
+    <g fill="url(#ribbon)" stroke="#8f6521" stroke-opacity="0.28" stroke-width="1">
+      <polygon points="${[[210, 556], [118, 560], [88, 700], [98, 764], [126, 732], [148, 778], [172, 700], [208, 620]]
+        .map(([x, y]) => `${x},${y}`).join(' ')}"/>
+      <polygon points="${[[232, 556], [324, 560], [354, 700], [344, 764], [316, 732], [294, 778], [270, 700], [234, 620]]
+        .map(([x, y]) => `${x},${y}`).join(' ')}"/>
+    </g>
+    <path d="${rosette(MX, MY, MR, 44, 1.04)}" fill="url(#medalOuter)" stroke="#a37f36" stroke-width="1"/>
+    <circle cx="${MX}" cy="${MY}" r="${MR * 0.86}" fill="#c19c50"/>
+    <circle cx="${MX}" cy="${MY}" r="${MR * 0.83}" fill="url(#medalInner)"/>
+    <path d="${rays(MX, MY, MR * 0.3, MR * 0.8, 60)}" stroke="#c9a55c" stroke-width="1.1" opacity="0.45" fill="none"/>
+    <circle cx="${MX}" cy="${MY}" r="${MR * 0.83}" fill="none" stroke="#9a7631" stroke-width="2.4"/>
+    <circle cx="${MX}" cy="${MY}" r="${MR * 0.75}" fill="none" stroke="#8f6c2c" stroke-width="1.2" opacity="0.7"/>
+    <text x="${MX}" y="${MY - 12}" text-anchor="middle" font-family="CertScript" font-size="44" fill="#2a2418" stroke="#2a2418" stroke-width="1.1">Kalimni</text>
+    <text x="${MX}" y="${MY + 24}" text-anchor="middle" font-family="CertCond" font-weight="600" font-size="34" letter-spacing="-0.2" fill="#241f14">CERTIFIED</text>
+    <text x="${MX}" y="${MY + 52}" text-anchor="middle" font-family="CertCond" font-weight="500" font-size="21" letter-spacing="1.4" fill="#2a2418">LEVEL ${esc(o.level)}</text>
+  </g>
+
+  <!-- ================= wordmark ================= -->
+  <g font-family="CertSerif" font-weight="600" fill="url(#goldText)">
+    <text x="73" y="131" font-size="86" fill="#0d1420" opacity="0.45">C</text>
+    <text x="139" y="131" font-size="76" letter-spacing="-0.5" fill="#0d1420" opacity="0.45">ERTIFICATE</text>
+    <text x="69" y="127" font-size="86">C</text>
+    <text x="135" y="127" font-size="76" letter-spacing="-0.5">ERTIFICATE</text>
+  </g>
+  <path d="M128,80 C152,68 176,62 200,60 L201,64 C178,66 154,72 130,86 Z" fill="url(#goldText)"/>
+  <text x="70" y="167" font-family="CertSans" font-weight="500" font-size="25" letter-spacing="2.6" fill="#f4f5f8" opacity="0.94">OF ACHIEVEMENT</text>
+
+  <!-- ================= the presentation block ================= -->
+  <g font-family="CertSans" font-weight="600" fill="${INK}" text-anchor="end">
+    <text x="${RX}" y="301" font-size="23" letter-spacing="1.7">THIS CERTIFICATE</text>
+    <text x="${RX}" y="335" font-size="23" letter-spacing="1.7">IS PROUDLY PRESENTED</text>
+    <text x="${RX}" y="369" font-size="23" letter-spacing="1.7">FOR HONORABLE ACHIEVEMENT TO</text>
+  </g>
+
+  <!-- name -->
+  <text x="${RX}" y="482" text-anchor="end" font-family="CertScript" font-size="${nameSize}" fill="#1d2433">${who}</text>
+  <line x1="432" y1="505" x2="${RX + 3}" y2="505" stroke="#3a4152" stroke-width="1.5"/>
+  <line x1="432" y1="508" x2="${RX + 3}" y2="508" stroke="#3a4152" stroke-width="0.7" opacity="0.4"/>
+
+  <!-- title + description -->
+  <text x="${RX}" y="571" text-anchor="end" font-family="CertSans" font-weight="600" font-size="26" letter-spacing="3.2" fill="${INK}">LEVEL ${esc(o.level)} · ${esc(o.levelName.toUpperCase())}</text>
+  <g font-family="CertSans" font-weight="600" fill="${INK_SOFT}" text-anchor="end" font-size="13.5" letter-spacing="0.85">
+    <text x="${RX}" y="600">${d1}</text>
+    <text x="${RX}" y="623">${d2}</text>
+  </g>
+
+  <!-- ================= signature row ================= -->
+  <line x1="439" y1="742" x2="624" y2="742" stroke="#3a4152" stroke-width="1.3"/>
+  <line x1="931" y1="742" x2="1116" y2="742" stroke="#3a4152" stroke-width="1.3"/>
+  <image href="${o.signature}" x="498" y="664" width="68" height="78" preserveAspectRatio="xMidYMax meet"/>
+  <g transform="translate(1023,706)">
+    <circle r="36" fill="#16233a"/>
+    <circle r="36" fill="none" stroke="#c9a45c" stroke-width="2"/>
+    <circle r="31" fill="none" stroke="#c9a45c" stroke-width="0.8" opacity="0.7"/>
+    <text y="-3" text-anchor="middle" font-family="CertSerif" font-size="13" letter-spacing="0.6" fill="#e6cc8e">KALIMNI</text>
+    <text y="10" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6" letter-spacing="1.2" fill="#c9a45c">CERTIFIED</text>
+    <text y="21" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6.5" letter-spacing="1" fill="#8fa0b8">LEVEL ${esc(o.level)}</text>
+  </g>
+  <g font-family="CertSans" font-weight="600" font-size="12.5" letter-spacing="2.6" fill="#3a4152" text-anchor="middle">
+    <text x="532" y="772">SIGNATURE</text>
+    <text x="1023" y="772">SIGNATURE</text>
+  </g>
+
+  <!-- ================= the two small emblems ================= -->
+  <g fill="#2f3237">
+    <!-- laurel stamp -->
+    <g transform="translate(711,700)">
+      <g>
+        ${laurel(0, 0, 33, 33, 10, -1)}
+        ${laurel(0, 0, 33, 33, 10, 1)}
+      </g>
+      <path d="M-10,-33 L-7.4,-25.5 L-2.8,-30 L0,-23.5 L2.8,-30 L7.4,-25.5 L10,-33 Z"/>
+      <rect x="-25" y="-23" width="50" height="10.5" rx="1"/>
+      <text y="-15" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6.2" letter-spacing="0.45" fill="#e9e6e0">GUARANTEED</text>
+      <rect x="-21" y="-8.5" width="42" height="1.5"/>
+      <circle cx="-13" cy="-2" r="1.6"/><circle cx="-6.5" cy="-2" r="1.6"/><circle cx="0" cy="-2" r="1.6"/><circle cx="6.5" cy="-2" r="1.6"/><circle cx="13" cy="-2" r="1.6"/>
+      <path d="M-18,9 L18,9 L13,19 L-13,19 Z"/>
+      <path d="M-18,9 L-25,15 L-18,21 Z"/><path d="M18,9 L25,15 L18,21 Z"/>
+    </g>
+    <!-- wax seal on a ribbon -->
+    <g transform="translate(833,700)">
+      <g>
+        ${laurel(0, 2, 30, 30, 11, -1)}
+        ${laurel(0, 2, 30, 30, 11, 1)}
+      </g>
+      <g>
+        <path d="M-14,-24 C-15,-38 -6,-45 2,-44 C11,-43 17,-34 14,-24 C11,-14 2,-10 -3,-12 C-9,-14 -13,-18 -14,-24 Z" fill="#8e2b26"/>
+        <path d="M-10,-28 C-9,-36 -3,-40 2,-39 C8,-38 12,-32 10,-26 C8,-19 2,-16 -3,-18 C-7,-20 -10,-24 -10,-28 Z" fill="#a83a33" opacity="0.7"/>
+        <path d="M-4,-31 L-1,-24 L-4,-20 L-1,-16" fill="none" stroke="#6d1c18" stroke-width="1.5"/>
+      </g>
+      <rect x="-29" y="16" width="58" height="9" rx="1"/>
+      <text y="23" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="5.8" letter-spacing="0.6" fill="#e9e6e0">KALIMNI</text>
+      <path d="M-29,16 L-37,10 L-37,28 L-29,25 Z"/><path d="M29,16 L37,10 L37,28 L29,25 Z"/>
+    </g>
+  </g>
+
+  <!-- ================= foot ================= -->
+  <text x="600" y="816" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="0.5" fill="#8d94a1">Issued by the Kalimni platform · Not an accredited academic body</text>
+  <text x="40" y="816" font-family="CertSans" font-weight="600" font-size="10" letter-spacing="0.8" fill="#a7adb8">No. ${esc(o.number)}</text>
+  <text x="1160" y="816" text-anchor="end" font-family="CertSans" font-weight="600" font-size="10" letter-spacing="1" fill="#b39a63">kalimni.github.io</text>
+
+  <!-- hairline frame -->
+  <rect x="5" y="5" width="${W - 10}" height="${H - 10}" fill="none" stroke="#c9a961" stroke-opacity="0.3" stroke-width="1.3"/>
+</g>
+</svg>`;
+}

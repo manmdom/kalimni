@@ -204,6 +204,47 @@
      "ar": "عندي أخوين وأخت.",
      "use": "تحكي عن عائلتك"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-01-p1",
+     "type": "type_word",
+     "cue": "متزوج",
+     "answer": "married",
+     "accepted": [],
+     "hint": "تبدأ بـ M وفيها 7 حروف",
+     "why": "«married» معناها «متزوج». مثال: My brother is married. — أخوي متزوج."
+    },
+    {
+     "id": "a1-01-p2",
+     "type": "type_word",
+     "cue": "أعزب",
+     "answer": "single",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 6 حروف",
+     "why": "«single» معناها «أعزب». مثال: She is single. — هي عازبة."
+    },
+    {
+     "id": "a1-01-p3",
+     "type": "spell",
+     "cue": "زوجة",
+     "word": "wife",
+     "answer": "wife",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "wife تتهجّى W-I-F-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-01-p4",
+     "type": "translate",
+     "cue": "مرته معلّمة.",
+     "answer": "His wife is a teacher.",
+     "accepted": [
+      "His wife is a teacher"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «His wife is a teacher.» — يعني: «مرته معلّمة.»"
+    }
    ]
   },
   {
@@ -406,6 +447,47 @@
      "en": "She's got long dark hair.",
      "ar": "عندها شعر طويل غامق.",
      "use": "توصف الشعر والعيون"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-02-p1",
+     "type": "type_word",
+     "cue": "مموّج",
+     "answer": "curly",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 5 حروف",
+     "why": "«curly» معناها «مموّج». مثال: She's got curly hair. — عندها شعر مموّج."
+    },
+    {
+     "id": "a1-02-p2",
+     "type": "type_word",
+     "cue": "وسيم",
+     "answer": "handsome",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 8 حروف",
+     "why": "«handsome» معناها «وسيم». مثال: He is tall and handsome. — هو طويل ووسيم."
+    },
+    {
+     "id": "a1-02-p3",
+     "type": "spell",
+     "cue": "أشقر",
+     "word": "blonde",
+     "answer": "blonde",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "blonde تتهجّى B-L-O-N-D-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-02-p4",
+     "type": "translate",
+     "cue": "هو طويل ووسيم.",
+     "answer": "He is tall and handsome.",
+     "accepted": [
+      "He is tall and handsome"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «He is tall and handsome.» — يعني: «هو طويل ووسيم.»"
     }
    ]
   },
@@ -610,6 +692,47 @@
      "ar": "عادةً تمشي بالحافلة.",
      "use": "تحكي عن عادة شخص ثاني"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-03-p1",
+     "type": "type_word",
+     "cue": "يقوم من النوم",
+     "answer": "get up",
+     "accepted": [],
+     "hint": "تبدأ بـ G وفيها 5 حروف",
+     "why": "«get up» معناها «يقوم من النوم». مثال: I get up at six. — نقوم الساعة ستة."
+    },
+    {
+     "id": "a1-03-p2",
+     "type": "type_word",
+     "cue": "يفيق",
+     "answer": "wake up",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 6 حروف",
+     "why": "«wake up» معناها «يفيق». مثال: I wake up before the alarm. — نفيق قبل المنبه."
+    },
+    {
+     "id": "a1-03-p3",
+     "type": "spell",
+     "cue": "يبدا",
+     "word": "start",
+     "answer": "start",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "start تتهجّى S-T-A-R-T. فيها حرف مكرر، نطقه مرتين: T."
+    },
+    {
+     "id": "a1-03-p4",
+     "type": "translate",
+     "cue": "نقوم الساعة ستة.",
+     "answer": "I get up at six.",
+     "accepted": [
+      "I get up at six"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I get up at six.» — يعني: «نقوم الساعة ستة.»"
+    }
    ]
   },
   {
@@ -751,7 +874,7 @@
      "en": "manager",
      "ar": "مدير",
      "example": "My manager is very busy.",
-     "exAr": "مديري مشغول بزاف.",
+     "exAr": "مديري مشغول هلبا.",
      "category": "العمل والدراسة"
     },
     {
@@ -812,6 +935,47 @@
      "en": "Does she work at the weekend?",
      "ar": "تشتغل في نهاية الأسبوع؟",
      "use": "تسأل عن شغل حد بضمير he/she"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-04-p1",
+     "type": "type_word",
+     "cue": "نهاية الأسبوع",
+     "answer": "weekend",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 7 حروف",
+     "why": "«weekend» معناها «نهاية الأسبوع». مثال: I rest at the weekend. — نرتاح في نهاية الأسبوع."
+    },
+    {
+     "id": "a1-04-p2",
+     "type": "type_word",
+     "cue": "استراحة",
+     "answer": "break",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 5 حروف",
+     "why": "«break» معناها «استراحة». مثال: We have a break at twelve. — ناخذوا استراحة الساعة اثنعش."
+    },
+    {
+     "id": "a1-04-p3",
+     "type": "spell",
+     "cue": "اجتماع",
+     "word": "meeting",
+     "answer": "meeting",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "meeting تتهجّى M-E-E-T-I-N-G. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a1-04-p4",
+     "type": "translate",
+     "cue": "نرتاح في نهاية الأسبوع.",
+     "answer": "I rest at the weekend.",
+     "accepted": [
+      "I rest at the weekend"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I rest at the weekend.» — يعني: «نرتاح في نهاية الأسبوع.»"
     }
    ]
   },
@@ -1016,6 +1180,47 @@
      "ar": "كيلو أرز، لو سمحت.",
      "use": "تطلب كمية محددة"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-05-p1",
+     "type": "type_word",
+     "cue": "كيلو",
+     "answer": "kilo",
+     "accepted": [],
+     "hint": "تبدأ بـ K وفيها 4 حروف",
+     "why": "«kilo» معناها «كيلو». مثال: A kilo of rice, please. — كيلو أرز، لو سمحت."
+    },
+    {
+     "id": "a1-05-p2",
+     "type": "type_word",
+     "cue": "قطعة",
+     "answer": "piece",
+     "accepted": [],
+     "hint": "تبدأ بـ P وفيها 5 حروف",
+     "why": "«piece» معناها «قطعة». مثال: A piece of cheese, please. — قطعة جبن، لو سمحت."
+    },
+    {
+     "id": "a1-05-p3",
+     "type": "spell",
+     "cue": "علبة / كيس",
+     "word": "packet",
+     "answer": "packet",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "packet تتهجّى P-A-C-K-E-T. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-05-p4",
+     "type": "translate",
+     "cue": "كيلو أرز، لو سمحت.",
+     "answer": "A kilo of rice, please.",
+     "accepted": [
+      "A kilo of rice, please"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «A kilo of rice, please.» — يعني: «كيلو أرز، لو سمحت.»"
+    }
    ]
   },
   {
@@ -1218,6 +1423,47 @@
      "en": "Go straight and take the second left.",
      "ar": "امشي على طول وخُذ ثاني يسار.",
      "use": "تعطي اتجاه لحد"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-06-p1",
+     "type": "type_word",
+     "cue": "بين",
+     "answer": "between",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 7 حروف",
+     "why": "«between» معناها «بين». مثال: The shop is between the bank and the cafe. — المحل بين المصرف والمقهى."
+    },
+    {
+     "id": "a1-06-p2",
+     "type": "type_word",
+     "cue": "ورا",
+     "answer": "behind",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 6 حروف",
+     "why": "«behind» معناها «ورا». مثال: The car is behind the house. — العربية ورا البيت."
+    },
+    {
+     "id": "a1-06-p3",
+     "type": "spell",
+     "cue": "ناصية",
+     "word": "corner",
+     "answer": "corner",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "corner تتهجّى C-O-R-N-E-R. فيها حرف مكرر، نطقه مرتين: R."
+    },
+    {
+     "id": "a1-06-p4",
+     "type": "translate",
+     "cue": "مكتب البريد مقفول.",
+     "answer": "The post office is closed.",
+     "accepted": [
+      "The post office is closed"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The post office is closed.» — يعني: «مكتب البريد مقفول.»"
     }
    ]
   },
@@ -1422,6 +1668,47 @@
      "ar": "قداش من وقت عندك هذا؟",
      "use": "الطبيب يسأل عن مدة العرض"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-07-p1",
+     "type": "type_word",
+     "cue": "كحة",
+     "answer": "cough",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 5 حروف",
+     "why": "«cough» معناها «كحة». مثال: I've got a bad cough. — عندي كحة قوية."
+    },
+    {
+     "id": "a1-07-p2",
+     "type": "type_word",
+     "cue": "التهاب الحلق",
+     "answer": "sore throat",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 10 حروف",
+     "why": "«sore throat» معناها «التهاب الحلق». مثال: I've got a sore throat. — عندي التهاب في الحلق."
+    },
+    {
+     "id": "a1-07-p3",
+     "type": "spell",
+     "cue": "سخونة",
+     "word": "temperature",
+     "answer": "temperature",
+     "accepted": [],
+     "hint": "فيها 11 حروف",
+     "why": "temperature تتهجّى T-E-M-P-E-R-A-T-U-R-E. فيها حرف مكرر، نطقه مرتين: E، R، T."
+    },
+    {
+     "id": "a1-07-p4",
+     "type": "translate",
+     "cue": "عندي كحة قوية.",
+     "answer": "I've got a bad cough.",
+     "accepted": [
+      "I've got a bad cough"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I've got a bad cough.» — يعني: «عندي كحة قوية.»"
+    }
    ]
   },
   {
@@ -1563,7 +1850,7 @@
      "en": "carpet",
      "ar": "سجادة",
      "example": "The carpet is very old.",
-     "exAr": "السجادة قديمة بزاف.",
+     "exAr": "السجادة قديمة هلبا.",
      "category": "البيت"
     },
     {
@@ -1625,6 +1912,47 @@
      "ar": "في غسالة؟",
      "use": "تسأل عن شي في البيت"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-08-p1",
+     "type": "type_word",
+     "cue": "ثلاجة",
+     "answer": "fridge",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 6 حروف",
+     "why": "«fridge» معناها «ثلاجة». مثال: The milk is in the fridge. — الحليب في الثلاجة."
+    },
+    {
+     "id": "a1-08-p2",
+     "type": "type_word",
+     "cue": "غسالة",
+     "answer": "washing machine",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 14 حروف",
+     "why": "«washing machine» معناها «غسالة». مثال: The washing machine is new. — الغسالة جديدة."
+    },
+    {
+     "id": "a1-08-p3",
+     "type": "spell",
+     "cue": "كنبة",
+     "word": "sofa",
+     "answer": "sofa",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "sofa تتهجّى S-O-F-A. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-08-p4",
+     "type": "translate",
+     "cue": "الغسالة جديدة.",
+     "answer": "The washing machine is new.",
+     "accepted": [
+      "The washing machine is new"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The washing machine is new.» — يعني: «الغسالة جديدة.»"
+    }
    ]
   },
   {
@@ -1642,7 +1970,7 @@
       },
       {
        "en": "She loves cooking.",
-       "ar": "تحب الطبخ بزاف."
+       "ar": "تحب الطبخ هلبا."
       },
       {
        "en": "They hate waiting.",
@@ -1813,7 +2141,7 @@
      ],
      [
       "Yes, I love it, but I hate dancing.",
-      "أي، نحبها بزاف، بس نكره الرقص."
+      "أي، نحبها هلبا، بس نكره الرقص."
      ]
     ]
    },
@@ -1827,6 +2155,47 @@
      "en": "What do you do in your free time?",
      "ar": "شن تدير في وقتك الحر؟",
      "use": "تسأل حد عن هواياته"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-09-p1",
+     "type": "type_word",
+     "cue": "هواية",
+     "answer": "hobby",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 5 حروف",
+     "why": "«hobby» معناها «هواية». مثال: My hobby is reading. — هوايتي القراية."
+    },
+    {
+     "id": "a1-09-p2",
+     "type": "type_word",
+     "cue": "العوم",
+     "answer": "swimming",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 8 حروف",
+     "why": "«swimming» معناها «العوم». مثال: I like swimming in the sea. — نحب نعوم في البحر."
+    },
+    {
+     "id": "a1-09-p3",
+     "type": "spell",
+     "cue": "كورة القدم",
+     "word": "football",
+     "answer": "football",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "football تتهجّى F-O-O-T-B-A-L-L. فيها حرف مكرر، نطقه مرتين: L، O."
+    },
+    {
+     "id": "a1-09-p4",
+     "type": "translate",
+     "cue": "نلعبوا كورة يوم الجمعة.",
+     "answer": "We play football on Friday.",
+     "accepted": [
+      "We play football on Friday"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «We play football on Friday.» — يعني: «نلعبوا كورة يوم الجمعة.»"
     }
    ]
   },
@@ -2031,6 +2400,47 @@
      "ar": "ما نقدرش نجي بكرة.",
      "use": "تعتذر عن موعد"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-10-p1",
+     "type": "type_word",
+     "cue": "يعوم",
+     "answer": "swim",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 4 حروف",
+     "why": "«swim» معناها «يعوم». مثال: I can swim. — نقدر نعوم."
+    },
+    {
+     "id": "a1-10-p2",
+     "type": "type_word",
+     "cue": "يركب",
+     "answer": "ride",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 4 حروف",
+     "why": "«ride» معناها «يركب». مثال: She can ride a bicycle. — تقدر تركب دراجة."
+    },
+    {
+     "id": "a1-10-p3",
+     "type": "spell",
+     "cue": "يغني",
+     "word": "sing",
+     "answer": "sing",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "sing تتهجّى S-I-N-G. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-10-p4",
+     "type": "translate",
+     "cue": "تقدر تركب دراجة.",
+     "answer": "She can ride a bicycle.",
+     "accepted": [
+      "She can ride a bicycle"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «She can ride a bicycle.» — يعني: «تقدر تركب دراجة.»"
+    }
    ]
   },
   {
@@ -2172,7 +2582,7 @@
      "en": "waiter",
      "ar": "ويتر",
      "example": "The waiter is very friendly.",
-     "exAr": "الويتر ودود بزاف.",
+     "exAr": "الويتر ودود هلبا.",
      "category": "العمل والدراسة"
     },
     {
@@ -2233,6 +2643,47 @@
      "en": "He works in a factory.",
      "ar": "يشتغل في مصنع.",
      "use": "تقول وين يشتغل"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-11-p1",
+     "type": "type_word",
+     "cue": "مصنع",
+     "answer": "factory",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 7 حروف",
+     "why": "«factory» معناها «مصنع». مثال: He works in a factory. — يشتغل في مصنع."
+    },
+    {
+     "id": "a1-11-p2",
+     "type": "type_word",
+     "cue": "فلاح",
+     "answer": "farmer",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 6 حروف",
+     "why": "«farmer» معناها «فلاح». مثال: My grandfather is a farmer. — جدي فلاح."
+    },
+    {
+     "id": "a1-11-p3",
+     "type": "spell",
+     "cue": "طبّاخ",
+     "word": "cook",
+     "answer": "cook",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "cook تتهجّى C-O-O-K. فيها حرف مكرر، نطقه مرتين: O."
+    },
+    {
+     "id": "a1-11-p4",
+     "type": "translate",
+     "cue": "يشتغل في مصنع.",
+     "answer": "He works in a factory.",
+     "accepted": [
+      "He works in a factory"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «He works in a factory.» — يعني: «يشتغل في مصنع.»"
     }
    ]
   },
@@ -2437,6 +2888,47 @@
      "ar": "ممكن الحساب، لو سمحت؟",
      "use": "تطلب الحساب"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-12-p1",
+     "type": "type_word",
+     "cue": "قائمة الطعام",
+     "answer": "menu",
+     "accepted": [],
+     "hint": "تبدأ بـ M وفيها 4 حروف",
+     "why": "«menu» معناها «قائمة الطعام». مثال: Can I see the menu, please? — نقدر نشوف المنيو، لو سمحت؟"
+    },
+    {
+     "id": "a1-12-p2",
+     "type": "type_word",
+     "cue": "مقبلات",
+     "answer": "starter",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 7 حروف",
+     "why": "«starter» معناها «مقبلات». مثال: I'd like soup as a starter. — نبي شوربة كمقبلات."
+    },
+    {
+     "id": "a1-12-p3",
+     "type": "spell",
+     "cue": "تحلية",
+     "word": "dessert",
+     "answer": "dessert",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "dessert تتهجّى D-E-S-S-E-R-T. فيها حرف مكرر، نطقه مرتين: E، S."
+    },
+    {
+     "id": "a1-12-p4",
+     "type": "translate",
+     "cue": "الطبق الرئيسي سمك.",
+     "answer": "The main course is fish.",
+     "accepted": [
+      "The main course is fish"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The main course is fish.» — يعني: «الطبق الرئيسي سمك.»"
+    }
    ]
   },
   {
@@ -2625,7 +3117,7 @@
      ],
      [
       "No, I wasn't. I was very tired.",
-      "لا، ما كنتش. كنت تعبان بزاف."
+      "لا، ما كنتش. كنت تعبان هلبا."
      ]
     ]
    },
@@ -2639,6 +3131,47 @@
      "en": "Where were you yesterday?",
      "ar": "وين كنت أمس؟",
      "use": "تسأل حد عن مكانه أمس"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-13-p1",
+     "type": "type_word",
+     "cue": "أمس",
+     "answer": "yesterday",
+     "accepted": [],
+     "hint": "تبدأ بـ Y وفيها 9 حروف",
+     "why": "«yesterday» معناها «أمس». مثال: I was at home yesterday. — كنت في البيت أمس."
+    },
+    {
+     "id": "a1-13-p2",
+     "type": "type_word",
+     "cue": "الأسبوع اللي فات",
+     "answer": "last week",
+     "accepted": [],
+     "hint": "تبدأ بـ L وفيها 8 حروف",
+     "why": "«last week» معناها «الأسبوع اللي فات». مثال: We were in Misrata last week. — كنا في مصراتة الأسبوع اللي فات."
+    },
+    {
+     "id": "a1-13-p3",
+     "type": "spell",
+     "cue": "قبل",
+     "word": "ago",
+     "answer": "ago",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "ago تتهجّى A-G-O. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-13-p4",
+     "type": "translate",
+     "cue": "كنت في البيت أمس.",
+     "answer": "I was at home yesterday.",
+     "accepted": [
+      "I was at home yesterday"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I was at home yesterday.» — يعني: «كنت في البيت أمس.»"
     }
    ]
   },
@@ -2730,7 +3263,7 @@
        "ar": "بعد t أو d"
       }
      ],
-     "note": "-ed لها ثلاث نطقات: t (worked)، d (played)، id (visited, needed). ما تنطقش «إد» كل مرة، ولو حفظت الثلاثة يتحسن نطقك بزاف.",
+     "note": "-ed لها ثلاث نطقات: t (worked)، d (played)، id (visited, needed). ما تنطقش «إد» كل مرة، ولو حفظت الثلاثة يتحسن نطقك هلبا.",
      "quiz": {
       "q": "كيف تنطق visited؟",
       "opts": [
@@ -2842,6 +3375,47 @@
      "en": "Did you watch the match?",
      "ar": "شفت المباراة؟",
      "use": "تسأل عن شي في الماضي"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-14-p1",
+     "type": "type_word",
+     "cue": "زار",
+     "answer": "visited",
+     "accepted": [],
+     "hint": "تبدأ بـ V وفيها 7 حروف",
+     "why": "«visited» معناها «زار». مثال: I visited my aunt yesterday. — زرت خالتي أمس."
+    },
+    {
+     "id": "a1-14-p2",
+     "type": "type_word",
+     "cue": "لعب",
+     "answer": "played",
+     "accepted": [],
+     "hint": "تبدأ بـ P وفيها 6 حروف",
+     "why": "«played» معناها «لعب». مثال: We played football last week. — لعبنا كورة الأسبوع اللي فات."
+    },
+    {
+     "id": "a1-14-p3",
+     "type": "spell",
+     "cue": "شاهد",
+     "word": "watched",
+     "answer": "watched",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "watched تتهجّى W-A-T-C-H-E-D. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-14-p4",
+     "type": "translate",
+     "cue": "زرت خالتي أمس.",
+     "answer": "I visited my aunt yesterday.",
+     "accepted": [
+      "I visited my aunt yesterday"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I visited my aunt yesterday.» — يعني: «زرت خالتي أمس.»"
     }
    ]
   },
@@ -3046,6 +3620,47 @@
      "ar": "من وين شريته؟",
      "use": "تسأل عن مكان الشراء"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-15-p1",
+     "type": "type_word",
+     "cue": "مشى",
+     "answer": "went",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 4 حروف",
+     "why": "«went» معناها «مشى». مثال: I went to the market. — مشيت للسوق."
+    },
+    {
+     "id": "a1-15-p2",
+     "type": "type_word",
+     "cue": "شاف",
+     "answer": "saw",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 3 حروف",
+     "why": "«saw» معناها «شاف». مثال: I saw my friend yesterday. — شفت صاحبي أمس."
+    },
+    {
+     "id": "a1-15-p3",
+     "type": "spell",
+     "cue": "كلى",
+     "word": "ate",
+     "answer": "ate",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "ate تتهجّى A-T-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-15-p4",
+     "type": "translate",
+     "cue": "مشيت للسوق.",
+     "answer": "I went to the market.",
+     "accepted": [
+      "I went to the market"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I went to the market.» — يعني: «مشيت للسوق.»"
+    }
    ]
   },
   {
@@ -3248,6 +3863,45 @@
      "en": "Would you like some tea?",
      "ar": "تحب شاي؟",
      "use": "تعرض شي على ضيف"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-16-p1",
+     "type": "type_word",
+     "cue": "يستعير",
+     "answer": "borrow",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 6 حروف",
+     "why": "«borrow» معناها «يستعير». مثال: Can I borrow your pen? — نقدر نستعير قلمك؟"
+    },
+    {
+     "id": "a1-16-p2",
+     "type": "type_word",
+     "cue": "يعير",
+     "answer": "lend",
+     "accepted": [],
+     "hint": "تبدأ بـ L وفيها 4 حروف",
+     "why": "«lend» معناها «يعير». مثال: Can you lend me a pen? — تقدر تعيرني قلم؟"
+    },
+    {
+     "id": "a1-16-p3",
+     "type": "spell",
+     "cue": "خدمة / معروف",
+     "word": "favour",
+     "answer": "favour",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "favour تتهجّى F-A-V-O-U-R. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-16-p4",
+     "type": "translate",
+     "cue": "نقدر نستعير قلمك؟",
+     "answer": "Can I borrow your pen?",
+     "accepted": [],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Can I borrow your pen?» — يعني: «نقدر نستعير قلمك؟»"
     }
    ]
   },
@@ -3452,6 +4106,47 @@
      "ar": "شن تدير توا؟",
      "use": "تسأل في التلفون عن اللي يصير"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-17-p1",
+     "type": "type_word",
+     "cue": "توا",
+     "answer": "now",
+     "accepted": [],
+     "hint": "تبدأ بـ N وفيها 3 حروف",
+     "why": "«now» معناها «توا». مثال: I'm busy now. — أنا مشغول توا."
+    },
+    {
+     "id": "a1-17-p2",
+     "type": "type_word",
+     "cue": "في هذي اللحظة",
+     "answer": "at the moment",
+     "accepted": [],
+     "hint": "تبدأ بـ A وفيها 11 حروف",
+     "why": "«at the moment» معناها «في هذي اللحظة». مثال: She's cooking at the moment. — تطبخ في هذي اللحظة."
+    },
+    {
+     "id": "a1-17-p3",
+     "type": "spell",
+     "cue": "قاعد",
+     "word": "sitting",
+     "answer": "sitting",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "sitting تتهجّى S-I-T-T-I-N-G. فيها حرف مكرر، نطقه مرتين: I، T."
+    },
+    {
+     "id": "a1-17-p4",
+     "type": "translate",
+     "cue": "تطبخ في هذي اللحظة.",
+     "answer": "She's cooking at the moment.",
+     "accepted": [
+      "She's cooking at the moment"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «She's cooking at the moment.» — يعني: «تطبخ في هذي اللحظة.»"
+    }
    ]
   },
   {
@@ -3600,14 +4295,14 @@
      "en": "popular",
      "ar": "شائع",
      "example": "This cafe is very popular.",
-     "exAr": "هذا المقهى شائع بزاف.",
+     "exAr": "هذا المقهى شائع هلبا.",
      "category": "الصفات"
     },
     {
      "en": "loud",
      "ar": "صوته عالي",
      "example": "The music is too loud.",
-     "exAr": "الموسيقى صوتها عالي بزاف.",
+     "exAr": "الموسيقى صوتها عالي هلبا.",
      "category": "الصفات"
     },
     {
@@ -3654,6 +4349,47 @@
      "en": "It's more expensive than the other one.",
      "ar": "أغلى من الثاني.",
      "use": "تقارن الأسعار"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-18-p1",
+     "type": "type_word",
+     "cue": "أحسن",
+     "answer": "better",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 6 حروف",
+     "why": "«better» معناها «أحسن». مثال: This one is better than that one. — هذا أحسن من ذاك."
+    },
+    {
+     "id": "a1-18-p2",
+     "type": "type_word",
+     "cue": "أخيب",
+     "answer": "worse",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 5 حروف",
+     "why": "«worse» معناها «أخيب». مثال: The traffic is worse today. — الزحمة أخيب اليوم."
+    },
+    {
+     "id": "a1-18-p3",
+     "type": "spell",
+     "cue": "أكثر",
+     "word": "more",
+     "answer": "more",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "more تتهجّى M-O-R-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-18-p4",
+     "type": "translate",
+     "cue": "الزحمة أخيب اليوم.",
+     "answer": "The traffic is worse today.",
+     "accepted": [
+      "The traffic is worse today"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The traffic is worse today.» — يعني: «الزحمة أخيب اليوم.»"
     }
    ]
   },
@@ -3817,7 +4553,7 @@
      "en": "quiet",
      "ar": "هادئ",
      "example": "This street is very quiet.",
-     "exAr": "هذا الشارع هادئ بزاف.",
+     "exAr": "هذا الشارع هادئ هلبا.",
      "category": "الصفات"
     }
    ],
@@ -3857,6 +4593,47 @@
      "en": "This is the cheapest one.",
      "ar": "هذا الأرخص.",
      "use": "تقارن مجموعة كاملة"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-19-p1",
+     "type": "type_word",
+     "cue": "الأفضل",
+     "answer": "best",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 4 حروف",
+     "why": "«best» معناها «الأفضل». مثال: This is the best tea here. — هذا أحسن شاي هنا."
+    },
+    {
+     "id": "a1-19-p2",
+     "type": "type_word",
+     "cue": "الأسوأ",
+     "answer": "worst",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 5 حروف",
+     "why": "«worst» معناها «الأسوأ». مثال: That was the worst day. — كان أسوأ يوم."
+    },
+    {
+     "id": "a1-19-p3",
+     "type": "spell",
+     "cue": "الأكثر",
+     "word": "most",
+     "answer": "most",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "most تتهجّى M-O-S-T. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-19-p4",
+     "type": "translate",
+     "cue": "كان أسوأ يوم.",
+     "answer": "That was the worst day.",
+     "accepted": [
+      "That was the worst day"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «That was the worst day.» — يعني: «كان أسوأ يوم.»"
     }
    ]
   },
@@ -4061,6 +4838,47 @@
      "ar": "الاجتماع في 12 ديسمبر الساعة تسعة ونص.",
      "use": "تحدد موعد بتاريخ وساعة"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-20-p1",
+     "type": "type_word",
+     "cue": "بالضبط (الساعة)",
+     "answer": "o'clock",
+     "accepted": [],
+     "hint": "تبدأ بـ O وفيها 7 حروف",
+     "why": "«o'clock» معناها «بالضبط (الساعة)». مثال: It's five o'clock. — الساعة خمسة بالضبط."
+    },
+    {
+     "id": "a1-20-p2",
+     "type": "type_word",
+     "cue": "والنص",
+     "answer": "half past",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 8 حروف",
+     "why": "«half past» معناها «والنص». مثال: It's half past six. — الساعة ستة ونص."
+    },
+    {
+     "id": "a1-20-p3",
+     "type": "spell",
+     "cue": "تاريخ",
+     "word": "date",
+     "answer": "date",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "date تتهجّى D-A-T-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-20-p4",
+     "type": "translate",
+     "cue": "عيد ميلادي في سبتمبر.",
+     "answer": "My birthday is in September.",
+     "accepted": [
+      "My birthday is in September"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «My birthday is in September.» — يعني: «عيد ميلادي في سبتمبر.»"
+    }
    ]
   },
   {
@@ -4202,7 +5020,7 @@
      "en": "luggage",
      "ar": "أمتعة",
      "example": "My luggage is very heavy.",
-     "exAr": "أمتعتي ثقيلة بزاف.",
+     "exAr": "أمتعتي ثقيلة هلبا.",
      "category": "السفر"
     },
     {
@@ -4263,6 +5081,47 @@
      "en": "The flight is delayed by one hour.",
      "ar": "الرحلة متأخرة ساعة.",
      "use": "تعرف تأخير رحلتك"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-21-p1",
+     "type": "type_word",
+     "cue": "رحلة جوية",
+     "answer": "flight",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 6 حروف",
+     "why": "«flight» معناها «رحلة جوية». مثال: My flight is at seven. — رحلتي الساعة سبعة."
+    },
+    {
+     "id": "a1-21-p2",
+     "type": "type_word",
+     "cue": "بوابة",
+     "answer": "gate",
+     "accepted": [],
+     "hint": "تبدأ بـ G وفيها 4 حروف",
+     "why": "«gate» معناها «بوابة». مثال: Which gate is it? — أي بوابة؟"
+    },
+    {
+     "id": "a1-21-p3",
+     "type": "spell",
+     "cue": "جواز سفر",
+     "word": "passport",
+     "answer": "passport",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "passport تتهجّى P-A-S-S-P-O-R-T. فيها حرف مكرر، نطقه مرتين: P، S."
+    },
+    {
+     "id": "a1-21-p4",
+     "type": "translate",
+     "cue": "رحلتي الساعة سبعة.",
+     "answer": "My flight is at seven.",
+     "accepted": [
+      "My flight is at seven"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «My flight is at seven.» — يعني: «رحلتي الساعة سبعة.»"
     }
    ]
   },
@@ -4467,6 +5326,47 @@
      "ar": "ممكن منشفة، لو سمحت؟",
      "use": "تطلب شي من الاستقبال"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-22-p1",
+     "type": "type_word",
+     "cue": "حجز",
+     "answer": "reservation",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 11 حروف",
+     "why": "«reservation» معناها «حجز». مثال: I have a reservation for two nights. — عندي حجز لليلتين."
+    },
+    {
+     "id": "a1-22-p2",
+     "type": "type_word",
+     "cue": "استقبال",
+     "answer": "reception",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 9 حروف",
+     "why": "«reception» معناها «استقبال». مثال: The reception is on the ground floor. — الاستقبال في الطابق الأرضي."
+    },
+    {
+     "id": "a1-22-p3",
+     "type": "spell",
+     "cue": "مصعد",
+     "word": "lift",
+     "answer": "lift",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "lift تتهجّى L-I-F-T. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-22-p4",
+     "type": "translate",
+     "cue": "نبي غرفة مزدوجة.",
+     "answer": "I'd like a double room.",
+     "accepted": [
+      "I'd like a double room"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I'd like a double room.» — يعني: «نبي غرفة مزدوجة.»"
+    }
    ]
   },
   {
@@ -4484,7 +5384,7 @@
       },
       {
        "en": "It's too small for me.",
-       "ar": "صغير عليّ بزاف."
+       "ar": "صغير عليّ هلبا."
       },
       {
        "en": "Here is the receipt.",
@@ -4669,6 +5569,45 @@
      "en": "Can I have a refund, please?",
      "ar": "ممكن ترجّعولي الفلوس؟",
      "use": "تطلب إرجاع المبلغ"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-23-p1",
+     "type": "type_word",
+     "cue": "إرجاع الفلوس",
+     "answer": "refund",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 6 حروف",
+     "why": "«refund» معناها «إرجاع الفلوس». مثال: Can I have a refund, please? — ممكن ترجّعولي الفلوس؟"
+    },
+    {
+     "id": "a1-23-p2",
+     "type": "type_word",
+     "cue": "فاتورة",
+     "answer": "receipt",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 7 حروف",
+     "why": "«receipt» معناها «فاتورة». مثال: Here is the receipt. — هذي الفاتورة."
+    },
+    {
+     "id": "a1-23-p3",
+     "type": "spell",
+     "cue": "يبدّل",
+     "word": "exchange",
+     "answer": "exchange",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "exchange تتهجّى E-X-C-H-A-N-G-E. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a1-23-p4",
+     "type": "translate",
+     "cue": "ممكن ترجّعولي الفلوس؟",
+     "answer": "Can I have a refund, please?",
+     "accepted": [],
+     "hint": "الجملة فيها 6 كلمات",
+     "why": "الجملة الصح: «Can I have a refund, please?» — يعني: «ممكن ترجّعولي الفلوس؟»"
     }
    ]
   },
@@ -4873,6 +5812,47 @@
      "ar": "تقدر تعاود تتصل بي اليوم؟",
      "use": "تطلب معاودة الاتصال"
     }
+   ],
+   "production": [
+    {
+     "id": "a1-24-p1",
+     "type": "type_word",
+     "cue": "مكالمة فايتة",
+     "answer": "missed call",
+     "accepted": [],
+     "hint": "تبدأ بـ M وفيها 10 حروف",
+     "why": "«missed call» معناها «مكالمة فايتة». مثال: I have three missed calls. — عندي ثلاث مكالمات فايتة."
+    },
+    {
+     "id": "a1-24-p2",
+     "type": "type_word",
+     "cue": "بريد صوتي",
+     "answer": "voicemail",
+     "accepted": [],
+     "hint": "تبدأ بـ V وفيها 9 حروف",
+     "why": "«voicemail» معناها «بريد صوتي». مثال: Leave a voicemail after the beep. — خلّي رسالة صوتية بعد التنبيه."
+    },
+    {
+     "id": "a1-24-p3",
+     "type": "spell",
+     "cue": "رسالة نصية",
+     "word": "text",
+     "answer": "text",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "text تتهجّى T-E-X-T. فيها حرف مكرر، نطقه مرتين: T."
+    },
+    {
+     "id": "a1-24-p4",
+     "type": "translate",
+     "cue": "عندي ثلاث مكالمات فايتة.",
+     "answer": "I have three missed calls.",
+     "accepted": [
+      "I have three missed calls"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I have three missed calls.» — يعني: «عندي ثلاث مكالمات فايتة.»"
+    }
    ]
   },
   {
@@ -4886,18 +5866,18 @@
      "examples": [
       {
        "en": "It's cloudy and cool today.",
-       "ar": "الجو غايم وبارد شوية."
+       "ar": "الجو مغيّم وبارد شوية."
       },
       {
        "en": "It's sunny and very hot.",
-       "ar": "الجو مشمس وحار بزاف."
+       "ar": "الجو مشمس وحار هلبا."
       },
       {
        "en": "It's foggy in the morning.",
        "ar": "في ضباب في الصبح."
       }
      ],
-     "note": "cloudy غايم، sunny مشمس، foggy فيه ضباب، cool بارد شوية، humid فيه رطوبة. كلها مع It's.",
+     "note": "cloudy مغيّم، sunny مشمس، foggy فيه ضباب، cool بارد شوية، humid فيه رطوبة. كلها مع It's.",
      "quiz": {
       "q": "It's ___ today, so take an umbrella.",
       "opts": [
@@ -4956,14 +5936,14 @@
       },
       {
        "en": "In winter it rains a lot.",
-       "ar": "في الشتا تمطر بزاف."
+       "ar": "في الشتا تمطر هلبا."
       },
       {
        "en": "Spring is the best season here.",
        "ar": "الربيع أحسن فصل هنا."
       }
      ],
-     "note": "مع الفصول in: in summer. a lot = بزاف، وتجي في آخر الجملة. best هنا تفضيل، مش مقارنة.",
+     "note": "مع الفصول in: in summer. a lot = هلبا، وتجي في آخر الجملة. best هنا تفضيل، مش مقارنة.",
      "quiz": {
       "q": "___ winter it rains a lot.",
       "opts": [
@@ -4998,9 +5978,9 @@
     },
     {
      "en": "cloudy",
-     "ar": "غايم",
+     "ar": "مغيّم",
      "example": "It's cloudy this morning.",
-     "exAr": "الجو غايم هذا الصبح.",
+     "exAr": "الجو مغيّم هذا الصبح.",
      "category": "الوقت"
     },
     {
@@ -5035,7 +6015,7 @@
      "en": "humid",
      "ar": "فيه رطوبة",
      "example": "It's very humid today.",
-     "exAr": "في رطوبة بزاف اليوم.",
+     "exAr": "في رطوبة هلبا اليوم.",
      "category": "الوقت"
     }
    ],
@@ -5053,7 +6033,7 @@
      ],
      [
       "It's cloudy and cool, about twenty degrees.",
-      "غايم وبارد شوية، حوالي عشرين درجة."
+      "مغيّم وبارد شوية، حوالي عشرين درجة."
      ],
      [
       "Is it going to rain?",
@@ -5075,6 +6055,47 @@
      "en": "The forecast says rain at the weekend.",
      "ar": "النشرة تقول مطر في نهاية الأسبوع.",
      "use": "تخطط بناءً على النشرة"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-25-p1",
+     "type": "type_word",
+     "cue": "نشرة الجو",
+     "answer": "forecast",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 8 حروف",
+     "why": "«forecast» معناها «نشرة الجو». مثال: The forecast says rain. — النشرة تقول مطر."
+    },
+    {
+     "id": "a1-25-p2",
+     "type": "type_word",
+     "cue": "درجة",
+     "answer": "degree",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 6 حروف",
+     "why": "«degree» معناها «درجة». مثال: It's thirty degrees today. — الحرارة ثلاثين درجة اليوم."
+    },
+    {
+     "id": "a1-25-p3",
+     "type": "spell",
+     "cue": "مغيّم",
+     "word": "cloudy",
+     "answer": "cloudy",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "cloudy تتهجّى C-L-O-U-D-Y. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-25-p4",
+     "type": "translate",
+     "cue": "في ضباب في الطريق.",
+     "answer": "It's foggy on the road.",
+     "accepted": [
+      "It's foggy on the road"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «It's foggy on the road.» — يعني: «في ضباب في الطريق.»"
     }
    ]
   },
@@ -5210,7 +6231,7 @@
      "en": "stress",
      "ar": "ضغط نفسي",
      "example": "Work gives me a lot of stress.",
-     "exAr": "الشغل يعطيني ضغط بزاف.",
+     "exAr": "الشغل يعطيني ضغط هلبا.",
      "category": "الصحة"
     },
     {
@@ -5285,6 +6306,47 @@
      "en": "You need to sleep more.",
      "ar": "تحتاج ترقد أكثر.",
      "use": "تنصح حد"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-26-p1",
+     "type": "type_word",
+     "cue": "صحي",
+     "answer": "healthy",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 7 حروف",
+     "why": "«healthy» معناها «صحي». مثال: Vegetables are healthy. — الخضرة صحية."
+    },
+    {
+     "id": "a1-26-p2",
+     "type": "type_word",
+     "cue": "نظام أكل",
+     "answer": "diet",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 4 حروف",
+     "why": "«diet» معناها «نظام أكل». مثال: I am on a diet. — أنا في نظام أكل."
+    },
+    {
+     "id": "a1-26-p3",
+     "type": "spell",
+     "cue": "يتدرب / تدريب",
+     "word": "exercise",
+     "answer": "exercise",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "exercise تتهجّى E-X-E-R-C-I-S-E. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a1-26-p4",
+     "type": "translate",
+     "cue": "نتدرب في الصبح.",
+     "answer": "I exercise in the morning.",
+     "accepted": [
+      "I exercise in the morning"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I exercise in the morning.» — يعني: «نتدرب في الصبح.»"
     }
    ]
   },
@@ -5369,7 +6431,7 @@
       },
       {
        "en": "It's too salty.",
-       "ar": "فيه ملح بزاف."
+       "ar": "فيه ملح هلبا."
       },
       {
        "en": "This is my favourite recipe.",
@@ -5441,7 +6503,7 @@
      "en": "taste",
      "ar": "طعم / يتذوق",
      "example": "It tastes very good.",
-     "exAr": "طعمه مليح بزاف.",
+     "exAr": "طعمه مليح هلبا.",
      "category": "الأكل والشرب"
     },
     {
@@ -5488,6 +6550,47 @@
      "en": "It tastes delicious.",
      "ar": "طعمه لذيذ.",
      "use": "تمدح أكل"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-27-p1",
+     "type": "type_word",
+     "cue": "وصفة طبخ",
+     "answer": "recipe",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 6 حروف",
+     "why": "«recipe» معناها «وصفة طبخ». مثال: This is my favourite recipe. — هذي وصفتي المفضلة."
+    },
+    {
+     "id": "a1-27-p2",
+     "type": "type_word",
+     "cue": "مكوّن",
+     "answer": "ingredient",
+     "accepted": [],
+     "hint": "تبدأ بـ I وفيها 10 حروف",
+     "why": "«ingredient» معناها «مكوّن». مثال: The ingredients are simple. — المكونات بسيطة."
+    },
+    {
+     "id": "a1-27-p3",
+     "type": "spell",
+     "cue": "يغلي",
+     "word": "boil",
+     "answer": "boil",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "boil تتهجّى B-O-I-L. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-27-p4",
+     "type": "translate",
+     "cue": "هذي وصفتي المفضلة.",
+     "answer": "This is my favourite recipe.",
+     "accepted": [
+      "This is my favourite recipe"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «This is my favourite recipe.» — يعني: «هذي وصفتي المفضلة.»"
     }
    ]
   },
@@ -5673,7 +6776,7 @@
      ],
      [
       "Yes, I'd love to. How far is it?",
-      "أي، نحب بزاف. بعيد قداش؟"
+      "أي، نحب هلبا. بعيد قداش؟"
      ],
      [
       "About two hours by car. We can leave at eight.",
@@ -5691,6 +6794,47 @@
      "en": "Do you want to come with us?",
      "ar": "تحب تجي معانا؟",
      "use": "تدعو حد لرحلة"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-28-p1",
+     "type": "type_word",
+     "cue": "عطلة",
+     "answer": "holiday",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 7 حروف",
+     "why": "«holiday» معناها «عطلة». مثال: We have a holiday next week. — عندنا عطلة الأسبوع الجاي."
+    },
+    {
+     "id": "a1-28-p2",
+     "type": "type_word",
+     "cue": "رحلة",
+     "answer": "trip",
+     "accepted": [],
+     "hint": "تبدأ بـ T وفيها 4 حروف",
+     "why": "«trip» معناها «رحلة». مثال: The trip is three days. — الرحلة ثلاثة أيام."
+    },
+    {
+     "id": "a1-28-p3",
+     "type": "spell",
+     "cue": "ساحل",
+     "word": "seaside",
+     "answer": "seaside",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "seaside تتهجّى S-E-A-S-I-D-E. فيها حرف مكرر، نطقه مرتين: E، S."
+    },
+    {
+     "id": "a1-28-p4",
+     "type": "translate",
+     "cue": "الرحلة ثلاثة أيام.",
+     "answer": "The trip is three days.",
+     "accepted": [
+      "The trip is three days"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The trip is three days.» — يعني: «الرحلة ثلاثة أيام.»"
     }
    ]
   },
@@ -5713,7 +6857,7 @@
       },
       {
        "en": "In my opinion, it's too expensive.",
-       "ar": "في رأيي، غالي بزاف."
+       "ar": "في رأيي، غالي هلبا."
       }
      ],
      "note": "I think = نشوف / أظن. In my opinion = في رأيي. بعدها جملة كاملة: I think it is... ما نقولش I think is good بلا فاعل.",
@@ -5826,14 +6970,14 @@
      "en": "opinion",
      "ar": "رأي",
      "example": "In my opinion, it is too expensive.",
-     "exAr": "في رأيي، غالي بزاف.",
+     "exAr": "في رأيي، غالي هلبا.",
      "category": "كلمات مهمة"
     },
     {
      "en": "interesting",
      "ar": "مثير للاهتمام",
      "example": "The book is very interesting.",
-     "exAr": "الكتاب مثير بزاف.",
+     "exAr": "الكتاب مثير هلبا.",
      "category": "الصفات"
     },
     {
@@ -5847,7 +6991,7 @@
      "en": "funny",
      "ar": "مضحك",
      "example": "He is very funny.",
-     "exAr": "هو مضحك بزاف.",
+     "exAr": "هو مضحك هلبا.",
      "category": "الصفات"
     },
     {
@@ -5872,7 +7016,7 @@
      ],
      [
       "I think it's boring. The story is very slow.",
-      "نشوفه ممل. القصة بطيئة بزاف."
+      "نشوفه ممل. القصة بطيئة هلبا."
      ],
      [
       "I don't agree. I think it's interesting.",
@@ -5894,6 +7038,47 @@
      "en": "I agree with you.",
      "ar": "نتفق معاك.",
      "use": "تتفق مع حد في نقاش"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-29-p1",
+     "type": "type_word",
+     "cue": "يتفق",
+     "answer": "agree",
+     "accepted": [],
+     "hint": "تبدأ بـ A وفيها 5 حروف",
+     "why": "«agree» معناها «يتفق». مثال: I agree with you. — نتفق معاك."
+    },
+    {
+     "id": "a1-29-p2",
+     "type": "type_word",
+     "cue": "يختلف",
+     "answer": "disagree",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 8 حروف",
+     "why": "«disagree» معناها «يختلف». مثال: I disagree with that. — ما نتفقش مع هذا."
+    },
+    {
+     "id": "a1-29-p3",
+     "type": "spell",
+     "cue": "يظن / يشوف",
+     "word": "think",
+     "answer": "think",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "think تتهجّى T-H-I-N-K. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a1-29-p4",
+     "type": "translate",
+     "cue": "الكتاب مثير هلبا.",
+     "answer": "The book is very interesting.",
+     "accepted": [
+      "The book is very interesting"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The book is very interesting.» — يعني: «الكتاب مثير هلبا.»"
     }
    ]
   },
@@ -6097,6 +7282,47 @@
      "en": "Could you help me with something?",
      "ar": "ممكن تعاوني في شي؟",
      "use": "تطلب مساعدة في أي وقت"
+    }
+   ],
+   "production": [
+    {
+     "id": "a1-30-p1",
+     "type": "type_word",
+     "cue": "امتحان",
+     "answer": "exam",
+     "accepted": [],
+     "hint": "تبدأ بـ E وفيها 4 حروف",
+     "why": "«exam» معناها «امتحان». مثال: The exam is on Monday. — الامتحان يوم الاثنين."
+    },
+    {
+     "id": "a1-30-p2",
+     "type": "type_word",
+     "cue": "اختبار",
+     "answer": "test",
+     "accepted": [],
+     "hint": "تبدأ بـ T وفيها 4 حروف",
+     "why": "«test» معناها «اختبار». مثال: I have a short test today. — عندي اختبار قصير اليوم."
+    },
+    {
+     "id": "a1-30-p3",
+     "type": "spell",
+     "cue": "مستوى",
+     "word": "level",
+     "answer": "level",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "level تتهجّى L-E-V-E-L. فيها حرف مكرر، نطقه مرتين: E، L."
+    },
+    {
+     "id": "a1-30-p4",
+     "type": "translate",
+     "cue": "الامتحان يوم الاثنين.",
+     "answer": "The exam is on Monday.",
+     "accepted": [
+      "The exam is on Monday"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The exam is on Monday.» — يعني: «الامتحان يوم الاثنين.»"
     }
    ]
   }

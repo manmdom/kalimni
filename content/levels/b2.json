@@ -112,9 +112,9 @@
       "words": [
         {
           "en": "fatigued",
-          "ar": "متعب بزاف",
+          "ar": "متعب هلبا",
           "example": "I was fatigued after the long shift.",
-          "exAr": "كنت متعب بزاف بعد الوردية الطويلة.",
+          "exAr": "كنت متعب هلبا بعد الوردية الطويلة.",
           "category": "الصحة"
         },
         {
@@ -142,7 +142,7 @@
           "en": "constant",
           "ar": "مستمر",
           "example": "The constant noise gave me a headache.",
-          "exAr": "الضجة المستمرة عطتني صداع.",
+          "exAr": "الدوشة المستمرة عطتني صداع.",
           "category": "الصفات"
         },
         {
@@ -204,7 +204,48 @@
             "هذا يفسر. تبان منهك."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-01-p1",
+          "type": "type_word",
+          "cue": "متعب هلبا",
+          "answer": "fatigued",
+          "accepted": [],
+          "hint": "تبدأ بـ F وفيها 8 حروف",
+          "why": "«fatigued» معناها «متعب هلبا». مثال: I was fatigued after the long shift. — كنت متعب هلبا بعد الوردية الطويلة."
+        },
+        {
+          "id": "b2-01-p2",
+          "type": "type_word",
+          "cue": "انتكاسة",
+          "answer": "setback",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 7 حروف",
+          "why": "«setback» معناها «انتكاسة». مثال: The storm was a setback for the project. — العاصفة كانت انتكاسة للمشروع."
+        },
+        {
+          "id": "b2-01-p3",
+          "type": "spell",
+          "cue": "يتجادل",
+          "word": "argue",
+          "answer": "argue",
+          "accepted": [],
+          "hint": "فيها 5 حروف",
+          "why": "argue تتهجّى A-R-G-U-E. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-01-p4",
+          "type": "translate",
+          "cue": "تجادلوا على الميزانية.",
+          "answer": "They argued about the budget.",
+          "accepted": [
+            "They argued about the budget"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «They argued about the budget.» — يعني: «تجادلوا على الميزانية.»"
+        }
+      ]
     },
     {
       "title": "المستقبل التام والمستمر",
@@ -407,7 +448,48 @@
             "في أبريل باش نكونوا نجربوا النظام، فبنحتاجوا الفريق."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-02-p1",
+          "type": "type_word",
+          "cue": "جدول زمني",
+          "answer": "timetable",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 9 حروف",
+          "why": "«timetable» معناها «جدول زمني». مثال: The timetable is fixed. — الجدول الزمني ثابت."
+        },
+        {
+          "id": "b2-02-p2",
+          "type": "type_word",
+          "cue": "جدول زمني",
+          "answer": "schedule",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 8 حروف",
+          "why": "«schedule» معناها «جدول زمني». مثال: The schedule is tight this month. — الجدول الزمني ضيق هذا الشهر."
+        },
+        {
+          "id": "b2-02-p3",
+          "type": "spell",
+          "cue": "محطة مهمة",
+          "word": "milestone",
+          "answer": "milestone",
+          "accepted": [],
+          "hint": "فيها 9 حروف",
+          "why": "milestone تتهجّى M-I-L-E-S-T-O-N-E. فيها حرف مكرر، نطقه مرتين: E."
+        },
+        {
+          "id": "b2-02-p4",
+          "type": "translate",
+          "cue": "التقدير يوضح نمو أبطأ.",
+          "answer": "The projection shows slower growth.",
+          "accepted": [
+            "The projection shows slower growth"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The projection shows slower growth.» — يعني: «التقدير يوضح نمو أبطأ.»"
+        }
+      ]
     },
     {
       "title": "الشرط الثالث",
@@ -607,10 +689,51 @@
           ],
           [
             "Much better. If only I had listened to my father.",
-            "أحسن بزاف. يا ريتني سمعت كلام أبوي."
+            "أحسن هلبا. يا ريتني سمعت كلام أبوي."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-03-p1",
+          "type": "type_word",
+          "cue": "يندم",
+          "answer": "regret",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 6 حروف",
+          "why": "«regret» معناها «يندم». مثال: I regret leaving so early. — نندم إني خرجت بكري."
+        },
+        {
+          "id": "b2-03-p2",
+          "type": "type_word",
+          "cue": "تبعة",
+          "answer": "repercussion",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 12 حروف",
+          "why": "«repercussion» معناها «تبعة». مثال: The decision had serious repercussions. — القرار كان ليه تبعات خطيرة."
+        },
+        {
+          "id": "b2-03-p3",
+          "type": "spell",
+          "cue": "نتيجة / تبعة",
+          "word": "consequence",
+          "answer": "consequence",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "consequence تتهجّى C-O-N-S-E-Q-U-E-N-C-E. فيها حرف مكرر، نطقه مرتين: C، E، N."
+        },
+        {
+          "id": "b2-03-p4",
+          "type": "translate",
+          "cue": "نندم إني خرجت بكري.",
+          "answer": "I regret leaving so early.",
+          "accepted": [
+            "I regret leaving so early"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «I regret leaving so early.» — يعني: «نندم إني خرجت بكري.»"
+        }
+      ]
     },
     {
       "title": "التخمين في الماضي",
@@ -689,7 +812,7 @@
           "examples": [
             {
               "en": "She can't have finished already; it's too early.",
-              "ar": "ما يمكنش تكون كمّلت من توا؛ بكري بزاف."
+              "ar": "ما يمكنش تكون كمّلت من توا؛ بكري هلبا."
             },
             {
               "en": "They can't have seen us; we were behind the wall.",
@@ -813,7 +936,48 @@
             "إذن ما يمكنش يكونوا كمّلوه. يمكن بدّلوه."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-04-p1",
+          "type": "type_word",
+          "cue": "إثبات",
+          "answer": "proof",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 5 حروف",
+          "why": "«proof» معناها «إثبات». مثال: There's no proof of that. — مافيش إثبات على ذلك."
+        },
+        {
+          "id": "b2-04-p2",
+          "type": "type_word",
+          "cue": "يفترض",
+          "answer": "assume",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 6 حروف",
+          "why": "«assume» معناها «يفترض». مثال: Don't assume he's guilty. — ما تفترضش إنه مذنب."
+        },
+        {
+          "id": "b2-04-p3",
+          "type": "spell",
+          "cue": "يستنتج",
+          "word": "conclude",
+          "answer": "conclude",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "conclude تتهجّى C-O-N-C-L-U-D-E. فيها حرف مكرر، نطقه مرتين: C."
+        },
+        {
+          "id": "b2-04-p4",
+          "type": "translate",
+          "cue": "مافيش إثبات على ذلك.",
+          "answer": "There's no proof of that.",
+          "accepted": [
+            "There's no proof of that"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «There's no proof of that.» — يعني: «مافيش إثبات على ذلك.»"
+        }
+      ]
     },
     {
       "title": "المبني للمجهول المتقدم",
@@ -900,7 +1064,7 @@
             },
             {
               "en": "The building is thought to be very old.",
-              "ar": "يُظن إن المبنى قديم بزاف."
+              "ar": "يُظن إن المبنى قديم هلبا."
             }
           ],
           "note": "it is said / believed / thought that... صيغة رسمية للكلام غير المؤكد.",
@@ -1016,7 +1180,48 @@
             "يقال إن المدير يبي وقت أكثر."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-05-p1",
+          "type": "type_word",
+          "cue": "يعلن رسمياً",
+          "answer": "declare",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 7 حروف",
+          "why": "«declare» معناها «يعلن رسمياً». مثال: They declared the results public. — أعلنوا النتائج رسمياً."
+        },
+        {
+          "id": "b2-05-p2",
+          "type": "type_word",
+          "cue": "ينشر",
+          "answer": "publish",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 7 حروف",
+          "why": "«publish» معناها «ينشر». مثال: The report was published online. — التقرير اتنشر أونلاين."
+        },
+        {
+          "id": "b2-05-p3",
+          "type": "spell",
+          "cue": "يوافق على",
+          "word": "approve",
+          "answer": "approve",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "approve تتهجّى A-P-P-R-O-V-E. فيها حرف مكرر، نطقه مرتين: P."
+        },
+        {
+          "id": "b2-05-p4",
+          "type": "translate",
+          "cue": "أعلنوا النتائج رسمياً.",
+          "answer": "They declared the results public.",
+          "accepted": [
+            "They declared the results public"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «They declared the results public.» — يعني: «أعلنوا النتائج رسمياً.»"
+        }
+      ]
     },
     {
       "title": "الكلام المنقول المتقدم",
@@ -1219,7 +1424,48 @@
             "وضح علاش الأرقام تبان مختلفة، بس ما علقش على الباقي."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-06-p1",
+          "type": "type_word",
+          "cue": "بيان",
+          "answer": "statement",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 9 حروف",
+          "why": "«statement» معناها «بيان». مثال: The company issued a statement. — الشركة أصدرت بيان."
+        },
+        {
+          "id": "b2-06-p2",
+          "type": "type_word",
+          "cue": "تعليق",
+          "answer": "comment",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 7 حروف",
+          "why": "«comment» معناها «تعليق». مثال: He refused to comment. — رفض يعلق."
+        },
+        {
+          "id": "b2-06-p3",
+          "type": "spell",
+          "cue": "يتهم",
+          "word": "accuse",
+          "answer": "accuse",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "accuse تتهجّى A-C-C-U-S-E. فيها حرف مكرر، نطقه مرتين: C."
+        },
+        {
+          "id": "b2-06-p4",
+          "type": "translate",
+          "cue": "الشركة أصدرت بيان.",
+          "answer": "The company issued a statement.",
+          "accepted": [
+            "The company issued a statement"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The company issued a statement.» — يعني: «الشركة أصدرت بيان.»"
+        }
+      ]
     },
     {
       "title": "التوكيد والقلب",
@@ -1387,7 +1633,7 @@
       ],
       "listening": {
         "en": "Never have I seen such a busy market, and what surprised me was the noise.",
-        "ar": "عمري ما شفت سوق مزدحم هكي، واللي فاجأني هو الضجة."
+        "ar": "عمري ما شفت سوق مزدحم هكي، واللي فاجأني هو الدوشة."
       },
       "patterns": [
         {
@@ -1422,7 +1668,48 @@
             "صحيح، بس عمري ما كنا جاهزين هكي."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-07-p1",
+          "type": "type_word",
+          "cue": "توكيد",
+          "answer": "emphasis",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 8 حروف",
+          "why": "«emphasis» معناها «توكيد». مثال: He put emphasis on safety. — ركّز على السلامة."
+        },
+        {
+          "id": "b2-07-p2",
+          "type": "type_word",
+          "cue": "ردة فعل",
+          "answer": "reaction",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 8 حروف",
+          "why": "«reaction» معناها «ردة فعل». مثال: Her reaction was calm. — ردة فعلها كانت هادية."
+        },
+        {
+          "id": "b2-07-p3",
+          "type": "spell",
+          "cue": "نادراً",
+          "word": "rarely",
+          "answer": "rarely",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "rarely تتهجّى R-A-R-E-L-Y. فيها حرف مكرر، نطقه مرتين: R."
+        },
+        {
+          "id": "b2-07-p4",
+          "type": "translate",
+          "cue": "ركّز على السلامة.",
+          "answer": "He put emphasis on safety.",
+          "accepted": [
+            "He put emphasis on safety"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «He put emphasis on safety.» — يعني: «ركّز على السلامة.»"
+        }
+      ]
     },
     {
       "title": "الشرط المختلط والتمني",
@@ -1625,7 +1912,48 @@
             "بالضبط. نتمنى نجمع الاثنين، بس هذا مستحيل."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-08-p1",
+          "type": "type_word",
+          "cue": "طموح",
+          "answer": "ambition",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 8 حروف",
+          "why": "«ambition» معناها «طموح». مثال: Her ambition is to open a clinic. — طموحها تفتح عيادة."
+        },
+        {
+          "id": "b2-08-p2",
+          "type": "type_word",
+          "cue": "ظروف",
+          "answer": "circumstances",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 13 حروف",
+          "why": "«circumstances» معناها «ظروف». مثال: Under different circumstances, I would have said yes. — في ظروف مختلفة، كنت قلت أي."
+        },
+        {
+          "id": "b2-08-p3",
+          "type": "spell",
+          "cue": "بديل",
+          "word": "alternative",
+          "answer": "alternative",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "alternative تتهجّى A-L-T-E-R-N-A-T-I-V-E. فيها حرف مكرر، نطقه مرتين: A، E، T."
+        },
+        {
+          "id": "b2-08-p4",
+          "type": "translate",
+          "cue": "مش الحل المثالي.",
+          "answer": "It's not the ideal solution.",
+          "accepted": [
+            "It's not the ideal solution"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «It's not the ideal solution.» — يعني: «مش الحل المثالي.»"
+        }
+      ]
     },
     {
       "title": "أدوات الخطاب",
@@ -1828,7 +2156,48 @@
             "في الخلاصة، يحتاج مراجعة ثانية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-09-p1",
+          "type": "type_word",
+          "cue": "مع ذلك",
+          "answer": "nevertheless",
+          "accepted": [],
+          "hint": "تبدأ بـ N وفيها 12 حروف",
+          "why": "«nevertheless» معناها «مع ذلك». مثال: It was late; nevertheless, we continued. — كان متأخر؛ مع ذلك كمّلنا."
+        },
+        {
+          "id": "b2-09-p2",
+          "type": "type_word",
+          "cue": "علاوة على ذلك",
+          "answer": "furthermore",
+          "accepted": [],
+          "hint": "تبدأ بـ F وفيها 11 حروف",
+          "why": "«furthermore» معناها «علاوة على ذلك». مثال: Furthermore, the cost is rising. — علاوة على ذلك، التكلفة تزيد."
+        },
+        {
+          "id": "b2-09-p3",
+          "type": "spell",
+          "cue": "بالتالي",
+          "word": "consequently",
+          "answer": "consequently",
+          "accepted": [],
+          "hint": "فيها 12 حروف",
+          "why": "consequently تتهجّى C-O-N-S-E-Q-U-E-N-T-L-Y. فيها حرف مكرر، نطقه مرتين: E، N."
+        },
+        {
+          "id": "b2-09-p4",
+          "type": "translate",
+          "cue": "علاوة على ذلك، التكلفة تزيد.",
+          "answer": "Furthermore, the cost is rising.",
+          "accepted": [
+            "Furthermore, the cost is rising"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Furthermore, the cost is rising.» — يعني: «علاوة على ذلك، التكلفة تزيد.»"
+        }
+      ]
     },
     {
       "title": "الأفعال المركبة",
@@ -1948,7 +2317,7 @@
           "en": "put up with",
           "ar": "يتحمل",
           "example": "I can't put up with the noise.",
-          "exAr": "ما نقدرش نتحمل الضجة.",
+          "exAr": "ما نقدرش نتحمل الدوشة.",
           "category": "أفعال"
         },
         {
@@ -2031,7 +2400,38 @@
             "سارة باش تتولى. باش تجيب خطة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-10-p1",
+          "type": "type_word",
+          "cue": "ينفد منه",
+          "answer": "run out of",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 8 حروف",
+          "why": "«run out of» معناها «ينفد منه». مثال: We ran out of petrol. — نفد منّا البنزين."
+        },
+        {
+          "id": "b2-10-p2",
+          "type": "type_word",
+          "cue": "يتحمل",
+          "answer": "put up with",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 9 حروف",
+          "why": "«put up with» معناها «يتحمل». مثال: I can't put up with the noise. — ما نقدرش نتحمل الدوشة."
+        },
+        {
+          "id": "b2-10-p3",
+          "type": "translate",
+          "cue": "نفد منّا البنزين.",
+          "answer": "We ran out of petrol.",
+          "accepted": [
+            "We ran out of petrol"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «We ran out of petrol.» — يعني: «نفد منّا البنزين.»"
+        }
+      ]
     },
     {
       "title": "الفعل + المفعول + to",
@@ -2234,7 +2634,48 @@
             "خلّيني نتحقق من التفاصيل ليك."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-11-p1",
+          "type": "type_word",
+          "cue": "يقنع",
+          "answer": "persuade",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 8 حروف",
+          "why": "«persuade» معناها «يقنع». مثال: I persuaded him to come. — أقنعته يجي."
+        },
+        {
+          "id": "b2-11-p2",
+          "type": "type_word",
+          "cue": "يشجع",
+          "answer": "encourage",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 9 حروف",
+          "why": "«encourage» معناها «يشجع». مثال: They encouraged me to try. — شجعوني نجرب."
+        },
+        {
+          "id": "b2-11-p3",
+          "type": "spell",
+          "cue": "يحث",
+          "word": "urge",
+          "answer": "urge",
+          "accepted": [],
+          "hint": "فيها 4 حروف",
+          "why": "urge تتهجّى U-R-G-E. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-11-p4",
+          "type": "translate",
+          "cue": "أقنعته يجي.",
+          "answer": "I persuaded him to come.",
+          "accepted": [
+            "I persuaded him to come"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «I persuaded him to come.» — يعني: «أقنعته يجي.»"
+        }
+      ]
     },
     {
       "title": "المصدر كفاعل",
@@ -2361,7 +2802,7 @@
           "en": "benefit",
           "ar": "فائدة",
           "example": "Exercise has many benefits.",
-          "exAr": "الرياضة عندها فوائد بزاف.",
+          "exAr": "الرياضة عندها فوائد هلبا.",
           "category": "كلمات مهمة"
         },
         {
@@ -2426,7 +2867,7 @@
           ],
           [
             "It takes time. Practising every day helps a lot.",
-            "ياخذ وقت. التمرين كل يوم يعاون بزاف."
+            "ياخذ وقت. التمرين كل يوم يعاون هلبا."
           ],
           [
             "What about watching films?",
@@ -2437,7 +2878,48 @@
             "هذا مفيد بعد. الاستمرارية هي الأهم."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-12-p1",
+          "type": "type_word",
+          "cue": "إيجابية",
+          "answer": "upside",
+          "accepted": [],
+          "hint": "تبدأ بـ U وفيها 6 حروف",
+          "why": "«upside» معناها «إيجابية». مثال: The upside is the flexibility. — الإيجابية هي المرونة."
+        },
+        {
+          "id": "b2-12-p2",
+          "type": "type_word",
+          "cue": "عيب",
+          "answer": "drawback",
+          "accepted": [],
+          "hint": "تبدأ بـ D وفيها 8 حروف",
+          "why": "«drawback» معناها «عيب». مثال: The main drawback is the cost. — العيب الأساسي هو التكلفة."
+        },
+        {
+          "id": "b2-12-p3",
+          "type": "spell",
+          "cue": "فائدة",
+          "word": "benefit",
+          "answer": "benefit",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "benefit تتهجّى B-E-N-E-F-I-T. فيها حرف مكرر، نطقه مرتين: E."
+        },
+        {
+          "id": "b2-12-p4",
+          "type": "translate",
+          "cue": "الإيجابية هي المرونة.",
+          "answer": "The upside is the flexibility.",
+          "accepted": [
+            "The upside is the flexibility"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The upside is the flexibility.» — يعني: «الإيجابية هي المرونة.»"
+        }
+      ]
     },
     {
       "title": "أدوات التعريف المتقدمة",
@@ -2640,7 +3122,48 @@
             "الفلوس ما تشريش السعادة، بس الفقر يحد الخيارات."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-13-p1",
+          "type": "type_word",
+          "cue": "حرية",
+          "answer": "freedom",
+          "accepted": [],
+          "hint": "تبدأ بـ F وفيها 7 حروف",
+          "why": "«freedom» معناها «حرية». مثال: Freedom comes with responsibility. — الحرية تجي مع مسؤولية."
+        },
+        {
+          "id": "b2-13-p2",
+          "type": "type_word",
+          "cue": "عدالة",
+          "answer": "justice",
+          "accepted": [],
+          "hint": "تبدأ بـ J وفيها 7 حروف",
+          "why": "«justice» معناها «عدالة». مثال: Justice takes time. — العدالة تاخذ وقت."
+        },
+        {
+          "id": "b2-13-p3",
+          "type": "spell",
+          "cue": "فقر",
+          "word": "poverty",
+          "answer": "poverty",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "poverty تتهجّى P-O-V-E-R-T-Y. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-13-p4",
+          "type": "translate",
+          "cue": "الفقر قضية عالمية.",
+          "answer": "Poverty is a global issue.",
+          "accepted": [
+            "Poverty is a global issue"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Poverty is a global issue.» — يعني: «الفقر قضية عالمية.»"
+        }
+      ]
     },
     {
       "title": "المقارنة والعلاقات النسبية",
@@ -2727,7 +3250,7 @@
             },
             {
               "en": "The situation is far more complicated.",
-              "ar": "الموقف معقد بزاف أكثر."
+              "ar": "الموقف معقد هلبا أكثر."
             }
           ],
           "note": "by far مع التفضيل، far / slightly مع المقارنة.",
@@ -2843,7 +3366,48 @@
             "أي، وقد ما تزيد، الحياة تصعب."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-14-p1",
+          "type": "type_word",
+          "cue": "نسبة",
+          "answer": "proportion",
+          "accepted": [],
+          "hint": "تبدأ بـ P وفيها 10 حروف",
+          "why": "«proportion» معناها «نسبة». مثال: A large proportion of students work. — نسبة كبيرة من الطلبة يشتغلوا."
+        },
+        {
+          "id": "b2-14-p2",
+          "type": "type_word",
+          "cue": "معدل",
+          "answer": "rate",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 4 حروف",
+          "why": "«rate» معناها «معدل». مثال: The rate of change is increasing. — معدل التغيير يزيد."
+        },
+        {
+          "id": "b2-14-p3",
+          "type": "spell",
+          "cue": "رقم",
+          "word": "figure",
+          "answer": "figure",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "figure تتهجّى F-I-G-U-R-E. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-14-p4",
+          "type": "translate",
+          "cue": "كان تحسن تدريجي.",
+          "answer": "It was a gradual improvement.",
+          "accepted": [
+            "It was a gradual improvement"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «It was a gradual improvement.» — يعني: «كان تحسن تدريجي.»"
+        }
+      ]
     },
     {
       "title": "الغرض والتنازل",
@@ -3046,7 +3610,48 @@
             "رغم التبديلات، باش نكمّلوا في الوقت."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-15-p1",
+          "type": "type_word",
+          "cue": "هدف",
+          "answer": "aim",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 3 حروف",
+          "why": "«aim» معناها «هدف». مثال: The aim of the visit was clear. — هدف الزيارة كان واضح."
+        },
+        {
+          "id": "b2-15-p2",
+          "type": "type_word",
+          "cue": "دافع",
+          "answer": "motive",
+          "accepted": [],
+          "hint": "تبدأ بـ M وفيها 6 حروف",
+          "why": "«motive» معناها «دافع». مثال: His motive was simple. — دافعه كان بسيط."
+        },
+        {
+          "id": "b2-15-p3",
+          "type": "spell",
+          "cue": "عائق",
+          "word": "obstacle",
+          "answer": "obstacle",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "obstacle تتهجّى O-B-S-T-A-C-L-E. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-15-p4",
+          "type": "translate",
+          "cue": "السلامة أولويتنا الأولى.",
+          "answer": "Safety is our first priority.",
+          "accepted": [
+            "Safety is our first priority"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Safety is our first priority.» — يعني: «السلامة أولويتنا الأولى.»"
+        }
+      ]
     },
     {
       "title": "الاقتصاد والعمل",
@@ -3067,7 +3672,7 @@
             },
             {
               "en": "The market is very competitive.",
-              "ar": "السوق تنافسي بزاف."
+              "ar": "السوق تنافسي هلبا."
             }
           ],
           "note": "rise / fall للأسعار، demand for + اسم، competitive للسوق.",
@@ -3249,7 +3854,48 @@
             "تستثمر في الشركات الصغيرة وتدعم الأجور."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-16-p1",
+          "type": "type_word",
+          "cue": "تضخم",
+          "answer": "inflation",
+          "accepted": [],
+          "hint": "تبدأ بـ I وفيها 9 حروف",
+          "why": "«inflation» معناها «تضخم». مثال: Inflation reached ten percent. — التضخم وصل عشرة بالمئة."
+        },
+        {
+          "id": "b2-16-p2",
+          "type": "type_word",
+          "cue": "اقتصاد",
+          "answer": "economy",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 7 حروف",
+          "why": "«economy» معناها «اقتصاد». مثال: The economy is growing. — الاقتصاد ينمو."
+        },
+        {
+          "id": "b2-16-p3",
+          "type": "spell",
+          "cue": "استثمار",
+          "word": "investment",
+          "answer": "investment",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "investment تتهجّى I-N-V-E-S-T-M-E-N-T. فيها حرف مكرر، نطقه مرتين: E، N، T."
+        },
+        {
+          "id": "b2-16-p4",
+          "type": "translate",
+          "cue": "الإيرادات زادت خمسة بالمئة.",
+          "answer": "Revenue rose by five percent.",
+          "accepted": [
+            "Revenue rose by five percent"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Revenue rose by five percent.» — يعني: «الإيرادات زادت خمسة بالمئة.»"
+        }
+      ]
     },
     {
       "title": "الإعلام والإعلان",
@@ -3332,7 +3978,7 @@
             },
             {
               "en": "The story was shared widely.",
-              "ar": "الخبر انتشر بزاف."
+              "ar": "الخبر انتشر هلبا."
             },
             {
               "en": "It turned out to be false.",
@@ -3452,7 +4098,48 @@
             "بالضبط. حسب الاستطلاع، أغلب الناس ما يثقوش فيه."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-17-p1",
+          "type": "type_word",
+          "cue": "تعليق مصوّر",
+          "answer": "caption",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 7 حروف",
+          "why": "«caption» معناها «تعليق مصوّر». مثال: The caption explains the photo. — التعليق يشرح الصورة."
+        },
+        {
+          "id": "b2-17-p2",
+          "type": "type_word",
+          "cue": "إعلان",
+          "answer": "advert",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 6 حروف",
+          "why": "«advert» معناها «إعلان». مثال: The advert was everywhere. — الإعلان كان في كل مكان."
+        },
+        {
+          "id": "b2-17-p3",
+          "type": "spell",
+          "cue": "عدد المشاهدين",
+          "word": "viewership",
+          "answer": "viewership",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "viewership تتهجّى V-I-E-W-E-R-S-H-I-P. فيها حرف مكرر، نطقه مرتين: E، I."
+        },
+        {
+          "id": "b2-17-p4",
+          "type": "translate",
+          "cue": "التعليق يشرح الصورة.",
+          "answer": "The caption explains the photo.",
+          "accepted": [
+            "The caption explains the photo"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The caption explains the photo.» — يعني: «التعليق يشرح الصورة.»"
+        }
+      ]
     },
     {
       "title": "العلوم والتكنولوجيا",
@@ -3502,7 +4189,7 @@
             },
             {
               "en": "One risk is the loss of privacy.",
-              "ar": "خطر من الخاطر هو فقدان الخصوصية."
+              "ar": "الخطر الأساسي هو فقدان الخصوصية."
             },
             {
               "en": "It could replace some jobs.",
@@ -3620,7 +4307,7 @@
       ],
       "listening": {
         "en": "The device is designed to save time, but one risk is the loss of privacy.",
-        "ar": "الجهاز مصمم يوفر وقت، بس خطر من الخاطر هو فقدان الخصوصية."
+        "ar": "الجهاز مصمم يوفر وقت، بس الخطر الأساسي هو فقدان الخصوصية."
       },
       "patterns": [
         {
@@ -3655,7 +4342,48 @@
             "من جهة مريح؛ من جهة ثانية، البيانات محفوظة أونلاين."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-18-p1",
+          "type": "type_word",
+          "cue": "ابتكار",
+          "answer": "innovation",
+          "accepted": [],
+          "hint": "تبدأ بـ I وفيها 10 حروف",
+          "why": "«innovation» معناها «ابتكار». مثال: Innovation drives growth. — الابتكار يحرك النمو."
+        },
+        {
+          "id": "b2-18-p2",
+          "type": "type_word",
+          "cue": "اصطناعي",
+          "answer": "artificial",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 10 حروف",
+          "why": "«artificial» معناها «اصطناعي». مثال: Artificial intelligence is changing work. — الذكاء الاصطناعي يبدل الشغل."
+        },
+        {
+          "id": "b2-18-p3",
+          "type": "spell",
+          "cue": "كفاءة",
+          "word": "efficiency",
+          "answer": "efficiency",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "efficiency تتهجّى E-F-F-I-C-I-E-N-C-Y. فيها حرف مكرر، نطقه مرتين: C، E، F، I."
+        },
+        {
+          "id": "b2-18-p4",
+          "type": "translate",
+          "cue": "الذكاء الاصطناعي يبدل الشغل.",
+          "answer": "Artificial intelligence is changing work.",
+          "accepted": [
+            "Artificial intelligence is changing work"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Artificial intelligence is changing work.» — يعني: «الذكاء الاصطناعي يبدل الشغل.»"
+        }
+      ]
     },
     {
       "title": "أفعال مع حروف الجر",
@@ -3768,7 +4496,7 @@
           "en": "complain about",
           "ar": "يشكي من",
           "example": "They complained about the noise.",
-          "exAr": "شكوا من الضجة.",
+          "exAr": "شكوا من الدوشة.",
           "category": "أفعال"
         },
         {
@@ -3858,7 +4586,38 @@
             "شوية. ما نيش متعود نسوق في الليل."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-19-p1",
+          "type": "type_word",
+          "cue": "يشكي من",
+          "answer": "complain about",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 13 حروف",
+          "why": "«complain about» معناها «يشكي من». مثال: They complained about the noise. — شكوا من الدوشة."
+        },
+        {
+          "id": "b2-19-p2",
+          "type": "type_word",
+          "cue": "يعاني من",
+          "answer": "suffer from",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 10 حروف",
+          "why": "«suffer from» معناها «يعاني من». مثال: He suffers from headaches. — يعاني من صداع."
+        },
+        {
+          "id": "b2-19-p3",
+          "type": "translate",
+          "cue": "شكوا من الدوشة.",
+          "answer": "They complained about the noise.",
+          "accepted": [
+            "They complained about the noise"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «They complained about the noise.» — يعني: «شكوا من الدوشة.»"
+        }
+      ]
     },
     {
       "title": "الوصف الدقيق",
@@ -3992,7 +4751,7 @@
           "en": "narrow",
           "ar": "ضيق",
           "example": "The street is very narrow.",
-          "exAr": "الشارع ضيق بزاف.",
+          "exAr": "الشارع ضيق هلبا.",
           "category": "الصفات"
         },
         {
@@ -4061,7 +4820,48 @@
             "رخيص بشكل مفاجئ، بس الأثاث كان مهترئ."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-20-p1",
+          "type": "type_word",
+          "cue": "أنيق",
+          "answer": "elegant",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 7 حروف",
+          "why": "«elegant» معناها «أنيق». مثال: She wore an elegant dress. — لبست فستان أنيق."
+        },
+        {
+          "id": "b2-20-p2",
+          "type": "type_word",
+          "cue": "مهترئ",
+          "answer": "shabby",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 6 حروف",
+          "why": "«shabby» معناها «مهترئ». مثال: The building looks shabby. — المبنى يبان مهترئ."
+        },
+        {
+          "id": "b2-20-p3",
+          "type": "spell",
+          "cue": "متين",
+          "word": "sturdy",
+          "answer": "sturdy",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "sturdy تتهجّى S-T-U-R-D-Y. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-20-p4",
+          "type": "translate",
+          "cue": "لبست فستان أنيق.",
+          "answer": "She wore an elegant dress.",
+          "accepted": [
+            "She wore an elegant dress"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «She wore an elegant dress.» — يعني: «لبست فستان أنيق.»"
+        }
+      ]
     },
     {
       "title": "الصحة النفسية",
@@ -4195,14 +4995,14 @@
           "en": "therapy",
           "ar": "علاج نفسي",
           "example": "Therapy helped him a lot.",
-          "exAr": "العلاج النفسي عاونه بزاف.",
+          "exAr": "العلاج النفسي عاونه هلبا.",
           "category": "الصحة"
         },
         {
           "en": "supportive",
           "ar": "داعم",
           "example": "My family is very supportive.",
-          "exAr": "عايلتي داعمة بزاف.",
+          "exAr": "عايلتي داعمة هلبا.",
           "category": "الصفات"
         },
         {
@@ -4264,7 +5064,48 @@
             "بديت ندير هكي، ونرقد أحسن توا."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-21-p1",
+          "type": "type_word",
+          "cue": "توتر",
+          "answer": "tension",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 7 حروف",
+          "why": "«tension» معناها «توتر». مثال: Tension builds up over weeks. — التوتر يتراكم على مدى أسابيع."
+        },
+        {
+          "id": "b2-21-p2",
+          "type": "type_word",
+          "cue": "رفاهية صحية",
+          "answer": "wellbeing",
+          "accepted": [],
+          "hint": "تبدأ بـ W وفيها 9 حروف",
+          "why": "«wellbeing» معناها «رفاهية صحية». مثال: Sleep is essential for wellbeing. — النوم ضروري للرفاهية."
+        },
+        {
+          "id": "b2-21-p3",
+          "type": "spell",
+          "cue": "غارق / مغلوب",
+          "word": "overwhelmed",
+          "answer": "overwhelmed",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "overwhelmed تتهجّى O-V-E-R-W-H-E-L-M-E-D. فيها حرف مكرر، نطقه مرتين: E."
+        },
+        {
+          "id": "b2-21-p4",
+          "type": "translate",
+          "cue": "التوتر يتراكم على مدى أسابيع.",
+          "answer": "Tension builds up over weeks.",
+          "accepted": [
+            "Tension builds up over weeks"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Tension builds up over weeks.» — يعني: «التوتر يتراكم على مدى أسابيع.»"
+        }
+      ]
     },
     {
       "title": "الدراسة في الخارج",
@@ -4467,7 +5308,48 @@
             "باش نقدم. لو خذيتها، تغطي أغلبها."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-22-p1",
+          "type": "type_word",
+          "cue": "منحة دراسية",
+          "answer": "scholarship",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 11 حروف",
+          "why": "«scholarship» معناها «منحة دراسية». مثال: She won a full scholarship. — ربحت منحة كاملة."
+        },
+        {
+          "id": "b2-22-p2",
+          "type": "type_word",
+          "cue": "رسوم الدراسة",
+          "answer": "tuition",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 7 حروف",
+          "why": "«tuition» معناها «رسوم الدراسة». مثال: Tuition fees are high. — رسوم الدراسة عالية."
+        },
+        {
+          "id": "b2-22-p3",
+          "type": "spell",
+          "cue": "يسجل",
+          "word": "enrol",
+          "answer": "enrol",
+          "accepted": [],
+          "hint": "فيها 5 حروف",
+          "why": "enrol تتهجّى E-N-R-O-L. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-22-p4",
+          "type": "translate",
+          "cue": "ربحت منحة كاملة.",
+          "answer": "She won a full scholarship.",
+          "accepted": [
+            "She won a full scholarship"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «She won a full scholarship.» — يعني: «ربحت منحة كاملة.»"
+        }
+      ]
     },
     {
       "title": "الفنون والثقافة",
@@ -4517,7 +5399,7 @@
             },
             {
               "en": "I found it deeply moving.",
-              "ar": "حسيتها مؤثرة بزاف."
+              "ar": "حسيتها مؤثرة هلبا."
             },
             {
               "en": "The music made me feel calm.",
@@ -4667,10 +5549,51 @@
           ],
           [
             "Very. Some pieces are overrated, but overall it's worth a visit.",
-            "بزاف. شوية قطع مبالغ في تقييمها، بس عموماً يستاهل الزيارة."
+            "هلبا. شوية قطع مبالغ في تقييمها، بس عموماً يستاهل الزيارة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-23-p1",
+          "type": "type_word",
+          "cue": "معرض",
+          "answer": "exhibition",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 10 حروف",
+          "why": "«exhibition» معناها «معرض». مثال: The exhibition opens on Sunday. — المعرض يفتح الأحد."
+        },
+        {
+          "id": "b2-23-p2",
+          "type": "type_word",
+          "cue": "منحوتة",
+          "answer": "sculpture",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 9 حروف",
+          "why": "«sculpture» معناها «منحوتة». مثال: The sculpture is made of stone. — المنحوتة معمولة من حجر."
+        },
+        {
+          "id": "b2-23-p3",
+          "type": "spell",
+          "cue": "حيوي",
+          "word": "vivid",
+          "answer": "vivid",
+          "accepted": [],
+          "hint": "فيها 5 حروف",
+          "why": "vivid تتهجّى V-I-V-I-D. فيها حرف مكرر، نطقه مرتين: I، V."
+        },
+        {
+          "id": "b2-23-p4",
+          "type": "translate",
+          "cue": "المعرض يفتح الأحد.",
+          "answer": "The exhibition opens on Sunday.",
+          "accepted": [
+            "The exhibition opens on Sunday"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The exhibition opens on Sunday.» — يعني: «المعرض يفتح الأحد.»"
+        }
+      ]
     },
     {
       "title": "المدينة والتنمية",
@@ -4811,7 +5734,7 @@
           "en": "residents",
           "ar": "سكان",
           "example": "Residents complained about the noise.",
-          "exAr": "السكان شكوا من الضجة.",
+          "exAr": "السكان شكوا من الدوشة.",
           "category": "الناس"
         },
         {
@@ -4858,7 +5781,7 @@
         "lines": [
           [
             "Has the city changed much?",
-            "المدينة تبدلت بزاف؟"
+            "المدينة تبدلت هلبا؟"
           ],
           [
             "It has expanded rapidly, and the population has doubled.",
@@ -4873,7 +5796,48 @@
             "مش بالضبط. في نقص في المساحات الخضرا، فنحتاجوا خطة طويلة المدى."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-24-p1",
+          "type": "type_word",
+          "cue": "حضري",
+          "answer": "urban",
+          "accepted": [],
+          "hint": "تبدأ بـ U وفيها 5 حروف",
+          "why": "«urban» معناها «حضري». مثال: Urban growth is fast here. — النمو الحضري سريع هنا."
+        },
+        {
+          "id": "b2-24-p2",
+          "type": "type_word",
+          "cue": "توسع",
+          "answer": "expansion",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 9 حروف",
+          "why": "«expansion» معناها «توسع». مثال: The expansion changed the area. — التوسع بدل المنطقة."
+        },
+        {
+          "id": "b2-24-p3",
+          "type": "spell",
+          "cue": "نقص",
+          "word": "shortage",
+          "answer": "shortage",
+          "accepted": [],
+          "hint": "فيها 8 حروف",
+          "why": "shortage تتهجّى S-H-O-R-T-A-G-E. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-24-p4",
+          "type": "translate",
+          "cue": "النمو الحضري سريع هنا.",
+          "answer": "Urban growth is fast here.",
+          "accepted": [
+            "Urban growth is fast here"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Urban growth is fast here.» — يعني: «النمو الحضري سريع هنا.»"
+        }
+      ]
     },
     {
       "title": "ريادة الأعمال",
@@ -5076,7 +6040,48 @@
             "نشوف أي، بس التكلفة الأولية عالية وهامش الربح صغير."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-25-p1",
+          "type": "type_word",
+          "cue": "رائد أعمال",
+          "answer": "entrepreneur",
+          "accepted": [],
+          "hint": "تبدأ بـ E وفيها 12 حروف",
+          "why": "«entrepreneur» معناها «رائد أعمال». مثال: She's a young entrepreneur. — هي رائدة أعمال شابة."
+        },
+        {
+          "id": "b2-25-p2",
+          "type": "type_word",
+          "cue": "شركة ناشئة",
+          "answer": "startup",
+          "accepted": [],
+          "hint": "تبدأ بـ S وفيها 7 حروف",
+          "why": "«startup» معناها «شركة ناشئة». مثال: The startup grew quickly. — الشركة الناشئة كبرت بسرعة."
+        },
+        {
+          "id": "b2-25-p3",
+          "type": "spell",
+          "cue": "تمويل",
+          "word": "funding",
+          "answer": "funding",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "funding تتهجّى F-U-N-D-I-N-G. فيها حرف مكرر، نطقه مرتين: N."
+        },
+        {
+          "id": "b2-25-p4",
+          "type": "translate",
+          "cue": "يحتاجوا تمويل باش يتوسعوا.",
+          "answer": "They need funding to expand.",
+          "accepted": [
+            "They need funding to expand"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «They need funding to expand.» — يعني: «يحتاجوا تمويل باش يتوسعوا.»"
+        }
+      ]
     },
     {
       "title": "الحقوق والقانون",
@@ -5279,7 +6284,48 @@
             "لا قبل ما تاخذ استشارة قانونية. احتفظ بنسخة من كل شي."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-26-p1",
+          "type": "type_word",
+          "cue": "اتفاق",
+          "answer": "agreement",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 9 حروف",
+          "why": "«agreement» معناها «اتفاق». مثال: Read the agreement before signing. — اقرا الاتفاق قبل التوقيع."
+        },
+        {
+          "id": "b2-26-p2",
+          "type": "type_word",
+          "cue": "بند",
+          "answer": "clause",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 6 حروف",
+          "why": "«clause» معناها «بند». مثال: This clause is important. — هذا البند مهم."
+        },
+        {
+          "id": "b2-26-p3",
+          "type": "spell",
+          "cue": "دعوى قضائية",
+          "word": "lawsuit",
+          "answer": "lawsuit",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "lawsuit تتهجّى L-A-W-S-U-I-T. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-26-p4",
+          "type": "translate",
+          "cue": "اقرا الاتفاق قبل التوقيع.",
+          "answer": "Read the agreement before signing.",
+          "accepted": [
+            "Read the agreement before signing"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Read the agreement before signing.» — يعني: «اقرا الاتفاق قبل التوقيع.»"
+        }
+      ]
     },
     {
       "title": "الوقت والانتباه",
@@ -5482,7 +6528,48 @@
             "شوية، بس يستاهل التجربة. ولّيت أكثر إنتاجية."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-27-p1",
+          "type": "type_word",
+          "cue": "تركيز",
+          "answer": "concentration",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 13 حروف",
+          "why": "«concentration» معناها «تركيز». مثال: My concentration is better in the morning. — تركيزي أحسن في الصبح."
+        },
+        {
+          "id": "b2-27-p2",
+          "type": "type_word",
+          "cue": "إشعار",
+          "answer": "notification",
+          "accepted": [],
+          "hint": "تبدأ بـ N وفيها 12 حروف",
+          "why": "«notification» معناها «إشعار». مثال: Turn off notifications while studying. — طفي الإشعارات وأنت تقرا."
+        },
+        {
+          "id": "b2-27-p3",
+          "type": "spell",
+          "cue": "مشتت",
+          "word": "distracted",
+          "answer": "distracted",
+          "accepted": [],
+          "hint": "فيها 10 حروف",
+          "why": "distracted تتهجّى D-I-S-T-R-A-C-T-E-D. فيها حرف مكرر، نطقه مرتين: D، T."
+        },
+        {
+          "id": "b2-27-p4",
+          "type": "translate",
+          "cue": "طفي الإشعارات وأنت تقرا.",
+          "answer": "Turn off notifications while studying.",
+          "accepted": [
+            "Turn off notifications while studying"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Turn off notifications while studying.» — يعني: «طفي الإشعارات وأنت تقرا.»"
+        }
+      ]
     },
     {
       "title": "الرياضة والعمل الجماعي",
@@ -5685,7 +6772,48 @@
             "إن المجهود والانضباط كانوا ممتازين، والخسارة تعلمك أكثر."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-28-p1",
+          "type": "type_word",
+          "cue": "زميل في الفريق",
+          "answer": "teammate",
+          "accepted": [],
+          "hint": "تبدأ بـ T وفيها 8 حروف",
+          "why": "«teammate» معناها «زميل في الفريق». مثال: My teammates supported me. — زملائي في الفريق دعموني."
+        },
+        {
+          "id": "b2-28-p2",
+          "type": "type_word",
+          "cue": "مدرب",
+          "answer": "coach",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 5 حروف",
+          "why": "«coach» معناها «مدرب». مثال: The coach changed the plan. — المدرب بدل الخطة."
+        },
+        {
+          "id": "b2-28-p3",
+          "type": "spell",
+          "cue": "خسارة",
+          "word": "defeat",
+          "answer": "defeat",
+          "accepted": [],
+          "hint": "فيها 6 حروف",
+          "why": "defeat تتهجّى D-E-F-E-A-T. فيها حرف مكرر، نطقه مرتين: E."
+        },
+        {
+          "id": "b2-28-p4",
+          "type": "translate",
+          "cue": "المدرب بدل الخطة.",
+          "answer": "The coach changed the plan.",
+          "accepted": [
+            "The coach changed the plan"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «The coach changed the plan.» — يعني: «المدرب بدل الخطة.»"
+        }
+      ]
     },
     {
       "title": "البريد الرسمي",
@@ -5888,7 +7016,48 @@
             "أي، واختم بـ«نتطلع نسمع منك»."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-29-p1",
+          "type": "type_word",
+          "cue": "يرفق",
+          "answer": "attach",
+          "accepted": [],
+          "hint": "تبدأ بـ A وفيها 6 حروف",
+          "why": "«attach» معناها «يرفق». مثال: I attach my CV. — نرفق سيرتي الذاتية."
+        },
+        {
+          "id": "b2-29-p2",
+          "type": "type_word",
+          "cue": "تحيات",
+          "answer": "regards",
+          "accepted": [],
+          "hint": "تبدأ بـ R وفيها 7 حروف",
+          "why": "«regards» معناها «تحيات». مثال: Kind regards, Sara. — مع التحيات، سارة."
+        },
+        {
+          "id": "b2-29-p3",
+          "type": "spell",
+          "cue": "استفسار",
+          "word": "enquiry",
+          "answer": "enquiry",
+          "accepted": [],
+          "hint": "فيها 7 حروف",
+          "why": "enquiry تتهجّى E-N-Q-U-I-R-Y. كل حرف فيها مرة وحدة."
+        },
+        {
+          "id": "b2-29-p4",
+          "type": "translate",
+          "cue": "شكراً على استفسارك.",
+          "answer": "Thank you for your enquiry.",
+          "accepted": [
+            "Thank you for your enquiry"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «Thank you for your enquiry.» — يعني: «شكراً على استفسارك.»"
+        }
+      ]
     },
     {
       "title": "مراجعة B2",
@@ -5967,7 +7136,7 @@
           "examples": [
             {
               "en": "I see your point, but the price is too high.",
-              "ar": "نفهم وجهة نظرك، بس السعر عالي بزاف."
+              "ar": "نفهم وجهة نظرك، بس السعر عالي هلبا."
             },
             {
               "en": "Would you consider a smaller order?",
@@ -6066,7 +7235,7 @@
         },
         {
           "en": "I see your point, but the price is too high.",
-          "ar": "نفهم وجهة نظرك، بس السعر عالي بزاف.",
+          "ar": "نفهم وجهة نظرك، بس السعر عالي هلبا.",
           "use": "تتفاوض بأدب"
         }
       ],
@@ -6091,7 +7260,48 @@
             "لو توقعوا اليوم، نقدروا نتفقوا على خمسة بالمئة."
           ]
         ]
-      }
+      },
+      "production": [
+        {
+          "id": "b2-30-p1",
+          "type": "type_word",
+          "cue": "يتفاوض",
+          "answer": "negotiate",
+          "accepted": [],
+          "hint": "تبدأ بـ N وفيها 9 حروف",
+          "why": "«negotiate» معناها «يتفاوض». مثال: We negotiated a better price. — تفاوضنا على سعر أحسن."
+        },
+        {
+          "id": "b2-30-p2",
+          "type": "type_word",
+          "cue": "حل وسط",
+          "answer": "compromise",
+          "accepted": [],
+          "hint": "تبدأ بـ C وفيها 10 حروف",
+          "why": "«compromise» معناها «حل وسط». مثال: We reached a compromise. — وصلنا لحل وسط."
+        },
+        {
+          "id": "b2-30-p3",
+          "type": "spell",
+          "cue": "منظور",
+          "word": "perspective",
+          "answer": "perspective",
+          "accepted": [],
+          "hint": "فيها 11 حروف",
+          "why": "perspective تتهجّى P-E-R-S-P-E-C-T-I-V-E. فيها حرف مكرر، نطقه مرتين: E، P."
+        },
+        {
+          "id": "b2-30-p4",
+          "type": "translate",
+          "cue": "تفاوضنا على سعر أحسن.",
+          "answer": "We negotiated a better price.",
+          "accepted": [
+            "We negotiated a better price"
+          ],
+          "hint": "الجملة فيها 5 كلمات",
+          "why": "الجملة الصح: «We negotiated a better price.» — يعني: «تفاوضنا على سعر أحسن.»"
+        }
+      ]
     }
   ]
 }

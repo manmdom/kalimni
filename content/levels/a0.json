@@ -4,10 +4,10 @@
  "goal": "من الحروف والأصوات لأول محادثة كاملة: تعرّف بنفسك، تسأل، تفهم، وتطلب",
  "lessons": [
   {
-   "title": "الحروف والأصوات",
-   "topic": "الحروف وأسماؤها والفرق بين الاسم والصوت",
-   "minutes": 9,
-   "goal": "تعرف الحروف الإنجليزية الستة والعشرين، تفرّق بين اسم الحرف وصوته، وتهجّي اسمك.",
+   "title": "الحروف: اسم وصوت",
+   "topic": "أسماء الحروف وأصواتها، والمتحرك والساكن",
+   "minutes": 7,
+   "goal": "تعرف الستة والعشرين حرفاً، وتفرّق بين اسم الحرف وصوته، وتعرف الحروف المتحركة.",
    "steps": [
     {
      "title": "26 حرفاً: اسم وصوت",
@@ -22,89 +22,56 @@
       },
       {
        "en": "Y",
-       "ar": "اسمها «واي»، وتنطق صوتين مختلفين"
+       "ar": "اسمها «واي»، وتنطق «ي» في yes و«آي» في my"
       }
      ],
-     "note": "الإنجليزية فيها 26 حرفاً: 5 متحركة (a, e, i, o, u) والباقي سواكن. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب». الحروف المتحركة هي اللي تعطي الكلمة صوتها الطويل.",
+     "note": "الإنجليزية فيها 26 حرفاً. اسم الحرف غير صوته: تقول «بي» لما تسمّيه، لكن داخل الكلمة تنطق «ب» زي book. الاسم ثابت ما يتبدلش، والصوت يتبدل شوية على حسب الكلمة اللي هو فيها.",
      "quiz": {
-      "q": "أي مجموعة كلها حروف متحركة؟",
+      "q": "شن الفرق بين اسم الحرف وصوته؟",
       "opts": [
-       "A, E, I, O, U",
-       "B, C, D, F, G",
-       "A, B, C, D, E"
+       "الاسم ثابت، والصوت يتبدل على حسب الكلمة",
+       "الاسم والصوت نفس الحاجة",
+       "الصوت ثابت، والاسم يتبدل"
       ],
       "correct": 0,
-      "why": "المتحركة خمسة فقط: a, e, i, o, u. الباقي واحد وعشرين ساكناً.",
+      "why": "اسم الحرف هو اللي تقوله لما تتهجّى: «بي». وصوته هو اللي تسمعه داخل الكلمة: b في book. الاسم ما يتبدلش، والصوت يتبدل.",
       "whyWrong": [
-       "صح: a, e, i, o, u هي الخمسة المتحركة، وهي اللي تعطي الكلمة صوتها الطويل.",
-       "خطأ: هذي سواكن كلها، ما فيها ولا حرف متحرك.",
-       "خطأ: فيها a وe بس، والباقي (b, c, d) سواكن."
+       "صح: الاسم ثابت (بي)، والصوت يتبدل على حسب الكلمة.",
+       "خطأ: لو كانوا نفس الحاجة ما احتجناش نفرّقوا بينهم في التهجّي.",
+       "خطأ: العكس هو الصح: الاسم ثابت والصوت هو اللي يتبدل."
       ]
      }
     },
     {
-     "title": "تهجّي اسمك",
+     "title": "المتحرك والساكن",
      "examples": [
       {
-       "en": "How do you spell your name?",
-       "ar": "كيف تتهجّى اسمك؟"
+       "en": "a, e, i, o, u",
+       "ar": "الحروف المتحركة الخمسة"
       },
       {
-       "en": "{{SPELL}}",
-       "ar": "إم، أو، إتش، إيه... حرف حرف"
+       "en": "cat",
+       "ar": "متحرك واحد (a) وساكنين (c, t)"
       },
       {
-       "en": "Can you spell that, please?",
-       "ar": "ممكن تتهجّاه، لو سمحت؟"
+       "en": "my / happy",
+       "ar": "Y تخدم صوت متحرك في آخر الكلمة"
       }
      ],
-     "note": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق الحروف واحد واحد وتوقف شوية بينهم. الحرف المكرر تقوله double: double M يعني إم مرتين.",
+     "note": "الحروف المتحركة خمسة بس: a, e, i, o, u، والباقي واحد وعشرين ساكن. المتحرك هو اللي يعطي الكلمة صوتها الطويل. Y حالة خاصة: ساكن في أول الكلمة (yes)، ومتحرك في آخرها (my, happy).",
      "quiz": {
-      "q": "كيف تسمّي الحرف B؟",
+      "q": "أي كلمة فيها حرف متحرك واحد بس؟",
       "opts": [
-       "«بي»",
-       "«ب» فقط",
-       "«بيت»"
+       "cat",
+       "tree",
+       "book"
       ],
       "correct": 0,
-      "why": "اسم الحرف «بي». أما صوته داخل الكلمة فهو «ب»، مثل book.",
+      "why": "cat فيها a بس والباقي سواكن. tree فيها e مرتين، وbook فيها o مرتين.",
       "whyWrong": [
-       "صح: اسم الحرف «بي»، وهذا اللي تقوله لما تتهجى.",
-       "خطأ: «ب» هو صوت الحرف داخل الكلمة، مش اسمه.",
-       "خطأ: «بيت» كلمة كاملة، مش اسم حرف."
-      ]
-     }
-    },
-    {
-     "title": "الحرف الكبير والصغير",
-     "examples": [
-      {
-       "en": "Ali",
-       "ar": "اسم شخص: يبدأ بحرف كبير"
-      },
-      {
-       "en": "Libya",
-       "ar": "اسم بلد: يبدأ بحرف كبير"
-      },
-      {
-       "en": "teacher",
-       "ar": "اسم عام: كله حروف صغيرة"
-      }
-     ],
-     "note": "كل حرف له شكلين: كبير (A) وصغير (a). نبدا الجملة، وأسماء الناس والبلاد والمدن والأيام والشهور، بحرف كبير. باقي الكلام صغير.",
-     "quiz": {
-      "q": "أي جملة مكتوبة صح؟",
-      "opts": [
-       "i am from libya.",
-       "I am from Libya.",
-       "I Am From Libya."
-      ],
-      "correct": 1,
-      "why": "أول الجملة واسم البلد بحرف كبير، وباقي الكلمات صغيرة.",
-      "whyWrong": [
-       "خطأ: أول الجملة لازم حرف كبير، واسم البلد بعد.",
-       "صح: I كبيرة لأنها أول الجملة، وLibya كبيرة لأنها اسم بلد.",
-       "خطأ: الحروف الكبيرة في كل كلمة غلط؛ الإنجليزية تكبّر أول الجملة والأسماء بس."
+       "صح: cat فيها متحرك واحد (a) وساكنين (c, t).",
+       "خطأ: tree فيها e مرتين، يعني المتحرك مكرر.",
+       "خطأ: book فيها متحركين (o و o)."
       ]
      }
     }
@@ -116,34 +83,6 @@
      "example": "The letter B is easy.",
      "exAr": "الحرف B سهل.",
      "category": "كلمات مهمة"
-    },
-    {
-     "en": "name",
-     "ar": "اسم",
-     "example": "My name is {{NAME_EN}}.",
-     "exAr": "اسمي {{NAME_AR}}.",
-     "category": "الناس"
-    },
-    {
-     "en": "spell",
-     "ar": "يتهجّى",
-     "example": "Spell your name, please.",
-     "exAr": "تهجّى اسمك، لو سمحت.",
-     "category": "أفعال"
-    },
-    {
-     "en": "word",
-     "ar": "كلمة",
-     "example": "This word is new.",
-     "exAr": "هذي الكلمة جديدة.",
-     "category": "كلمات مهمة"
-    },
-    {
-     "en": "English",
-     "ar": "الإنجليزية",
-     "example": "I learn English every day.",
-     "exAr": "نتعلّم إنجليزي كل يوم.",
-     "category": "العمل والدراسة"
     },
     {
      "en": "alphabet",
@@ -160,16 +99,466 @@
      "category": "كلمات مهمة"
     },
     {
+     "en": "consonant",
+     "ar": "حرف ساكن",
+     "example": "B and C are consonants.",
+     "exAr": "B وC حروف سواكن.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "sound",
+     "ar": "صوت",
+     "example": "The sound of B is \"b\".",
+     "exAr": "صوت B هو «ب».",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "syllable",
+     "ar": "مقطع",
+     "example": "The word \"letter\" has two syllables.",
+     "exAr": "كلمة letter فيها مقطعين.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "silent",
+     "ar": "ما ينطقش",
+     "example": "The \"e\" in \"name\" is silent.",
+     "exAr": "الـe في name ما تنطقش.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "pronounce",
+     "ar": "ينطق",
+     "example": "How do you pronounce this word?",
+     "exAr": "كيف تنطق هذي الكلمة؟",
+     "category": "أفعال"
+    }
+   ],
+   "listening": {
+    "en": "The letter B is a consonant. The letter A is a vowel.",
+    "ar": "الحرف B ساكن. الحرف A متحرك."
+   },
+   "dialogue": {
+    "title": "أول حرف في اسمك",
+    "desc": "تسأل على الحروف والمتحرك والساكن",
+    "lines": [
+     [
+      "How many letters are in the English alphabet?",
+      "قداش حرف في الأبجدية الإنجليزية؟"
+     ],
+     [
+      "Twenty-six letters.",
+      "ستة وعشرين حرفاً."
+     ],
+     [
+      "And how many vowels?",
+      "وقداش حرف متحرك؟"
+     ],
+     [
+      "Five: a, e, i, o, u.",
+      "خمسة: a, e, i, o, u."
+     ]
+    ]
+   },
+   "patterns": [
+    {
+     "en": "How many letters are in your name?",
+     "ar": "قداش حرف في اسمك؟",
+     "use": "تسأل عن عدد الحروف"
+    },
+    {
+     "en": "A is a vowel, and B is a consonant.",
+     "ar": "A متحرك، وB ساكن.",
+     "use": "تفرّق بين المتحرك والساكن"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-01-p1",
+     "type": "type_word",
+     "cue": "حرف",
+     "answer": "letter",
+     "accepted": [],
+     "hint": "تبدأ بـ L وفيها 6 حروف",
+     "why": "«letter» معناها «حرف». مثال: The letter B is easy. — الحرف B سهل."
+    },
+    {
+     "id": "a0-01-p2",
+     "type": "type_word",
+     "cue": "الأبجدية",
+     "answer": "alphabet",
+     "accepted": [],
+     "hint": "تبدأ بـ A وفيها 8 حروف",
+     "why": "«alphabet» معناها «الأبجدية». مثال: The English alphabet has 26 letters. — الأبجدية الإنجليزية فيها 26 حرفاً."
+    },
+    {
+     "id": "a0-01-p3",
+     "type": "spell",
+     "cue": "حرف متحرك",
+     "word": "vowel",
+     "answer": "vowel",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "vowel تتهجّى V-O-W-E-L. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-01-p4",
+     "type": "translate",
+     "cue": "الحرف B سهل.",
+     "answer": "The letter B is easy.",
+     "accepted": [
+      "The letter B is easy"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The letter B is easy.» — يعني: «الحرف B سهل.»"
+    }
+   ]
+  },
+  {
+   "title": "الحرف الكبير والصغير",
+   "topic": "capital وsmall، وأول الجملة والأسماء",
+   "minutes": 6,
+   "goal": "تكتب أول الجملة وأسماء الناس والبلاد بحرف كبير، وتعرف علامات الترقيم الأساسية.",
+   "steps": [
+    {
+     "title": "شكلين لكل حرف",
+     "examples": [
+      {
+       "en": "A / a",
+       "ar": "نفس الحرف، شكل كبير وشكل صغير"
+      },
+      {
+       "en": "Ali",
+       "ar": "اسم شخص: يبدأ بحرف كبير"
+      },
+      {
+       "en": "teacher",
+       "ar": "اسم عام: كله حروف صغيرة"
+      }
+     ],
+     "note": "كل حرف له شكلين: كبير (A) وصغير (a). نبداو الجملة بحرف كبير، وأسماء الناس والبلاد والمدن والأيام والشهور بحرف كبير. باقي الكلام صغير.",
+     "quiz": {
+      "q": "أي جملة مكتوبة صح؟",
+      "opts": [
+       "i am from libya.",
+       "I am from Libya.",
+       "I Am From Libya."
+      ],
+      "correct": 1,
+      "why": "أول الجملة بحرف كبير، واسم البلد بحرف كبير، وباقي الكلمات صغيرة.",
+      "whyWrong": [
+       "خطأ: أول الجملة لازم حرف كبير، وLibya بعد لازم تكون كبيرة.",
+       "صح: I كبيرة لأنها أول الجملة، وLibya كبيرة لأنها اسم بلد.",
+       "خطأ: تكبير كل الكلمات غلط؛ الإنجليزية تكبّر أول الجملة والأسماء بس."
+      ]
+     }
+    },
+    {
+     "title": "علامات الترقيم الأساسية",
+     "examples": [
+      {
+       "en": "Where are you from?",
+       "ar": "سؤال: يبدأ بحرف كبير وينتهي بعلامة سؤال"
+      },
+      {
+       "en": "I am fine.",
+       "ar": "جملة عادية: تنتهي بنقطة"
+      },
+      {
+       "en": "Yes, I am.",
+       "ar": "فاصلة بعد yes، وبعدها نكمل الجملة"
+      }
+     ],
+     "note": "النقطة (.) تنهي الجملة العادية، وعلامة السؤال (?) تنهي السؤال. الفاصلة (,) وقفة قصيرة: بعد yes وno، وبين عناصر القائمة. الجملة اللي بعد النقطة أو علامة السؤال تبدأ بحرف كبير.",
+     "quiz": {
+      "q": "أي جملة ترقيمها صح؟",
+      "opts": [
+       "where are you from",
+       "Where are you from?",
+       "Where are you from."
+      ],
+      "correct": 1,
+      "why": "السؤال يبدأ بحرف كبير وينتهي بعلامة سؤال (?)، مش بنقطة.",
+      "whyWrong": [
+       "خطأ: ناقصة علامة السؤال وحرف كبير في الأول.",
+       "صح: حرف كبير في الأول وعلامة سؤال في الآخر.",
+       "خطأ: النقطة للجملة العادية، مش للسؤال."
+      ]
+     }
+    }
+   ],
+   "words": [
+    {
      "en": "capital",
      "ar": "حرف كبير",
-     "example": "Start the sentence with a capital letter.",
-     "exAr": "ابدا الجملة بحرف كبير.",
+     "example": "Write your name in capital letters.",
+     "exAr": "اكتب اسمك بحروف كبيرة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "uppercase",
+     "ar": "حروف كبيرة",
+     "example": "Use uppercase for the first letter.",
+     "exAr": "استعمل حرف كبير لأول حرف.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "lowercase",
+     "ar": "حروف صغيرة",
+     "example": "The rest of the word is lowercase.",
+     "exAr": "باقي الكلمة حروف صغيرة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "comma",
+     "ar": "فاصلة",
+     "example": "Add a comma after \"yes\".",
+     "exAr": "زيد فاصلة بعد yes.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "question mark",
+     "ar": "علامة سؤال",
+     "example": "Every question ends with a question mark.",
+     "exAr": "كل سؤال ينتهي بعلامة سؤال.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "exclamation mark",
+     "ar": "علامة تعجب",
+     "example": "Use an exclamation mark for strong feelings.",
+     "exAr": "استعمل علامة تعجب للمشاعر القوية.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "apostrophe",
+     "ar": "فاصلة علوية",
+     "example": "Do not forget the apostrophe in \"don't\".",
+     "exAr": "ما تنساش الفاصلة العلوية في don't.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "full stop",
+     "ar": "نقطة",
+     "example": "End the sentence with a full stop.",
+     "exAr": "انهي الجملة بنقطة.",
      "category": "كلمات مهمة"
     }
    ],
    "listening": {
-    "en": "My name is Omar. How do you spell your name?",
-    "ar": "اسمي عمر. كيف تتهجّى اسمك؟"
+    "en": "Libya is a country. Tripoli is its capital.",
+    "ar": "ليبيا بلد. طرابلس عاصمتها."
+   },
+   "dialogue": {
+    "title": "نكتب اسمنا في الفورم",
+    "desc": "تكتب اسمك وبلدك بحروف كبيرة صح",
+    "lines": [
+     [
+      "Can you write your name in capital letters?",
+      "تقدر تكتب اسمك بحروف كبيرة؟"
+     ],
+     [
+      "Yes: {{SPELL}}.",
+      "أي: {{SPELL_AR}}."
+     ],
+     [
+      "And your country?",
+      "وبلدك؟"
+     ],
+     [
+      "Libya. L-I-B-Y-A.",
+      "ليبيا. L-I-B-Y-A."
+     ]
+    ]
+   },
+   "patterns": [
+    {
+     "en": "Write it in capital letters, please.",
+     "ar": "اكتبه بحروف كبيرة، لو سمحت.",
+     "use": "في الفورم والأوراق الرسمية"
+    },
+    {
+     "en": "Start the sentence with a capital letter.",
+     "ar": "ابدا الجملة بحرف كبير.",
+     "use": "قاعدة الكتابة الأساسية"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-02-p1",
+     "type": "type_word",
+     "cue": "حرف كبير",
+     "answer": "capital",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 7 حروف",
+     "why": "«capital» معناها «حرف كبير». مثال: Write your name in capital letters. — اكتب اسمك بحروف كبيرة."
+    },
+    {
+     "id": "a0-02-p2",
+     "type": "type_word",
+     "cue": "حروف كبيرة",
+     "answer": "uppercase",
+     "accepted": [],
+     "hint": "تبدأ بـ U وفيها 9 حروف",
+     "why": "«uppercase» معناها «حروف كبيرة». مثال: Use uppercase for the first letter. — استعمل حرف كبير لأول حرف."
+    },
+    {
+     "id": "a0-02-p3",
+     "type": "spell",
+     "cue": "حروف صغيرة",
+     "word": "lowercase",
+     "answer": "lowercase",
+     "accepted": [],
+     "hint": "فيها 9 حروف",
+     "why": "lowercase تتهجّى L-O-W-E-R-C-A-S-E. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a0-02-p4",
+     "type": "translate",
+     "cue": "اكتب اسمك بحروف كبيرة.",
+     "answer": "Write your name in capital letters.",
+     "accepted": [
+      "Write your name in capital letters"
+     ],
+     "hint": "الجملة فيها 6 كلمات",
+     "why": "الجملة الصح: «Write your name in capital letters.» — يعني: «اكتب اسمك بحروف كبيرة.»"
+    }
+   ]
+  },
+  {
+   "title": "تهجّي اسمك",
+   "topic": "تنطق الحروف واحد واحد وتفهم التهجّي في التلفون والاستقبال",
+   "minutes": 8,
+   "goal": "تهجّي اسمك حرف حرف، وتفهم لما حد يتهجّى لك اسم، وتستعمل double.",
+   "steps": [
+    {
+     "title": "حرف حرف",
+     "examples": [
+      {
+       "en": "How do you spell your name?",
+       "ar": "كيف تتهجّى اسمك؟"
+      },
+      {
+       "en": "{{SPELL}}",
+       "ar": "الحروف واحد واحد، بوقفة قصيرة بينهم"
+      },
+      {
+       "en": "Can you spell that, please?",
+       "ar": "ممكن تتهجّاه، لو سمحت؟"
+      }
+     ],
+     "note": "لما تعطي اسمك في مكان رسمي، يحتاجوا التهجئة. تنطق أسماء الحروف واحد واحد وتوقف شوية بينهم: «إم» «أو» «إتش». ما تنطقش صوت الحرف، تنطق اسمه.",
+     "quiz": {
+      "q": "كيف تسمّي الحرف B؟",
+      "opts": [
+       "«بي»",
+       "«ب» فقط",
+       "«بيت»"
+      ],
+      "correct": 0,
+      "why": "اسم الحرف «بي». أما صوته داخل الكلمة فهو «ب»، مثل book.",
+      "whyWrong": [
+       "صح: اسم الحرف «بي»، وهذا اللي تقوله لما تتهجّى.",
+       "خطأ: «ب» هو صوت الحرف داخل الكلمة، مش اسمه.",
+       "خطأ: «بيت» كلمة كاملة، مش اسم حرف."
+      ]
+     }
+    },
+    {
+     "title": "double والحرف اللي يلتبس",
+     "examples": [
+      {
+       "en": "double M",
+       "ar": "إم مرتين: M-M"
+      },
+      {
+       "en": "B as in book",
+       "ar": "توضح الحرف بكلمة تبدأ بيه"
+      },
+      {
+       "en": "P as in Peter",
+       "ar": "في التلفون، الحروف المتشابهة توضحها بكلمة"
+      }
+     ],
+     "note": "الحرف المكرر تقوله double: double M يعني إم مرتين. في التلفون، إذا الحرف يلتبس على اللي يسمع، توضحه بكلمة تبدأ بنفس الحرف: B as in book، P as in Peter.",
+     "quiz": {
+      "q": "كيف تهجّي اسم Salem؟",
+      "opts": [
+       "S-A-L-E-M",
+       "S-A-L-M-E",
+       "A-S-L-E-M"
+      ],
+      "correct": 0,
+      "why": "Salem: S ثم A ثم L ثم E ثم M. الترتيب هو اللي يفرق، مش الحروف بس.",
+      "whyWrong": [
+       "صح: S-A-L-E-M بالترتيب.",
+       "خطأ: بدّلت ترتيب E وM.",
+       "خطأ: بدّلت أول حرفين."
+      ]
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "name",
+     "ar": "اسم",
+     "example": "My name is {{NAME_EN}}.",
+     "exAr": "اسمي {{NAME_AR}}.",
+     "category": "الناس"
+    },
+    {
+     "en": "spell",
+     "ar": "يتهجّى",
+     "example": "Spell your name, please.",
+     "exAr": "تهجّى اسمك، لو سمحت.",
+     "category": "أفعال"
+    },
+    {
+     "en": "spelling",
+     "ar": "التهجّي",
+     "example": "The spelling of Salem is S-A-L-E-M.",
+     "exAr": "تهجّي Salem هو S-A-L-E-M.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "word",
+     "ar": "كلمة",
+     "example": "This word is new.",
+     "exAr": "هذي الكلمة جديدة.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "English",
+     "ar": "الإنجليزية",
+     "example": "I learn English every day.",
+     "exAr": "نتعلّم إنجليزي كل يوم.",
+     "category": "العمل والدراسة"
+    },
+    {
+     "en": "clear",
+     "ar": "واضح",
+     "example": "The sound is clear.",
+     "exAr": "الصوت واضح.",
+     "category": "كلمات مهمة"
+    },
+    {
+     "en": "surname",
+     "ar": "لقب",
+     "example": "My surname is Mansour.",
+     "exAr": "لقبي منصور.",
+     "category": "الناس"
+    },
+    {
+     "en": "write down",
+     "ar": "يكتب",
+     "example": "Write down the name, please.",
+     "exAr": "اكتب الاسم، لو سمحت.",
+     "category": "أفعال"
+    }
+   ],
+   "listening": {
+    "en": "My surname is Mansour. M-A-N-S-O-U-R.",
+    "ar": "لقبي منصور. إم-إيه-إن-إس-أو-يو-آر."
    },
    "dialogue": {
     "title": "تهجّي الاسم في الاستقبال",
@@ -189,7 +578,7 @@
      ],
      [
       "{{SPELL}}.",
-      "إم، أو، إتش، إيه، إم، إم، إي، دي."
+      "{{SPELL_AR}}."
      ]
     ]
    },
@@ -203,6 +592,324 @@
      "en": "Could you spell that, please?",
      "ar": "ممكن تتهجّاه، لو سمحت؟",
      "use": "لما ما تفهمش اسم حد وتحتاج تكتبه"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-03-p1",
+     "type": "type_word",
+     "cue": "اسم",
+     "answer": "name",
+     "accepted": [],
+     "hint": "تبدأ بـ N وفيها 4 حروف",
+     "why": "«name» معناها «اسم». مثال: My name is {{NAME_EN}}. — اسمي {{NAME_AR}}."
+    },
+    {
+     "id": "a0-03-p2",
+     "type": "type_word",
+     "cue": "يتهجّى",
+     "answer": "spell",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 5 حروف",
+     "why": "«spell» معناها «يتهجّى». مثال: Spell your name, please. — تهجّى اسمك، لو سمحت."
+    },
+    {
+     "id": "a0-03-p3",
+     "type": "spell",
+     "cue": "التهجّي",
+     "word": "spelling",
+     "answer": "spelling",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "spelling تتهجّى S-P-E-L-L-I-N-G. فيها حرف مكرر، نطقه مرتين: L."
+    },
+    {
+     "id": "a0-03-p4",
+     "type": "translate",
+     "cue": "نتعلّم إنجليزي كل يوم.",
+     "answer": "I learn English every day.",
+     "accepted": [
+      "I learn English every day"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I learn English every day.» — يعني: «نتعلّم إنجليزي كل يوم.»"
+    }
+   ]
+  },
+  {
+   "title": "أصوات ماكو في العربي",
+   "topic": "p مقابل b، v مقابل f، والحركة القصيرة والطويلة، ونهايات الكلمات",
+   "minutes": 9,
+   "goal": "تنطق p وv صح، وتفرّق بين ship وsheep، وتنطق نهايات الكلمات كاملة.",
+   "steps": [
+    {
+     "title": "p مش b",
+     "examples": [
+      {
+       "en": "pen — Ben",
+       "ar": "pen قلم بـp، وBen اسم بـb"
+      },
+      {
+       "en": "cap — cab",
+       "ar": "cap طاقية، cab تاكسي"
+      },
+      {
+       "en": "park — bark",
+       "ar": "park حديقة، bark ينبح"
+      }
+     ],
+     "note": "العربي ما فيه صوت p، وهلبا ناس ينطقوها b. p تطلع من الشفتين مع نفس قوي، وb بلا نفس. جرّب: حط إيدك قدام فمك، مع p تحس بهوا.",
+     "quiz": {
+      "q": "أي كلمة تبدأ بصوت p؟",
+      "opts": [
+       "Ben",
+       "pen",
+       "van"
+      ],
+      "correct": 1,
+      "why": "pen تبدأ بـp، وBen بـb، وvan بـv.",
+      "whyWrong": [
+       "خطأ: Ben تبدأ بـb.",
+       "صح: pen تبدأ بـp.",
+       "خطأ: van تبدأ بـv."
+      ]
+     }
+    },
+    {
+     "title": "v مش f",
+     "examples": [
+      {
+       "en": "van — fan",
+       "ar": "van عربة، fan مروحة"
+      },
+      {
+       "en": "very — ferry",
+       "ar": "very هلبا، ferry معدية"
+      },
+      {
+       "en": "leaf — leave",
+       "ar": "leaf ورقة، leave يخرج"
+      }
+     ],
+     "note": "v تطلع بين الشفتين والأسنان مع اهتزاز، وf نفس الهوا بلا اهتزاز. العربي فيه f وما فيه v، فانتبه: very مش fery.",
+     "quiz": {
+      "q": "أي كلمة فيها صوت v؟",
+      "opts": [
+       "fan",
+       "van",
+       "leaf"
+      ],
+      "correct": 1,
+      "why": "van فيها v في الأول. fan وleaf فيهم f.",
+      "whyWrong": [
+       "خطأ: fan تبدأ بـf.",
+       "صح: van فيها v.",
+       "خطأ: leaf تنتهي بـf."
+      ]
+     }
+    },
+    {
+     "title": "الحركة القصيرة والطويلة",
+     "examples": [
+      {
+       "en": "ship — sheep",
+       "ar": "ship سفينة (قصيرة)، sheep خروف (طويلة)"
+      },
+      {
+       "en": "sit — seat",
+       "ar": "sit يقعد (قصيرة)، seat كرسي (طويلة)"
+      },
+      {
+       "en": "bit — beat",
+       "ar": "bit شويّة (قصيرة)، beat يغلب (طويلة)"
+      }
+     ],
+     "note": "الحركة القصيرة سريعة، والطويلة تاخذ وقت أكثر. ship/sheep وsit/seat وbit/beat: الفرق في الطول مش في الحرف، وإذا قصّرتها ولا طوّلتها تطلع كلمة ثانية.",
+     "quiz": {
+      "q": "أي كلمة فيها حركة طويلة؟",
+      "opts": [
+       "ship",
+       "sheep",
+       "sit"
+      ],
+      "correct": 1,
+      "why": "sheep فيها ee طويلة، ship وsit فيهم i قصيرة.",
+      "whyWrong": [
+       "خطأ: ship بحركة قصيرة.",
+       "صح: sheep بحركة طويلة (ee).",
+       "خطأ: sit بحركة قصيرة."
+      ]
+     }
+    },
+    {
+     "title": "نهايات الكلمات",
+     "examples": [
+      {
+       "en": "He asked me.",
+       "ar": "asked تنتهي بـskt"
+      },
+      {
+       "en": "Three months.",
+       "ar": "months تنتهي بـnths"
+      },
+      {
+       "en": "She works here.",
+       "ar": "works تنتهي بـrks"
+      }
+     ],
+     "note": "الإنجليزي يجمع سواكن في آخر الكلمة، والعربي ما يديرش هكي. انطق النهاية كاملة: askt، مانثس، ووركس. لا تسقط الـs ولا الـt.",
+     "quiz": {
+      "q": "أي كلمة نهايتها فيها ساكنين ورا بعض؟",
+      "opts": [
+       "cat",
+       "asked",
+       "book"
+      ],
+      "correct": 1,
+      "why": "asked تنتهي بـskt: ثلاثة سواكن. cat وbook نهايتهم ساكن واحد.",
+      "whyWrong": [
+       "خطأ: cat نهايتها t بس.",
+       "صح: asked نهايتها skt.",
+       "خطأ: book نهايتها k بس."
+      ]
+     }
+    }
+   ],
+   "words": [
+    {
+     "en": "park",
+     "ar": "حديقة عامة",
+     "example": "We walk in the park.",
+     "exAr": "نتمشوا في الحديقة.",
+     "category": "الترفيه"
+    },
+    {
+     "en": "bark",
+     "ar": "ينبح",
+     "example": "The dog barks at night.",
+     "exAr": "الكلب ينبح في الليل.",
+     "category": "الحيوانات"
+    },
+    {
+     "en": "cap",
+     "ar": "طاقية",
+     "example": "He wears a cap.",
+     "exAr": "هو لابس طاقية.",
+     "category": "التسوّق"
+    },
+    {
+     "en": "cab",
+     "ar": "تاكسي",
+     "example": "We took a cab to the airport.",
+     "exAr": "خذينا تاكسي للمطار.",
+     "category": "السفر"
+    },
+    {
+     "en": "van",
+     "ar": "عربة",
+     "example": "The van is outside.",
+     "exAr": "العربة برا.",
+     "category": "السفر"
+    },
+    {
+     "en": "fan",
+     "ar": "مروحة",
+     "example": "Turn on the fan.",
+     "exAr": "شغّل المروحة.",
+     "category": "البيت"
+    },
+    {
+     "en": "sit",
+     "ar": "يقعد",
+     "example": "Sit here, please.",
+     "exAr": "اقعد هنا، لو سمحت.",
+     "category": "أفعال"
+    },
+    {
+     "en": "ship",
+     "ar": "سفينة",
+     "example": "The ship is in the port.",
+     "exAr": "السفينة في الميناء.",
+     "category": "السفر"
+    }
+   ],
+   "listening": {
+    "en": "The ship is at the port. The van is in the park.",
+    "ar": "السفينة في الميناء. العربة في الحديقة."
+   },
+   "dialogue": {
+    "title": "نطق الأسماء في التلفون",
+    "desc": "تفرّق بين كلمتين متشابهتين في النطق",
+    "lines": [
+     [
+      "How do you say this word?",
+      "كيف تنطق هذي الكلمة؟"
+     ],
+     [
+      "It is \"ship\", with a short i.",
+      "هي ship، بحركة قصيرة."
+     ],
+     [
+      "And \"sheep\"?",
+      "وsheep؟"
+     ],
+     [
+      "\"Sheep\", with a long ee.",
+      "sheep، بحركة طويلة."
+     ]
+    ]
+   },
+   "patterns": [
+    {
+     "en": "It is \"ship\", with a short i.",
+     "ar": "هي ship، بحركة قصيرة.",
+     "use": "توضح الفرق في النطق"
+    },
+    {
+     "en": "Say it with a long \"ee\".",
+     "ar": "انطقها بحركة طويلة.",
+     "use": "تصحح نطق حد بلطف"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-04-p1",
+     "type": "type_word",
+     "cue": "حديقة عامة",
+     "answer": "park",
+     "accepted": [],
+     "hint": "تبدأ بـ P وفيها 4 حروف",
+     "why": "«park» معناها «حديقة عامة». مثال: We walk in the park. — نتمشوا في الحديقة."
+    },
+    {
+     "id": "a0-04-p2",
+     "type": "type_word",
+     "cue": "ينبح",
+     "answer": "bark",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 4 حروف",
+     "why": "«bark» معناها «ينبح». مثال: The dog barks at night. — الكلب ينبح في الليل."
+    },
+    {
+     "id": "a0-04-p3",
+     "type": "spell",
+     "cue": "طاقية",
+     "word": "cap",
+     "answer": "cap",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "cap تتهجّى C-A-P. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-04-p4",
+     "type": "translate",
+     "cue": "نتمشوا في الحديقة.",
+     "answer": "We walk in the park.",
+     "accepted": [
+      "We walk in the park"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «We walk in the park.» — يعني: «نتمشوا في الحديقة.»"
     }
    ]
   },
@@ -407,6 +1114,47 @@
      "ar": "تشرفت بمعرفتك.",
      "use": "أول مرة تقابل فيها شخص"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-05-p1",
+     "type": "type_word",
+     "cue": "أهلاً",
+     "answer": "hello",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 5 حروف",
+     "why": "«hello» معناها «أهلاً». مثال: Hello, my name is Ali. — أهلاً، اسمي علي."
+    },
+    {
+     "id": "a0-05-p2",
+     "type": "type_word",
+     "cue": "صباح الخير",
+     "answer": "good morning",
+     "accepted": [],
+     "hint": "تبدأ بـ G وفيها 11 حروف",
+     "why": "«good morning» معناها «صباح الخير». مثال: Good morning, teacher. — صباح الخير يا أستاذ."
+    },
+    {
+     "id": "a0-05-p3",
+     "type": "spell",
+     "cue": "بخير",
+     "word": "fine",
+     "answer": "fine",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "fine تتهجّى F-I-N-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-05-p4",
+     "type": "translate",
+     "cue": "أهلاً، اسمي علي.",
+     "answer": "Hello, my name is Ali.",
+     "accepted": [
+      "Hello, my name is Ali"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Hello, my name is Ali.» — يعني: «أهلاً، اسمي علي.»"
+    }
    ]
   },
   {
@@ -609,6 +1357,47 @@
      "en": "Are you from Libya? — Yes, I am.",
      "ar": "أنت من ليبيا؟ — أي، أنا.",
      "use": "تسأل حد عن بلده أو تتأكد من معلومة عنه"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-06-p1",
+     "type": "type_word",
+     "cue": "أنت",
+     "answer": "you",
+     "accepted": [],
+     "hint": "تبدأ بـ Y وفيها 3 حروف",
+     "why": "«you» معناها «أنت». مثال: You are my friend. — أنت صاحبي."
+    },
+    {
+     "id": "a0-06-p2",
+     "type": "type_word",
+     "cue": "هو",
+     "answer": "he",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 2 حروف",
+     "why": "«he» معناها «هو». مثال: He is a driver. — هو سوّاق."
+    },
+    {
+     "id": "a0-06-p3",
+     "type": "spell",
+     "cue": "هي",
+     "word": "she",
+     "answer": "she",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "she تتهجّى S-H-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-06-p4",
+     "type": "translate",
+     "cue": "أنا مش سوّاق.",
+     "answer": "I am not a driver.",
+     "accepted": [
+      "I am not a driver"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I am not a driver.» — يعني: «أنا مش سوّاق.»"
     }
    ]
   },
@@ -813,6 +1602,47 @@
      "ar": "رقمه 091 234 5678.",
      "use": "تعطي رقمك في التلفون أو في استمارة"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-07-p1",
+     "type": "type_word",
+     "cue": "واحد",
+     "answer": "one",
+     "accepted": [],
+     "hint": "تبدأ بـ O وفيها 3 حروف",
+     "why": "«one» معناها «واحد». مثال: I have one brother. — عندي أخ واحد."
+    },
+    {
+     "id": "a0-07-p2",
+     "type": "type_word",
+     "cue": "ثلاثة",
+     "answer": "three",
+     "accepted": [],
+     "hint": "تبدأ بـ T وفيها 5 حروف",
+     "why": "«three» معناها «ثلاثة». مثال: Three cups of tea, please. — ثلاثة كاسات شاي، لو سمحت."
+    },
+    {
+     "id": "a0-07-p3",
+     "type": "spell",
+     "cue": "عشرة",
+     "word": "ten",
+     "answer": "ten",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "ten تتهجّى T-E-N. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-07-p4",
+     "type": "translate",
+     "cue": "ثلاثة كاسات شاي، لو سمحت.",
+     "answer": "Three cups of tea, please.",
+     "accepted": [
+      "Three cups of tea, please"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Three cups of tea, please.» — يعني: «ثلاثة كاسات شاي، لو سمحت.»"
+    }
    ]
   },
   {
@@ -1015,6 +1845,47 @@
      "en": "This is a red bag.",
      "ar": "هذي شنطة حمرا.",
      "use": "تعرف بشي قريب منك"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-08-p1",
+     "type": "type_word",
+     "cue": "أحمر",
+     "answer": "red",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 3 حروف",
+     "why": "«red» معناها «أحمر». مثال: My phone is red. — تلفوني أحمر."
+    },
+    {
+     "id": "a0-08-p2",
+     "type": "type_word",
+     "cue": "أزرق",
+     "answer": "blue",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 4 حروف",
+     "why": "«blue» معناها «أزرق». مثال: The sea is blue. — البحر أزرق."
+    },
+    {
+     "id": "a0-08-p3",
+     "type": "spell",
+     "cue": "أخضر",
+     "word": "green",
+     "answer": "green",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "green تتهجّى G-R-E-E-N. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a0-08-p4",
+     "type": "translate",
+     "cue": "هذا كتاب أخضر.",
+     "answer": "This is a green book.",
+     "accepted": [
+      "This is a green book"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «This is a green book.» — يعني: «هذا كتاب أخضر.»"
     }
    ]
   },
@@ -1219,6 +2090,47 @@
      "ar": "نسكن في طرابلس.",
      "use": "تعريف بمكان سكنك"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-09-p1",
+     "type": "type_word",
+     "cue": "بلد",
+     "answer": "country",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 7 حروف",
+     "why": "«country» معناها «بلد». مثال: Libya is a big country. — ليبيا بلد كبير."
+    },
+    {
+     "id": "a0-09-p2",
+     "type": "type_word",
+     "cue": "من",
+     "answer": "from",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 4 حروف",
+     "why": "«from» معناها «من». مثال: I am from Benghazi. — أنا من بنغازي."
+    },
+    {
+     "id": "a0-09-p3",
+     "type": "spell",
+     "cue": "مدينة",
+     "word": "city",
+     "answer": "city",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "city تتهجّى C-I-T-Y. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-09-p4",
+     "type": "translate",
+     "cue": "ليبيا بلد كبير.",
+     "answer": "Libya is a big country.",
+     "accepted": [
+      "Libya is a big country"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Libya is a big country.» — يعني: «ليبيا بلد كبير.»"
+    }
    ]
   },
   {
@@ -1421,6 +2333,47 @@
      "en": "I have two sisters.",
      "ar": "عندي أختين.",
      "use": "تحكي عن عائلتك"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-10-p1",
+     "type": "type_word",
+     "cue": "عائلة",
+     "answer": "family",
+     "accepted": [],
+     "hint": "تبدأ بـ F وفيها 6 حروف",
+     "why": "«family» معناها «عائلة». مثال: My family is small. — عائلتي صغيرة."
+    },
+    {
+     "id": "a0-10-p2",
+     "type": "type_word",
+     "cue": "أم",
+     "answer": "mother",
+     "accepted": [],
+     "hint": "تبدأ بـ M وفيها 6 حروف",
+     "why": "«mother» معناها «أم». مثال: My mother is a teacher. — أمي معلّمة."
+    },
+    {
+     "id": "a0-10-p3",
+     "type": "spell",
+     "cue": "أب",
+     "word": "father",
+     "answer": "father",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "father تتهجّى F-A-T-H-E-R. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-10-p4",
+     "type": "translate",
+     "cue": "أمي معلّمة.",
+     "answer": "My mother is a teacher.",
+     "accepted": [
+      "My mother is a teacher"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «My mother is a teacher.» — يعني: «أمي معلّمة.»"
     }
    ]
   },
@@ -1625,6 +2578,47 @@
      "ar": "نشوفك يوم الاثنين.",
      "use": "تحدد موعد أو تودّع حد"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-11-p1",
+     "type": "type_word",
+     "cue": "يوم",
+     "answer": "day",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 3 حروف",
+     "why": "«day» معناها «يوم». مثال: Friday is my day off. — الجمعة يوم راحتي."
+    },
+    {
+     "id": "a0-11-p2",
+     "type": "type_word",
+     "cue": "أسبوع",
+     "answer": "week",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 4 حروف",
+     "why": "«week» معناها «أسبوع». مثال: I work five days a week. — نشتغل خمس أيام في الأسبوع."
+    },
+    {
+     "id": "a0-11-p3",
+     "type": "spell",
+     "cue": "شهر",
+     "word": "month",
+     "answer": "month",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "month تتهجّى M-O-N-T-H. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-11-p4",
+     "type": "translate",
+     "cue": "الجمعة يوم راحتي.",
+     "answer": "Friday is my day off.",
+     "accepted": [
+      "Friday is my day off"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Friday is my day off.» — يعني: «الجمعة يوم راحتي.»"
+    }
    ]
   },
   {
@@ -1828,6 +2822,47 @@
      "ar": "بكم؟ — خمسة دينار.",
      "use": "تسأل عن السعر قبل ما تدفع"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-12-p1",
+     "type": "type_word",
+     "cue": "قهوة",
+     "answer": "coffee",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 6 حروف",
+     "why": "«coffee» معناها «قهوة». مثال: I'd like a coffee, please. — نبي قهوة، لو سمحت."
+    },
+    {
+     "id": "a0-12-p2",
+     "type": "type_word",
+     "cue": "شاي",
+     "answer": "tea",
+     "accepted": [],
+     "hint": "تبدأ بـ T وفيها 3 حروف",
+     "why": "«tea» معناها «شاي». مثال: Two teas, please. — شايين، لو سمحت."
+    },
+    {
+     "id": "a0-12-p3",
+     "type": "spell",
+     "cue": "ماء",
+     "word": "water",
+     "answer": "water",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "water تتهجّى W-A-T-E-R. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-12-p4",
+     "type": "translate",
+     "cue": "نبي قهوة، لو سمحت.",
+     "answer": "I'd like a coffee, please.",
+     "accepted": [
+      "I'd like a coffee, please"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I'd like a coffee, please.» — يعني: «نبي قهوة، لو سمحت.»"
+    }
    ]
   },
   {
@@ -1907,7 +2942,7 @@
      "examples": [
       {
        "en": "That's very expensive.",
-       "ar": "هذا غالي بزاف."
+       "ar": "هذا غالي هلبا."
       },
       {
        "en": "This one is cheap.",
@@ -2030,6 +3065,47 @@
      "en": "Do you have a cheaper one?",
      "ar": "عندك واحد أرخص؟",
      "use": "لما السعر يكون فوق ميزانيتك"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-13-p1",
+     "type": "type_word",
+     "cue": "سعر",
+     "answer": "price",
+     "accepted": [],
+     "hint": "تبدأ بـ P وفيها 5 حروف",
+     "why": "«price» معناها «سعر». مثال: What is the price? — شن السعر؟"
+    },
+    {
+     "id": "a0-13-p2",
+     "type": "type_word",
+     "cue": "دينار",
+     "answer": "dinar",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 5 حروف",
+     "why": "«dinar» معناها «دينار». مثال: It is ten dinars. — عشرة دينار."
+    },
+    {
+     "id": "a0-13-p3",
+     "type": "spell",
+     "cue": "غالي",
+     "word": "expensive",
+     "answer": "expensive",
+     "accepted": [],
+     "hint": "فيها 9 حروف",
+     "why": "expensive تتهجّى E-X-P-E-N-S-I-V-E. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a0-13-p4",
+     "type": "translate",
+     "cue": "الشاي هنا رخيص.",
+     "answer": "The tea here is cheap.",
+     "accepted": [
+      "The tea here is cheap"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The tea here is cheap.» — يعني: «الشاي هنا رخيص.»"
     }
    ]
   },
@@ -2234,6 +3310,47 @@
      "ar": "وين مفاتيحي؟",
      "use": "تدور على شي ضايع"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-14-p1",
+     "type": "type_word",
+     "cue": "تلفون",
+     "answer": "phone",
+     "accepted": [],
+     "hint": "تبدأ بـ P وفيها 5 حروف",
+     "why": "«phone» معناها «تلفون». مثال: My phone is new. — تلفوني جديد."
+    },
+    {
+     "id": "a0-14-p2",
+     "type": "type_word",
+     "cue": "مفتاح",
+     "answer": "key",
+     "accepted": [],
+     "hint": "تبدأ بـ K وفيها 3 حروف",
+     "why": "«key» معناها «مفتاح». مثال: I have two keys. — عندي مفتاحين."
+    },
+    {
+     "id": "a0-14-p3",
+     "type": "spell",
+     "cue": "قلم",
+     "word": "pen",
+     "answer": "pen",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "pen تتهجّى P-E-N. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-14-p4",
+     "type": "translate",
+     "cue": "هذا قلم أزرق.",
+     "answer": "This is a blue pen.",
+     "accepted": [
+      "This is a blue pen"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «This is a blue pen.» — يعني: «هذا قلم أزرق.»"
+    }
    ]
   },
   {
@@ -2280,7 +3397,7 @@
      "examples": [
       {
        "en": "The tea is very hot.",
-       "ar": "الشاي حار بزاف."
+       "ar": "الشاي حار هلبا."
       },
       {
        "en": "The room is quite small.",
@@ -2295,12 +3412,12 @@
      "quiz": {
       "q": "شن معنى quite small؟",
       "opts": [
-       "صغير بزاف",
+       "صغير هلبا",
        "صغير شوية",
        "كبير شوية"
       ],
       "correct": 1,
-      "why": "quite تخفف الصفة: صغير شوية، مش بزاف.",
+      "why": "quite تخفف الصفة: صغير شوية، مش هلبا.",
       "whyWrong": [
        "خطأ: quite تخفف الصفة، مش تقوّيها.",
        "صح: quite small = صغير شوية.",
@@ -2321,7 +3438,7 @@
       },
       {
        "en": "The food is very good.",
-       "ar": "الأكل مليح بزاف."
+       "ar": "الأكل مليح هلبا."
       }
      ],
      "note": "nice وgood وclean وbeautiful من أكثر صفات المدح. مع الجمع نستخدم are: The streets are clean. ومع المفرد is.",
@@ -2382,7 +3499,7 @@
      "en": "good",
      "ar": "مليح",
      "example": "The food is very good.",
-     "exAr": "الأكل مليح بزاف.",
+     "exAr": "الأكل مليح هلبا.",
      "category": "الصفات"
     },
     {
@@ -2394,15 +3511,15 @@
     },
     {
      "en": "very",
-     "ar": "بزاف",
+     "ar": "هلبا",
      "example": "It is very hot today.",
-     "exAr": "الجو حار بزاف اليوم.",
+     "exAr": "الجو حار هلبا اليوم.",
      "category": "كلمات مهمة"
     }
    ],
    "listening": {
     "en": "The room is small but it is very clean.",
-    "ar": "الغرفة صغيرة بس نظيفة بزاف."
+    "ar": "الغرفة صغيرة بس نظيفة هلبا."
    },
    "dialogue": {
     "title": "تشوف غرفة للإيجار",
@@ -2429,13 +3546,54 @@
    "patterns": [
     {
      "en": "It's very hot today.",
-     "ar": "الجو حار بزاف اليوم.",
+     "ar": "الجو حار هلبا اليوم.",
      "use": "تحكي عن الجو أو عن شي عام"
     },
     {
      "en": "The room is quite small.",
      "ar": "الغرفة صغيرة شوية.",
      "use": "توصف مكان بلطف"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-15-p1",
+     "type": "type_word",
+     "cue": "كبير",
+     "answer": "big",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 3 حروف",
+     "why": "«big» معناها «كبير». مثال: Tripoli is a big city. — طرابلس مدينة كبيرة."
+    },
+    {
+     "id": "a0-15-p2",
+     "type": "type_word",
+     "cue": "صغير",
+     "answer": "small",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 5 حروف",
+     "why": "«small» معناها «صغير». مثال: My room is small. — غرفتي صغيرة."
+    },
+    {
+     "id": "a0-15-p3",
+     "type": "spell",
+     "cue": "حار",
+     "word": "hot",
+     "answer": "hot",
+     "accepted": [],
+     "hint": "فيها 3 حروف",
+     "why": "hot تتهجّى H-O-T. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-15-p4",
+     "type": "translate",
+     "cue": "طرابلس مدينة كبيرة.",
+     "answer": "Tripoli is a big city.",
+     "accepted": [
+      "Tripoli is a big city"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Tripoli is a big city.» — يعني: «طرابلس مدينة كبيرة.»"
     }
    ]
   },
@@ -2640,6 +3798,47 @@
      "ar": "ما نشربش قهوة.",
      "use": "تقول شن ما تحبش أو ما تديرش"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-16-p1",
+     "type": "type_word",
+     "cue": "يشتغل",
+     "answer": "work",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 4 حروف",
+     "why": "«work» معناها «يشتغل». مثال: I work in a bank. — نشتغل في مصرف."
+    },
+    {
+     "id": "a0-16-p2",
+     "type": "type_word",
+     "cue": "ياكل",
+     "answer": "eat",
+     "accepted": [],
+     "hint": "تبدأ بـ E وفيها 3 حروف",
+     "why": "«eat» معناها «ياكل». مثال: I eat lunch at two. — نتغدّى الساعة ثنتين."
+    },
+    {
+     "id": "a0-16-p3",
+     "type": "spell",
+     "cue": "يشرب",
+     "word": "drink",
+     "answer": "drink",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "drink تتهجّى D-R-I-N-K. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-16-p4",
+     "type": "translate",
+     "cue": "نشتغل في مصرف.",
+     "answer": "I work in a bank.",
+     "accepted": [
+      "I work in a bank"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I work in a bank.» — يعني: «نشتغل في مصرف.»"
+    }
    ]
   },
   {
@@ -2843,6 +4042,47 @@
      "ar": "ما فهمتش.",
      "use": "في الصف أو أي محادثة"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-17-p1",
+     "type": "type_word",
+     "cue": "يفتح",
+     "answer": "open",
+     "accepted": [],
+     "hint": "تبدأ بـ O وفيها 4 حروف",
+     "why": "«open» معناها «يفتح». مثال: Open the window, please. — افتح الشباك، لو سمحت."
+    },
+    {
+     "id": "a0-17-p2",
+     "type": "type_word",
+     "cue": "يقفل",
+     "answer": "close",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 5 حروف",
+     "why": "«close» معناها «يقفل». مثال: Close the door, please. — اقفل الباب، لو سمحت."
+    },
+    {
+     "id": "a0-17-p3",
+     "type": "spell",
+     "cue": "يسمع",
+     "word": "listen",
+     "answer": "listen",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "listen تتهجّى L-I-S-T-E-N. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-17-p4",
+     "type": "translate",
+     "cue": "ما فهمتش هذي الكلمة.",
+     "answer": "I don't understand this word.",
+     "accepted": [
+      "I don't understand this word"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I don't understand this word.» — يعني: «ما فهمتش هذي الكلمة.»"
+    }
    ]
   },
   {
@@ -2897,7 +4137,7 @@
       },
       {
        "en": "Here you are. Thank you very much.",
-       "ar": "خُذ. شكراً بزاف."
+       "ar": "خُذ. شكراً هلبا."
       }
      ],
      "note": "الطلب الكامل: I'd like + الشي + please. بعدها السؤال عن السعر، وبعدها الدفع مع Here you are. ما تنساش Thank you في الآخر.",
@@ -3046,6 +4286,47 @@
      "ar": "خُذ. شكراً.",
      "use": "تعطي شي لحد أو تاخذ شي منه"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-18-p1",
+     "type": "type_word",
+     "cue": "أهلاً وسهلاً",
+     "answer": "welcome",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 7 حروف",
+     "why": "«welcome» معناها «أهلاً وسهلاً». مثال: Welcome to Libya. — أهلاً وسهلاً في ليبيا."
+    },
+    {
+     "id": "a0-18-p2",
+     "type": "type_word",
+     "cue": "آسف",
+     "answer": "sorry",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 5 حروف",
+     "why": "«sorry» معناها «آسف». مثال: Sorry, I am late. — سامحني، تأخرت."
+    },
+    {
+     "id": "a0-18-p3",
+     "type": "spell",
+     "cue": "مرة ثانية",
+     "word": "again",
+     "answer": "again",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "again تتهجّى A-G-A-I-N. فيها حرف مكرر، نطقه مرتين: A."
+    },
+    {
+     "id": "a0-18-p4",
+     "type": "translate",
+     "cue": "نتكلم إنجليزي شوية.",
+     "answer": "I speak a little English.",
+     "accepted": [
+      "I speak a little English"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I speak a little English.» — يعني: «نتكلم إنجليزي شوية.»"
+    }
    ]
   },
   {
@@ -3129,14 +4410,14 @@
       },
       {
        "en": "This shirt is too small.",
-       "ar": "هذا القميص صغير بزاف."
+       "ar": "هذا القميص صغير هلبا."
       },
       {
        "en": "That one is nice.",
        "ar": "ذاك حلو."
       }
      ],
-     "note": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير بزاف ما ينفعش.",
+     "note": "ترتيب الوصف: اللون قبل الاسم، والمقاس بعد الاسم: a black jacket, size large. too + صفة يعني «أكثر من اللازم»: too small صغير هلبا ما ينفعش.",
      "quiz": {
       "q": "This jacket is ___ small for me.",
       "opts": [
@@ -3234,7 +4515,7 @@
      ],
      [
       "Yes, but it is too small. Do you have a larger size?",
-      "أي، بس صغير بزاف. عندك مقاس أكبر؟"
+      "أي، بس صغير هلبا. عندك مقاس أكبر؟"
      ]
     ]
    },
@@ -3246,8 +4527,49 @@
     },
     {
      "en": "This is too small for me.",
-     "ar": "هذا صغير عليّ بزاف.",
+     "ar": "هذا صغير عليّ هلبا.",
      "use": "لما المقاس ما ينفعش"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-19-p1",
+     "type": "type_word",
+     "cue": "قميص",
+     "answer": "shirt",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 5 حروف",
+     "why": "«shirt» معناها «قميص». مثال: This shirt is white. — هذا القميص أبيض."
+    },
+    {
+     "id": "a0-19-p2",
+     "type": "type_word",
+     "cue": "بنطلون",
+     "answer": "trousers",
+     "accepted": [],
+     "hint": "تبدأ بـ T وفيها 8 حروف",
+     "why": "«trousers» معناها «بنطلون». مثال: These trousers are black. — هذا البنطلون أسود."
+    },
+    {
+     "id": "a0-19-p3",
+     "type": "spell",
+     "cue": "جاكيت",
+     "word": "jacket",
+     "answer": "jacket",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "jacket تتهجّى J-A-C-K-E-T. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-19-p4",
+     "type": "translate",
+     "cue": "نبي جاكيت أزرق.",
+     "answer": "I'd like a blue jacket.",
+     "accepted": [
+      "I'd like a blue jacket"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I'd like a blue jacket.» — يعني: «نبي جاكيت أزرق.»"
     }
    ]
   },
@@ -3336,7 +4658,7 @@
       },
       {
        "en": "My room is very nice.",
-       "ar": "غرفتي حلوة بزاف."
+       "ar": "غرفتي حلوة هلبا."
       }
      ],
      "note": "flat شقة (بريطاني)، apartment أمريكي. next to = جنب. نقول my room، his room، her room حسب صاحب الغرفة.",
@@ -3451,6 +4773,47 @@
      "en": "It's next to the kitchen.",
      "ar": "جنب المطبخ.",
      "use": "توصف مكان شي في البيت"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-20-p1",
+     "type": "type_word",
+     "cue": "بيت",
+     "answer": "house",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 5 حروف",
+     "why": "«house» معناها «بيت». مثال: My house is near the sea. — بيتي قريب من البحر."
+    },
+    {
+     "id": "a0-20-p2",
+     "type": "type_word",
+     "cue": "غرفة",
+     "answer": "room",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 4 حروف",
+     "why": "«room» معناها «غرفة». مثال: This room is small. — هذي الغرفة صغيرة."
+    },
+    {
+     "id": "a0-20-p3",
+     "type": "spell",
+     "cue": "مطبخ",
+     "word": "kitchen",
+     "answer": "kitchen",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "kitchen تتهجّى K-I-T-C-H-E-N. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-20-p4",
+     "type": "translate",
+     "cue": "بيتي قريب من البحر.",
+     "answer": "My house is near the sea.",
+     "accepted": [
+      "My house is near the sea"
+     ],
+     "hint": "الجملة فيها 6 كلمات",
+     "why": "الجملة الصح: «My house is near the sea.» — يعني: «بيتي قريب من البحر.»"
     }
    ]
   },
@@ -3655,6 +5018,47 @@
      "ar": "راسي يوجعني.",
      "use": "تشرح وجع ببساطة"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-21-p1",
+     "type": "type_word",
+     "cue": "راس",
+     "answer": "head",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 4 حروف",
+     "why": "«head» معناها «راس». مثال: My head hurts. — راسي يوجعني."
+    },
+    {
+     "id": "a0-21-p2",
+     "type": "type_word",
+     "cue": "عين",
+     "answer": "eye",
+     "accepted": [],
+     "hint": "تبدأ بـ E وفيها 3 حروف",
+     "why": "«eye» معناها «عين». مثال: I have brown eyes. — عندي عيون بنية."
+    },
+    {
+     "id": "a0-21-p3",
+     "type": "spell",
+     "cue": "يد",
+     "word": "hand",
+     "answer": "hand",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "hand تتهجّى H-A-N-D. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-21-p4",
+     "type": "translate",
+     "cue": "عندي عيون بنية.",
+     "answer": "I have brown eyes.",
+     "accepted": [
+      "I have brown eyes"
+     ],
+     "hint": "الجملة فيها 4 كلمات",
+     "why": "الجملة الصح: «I have brown eyes.» — يعني: «عندي عيون بنية.»"
+    }
    ]
   },
   {
@@ -3676,7 +5080,7 @@
       },
       {
        "en": "It's very nice today.",
-       "ar": "الجو حلو بزاف اليوم."
+       "ar": "الجو حلو هلبا اليوم."
       }
      ],
      "note": "عن الجو نبدا بـIt's دائماً، حتى لو ما فيه فاعل حقيقي: It's hot. ما نقولش The weather is hot كل مرة، لكنها صح أيضاً.",
@@ -3738,7 +5142,7 @@
       },
       {
        "en": "The sun is very strong.",
-       "ar": "الشمس قوية بزاف."
+       "ar": "الشمس قوية هلبا."
       },
       {
        "en": "Take a jacket. It's cold.",
@@ -3823,7 +5227,7 @@
    ],
    "listening": {
     "en": "It's very hot today, but it's cold at night.",
-    "ar": "الجو حار بزاف اليوم، بس بارد في الليل."
+    "ar": "الجو حار هلبا اليوم، بس بارد في الليل."
    },
    "dialogue": {
     "title": "نتكلموا على الجو",
@@ -3831,7 +5235,7 @@
     "lines": [
      [
       "It's very hot today.",
-      "الجو حار بزاف اليوم."
+      "الجو حار هلبا اليوم."
      ],
      [
       "Yes. Is it always hot in summer here?",
@@ -3857,6 +5261,47 @@
      "en": "It's cold at night.",
      "ar": "الجو بارد في الليل.",
      "use": "تخطط شن تلبس"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-22-p1",
+     "type": "type_word",
+     "cue": "فصل",
+     "answer": "season",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 6 حروف",
+     "why": "«season» معناها «فصل». مثال: Summer is my favourite season. — الصيف فصلي المفضل."
+    },
+    {
+     "id": "a0-22-p2",
+     "type": "type_word",
+     "cue": "فيه ريح",
+     "answer": "windy",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 5 حروف",
+     "why": "«windy» معناها «فيه ريح». مثال: It's windy today. — فيه ريح اليوم."
+    },
+    {
+     "id": "a0-22-p3",
+     "type": "spell",
+     "cue": "جو / طقس",
+     "word": "weather",
+     "answer": "weather",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "weather تتهجّى W-E-A-T-H-E-R. فيها حرف مكرر، نطقه مرتين: E."
+    },
+    {
+     "id": "a0-22-p4",
+     "type": "translate",
+     "cue": "الجو حلو اليوم.",
+     "answer": "The weather is nice today.",
+     "accepted": [
+      "The weather is nice today"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The weather is nice today.» — يعني: «الجو حلو اليوم.»"
     }
    ]
   },
@@ -4061,6 +5506,47 @@
      "ar": "ياخذ أربعين دقيقة بالعربية.",
      "use": "تسأل عن مدة الطريق"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-23-p1",
+     "type": "type_word",
+     "cue": "حافلة",
+     "answer": "bus",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 3 حروف",
+     "why": "«bus» معناها «حافلة». مثال: I take the bus to work. — ناخذ الحافلة للشغل."
+    },
+    {
+     "id": "a0-23-p2",
+     "type": "type_word",
+     "cue": "عربية",
+     "answer": "car",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 3 حروف",
+     "why": "«car» معناها «عربية». مثال: My car is white. — عربيتي بيضا."
+    },
+    {
+     "id": "a0-23-p3",
+     "type": "spell",
+     "cue": "تاكسي",
+     "word": "taxi",
+     "answer": "taxi",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "taxi تتهجّى T-A-X-I. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-23-p4",
+     "type": "translate",
+     "cue": "الطيارة تنطلق الساعة ستة.",
+     "answer": "The plane leaves at six.",
+     "accepted": [
+      "The plane leaves at six"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The plane leaves at six.» — يعني: «الطيارة تنطلق الساعة ستة.»"
+    }
    ]
   },
   {
@@ -4115,7 +5601,7 @@
       },
       {
        "en": "I like tea very much.",
-       "ar": "نحب الشاي بزاف."
+       "ar": "نحب الشاي هلبا."
       }
      ],
      "note": "like + اسم أو فعل بـ-ing. النفي don't like. very much في آخر الجملة. ما نقولش I like very much tea.",
@@ -4264,6 +5750,47 @@
      "ar": "ما نحبش القهوة.",
      "use": "ترفض شي بأدب في الأكل"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-24-p1",
+     "type": "type_word",
+     "cue": "خبز",
+     "answer": "bread",
+     "accepted": [],
+     "hint": "تبدأ بـ B وفيها 5 حروف",
+     "why": "«bread» معناها «خبز». مثال: I buy bread every morning. — نشري خبز كل صباح."
+    },
+    {
+     "id": "a0-24-p2",
+     "type": "type_word",
+     "cue": "أرز",
+     "answer": "rice",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 4 حروف",
+     "why": "«rice» معناها «أرز». مثال: We eat rice with chicken. — ناكلوا أرز بالدجاج."
+    },
+    {
+     "id": "a0-24-p3",
+     "type": "spell",
+     "cue": "دجاج",
+     "word": "chicken",
+     "answer": "chicken",
+     "accepted": [],
+     "hint": "فيها 7 حروف",
+     "why": "chicken تتهجّى C-H-I-C-K-E-N. فيها حرف مكرر، نطقه مرتين: C."
+    },
+    {
+     "id": "a0-24-p4",
+     "type": "translate",
+     "cue": "نشري خبز كل صباح.",
+     "answer": "I buy bread every morning.",
+     "accepted": [
+      "I buy bread every morning"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I buy bread every morning.» — يعني: «نشري خبز كل صباح.»"
+    }
    ]
   },
   {
@@ -4351,7 +5878,7 @@
       },
       {
        "en": "My dog is very small.",
-       "ar": "كلبي صغير بزاف."
+       "ar": "كلبي صغير هلبا."
       }
      ],
      "note": "لما نتكلم على حيوان معين نستخدم the: the cat، the dog. my dog يعني كلبي أنا. الجمع ياخذ are.",
@@ -4398,7 +5925,7 @@
      "en": "horse",
      "ar": "حصان",
      "example": "The horse is very big.",
-     "exAr": "الحصان كبير بزاف.",
+     "exAr": "الحصان كبير هلبا.",
      "category": "الحيوانات"
     },
     {
@@ -4432,7 +5959,7 @@
    ],
    "listening": {
     "en": "My cat is small and my dog is very big.",
-    "ar": "قطتي صغيرة وكلبي كبير بزاف."
+    "ar": "قطتي صغيرة وكلبي كبير هلبا."
    },
    "dialogue": {
     "title": "عندك حيوانات؟",
@@ -4452,7 +5979,7 @@
      ],
      [
       "No, it is very small.",
-      "لا، صغيرة بزاف."
+      "لا، صغيرة هلبا."
      ]
     ]
    },
@@ -4464,8 +5991,49 @@
     },
     {
      "en": "My cat is very small.",
-     "ar": "قطتي صغيرة بزاف.",
+     "ar": "قطتي صغيرة هلبا.",
      "use": "توصف حيوانك"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-25-p1",
+     "type": "type_word",
+     "cue": "قطة",
+     "answer": "cat",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 3 حروف",
+     "why": "«cat» معناها «قطة». مثال: The cat is small. — القطة صغيرة."
+    },
+    {
+     "id": "a0-25-p2",
+     "type": "type_word",
+     "cue": "كلب",
+     "answer": "dog",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 3 حروف",
+     "why": "«dog» معناها «كلب». مثال: My dog is black. — كلبي أسود."
+    },
+    {
+     "id": "a0-25-p3",
+     "type": "spell",
+     "cue": "طير",
+     "word": "bird",
+     "answer": "bird",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "bird تتهجّى B-I-R-D. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-25-p4",
+     "type": "translate",
+     "cue": "الحصان كبير هلبا.",
+     "answer": "The horse is very big.",
+     "accepted": [
+      "The horse is very big"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The horse is very big.» — يعني: «الحصان كبير هلبا.»"
     }
    ]
   },
@@ -4521,7 +6089,7 @@
       },
       {
        "en": "I'm very tired.",
-       "ar": "أنا تعبان بزاف."
+       "ar": "أنا تعبان هلبا."
       }
      ],
      "note": "hungry جيعان، thirsty عطشان. نستخدم معاها be: I'm hungry. ما نقولش I have hunger — هذي ترجمة حرفية.",
@@ -4594,7 +6162,7 @@
      "en": "tired",
      "ar": "تعبان",
      "example": "I am very tired.",
-     "exAr": "أنا تعبان بزاف.",
+     "exAr": "أنا تعبان هلبا.",
      "category": "المشاعر"
     },
     {
@@ -4647,7 +6215,7 @@
      ],
      [
       "I'm fine, but I'm very tired.",
-      "أنا مليح، بس تعبان بزاف."
+      "أنا مليح، بس تعبان هلبا."
      ],
      [
       "Are you hungry too?",
@@ -4669,6 +6237,47 @@
      "en": "Are you OK? — I'm tired.",
      "ar": "أنت مليح؟ — تعبان.",
      "use": "تسأل عن حال حد أو تجاوب"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-26-p1",
+     "type": "type_word",
+     "cue": "مبسوط",
+     "answer": "happy",
+     "accepted": [],
+     "hint": "تبدأ بـ H وفيها 5 حروف",
+     "why": "«happy» معناها «مبسوط». مثال: I am happy today. — أنا مبسوط اليوم."
+    },
+    {
+     "id": "a0-26-p2",
+     "type": "type_word",
+     "cue": "حزين",
+     "answer": "sad",
+     "accepted": [],
+     "hint": "تبدأ بـ S وفيها 3 حروف",
+     "why": "«sad» معناها «حزين». مثال: She is sad. — هي حزينة."
+    },
+    {
+     "id": "a0-26-p3",
+     "type": "spell",
+     "cue": "تعبان",
+     "word": "tired",
+     "answer": "tired",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "tired تتهجّى T-I-R-E-D. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-26-p4",
+     "type": "translate",
+     "cue": "أنا مبسوط اليوم.",
+     "answer": "I am happy today.",
+     "accepted": [
+      "I am happy today"
+     ],
+     "hint": "الجملة فيها 4 كلمات",
+     "why": "الجملة الصح: «I am happy today.» — يعني: «أنا مبسوط اليوم.»"
     }
    ]
   },
@@ -4873,6 +6482,47 @@
      "ar": "سامحني، رقم غلط.",
      "use": "لما يغلطوا في الرقم"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-27-p1",
+     "type": "type_word",
+     "cue": "رقم تلفون",
+     "answer": "phone number",
+     "accepted": [],
+     "hint": "تبدأ بـ P وفيها 11 حروف",
+     "why": "«phone number» معناها «رقم تلفون». مثال: What's your phone number? — شن رقم تلفونك؟"
+    },
+    {
+     "id": "a0-27-p2",
+     "type": "type_word",
+     "cue": "عنوان",
+     "answer": "address",
+     "accepted": [],
+     "hint": "تبدأ بـ A وفيها 7 حروف",
+     "why": "«address» معناها «عنوان». مثال: What's your address? — شن عنوانك؟"
+    },
+    {
+     "id": "a0-27-p3",
+     "type": "spell",
+     "cue": "شارع",
+     "word": "street",
+     "answer": "street",
+     "accepted": [],
+     "hint": "فيها 6 حروف",
+     "why": "street تتهجّى S-T-R-E-E-T. فيها حرف مكرر، نطقه مرتين: E، T."
+    },
+    {
+     "id": "a0-27-p4",
+     "type": "translate",
+     "cue": "نسكن في هذا الشارع.",
+     "answer": "I live in this street.",
+     "accepted": [
+      "I live in this street"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «I live in this street.» — يعني: «نسكن في هذا الشارع.»"
+    }
    ]
   },
   {
@@ -5014,7 +6664,7 @@
      "en": "grandmother",
      "ar": "جدة",
      "example": "My grandmother cooks very well.",
-     "exAr": "جدتي تطبخ مليح بزاف.",
+     "exAr": "جدتي تطبخ مليح هلبا.",
      "category": "الناس"
     },
     {
@@ -5028,7 +6678,7 @@
      "en": "people",
      "ar": "ناس",
      "example": "Many people live here.",
-     "exAr": "ناس بزاف يسكنوا هنا.",
+     "exAr": "ناس هلبا يسكنوا هنا.",
      "category": "الناس"
     },
     {
@@ -5075,6 +6725,47 @@
      "en": "Do you have any cousins?",
      "ar": "عندك ولاد عم أو خال؟",
      "use": "تعارف على العائلة"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-28-p1",
+     "type": "type_word",
+     "cue": "جد",
+     "answer": "grandfather",
+     "accepted": [],
+     "hint": "تبدأ بـ G وفيها 11 حروف",
+     "why": "«grandfather» معناها «جد». مثال: My grandfather is eighty. — جدي عمره ثمانين."
+    },
+    {
+     "id": "a0-28-p2",
+     "type": "type_word",
+     "cue": "جدة",
+     "answer": "grandmother",
+     "accepted": [],
+     "hint": "تبدأ بـ G وفيها 11 حروف",
+     "why": "«grandmother» معناها «جدة». مثال: My grandmother cooks very well. — جدتي تطبخ مليح هلبا."
+    },
+    {
+     "id": "a0-28-p3",
+     "type": "spell",
+     "cue": "عم / خال",
+     "word": "uncle",
+     "answer": "uncle",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "uncle تتهجّى U-N-C-L-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-28-p4",
+     "type": "translate",
+     "cue": "عمي معلّم.",
+     "answer": "My uncle is a teacher.",
+     "accepted": [
+      "My uncle is a teacher"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «My uncle is a teacher.» — يعني: «عمي معلّم.»"
     }
    ]
   },
@@ -5279,6 +6970,45 @@
      "ar": "عندك هذا بالأزرق؟",
      "use": "تسأل عن لون أو نوع"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-29-p1",
+     "type": "type_word",
+     "cue": "كاش",
+     "answer": "cash",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 4 حروف",
+     "why": "«cash» معناها «كاش». مثال: Can I pay in cash? — نقدر ندفع كاش؟"
+    },
+    {
+     "id": "a0-29-p2",
+     "type": "type_word",
+     "cue": "شاحن",
+     "answer": "charger",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 7 حروف",
+     "why": "«charger» معناها «شاحن». مثال: I need a charger for my phone. — نحتاج شاحن لتلفوني."
+    },
+    {
+     "id": "a0-29-p3",
+     "type": "spell",
+     "cue": "يلقى",
+     "word": "find",
+     "answer": "find",
+     "accepted": [],
+     "hint": "فيها 4 حروف",
+     "why": "find تتهجّى F-I-N-D. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-29-p4",
+     "type": "translate",
+     "cue": "نقدر ندفع كاش؟",
+     "answer": "Can I pay in cash?",
+     "accepted": [],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Can I pay in cash?» — يعني: «نقدر ندفع كاش؟»"
+    }
    ]
   },
   {
@@ -5481,6 +7211,47 @@
      "en": "Turn left at the traffic light.",
      "ar": "خُذ يسار عند إشارة المرور.",
      "use": "تعطي اتجاه لحد"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-30-p1",
+     "type": "type_word",
+     "cue": "يسار",
+     "answer": "left",
+     "accepted": [],
+     "hint": "تبدأ بـ L وفيها 4 حروف",
+     "why": "«left» معناها «يسار». مثال: Turn left at the bank. — خُذ يسار عند المصرف."
+    },
+    {
+     "id": "a0-30-p2",
+     "type": "type_word",
+     "cue": "يمين",
+     "answer": "right",
+     "accepted": [],
+     "hint": "تبدأ بـ R وفيها 5 حروف",
+     "why": "«right» معناها «يمين». مثال: The shop is on the right. — المحل على اليمين."
+    },
+    {
+     "id": "a0-30-p3",
+     "type": "spell",
+     "cue": "على طول",
+     "word": "straight",
+     "answer": "straight",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "straight تتهجّى S-T-R-A-I-G-H-T. فيها حرف مكرر، نطقه مرتين: T."
+    },
+    {
+     "id": "a0-30-p4",
+     "type": "translate",
+     "cue": "خُذ يسار عند المصرف.",
+     "answer": "Turn left at the bank.",
+     "accepted": [
+      "Turn left at the bank"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Turn left at the bank.» — يعني: «خُذ يسار عند المصرف.»"
     }
    ]
   },
@@ -5685,6 +7456,47 @@
      "ar": "أمتى يفتح؟",
      "use": "تسأل عن ساعات العمل"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-31-p1",
+     "type": "type_word",
+     "cue": "موعد",
+     "answer": "appointment",
+     "accepted": [],
+     "hint": "تبدأ بـ A وفيها 11 حروف",
+     "why": "«appointment» معناها «موعد». مثال: I have an appointment at ten. — عندي موعد الساعة عشرة."
+    },
+    {
+     "id": "a0-31-p2",
+     "type": "type_word",
+     "cue": "ساعة (حائط)",
+     "answer": "clock",
+     "accepted": [],
+     "hint": "تبدأ بـ C وفيها 5 حروف",
+     "why": "«clock» معناها «ساعة (حائط)». مثال: The clock is on the wall. — الساعة على الحيط."
+    },
+    {
+     "id": "a0-31-p3",
+     "type": "spell",
+     "cue": "ليل",
+     "word": "night",
+     "answer": "night",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "night تتهجّى N-I-G-H-T. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-31-p4",
+     "type": "translate",
+     "cue": "المحل يقفل في الليل.",
+     "answer": "The shop closes at night.",
+     "accepted": [
+      "The shop closes at night"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «The shop closes at night.» — يعني: «المحل يقفل في الليل.»"
+    }
    ]
   },
   {
@@ -5888,6 +7700,47 @@
      "ar": "شن لونك المفضل؟",
      "use": "محادثة خفيفة للتعارف"
     }
+   ],
+   "production": [
+    {
+     "id": "a0-32-p1",
+     "type": "type_word",
+     "cue": "شغل",
+     "answer": "job",
+     "accepted": [],
+     "hint": "تبدأ بـ J وفيها 3 حروف",
+     "why": "«job» معناها «شغل». مثال: What's your job? — شن شغلك؟"
+    },
+    {
+     "id": "a0-32-p2",
+     "type": "type_word",
+     "cue": "سوّاق",
+     "answer": "driver",
+     "accepted": [],
+     "hint": "تبدأ بـ D وفيها 6 حروف",
+     "why": "«driver» معناها «سوّاق». مثال: My father is a driver. — أبوي سوّاق."
+    },
+    {
+     "id": "a0-32-p3",
+     "type": "spell",
+     "cue": "مهندس",
+     "word": "engineer",
+     "answer": "engineer",
+     "accepted": [],
+     "hint": "فيها 8 حروف",
+     "why": "engineer تتهجّى E-N-G-I-N-E-E-R. فيها حرف مكرر، نطقه مرتين: E، N."
+    },
+    {
+     "id": "a0-32-p4",
+     "type": "translate",
+     "cue": "أبوي سوّاق.",
+     "answer": "My father is a driver.",
+     "accepted": [
+      "My father is a driver"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «My father is a driver.» — يعني: «أبوي سوّاق.»"
+    }
    ]
   },
   {
@@ -5975,7 +7828,7 @@
       },
       {
        "en": "Thank you very much. — You're welcome.",
-       "ar": "شكراً بزاف. — العفو."
+       "ar": "شكراً هلبا. — العفو."
       }
      ],
      "note": "You're welcome هي الرد على Thank you. لا تنساها، لأنها اللي تخلي المحادثة مؤدبة من الطرفين.",
@@ -6015,7 +7868,7 @@
      "en": "thank you",
      "ar": "شكراً",
      "example": "Thank you very much.",
-     "exAr": "شكراً بزاف.",
+     "exAr": "شكراً هلبا.",
      "category": "التحيات"
     },
     {
@@ -6090,6 +7943,47 @@
      "en": "You're welcome.",
      "ar": "العفو.",
      "use": "ترد على الشكر"
+    }
+   ],
+   "production": [
+    {
+     "id": "a0-33-p1",
+     "type": "type_word",
+     "cue": "أحسنت",
+     "answer": "well done",
+     "accepted": [],
+     "hint": "تبدأ بـ W وفيها 8 حروف",
+     "why": "«well done» معناها «أحسنت». مثال: Well done! That was good. — أحسنت! هذا كان مليح."
+    },
+    {
+     "id": "a0-33-p2",
+     "type": "type_word",
+     "cue": "حظ سعيد",
+     "answer": "good luck",
+     "accepted": [],
+     "hint": "تبدأ بـ G وفيها 8 حروف",
+     "why": "«good luck» معناها «حظ سعيد». مثال: Good luck with your test. — حظ سعيد في اختبارك."
+    },
+    {
+     "id": "a0-33-p3",
+     "type": "spell",
+     "cue": "يمكن",
+     "word": "maybe",
+     "answer": "maybe",
+     "accepted": [],
+     "hint": "فيها 5 حروف",
+     "why": "maybe تتهجّى M-A-Y-B-E. كل حرف فيها مرة وحدة."
+    },
+    {
+     "id": "a0-33-p4",
+     "type": "translate",
+     "cue": "أحسنت! هذا كان مليح.",
+     "answer": "Well done! That was good.",
+     "accepted": [
+      "Well done! That was good"
+     ],
+     "hint": "الجملة فيها 5 كلمات",
+     "why": "الجملة الصح: «Well done! That was good.» — يعني: «أحسنت! هذا كان مليح.»"
     }
    ]
   }

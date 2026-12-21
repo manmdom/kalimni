@@ -176,7 +176,8 @@ return <>
   <p className="hx-eyebrow">{today}</p>
   <div className="hx-greet"><h1>أهلاً بيك، {name}!</h1></div>
   <div className="hx-mascot-row">
-    <Mascot3D/>
+    {/* the app ships the still frame as plain html: no chunk, no WebGL, nothing to fail */}
+    {IS_APP?<span className="hx-stage" aria-hidden="true"><img src={BASE+'/models/bunny-hero.png'} alt="" className="hx-poster"/></span>:<Mascot3D/>}
     <div className={"hx-bubble"+(mascotMoment?" hx-bubble-live":"")}>{mascotMoment?mascotMoment.line:heroLine}</div>
   </div>
   <div className="hx-goal">

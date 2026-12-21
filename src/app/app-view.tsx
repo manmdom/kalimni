@@ -613,6 +613,9 @@ function OfflineModal({tick,onChange}:{tick:number;onChange:()=>void}){
 
 // ---- production exercises (2.0): the learner writes English, then confirms ----
 const normProd=(v:string)=>v.normalize('NFC').replace(/[’‘]/g,"'").replace(/[\u064B-\u0652]/g,'').trim().replace(/\s+/g,' ').replace(/^[.؟!,;:\"«»]+|[.؟!,;:\"«»]+$/g,'').toLowerCase();
+const decontract=(v:string)=>v.replace(/\b(i'm|im)\b/g,'i am').replace(/\b(i've|ive)\b/g,'i have').replace(/\b(i'll|ill)\b/g,'i will').replace(/\b(i'd|id)\b/g,'i would').replace(/\b(you're|youre)\b/g,'you are').replace(/\b(we're|were)\b/g,'we are').replace(/\b(they're|theyre)\b/g,'they are').replace(/\b(he's|hes)\b/g,'he is').replace(/\b(she's|shes)\b/g,'she is').replace(/\b(it's|its)\b/g,'it is').replace(/\b(that's|thats)\b/g,'that is').replace(/\b(there's|theres)\b/g,'there is').replace(/\b(let's|lets)\b/g,'let us').replace(/\b(don't|dont)\b/g,'do not').replace(/\b(doesn't|doesnt)\b/g,'does not').replace(/\b(didn't|didnt)\b/g,'did not').replace(/\b(isn't|isnt)\b/g,'is not').replace(/\b(aren't|arent)\b/g,'are not').replace(/\b(wasn't|wasnt)\b/g,'was not').replace(/\b(weren't|werent)\b/g,'were not').replace(/\b(can't|cant)\b/g,'cannot').replace(/\b(won't|wont)\b/g,'will not').replace(/\b(haven't|havent)\b/g,'have not').replace(/\b(hasn't|hasnt)\b/g,'has not');
+const normAns=(v:string)=>decontract(normProd(v));
+const isRealEnglishWord=(w:string)=>{try{return (words||[]).some((x:any)=>String(x&&x.en||'').toLowerCase().replace(/[^a-z']/g,'').trim()===w)}catch{return false}};
 const spellOnly=(v:string)=>v.toLowerCase().replace(/[^a-z]/g,'');
 const osa=(a:string,b:string)=>{const m=a.length,n2=b.length;const d:number[][]=Array.from({length:m+1},(_,i)=>[i,...Array(n2).fill(0)]);for(let j=0;j<=n2;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n2;j++){const c=a[i-1]===b[j-1]?0:1;d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[m][n2]};
 
@@ -621,6 +624,7 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
   const [pos,setPos]=useState(0);
   const [val,setVal]=useState('');
   const [state,setState]=useState<'ask'|'ok'|'near'|'wrong'|'done'>('ask');
+  const [round,setRound]=useState<'main'|'remedial'>('main');
   const [tries,setTries]=useState(0);
   const [first,setFirst]=useState<Record<string,'correct'|'near'|'wrong'>>({});
   const item=items[queue[pos]];
@@ -631,18 +635,18 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
       const vals=Object.values(first);
       const firstTryCorrect=vals.filter(v=>v==='correct').length;
       const firstTryTotal=Object.keys(first).length;
-      all[lessonId]={lessonId,items:first,firstTryCorrect,firstTryTotal,accuracy:firstTryTotal?Math.round((firstTryCorrect/firstTryTotal)*100)/100:0,attempts:1,updatedAt:Date.now()};
+      all[lessonId]={lessonId,items:first,firstTryCorrect,firstTryTotal,accuracy:firstTryTotal?Math.round((firstTryCorrect/firstTryTotal)*100)/100:0,attempts:((all[lessonId]&&all[lessonId].attempts)||0)+1,updatedAt:Date.now()};
       localStorage.setItem(key,JSON.stringify(all));
     }catch{}
   };
-  if(!item||state==='done')return <div className="prod"><h2>كملت الكتابة ✍️</h2><p className="prod-acc">دقة المحاولة الأولى: {arNum(Object.values(first).filter(v=>v==='correct').length)} من {arNum(Object.keys(first).length)}</p><button className="primary-btn full" onClick={()=>{save();onDone()}}>كمّل الدرس <ArrowLeft size={16}/></button></div>;
+  if(!item||state==='done')return <div className="prod"><h2>{round==='remedial'?'خلصت جولة العلاج ✍️':'كملت الكتابة ✍️'}</h2><p className="prod-acc">دقة المحاولة الأولى: {arNum(Object.values(first).filter(v=>v==='correct').length)} من {arNum(Object.keys(first).length)}</p><button className="primary-btn full" onClick={()=>{save();onDone()}}>كمّل الدرس <ArrowLeft size={16}/></button></div>;
   const check=()=>{
-    const given=item.type==='spell'?spellOnly(val):normProd(val);
-    const answers=[item.answer,...(item.accepted||[])].map(x=>item.type==='spell'?spellOnly(x):normProd(x));
+    const given=item.type==='spell'?spellOnly(val):normAns(val);
+    const answers=[item.answer,...(item.accepted||[])].map(x=>item.type==='spell'?spellOnly(x):normAns(x));
     const key=item.id;
     const record=(r:'correct'|'near'|'wrong')=>{if(!first[key]){setFirst(f=>({...f,[key]:r}))}};
     if(answers.includes(given)){record('correct');setState('ok');return}
-    const close=answers.some(a=>a.length>=4&&osa(given,a)===1);
+    const close=answers.some(a=>a.length>=4&&osa(given,a)===1)&&!(given.indexOf(' ')>=0?false:isRealEnglishWord(given));
     if(close){record('near');setState('near');return}
     record('wrong');setState('wrong');
   };
@@ -652,7 +656,20 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
     if(wrong)q.push(queue[pos]);
     const np=pos+1;
     setVal('');setTries(0);
-    if(np>=q.length){setQueue(q);setPos(np);setState('done');return}
+    if(np>=q.length){
+      setQueue(q);setPos(np);
+      const vals=Object.values(first);
+      const total=Object.keys(first).length;
+      const acc=total?vals.filter(v=>v==='correct').length/total:1;
+      if(round==='main'&&acc<0.5){
+        const bad=items.map((it,i)=>({it,i})).filter(({it})=>first[it.id]&&first[it.id]!=='correct').map(({i})=>i);
+        setRound('remedial');
+        setQueue(bad.length?bad:items.map((_,i)=>i));
+        setPos(0);setState('ask');
+        return;
+      }
+      setState('done');return;
+    }
     setQueue(q);setPos(np);setState('ask');
   };
   return <div className="prod">

@@ -42,12 +42,35 @@ export const viewport: Viewport = {
 const boot = `(function(){
   var l=document.getElementById('launch');
   var keep=/[?&]splash=1/.test(location.search);
+  var failed=[];var errs=[];
+  window.addEventListener('error',function(e){
+    var t=(e&&e.target&&(e.target.src||e.target.href))||'';
+    if(t){failed.push(t);} else {errs.push((e&&e.message)||'error');}
+  },true);
+  window.addEventListener('unhandledrejection',function(e){errs.push('promise: '+((e&&e.reason&&(e.reason.message||e.reason))||''))});
   function hide(){ if(!l||!l.parentNode) return; l.classList.add('launch-hide'); setTimeout(function(){ l.parentNode&&l.parentNode.removeChild(l); },460); }
   if(l&&!keep){
     if(document.readyState==='complete'){ setTimeout(hide,120); }
     else { window.addEventListener('load',function(){ setTimeout(hide,120); }); }
     setTimeout(hide,3000);
   }
+  // safety net: if the app has not mounted in 8s, say what broke instead of hanging on the splash
+  setTimeout(function(){
+    var mounted=!!document.querySelector('.app');
+    if(mounted){hide();return}
+    var box=document.getElementById('boot-fail');
+    if(!box){
+      box=document.createElement('div');box.id='boot-fail';
+      box.setAttribute('style','position:fixed;inset:0;z-index:99999;background:#f7f8fc;color:#182033;font:13px/1.7 system-ui,Arial;padding:22px;overflow:auto;direction:rtl');
+      document.body.appendChild(box);
+    }
+    var miss=performance.getEntriesByType('resource').filter(function(r){return r.responseStatus>=400||(r.transferSize===0&&r.decodedBodySize===0&&r.duration>0)}).map(function(r){return r.name+' ['+(r.responseStatus||'?')+']'});
+    box.innerHTML='<h3 style="margin:0 0 8px">التطبيق ما قدرش يكمّل التحميل</h3>'+
+      '<p style="margin:0 0 8px;color:#6b6685">الرابط: '+location.href+'</p>'+
+      '<p style="margin:0 0 4px"><b>أخطاء JS:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+(errs.slice(0,6).join('\\n')||'ماكو')+'</pre>'+
+      '<p style="margin:8px 0 4px"><b>ملفات فشلت:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+((failed.concat(miss)).slice(0,10).join('\\n')||'ماكو')+'</pre>'+
+      '<button onclick="location.reload()" style="margin-top:12px;border:0;border-radius:10px;background:#5145d8;color:#fff;padding:10px 16px;font:inherit">أعد المحاولة</button>';
+  },8000);
   if(!${IS_APP}&&'serviceWorker' in navigator){
     window.addEventListener('load',function(){
       navigator.serviceWorker.register('${base}/sw.js',{scope:'${base}/',updateViaCache:'none'}).catch(function(){});

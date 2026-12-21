@@ -50,8 +50,9 @@ const boot = `(function(){
   window.addEventListener('unhandledrejection',function(e){errs.push('promise: '+((e&&e.reason&&(e.reason.message||e.reason))||''))});
   function hide(){ if(!l||!l.parentNode) return; l.classList.add('launch-hide'); setTimeout(function(){ l.parentNode&&l.parentNode.removeChild(l); },460); }
   if(l&&!keep){
-    if(document.readyState==='complete'){ setTimeout(hide,120); }
-    else { window.addEventListener('load',function(){ setTimeout(hide,120); }); }
+    // never wait for the load event: one slow external file must not hold the splash
+    if(document.readyState!=='loading'){ setTimeout(hide,120); }
+    else { document.addEventListener('DOMContentLoaded',function(){ setTimeout(hide,120); }); }
     setTimeout(hide,3000);
   }
   // safety net: if the app has not mounted in 8s, say what broke instead of hanging on the splash

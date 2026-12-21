@@ -423,3 +423,6 @@ footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted cur
 .import-old{color:#3c3560!important}
 .hw-btn.pdf-btn.saved{background:#effbf6;border-color:#cdeee1;color:#158761}
 .pdf-chip.saved{background:#effbf6;border-color:#cdeee1;color:#158761}
+.media-start{display:inline-flex;align-items:center;gap:8px;border:1px solid #d9d5ff;background:#f6f5ff;color:#5145d8;border-radius:12px;padding:12px 16px;font-size:12px;font-weight:600;min-height:44px}
+.media-start:active{background:#ece9ff}
+.media-fail{color:#b4552f}

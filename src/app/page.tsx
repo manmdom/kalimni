@@ -4,7 +4,7 @@ import {BASE,IS_APP} from './base';
 import {isNative,fileSrc,offlineLeft,offlineFind,readOffline,savePdfOffline,saveVideoOffline,removeOffline,OFFLINE,installLinkHandler} from './appkit';
 import { Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText } from 'lucide-react';
 import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
-import {videoSeries,VOA_CREDIT,VideoItem} from './videos';
+import type {VideoItem} from './videos';
 import {lessonContent} from './lessons';
 import type {LessonContent} from './lessons';
 import {words} from './vocabulary';
@@ -343,21 +343,26 @@ function DialogueModal({title,arLines:arLinesProp,speak,onClose}:{title:string;a
   return <div><span className="tag">موقف واقعي · {scenario[1]}</span><h2 className="dialogue-title">{title}</h2><p className="muted">{scenario[2]}. اسمع الحوار وجرّب تقوله بصوت عالي.</p><div className="dialogue-lines">{lines.map(([who,en,ar],i)=><div className={'dialogue-line '+(who==='You'?'mine':'')} key={i}><div className="line-speaker">{who==='You'?'أنت':'المتحدث'}</div><div className="line-en" dir="ltr">{en}<button onClick={()=>speak(en)}><Volume2 size={15}/></button></div><div className="line-ar">{ar}</div></div>)}</div><div className="dialogue-actions"><button onClick={()=>speakSeq(lines.map(x=>x[1]))}><Play size={15} fill="currentColor"/> استمع للحوار</button><button onClick={startRole}><Mic size={15}/> جرّب الدور</button></div></div>}
 function VideosSection(){
   const [sid,setSid]=useState('LLE1');
+  const [series,setSeries]=useState<any[]|null>(null);
+  const [credit,setCredit]=useState('');
+  useEffect(()=>{let live=true;import('./videos').then(m=>{if(live){setSeries(m.videoSeries);setCredit(m.VOA_CREDIT)}}).catch(()=>{if(live)setSeries([])}) ;return()=>{live=false}},[]);
   const [off,setOff]=useState<Record<string,string>>(()=>offlineMap());
   const [arOn,setArOn]=useState(false);
   const [enOn,setEnOn]=useState(false);
   const [play,setPlay]=useState<{i:number;t:number}>({i:-1,t:0});
-  const active=videoSeries.find(x=>x.id===sid)||videoSeries[0];
+  const videoSeries=series||[];
+  if(!series)return <><Heading title="مكتبة الفيديو" subtitle="دروس فيديو حقيقية من Voice of America Learning English."/><p className="muted">جاري تحميل مكتبة الفيديو…</p></>;
+  const active=videoSeries.find((x:any)=>x.id===sid)||videoSeries[0];
   return <><Heading title="مكتبة الفيديو" subtitle="دروس فيديو حقيقية من Voice of America Learning English — صوت واضح ومتدرّج، مادة في الملكية العامة."/>
   <div className="video-series">{videoSeries.map(sv=><button key={sv.id} className={'chip '+(sv.id===sid?'active':'')} onClick={()=>{setSid(sv.id);setPlay({i:-1,t:0})}}>{sv.name} <b>{sv.level}</b></button>)}</div>
   <p className="video-series-note">{active.note}</p>
-  <div className="video-list">{active.items.map((it,i)=>{
+  <div className="video-list">{active.items.map((it:any,i:number)=>{
     const cues=it.cues||[];
-    const cue=cues.find(c=>play.i===i&&play.t>=c.s&&play.t<c.e);
+    const cue=cues.find((c:any)=>play.i===i&&play.t>=c.s&&play.t<c.e);
     return <div className="video-card" key={it.page+i}>
     <div className="video-head"><span className="tag">{it.level}</span>{!it.mp4&&<span className="tag tag-audio">صوت فقط</span>}<b dir="ltr">{it.short}</b></div>
-    {it.mp4?<video className="video-player" controls preload="none" playsInline src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} onTimeUpdate={(e)=>setPlay({i,t:(e.target as HTMLVideoElement).currentTime})}></video>
-          :<><audio className="video-player" controls preload="none" src={it.audio}></audio><p className="video-note">درس صوتي — بدون فيديو، ومافيهوش كابشن. شغّله واسمع.</p></>}
+    {it.mp4?<LazyMedia kind="video" local={off[it.mp4]} remote={it.mp4} onTime={(t)=>setPlay({i,t})}/>
+          :<><LazyMedia kind="audio" remote={it.audio}/><p className="video-note">درس صوتي — بدون فيديو، ومافيهوش كابشن. شغّله واسمع.</p></>}
     {it.mp4&&cues.length>0&&<div className="cap-tools">
       <button className={'cap-toggle '+(arOn?'on':'')} onClick={()=>setArOn(!arOn)}>ترجمة عربية</button>
       <button className={'cap-toggle '+(enOn?'on':'')} onClick={()=>setEnOn(!enOn)}>English</button>
@@ -367,7 +372,7 @@ function VideosSection(){
     {enOn&&play.i===i&&<p className="cap-en" dir="ltr">{cue?cue.en:'…'}</p>}
     <p className="video-note">{it.note}</p>
     {it.mp4&&<VideoSave url={it.mp4} title={it.short} saved={!!off[it.mp4]} onSaved={()=>setOff(offlineMap())}/>}
-    <div className="video-foot"><a href={it.page} target="_blank" rel="noopener noreferrer">صفحة الدرس على VOA</a><small>{VOA_CREDIT}</small></div>
+    <div className="video-foot"><a href={it.page} target="_blank" rel="noopener noreferrer">صفحة الدرس على VOA</a><small>{credit}</small></div>
   </div>})}</div>
   <div className="note-box">💡 <span>الترجمة العربية اختيارية: شغّلها من زر «ترجمة عربية» تحت الفيديو. التوقيت تقديري من الصوت، والمصدر الأصلي في صفحة الدرس.</span></div>
   </>;
@@ -599,4 +604,17 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
     </div>}
     {state!=='ask'&&<div className="lesson-actions"><button className="primary-btn full" onClick={next}>التالي <ArrowLeft size={16}/></button></div>}
   </div>;
+}
+
+
+// Nothing external is requested until the learner presses play: the app must open offline.
+function LazyMedia({kind,remote,local,onTime}:{kind:'video'|'audio';remote:string;local?:string;onTime?:(t:number)=>void}){
+  const [on,setOn]=useState(false);
+  const [failed,setFailed]=useState(false);
+  const src=local?fileSrc(local):remote;
+  if(!on)return <button className="media-start" onClick={()=>setOn(true)}><Play fill="currentColor"/> {kind==='video'?'شغّل الفيديو':'شغّل الصوت'}</button>;
+  if(failed)return <p className="video-note media-fail">الفيديو ده يحتاج اتصال بالنت. جرّب لمّا يرجع النت، أو حمّله أوفلاين.</p>;
+  return kind==='video'
+    ? <video className="video-player" controls autoPlay playsInline preload="none" src={src} onError={()=>setFailed(true)} onTimeUpdate={(e)=>onTime&&onTime((e.target as HTMLVideoElement).currentTime)}/>
+    : <audio className="video-player" controls autoPlay preload="none" src={src} onError={()=>setFailed(true)}/>;
 }

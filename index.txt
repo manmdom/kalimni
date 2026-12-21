@@ -2,9 +2,9 @@
 2:I[9766,[],""]
 3:I[8924,[],""]
 7:I[7150,[],""]
-:HL["/kalimni/_next/static/css/754853493348c163.css","style"]
+:HL["/kalimni/_next/static/css/25cbbf1feb443756.css","style"]
 :HL["/kalimni/_next/static/css/600c1062596cee7d.css","style"]
-4:Tac8,(function(){
+4:Tb2b,(function(){
   var l=document.getElementById('launch');
   var keep=/[?&]splash=1/.test(location.search);
   var failed=[];var errs=[];
@@ -15,8 +15,9 @@
   window.addEventListener('unhandledrejection',function(e){errs.push('promise: '+((e&&e.reason&&(e.reason.message||e.reason))||''))});
   function hide(){ if(!l||!l.parentNode) return; l.classList.add('launch-hide'); setTimeout(function(){ l.parentNode&&l.parentNode.removeChild(l); },460); }
   if(l&&!keep){
-    if(document.readyState==='complete'){ setTimeout(hide,120); }
-    else { window.addEventListener('load',function(){ setTimeout(hide,120); }); }
+    // never wait for the load event: one slow external file must not hold the splash
+    if(document.readyState!=='loading'){ setTimeout(hide,120); }
+    else { document.addEventListener('DOMContentLoaded',function(){ setTimeout(hide,120); }); }
     setTimeout(hide,3000);
   }
   // safety net: if the app has not mounted in 8s, say what broke instead of hanging on the splash
@@ -41,9 +42,9 @@
       navigator.serviceWorker.register('/kalimni/sw.js',{scope:'/kalimni/',updateViaCache:'none'}).catch(function(){});
     });
   }
-})();0:{"P":null,"b":"jdST9-XsZa19PaWGTZQ0t","p":"/kalimni","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kalimni/_next/static/css/754853493348c163.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","children":["$","body",null,{"children":[["$","div",null,{"id":"launch","className":"launch","aria-hidden":"true","children":["$","div",null,{"className":"launch-inner","children":[["$","div",null,{"className":"launch-word","children":"كَلِّمْني"}],["$","div",null,{"className":"launch-tag","children":"ENGLISH, YOUR WAY"}],["$","div",null,{"className":"launch-bar","children":["$","i",null,{}]}]]}]}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}]]}]}]]}],{"children":["__PAGE__","$L5",{},null,false]},null,false],"$L6",false]],"m":"$undefined","G":["$7",[]],"s":false,"S":true}
+})();0:{"P":null,"b":"W9wgxVcHotk4oVmtRi9hv","p":"/kalimni","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kalimni/_next/static/css/25cbbf1feb443756.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","children":["$","body",null,{"children":[["$","div",null,{"id":"launch","className":"launch","aria-hidden":"true","children":["$","div",null,{"className":"launch-inner","children":[["$","div",null,{"className":"launch-word","children":"كَلِّمْني"}],["$","div",null,{"className":"launch-tag","children":"ENGLISH, YOUR WAY"}],["$","div",null,{"className":"launch-bar","children":["$","i",null,{}]}]]}]}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}]]}]}]]}],{"children":["__PAGE__","$L5",{},null,false]},null,false],"$L6",false]],"m":"$undefined","G":["$7",[]],"s":false,"S":true}
 8:I[1959,[],"ClientPageRoot"]
-9:I[8547,["887","static/chunks/887-75ed236ab0618edb.js","974","static/chunks/app/page-a7ea7f2a233a9eb6.js"],"default"]
+9:I[18,["887","static/chunks/887-75ed236ab0618edb.js","974","static/chunks/app/page-6da4eed5fa4dc677.js"],"default"]
 c:I[4431,[],"OutletBoundary"]
 e:I[5278,[],"AsyncMetadataOutlet"]
 10:I[4431,[],"ViewportBoundary"]

@@ -14,6 +14,11 @@ git -C .deploy config user.email "deploy@kalimni.local"
 git -C .deploy config user.name "kalimni deploy"
 git -C .deploy add -A
 git -C .deploy commit -q -m "publish: $(git rev-parse --short HEAD) $(date -u +%FT%TZ)"
-git -C .deploy push -f "$(git remote get-url origin)" HEAD:gh-pages
+URL=$(git remote get-url origin)
+if [ -n "${GITHUB_TOKEN:-}" ]; then
+  git -C .deploy -c credential.helper='!f() { echo username=x-access-token; echo "password=$GITHUB_TOKEN"; }; f' push -f "$URL" HEAD:gh-pages
+else
+  git -C .deploy push -f "$URL" HEAD:gh-pages
+fi
 rm -rf .deploy
 echo "published to gh-pages — Pages rebuilds it in about a minute"

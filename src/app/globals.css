@@ -509,3 +509,30 @@ footer .credit a,.credit{color:#4f479f}
 .hx-stage canvas{width:100%!important;height:100%!important;max-width:100%;max-height:100%}
 .hx-stage canvas{width:var(--hx)!important;height:var(--hx)!important}
 .hx-stage .hx-poster{width:calc(var(--hx) * .87)!important;height:calc(var(--hx) * .87)!important}
+
+/* ---- GPT-6 round: modal overflow, single scroll, desktop sizing, indicators ---- */
+.lesson-actions{margin:0;padding:12px 0 calc(12px + env(safe-area-inset-bottom));border-radius:0 0 var(--r-lg) var(--r-lg)}
+.modal{overflow-x:hidden;overscroll-behavior:contain}
+html,body{overflow-x:hidden}
+.app{overflow-x:hidden}
+@media(min-width:900px){.modal{width:min(720px,100%)}.lesson-modal .lesson-explain p{font-size:12px}}
+.modal-close{background:#e9ecf4;color:#3f4658}
+.app.dark .modal-close{background:#2f3550;color:#dfe4f2}
+.app.dark .lesson-progress{background:#2b3049}
+.app.dark .mini-progress{background:#2b3049}
+.app.dark .hx-bar{background:rgba(255,255,255,.18)}
+.app.dark .hx-bar i{background:linear-gradient(90deg,#7b6cff,#9d8dff)}
+.app.dark .level-strip,.app.dark .hx-card,.app.dark .unlock-note,.app.dark .note-box{background:var(--surface)}
+.app.dark .hx-cheer{background:#26324a;color:#c8d2ee}
+.page-content .lesson-actions{position:sticky;bottom:8px;z-index:6;background:var(--bg);padding:10px 0;border:0}
+.answer-option{position:relative;gap:10px}
+.answer-option:before{content:'';flex:0 0 auto;width:16px;height:16px;border-radius:50%;border:1.5px solid #c3c9dc;background:transparent;margin-inline-end:2px}
+.answer-option.picked:before{border-color:#5145d8;background:radial-gradient(circle,#5145d8 0 45%,transparent 47%)}
+.answer-option.correct:before{border-color:#20b981;background:#20b981}
+.answer-option.wrong:before{border-color:#ef7777;background:#ef7777}
+.app.dark .answer-option:before{border-color:#4a5170}
+.placement-count .mini-progress{width:100%;height:6px;background:#e3e6f2}
+.placement-count .mini-progress i{min-width:14px;background:linear-gradient(90deg,var(--primary),#6f63ff)}
+.app.dark .placement-count .mini-progress{background:#2b3049}
+.ex-en[dir="ltr"]{justify-content:flex-end}
+@media(min-width:900px){.lesson-row-wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}}

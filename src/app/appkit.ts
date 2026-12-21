@@ -12,6 +12,8 @@ export const OFFLINE = {
 };
 // -------------------------------------------------------------------------
 
+const BASE_PATH = process.env.NEXT_PUBLIC_KALIMNI_BASE ?? '/kalimni';
+
 export const cap = (): any => (typeof window === 'undefined' ? null : (window as any).Capacitor || null);
 export const isNative = (): boolean => {
   const c = cap();
@@ -145,4 +147,23 @@ export function installLinkHandler(): void {
       else window.open(u.href, '_blank', 'noopener');
     } catch { ev.preventDefault(); }
   }, true);
+}
+
+
+// Media (audio + PDFs) is shipped in media.zip and unpacked to the app's files dir on first
+// launch, so the local server never has to serve 5000+ assets. One place builds every path.
+export function mediaUrl(kind: 'audio' | 'pdf', name: string): string {
+  const n: any = (window as any).KalimniNative;
+  if (isNative() && n && typeof n.mediaBase === 'function') {
+    try {
+      const base = n.mediaBase();
+      if (base) return fileSrc(base + kind + '/' + name);
+    } catch {}
+  }
+  return BASE_PATH + '/' + kind + '/' + name;
+}
+export function mediaReady(): boolean {
+  const n: any = (window as any).KalimniNative;
+  if (!isNative() || !n || typeof n.mediaReady !== 'function') return true;
+  try { return !!n.mediaReady(); } catch { return true; }
 }

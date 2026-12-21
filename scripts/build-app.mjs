@@ -23,6 +23,18 @@ if (fs.existsSync(audioSrc)) fs.cpSync(audioSrc, path.join(dest, 'audio'), { rec
 // no service worker inside the app: everything is already on disk
 fs.rmSync(path.join(dest, 'sw.js'), { force: true });
 
+// audio + PDFs ship as one media.zip that the app unpacks on first launch: the Capacitor
+// local server stalls when it has to serve thousands of files, so only the shell stays in assets.
+const mediaZip = path.join(root, 'media.zip');
+fs.rmSync(mediaZip, { force: true });
+const mediaDirs = ['audio', 'pdf'].filter((d) => fs.existsSync(path.join(dest, d)));
+if (mediaDirs.length) {
+  const zipArgs = mediaDirs.map((d) => `'${d}'`).join(' ');
+  execSync(`zip -r -q -X -0 '${mediaZip}' ${zipArgs}`, { cwd: dest, stdio: 'inherit' });
+  for (const d of mediaDirs) fs.rmSync(path.join(dest, d), { recursive: true, force: true });
+  console.log('media.zip:', (fs.statSync(mediaZip).size / 1048576).toFixed(1), 'MB');
+}
+
 // fonts are referenced absolutely from the css; in the app the bundle is the root
 const cssDir = path.join(dest, '_next', 'static', 'css');
 for (const f of fs.readdirSync(cssDir)) {

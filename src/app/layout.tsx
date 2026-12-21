@@ -42,15 +42,23 @@ const boot = `(function(){
   var failed=[];var errs=[];
   window.addEventListener('error',function(e){
     var t=(e&&e.target&&(e.target.src||e.target.href))||'';
-    if(t){failed.push(t);} else {errs.push((e&&e.message)||'error');}
+    if(t){failed.push(t);} else {errs.push((e&&e.message)||'error'); nlog('ERROR '+(e&&e.message||'error')+' @'+(e&&e.filename||'?')+':'+(e&&e.lineno||0));}
   },true);
-  window.addEventListener('unhandledrejection',function(e){errs.push('promise: '+((e&&e.reason&&(e.reason.message||e.reason))||''))});
-  function hide(){ if(!l||!l.parentNode) return; try{ window.KalimniNative&&window.KalimniNative.log&&window.KalimniNative.log('splash hidden'); }catch(e){} l.classList.add('launch-hide'); setTimeout(function(){ l.parentNode&&l.parentNode.removeChild(l); },460); }
+  window.addEventListener('unhandledrejection',function(e){var m='promise: '+((e&&e.reason&&(e.reason.message||e.reason))||'');errs.push(m);nlog('ERROR '+m)});
+  function nlog(m){ try{ window.KalimniNative&&window.KalimniNative.log&&window.KalimniNative.log(m); }catch(e){} try{ console.log('[KALIMNI] '+m); }catch(e){} }
+  function hide(){
+    if(!l||!l.parentNode) return;
+    l.classList.add('launch-hide');
+    setTimeout(function(){ if(l.parentNode){ l.parentNode.removeChild(l); nlog('splash removed'); } },460);
+  }
   if(l&&!keep){
     // never wait for the load event: one slow external file must not hold the splash
     if(document.readyState!=='loading'){ setTimeout(hide,120); }
     else { document.addEventListener('DOMContentLoaded',function(){ setTimeout(hide,120); }); }
     setTimeout(hide,3000);
+    setTimeout(hide,8000);
+    // whatever the page is still waiting for, the splash goes after the first painted frame
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ nlog('first paint'); setTimeout(hide,900); }); });
   }
   // safety net: if the app has not mounted in 8s, say what broke instead of hanging on the splash
   setTimeout(function(){
@@ -74,6 +82,7 @@ const boot = `(function(){
   function logRes(tag){
     var done={};performance.getEntriesByType('resource').forEach(function(r){done[r.name]=Math.round(r.duration)});
     var pending=[].slice.call(document.querySelectorAll('script[src],link[href],img[src]')).filter(function(e){return e.tagName==='IMG'?!e.complete:!e.sheet&&e.tagName==='LINK'?false:false}).map(function(e){return e.src||e.href});
+    nlog('res '+tag+' ready='+document.readyState+' resources='+Object.keys(done).length+' pending='+(pending.length?pending.join(','):'none'));
     console.log('[KALIMNI '+tag+'] ready='+document.readyState+' resources='+Object.keys(done).length);
     Object.keys(done).slice(0,80).forEach(function(k){console.log('[KALIMNI res] '+done[k]+'ms '+k)});
     if(pending.length)console.log('[KALIMNI pending] '+pending.join(' | '));

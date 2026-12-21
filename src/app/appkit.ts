@@ -170,16 +170,22 @@ export function mediaReady(): boolean {
 
 // The PDFs unpack before the app opens; the audio unpacks in the background after the first
 // paint. The app polls this so it can show "تجهيز الصوت 47%" while that happens.
-export type MediaPrep = { core: boolean; audio: boolean; pct: number };
+export type MediaPrep = { core: boolean; audio: boolean; started: boolean; pct: number };
 export function mediaPrep(): MediaPrep {
   const n: any = (window as any).KalimniNative;
-  if (!isNative() || !n || typeof n.mediaState !== 'function') return { core: true, audio: true, pct: 100 };
+  if (!isNative() || !n || typeof n.mediaState !== 'function') return { core: true, audio: true, started: false, pct: 100 };
   try {
     const s = JSON.parse(n.mediaState());
-    return { core: !!s.core, audio: !!s.audio, pct: Math.max(0, Math.min(100, Number(s.pct) || 0)) };
+    return { core: !!s.core, audio: !!s.audio, started: !!s.started, pct: Math.max(0, Math.min(100, Number(s.pct) || 0)) };
   } catch {
-    return { core: true, audio: true, pct: 100 };
+    return { core: true, audio: true, started: false, pct: 100 };
   }
+}
+// The audio unpack starts the first time a sound is played, never during boot.
+export function ensureAudio(): void {
+  const n: any = (window as any).KalimniNative;
+  if (!n || typeof n.ensureAudio !== 'function') return;
+  try { n.ensureAudio(); } catch {}
 }
 // Tells the native launch screen that the first frame is on screen.
 export function notifyUiReady(): void {

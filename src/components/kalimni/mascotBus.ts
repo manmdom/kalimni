@@ -13,8 +13,8 @@ export type MascotMoment = { state: MascotState; line: string; at: number };
 export const MASCOT_LINES: Record<MascotState, string[]> = {
   idle: [],
   greet: [
-    'هلا بيك! نبدأو شوية إنجليزي؟',
-    'رجعت! يلا نكمّلوا من وين وقفنا.',
+    'هلا بيك! نبداو شوية إنجليزي؟',
+    'رجعت! يلا نكمّلو من وين وقفنا.',
   ],
   cheer: [
     'برافو عليك! إجابة صح 👏',

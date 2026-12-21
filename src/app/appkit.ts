@@ -171,6 +171,14 @@ export async function removeOffline(id: string): Promise<void> {
 }
 
 // External links leave the app cleanly; unknown schemes are ignored instead of crashing the activity.
+// The profile mirror in filesDir: localStorage is what an app update can empty.
+export const nativeLoadProfile = (): string => {
+  try { const n: any = (window as any).KalimniNative; return n && n.loadProfile ? (n.loadProfile() || '') : ''; } catch { return ''; }
+};
+export const nativeSaveProfile = (json: string): void => {
+  try { const n: any = (window as any).KalimniNative; if (n && n.saveProfile) n.saveProfile(json); } catch {}
+};
+
 export function installLinkHandler(): void {
   if (typeof document === 'undefined' || (window as any).__kalimniLinks) return;
   (window as any).__kalimniLinks = true;

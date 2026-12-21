@@ -52,15 +52,15 @@ export default function VerifyPage(){
           <h1 style={{fontSize:18,margin:'0 0 14px'}}>Certificate record</h1>
           <table style={{width:'100%',borderCollapse:'collapse'}}>
             <tbody>{rows.map(([k,v])=><tr key={k}>
-              <td style={{padding:'9px 0',borderBottom:'1px solid #e7e2d6',color:'#7a8194',fontSize:10.5,letterSpacing:'1px',width:'42%',verticalAlign:'top',textAlign:'left'}}>{k}</td>
-              <td style={{padding:'9px 0',borderBottom:'1px solid #e7e2d6',fontSize:13.5,fontWeight:600,textAlign:'right'}}>{v||'—'}</td>
+              <td style={{padding:'9px 0',borderBottom:'1px solid #e7e2d6',color:'#7a8194',fontSize:10.5,letterSpacing:'1px',width:'34%',verticalAlign:'top',textAlign:'left',whiteSpace:'nowrap'}}>{k}</td>
+              <td style={{padding:'9px 0',borderBottom:'1px solid #e7e2d6',fontSize:13.5,fontWeight:600,textAlign:'right',lineHeight:1.35}}>{v||'—'}</td>
             </tr>)}</tbody>
           </table>
           <p style={{color:'#7a8194',fontSize:11.5,lineHeight:1.7,margin:'16px 0 0'}}>
             This page shows the data printed on the certificate. It is not an authenticity check.
           </p>
           <p dir="rtl" style={{color:'#8b90a0',fontSize:11.5,lineHeight:1.8,margin:'8px 0 0',textAlign:'right'}}>
-            هذي الصفحة تعرض البيانات المكتوبة في الشهادة بس — ماهياش فحص أصالة.
+            هذي الصفحة تعرض البيانات المكتوبة في الشهادة بس، ومافيش فيها فحص أصالة.
           </p>
         </div>}
     </div>

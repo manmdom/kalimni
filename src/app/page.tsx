@@ -132,8 +132,10 @@ return <>
 <div className="hx-hero">
   <p className="hx-eyebrow">{today}</p>
   <div className="hx-greet"><h1>أهلاً بيك، {name}!</h1></div>
-  <Mascot3D/>
-  <div className="hx-bubble">{heroLine}</div>
+  <div className="hx-mascot-row">
+    <Mascot3D/>
+    <div className="hx-bubble">{heroLine}</div>
+  </div>
   <div className="hx-goal">
     <div className="hx-goal-top"><span>هدف اليوم</span><b>{arNum(dailyMin)} من {arNum(goalMin)} دقيقة</b></div>
     <div className="hx-bar"><i style={{width:Math.min(100,Math.round((dailyMin/(goalMin||1))*100))+'%'}}/></div>

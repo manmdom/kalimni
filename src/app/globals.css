@@ -622,3 +622,6 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .is-app .topbar{padding-top:env(safe-area-inset-top)}
 .is-app .pdfview-bar{padding-top:calc(10px + env(safe-area-inset-top))}
 .is-app .pdfview-pages{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+
+/* the in-app PDF viewer takes the whole screen instead of navigating away */
+.pdfview-overlay{position:fixed;inset:0;z-index:90;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch}

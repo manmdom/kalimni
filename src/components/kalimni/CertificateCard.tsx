@@ -222,6 +222,7 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
       {onAchievements&&<button className="text-button cert-ach" onClick={onAchievements}>إنجازاتك</button>}
     </div>
     {msg&&<p className="muted cert-msg" role="status" aria-live="polite">{msg}</p>}
-    <p className="muted cert-hint">Downloads a PNG image you can save or share. · اضغط على الشهادة تشوفها بحجمها الكامل</p>
+    <p className="muted cert-hint" dir="ltr">Downloads a PNG image you can save or share.</p>
+    <p className="muted cert-hint" dir="rtl">اضغط على الشهادة تشوفها بحجمها الكامل.</p>
   </div>;
 }

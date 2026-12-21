@@ -77,7 +77,7 @@ const boot = `(function(){
       '<p style="margin:0 0 4px"><b>أخطاء JS:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+(errs.slice(0,6).join('\\n')||'ماكو')+'</pre>'+
       '<p style="margin:8px 0 4px"><b>ملفات فشلت:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+((failed.concat(miss)).slice(0,10).join('\\n')||'ماكو')+'</pre>'+
       '<button onclick="location.reload()" style="margin-top:12px;border:0;border-radius:10px;background:#5145d8;color:#fff;padding:10px 16px;font:inherit">أعد المحاولة</button>';
-  },8000);
+  },14000);
   // resource log: which file is still loading when the app looks stuck (shows up in logcat)
   function logRes(tag){
     var done={};performance.getEntriesByType('resource').forEach(function(r){done[r.name]=Math.round(r.duration)});

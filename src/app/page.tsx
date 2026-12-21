@@ -137,7 +137,8 @@ const bumpWeek=(field:'l'|'w'|'m',amount:number)=>{const k=dayKey(0);setWeekLog(
 const weekTotals=(()=>{let l=0,w=0,m=0;for(let i=0;i<7;i++){const v=weekLog[dayKey(i)];if(v){l+=v.l||0;w+=v.w||0;m+=v.m||0}}return {l,w,m}})();
 const srsMastered=(()=>{try{const raw=localStorage.getItem('kalimni:v1:srs-queue');if(!raw)return 0;const q=JSON.parse(raw);const arr=Array.isArray(q)?q:(q&&q.items?q.items:[]);return arr.filter((it:any)=>typeof it.dueAt==='number'&&it.dueAt>Date.now()).length}catch{return 0}})();
 const nextProgress=(()=>{const lv=levels.find(l=>l.lessons.some(x=>x.title===nextUp.title));if(!lv)return 0;const idx=lv.lessons.findIndex(x=>x.title===nextUp.title);const doneCount=lv.lessons.slice(0,Math.max(0,idx)).filter(x=>done.includes(x.title)).length;return idx<=0?0:Math.round(doneCount/idx*100)})();
-const dueLabel=(n:number)=>n===1?'عنصر واحد مستحق':n===2?'عنصرين مستحقين':n<=10?arNum(n)+' عناصر مستحقة':arNum(n)+' عنصر مستحق';
+const dueLabel=(n:number)=>n===0?'ماكو عناصر مستحقة':n===1?'عنصر واحد مستحق':n===2?'عنصرين مستحقين':n<=10?arNum(n)+' عناصر مستحقة':arNum(n)+' عنصر مستحق';
+const countLabel=(n:number,one:string,two:string,few:string,many:string)=>n===0?many:n===1?one:n===2?two:n<=10?arNum(n)+' '+few:arNum(n)+' '+many;
 const missions=mounted?getDailyMissions():[];
 const missionsDone=missions.filter(m=>m.completed).length;
 const dueSrs=mounted?getDueSrsItems():[];
@@ -211,7 +212,7 @@ return <>
       <div className="hx-word-actions"><button onClick={()=>speak(wod.english)}>🔊 اسمع</button><button onClick={()=>setModal('wordquiz')}>اختبر نفسك</button></div></>:<p>—</p>}
   </div>
   <button className="hx-card hx-review" onClick={()=>setModal('review')}>
-    <b>{arNum(dueCount)}</b><span>عناصر مستحقة للمراجعة</span><small className="hx-review-mastered">متقن: {arNum(srsMastered)}</small><em>ابدأ المراجعة ←</em>
+    <b>{arNum(dueCount)}</b><span>{countLabel(dueCount,'عنصر مستحق','عنصرين مستحقين','عناصر مستحقة','عنصر مستحق')} للمراجعة</span><small className="hx-review-mastered">متقن: {arNum(srsMastered)}</small><em>ابدأ المراجعة ←</em>
   </button>
 </div>
 <div className="hx-card">

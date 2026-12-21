@@ -469,3 +469,27 @@ footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted cur
 .app.dark .hx-bubble-live{background:linear-gradient(180deg,#2b3150,#262c46)}
 @keyframes hx-bubble-in{from{transform:translateY(3px) scale(.985);opacity:.4}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion: reduce){.hx-bubble-live{animation:none}}
+
+/* ---- type scale, contrast and surface tokens (round-2 items 9 and 10) ---- */
+:root{--r-sm:10px;--r-md:14px;--r-lg:20px;--sh-1:0 4px 14px rgba(30,40,80,.06);--sh-2:0 14px 34px rgba(30,40,80,.12)}
+.page-heading h1,.welcome h1{font-size:24px}
+.modal h2,.lesson-modal h2,.done-modal h2,.hx-sheet h2{font-size:18px}
+.section-head h2,.section-head h3,.task-heading h2,.quiz-card h3{font-size:14px}
+@media(max-width:600px){.page-heading h1,.welcome h1{font-size:22px}.modal h2,.lesson-modal h2{font-size:16px}}
+/* small text: bigger and darker so it clears 4.5:1 on the light surface */
+.stat-card small,.continue-info small,.task-info small,.lesson-info small,.badge small,.week-day,.ring-inner small,.goal-card>p,.scenario small,.card-top,.card-hint,.speed,.answer-hint,.unlock-note,.storage-note,.hx-stat small,.hx-week-item,.hx-goal-foot,.hx-eyebrow,.muted,.profile-mini small,.nav-label,.sidebar-foot button,footer,.tag,.chip{font-size:11px}
+.stat-card small,.continue-info small,.task-info small,.lesson-info small,.badge small,.week-day,.goal-card>p,.scenario small,.card-top,.card-hint,.speed,.answer-hint,.unlock-note,.hx-goal-foot,.hx-eyebrow,.muted,.profile-mini small,.sidebar-foot button,footer{color:#5f6880}
+.badge small,.card-hint,.speed,.answer-hint{color:#5f6880}
+.app.dark .stat-card small,.app.dark .continue-info small,.app.dark .task-info small,.app.dark .lesson-info small,.app.dark .badge small,.app.dark .week-day,.app.dark .muted,.app.dark footer,.app.dark .hx-goal-foot,.app.dark .hx-eyebrow{color:#b9c0d2}
+.nav-link.active{background:#e9e6ff;color:#4034c4}
+.tag{color:#4b40c4;background:#ece9ff}
+.sidebar{overflow-y:auto}
+.sidebar-bottom{position:sticky;bottom:0;background:var(--surface);padding-bottom:8px;margin-top:auto}
+footer .credit a,.credit{color:#4f479f}
+.hx-stat,.hx-card,.stat-card,.lesson-list,.quiz-card,.flashcard{border-radius:var(--r-md)}
+.modal{border-radius:var(--r-lg)}
+.primary-btn,.answer-option,.name-input{border-radius:var(--r-sm)}
+.hx-greet h1{font-size:24px}
+@media(max-width:600px){.hx-greet h1{font-size:22px}}
+.hx-mascot-row{margin-bottom:8px}
+.hx-goal{position:relative;z-index:2}

@@ -23,11 +23,8 @@ export const metadata: Metadata = {
     ],
   },
   icons: {
-    icon: [
-      { url: `${base}/icons/favicon-32.png`, sizes: '32x32', type: 'image/png' },
-      { url: `${base}/icons/icon-192.png`, sizes: '192x192', type: 'image/png' },
-      { url: `${base}/icons/icon-512.png`, sizes: '512x512', type: 'image/png' },
-    ],
+    // one icon: the webview asked for the same three files four times over on every launch
+    icon: [{ url: `${base}/icons/favicon-32.png`, sizes: '32x32', type: 'image/png' }],
     apple: [{ url: `${base}/icons/apple-touch-icon-180.png`, sizes: '180x180', type: 'image/png' }],
   },
 };
@@ -59,6 +56,7 @@ const boot = `(function(){
   setTimeout(function(){
     var mounted=!!document.querySelector('.app');
     if(mounted){hide();return}
+    if(document.querySelector('[data-nf]')){ hide(); return }
     var box=document.getElementById('boot-fail');
     if(!box){
       box=document.createElement('div');box.id='boot-fail';
@@ -84,7 +82,26 @@ const boot = `(function(){
   }
   setTimeout(function(){logRes('t3')},3000);
   setTimeout(function(){logRes('t8')},8000);
-  if(!${IS_APP}&&'serviceWorker' in navigator){
+  // the app has no service worker at all: an old one left in the webview cache served stale
+  // pages and froze every launch after the first. Clear whatever an earlier build left behind.
+  if(${IS_APP}){
+    try{
+      if('serviceWorker' in navigator){
+        navigator.serviceWorker.getRegistrations().then(function(rs){
+          rs.forEach(function(r){ try{ r.unregister(); }catch(e){} });
+          console.log('[KALIMNI sw] '+rs.length+' registrations, unregistered');
+        }).catch(function(){});
+      }
+    }catch(e){}
+    try{
+      if(window.caches&&caches.keys){
+        caches.keys().then(function(ks){
+          ks.forEach(function(k){ try{ caches.delete(k); }catch(e){} });
+          console.log('[KALIMNI caches] '+ks.length+' cleared');
+        }).catch(function(){});
+      }
+    }catch(e){}
+  } else if('serviceWorker' in navigator){
     window.addEventListener('load',function(){
       navigator.serviceWorker.register('${base}/sw.js',{scope:'${base}/',updateViaCache:'none'}).catch(function(){});
     });

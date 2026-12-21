@@ -2,9 +2,9 @@
 2:I[9766,[],""]
 3:I[8924,[],""]
 7:I[7150,[],""]
-:HL["/kalimni/_next/static/css/9d8bca3da241b4bb.css","style"]
+:HL["/kalimni/_next/static/css/1fdb7d719ae76431.css","style"]
 :HL["/kalimni/_next/static/css/600c1062596cee7d.css","style"]
-4:Tf02,(function(){
+4:T126a,(function(){
   var l=document.getElementById('launch');
   var keep=/[?&]splash=1/.test(location.search);
   var failed=[];var errs=[];
@@ -24,6 +24,7 @@
   setTimeout(function(){
     var mounted=!!document.querySelector('.app');
     if(mounted){hide();return}
+    if(document.querySelector('[data-nf]')){ hide(); return }
     var box=document.getElementById('boot-fail');
     if(!box){
       box=document.createElement('div');box.id='boot-fail';
@@ -49,14 +50,33 @@
   }
   setTimeout(function(){logRes('t3')},3000);
   setTimeout(function(){logRes('t8')},8000);
-  if(!false&&'serviceWorker' in navigator){
+  // the app has no service worker at all: an old one left in the webview cache served stale
+  // pages and froze every launch after the first. Clear whatever an earlier build left behind.
+  if(false){
+    try{
+      if('serviceWorker' in navigator){
+        navigator.serviceWorker.getRegistrations().then(function(rs){
+          rs.forEach(function(r){ try{ r.unregister(); }catch(e){} });
+          console.log('[KALIMNI sw] '+rs.length+' registrations, unregistered');
+        }).catch(function(){});
+      }
+    }catch(e){}
+    try{
+      if(window.caches&&caches.keys){
+        caches.keys().then(function(ks){
+          ks.forEach(function(k){ try{ caches.delete(k); }catch(e){} });
+          console.log('[KALIMNI caches] '+ks.length+' cleared');
+        }).catch(function(){});
+      }
+    }catch(e){}
+  } else if('serviceWorker' in navigator){
     window.addEventListener('load',function(){
       navigator.serviceWorker.register('/kalimni/sw.js',{scope:'/kalimni/',updateViaCache:'none'}).catch(function(){});
     });
   }
-})();0:{"P":null,"b":"xVS0MtayxhZY20L_0oey8","p":"/kalimni","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kalimni/_next/static/css/9d8bca3da241b4bb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","children":["$","body",null,{"children":[["$","div",null,{"id":"launch","className":"launch","aria-hidden":"true","children":["$","div",null,{"className":"launch-inner","children":[["$","div",null,{"className":"launch-word","children":"كَلِّمْني"}],["$","div",null,{"className":"launch-tag","children":"ENGLISH, YOUR WAY"}],["$","div",null,{"className":"launch-bar","children":["$","i",null,{}]}]]}]}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}]]}]}]]}],{"children":["__PAGE__","$L5",{},null,false]},null,false],"$L6",false]],"m":"$undefined","G":["$7",[]],"s":false,"S":true}
+})();0:{"P":null,"b":"LrbKujzzQ0GlpRU_1b-mD","p":"/kalimni","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kalimni/_next/static/css/1fdb7d719ae76431.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","children":["$","body",null,{"children":[["$","div",null,{"id":"launch","className":"launch","aria-hidden":"true","children":["$","div",null,{"className":"launch-inner","children":[["$","div",null,{"className":"launch-word","children":"كَلِّمْني"}],["$","div",null,{"className":"launch-tag","children":"ENGLISH, YOUR WAY"}],["$","div",null,{"className":"launch-bar","children":["$","i",null,{}]}]]}]}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"data-nf":"1","dir":"rtl","style":{"minHeight":"100vh","display":"grid","placeItems":"center","padding":"24px","background":"var(--bg)","color":"var(--ink)"},"children":["$","div",null,{"style":{"textAlign":"center","maxWidth":"420px"},"children":[["$","div",null,{"style":{"width":"64px","height":"64px","margin":"0 auto","borderRadius":"20px","background":"linear-gradient(145deg,#6459e6,#4438c3)","color":"#fff","display":"grid","placeItems":"center","fontSize":"30px","fontWeight":700,"boxShadow":"0 8px 20px rgba(81,69,216,.28)"},"children":"ك"}],["$","p",null,{"style":{"margin":"18px 0 0","fontSize":"12px","letterSpacing":"1px","color":"var(--muted)","fontFamily":"Inter, sans-serif"},"children":"404"}],["$","h1",null,{"style":{"margin":"6px 0 8px","fontSize":"23px","fontWeight":700},"children":"ما لقيناش الصفحة"}],["$","p",null,{"style":{"margin":"0 0 22px","fontSize":"13px","lineHeight":1.9,"color":"var(--muted)"},"children":"يمكن الرابط قديم ولا مكتوب بالغلط. كل دروسك وتقدمك مازالوا في مكانهم."}],["$","a",null,{"href":"/kalimni/","style":{"display":"inline-flex","alignItems":"center","justifyContent":"center","gap":"8px","minHeight":"46px","padding":"0 22px","borderRadius":"12px","background":"var(--primary)","color":"#fff","fontWeight":700,"fontSize":"13px","textDecoration":"none"},"children":"ارجع للرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}]]}]}]]}],{"children":["__PAGE__","$L5",{},null,false]},null,false],"$L6",false]],"m":"$undefined","G":["$7",[]],"s":false,"S":true}
 8:I[1959,[],"ClientPageRoot"]
-9:I[867,["887","static/chunks/887-75ed236ab0618edb.js","974","static/chunks/app/page-92975bfe865a2305.js"],"default"]
+9:I[867,["887","static/chunks/887-75ed236ab0618edb.js","974","static/chunks/app/page-716dbec3bcd13e30.js"],"default"]
 c:I[4431,[],"OutletBoundary"]
 e:I[5278,[],"AsyncMetadataOutlet"]
 10:I[4431,[],"ViewportBoundary"]
@@ -69,5 +89,5 @@ b:"$5:props:children:0:props:params"
 11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f7f8fc"}]]
 d:null
 15:I[622,[],"IconMark"]
-f:{"metadata":[["$","title","0",{"children":"كَلِّمْني | تعلّم الإنجليزية"}],["$","meta","1",{"name":"description","content":"تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية."}],["$","meta","2",{"name":"application-name","content":"كَلِّمْني"}],["$","link","3",{"rel":"manifest","href":"/kalimni/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"كَلِّمْني"}],["$","link","6",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","7",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","8",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","9",{"href":"/kalimni/splash/splash-1284x2778.png","media":"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","10",{"href":"/kalimni/splash/splash-1284x2778.png","media":"(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","11",{"href":"/kalimni/splash/splash-1125x2436.png","media":"(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","13",{"rel":"icon","href":"/kalimni/icons/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","14",{"rel":"icon","href":"/kalimni/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","15",{"rel":"icon","href":"/kalimni/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/kalimni/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}],["$","$L15","17",{}]],"error":null,"digest":"$undefined"}
+f:{"metadata":[["$","title","0",{"children":"كَلِّمْني | تعلّم الإنجليزية"}],["$","meta","1",{"name":"description","content":"تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية."}],["$","meta","2",{"name":"application-name","content":"كَلِّمْني"}],["$","link","3",{"rel":"manifest","href":"/kalimni/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"كَلِّمْني"}],["$","link","6",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","7",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","8",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","9",{"href":"/kalimni/splash/splash-1284x2778.png","media":"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","10",{"href":"/kalimni/splash/splash-1284x2778.png","media":"(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","11",{"href":"/kalimni/splash/splash-1125x2436.png","media":"(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","13",{"rel":"icon","href":"/kalimni/icons/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/kalimni/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}],["$","$L15","15",{}]],"error":null,"digest":"$undefined"}
 14:"$f:metadata"

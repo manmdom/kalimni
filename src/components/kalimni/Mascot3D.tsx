@@ -1,12 +1,16 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 
-import { BASE } from '../../app/base';
+import { BASE, IS_APP } from '../../app/base';
 import { MascotMotion, findMascotBones } from './mascotMotion';
 import type { MascotState } from './mascotBus';
 const GLB=BASE+'/models/kallimni-bunny.glb';
 const POSTER=BASE+'/models/bunny-hero.png';
 const SIZE=184;
+
+// every step of the 3D start-up is logged to logcat (via the native bridge) so a device that
+// stalls on WebGL says exactly where it stopped instead of just showing a splash
+const nlog=(m:string)=>{try{console.log('[KALIMNI] '+m)}catch{}try{const n:any=(window as any).KalimniNative;if(n&&typeof n.log==='function')n.log(m)}catch{}};
 
 // clip per state; several states share a clip at a different speed
 const CLIP:Record<string,string>={
@@ -24,11 +28,20 @@ export function Mascot3D(){
   const [ready,setReady]=useState(false);
 
   useEffect(()=>{
-    const hostEl=host.current, canvas=canvasRef.current;
-    if(!hostEl||!canvas) return;
+    const hostEl=host.current;
+    if(!hostEl) return;
     const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canWebGL=(()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch{return false}})();
-    if(reduce||!canWebGL){setPoster(true);return}
+    if(reduce||!canWebGL){nlog('mascot poster: no webgl');setPoster(true);return}
+    // a software GL driver renders the model at a crawl and can freeze the page for a minute:
+    // the still frame of the same character is the honest choice there
+    const gpu=(()=>{try{const c=document.createElement('canvas');const g:any=c.getContext('webgl2')||c.getContext('webgl');const d=g&&g.getExtension('WEBGL_debug_renderer_info');return d?String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||''):''}catch{return ''}})();
+    const software=/swiftshader|software|llvmpipe|lavapipe/i.test(gpu);
+    nlog('mascot gpu: '+(gpu||'unknown'));
+    if(software){nlog('mascot poster: software renderer');setPoster(true);return}
+    // in the app the model only starts when the learner taps the character, so the first screen
+    // can never wait on WebGL (add ?mascot3d=1 to force it on)
+    const auto3d=!IS_APP||/[?&]mascot3d=1/.test(location.search);
 
     let disposed=false, raf=0, mixer:any=null, actions:any={}, current:any=null, state='idle';
     let scene:any, camera:any, renderer:any, root:any, grp:any, clock:any, backTimer:any=0;
@@ -67,7 +80,11 @@ export function Mascot3D(){
     const poke=()=>{ motion&&motion.hop(); go('greet'); };
 
     const boot=()=>{
-      if(disposed||started) return; started=true;
+      if(disposed||started) return;
+      const canvas=canvasRef.current;
+      if(!canvas){ nlog('mascot fail: no canvas'); return; }
+      started=true;
+      nlog('glb start');
       import('three').then(async(THREE)=>{
         const {GLTFLoader}=await import('three/examples/jsm/loaders/GLTFLoader.js');
         if(disposed) return;
@@ -110,6 +127,7 @@ export function Mascot3D(){
           play(CLIP.idle,0);
           hostEl.classList.add('loaded');
           setReady(true);
+          nlog('glb ready');
           // greeting waits until the page is quiet, never during first paint
           setTimeout(()=>{ if(!disposed&&state==='idle') go('greet'); },900);
 
@@ -125,6 +143,7 @@ export function Mascot3D(){
               grp.position.y=Math.sin(clockT*1.4)*0.004+(motion?motion.popHeight():0);
             }
             renderer.render(scene,camera);
+            if(!(window as any).__kalimniFrame){ (window as any).__kalimniFrame=1; nlog('glb frame'); }
             // adaptive quality: if the device cannot hold ~40fps, drop the extras
             fpsT+=dt; fpsN++;
             if(fpsT>1.6){
@@ -134,8 +153,8 @@ export function Mascot3D(){
           };
           tick=loop;
           loop();
-        },undefined,()=>{ if(!disposed) setPoster(true); });
-      }).catch(()=>{ if(!disposed) setPoster(true); });
+        },undefined,()=>{ nlog('glb fail'); if(!disposed) setPoster(true); });
+      }).catch((e:any)=>{ nlog('glb fail: '+(e&&e.message||e)); if(!disposed) setPoster(true); });
     };
 
     // start after the page is interactive and the mascot is near the viewport
@@ -145,7 +164,8 @@ export function Mascot3D(){
     };
     const afterLoad=()=>{ if(document.readyState==='complete') startWhenQuiet(); else window.addEventListener('load',startWhenQuiet,{once:true}); };
     let io:any=null;
-    if('IntersectionObserver' in window){
+    if(!auto3d){ setPoster(true); }
+    else if('IntersectionObserver' in window){
       io=new IntersectionObserver(es=>{ if(es.some((x:any)=>x.isIntersecting)){ io.disconnect(); afterLoad(); } },{rootMargin:'120px'});
       io.observe(hostEl);
     } else afterLoad();
@@ -161,7 +181,8 @@ export function Mascot3D(){
     const onMood=(e:any)=>{ const m=e&&e.detail&&e.detail.mood; if(m==='happy') go('cheer'); else if(m==='sad') go('oops'); };
     const onTalk=(e:any)=>{ const on=!!(e&&e.detail&&e.detail.on); if(on) go('talk'); else go(idleState()); };
     const onNet=()=>{ if(state!=='talk') go(idleState()); };
-    const onClick=()=>{ if(!poster) poke(); };
+    const startOnTap=()=>{ if(started||disposed) return; nlog('mascot tap: starting 3d'); setPoster(false); setTimeout(()=>boot(),60); };
+    const onClick=()=>{ if(!auto3d&&!started){ startOnTap(); return } if(!poster) poke(); };
     // lean with the page: the character reacts to scrolling instead of looping
     let lastScrollY=-1;
     const onScroll=()=>{

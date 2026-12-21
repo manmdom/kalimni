@@ -439,7 +439,6 @@ footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted cur
 .app.dark .modal::-webkit-scrollbar-thumb{background:#3a3f57}
 .modal::-webkit-scrollbar{width:6px}
 .modal::-webkit-scrollbar-thumb{background:#cfd3e2;border-radius:99px}
-.modal:has(.lesson-modal),.modal:has(.prod){padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 .icon-button{min-width:44px;min-height:44px;display:inline-grid;place-items:center}
 .top-avatar{width:44px;height:44px}
 .text-button{min-height:44px;align-items:center}
@@ -545,3 +544,41 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 @media(min-width:821px){.sidebar{padding-top:12px;padding-bottom:10px;scrollbar-width:thin}.sidebar .brand{padding-bottom:10px}.sidebar .profile-mini{margin-bottom:10px}.sidebar .sidebar-promo{margin-bottom:8px;padding:12px}.sidebar nav{gap:3px}}
 .lesson-actions .primary-btn{min-height:44px}
 .page-content .lesson-actions{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+.dark .word-main{color:var(--ink,#eef0f8)}
+.dark .crumb{color:#b8c0d4}
+.dark .crumb b{color:#e6e9f2}
+.dark .hx-done{color:#86efac}
+
+/* launch prep: the audio unpacks in the background on first launch only */
+.media-prep{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:70;background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:0 8px 22px rgba(30,40,80,.14);padding:7px 14px 8px;min-width:158px;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--primary);pointer-events:none}
+.media-prep-bar{width:100%;height:3px;border-radius:99px;background:#eceafd;overflow:hidden}
+.media-prep-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--primary),#6f63ff);transition:width .4s ease}
+.dark .media-prep{background:var(--surface);border-color:var(--line);color:#b9b2ff;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.dark .media-prep-bar{background:#302d56}
+
+/* ---- round 4: sidebar must not cover the nav, confirm bar must not cover text, contrast ---- */
+.sidebar nav{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.sidebar-bottom{flex:0 0 auto}
+@media(max-height:740px){.sidebar-promo{display:none}}
+.modal:has(.lesson-modal),.modal:has(.prod){padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.lesson-actions{bottom:0;margin:0 -24px;position:sticky}
+@media(max-width:600px){.lesson-actions{bottom:0;margin:0 -17px}}
+.dark .lesson-actions{background:var(--surface);border-color:var(--line)}
+/* contrast: locked lesson rows, locked badges, crumbs, labels */
+.locked-row .lesson-meta,.locked-row .lesson-info small{color:#5d6779;opacity:1}
+.locked-row .lesson-index{color:#5d6779;border-color:#d7dbe6}
+.dark .locked-row .lesson-meta,.dark .locked-row .lesson-info small,.dark .locked-row .lesson-index{color:#a9b1c4}
+.badge:not(.earned){opacity:.72}
+.badge small{color:#5d6779}
+.dark .badge small{color:#a9b1c4}
+.crumb{color:#5d6779}
+.crumb b{color:#39435a}
+.dark .crumb{color:#c3cad9}
+.dark .crumb b{color:#eef0f8}
+.nav-label{color:#5d6779}
+.eyebrow{color:#5d6779}
+.task-info small,.stat-card small,.card-top,.ring-inner small,.week-day,.goal-card>p{color:#5d6779}
+.top-xp small{color:#8a6a2a}
+.dark .top-xp small{color:#e0c58a}
+.muted{color:#6f7889}
+.dark .muted{color:#b3bbcd}

@@ -5,6 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? walk(path.join(d, e.name)) : 1), 0);
+const size = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? size(path.join(d, e.name)) : fs.statSync(path.join(d, e.name)).size), 0);
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'out');
 const dest = path.join(root, 'out-app');
@@ -23,17 +25,28 @@ if (fs.existsSync(audioSrc)) fs.cpSync(audioSrc, path.join(dest, 'audio'), { rec
 // no service worker inside the app: everything is already on disk
 fs.rmSync(path.join(dest, 'sw.js'), { force: true });
 
-// audio + PDFs ship as one media.zip that the app unpacks on first launch: the Capacitor
-// local server stalls when it has to serve thousands of files, so only the shell stays in assets.
-const mediaZip = path.join(root, 'media.zip');
-fs.rmSync(mediaZip, { force: true });
-const mediaDirs = ['audio', 'pdf'].filter((d) => fs.existsSync(path.join(dest, d)));
-if (mediaDirs.length) {
-  const zipArgs = mediaDirs.map((d) => `'${d}'`).join(' ');
-  execSync(`zip -r -q -X -0 '${mediaZip}' ${zipArgs}`, { cwd: dest, stdio: 'inherit' });
-  for (const d of mediaDirs) fs.rmSync(path.join(dest, d), { recursive: true, force: true });
-  console.log('media.zip:', (fs.statSync(mediaZip).size / 1048576).toFixed(1), 'MB');
+// audio + PDFs ship as two zips: the PDFs unpack first (fast, gives the launch screen a
+// real percentage) and the audio unpacks in the background once the app has painted, so the
+// first screen is never blocked by 5700 files. The Capacitor local server stalls on that many
+// assets, so only the shell stays in assets/public.
+fs.rmSync(path.join(root, 'media.zip'), { force: true });
+const mediaGroups = [
+  { zip: 'media-pdf.zip', dir: 'pdf', key: 'pdf' },
+  { zip: 'media-audio.zip', dir: 'audio', key: 'audio' },
+];
+const manifest = {};
+for (const g of mediaGroups) {
+  const zipPath = path.join(root, g.zip);
+  fs.rmSync(zipPath, { force: true });
+  const src = path.join(dest, g.dir);
+  if (!fs.existsSync(src)) continue;
+  const count = walk(src);
+  manifest[g.key] = count;
+  execSync(`zip -r -q -X -0 '${zipPath}' '${g.dir}'`, { cwd: dest, stdio: 'inherit' });
+  fs.rmSync(src, { recursive: true, force: true });
+  console.log(g.zip + ':', (fs.statSync(zipPath).size / 1048576).toFixed(1), 'MB,', count, 'files');
 }
+fs.writeFileSync(path.join(dest, 'media-manifest.json'), JSON.stringify(manifest));
 
 // fonts are referenced absolutely from the css; in the app the bundle is the root
 const cssDir = path.join(dest, '_next', 'static', 'css');
@@ -45,6 +58,4 @@ for (const f of fs.readdirSync(cssDir)) {
   if (after !== before) fs.writeFileSync(p, after);
 }
 
-const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? walk(path.join(d, e.name)) : 1), 0);
-const size = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? size(path.join(d, e.name)) : fs.statSync(path.join(d, e.name)).size), 0);
 console.log('out-app ready:', walk(dest), 'files,', (size(dest) / 1048576).toFixed(1), 'MB');

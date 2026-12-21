@@ -167,3 +167,23 @@ export function mediaReady(): boolean {
   if (!isNative() || !n || typeof n.mediaReady !== 'function') return true;
   try { return !!n.mediaReady(); } catch { return true; }
 }
+
+// The PDFs unpack before the app opens; the audio unpacks in the background after the first
+// paint. The app polls this so it can show "تجهيز الصوت 47%" while that happens.
+export type MediaPrep = { core: boolean; audio: boolean; pct: number };
+export function mediaPrep(): MediaPrep {
+  const n: any = (window as any).KalimniNative;
+  if (!isNative() || !n || typeof n.mediaState !== 'function') return { core: true, audio: true, pct: 100 };
+  try {
+    const s = JSON.parse(n.mediaState());
+    return { core: !!s.core, audio: !!s.audio, pct: Math.max(0, Math.min(100, Number(s.pct) || 0)) };
+  } catch {
+    return { core: true, audio: true, pct: 100 };
+  }
+}
+// Tells the native launch screen that the first frame is on screen.
+export function notifyUiReady(): void {
+  const n: any = (window as any).KalimniNative;
+  if (!n || typeof n.uiReady !== 'function') return;
+  try { n.uiReady(); } catch {}
+}

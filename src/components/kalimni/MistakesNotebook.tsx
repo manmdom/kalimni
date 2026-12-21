@@ -17,7 +17,7 @@ type MistakeFilter = "all" | "active" | "mastered";
 const FILTERS: Array<{ id: MistakeFilter; label: string }> = [
   { id: "all", label: "الكل" },
   { id: "active", label: "مازال نراجعها" },
-  { id: "mastered", label: "تقنتها" },
+  { id: "mastered", label: "ضبطتها" },
 ];
 
 export function MistakesNotebook() {
@@ -48,7 +48,7 @@ export function MistakesNotebook() {
           </p>
           <p>
             عندك <strong>{formatNumber(activeCount)}</strong>{" "}
-            {activeCount === 1 ? "خطأ مازال" : "أخطاء مازالت"} للمراجعة.
+            {activeCount === 1 ? "غلطة مازالت" : "غلطات مازالت"} للمراجعة.
           </p>
         </div>
       </header>
@@ -92,7 +92,7 @@ export function MistakesNotebook() {
                   <span className={styles.tag}>
                     {mistake.source === "placement-test"
                       ? "اختبار تحديد المستوى"
-                      : "واجب درس"}
+                      : "واجب الدرس"}
                   </span>
 
                   <p className={styles.answerLine}>
@@ -133,7 +133,7 @@ export function MistakesNotebook() {
                         setMistakeMastered(mistake.id, !mistake.mastered)
                       }
                     >
-                      {mistake.mastered ? "رجّعها للمراجعة" : "تقنتها"}
+                      {mistake.mastered ? "رجّعها للمراجعة" : "ضبطتها"}
                     </button>
                     <button
                       type="button"

@@ -196,16 +196,16 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
       if(nb&&typeof nb.saveFile==='function'){
         let ok=false;
         try{ok=nb.saveFile('kalimni-certificate-'+level+'.png',(png.split(',')[1]||''),'image/png',true)===true}catch{ok=false}
-        setMsg(ok?'حفظنا الشهادة في مجلد التنزيلات':'ما قدرناش نحفظ الشهادة في التنزيلات');
+        setMsg(ok?'حفظنا الشهادة في مجلد التنزيلات.':'ما قدرناش نحفظوا الشهادة في التنزيلات.');
       }else{
         const a=document.createElement('a');
         a.download='kalimni-certificate-'+level+'.png';
         a.href=png;
         a.click();
-        setMsg('تحمّلت الشهادة كصورة PNG');
+        setMsg('حمّلنا الشهادة كصورة PNG.');
       }
     }catch{
-      setMsg('ما قدرناش نصدّروا الصورة، جرّب مرة ثانية');
+      setMsg('ما قدرناش نصدروا الصورة، عاود جرّب.');
     }finally{
       setBusy(false);
     }
@@ -215,7 +215,7 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
       <div className="cert-fresh-top">{fresh.title}</div>
       <div className="cert-fresh-sub">{fresh.sub}</div>
     </div>}
-    <div className="cert-frame" onClick={()=>setZoom(true)} role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')setZoom(true)}} aria-label="اعرض الشهادة بالحجم الكامل" dangerouslySetInnerHTML={{__html:svg}}/>
+    <div className="cert-frame" onClick={()=>setZoom(true)} role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')setZoom(true)}} aria-label="شوف الشهادة بالحجم الكامل" dangerouslySetInnerHTML={{__html:svg}}/>
     {zoom&&<div className="cert-zoom" onClick={()=>setZoom(false)} role="dialog" aria-modal="true" aria-label="الشهادة بالحجم الكامل"><div className="cert-zoom-inner" dangerouslySetInnerHTML={{__html:svg}}/></div>}
     <div className="cert-actions">
       <button className="primary-btn" onClick={save} disabled={busy}>{busy?'…':'Save certificate'}</button>
@@ -223,6 +223,6 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
     </div>
     {msg&&<p className="muted cert-msg" role="status" aria-live="polite">{msg}</p>}
     <p className="muted cert-hint" dir="ltr">Downloads a PNG image you can save or share.</p>
-    <p className="muted cert-hint" dir="rtl">اضغط على الشهادة تشوفها بحجمها الكامل.</p>
+    <p className="muted cert-hint" dir="rtl">اضغط على الشهادة باش تشوفها بالحجم الكامل.</p>
   </div>;
 }

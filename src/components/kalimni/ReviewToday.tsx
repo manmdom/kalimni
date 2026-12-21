@@ -35,7 +35,7 @@ export function ReviewToday() {
         <header className={styles.header}>
           <div>
             <h1 className={styles.greeting}>مراجعة اليوم</h1>
-            <p className={styles.subtitle}>جارٍ تحميل مراجعتك…</p>
+            <p className={styles.subtitle}>قاعدين نحملوا مراجعتك…</p>
           </div>
         </header>
       </main>
@@ -85,7 +85,7 @@ export function ReviewToday() {
           </ul>
         ) : (
           <div className={styles.empty}>
-            <p>مافيش عناصر مستحقة توا. أحسنت!</p>
+            <p>مافيش حاجة تراجعها توا. برافو عليك!</p>
             {nextUpcoming ? (
               <p>
                 المراجعة الجاية بتاريخ{" "}
@@ -95,7 +95,7 @@ export function ReviewToday() {
                 .
               </p>
             ) : (
-              <p>زيد كلمات من الدروس باش تبدأ قائمة المراجعة.</p>
+              <p>ضيف كلمات من الدروس باش تبدا قائمة المراجعة.</p>
             )}
           </div>
         )}
@@ -136,7 +136,7 @@ export function ReviewToday() {
           <div
             className={styles.actions}
             role="group"
-            aria-label="قيّم تذكّرك لهذا العنصر"
+            aria-label="اختار قداش تتذكر الحاجة هذي."
           >
             <button
               type="button"

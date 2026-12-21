@@ -81,10 +81,10 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
     const id = (file.split('/').pop() || 'lesson').replace(/\.pdf$/, '');
     if (isNative()) {
       await refreshOffline();
-      if (offlineLeft() <= 0) { setSaved('وصلت للحد الأقصى للتحميلات الأوفلاين. امسح واحد من «المحمّل» وجرّب تاني.'); return; }
+      if (offlineLeft() <= 0) { setSaved('وصلت للحد الأقصى من التحميلات من غير نت. امسح ملف من «المحمّل» وعاود جرّب.'); return; }
       try {
         await savePdfOffline(file, id, title);
-        setSaved('تم الحفظ في مساحة التطبيق — يبقى متاح بلا نت من «المحمّل».');
+        setSaved('حفظناه في مساحة التطبيق — وتقدر تفتحه من «المحمّل» من غير نت.');
       } catch (e: any) {
         setSaved('ما قدرناش نحفظوه: ' + (e && e.message ? e.message : 'خطأ'));
       }
@@ -96,7 +96,7 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
     document.body.appendChild(a);
     a.click();
     a.remove();
-    setSaved('نزّلنا الملف على جهازك.');
+    setSaved('حمّلنا الملف على جهازك.');
   };
 
   return (
@@ -109,10 +109,10 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
       {saved && <p className="pdfview-note">{saved}</p>}
       {status && <p className="pdfview-status">{status}</p>}
       {failed && <div className="pdfview-fail" role="alert">
-        <b>ما قدرناش نفتح الـPDF</b>
+        <b>ما قدرناش نفتحوا ملف الـPDF.</b>
         <p>{failed}</p>
         <div className="pdfview-fail-actions">
-          <button className="primary-btn" onClick={() => { setFailed(''); setStatus('جاري تحميل الملف…'); setAttempt(attempt + 1); }}>أعد المحاولة</button>
+          <button className="primary-btn" onClick={() => { setFailed(''); setStatus('جاري تحميل الملف…'); setAttempt(attempt + 1); }}>عاود المحاولة</button>
           <button className="text-button" onClick={save}>حمّل الملف</button>
           <button className="text-button" onClick={onClose}>رجوع</button>
         </div>

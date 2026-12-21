@@ -36,7 +36,7 @@ export function WordOfDay({ vocabulary }: WordOfDayProps) {
         <h2 id="word-of-day-title" className={styles.cardTitle}>
           كلمة اليوم
         </h2>
-        <p className={styles.empty}>ما فيش كلمات متاحة توا.</p>
+        <p className={styles.empty}>مافيش كلمات متاحة توا.</p>
       </section>
     );
   }
@@ -115,14 +115,14 @@ export function WordOfDay({ vocabulary }: WordOfDayProps) {
           onClick={addToReview}
           disabled={queued}
         >
-          {queued ? "موجودة في المراجعة" : "زيدها للمراجعة"}
+          {queued ? "موجودة في قائمة المراجعة" : "ضيفها للمراجعة"}
         </button>
       </div>
 
       {options.length === 4 ? (
         <>
           <h3 className={styles.cardTitle}>شن معناها؟</h3>
-          <div className={styles.quizGrid} role="group" aria-label="خيارات معنى الكلمة">
+          <div className={styles.quizGrid} role="group" aria-label="اختيارات معنى الكلمة">
             {options.map((option) => {
               const isSelected = selectedId === option.id;
               const isCorrect = option.id === word.id;
@@ -152,7 +152,7 @@ export function WordOfDay({ vocabulary }: WordOfDayProps) {
           {selectedId ? (
             <p className={styles.feedback} role="status">
               {answeredCorrectly
-                ? "صح، أحسنت! 🎉"
+                ? "صح! برافو عليك! 🎉"
                 : `مش هذي. المعنى الصحيح هو: ${word.arabic}`}
             </p>
           ) : null}

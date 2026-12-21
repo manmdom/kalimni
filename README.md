@@ -16,7 +16,7 @@ Open http://localhost:3000. `npm run build` runs the production TypeScript/build
 ## Current implementation and boundaries
 
 - Learner progress and display name persist in this browser using localStorage. This is a single-device demo persistence layer, not account authentication or a cloud database.
-- English audio playback uses the browser's built-in `speechSynthesis` voice (English-US requested); availability and voice quality depend on the browser/device. No audio files or external speech service are bundled.
+- English audio is recorded, not synthesised: 5,713 mp3 clips live in `audio/` (one per sentence) and play through an `Audio` element. `speechSynthesis` is only a fallback when a clip is missing, and there is no external speech service.
 - “Try the role” currently provides the dialogue practice view; it does not record or score microphone speech.
 - The curriculum contains 30 lesson nodes and a practical MVP-sized set of vocab/dialogue/listening items. It remains far smaller than the requested 300+ vocabulary entries and broad fully authored curriculum.
 - The dashboard tabs are deliberately implemented as in-app sections so the built experience can be clicked through without dead links. This MVP is not a complete implementation of every route in the master specification.
@@ -24,7 +24,7 @@ Open http://localhost:3000. `npm run build` runs the production TypeScript/build
 
 ## Export
 
-A source archive can be created from the project root with `zip -r kalimni-project.zip . -x 'node_modules/*' ' .next/*'`. This workspace also contains `kalimni-project.zip`; extract it, run `npm install`, then `npm run dev`.
+`npm run build` writes the static export to `out/`. GitHub Pages serves the repository root, so `bash scripts/sync-export.sh` copies `out/` over the root after every change and that copy is what goes live. The bundle that goes inside the Android app is built separately with `node scripts/build-app.mjs` (basePath `""`, no service worker, media shipped as two zips).
 
 ## Product notes
 

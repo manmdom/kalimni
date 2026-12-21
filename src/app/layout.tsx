@@ -60,13 +60,15 @@ export const viewport: Viewport = {
 const boot = `(function(){
   var l=document.getElementById('launch');
   var keep=/[?&]splash=1/.test(location.search);
+  // verbose diagnostics (native logcat bridge + console) are off for real users; add ?debug=1
+  var DEBUG=/[?&]debug=1/.test(location.search);
   var failed=[];var errs=[];
   window.addEventListener('error',function(e){
     var t=(e&&e.target&&(e.target.src||e.target.href))||'';
     if(t){failed.push(t);} else {errs.push((e&&e.message)||'error'); nlog('ERROR '+(e&&e.message||'error')+' @'+(e&&e.filename||'?')+':'+(e&&e.lineno||0));}
   },true);
   window.addEventListener('unhandledrejection',function(e){var m='promise: '+((e&&e.reason&&(e.reason.message||e.reason))||'');errs.push(m);nlog('ERROR '+m)});
-  function nlog(m){ try{ window.KalimniNative&&window.KalimniNative.log&&window.KalimniNative.log(m); }catch(e){} try{ console.log('[KALIMNI] '+m); }catch(e){} }
+  function nlog(m){ if(!DEBUG) return; try{ window.KalimniNative&&window.KalimniNative.log&&window.KalimniNative.log(m); }catch(e){} try{ console.log('[KALIMNI] '+m); }catch(e){} }
   function hide(){
     if(!l||!l.parentNode) return;
     l.classList.add('launch-hide');
@@ -110,8 +112,7 @@ const boot = `(function(){
     var slow=Object.keys(done).filter(function(k){return done[k]>1500});
     if(slow.length)console.log('[KALIMNI slow] '+slow.join(' | '));
   }
-  setTimeout(function(){logRes('t3')},3000);
-  setTimeout(function(){logRes('t8')},8000);
+  if(DEBUG){ setTimeout(function(){logRes('t3')},3000); setTimeout(function(){logRes('t8')},8000); }
   // the app has no service worker at all: an old one left in the webview cache served stale
   // pages and froze every launch after the first. Clear whatever an earlier build left behind.
   if(${IS_APP}){

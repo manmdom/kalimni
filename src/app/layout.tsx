@@ -121,13 +121,14 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
   return (
     <html lang="ar" dir="rtl">
       <body>
-        <div id="launch" className="launch" aria-hidden="true">
+        {/* the app has no loading screen at all: a blank page is more honest than a splash that hides a stall */}
+        {!IS_APP && <div id="launch" className="launch" aria-hidden="true">
           <div className="launch-inner">
             <div className="launch-word">كَلِّمْني</div>
             <div className="launch-tag">ENGLISH, YOUR WAY</div>
             <div className="launch-bar"><i /></div>
           </div>
-        </div>
+        </div>}
         {children}
         <script dangerouslySetInnerHTML={{ __html: boot }} />
       </body>

@@ -1,6 +1,7 @@
 'use client';
 import {useMemo,useState} from 'react';
 import {BASE} from '../../app/base';
+import qrcode from 'qrcode-generator';
 import {certificateSvg} from './certificate-art';
 
 // Two lines about each level, in the certificate's uppercase voice.
@@ -13,6 +14,34 @@ const CERT_DESC:Record<string,[string,string]>={
   C1:['SPEAKS AND WRITES WITH PRECISION AND FLEXIBILITY','UNDERSTANDS COMPLEX TEXTS AND JOINS A SPECIALISED DISCUSSION'],
 };
 const CERT_LEVEL_EN:Record<string,string>={A0:'BEGINNER',A1:'ELEMENTARY',A2:'PRE-INTERMEDIATE',B1:'INTERMEDIATE',B2:'UPPER-INTERMEDIATE',C1:'ADVANCED'};
+// CEFR equivalence: the zero level sits below A1, the rest map straight across.
+const CERT_CEFR:Record<string,string>={A0:'Pre-A1',A1:'A1',A2:'A2',B1:'B1',B2:'B2',C1:'C1'};
+// Four outcomes per level, taken from what that level actually teaches.
+const CERT_OUTCOMES:Record<string,string[]>={
+  A0:['Recognizes and pronounces basic English sounds.','Reads and writes basic English words.','Introduces oneself in English.','Engages in simple everyday conversations.'],
+  A1:['Talks about family, friends and daily routine.','Describes people, places and the home in simple sentences.','Asks and answers questions in the present simple.','Handles shopping, directions and a visit to the doctor.'],
+  A2:['Narrates past events with the past simple and continuous.','Makes plans and predictions about the future.','Gives advice and states obligation with should, must and have to.','Compares things and handles travel, airport and health situations.'],
+  B1:['Describes experiences with the present perfect and past simple.','Talks about duration with for, since and ago.','Handles first and second conditionals and reported ideas.','Discusses habits, deduction and comparison with confidence.'],
+  B2:['Uses perfect tenses and the third conditional accurately.','Writes in the passive and reports speech at length.','Emphasizes, hedges and joins ideas in formal writing.','Handles mixed conditionals and advanced phrasal verbs.'],
+  C1:['Uses inversion and cleft sentences for emphasis.','Writes with parallelism, contrast and nominalization.','Manages hedging, formality and academic linking.','Uses idioms and three-part phrasal verbs precisely.'],
+};
+const VERIFY_BASE='https://manmdom.github.io/kalimni/verify/';
+
+function b64url(s:string):string{
+  const bytes=new TextEncoder().encode(s);
+  let bin='';bytes.forEach(b=>{bin+=String.fromCharCode(b)});
+  return btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function qrPath(text:string):{n:number;d:string}|null{
+  try{
+    const qr=(qrcode as any)(0,'M');
+    qr.addData(text);qr.make();
+    const n=qr.getModuleCount();
+    let d='';
+    for(let r=0;r<n;r++)for(let c=0;c<n;c++){if(qr.isDark(r,c))d+='M'+c+' '+r+'h1v1h-1z'}
+    return {n,d};
+  }catch{return null}
+}
 
 // The woff2 files the picture needs. The site build serves them from /kalimni/fonts,
 // the app bundle from /fonts; BASE covers both.
@@ -113,9 +142,10 @@ export async function prepareSignature(file:File):Promise<string>{
   return c.toDataURL('image/png');
 }
 
-export function CertificateCard({name,level,number,fresh,studentSignature,onAchievements}:{
+export function CertificateCard({name,level,number,fresh,studentSignature,hours,assessment,issued,onAchievements}:{
   name:string;level:string;number:string;
   studentSignature?:string;
+  hours?:string;assessment?:string;issued?:string;
   fresh?:{title:string,sub:string};
   onAchievements?:()=>void;
 }){
@@ -124,7 +154,11 @@ export function CertificateCard({name,level,number,fresh,studentSignature,onAchi
   const signature=BASE+'/signature.png';
   const desc=CERT_DESC[level]||CERT_DESC.A0;
   const levelName=CERT_LEVEL_EN[level]||'';
-  const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number,signature,studentSignature:studentSignature||null,studentName:name}),[name,level,levelName,number,signature,studentSignature]);
+  const cefr=CERT_CEFR[level]||level;
+  const course='English Language Fundamentals — Level '+level;
+  const date=issued||new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+  const qr=useMemo(()=>qrPath(VERIFY_BASE+'#'+b64url(JSON.stringify({n:name,l:level,c:cefr,d:date,i:number}))),[name,level,cefr,date,number]);
+  const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number,signature,course,cefr,hours:hours||'—',assessment:assessment||'—',issued:date,outcomes:CERT_OUTCOMES[level]||CERT_OUTCOMES.A0,qr,studentSignature:studentSignature||null,studentName:name}),[name,level,levelName,desc,number,signature,course,cefr,hours,assessment,date,qr,studentSignature]);
   const save=async()=>{
     if(busy) return;
     setBusy(true);setMsg('');

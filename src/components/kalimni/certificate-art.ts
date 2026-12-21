@@ -10,6 +10,13 @@ export type CertArt = {
   levelName: string;     // "BEGINNER"
   desc: string[];        // two short lines about the level
   number: string;        // "KLM-A0-2026-0421"
+  course: string;        // "English Language Fundamentals — Level A0"
+  cefr: string;          // "Pre-A1"
+  hours: string;         // "12.5 h" or "≈ 6.8 h"
+  assessment: string;    // "87% · 24/30 homework passed"
+  issued: string;        // "21 Dec 2026"
+  outcomes: string[];    // four short lines for this level
+  qr: { n: number; d: string } | null; // verification QR, drawn as a path
   signature: string;     // data URI of the founder's signature
   studentSignature?: string | null; // data URI uploaded by the learner
   studentName?: string;             // fallback: the learner's name in script
@@ -212,29 +219,61 @@ export function certificateSvg(o: CertArt): string {
 
   <!-- ================= the presentation block ================= -->
   <g font-family="CertSans" font-weight="600" fill="${INK}" text-anchor="end">
-    <text x="${RX}" y="301" font-size="23" letter-spacing="1.7">THIS CERTIFICATE</text>
-    <text x="${RX}" y="335" font-size="23" letter-spacing="1.7">IS PROUDLY PRESENTED</text>
-    <text x="${RX}" y="369" font-size="23" letter-spacing="1.7">FOR HONORABLE ACHIEVEMENT TO</text>
+    <text x="${RX}" y="286" font-size="22" letter-spacing="1.6">THIS CERTIFICATE</text>
+    <text x="${RX}" y="318" font-size="22" letter-spacing="1.6">IS PROUDLY PRESENTED</text>
+    <text x="${RX}" y="350" font-size="22" letter-spacing="1.6">FOR HONORABLE ACHIEVEMENT TO</text>
   </g>
 
   <!-- name -->
-  <text x="${RX}" y="482" text-anchor="end" font-family="CertScript" font-size="${nameSize}" fill="#1d2433">${who}</text>
-  <line x1="432" y1="505" x2="${RX + 3}" y2="505" stroke="#3a4152" stroke-width="1.5"/>
-  <line x1="432" y1="508" x2="${RX + 3}" y2="508" stroke="#3a4152" stroke-width="0.7" opacity="0.4"/>
+  <text x="${RX}" y="452" text-anchor="end" font-family="CertScript" font-size="${nameSize}" fill="#1d2433">${who}</text>
+  <line x1="432" y1="476" x2="${RX + 3}" y2="476" stroke="#3a4152" stroke-width="1.5"/>
+  <line x1="432" y1="479" x2="${RX + 3}" y2="479" stroke="#3a4152" stroke-width="0.7" opacity="0.4"/>
 
   <!-- title + description -->
-  <text x="${RX}" y="571" text-anchor="end" font-family="CertSans" font-weight="600" font-size="26" letter-spacing="3.2" fill="${INK}">LEVEL ${esc(o.level)} · ${esc(o.levelName.toUpperCase())}</text>
-  <g font-family="CertSans" font-weight="600" fill="${INK_SOFT}" text-anchor="end" font-size="13.5" letter-spacing="0.85">
-    <text x="${RX}" y="600">${d1}</text>
-    <text x="${RX}" y="623">${d2}</text>
+  <text x="${RX}" y="518" text-anchor="end" font-family="CertSans" font-weight="600" font-size="24" letter-spacing="2.8" fill="${INK}">LEVEL ${esc(o.level)} · ${esc(o.levelName.toUpperCase())} · CEFR ${esc(o.cefr.toUpperCase())}</text>
+  <g font-family="CertSans" font-weight="600" fill="${INK_SOFT}" text-anchor="end" font-size="12.5" letter-spacing="0.7">
+    <text x="${RX}" y="545">${d1}</text>
+    <text x="${RX}" y="565">${d2}</text>
   </g>
 
+  <!-- ================= academic strip ================= -->
+  <line x1="380" y1="578" x2="${RX}" y2="578" stroke="#c9a961" stroke-opacity="0.45" stroke-width="0.9"/>
+  <g font-family="CertSans" font-weight="600" fill="#8b90a0" font-size="6" letter-spacing="1.1">
+    <text x="380" y="592">COURSE TITLE</text>
+    <text x="800" y="592">CEFR LEVEL</text>
+    <text x="950" y="592">LEARNING HOURS</text>
+    <text x="380" y="618">ASSESSMENT</text>
+    <text x="800" y="618">ISSUED</text>
+    <text x="950" y="618">CERTIFICATE ID</text>
+  </g>
+  <g font-family="CertSans" font-weight="600" fill="#2b3345" font-size="9.6">
+    <text x="380" y="605">${esc(o.course)}</text>
+    <text x="800" y="605">${esc(o.cefr)}</text>
+    <text x="950" y="605">${esc(o.hours)}</text>
+    <text x="380" y="631">${esc(o.assessment)}</text>
+    <text x="800" y="631">${esc(o.issued)}</text>
+    <text x="950" y="631">${esc(o.number)}</text>
+  </g>
+
+  <!-- ================= learning outcomes ================= -->
+  <text x="380" y="650" font-family="CertSans" font-weight="600" font-size="6.4" letter-spacing="1.4" fill="#8b6d33">LEARNING OUTCOMES</text>
+  ${o.outcomes.slice(0, 4).map((t, i) => `<g>
+    <circle cx="383.5" cy="${661 + i * 12}" r="1.5" fill="#b9924a"/>
+    <text x="392" y="${664.5 + i * 12}" font-family="CertSans" font-weight="500" font-size="9.2" fill="#333a4a">${esc(t)}</text>
+  </g>`).join('')}
+
+  <!-- ================= verification QR ================= -->
+  ${o.qr ? `<g>
+    <rect x="1064" y="642" width="68" height="68" fill="#ffffff" stroke="#dfe3ec" stroke-width="0.8"/>
+    <g transform="translate(1069,647) scale(${58 / o.qr.n})"><path d="${o.qr.d}" fill="#16233a"/></g>
+    <text x="1098" y="718" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="5.4" letter-spacing="0.7" fill="#8b90a0">SCAN TO VERIFY</text>
+  </g>` : ''}
+
   <!-- ================= signature row ================= -->
-  <line x1="439" y1="742" x2="624" y2="742" stroke="#3a4152" stroke-width="1.3"/>
-  <line x1="931" y1="742" x2="1116" y2="742" stroke="#3a4152" stroke-width="1.3"/>
-  <!-- director: the founder's signature, with the Kalimni stamp pressed on top of it -->
-  <image href="${o.signature}" x="472" y="652" width="120" height="84" preserveAspectRatio="xMidYMax meet"/>
-  <g transform="translate(532,700)" opacity="0.42">
+  <line x1="439" y1="766" x2="624" y2="766" stroke="#3a4152" stroke-width="1.3"/>
+  <line x1="931" y1="766" x2="1116" y2="766" stroke="#3a4152" stroke-width="1.3"/>
+  <image href="${o.signature}" x="486" y="706" width="92" height="56" preserveAspectRatio="xMidYMax meet"/>
+  <g transform="translate(532,732) scale(0.84)" opacity="0.42">
     <circle r="39" fill="none" stroke="#9c2b25" stroke-width="2.4"/>
     <circle r="33" fill="none" stroke="#9c2b25" stroke-width="0.9"/>
     <circle r="39" fill="none" stroke="#9c2b25" stroke-width="1" stroke-dasharray="1 3.2"/>
@@ -242,35 +281,18 @@ export function certificateSvg(o: CertArt): string {
     <text y="7" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6" letter-spacing="1.6" fill="#9c2b25">CERTIFIED</text>
     <text y="19" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="6.5" letter-spacing="1.1" fill="#9c2b25">LEVEL ${esc(o.level)}</text>
   </g>
-  <!-- student: the uploaded signature, or the name in script until one is uploaded -->
   ${o.studentSignature
-    ? `<image href="${o.studentSignature}" x="963" y="652" width="120" height="84" preserveAspectRatio="xMidYMax meet"/>`
-    : `<text x="1023" y="726" text-anchor="middle" font-family="CertScript" font-size="31" fill="#20283a">${esc(o.studentName || o.name)}</text>`}
-  <g font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="2.2" fill="#3a4152" text-anchor="middle">
-    <text x="532" y="772">DIRECTOR&#8217;S SIGNATURE</text>
-    <text x="1023" y="772">STUDENT SIGNATURE</text>
-  </g>
-
-  <!-- ================= the wax seal between the two signatures ================= -->
-  <g fill="#2f3237" transform="translate(777,712) scale(0.86)">
-    <g>
-      ${laurel(0, 2, 30, 30, 11, -1)}
-      ${laurel(0, 2, 30, 30, 11, 1)}
-    </g>
-    <g>
-      <path d="M-14,-24 C-15,-38 -6,-45 2,-44 C11,-43 17,-34 14,-24 C11,-14 2,-10 -3,-12 C-9,-14 -13,-18 -14,-24 Z" fill="#8e2b26"/>
-      <path d="M-10,-28 C-9,-36 -3,-40 2,-39 C8,-38 12,-32 10,-26 C8,-19 2,-16 -3,-18 C-7,-20 -10,-24 -10,-28 Z" fill="#a83a33" opacity="0.7"/>
-      <path d="M-4,-31 L-1,-24 L-4,-20 L-1,-16" fill="none" stroke="#6d1c18" stroke-width="1.5"/>
-    </g>
-    <rect x="-29" y="16" width="58" height="9" rx="1"/>
-    <text y="23" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="5.8" letter-spacing="0.6" fill="#e9e6e0">KALIMNI</text>
-    <path d="M-29,16 L-37,10 L-37,28 L-29,25 Z"/><path d="M29,16 L37,10 L37,28 L29,25 Z"/>
+    ? `<image href="${o.studentSignature}" x="963" y="706" width="92" height="56" preserveAspectRatio="xMidYMax meet"/>`
+    : `<text x="1023" y="752" text-anchor="middle" font-family="CertScript" font-size="27" fill="#20283a">${esc(o.studentName || o.name)}</text>`}
+  <g font-family="CertSans" font-weight="600" font-size="11" letter-spacing="2.1" fill="#3a4152" text-anchor="middle">
+    <text x="532" y="788">DIRECTOR&#8217;S SIGNATURE</text>
+    <text x="1023" y="788">STUDENT SIGNATURE</text>
   </g>
 
   <!-- ================= foot ================= -->
-  <text x="600" y="816" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="0.5" fill="#8d94a1">Issued by the Kalimni platform · Not an accredited academic body</text>
+  <text x="600" y="816" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="0.5" fill="#8d94a1">Issued by the Kalimni platform · kalimni.github.io</text>
   <text x="40" y="816" font-family="CertSans" font-weight="600" font-size="10" letter-spacing="0.8" fill="#a7adb8">No. ${esc(o.number)}</text>
-  <text x="1160" y="816" text-anchor="end" font-family="CertSans" font-weight="600" font-size="10" letter-spacing="1" fill="#b39a63">kalimni.github.io</text>
+  
 
   <!-- hairline frame -->
   <rect x="5" y="5" width="${W - 10}" height="${H - 10}" fill="none" stroke="#c9a961" stroke-opacity="0.3" stroke-width="1.3"/>

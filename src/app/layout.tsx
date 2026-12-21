@@ -4,10 +4,31 @@ import './pwa.css';
 import type { Metadata, Viewport } from 'next';
 import { BASE as base, IS_APP } from './base';
 
+const SITE_TITLE = 'كَلِّمْني | تعلّم الإنجليزية';
+const SITE_DESC = 'تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية.';
+const SITE_URL = 'https://manmdom.github.io';
+
 export const metadata: Metadata = {
-  title: 'كَلِّمْني | تعلّم الإنجليزية',
-  description: 'تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية.',
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESC,
   applicationName: 'كَلِّمْني',
+  alternates: { canonical: `${base}/` },
+  openGraph: {
+    type: 'website',
+    siteName: 'كَلِّمْني',
+    locale: 'ar_LY',
+    url: `${base}/`,
+    title: SITE_TITLE,
+    description: SITE_DESC,
+    images: [{ url: `${base}/og-image.png`, width: 1200, height: 630, alt: 'كَلِّمْني — تعلّم الإنجليزية' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: SITE_TITLE,
+    description: SITE_DESC,
+    images: [`${base}/og-image.png`],
+  },
   manifest: `${base}/manifest.webmanifest`,
   appleWebApp: {
     capable: true,

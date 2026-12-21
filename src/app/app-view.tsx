@@ -30,7 +30,7 @@ const arNum=(n:number|string)=>String(n).replace(/[٠١٢٣٤٥٦٧٨٩]/g,c=>St
 const LETTER_AR:Record<string,string>={a:'إيه',b:'بي',c:'سي',d:'دي',e:'إي',f:'إف',g:'جي',h:'إتش',i:'آي',j:'جيه',k:'كيه',l:'إل',m:'إم',n:'إن',o:'أو',p:'بي',q:'كيو',r:'آر',s:'إس',t:'تي',u:'يو',v:'في',w:'دبليو',x:'إكس',y:'واي',z:'زد'};
 const spellToArabic=(spell:string)=>spell.split('-').map(c=>LETTER_AR[c.toLowerCase()]||c).join('، ');
 const fillTokens=(v:any,nameAr:string,nameEn:string,spell:string):any=>{
-  if(typeof v==='string')return v.replace(/\{\{SPELL_AR\}\}/g,spellToArabic(spell)).replace(/\{\{SPELL\}\}/g,spell).replace(/\{\{NAME_EN\}\}/g,nameEn).replace(/\{\{NAME_AR\}\}/g,nameAr);
+  if(typeof v==='string')return v.replace(/\{\{SPELL_AR\}\}/g,spellToArabic(spell)).replace(/\{\{SPELL\}\}/g,spell).replace(/\{\{NAME_EN\}\}/g,nameEn).replace(/\{\{NAME_AR\}\}/g,nameAr).replace(/\{\{[^}]*\}\}/g,'').replace(/[ \t]{2,}/g,' ').trim();
   if(Array.isArray(v))return v.map(x=>fillTokens(x,nameAr,nameEn,spell));
   if(v&&typeof v==='object'){const out:any={};for(const k of Object.keys(v))out[k]=fillTokens(v[k],nameAr,nameEn,spell);return out}
   return v;
@@ -47,9 +47,11 @@ const addMistake=(m:any)=>{mascotMood('sad');return addMistakeRaw(m)};
 // the audio unpacks in the background on first launch: while that runs, a missing file is
 // not a failure, so retry a few times before falling back to the browser voice
 let audioPrepDone=true;
-const playOne=(text:string,attempt=0):HTMLAudioElement|undefined=>{const a=new Audio(mediaUrl('audio',audioSlug(text)+'.mp3'));mascotTalk(true);const retry=()=>{if(!audioPrepDone&&attempt<8){try{ensureAudio()}catch{};setTimeout(()=>{try{playOne(text,attempt+1)}catch{}},600);return true}return false};a.onended=()=>mascotTalk(false);a.onerror=()=>{if(retry())return;mascotTalk(false);sayFallback(text)};a.play().catch(()=>{if(retry())return;mascotTalk(false);sayFallback(text)});return a};
+let currentAudio:HTMLAudioElement|null=null;
+const stopAudio=()=>{try{if(currentAudio){currentAudio.pause();currentAudio.currentTime=0;currentAudio=null}}catch{};try{if('speechSynthesis'in window)speechSynthesis.cancel()}catch{}};
+const playOne=(text:string,attempt=0):HTMLAudioElement|undefined=>{if(attempt===0)stopAudio();const a=new Audio(mediaUrl('audio',audioSlug(text)+'.mp3'));currentAudio=a;mascotTalk(true);const retry=()=>{if(!audioPrepDone&&attempt<8){try{ensureAudio()}catch{};setTimeout(()=>{try{playOne(text,attempt+1)}catch{}},600);return true}return false};a.onended=()=>mascotTalk(false);a.onerror=()=>{if(retry())return;mascotTalk(false);sayFallback(text)};a.play().catch(()=>{if(retry())return;mascotTalk(false);sayFallback(text)});return a};
 const speak=(text:string)=>{try{playOne(text)}catch{sayFallback(text)}};
-const speakSeq=(lines:string[])=>{let i=0;const next=()=>{if(i>=lines.length){mascotTalk(false);return}const a=new Audio(mediaUrl('audio',audioSlug(lines[i])+'.mp3'));i++;mascotTalk(true);a.onended=next;a.onerror=next;a.play().catch(next)};next()};
+const speakSeq=(lines:string[])=>{stopAudio();let i=0;const next=()=>{if(i>=lines.length){mascotTalk(false);currentAudio=null;return}const a=new Audio(mediaUrl('audio',audioSlug(lines[i])+'.mp3'));currentAudio=a;i++;mascotTalk(true);a.onended=next;a.onerror=()=>{if(!audioPrepDone){setTimeout(next,400);return}next()};a.play().catch(()=>{setTimeout(next,300)})};next()};
 
 const HASH_TAB:Record<string,string>={'':'dashboard','learn':'learn','vocab':'vocabulary','patterns':'patterns','listening':'listening','dialogues':'dialogues','videos':'videos','placement':'placement','achievements':'achievements'};
 const nav=[['الرئيسية','dashboard',Home],['مسار التعلّم','learn',BookOpen],['المفردات','vocabulary',Library],['الأنماط','patterns',Languages],['الاستماع','listening',Headphones],['المحادثة','dialogues',MessageCircle],['مكتبة الفيديو','videos',Play],['تحديد المستوى','placement',Target],['إنجازاتك','achievements',Trophy]] as const;

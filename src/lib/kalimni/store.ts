@@ -120,6 +120,19 @@ const KEYS = {
 const DAY_MS = 24 * 60 * 60 * 1000;
 const HARD_DELAY_MS = 10 * 60 * 1000;
 
+/**
+ * One id shape for the review queue: `cat`, never `word:cat` or `word:word:cat`.
+ * Callers used to prefix the kind themselves, which made the same word land in
+ * the queue twice under two keys.
+ */
+function normalizeSrsId(id: string): string {
+  return id.replace(/^(?:word|pattern):/i, "").trim().toLowerCase();
+}
+
+function srsKeyFor(kind: SrsKind, id: string): string {
+  return `${kind}:${normalizeSrsId(id)}`;
+}
+
 const MISSION_POOL: MissionDefinition[] = [
   {
     id: "complete-one-lesson",
@@ -469,8 +482,11 @@ function normalizeSrsItems(): SrsItem[] {
     )
     .map((item): SrsItem => ({
       kind: item.kind === "pattern" ? "pattern" : "word",
-      id: String(item.id),
-      key: String(item.key),
+      id: normalizeSrsId(String(item.id)),
+      key: srsKeyFor(
+        item.kind === "pattern" ? "pattern" : "word",
+        String(item.id),
+      ),
       front: String(item.front),
       back: String(item.back),
       example: typeof item.example === "string" ? item.example : undefined,
@@ -495,7 +511,15 @@ function normalizeSrsItems(): SrsItem[] {
       updatedAt:
         typeof item.updatedAt === "number" ? item.updatedAt : Date.now(),
     }))
-    .sort((a, b) => a.dueAt - b.dueAt);
+    .sort((a, b) => a.dueAt - b.dueAt)
+    .reduce<SrsItem[]>((unique, item) => {
+      // Rows saved by the older builds can carry a doubled prefix. Keep the
+      // newest copy of each key so the same word never shows up twice.
+      const at = unique.findIndex((candidate) => candidate.key === item.key);
+      if (at === -1) return [...unique, item];
+      if (item.updatedAt > unique[at].updatedAt) unique[at] = item;
+      return unique;
+    }, []);
 }
 
 export function getSrsQueue(): SrsItem[] {
@@ -506,15 +530,28 @@ export function getDueSrsItems(now = Date.now()): SrsItem[] {
   return normalizeSrsItems().filter((item) => item.dueAt <= now);
 }
 
+/**
+ * "متقن" means the learner rated the item good or easy and it is not due yet.
+ * A hard rating comes back in ten minutes, so it never counts as mastered.
+ */
+export function getSrsMasteredCount(now = Date.now()): number {
+  return normalizeSrsItems().filter(
+    (item) =>
+      item.reps > 0 &&
+      (item.lastRating === "good" || item.lastRating === "easy") &&
+      item.dueAt > now,
+  ).length;
+}
+
 export function isInSrsQueue(kind: SrsKind, id: string): boolean {
-  return normalizeSrsItems().some((item) => item.key === `${kind}:${id}`);
+  return normalizeSrsItems().some((item) => item.key === srsKeyFor(kind, id));
 }
 
 export function addToReviewQueue(
   input: SrsItemInput,
   now = Date.now(),
 ): { item: SrsItem; created: boolean } {
-  const key = `${input.kind}:${input.id}`;
+  const key = srsKeyFor(input.kind, input.id);
   const queue = normalizeSrsItems();
   const existing = queue.find((item) => item.key === key);
 
@@ -525,6 +562,7 @@ export function addToReviewQueue(
 
   const item: SrsItem = {
     ...input,
+    id: normalizeSrsId(input.id),
     key,
     dueAt: now + DAY_MS,
     intervalDays: 1,
@@ -545,7 +583,7 @@ export function rateSrsItem(
   rating: SrsRating,
   now = Date.now(),
 ): SrsItem {
-  const key = `${input.kind}:${input.id}`;
+  const key = srsKeyFor(input.kind, input.id);
   const queue = normalizeSrsItems();
   const existing = queue.find((item) => item.key === key);
 
@@ -580,6 +618,7 @@ export function rateSrsItem(
 
   const item: SrsItem = {
     ...input,
+    id: normalizeSrsId(input.id),
     key,
     dueAt,
     intervalDays,
@@ -602,7 +641,7 @@ export function rateSrsItem(
 }
 
 export function removeSrsItem(kind: SrsKind, id: string): void {
-  const key = `${kind}:${id}`;
+  const key = srsKeyFor(kind, id);
 
   writeJson(
     KEYS.srs,

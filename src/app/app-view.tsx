@@ -11,7 +11,7 @@ import {words} from './vocabulary';
 import {getDailyMissions,claimMission,getDueSrsItems,getWordOfDay,recordMissionProgress,addToReviewQueue,rateSrsItem,addMistake as addMistakeRaw,useKalimniStoreVersion,getMissionBonusXp} from '../lib/kalimni/store';
 import {vocabWords,lessonIdByTitle} from '../lib/kalimni/content';
 import type {ProductionItem} from './production';
-import {patterns,lessonProduction,loadData} from './data';
+import {patterns,lessonProduction,dataLoaded,loadData} from './data';
 import {PdfView} from './pdf-view';
 import {ReviewToday} from '../components/kalimni/ReviewToday';
 import {WordOfDay} from '../components/kalimni/WordOfDay';
@@ -114,7 +114,7 @@ useEffect(()=>{try{const n:any=(window as any).KalimniNative;if(n&&n.log){let ke
 // an update can empty the WebView store: bring the mirror back before anything reads it
 try{if(IS_APP&&!localStorage.getItem('kalimni')){const bak=nativeLoadProfile();if(bak&&bak.length>2){let restored=0;try{const j=JSON.parse(bak);if(j&&j.keys&&typeof j.keys==='object'){for(const k of Object.keys(j.keys)){try{localStorage.setItem(k,String(j.keys[k]))}catch{}restored++}}else{localStorage.setItem('kalimni',bak);restored=1}}catch(e){localStorage.setItem('kalimni',bak);restored=1}try{const n:any=(window as any).KalimniNative;n&&n.log&&n.log('profile restored from backup: '+restored+' keys, '+bak.length+' bytes')}catch{}}}}catch(e){}
 try{const d=JSON.parse(localStorage.getItem('kalimni')||'{}');if(d.xp)setXp(d.xp);if(d.done)setDone(d.done);if(d.name)setName(d.name);if(d.streak)setStreak(d.streak);if(d.level)setLevel(d.level);if(d.dailyDay!==undefined&&d.dailyDay!==dayKey(0)){setDailyMin(0)}else if(typeof d.dailyMin==='number')setDailyMin(d.dailyMin);if(d.dailyDay)setDailyDay(d.dailyDay);if(typeof d.goalMin==='number')setGoalMin(d.goalMin);if(d.weekLog)setWeekLog(d.weekLog);if(IS_APP&&!localStorage.getItem('kalimni'))setImportGate(true);if(!d.name||d.name==='صديقي')setNameGate(true);if(typeof d.goalAlt==='number')setGoalAlt(d.goalAlt);if(d.goalAltDay)setGoalAltDay(d.goalAltDay);if(d.levelDone)setLevelDone(d.levelDone);if(d.learned)setLearned(d.learned);if(d.listenDone)setListenDone(d.listenDone);if(d.reviewDue)setReviewDue(d.reviewDue);if(d.openLevels)setOpenLevels(d.openLevels);if(d.certName)setCertName(d.certName);if(d.hw)setHw(d.hw);if(typeof d.dark==='boolean')setDark(d.dark);if(d.lastDay)setLastDay(d.lastDay)}catch{}hydrated.current=true;},[]);
-useEffect(()=>{let alive=true;const run=()=>{loadData().then(()=>{if(alive)setDataTick(t=>t+1)}).catch(()=>{})};const t=setTimeout(run,600);return()=>{alive=false;clearTimeout(t)}},[]);
+useEffect(()=>{let alive=true;loadData().then(()=>{if(alive)setDataTick(t=>t+1)}).catch(()=>{});return()=>{alive=false}},[]);
 useEffect(()=>{if(!hydrated.current)return;const json=JSON.stringify({xp,done,name,streak,level,reviewDue,dailyMin,lastDay,goalMin,levelDone,learned,listenDone,dailyDay,hw,dark,openLevels,certName,goalAlt,goalAltDay,weekLog});localStorage.setItem('kalimni',json);if(IS_APP){const dump:Record<string,string>={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('kalimni')===0)dump[k]=localStorage.getItem(k)||''}nativeSaveProfile(JSON.stringify({v:2,keys:dump}))}},[xp,done,name,streak,level,reviewDue,dailyMin,lastDay,goalMin,levelDone,learned,listenDone,dailyDay,hw,dark,openLevels,certName,goalAlt,goalAltDay,weekLog]);
 useEffect(()=>{const d=new Date();const days=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];const months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];setToday(days[d.getDay()]+'، '+arNum(d.getDate())+' '+months[d.getMonth()]+' '+arNum(d.getFullYear()))},[]);
 useEffect(()=>{if(dailyMin<goalMin)return;const t=dayKey(0);if(goalAltDay===t)return;setGoalAlt(a=>a?0:1);setGoalAltDay(t)},[dailyMin,goalMin,goalAltDay]);
@@ -331,8 +331,19 @@ function ListeningSection({speak,addXP}:{speak:(s:string)=>void,addXP:(id:number
     {answer<0?<div className="lesson-actions"><button className="primary-btn full" disabled={picked<0} onClick={()=>{setAnswer(picked);if(picked===pos)addXP(gid)}}>تأكيد</button></div>
       :<><p className={'quiz-why '+(answer===pos?'ok':'no')} dir={textDir(item[2])}>{answer===pos?'صح! ':'مش الصح. '}الجملة: <bdi dir="ltr">{item[1]}</bdi> — معناها: {item[2]}</p>
       <div className="lesson-actions"><button className="primary-btn full" onClick={()=>{setI(i+1);setAnswer(-1);setPicked(-1)}}>الجملة التالية <ArrowLeft size={14}/></button></div></>}</div></>}
+function Skeleton({rows=3,lines=2,label='جاري التحميل…'}:{rows?:number;lines?:number;label?:string}){
+  return <div className="skel-wrap" role="status" aria-live="polite" aria-busy="true">
+    <span className="skel-label">{label}</span>
+    {Array.from({length:rows}).map((_,i)=><div className="skel-card" key={i} aria-hidden="true">
+      <span className="skel-bar skel-title"/>
+      <span className="skel-bar skel-line"/>
+      {lines>2&&<span className="skel-bar skel-line short"/>}
+    </div>)}
+  </div>;
+}
 function PatternsSection({speak,level,onSeen}:{speak:(s:string)=>void,level:string|null,onSeen:(en:string,q:number)=>void}){
   const [lvl,setLvl]=useState(level||''),[i,setI]=useState(0),[flipped,setFlipped]=useState(false);
+  if(!dataLoaded)return <><Heading title="أنماط الكلام" subtitle="عبارات جاهزة تستخدمها في كلامك اليومي."/><Skeleton rows={3} label="جاري تحميل الأنماط…"/></>;
   const list=lvl?patterns.filter(x=>x.level===lvl):patterns;
   const cur=list[i%list.length];
   const next=(q:number)=>{onSeen(cur.en,q);setFlipped(false);setI(i+1)};
@@ -352,6 +363,7 @@ function PatternsSection({speak,level,onSeen}:{speak:(s:string)=>void,level:stri
     <div className="note-box">💡 <span>النمط الجاهز يخليك تحكي بسرعة بدون ما تركب الجملة كلمة كلمة. راجعه كل فترة، واستخدمه في نفس الموقف.</span></div></>;
 }
 function HomeworkModal({title,content,state,onClose,onResult,onRemediation,onMistake,speak}:{title:string;content?:LessonContent;state:{score:number;passed:boolean;attempts:number;remPassed?:boolean;remAttempts?:number},onClose:()=>void,onResult:(score:number,passed:boolean)=>void,onRemediation:(score:number,passed:boolean)=>void,onMistake:(m:{question:string;userAnswer:string;correctAnswer:string;explanation:string})=>void,speak:(s:string)=>void}){
+  if(!dataLoaded)return <div className="lesson-modal"><Skeleton rows={3} label="جاري تحميل الدرس…"/></div>;
   const data=(content||lessonContent[title]) as LessonContent;
   const [mode,setMode]=useState<'hw'|'rem'>('hw');
   const [i,setI]=useState(0),[choice,setChoice]=useState(''),[built,setBuilt]=useState<number[]>([]),[checked,setChecked]=useState(false),[score,setScore]=useState(0),[finished,setFinished]=useState(false);
@@ -402,6 +414,7 @@ function Heading({title,subtitle}:{title:string,subtitle:string}){return <div cl
 function Stat({label,value,icon}:{label:string,value:string,icon:React.ReactNode}){return <div className="stat-card"><div className="stat-icon">{icon}</div><div><small>{label}</small><b>{value}</b></div></div>}
 function Task({icon,name,sub,onClick,done}:{icon:React.ReactNode,name:string,sub:string,onClick:()=>void,done:boolean}){return <button className="task-row" onClick={onClick}><span className="task-icon">{icon}</span><span className="task-info"><b>{name}</b><small>{sub}</small></span><span className={'task-check '+(done?'checked':'')}>{done?<Check size={14}/>:<ChevronLeft size={16}/>}</span></button>}
 function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:LessonContent;fill:(v:any)=>any;onFinish:()=>void;speak:(s:string)=>void}){
+  if(!dataLoaded)return <div className="lesson-modal"><Skeleton rows={3} label="جاري تحميل الدرس…"/></div>;
   const data=(content||lessonContent[title]) as LessonContent;
   const lvl=levels.find(lv=>lv.lessons.some(l=>l.title===title))?.id||'';
   const [step,setStep]=useState(0),[answer,setAnswer]=useState(-1),[picked,setPicked]=useState(-1),[visit]=useState(()=>Date.now().toString(36));
@@ -466,7 +479,7 @@ function VideosSection(){
   const [enOn,setEnOn]=useState(false);
   const [play,setPlay]=useState<{i:number;t:number}>({i:-1,t:0});
   const videoSeries=series||[];
-  if(!series)return <><Heading title="مكتبة الفيديو" subtitle="دروس فيديو حقيقية من Voice of America Learning English."/><p className="muted">جاري تحميل مكتبة الفيديو…</p></>;
+  if(!series)return <><Heading title="مكتبة الفيديو" subtitle="دروس فيديو حقيقية من Voice of America Learning English."/><Skeleton rows={3} label="جاري تحميل مكتبة الفيديو…"/></>;
   const active=videoSeries.find((x:any)=>x.id===sid)||videoSeries[0];
   return <><Heading title="مكتبة الفيديو" subtitle="دروس فيديو حقيقية من Voice of America Learning English — صوت واضح ومتدرّج، مادة في الملكية العامة."/>
   <div className="video-series">{videoSeries.map(sv=><button key={sv.id} className={'chip '+(sv.id===sid?'active':'')} onClick={()=>{setSid(sv.id);setPlay({i:-1,t:0})}}>{sv.name} <b>{sv.level}</b></button>)}</div>

@@ -5,6 +5,7 @@
 import type { ProductionItem } from './production';
 
 export let patterns: any[] = [];
+export let dataLoaded = false;
 export let lessonProduction: Record<string, ProductionItem[]> = {};
 
 let started: Promise<void> | null = null;
@@ -14,6 +15,7 @@ export function loadData(): Promise<void> {
   started = Promise.all([import('./patterns'), import('./production')]).then(([p, pr]) => {
     patterns = (p as any).patterns || [];
     lessonProduction = (pr as any).lessonProduction || {};
+    dataLoaded = true;
   }).catch(() => { started = null; });
   return started;
 }

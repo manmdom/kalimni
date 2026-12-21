@@ -151,6 +151,7 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
 }){
   const [msg,setMsg]=useState('');
   const [busy,setBusy]=useState(false);
+  const [zoom,setZoom]=useState(false);
   const signature=BASE+'/signature.png';
   const desc=CERT_DESC[level]||CERT_DESC.A0;
   const levelName=CERT_LEVEL_EN[level]||'';
@@ -187,12 +188,13 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
       <div className="cert-fresh-top">{fresh.title}</div>
       <div className="cert-fresh-sub">{fresh.sub}</div>
     </div>}
-    <div className="cert-frame" dangerouslySetInnerHTML={{__html:svg}}/>
+    <div className="cert-frame" onClick={()=>setZoom(true)} role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')setZoom(true)}} aria-label="اعرض الشهادة بالحجم الكامل" dangerouslySetInnerHTML={{__html:svg}}/>
+    {zoom&&<div className="cert-zoom" onClick={()=>setZoom(false)} role="dialog" aria-modal="true" aria-label="الشهادة بالحجم الكامل"><div className="cert-zoom-inner" dangerouslySetInnerHTML={{__html:svg}}/></div>}
     <div className="cert-actions">
       <button className="primary-btn" onClick={save} disabled={busy}>{busy?'…':'Save certificate'}</button>
       {onAchievements&&<button className="text-button cert-ach" onClick={onAchievements}>إنجازاتك</button>}
     </div>
     {msg&&<p className="muted cert-msg" role="status" aria-live="polite">{msg}</p>}
-    <p className="muted cert-hint">Downloads a PNG image you can save or share.</p>
+    <p className="muted cert-hint">Downloads a PNG image you can save or share. · اضغط على الشهادة تشوفها بحجمها الكامل</p>
   </div>;
 }

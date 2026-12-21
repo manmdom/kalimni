@@ -627,3 +627,9 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .sign-btns{display:flex;gap:8px;flex-wrap:wrap}
 .app.dark .sign-box{background:#232842;border-color:#333a58}
 .app.dark .sign-note,.app.dark .sign-head small{color:#9aa3bd}
+
+/* عرض الشهادة بالحجم الكامل (الخط الصغير في الشريط الأكاديمي ما ينقراش في 390) */
+.cert-frame{cursor:zoom-in}
+.cert-zoom{position:fixed;inset:0;z-index:80;background:rgba(8,13,22,.94);overflow:auto;padding:14px;-webkit-overflow-scrolling:touch}
+.cert-zoom-inner{width:1200px;max-width:none;margin:0 auto}
+.cert-zoom-inner svg{display:block;width:1200px;height:850px;border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.5)}

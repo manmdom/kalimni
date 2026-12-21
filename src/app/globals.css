@@ -616,12 +616,16 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .pdfview-fail-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 
 /* inside the app the WebView is edge-to-edge: sticky bars and pages need a real floor */
-.is-app .app{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
-.is-app .page-content{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
-.is-app .lesson-actions{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+/* --kb-nav is a real floor, not just env(): an edge-to-edge WebView that reports a zero
+   inset would otherwise leave the last row of a page under the system navigation bar. */
+.is-app{--kb-nav:max(52px, env(safe-area-inset-bottom))}
+.is-app .app{padding-bottom:calc(72px + var(--kb-nav))}
+.is-app .page-content{padding-bottom:calc(64px + var(--kb-nav))}
+.is-app .lesson-actions{padding-bottom:calc(56px + var(--kb-nav))}
+.is-app .page-content .lesson-actions{bottom:var(--kb-nav)}
 .is-app .topbar{padding-top:env(safe-area-inset-top)}
 .is-app .pdfview-bar{padding-top:calc(10px + env(safe-area-inset-top))}
-.is-app .pdfview-pages{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.is-app .pdfview-pages{padding-bottom:calc(40px + var(--kb-nav))}
 
 /* the in-app PDF viewer takes the whole screen instead of navigating away */
 .pdfview-overlay{position:fixed;inset:0;z-index:90;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch}

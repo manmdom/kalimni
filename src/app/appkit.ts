@@ -48,12 +48,52 @@ export const readOffline = (): OfflineState => {
 };
 const writeOffline = (st: OfflineState) => localStorage.setItem(KEY, JSON.stringify(st));
 
+// The counter has one source of truth: the files actually sitting in offline/ on the device.
+// localStorage can lag (a download that finished while the app was killed, a day rollover), so
+// every surface reads offlineFiles, refreshed by readdir, instead of a separate running total.
+let offlineFiles: number | null = null;
+let offlineVersion = 0;
+const offlineListeners = new Set<() => void>();
+export const offlineSnapshot = (): number => offlineVersion;
+export const subscribeOffline = (fn: () => void): (() => void) => {
+  offlineListeners.add(fn);
+  return () => { offlineListeners.delete(fn); };
+};
+const notifyOffline = () => { offlineVersion++; offlineListeners.forEach((fn) => { try { fn(); } catch {} }); };
+
+export async function refreshOffline(): Promise<number> {
+  const st = readOffline();
+  const fs = plugin('Filesystem');
+  if (!fs || !isNative()) {
+    offlineFiles = st.items.length;
+    notifyOffline();
+    return offlineFiles;
+  }
+  try {
+    const res: any = await fs.readdir({ path: 'offline', directory: 'DATA' });
+    const names: string[] = ((res && res.files) || [])
+      .map((f: any) => (typeof f === 'string' ? f : f && f.name))
+      .filter((n: any) => typeof n === 'string' && /\.(pdf|mp4)$/i.test(n));
+    offlineFiles = names.length;
+    // drop list rows whose file is gone (uninstalled/replaced storage), keep the rest
+    const onDisk = new Set(names);
+    const kept = st.items.filter((it) => onDisk.has((it.uri.split('/offline/')[1] || '')));
+    if (kept.length !== st.items.length) writeOffline({ ...st, items: kept });
+  } catch {
+    offlineFiles = st.items.length;
+  }
+  notifyOffline();
+  return offlineFiles;
+}
+
 export const offlineLeft = (): number => {
   const st = readOffline();
+  const used = offlineFiles === null ? st.items.length : offlineFiles;
   const byDay = OFFLINE.dayCounts ? Math.max(0, OFFLINE.perDay - st.count) : Infinity;
-  const byCap = OFFLINE.capCounts ? Math.max(0, OFFLINE.stored - st.items.length) : Infinity;
+  const byCap = OFFLINE.capCounts ? Math.max(0, OFFLINE.stored - used) : Infinity;
   return Math.min(byDay, byCap);
 };
+export const offlineUsed = (): number => (offlineFiles === null ? readOffline().items.length : offlineFiles);
 export const offlineFind = (id: string): OfflineItem | undefined => readOffline().items.find((x) => x.id === id);
 
 const slug = (s: string): string => s.replace(/[^a-zA-Z0-9_-]+/g, '-').slice(0, 60);
@@ -96,6 +136,7 @@ export async function savePdfOffline(url: string, id: string, title: string): Pr
   const items = st.items.filter((x) => x.id !== item.id);
   items.unshift(item);
   writeOffline({ items: items.slice(0, OFFLINE.stored), day: today(), count: st.count + 1 });
+  await refreshOffline();
   return item;
 }
 
@@ -111,6 +152,7 @@ export async function saveVideoOffline(url: string, id: string, title: string): 
     const items = st.items.filter((x) => x.id !== item.id);
     items.unshift(item);
     writeOffline({ items: items.slice(0, OFFLINE.stored), day: today(), count: st.count + 1 });
+    await refreshOffline();
     return item;
   }
   throw new Error('download failed');
@@ -125,6 +167,7 @@ export async function removeOffline(id: string): Promise<void> {
     if (rel) { try { await fs.deleteFile({ path: 'offline/' + rel, directory: 'DATA' }); } catch {} }
   }
   writeOffline({ ...st, items: st.items.filter((x) => x.id !== id) });
+  await refreshOffline();
 }
 
 // External links leave the app cleanly; unknown schemes are ignored instead of crashing the activity.

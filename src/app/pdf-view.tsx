@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { BASE } from './base';
-import { isNative, savePdfOffline, fileSrc, offlineLeft } from './appkit';
+import { isNative, savePdfOffline, fileSrc, offlineLeft, refreshOffline } from './appkit';
 
 // One viewer for both the /pdfviewer route and the in-app overlay. pdf.js is bundled in the
 // app, so this never touches the network; a failure shows a card with retry and download
@@ -33,7 +33,10 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
         const mod: any = await (new Function('u', 'return import(u)') as any)(BASE + '/pdfjs/pdf.min.mjs');
         const pdfjs = mod.default || mod;
         pdfjs.GlobalWorkerOptions.workerSrc = BASE + '/pdfjs/pdf.worker.min.mjs';
-        const doc: any = await pdfjs.getDocument({ url: fileSrc(file) }).promise;
+        // disableFontFace: pdf.js draws the embedded fonts as canvas paths instead of FontFace
+        // families. With FontFace, the page's own 20 webfonts make Chromium's canvas fall back
+        // to a system font and every glyph comes out unjoined and in the wrong place (Latin too).
+        const doc: any = await pdfjs.getDocument({ url: fileSrc(file), disableFontFace: true }).promise;
         if (dead) return;
         clearTimeout(watchdog);
         nlog('pdf open ok pages=' + doc.numPages);
@@ -77,6 +80,7 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
     if (!file) return;
     const id = (file.split('/').pop() || 'lesson').replace(/\.pdf$/, '');
     if (isNative()) {
+      await refreshOffline();
       if (offlineLeft() <= 0) { setSaved('وصلت للحد الأقصى للتحميلات الأوفلاين. امسح واحد من «المحمّل» وجرّب تاني.'); return; }
       try {
         await savePdfOffline(file, id, title);

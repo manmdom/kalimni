@@ -72,6 +72,18 @@ const boot = `(function(){
       '<p style="margin:8px 0 4px"><b>ملفات فشلت:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+((failed.concat(miss)).slice(0,10).join('\\n')||'ماكو')+'</pre>'+
       '<button onclick="location.reload()" style="margin-top:12px;border:0;border-radius:10px;background:#5145d8;color:#fff;padding:10px 16px;font:inherit">أعد المحاولة</button>';
   },8000);
+  // resource log: which file is still loading when the app looks stuck (shows up in logcat)
+  function logRes(tag){
+    var done={};performance.getEntriesByType('resource').forEach(function(r){done[r.name]=Math.round(r.duration)});
+    var pending=[].slice.call(document.querySelectorAll('script[src],link[href],img[src]')).filter(function(e){return e.tagName==='IMG'?!e.complete:!e.sheet&&e.tagName==='LINK'?false:false}).map(function(e){return e.src||e.href});
+    console.log('[KALIMNI '+tag+'] ready='+document.readyState+' resources='+Object.keys(done).length);
+    Object.keys(done).slice(0,80).forEach(function(k){console.log('[KALIMNI res] '+done[k]+'ms '+k)});
+    if(pending.length)console.log('[KALIMNI pending] '+pending.join(' | '));
+    var slow=Object.keys(done).filter(function(k){return done[k]>1500});
+    if(slow.length)console.log('[KALIMNI slow] '+slow.join(' | '));
+  }
+  setTimeout(function(){logRes('t3')},3000);
+  setTimeout(function(){logRes('t8')},8000);
   if(!${IS_APP}&&'serviceWorker' in navigator){
     window.addEventListener('load',function(){
       navigator.serviceWorker.register('${base}/sw.js',{scope:'${base}/',updateViaCache:'none'}).catch(function(){});

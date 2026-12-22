@@ -100,9 +100,9 @@ const boot = `(function(){
     line('h3','التطبيق ما قدرش يكمّل التحميل','margin:0 0 8px');
     line('p','الرابط: '+location.href,'margin:0 0 8px;color:#6b6685');
     line('p','أخطاء JS:','margin:0 0 4px');
-    line('pre',errs.slice(0,6).join('\n')||'مافيش','white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto');
+    line('pre',errs.slice(0,6).join('\\n')||'مافيش','white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto');
     line('p','ملفات فشلت:','margin:8px 0 4px');
-    line('pre',(failed.concat(miss)).slice(0,10).join('\n')||'مافيش','white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto');
+    line('pre',(failed.concat(miss)).slice(0,10).join('\\n')||'مافيش','white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto');
     var again=document.createElement('button');again.textContent='عاود المحاولة';again.setAttribute('style','margin-top:12px;border:0;border-radius:10px;background:#5145d8;color:#fff;padding:10px 16px;font:inherit');again.onclick=function(){location.reload()};box.appendChild(again);
   },14000);
   // resource log: which file is still loading when the app looks stuck (shows up in logcat)

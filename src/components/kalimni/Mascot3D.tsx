@@ -21,12 +21,42 @@ const CLIP:Record<string,string>={
 const SPEED:Record<string,number>={cheer:1.15,celebrate:1.3,oops:0.85,greet:0.9,talk:1,idle:1,offline:1};
 const ONESHOT=new Set(['greet','cheer','oops','celebrate']);
 
-export function Mascot3D(){
+// The level medallion: a gold disc with the level inside, worn on the chest.
+// The ring colour changes with the level.
+const LEVEL_RING:Record<string,string>={
+  A0:'#d9b978',A1:'#d9b978',A2:'#8fc7a8',B1:'#8fc7a8',B2:'#a5a1ff',C1:'#a5a1ff',C2:'#f0a4c8',
+};
+function drawBadge(c:HTMLCanvasElement,level:string){
+  const g=c.getContext('2d'); if(!g) return;
+  const ring=LEVEL_RING[level]||'#d9b978';
+  c.width=c.height=256;
+  g.clearRect(0,0,256,256);
+  g.beginPath(); g.arc(128,128,120,0,Math.PI*2); g.fillStyle='#e7c987'; g.fill();
+  g.beginPath(); g.arc(128,128,110,0,Math.PI*2); g.fillStyle=ring; g.fill();
+  g.beginPath(); g.arc(128,128,94,0,Math.PI*2); g.fillStyle='#101a30'; g.fill();
+  g.beginPath(); g.arc(128,128,84,0,Math.PI*2); g.strokeStyle='rgba(231,201,135,.85)'; g.lineWidth=4; g.stroke();
+  g.fillStyle='#f2dcae'; g.textAlign='center'; g.textBaseline='middle';
+  g.font='bold 74px system-ui,-apple-system,"IBM Plex Sans Arabic",sans-serif';
+  g.fillText(level||'A1',128,120);
+  g.font='600 20px system-ui,sans-serif'; g.fillStyle='rgba(242,220,174,.75)';
+  g.fillText('LEVEL',128,176);
+}
+
+export function Mascot3D({level=''}:{level?:string}){
   const host=useRef<HTMLButtonElement|null>(null);
   const canvasRef=useRef<HTMLCanvasElement|null>(null);
   const [poster,setPoster]=useState(false);
   const [posterFailed,setPosterFailed]=useState(false);
   const [ready,setReady]=useState(false);
+  const levelRef=useRef(level);
+  const badgeCanvas=useRef<HTMLCanvasElement|null>(null);
+  const badgeTex=useRef<any>(null);
+
+  useEffect(()=>{
+    levelRef.current=level;
+    const c=badgeCanvas.current;
+    if(c&&badgeTex.current){ drawBadge(c,level); badgeTex.current.needsUpdate=true; }
+  },[level]);
 
   useEffect(()=>{
     const hostEl=host.current;
@@ -127,6 +157,20 @@ export function Mascot3D(){
             actions[clip.name]=a;
           }
           motion=new MascotMotion(findMascotBones(root),animated);
+          // level medallion pinned to the chest bone so it moves with the body
+          try{
+            const c=document.createElement('canvas'); drawBadge(c,levelRef.current||level);
+            badgeCanvas.current=c;
+            const tex=new THREE.CanvasTexture(c); tex.needsUpdate=true; badgeTex.current=tex;
+            const med=new THREE.Mesh(new THREE.CircleGeometry(0.052,48), new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));
+            const bone=(root.getObjectByName&&root.getObjectByName('DEF-spine.006'))||null;
+            const chest=bone||root;
+            // sit on the front of the chest, just clear of the body
+            med.position.set(0,bone?0.02:0.05,0.075);
+            med.renderOrder=3;
+            chest.add(med);
+            nlog('medallion '+(bone?'on bone':'on root'));
+          }catch(e){ nlog('medallion fail'); }
           mixer.addEventListener('finished',(e:any)=>{ if(current&&e.action===current&&backTimer){ clearTimeout(backTimer); backTimer=0; go(idleState()); } });
           play(CLIP.idle,0);
           hostEl.classList.add('loaded');

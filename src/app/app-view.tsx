@@ -252,7 +252,7 @@ return <>
   <div className="hx-greet"><h1>أهلاً بيك، {name}!</h1></div>
   <div className="hx-mascot-row">
     {/* the app ships the still frame as plain html: no chunk, no WebGL, nothing to fail */}
-    {IS_APP?(heroArtFailed?<span className="hx-stage hx-art-fallback" aria-hidden="true"><b>ك</b><small>كَلِّمْني</small></span>:<span className="hx-stage" aria-hidden="true"><img src={BASE+'/models/bunny-hero.png'} alt="" className="hx-poster" onError={()=>setHeroArtFailed(true)}/></span>):<Mascot3D/>}
+    {IS_APP?(heroArtFailed?<span className="hx-stage hx-art-fallback" aria-hidden="true"><b>ك</b><small>كَلِّمْني</small></span>:<span className="hx-stage" aria-hidden="true"><img src={BASE+'/models/bunny-hero.png'} alt="" className="hx-poster" onError={()=>setHeroArtFailed(true)}/></span>):<Mascot3D level={level||''}/>}
     <div className={"hx-bubble"+(mascotMoment?" hx-bubble-live":"")}>{mascotMoment?mascotMoment.line:heroLine}</div>
   </div>
   <div className="hx-goal">

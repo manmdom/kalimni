@@ -5,6 +5,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 echo "building ..."
 npm run build
+# version.json is generated here, from app-version.json, so it can never lag behind the APK
+node scripts/gen-version.mjs
 rm -rf .deploy && mkdir .deploy
 cp -r out/. .deploy/
 cp -r audio .deploy/          # the audio clips live at the repo root, not in public/

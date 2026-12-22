@@ -3,6 +3,7 @@ import './catalog.css';
 import './pwa.css';
 import type { Metadata, Viewport } from 'next';
 import { BASE as base, IS_APP } from './base';
+import UpdateBar from '../components/kalimni/UpdateBar';
 
 const SITE_TITLE = 'كَلِّمْني | تعلّم الإنجليزية';
 const SITE_DESC = 'تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية.';
@@ -64,6 +65,47 @@ export const viewport: Viewport = {
 // error listeners come first. The splash also hides on a CSS timer (pwa.css, launchAutoHide)
 // with no JavaScript at all, and scripts/check-inline-scripts.mjs fails the build if any
 // inline script in the export does not parse.
+// Polyfills first: these run before any bundle, so an old WebView cannot break a library that
+// assumes a newer engine. Promise.withResolvers is the one that actually bit us (pdf.js 4.8 on
+// the owner's phone); the rest are cheap insurance for the same class of failure.
+const bootPolyfills = `(function(){
+  try{
+    var P=Promise;
+    if(P&&typeof P.withResolvers!=='function'){
+      P.withResolvers=function(){
+        var resolve,reject;
+        var promise=new P(function(res,rej){resolve=res;reject=rej});
+        return {promise:promise,resolve:resolve,reject:reject};
+      };
+    }
+  }catch(e){}
+  try{
+    if(typeof window.structuredClone!=='function'){
+      window.structuredClone=function(v){
+        if(v===null||typeof v!=='object') return v;
+        try{ return JSON.parse(JSON.stringify(v)); }catch(e){ return v; }
+      };
+    }
+  }catch(e){}
+  try{
+    if(!Array.prototype.at){
+      Object.defineProperty(Array.prototype,'at',{configurable:true,writable:true,value:function(n){
+        var len=this.length>>>0;var i=Math.trunc(n)||0;if(i<0)i+=len;return i<0||i>=len?undefined:this[i];
+      }});
+    }
+    if(!String.prototype.at){
+      Object.defineProperty(String.prototype,'at',{configurable:true,writable:true,value:function(n){
+        var s=String(this);var len=s.length;var i=Math.trunc(n)||0;if(i<0)i+=len;return i<0||i>=len?undefined:s.charAt(i);
+      }});
+    }
+  }catch(e){}
+  try{
+    if(typeof Object.hasOwn!=='function'){
+      Object.hasOwn=function(o,k){ return Object.prototype.hasOwnProperty.call(o,k); };
+    }
+  }catch(e){}
+})();`;
+
 const bootDiag = `(function(){
   try{
     var D={errs:[],failed:[],debug:/[?&]debug=1/.test(location.search)};
@@ -229,6 +271,7 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
           </div>
         </div>}
         {children}
+        {IS_APP && <UpdateBar />}
         <noscript>
           <div style={{position:'fixed',inset:0,zIndex:99999,background:'#f7f8fc',color:'#182033',font:'14px/1.8 system-ui,Arial',padding:'22px',direction:'rtl',display:'flex',alignItems:'center',justifyContent:'center',textAlign:'center'}}>
             <div style={{maxWidth:420,background:'#fff',border:'1px solid #e9ebf2',borderRadius:16,padding:20}}>
@@ -239,6 +282,7 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
           </div>
         </noscript>
         {/* small independent scripts: one failure cannot take the rest down */}
+        <script dangerouslySetInnerHTML={{ __html: bootPolyfills }} />
         <script dangerouslySetInnerHTML={{ __html: bootDiag }} />
         <script dangerouslySetInnerHTML={{ __html: bootKeepSplash }} />
         <script dangerouslySetInnerHTML={{ __html: bootSplash }} />

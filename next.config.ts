@@ -1,4 +1,16 @@
 import type { NextConfig } from 'next';
+import fs from 'node:fs';
+import path from 'node:path';
+
+// One source of truth for the app version: android/app/build.gradle reads the same file, so the
+// APK's versionCode and the version.json the site publishes can never drift apart.
+const appVersion = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(process.cwd(), 'app-version.json'), 'utf8'));
+  } catch {
+    return { versionCode: 0, versionName: '0.0.0' };
+  }
+})();
 
 // Two builds from one source:
 //  - site  : basePath /kalimni, served by GitHub Pages from the repo root
@@ -16,6 +28,8 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_KALIMNI_BASE: isApp ? '' : (previewBase || '/kalimni'),
     NEXT_PUBLIC_KALIMNI_APP: isApp ? '1' : '0',
+    NEXT_PUBLIC_KALIMNI_VERSION_CODE: String(appVersion.versionCode),
+    NEXT_PUBLIC_KALIMNI_VERSION_NAME: String(appVersion.versionName),
   },
 };
 

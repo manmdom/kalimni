@@ -3,6 +3,33 @@ import { useEffect, useRef, useState } from 'react';
 import { BASE } from './base';
 import { isNative, savePdfOffline, fileSrc, offlineLeft, refreshOffline } from './appkit';
 
+// The PDF library (pdf.js 4.8) calls Promise.withResolvers, which only exists from Chrome 119.
+// The WebView on the owner's phone is older, and the failure showed up as «ما قدرناش نفتحوا ملف
+// الـPDF» with «Promise.withResolvers is not a function» underneath. The shipped build is the
+// legacy one (it carries its own polyfills), and this shim is the second belt: it is installed at
+// module scope, before the dynamic import below can run.
+const installPromiseShims = () => {
+  try {
+    const P: any = Promise;
+    if (P && typeof P.withResolvers !== 'function') {
+      P.withResolvers = function withResolvers(this: any) {
+        let resolve: any, reject: any;
+        const promise = new P((res: any, rej: any) => { resolve = res; reject = rej; });
+        return { promise, resolve, reject };
+      };
+    }
+  } catch {}
+  try {
+    if (typeof (window as any).structuredClone !== 'function') {
+      (window as any).structuredClone = (v: any) => {
+        if (v === null || typeof v !== 'object') return v;
+        try { return JSON.parse(JSON.stringify(v)); } catch { return v; }
+      };
+    }
+  } catch {}
+};
+if (typeof window !== 'undefined') installPromiseShims();
+
 // One viewer for both the /pdfviewer route and the in-app overlay. pdf.js is bundled in the
 // app, so this never touches the network; a failure shows a card with retry and download
 // instead of a blank screen.
@@ -22,6 +49,7 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
   useEffect(() => {
     if (!file) { setStatus('مافيش ملف محدد.'); return; }
     let dead = false;
+    installPromiseShims();
     nlog('pdf open start ' + file);
     const watchdog = setTimeout(() => {
       if (dead) return;

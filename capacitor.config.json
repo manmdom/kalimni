@@ -1,0 +1,14 @@
+{
+  "appId": "io.github.manmdom.kalimni",
+  "appName": "كَلِّمْني",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "loggingBehavior": "none"
+}

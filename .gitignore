@@ -13,3 +13,17 @@ __pycache__/
 .deploy/
 tests/artifacts/
 .deploy2/
+
+# android app
+www/
+dist/
+media-pdf.zip
+media-audio.zip
+app-version.json.bak
+android/app/src/main/assets/public/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+keystore.properties
+keystore/

@@ -1,7 +1,7 @@
 // Runs the browser review suite; any failing test fails the whole run.
 import { spawnSync } from 'node:child_process';
 
-const tests = ['review-level.mjs', 'a11y.mjs'];
+const tests = ['review-level.mjs', 'review-gate.mjs', 'a11y.mjs'];
 let failed = 0;
 for (const test of tests) {
   console.log(`\n== ${test}`);

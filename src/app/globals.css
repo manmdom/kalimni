@@ -282,6 +282,9 @@
 .sidebar nav{padding-bottom:2px}
 
 footer .credit{display:block;margin-top:6px;font-size:11px;line-height:1.7;color:#655e9e}
+footer .footer-legal{display:block;margin-top:4px;font-size:11px;line-height:1.7;color:#655e9e;text-decoration:none;border-bottom:1px dotted currentColor;width:fit-content}
+footer .footer-legal:hover{color:#4f479f}
+.app.dark footer .footer-legal{color:#8f89ad}
 footer .credit a{color:#6b5bd6;text-decoration:none;border-bottom:1px dotted currentColor}
 .app.dark footer .credit{color:#8f89ad}
 .app.dark .sidebar-promo p{color:#a9a5c9}

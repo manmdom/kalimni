@@ -51,14 +51,18 @@ export function PdfView({ file, title, onClose }: { file: string; title: string;
     let dead = false;
     installPromiseShims();
     nlog('pdf open start ' + file);
+    // A slow phone (or a big file) can take far longer than 9s to hand pdf.js the document: on a
+    // 1-core machine the first render alone took 15s, and the old 9s watchdog put the error card
+    // in front of a PDF that was about to draw. The timeout only has to catch a real stall.
     const watchdog = setTimeout(() => {
       if (dead) return;
-      nlog('pdf open timeout after 9s');
-      setStatus(''); setFailed('خد وقت أكثر من اللازم.');
-    }, 9000);
+      nlog('pdf open timeout after 30s');
+      setStatus(''); setFailed('خد وقت أكثر من اللازم. جرّب «عاود المحاولة».');
+    }, 30000);
     (async () => {
       try {
         const mod: any = await (new Function('u', 'return import(u)') as any)(BASE + '/pdfjs/pdf.min.mjs');
+        nlog('pdfjs module ready');
         const pdfjs = mod.default || mod;
         pdfjs.GlobalWorkerOptions.workerSrc = BASE + '/pdfjs/pdf.worker.min.mjs';
         // disableFontFace: pdf.js draws the embedded fonts as canvas paths instead of FontFace

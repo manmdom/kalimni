@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0",
-    "build": "next build && node scripts/pwa.mjs",
+    "build": "next build && node scripts/pwa.mjs && node scripts/check-inline-scripts.mjs",
     "start": "next start -H 0.0.0.0",
     "check:content": "node scripts/check-content.mjs",
-    "test:browser": "node tests/run-all.mjs"
+    "test:browser": "node tests/run-all.mjs",
+    "check:inline": "node scripts/check-inline-scripts.mjs"
   },
   "dependencies": {
     "@types/three": "^0.169.0",

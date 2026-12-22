@@ -13,6 +13,8 @@ const dest = path.join(root, 'out-app');
 
 console.log('building the app export (basePath "") ...');
 execSync('npx next build', { cwd: root, stdio: 'inherit', env: { ...process.env, KALIMNI_APP: '1' } });
+// the same inline-script gate as the site build: a broken boot script must not ship in the app either
+execSync('node scripts/check-inline-scripts.mjs', { cwd: root, stdio: 'inherit' });
 
 if (!fs.existsSync(path.join(out, 'index.html'))) throw new Error('out/index.html missing');
 fs.rmSync(dest, { recursive: true, force: true });

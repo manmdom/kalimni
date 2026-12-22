@@ -94,6 +94,19 @@ const isOnDemand = url => url.pathname.includes('/audio/') || url.pathname.inclu
 const isAsset = url =>
   url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/') || url.pathname.includes('/fonts/');
 
+// tapping a notification opens the app instead of leaving a dead entry in the tray
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  const target = '${BASE}';
+  event.waitUntil((async () => {
+    const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) {
+      if (c.url.indexOf(target) === 0 && 'focus' in c) return c.focus();
+    }
+    if (self.clients.openWindow) return self.clients.openWindow(target);
+  })());
+});
+
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET') return;

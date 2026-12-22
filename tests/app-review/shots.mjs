@@ -57,7 +57,8 @@ await shot('01-first-run');
 // onboarding gate
 // React ignores a plain .value assignment: go through the native setter so onChange fires
 await evalJs(`(() => {
-  const i = document.querySelector('input');
+  // the sidebar has a type=time input; the gate's field is a text input inside the card
+  const i = document.querySelector('.modal input, .gate input, input[type="text"], input:not([type])');
   if (!i) return false;
   const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
   set.call(i, 'محمد');
@@ -66,6 +67,9 @@ await evalJs(`(() => {
   return true;
 })()`);
 console.log(await clickText('يلا نبدو'));
+await sleep(1800);
+// second onboarding step: import the site's progress, or start fresh
+console.log(await clickText('ابدأ من جديد'));
 await sleep(2500);
 await shot('02-dashboard');
 
@@ -93,7 +97,31 @@ const audio = await evalJs(`(async () => {
 console.log('audio probe: ' + JSON.stringify(audio));
 await shot('05-audio-click');
 
-// dark mode
+// dark mode (the moon/sun button lives in the sidebar foot)
+console.log('dark toggle: ' + await evalJs(`(() => { const b = document.querySelector('.sidebar-foot button'); if (!b) return 'none'; b.click(); return 'clicked ' + b.textContent.trim(); })()`));
+await sleep(1200);
+await shot('06-dark');
+console.log('dark class: ' + await evalJs(`document.querySelector('.app') ? document.querySelector('.app').className : 'no app'`));
+await evalJs(`(() => { const b = document.querySelector('.sidebar-foot button'); if (b) b.click(); return 1; })()`);
+await sleep(800);
+
+// homework + certificate screens
+console.log(await clickText('الواجب'));
+await sleep(1500);
+await shot('07-homework');
+console.log(await clickText('إنجازاتك'));
+await sleep(1500);
+await shot('08-achievements');
+console.log(await clickText('الشهادة'));
+await sleep(1500);
+await shot('09-certificate');
+
+// offline library
+console.log(await clickText('المحمّل'));
+await sleep(1200);
+await shot('10-offline');
+
+// PDF from the lesson (opens the viewer route)
 console.log('nav labels: ' + JSON.stringify(await evalJs(`[...document.querySelectorAll('.nav-link,.sidebar nav button')].map((b) => b.textContent.trim())`)));
 console.log(await clickText('الوضع الليلي'));
 await sleep(1200);

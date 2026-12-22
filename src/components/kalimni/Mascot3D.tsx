@@ -25,6 +25,7 @@ export function Mascot3D(){
   const host=useRef<HTMLButtonElement|null>(null);
   const canvasRef=useRef<HTMLCanvasElement|null>(null);
   const [poster,setPoster]=useState(false);
+  const [posterFailed,setPosterFailed]=useState(false);
   const [ready,setReady]=useState(false);
 
   useEffect(()=>{
@@ -233,9 +234,9 @@ export function Mascot3D(){
       aria-label="شخصية كَلِّمْني — اضغط عليه يتفاعل معاك">
       <span className="hx-shadow" aria-hidden="true"/>
       {poster
-        ? <img src={POSTER} alt="" className="hx-poster"/>
+        ? (posterFailed?<span className="hx-poster-fallback" aria-hidden="true"><b>ك</b></span>:<img src={POSTER} alt="" className="hx-poster" onError={()=>setPosterFailed(true)}/>)
         : <>
-            <img src={POSTER} alt="" aria-hidden="true" className={'hx-poster hx-poster-live'+(ready?' hx-poster-out':'')}/>
+            <img src={POSTER} alt="" aria-hidden="true" className={'hx-poster hx-poster-live'+(ready?' hx-poster-out':'')} onError={()=>setPosterFailed(true)}/>
             <canvas id="kalimni-mascot" ref={canvasRef} width={SIZE*2} height={SIZE*2} role="img" aria-label="شخصية كَلِّمْني"
               className={'hx-canvas'+(ready?' hx-canvas-in':'')}/>
           </>}

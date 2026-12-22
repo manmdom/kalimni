@@ -95,11 +95,15 @@ const boot = `(function(){
       document.body.appendChild(box);
     }
     var miss=performance.getEntriesByType('resource').filter(function(r){return r.responseStatus>=400||(r.transferSize===0&&r.decodedBodySize===0&&r.duration>0)}).map(function(r){return r.name+' ['+(r.responseStatus||'?')+']'});
-    box.innerHTML='<h3 style="margin:0 0 8px">التطبيق ما قدرش يكمّل التحميل</h3>'+
-      '<p style="margin:0 0 8px;color:#6b6685">الرابط: '+location.href+'</p>'+
-      '<p style="margin:0 0 4px"><b>أخطاء JS:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+(errs.slice(0,6).join('\\n')||'مافيش')+'</pre>'+
-      '<p style="margin:8px 0 4px"><b>ملفات فشلت:</b></p><pre style="white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto">'+((failed.concat(miss)).slice(0,10).join('\\n')||'مافيش')+'</pre>'+
-      '<button onclick="location.reload()" style="margin-top:12px;border:0;border-radius:10px;background:#5145d8;color:#fff;padding:10px 16px;font:inherit">عاود المحاولة</button>';
+    box.textContent='';
+    function line(tag,text,style){var el=document.createElement(tag);el.textContent=text;if(style)el.setAttribute('style',style);box.appendChild(el);return el}
+    line('h3','التطبيق ما قدرش يكمّل التحميل','margin:0 0 8px');
+    line('p','الرابط: '+location.href,'margin:0 0 8px;color:#6b6685');
+    line('p','أخطاء JS:','margin:0 0 4px');
+    line('pre',errs.slice(0,6).join('\n')||'مافيش','white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto');
+    line('p','ملفات فشلت:','margin:8px 0 4px');
+    line('pre',(failed.concat(miss)).slice(0,10).join('\n')||'مافيش','white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid #e9ebf2;border-radius:8px;padding:10px;max-height:30vh;overflow:auto');
+    var again=document.createElement('button');again.textContent='عاود المحاولة';again.setAttribute('style','margin-top:12px;border:0;border-radius:10px;background:#5145d8;color:#fff;padding:10px 16px;font:inherit');again.onclick=function(){location.reload()};box.appendChild(again);
   },14000);
   // resource log: which file is still loading when the app looks stuck (shows up in logcat)
   function logRes(tag){

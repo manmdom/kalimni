@@ -34,11 +34,35 @@ try {
   check('every role="button" is focusable', audit.fakeButtons === 0, String(audit.fakeButtons));
   check('document language is Arabic', audit.langOk);
 
+  // the skip link must be the first Tab stop and must become visible on focus
+  await h.evaluate(`document.activeElement&&document.activeElement.blur();document.body.focus();1`);
+  await h.press('Tab');
+  await h.sleep(300);
+  const skip = await h.evaluate(`(()=>{const el=document.activeElement;if(!el)return {ok:false};const r=el.getBoundingClientRect();return {ok:el.classList.contains('skip-link'),top:Math.round(r.top),text:(el.textContent||'').trim()}})()`);
+  check('the skip link is the first Tab stop', skip.ok, skip.text);
+  check('the skip link becomes visible when focused', skip.ok && skip.top >= 0, 'top=' + skip.top);
+
   // focus must be visible: a focused control gets an outline or a shadow
   await h.press('Tab');
   await h.press('Tab');
   const focusRing = await h.evaluate(`(()=>{const el=document.activeElement;if(!el||el===document.body)return {ok:false,why:'nothing focused'};const cs=getComputedStyle(el);const ring=(cs.outlineStyle!=='none'&&parseFloat(cs.outlineWidth)>0)||cs.boxShadow!=='none';return {ok:ring,why:cs.outlineStyle+' '+cs.outlineWidth+' shadow:'+cs.boxShadow.slice(0,20),cls:String(el.className).slice(0,30)}})()`);
   check('keyboard focus is visible', focusRing.ok, focusRing.cls + ' ' + focusRing.why);
+
+  // the name field must have a real label, not only a placeholder
+  await h.evaluate(`localStorage.removeItem('kalimni');1`);
+  await h.open(h.url('/'), 3200);
+  const nameField = await h.evaluate(`(()=>{const el=document.querySelector('#gate-name');if(!el)return {present:false};const labels=el.labels?el.labels.length:0;const name=el.getAttribute('aria-label')||'';return {present:true,labels,aria:name}})()`);
+  check('the name field is labelled', nameField.present && (nameField.labels > 0 || !!nameField.aria), JSON.stringify(nameField));
+  await h.evaluate(`localStorage.setItem('kalimni', ${JSON.stringify(JSON.stringify({ name: 'محمد', xp: 0, done: [], level: 'A0', learned: [], streak: 0, levelDone: [], certName: 'M' }))});1`);
+  await h.open(h.url('/'), 3200);
+
+  // the mascot art must fall back to something visible when the image fails
+  const artFallback = await h.evaluate(`(()=>{const img=document.querySelector('img.hx-poster');if(!img)return {tested:false};img.dispatchEvent(new Event('error'));return {tested:true}})()`);
+  if (artFallback.tested) {
+    await h.sleep(400);
+    const shown = await h.evaluate(`!!document.querySelector('.hx-poster-fallback,.hx-art-fallback')`);
+    check('a failed mascot image falls back to a visible block', shown);
+  }
 
   // a dialog must open with the keyboard, keep the keyboard inside it, close on Escape,
   // and expose more than one focusable control (a one-element trap blocks the content)
@@ -58,6 +82,7 @@ try {
       for (let i = 0; i < 12 && !(await h.evaluate(`!!document.querySelector('.modal')`)); i += 1) await h.sleep(250);
       const opened = await h.evaluate(`!!document.querySelector('.modal')`);
       check('a lesson opens with Enter', opened);
+      await h.sleep(400);
       if (opened) {
         const inside = await h.evaluate(`(()=>{const d=document.querySelector('.modal');return !!d&&d.contains(document.activeElement)})()`);
         check('focus moves into the dialog', inside);

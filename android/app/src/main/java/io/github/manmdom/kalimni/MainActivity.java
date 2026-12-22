@@ -265,6 +265,17 @@ public class MainActivity extends BridgeActivity {
                 startAudioUnpack();
             }
 
+            // The page reports that the learner is here (app opened, lesson finished). The smart
+            // reminder counts from this: one notification if they stay away three days.
+            @JavascriptInterface
+            public void setActivity() {
+                try {
+                    ReminderReceiver.setActivity(MainActivity.this);
+                } catch (Throwable t) {
+                    Log.e(TAG, "setActivity failed", t);
+                }
+            }
+
             // the daily reminder: hour/minute in local time, enabled false cancels it
             @JavascriptInterface
             public void setReminder(final int hour, final int minute, final boolean enabled) {

@@ -51,6 +51,9 @@ export function Mascot3D({level=''}:{level?:string}){
   const levelRef=useRef(level);
   const badgeCanvas=useRef<HTMLCanvasElement|null>(null);
   const badgeTex=useRef<any>(null);
+  const medalMesh=useRef<any>(null);
+  const medalAnchor=useRef<any>(null);
+  const medalGroup=useRef<any>(null);
 
   useEffect(()=>{
     levelRef.current=level;
@@ -157,19 +160,22 @@ export function Mascot3D({level=''}:{level?:string}){
             actions[clip.name]=a;
           }
           motion=new MascotMotion(findMascotBones(root),animated);
-          // level medallion pinned to the chest bone so it moves with the body
+          // Level medallion: drawn in the group (not on the bone) and placed at the
+          // chest's WORLD position each frame, so the bone's local axes cannot throw
+          // it off to the side. It always faces the camera.
           try{
             const c=document.createElement('canvas'); drawBadge(c,levelRef.current||level);
             badgeCanvas.current=c;
             const tex=new THREE.CanvasTexture(c); tex.needsUpdate=true; badgeTex.current=tex;
-            const med=new THREE.Mesh(new THREE.CircleGeometry(0.052,48), new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));
-            const bone=(root.getObjectByName&&root.getObjectByName('DEF-spine.006'))||null;
-            const chest=bone||root;
-            // sit on the front of the chest, just clear of the body
-            med.position.set(0,bone?0.02:0.05,0.075);
+            const med=new THREE.Mesh(new THREE.CircleGeometry(0.075,48), new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));
             med.renderOrder=3;
-            chest.add(med);
-            nlog('medallion '+(bone?'on bone':'on root'));
+            grp.add(med);
+            const bone=root.getObjectByName&&root.getObjectByName('DEF-spine.006');
+            const anchor=new THREE.Object3D();
+            (bone||root).add(anchor);
+            anchor.position.set(0,0,0);
+            medalMesh.current=med; medalAnchor.current=anchor; medalGroup.current=grp;
+            nlog('medallion '+(bone?'anchored to bone':'anchored to root'));
           }catch(e){ nlog('medallion fail'); }
           mixer.addEventListener('finished',(e:any)=>{ if(current&&e.action===current&&backTimer){ clearTimeout(backTimer); backTimer=0; go(idleState()); } });
           play(CLIP.idle,0);
@@ -185,6 +191,17 @@ export function Mascot3D({level=''}:{level?:string}){
             if(document.hidden) return;
             const dt=Math.min(clock.getDelta(),0.05); clockT+=dt;
             if(mixer) mixer.update(dt);
+            if(medalMesh.current&&medalAnchor.current&&medalGroup.current){
+              const p=new THREE.Vector3();
+              medalAnchor.current.getWorldPosition(p);
+              const dir=camera.position.clone().sub(p).normalize();
+              p.addScaledVector(dir,0.06);
+              medalGroup.current.worldToLocal(p);
+              medalMesh.current.position.copy(p);
+              const gq=new THREE.Quaternion();
+              medalGroup.current.getWorldQuaternion(gq).invert();
+              medalMesh.current.quaternion.copy(gq.multiply(camera.quaternion));
+            }
             if(motion) motion.update(dt,clockT);
             if(grp){
               grp.rotation.z=Math.sin(clockT*0.9)*0.004+leanT*0.03;

@@ -8,7 +8,7 @@ import { spawn } from 'node:child_process';
 
 const TYPES = { '.html': 'text/html;charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain', '.ico': 'image/x-icon', '.mjs': 'text/javascript', '.wasm': 'application/wasm', '.pdf': 'application/pdf' };
 
-let portSeed = 3100;
+let portSeed = 3200 + Math.floor(Math.random() * 400);
 
 export async function start({ root = 'out', outDir = 'tests/artifacts', headless = true } = {}) {
   fs.mkdirSync(outDir, { recursive: true });
@@ -78,7 +78,7 @@ export async function start({ root = 'out', outDir = 'tests/artifacts', headless
     const base = { key, code: k.code, windowsVirtualKeyCode: k.windowsVirtualKeyCode, nativeVirtualKeyCode: k.windowsVirtualKeyCode, modifiers: shift ? 8 : 0 };
     await send('Input.dispatchKeyEvent', { type: 'keyDown', ...base, text: key === 'Enter' ? '\r' : undefined });
     await send('Input.dispatchKeyEvent', { type: 'keyUp', ...base });
-    await sleep(90);
+    await sleep(35);
   };
   const typeText = async (text) => { await send('Input.insertText', { text }); await sleep(120); };
   const shot = async (name) => {

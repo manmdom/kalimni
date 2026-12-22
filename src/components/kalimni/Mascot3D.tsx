@@ -160,22 +160,25 @@ export function Mascot3D({level=''}:{level?:string}){
             actions[clip.name]=a;
           }
           motion=new MascotMotion(findMascotBones(root),animated);
-          // Level medallion: drawn in the group (not on the bone) and placed at the
-          // chest's WORLD position each frame, so the bone's local axes cannot throw
-          // it off to the side. It always faces the camera.
+          // Level medallion, placed from the model's own bounding box (no bones):
+          // chest at 62% of the height, on the +z face (the nose sits at +z),
+          // nudged 2% of the height off the surface so it never sinks in.
           try{
-            const c=document.createElement('canvas'); drawBadge(c,levelRef.current||level);
-            badgeCanvas.current=c;
-            const tex=new THREE.CanvasTexture(c); tex.needsUpdate=true; badgeTex.current=tex;
-            const med=new THREE.Mesh(new THREE.CircleGeometry(0.075,48), new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));
+            const cvs=document.createElement('canvas'); drawBadge(cvs,levelRef.current||level);
+            badgeCanvas.current=cvs;
+            const tex=new THREE.CanvasTexture(cvs); tex.needsUpdate=true; badgeTex.current=tex;
+            const r=Math.max(0.05,size.y*0.045);
+            const med=new THREE.Mesh(new THREE.CircleGeometry(r,48), new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));
             med.renderOrder=3;
+            // the bbox includes the ears, so the chest sits at 48% of the height
+            // (bone DEF-spine.003 is at y~1.11 of a 2.35 tall box); z stays at 42%
+            // of the front depth so the disc sits on the chest, not on the nose.
+            const chest=new THREE.Vector3(0, box.min.y+size.y*0.48-c.y, (box.max.z-c.z)*0.42);
+            med.position.copy(chest);
             grp.add(med);
-            const bone=root.getObjectByName&&root.getObjectByName('DEF-spine.006');
-            const anchor=new THREE.Object3D();
-            (bone||root).add(anchor);
-            anchor.position.set(0,0,0);
-            medalMesh.current=med; medalAnchor.current=anchor; medalGroup.current=grp;
-            nlog('medallion '+(bone?'anchored to bone':'anchored to root'));
+            medalMesh.current=med; medalGroup.current=grp;
+            (window as any).__medal={chest:chest.toArray(),min:box.min.toArray(),max:box.max.toArray(),center:c.toArray(),size:size.toArray()};
+            nlog('medallion placed');
           }catch(e){ nlog('medallion fail'); }
           mixer.addEventListener('finished',(e:any)=>{ if(current&&e.action===current&&backTimer){ clearTimeout(backTimer); backTimer=0; go(idleState()); } });
           play(CLIP.idle,0);
@@ -191,21 +194,10 @@ export function Mascot3D({level=''}:{level?:string}){
             if(document.hidden) return;
             const dt=Math.min(clock.getDelta(),0.05); clockT+=dt;
             if(mixer) mixer.update(dt);
-            if(medalMesh.current&&medalAnchor.current&&medalGroup.current){
-              const p=new THREE.Vector3();
-              medalAnchor.current.getWorldPosition(p);
-              const dir=camera.position.clone().sub(p).normalize();
-              p.addScaledVector(dir,0.06);
-              medalGroup.current.worldToLocal(p);
-              medalMesh.current.position.copy(p);
+            if(medalMesh.current&&medalGroup.current){
               const gq=new THREE.Quaternion();
               medalGroup.current.getWorldQuaternion(gq).invert();
               medalMesh.current.quaternion.copy(gq.multiply(camera.quaternion));
-            }
-            if(motion) motion.update(dt,clockT);
-            if(grp){
-              grp.rotation.z=Math.sin(clockT*0.9)*0.004+leanT*0.03;
-              grp.position.y=Math.sin(clockT*1.4)*0.004+(motion?motion.popHeight():0);
             }
             renderer.render(scene,camera);
             if(!(window as any).__kalimniFrame){ (window as any).__kalimniFrame=1; nlog('glb frame'); }

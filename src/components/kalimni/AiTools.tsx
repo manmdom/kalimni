@@ -9,6 +9,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import READY_SITUATIONS from '../../lib/kalimni/situations.json';
+import CONVERSATIONS from '../../lib/kalimni/conversations.json';
 import { BASE } from '../../app/base';
 import {
   Sparkles,
@@ -629,160 +630,262 @@ function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
 
 // ---------------------------------------------------------------- Slang Hang
 
-function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'onOpenLesson' | 'level'>) {
-  const [situation, setSituation] = useState('');
-  const [messages, setMessages] = useState<HangMessage[]>([]);
-  const [draft, setDraft] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-  const [openPhrase, setOpenPhrase] = useState<string>('');
-  const [hint, setHint] = useState('');
-  const [note, setNote] = useState('');
-  const [refusal, setRefusal] = useState<Refusal | null>(null);
+// Ready-made branching conversation: the whole dialogue ships as data, so it needs
+// no key, no network and no quota. Each turn offers two or three replies and the
+// path changes with the pick. A learner who wants free chat can paste their own
+// provider key — it is kept in this browser only and never leaves the device.
+type ConvChoice = { en: string; ar: string; next: string; quality: 'best' | 'ok'; hint?: string };
+type ConvNode = { who: string; en: string; ar: string; choices?: ConvChoice[]; end?: boolean; path?: string };
+type ConvScenario = { id: string; title: string; level: string; goal: string; start: string; nodes: Record<string, ConvNode> };
 
-  const send = async (text: string, history: HangMessage[], where: string) => {
-    setBusy(true);
-    setError('');
-    setNote('');
+const KEY_STORE = 'kalimni:ai-key';
+
+function readKey(): { provider: string; key: string } | null {
+  try {
+    const raw = localStorage.getItem(KEY_STORE);
+    if (!raw) return null;
+    const v = JSON.parse(raw);
+    return v && v.key ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'onOpenLesson' | 'level'>) {
+  const [scenarioId, setScenarioId] = useState('');
+  const [nodeId, setNodeId] = useState('');
+  const [picked, setPicked] = useState<ConvChoice | null>(null);
+  const [turns, setTurns] = useState(0);
+  const [showKey, setShowKey] = useState(false);
+  const [saved, setSaved] = useState<{ provider: string; key: string } | null>(() => (typeof window === 'undefined' ? null : readKey()));
+  const [provider, setProvider] = useState(() => (readKey() || {}).provider || 'gemini');
+  const [keyDraft, setKeyDraft] = useState('');
+  const [freeDraft, setFreeDraft] = useState('');
+  const [freeReply, setFreeReply] = useState('');
+  const [freeBusy, setFreeBusy] = useState(false);
+  const [freeErr, setFreeErr] = useState('');
+
+  const scenarios = (CONVERSATIONS as { scenarios: ConvScenario[] }).scenarios;
+  const scenario = scenarios.find((s) => s.id === scenarioId) || null;
+  const node = scenario ? scenario.nodes[nodeId] : null;
+
+  const begin = (s: ConvScenario) => {
+    setScenarioId(s.id);
+    setNodeId(s.start);
+    setPicked(null);
+    setTurns(1);
+    setFreeReply('');
+    setFreeErr('');
+  };
+
+  const choose = (c: ConvChoice) => {
+    if (picked) return;
+    setPicked(c);
+  };
+
+  const advance = () => {
+    if (!picked || !scenario) return;
+    setNodeId(picked.next);
+    setTurns((t) => t + 1);
+    setPicked(null);
+  };
+
+  const saveKey = () => {
+    const key = keyDraft.trim();
+    if (!key) return;
+    const value = { provider, key };
     try {
-      const turn = await slangHang(where, history, text, level || 'A2');
-      if (isRefusal(turn)) {
-        setRefusal(turn);
-        setSituation('');
-        setMessages([]);
-        return;
+      localStorage.setItem(KEY_STORE, JSON.stringify(value));
+      setSaved(value);
+      setKeyDraft('');
+    } catch {}
+  };
+
+  const clearKey = () => {
+    try {
+      localStorage.removeItem(KEY_STORE);
+    } catch {}
+    setSaved(null);
+    setFreeReply('');
+  };
+
+  const freeChat = async () => {
+    const text = freeDraft.trim();
+    if (!text || !saved || freeBusy) return;
+    setFreeBusy(true);
+    setFreeErr('');
+    try {
+      const sys = 'You are a friendly English conversation partner for a Libyan Arabic speaker. Reply in simple English (2 sentences max), then one short Arabic hint line starting with «تلميح:». Stay on everyday topics.';
+      if (saved.provider === 'openrouter') {
+        const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', authorization: 'Bearer ' + saved.key },
+          body: JSON.stringify({ model: 'openai/gpt-4o-mini', messages: [{ role: 'system', content: sys }, { role: 'user', content: text }] }),
+        });
+        const d = await r.json();
+        if (!r.ok) throw new Error((d && d.error && d.error.message) || 'المفتاح ما اشتغلش');
+        setFreeReply(d.choices[0].message.content);
+      } else {
+        const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=' + encodeURIComponent(saved.key), {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text }] }] }),
+        });
+        const d = await r.json();
+        if (!r.ok) throw new Error((d && d.error && d.error.message) || 'المفتاح ما اشتغلش');
+        setFreeReply(d.candidates[0].content.parts[0].text);
       }
-      setMessages([...history, { role: 'them', text: turn.reply, ar: turn.replyAr, phrases: turn.phrases }]);
-      setHint(turn.hint || '');
-      if (turn.offTopic) setNote(turn.offTopicNote || 'هذا برّا الدرس — نرجعوا للموقف.');
-      setDraft('');
+      setFreeDraft('');
     } catch (e) {
-      setError(aiMessage(e));
+      setFreeErr((e as Error).message.slice(0, 140));
     } finally {
-      setBusy(false);
+      setFreeBusy(false);
     }
   };
 
-  const start = (where: string) => {
-    setSituation(where);
-    setMessages([]);
-    setError('');
-    setHint('');
-    setNote('');
-    setRefusal(null);
-    void send('', [], where);
-  };
-
-  const reply = () => {
-    const text = draft.trim();
-    if (!text || busy) return;
-    const next: HangMessage[] = [...messages, { role: 'you', text }];
-    setMessages(next);
-    setDraft('');
-    void send(text, next, situation);
-  };
-
-  if (!situation) {
+  if (!scenario) {
     return (
       <>
-        {refusal && <RefusalCard refusal={refusal} onOpenLesson={onOpenLesson} />}
         <div className="ai-card">
           <label className="ai-label">اختار الموقف اللي تحب تتدرب عليه</label>
-          <p className="ai-help">المحادثة كلها إنجليزي عامي زي الواقع، وتقدر تضغط على أي عبارة وتشوف معناها.</p>
+          <p className="ai-help">محادثة جاهزة: التطبيق يقول سطر، وانت تختار ردّك، واللي بعده يتغيّر على حسب اختيارك. تشتغل بلا نت وبلا مفتاح.</p>
           <div className="ai-chips">
-            {HANGS.map((h) => (
-              <button key={h} className="chip" onClick={() => start(h)}>
-                {h}
+            {scenarios.map((s) => (
+              <button key={s.id} className="chip" onClick={() => begin(s)}>
+                {s.title}
               </button>
             ))}
           </div>
-          {busy && <p className="ai-help">قاعدين نبدأوا المحادثة…</p>}
-          {error && <p className="ai-error">{error}</p>}
+        </div>
+
+        <div className="ai-keybox">
+          <button className="text-button ai-key-toggle" onClick={() => setShowKey((v) => !v)}>
+            {saved ? 'مفتاحك مربوط على هذا الجهاز' : 'اربط مفتاحك (اختياري)'}
+          </button>
+          {showKey && (
+            <div className="ai-card ai-keycard">
+              <p className="ai-help">
+                لو تحب محادثة حرّة مع مساعد، حط مفتاحك انت. <b>المفتاح يبقى على جهازك بس</b> (في ذاكرة المتصفح)، ما يترفعش لأي سيرفر ولا يدخل التطبيق، وانت اللي تتحمّل استخدامه.
+              </p>
+              <div className="ai-keyrow">
+                <select className="name-input" value={provider} onChange={(e) => setProvider(e.target.value)} aria-label="المزوّد">
+                  <option value="gemini">Google Gemini</option>
+                  <option value="openrouter">OpenRouter</option>
+                </select>
+                <input
+                  className="name-input"
+                  dir="ltr"
+                  type="password"
+                  value={keyDraft}
+                  onChange={(e) => setKeyDraft(e.target.value)}
+                  placeholder={saved ? '•••••• (مفتاح محفوظ)' : 'الصق المفتاح هنا'}
+                  aria-label="مفتاحك"
+                />
+              </div>
+              <div className="ai-keyrow">
+                <button className="primary-btn" disabled={!keyDraft.trim()} onClick={saveKey}>
+                  احفظ على جهازي
+                </button>
+                {saved && (
+                  <button className="text-button" onClick={clearKey}>
+                    امسح المفتاح
+                  </button>
+                )}
+              </div>
+              {saved && (
+                <div className="ai-freechat">
+                  <input
+                    className="name-input"
+                    dir="ltr"
+                    value={freeDraft}
+                    onChange={(e) => setFreeDraft(e.target.value)}
+                    onKeyDown={(e) => { if (e.key === 'Enter') void freeChat(); }}
+                    placeholder="Type in English…"
+                    aria-label="رسالتك بالإنجليزي"
+                  />
+                  <button className="primary-btn" disabled={!freeDraft.trim() || freeBusy} onClick={() => void freeChat()}>
+                    {freeBusy ? '…' : 'أرسل'}
+                  </button>
+                  {freeReply && <p className="ai-freechat-reply" dir="auto">{freeReply}</p>}
+                  {freeErr && <p className="ai-error">{freeErr}</p>}
+                </div>
+              )}
+            </div>
+          )}
         </div>
       </>
     );
   }
 
+  if (!node) return null;
+
   return (
     <>
       <div className="ai-hang-head">
-        <span className="tag">{situation}</span>
-        <button
-          className="text-button"
-          onClick={() => {
-            setSituation('');
-            setMessages([]);
-            setHint('');
-            setNote('');
-          }}
-        >
+        <span className="tag">{scenario.title} · {scenario.level}</span>
+        <button className="text-button" onClick={() => { setScenarioId(''); setNodeId(''); setPicked(null); }}>
           <RotateCcw size={14} /> موقف ثاني
         </button>
       </div>
+      <p className="ai-help">{scenario.goal} · دور {turns}</p>
 
       <div className="ai-chat">
-        {messages.map((m, i) => (
-          <div className={'ai-msg ' + (m.role === 'you' ? 'you' : 'them')} key={i}>
-            <div className="ai-msg-en" dir="ltr">
-              {m.text}
-            </div>
-            {m.ar && <div className="ai-msg-ar">{m.ar}</div>}
-            <button className="ai-say ai-say-inline" onClick={() => speak(m.text)} aria-label="اسمع الرسالة">
-              <Volume2 size={15} />
+        <div className="ai-msg them">
+          <div className="ai-msg-en" dir="ltr">{node.en}</div>
+          <div className="ai-msg-ar">{node.ar}</div>
+          <button className="ai-say ai-say-inline" onClick={() => speak(node.en)} aria-label="اسمع السطر">
+            <Volume2 size={15} />
+          </button>
+        </div>
+      </div>
+
+      {node.end ? (
+        <div className="ai-conv-end">
+          <p><b>خلصت المحادثة</b> — {node.path}</p>
+          <div className="ai-keyrow">
+            <button className="primary-btn" onClick={() => begin(scenario)}>
+              <RotateCcw size={14} /> جرّب مسار ثاني
             </button>
-            {m.phrases && m.phrases.length > 0 && (
-              <div className="ai-phrases">
-                {m.phrases.map((p) => {
-                  const open = openPhrase === p.en;
-                  return (
-                    <button
-                      key={p.en}
-                      className={'ai-phrase' + (open ? ' open' : '')}
-                      onClick={() => setOpenPhrase(open ? '' : p.en)}
-                    >
-                      <b dir="ltr">{p.en}</b>
-                      {open && <span>{p.ar}</span>}
-                    </button>
-                  );
-                })}
-              </div>
-            )}
+            <button className="text-button" onClick={() => { setScenarioId(''); setNodeId(''); setPicked(null); }}>
+              موقف ثاني
+            </button>
           </div>
-        ))}
-        {busy && <div className="ai-msg them ai-typing">…</div>}
-      </div>
-
-      {note && !busy && <p className="ai-hint">
-        <b>ملاحظة</b> {note}
-      </p>}
-      {hint && !busy && (
-        <p className="ai-hint">
-          <b>قول</b> {hint}
-        </p>
+        </div>
+      ) : (
+        <div className="ai-choices">
+          {(node.choices || []).map((c) => {
+            const isPicked = picked === c;
+            const mark = picked ? (c.quality === 'best' ? ' best' : ' ok') : '';
+            return (
+              <button
+                key={c.en}
+                className={'ai-choice' + (isPicked ? ' picked' : '') + mark}
+                onClick={() => choose(c)}
+                disabled={!!picked}
+              >
+                <span className="ai-choice-en" dir="ltr">{c.en}</span>
+                <span className="ai-choice-ar">{c.ar}</span>
+                <span className="ai-choice-say" onClick={(e) => { e.stopPropagation(); speak(c.en); }} aria-label="اسمع الرد">
+                  <Volume2 size={14} />
+                </span>
+                {picked && isPicked && c.quality === 'best' && <span className="ai-choice-mark">الأنسب ✓</span>}
+              </button>
+            );
+          })}
+          {picked && (
+            <div className="ai-choice-feedback">
+              {picked.quality === 'best' ? (
+                <p className="ok">اختيار الأنسب — طبيعي ومؤدب.</p>
+              ) : (
+                <p className="hint">{picked.hint || 'مقبولة، بس فيه صيغة أطبيع.'}</p>
+              )}
+              <button className="primary-btn" onClick={advance}>
+                كمّل
+              </button>
+            </div>
+          )}
+        </div>
       )}
-      {error && <p className="ai-error">{error}</p>}
-
-      <div className="ai-compose">
-        <input
-          className="name-input"
-          dir="ltr"
-          value={draft}
-          maxLength={400}
-          onChange={(e) => setDraft(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') reply();
-          }}
-          placeholder="Type in English…"
-          aria-label="ردك بالإنجليزي"
-        />
-        <button className="primary-btn" disabled={!draft.trim() || busy} onClick={reply} aria-label="أرسل">
-          <Send size={16} />
-        </button>
-      </div>
-      <p className="ai-help ai-hang-help">
-        اكتب ردك بالإنجليزي بأي شكل، ولو غلط — المهم تتدرب. اضغط على العبارات اللي فوق باش تعرف معناها.
-        {usesLeft() <= 3 ? ' · باقي ' + usesLeft() + ' توليدة اليوم' : ''}
-      </p>
     </>
   );
 }

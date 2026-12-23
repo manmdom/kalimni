@@ -819,3 +819,32 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .ai-cam-video{width:100%;max-height:290px;object-fit:cover;border-radius:14px;background:#000;display:block}
 .ai-cam-actions{display:grid;gap:8px;margin-top:10px}
 .ai-cam-fallback{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:-2px 0 10px}
+
+/* ready-made branching conversation */
+.ai-choices{display:grid;gap:9px;margin:14px 0 0}
+.ai-choice{position:relative;text-align:right;background:#fff;border:1px solid #e3e0f5;border-radius:14px;padding:11px 12px;display:grid;gap:3px;cursor:pointer}
+.dark .ai-choice{background:#242338;border-color:#3b3858;color:#eae8f7}
+.ai-choice:disabled{cursor:default;opacity:.85}
+.ai-choice.picked.best{border-color:#2fa06a;background:#f2fbf6}
+.dark .ai-choice.picked.best{background:#1d3a2c;border-color:#2fa06a}
+.ai-choice.picked.ok{border-color:#d8a33a;background:#fffaf0}
+.dark .ai-choice.picked.ok{background:#3a3120;border-color:#d8a33a}
+.ai-choice-en{font-size:14px;font-weight:600}
+.ai-choice-ar{font-size:11.5px;color:var(--muted)}
+.ai-choice-say{position:absolute;top:8px;left:8px;border:0;background:transparent;color:var(--primary);padding:4px;display:grid;place-items:center}
+.ai-choice-mark{position:absolute;bottom:8px;left:10px;font-size:11px;color:#2fa06a;font-weight:700}
+.ai-choice-feedback{margin-top:4px}
+.ai-choice-feedback p{margin:0 0 8px;font-size:12px;line-height:1.7;padding:9px 11px;border-radius:11px}
+.ai-choice-feedback p.ok{background:#eefaf3;color:#1d7a4d}
+.dark .ai-choice-feedback p.ok{background:#1d3a2c;color:#8fe0b6}
+.ai-choice-feedback p.hint{background:#fff8e8;color:#8a6320}
+.dark .ai-choice-feedback p.hint{background:#3a3120;color:#e6c88a}
+.ai-conv-end{margin-top:14px;display:grid;gap:10px}
+.ai-keybox{margin-top:16px;text-align:center}
+.ai-key-toggle{font-size:12px;color:var(--muted)}
+.ai-keycard{margin-top:10px;text-align:right}
+.ai-keyrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.ai-keyrow .name-input{flex:1;min-width:140px}
+.ai-freechat{margin-top:12px;display:grid;gap:8px}
+.ai-freechat-reply{background:#f6f5ff;border-radius:11px;padding:10px;font-size:12.5px;line-height:1.8;margin:0}
+.dark .ai-freechat-reply{background:#252440}

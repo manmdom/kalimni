@@ -1,0 +1,152 @@
+{
+ "scenarios": [
+  {
+   "id": "cafe",
+   "title": "في المقهى",
+   "level": "A1",
+   "goal": "تطلب قهوة أو شاي، تسأل عن السعر، وتخلّص الحساب.",
+   "start": "c1",
+   "nodes": {
+    "c1": {
+     "who": "الجرسون",
+     "en": "Good morning! What can I get for you?",
+     "ar": "صباح الخير! شن تحب نعملك؟",
+     "choices": [
+      { "en": "Good morning. A coffee, please.", "ar": "صباح الخير. قهوة، لو سمحت.", "next": "c2", "quality": "best" },
+      { "en": "I want coffee.", "ar": "نبي قهوة.", "next": "c2", "quality": "ok", "hint": "مفهومة، بس «A coffee, please» ألطف وأقرب للي يقولوه في مقهى." },
+      { "en": "Do you have tea?", "ar": "عندكم شاي؟", "next": "t1", "quality": "ok", "hint": "سؤال طبيعي — ده بيوديك لمسار الشاي." }
+     ]
+    },
+    "c2": {
+     "who": "الجرسون",
+     "en": "Sure. Black or with milk?",
+     "ar": "تمام. سادة ولا بالحليب؟",
+     "choices": [
+      { "en": "With milk, please.", "ar": "بالحليب، لو سمحت.", "next": "c3", "quality": "best" },
+      { "en": "Black, no sugar.", "ar": "سادة، بلا سكر.", "next": "c3", "quality": "best" },
+      { "en": "What do you recommend?", "ar": "شن تنصحني بيه؟", "next": "c2b", "quality": "ok", "hint": "سؤال طبيعي، خصوصاً في مقهى جديد عليك." }
+     ]
+    },
+    "c2b": {
+     "who": "الجرسون",
+     "en": "Our tea with mint is popular, but the coffee is fresh today.",
+     "ar": "الشاي بالنعنع مشهور عندنا، بس القهوة طازجة اليوم.",
+     "choices": [
+      { "en": "Then I'll take the coffee.", "ar": "أمال ناخذ القهوة.", "next": "c3", "quality": "best" },
+      { "en": "I'll try the tea.", "ar": "نجرب الشاي.", "next": "t1", "quality": "ok", "hint": "اختيار حلو — ده بيوديك لمسار الشاي." }
+     ]
+    },
+    "c3": {
+     "who": "الجرسون",
+     "en": "Small or large?",
+     "ar": "صغير ولا كبير؟",
+     "choices": [
+      { "en": "Small, please.", "ar": "صغير، لو سمحت.", "next": "c4", "quality": "best" },
+      { "en": "Large, please.", "ar": "كبير، لو سمحت.", "next": "c4", "quality": "best" },
+      { "en": "How much is the large?", "ar": "الكبير بكم؟", "next": "c3b", "quality": "ok", "hint": "سؤال عملي قبل ما تختار." }
+     ]
+    },
+    "c3b": {
+     "who": "الجرسون",
+     "en": "The large is seven dinars.",
+     "ar": "الكبير بسبعة دينار.",
+     "choices": [
+      { "en": "That's fine. Large, please.", "ar": "مافيش مشكلة. كبير، لو سمحت.", "next": "c4", "quality": "best" },
+      { "en": "Then a small one, please.", "ar": "أمال صغير، لو سمحت.", "next": "c4", "quality": "ok", "hint": "قرار معقول لو السعر أعلى من اللي توقعته." }
+     ]
+    },
+    "c4": {
+     "who": "الجرسون",
+     "en": "Here or to take away?",
+     "ar": "هنا ولا تاخذه معاك؟",
+     "choices": [
+      { "en": "Here, please.", "ar": "هنا، لو سمحت.", "next": "c5", "quality": "best" },
+      { "en": "To take away, please.", "ar": "ناخذه معايا، لو سمحت.", "next": "c5", "quality": "best" }
+     ]
+    },
+    "c5": {
+     "who": "الجرسون",
+     "en": "That's five dinars.",
+     "ar": "خمسة دينار.",
+     "choices": [
+      { "en": "Here you are. Thank you.", "ar": "اتفضل. شكراً.", "next": "e1", "quality": "best" },
+      { "en": "Can I pay by card?", "ar": "نقدر نخلص بالكارت؟", "next": "c6", "quality": "ok", "hint": "سؤال عادي — بيوديك لمسار الدفع بالكارت." }
+     ]
+    },
+    "c6": {
+     "who": "الجرسون",
+     "en": "Of course. Tap your card here, please.",
+     "ar": "طبعاً. حط الكارت هنا، لو سمحت.",
+     "choices": [
+      { "en": "Done. Thank you very much.", "ar": "تم. شكراً جزيلاً.", "next": "e2", "quality": "best" },
+      { "en": "It didn't work. Can I try again?", "ar": "ما مشاش. نقدر نجرب مرة ثانية؟", "next": "c6b", "quality": "ok", "hint": "طبيعي تماماً لما الكارت ما يقراش من أول مرة." }
+     ]
+    },
+    "c6b": {
+     "who": "الجرسون",
+     "en": "No problem, try once more.",
+     "ar": "مافيش مشكلة، جرب مرة ثانية.",
+     "choices": [
+      { "en": "It worked. Thanks!", "ar": "مشى. شكراً!", "next": "e2", "quality": "best" },
+      { "en": "Still not working. I'll pay cash.", "ar": "مازال ما مشاش. نخلص كاش.", "next": "e3", "quality": "ok", "hint": "حل عملي، وما فيهاش حرج." }
+     ]
+    },
+    "t1": {
+     "who": "الجرسون",
+     "en": "Yes, we do. Tea with mint or without?",
+     "ar": "أي، عندنا. شاي بالنعنع ولا بلا؟",
+     "choices": [
+      { "en": "With mint, please.", "ar": "بالنعنع، لو سمحت.", "next": "t2", "quality": "best" },
+      { "en": "Without mint, thank you.", "ar": "بلا نعنع، شكراً.", "next": "t2", "quality": "ok", "hint": "عادي — في ناس تحبه سادة." }
+     ]
+    },
+    "t2": {
+     "who": "الجرسون",
+     "en": "Small or large?",
+     "ar": "صغير ولا كبير؟",
+     "choices": [
+      { "en": "Small, please.", "ar": "صغير، لو سمحت.", "next": "t3", "quality": "best" },
+      { "en": "Large, please.", "ar": "كبير، لو سمحت.", "next": "t3", "quality": "best" }
+     ]
+    },
+    "t3": {
+     "who": "الجرسون",
+     "en": "That's three dinars.",
+     "ar": "ثلاثة دينار.",
+     "choices": [
+      { "en": "Here you are. Thank you.", "ar": "اتفضل. شكراً.", "next": "e4", "quality": "best" },
+      { "en": "Keep the change.", "ar": "خلّي الباقي.", "next": "e4", "quality": "ok", "hint": "لطيفة، بس مش لازم في مقهى عادي." }
+     ]
+    },
+    "e1": {
+     "who": "الجرسون",
+     "en": "Thank you! Your coffee will be ready in a minute. Enjoy!",
+     "ar": "شكراً! قهوتك تجهز في دقيقة. استمتع!",
+     "end": true,
+     "path": "قهوة · كاش"
+    },
+    "e2": {
+     "who": "الجرسون",
+     "en": "All done. Enjoy your coffee!",
+     "ar": "تم كل شي. استمتع بقهوتك!",
+     "end": true,
+     "path": "قهوة · كارت"
+    },
+    "e3": {
+     "who": "الجرسون",
+     "en": "No problem. Cash is fine. Thank you!",
+     "ar": "مافيش مشكلة. الكاش تمام. شكراً!",
+     "end": true,
+     "path": "قهوة · كاش بعد الكارت"
+    },
+    "e4": {
+     "who": "الجرسون",
+     "en": "Here's your tea. Enjoy!",
+     "ar": "اتفضل شايك. استمتع!",
+     "end": true,
+     "path": "شاي"
+    }
+   }
+  }
+ ]
+}

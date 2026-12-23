@@ -1,0 +1,83 @@
+[
+{
+  "id": "cafe",
+  "title": "في المقهى",
+  "level": "A0",
+  "words": [
+    {"en": "coffee", "ar": "قهوة", "said": "كُوفِي", "ex": "A coffee, please.", "exAr": "قهوة، بالله."},
+    {"en": "tea", "ar": "شاي", "said": "تِي", "ex": "I want tea.", "exAr": "نحب شاي."},
+    {"en": "water", "ar": "ماء", "said": "وُوتَر", "ex": "Water, please.", "exAr": "ماء، بالله."},
+    {"en": "cup", "ar": "فنجان", "said": "كَب", "ex": "One cup, please.", "exAr": "فنجان واحد، بالله."},
+    {"en": "sugar", "ar": "سكّر", "said": "شُوغَر", "ex": "No sugar.", "exAr": "بلا سكّر."},
+    {"en": "bill", "ar": "الحساب", "said": "بِل", "ex": "The bill, please.", "exAr": "الحساب، بالله."}
+  ],
+  "sentences": [
+    {"en": "I want a coffee.", "ar": "نحب قهوة."},
+    {"en": "Can I have tea?", "ar": "نقدر ناخد شاي؟"},
+    {"en": "There is no sugar here.", "ar": "ما فيهش سكّر هنا."},
+    {"en": "This cup is small.", "ar": "الفنجان هذا صغير."},
+    {"en": "Give me the bill, please.", "ar": "عطيني الحساب، بالله."}
+  ],
+  "dialogue": [
+    {"who": "الجرسون", "en": "Good morning. What do you want?", "ar": "صباح الخير. شنو تحب؟"},
+    {"who": "أنت", "en": "A coffee and a water, please.", "ar": "قهوة وماء، بالله."},
+    {"who": "الجرسون", "en": "Sugar?", "ar": "سكّر؟"},
+    {"who": "أنت", "en": "No sugar. Thank you.", "ar": "بلا سكّر. شكراً."}
+  ],
+  "tip": "في المقهى تقول «Can I have...؟» ولا «I want...» — والحساب بالإنجليزي «the bill». الجرسون يسألك «Anything else?» معناها «حاجة أخرى؟»."
+},
+{
+  "id": "bakery",
+  "title": "في المخبز",
+  "level": "A0",
+  "words": [
+    {"en": "bread", "ar": "خبز", "said": "بْرِد", "ex": "I want bread.", "exAr": "نحب خبز."},
+    {"en": "cake", "ar": "كيك", "said": "كِيك", "ex": "This cake is good.", "exAr": "الكيك هذا مليح."},
+    {"en": "bag", "ar": "كيس", "said": "بَاغ", "ex": "One bag, please.", "exAr": "كيس واحد، بالله."},
+    {"en": "hot", "ar": "سخون", "said": "هُوت", "ex": "The bread is hot.", "exAr": "الخبز سخون."},
+    {"en": "fresh", "ar": "طازج", "said": "فْرِيش", "ex": "Is it fresh?", "exAr": "طازج؟"},
+    {"en": "how much", "ar": "كم", "said": "هَاو مَاتْش", "ex": "How much is it?", "exAr": "كم حقّه؟"}
+  ],
+  "sentences": [
+    {"en": "I want two cakes.", "ar": "نحب كيكتين."},
+    {"en": "Is the bread hot?", "ar": "الخبز سخون؟"},
+    {"en": "This bag is small.", "ar": "الكيس هذا صغير."},
+    {"en": "How much is one cake?", "ar": "الكيكة بكم؟"},
+    {"en": "Give me one bag, please.", "ar": "عطيني كيس، بالله."}
+  ],
+  "dialogue": [
+    {"who": "البائع", "en": "Good morning. What do you want?", "ar": "صباح الخير. شنو تحب؟"},
+    {"who": "أنت", "en": "Bread and one cake, please.", "ar": "خبز وكيكة، بالله."},
+    {"who": "البائع", "en": "The bread is hot now.", "ar": "الخبز سخون توا."},
+    {"who": "أنت", "en": "How much?", "ar": "بكم؟"}
+  ],
+  "tip": "«كم؟» في المحل نقولوها «How much?» — و«كيس» هو «a bag». لو تحب حاجة طازجة قول «fresh»."
+},
+{
+  "id": "barber",
+  "title": "عند الحلاق",
+  "level": "A0",
+  "words": [
+    {"en": "hair", "ar": "شعر", "said": "هِير", "ex": "My hair is long.", "exAr": "شعري طويل."},
+    {"en": "short", "ar": "قصير", "said": "شُوت", "ex": "Short, please.", "exAr": "قصير، بالله."},
+    {"en": "beard", "ar": "لحية", "said": "بِيرْد", "ex": "My beard is long.", "exAr": "لحيتي طويلة."},
+    {"en": "cut", "ar": "يقص", "said": "كَت", "ex": "Cut my hair, please.", "exAr": "اقص لي شعري، بالله."},
+    {"en": "wait", "ar": "يستنى", "said": "وِيت", "ex": "Wait five minutes.", "exAr": "استنى خمس دقايق."},
+    {"en": "clean", "ar": "نظيف", "said": "كْلِين", "ex": "This is clean.", "exAr": "هذا نظيف."}
+  ],
+  "sentences": [
+    {"en": "I want short hair.", "ar": "نحب شعري قصير."},
+    {"en": "Can you cut my beard?", "ar": "تقدر تقص لحيتي؟"},
+    {"en": "Wait five minutes, please.", "ar": "استنى خمس دقايق، بالله."},
+    {"en": "The shop is clean.", "ar": "المحل نظيف."},
+    {"en": "My hair is not long.", "ar": "شعري مش طويل."}
+  ],
+  "dialogue": [
+    {"who": "الحلاق", "en": "Good morning. Sit here.", "ar": "صباح الخير. اقعد هنا."},
+    {"who": "أنت", "en": "Cut my hair, please. Short.", "ar": "اقص لي شعري، بالله. قصير."},
+    {"who": "الحلاق", "en": "And your beard?", "ar": "ولحيتك؟"},
+    {"who": "أنت", "en": "Yes, please. Clean.", "ar": "أي، بالله. نظيف."}
+  ],
+  "tip": "الحلاق يسألك «How short?» — جاوب «Short» ولا «A little». و«اقعد هنا» هي «Sit here»."
+}
+]

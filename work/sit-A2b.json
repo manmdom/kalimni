@@ -1,0 +1,472 @@
+[
+ {
+  "id": "taxi",
+  "title": "في التاكسي",
+  "level": "A2",
+  "words": [
+   {
+    "en": "fare",
+    "ar": "الأجرة",
+    "said": "فِير",
+    "ex": "The fare was ten dinars.",
+    "exAr": "الأجرة كانت عشرة دينار."
+   },
+   {
+    "en": "address",
+    "ar": "العنوان",
+    "said": "أَدْرِس",
+    "ex": "I gave him the address.",
+    "exAr": "عطيته العنوان."
+   },
+   {
+    "en": "traffic",
+    "ar": "زحمة",
+    "said": "تْرَافِيك",
+    "ex": "There was a lot of traffic.",
+    "exAr": "كانت زحمة هلبا."
+   },
+   {
+    "en": "stop",
+    "ar": "يوقّف",
+    "said": "سْتُوب",
+    "ex": "Stop here, please.",
+    "exAr": "وقّف هنا، بالله."
+   },
+   {
+    "en": "meter",
+    "ar": "العدّاد",
+    "said": "مِيتَر",
+    "ex": "The meter was not working.",
+    "exAr": "العدّاد ما كانش خدّام."
+   },
+   {
+    "en": "change",
+    "ar": "باقي",
+    "said": "تْشِينْج",
+    "ex": "I do not have change.",
+    "exAr": "ما عنديش باقي."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I called a taxi ten minutes ago.",
+    "ar": "طلبت تاكسي قبل عشر دقايق."
+   },
+   {
+    "en": "There was a lot of traffic this morning.",
+    "ar": "كانت زحمة هلبا الصباح."
+   },
+   {
+    "en": "The driver was very fast.",
+    "ar": "السواق كان سريع هلبا."
+   },
+   {
+    "en": "I am going to pay by card.",
+    "ar": "بمشي نخلص بالكارت."
+   },
+   {
+    "en": "This street is shorter than the other one.",
+    "ar": "الشارع هذا أقصر من الثاني."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "السواق",
+    "en": "Where are you going?",
+    "ar": "وين بمشي؟"
+   },
+   {
+    "who": "أنت",
+    "en": "To the bank, please. It is near the post office.",
+    "ar": "للبنك، بالله. قريب من مكتب البريد."
+   },
+   {
+    "who": "السواق",
+    "en": "There is traffic today. The other road is faster.",
+    "ar": "فيه زحمة اليوم. الطريق الثاني أسرع."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. Stop here, please. How much is the fare?",
+    "ar": "مليح. وقّف هنا، بالله. الأجرة بكم؟"
+   }
+  ],
+  "tip": "«Stop here» هي «وقّف هنا». و«ten minutes ago» للماضي. لو حسّيت الأجرة غالية قول «That is too much»."
+ },
+ {
+  "id": "phone-call",
+  "title": "في التلفون",
+  "level": "A2",
+  "words": [
+   {
+    "en": "call back",
+    "ar": "يعاود يتصل",
+    "said": "كُول بَاك",
+    "ex": "I called back ten minutes later.",
+    "exAr": "عاودت اتصلت بعد عشر دقايق."
+   },
+   {
+    "en": "busy",
+    "ar": "مشغول",
+    "said": "بِيزِي",
+    "ex": "The line was busy.",
+    "exAr": "الخط كان مشغول."
+   },
+   {
+    "en": "message",
+    "ar": "رسالة",
+    "said": "مِسِج",
+    "ex": "I left a message yesterday.",
+    "exAr": "خليت رسالة البارح."
+   },
+   {
+    "en": "wrong number",
+    "ar": "رقم غلط",
+    "said": "رُونْغ نَمْبَر",
+    "ex": "I called the wrong number.",
+    "exAr": "اتصلت في رقم غلط."
+   },
+   {
+    "en": "hang up",
+    "ar": "يسكّر",
+    "said": "هَانْغ أَب",
+    "ex": "He hung up before I spoke.",
+    "exAr": "سكّر قبل ما نتكلم."
+   },
+   {
+    "en": "missed call",
+    "ar": "مكالمة فايتة",
+    "said": "مِيسْت كُول",
+    "ex": "I had two missed calls.",
+    "exAr": "كان عندي مكالمتين فايتين."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I called you twice yesterday.",
+    "ar": "اتصلت بيك مرتين البارح."
+   },
+   {
+    "en": "The line was busy, so I sent a message.",
+    "ar": "الخط كان مشغول، فبعثت رسالة."
+   },
+   {
+    "en": "He is going to call back after lunch.",
+    "ar": "بمشي يعاود يتصل بعد الغدا."
+   },
+   {
+    "en": "Sorry, I have the wrong number.",
+    "ar": "معلش، عندي رقم غلط."
+   },
+   {
+    "en": "I was waiting for your call all morning.",
+    "ar": "كنت نستنى في مكالمتك الصباح كله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "هو",
+    "en": "Hello. Who is speaking?",
+    "ar": "أهلا. منو معايا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "This is Salem. I called you yesterday but the line was busy.",
+    "ar": "أنا سالم. اتصلت بيك البارح بس الخط كان مشغول."
+   },
+   {
+    "who": "هو",
+    "en": "Sorry, I was in a meeting. I am going to call you back.",
+    "ar": "معلش، كنت في اجتماع. بمشي نعاود نكلمك."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. Please leave a message on my phone.",
+    "ar": "مليح. بالله خلي رسالة على تليفوني."
+   }
+  ],
+  "tip": "«Who is speaking?» هي اللي تسأل بيها منو المتكلم. و«call back» = يعاود يتصل، «hang up» = يسكّر."
+ },
+ {
+  "id": "beach",
+  "title": "في الشاطئ",
+  "level": "A2",
+  "words": [
+   {
+    "en": "waves",
+    "ar": "أمواج",
+    "said": "وِيفْز",
+    "ex": "The waves were very big yesterday.",
+    "exAr": "الأمواج كانت كبيرة هلبا البارح."
+   },
+   {
+    "en": "sunburn",
+    "ar": "حرقان الشمس",
+    "said": "سَانْبَرْن",
+    "ex": "I got sunburn on my back.",
+    "exAr": "حرقتني الشمس في ظهري."
+   },
+   {
+    "en": "shade",
+    "ar": "ظل",
+    "said": "شِيد",
+    "ex": "We sat in the shade.",
+    "exAr": "قعدنا في الظل."
+   },
+   {
+    "en": "deep",
+    "ar": "عميق",
+    "said": "دِيب",
+    "ex": "This part is deeper.",
+    "exAr": "الجزء هذا أعمق."
+   },
+   {
+    "en": "towel",
+    "ar": "فوطة",
+    "said": "تَاوِل",
+    "ex": "I forgot my towel.",
+    "exAr": "نسيت فوطتي."
+   },
+   {
+    "en": "swim",
+    "ar": "يعوم",
+    "said": "سْوِيم",
+    "ex": "We swam for two hours.",
+    "exAr": "عّمنا ساعتين."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "We swam for two hours.",
+    "ar": "عّمنا ساعتين."
+   },
+   {
+    "en": "The water was colder than yesterday.",
+    "ar": "الماء كان أبرد من البارح."
+   },
+   {
+    "en": "I got sunburn because I sat in the sun.",
+    "ar": "حرقتني الشمس لأني قعدت في الشمس."
+   },
+   {
+    "en": "This part of the beach is deeper.",
+    "ar": "الجزء هذا من الشاطئ أعمق."
+   },
+   {
+    "en": "I am going to bring a bigger towel next time.",
+    "ar": "بمشي نجيب فوطة أكبر المرة الجاية."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الصاحب",
+    "en": "Did you swim yesterday?",
+    "ar": "عّمت البارح؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, we swam for two hours. The waves were big.",
+    "ar": "أي، عّمنا ساعتين. الأمواج كانت كبيرة."
+   },
+   {
+    "who": "الصاحب",
+    "en": "You look red. You got sunburn.",
+    "ar": "تبان محروق. حرقتك الشمس."
+   },
+   {
+    "who": "أنت",
+    "en": "I know. Next time I am going to sit in the shade.",
+    "ar": "ندري. المرة الجاية بمشي نقعد في الظل."
+   }
+  ],
+  "tip": "«I got sunburn» تعني «حرقتني الشمس». و«in the shade» = في الظل، و«deeper» = أعمق."
+ },
+ {
+  "id": "gym",
+  "title": "في النادي",
+  "level": "A2",
+  "words": [
+   {
+    "en": "membership",
+    "ar": "عضوية",
+    "said": "مِمْبَشِيب",
+    "ex": "I paid for a membership last month.",
+    "exAr": "خلصت عضوية الشهر اللي فات."
+   },
+   {
+    "en": "trainer",
+    "ar": "مدرّب",
+    "said": "تْرِينَر",
+    "ex": "The trainer showed me the machines.",
+    "exAr": "المدرّب ورّاني الأجهزة."
+   },
+   {
+    "en": "weights",
+    "ar": "أثقال",
+    "said": "وِيتْس",
+    "ex": "I lifted weights for the first time.",
+    "exAr": "رفعت أثقال أول مرة."
+   },
+   {
+    "en": "warm up",
+    "ar": "تسخين",
+    "said": "وُوغْم أَب",
+    "ex": "Warm up before the weights.",
+    "exAr": "سخّن قبل الأثقال."
+   },
+   {
+    "en": "tired",
+    "ar": "تعبان",
+    "said": "تَايَغْد",
+    "ex": "I was very tired after the first day.",
+    "exAr": "كنت تعبان هلبا بعد أول يوم."
+   },
+   {
+    "en": "stronger",
+    "ar": "أقوى",
+    "said": "سْتْرُونْغَر",
+    "ex": "I am stronger than before.",
+    "exAr": "صرت أقوى من قبل."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I joined the gym last month.",
+    "ar": "سجّلت في النادي الشهر اللي فات."
+   },
+   {
+    "en": "The trainer showed me the weights.",
+    "ar": "المدرّب ورّاني الأثقال."
+   },
+   {
+    "en": "I was very tired after the first day.",
+    "ar": "كنت تعبان هلبا بعد أول يوم."
+   },
+   {
+    "en": "I am getting stronger than before.",
+    "ar": "قاعد نزيد قوة من قبل."
+   },
+   {
+    "en": "I am going to warm up before the weights.",
+    "ar": "بمشي نسخّن قبل الأثقال."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدرّب",
+    "en": "Is this your first day?",
+    "ar": "هذا أول يوم ليك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. I joined last week.",
+    "ar": "أي. سجّلت الأسبوع اللي فات."
+   },
+   {
+    "who": "المدرّب",
+    "en": "Warm up first, then we are going to use the weights.",
+    "ar": "سخّن الأول، وبعدها بمشي نستعملوا الأثقال."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. I was tired after the first time, but now it is easier.",
+    "ar": "مليح. كنت تعبان بعد أول مرة، بس توا أسهل."
+   }
+  ],
+  "tip": "«I joined» = سجّلت. و«getting stronger» = قاعدة تزيد قوة، وهي حاضر مستمر مع مقارنة."
+ },
+ {
+  "id": "clothes-shop",
+  "title": "في محل الملابس",
+  "level": "A2",
+  "words": [
+   {
+    "en": "fitting room",
+    "ar": "غرفة القياس",
+    "said": "فِيتِنْغ رُوم",
+    "ex": "I tried the shirt in the fitting room.",
+    "exAr": "قست القميص في غرفة القياس."
+   },
+   {
+    "en": "tight",
+    "ar": "ضيّق",
+    "said": "تَايْت",
+    "ex": "This shirt is too tight.",
+    "exAr": "القميص هذا ضيّق هلبا."
+   },
+   {
+    "en": "loose",
+    "ar": "واسع",
+    "said": "لُوز",
+    "ex": "The other one is looser.",
+    "exAr": "الثاني أوسع."
+   },
+   {
+    "en": "size",
+    "ar": "قياس",
+    "said": "سَايْز",
+    "ex": "I asked for a bigger size.",
+    "exAr": "طلبت قياس أكبر."
+   },
+   {
+    "en": "return",
+    "ar": "يرجّع",
+    "said": "رِيتَرْن",
+    "ex": "Can I return it?",
+    "exAr": "نقدر نرجّعه؟"
+   },
+   {
+    "en": "colour",
+    "ar": "لون",
+    "said": "كَلَر",
+    "ex": "This colour is nicer.",
+    "exAr": "اللون هذا أحلى."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I tried the shirt in the fitting room.",
+    "ar": "قست القميص في غرفة القياس."
+   },
+   {
+    "en": "It was too tight, so I asked for a bigger size.",
+    "ar": "كان ضيّق هلبا، فطلبت قياس أكبر."
+   },
+   {
+    "en": "This colour is nicer than the black one.",
+    "ar": "اللون هذا أحلى من الأسود."
+   },
+   {
+    "en": "Is it possible to return it later?",
+    "ar": "ممكن نرجّعه بعدين؟"
+   },
+   {
+    "en": "I am going to buy two shirts.",
+    "ar": "بمشي نشري قميصين."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I tried this shirt, but it was too tight.",
+    "ar": "قست القميص هذا، بس كان ضيّق هلبا."
+   },
+   {
+    "who": "البائع",
+    "en": "Do you want a bigger size? This one is looser.",
+    "ar": "تحب قياس أكبر؟ هذا أوسع."
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. And is it possible to return it later?",
+    "ar": "أي. وممكن نرجّعه بعدين؟"
+   }
+  ],
+  "tip": "«too tight» = ضيّق أكثر من اللازم، و«bigger» و«looser» و«nicer» كلهم مقارنة."
+ }
+]

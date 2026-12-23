@@ -1,0 +1,110 @@
+[
+{
+  "id": "work-meeting",
+  "title": "اجتماع في الشغل",
+  "level": "B1",
+  "words": [
+    {"en": "agenda", "ar": "جدول الأعمال", "said": "أَجِنْدَ", "ex": "I have sent the agenda.", "exAr": "بعثت جدول الأعمال."},
+    {"en": "budget", "ar": "ميزانية", "said": "بَجِت", "ex": "The budget has been approved.", "exAr": "الميزانية اتعتمدت."},
+    {"en": "deadline", "ar": "آخر موعد", "said": "دِدْلايْن", "ex": "We should agree on a new deadline.", "exAr": "لازم نتفقوا على آخر موعد جديد."},
+    {"en": "suggest", "ar": "يقترح", "said": "سَجِسْت", "ex": "I suggest we start earlier.", "exAr": "نقترح نبداو بكري."},
+    {"en": "agree", "ar": "يوافق", "said": "أَغْرِي", "ex": "Everyone agreed on the plan.", "exAr": "الكل وافق على الخطة."},
+    {"en": "follow up", "ar": "يتابع", "said": "فُولُو أَب", "ex": "The follow-up meeting has been moved.", "exAr": "اجتماع المتابعة اتنقل."}
+  ],
+  "sentences": [
+    {"en": "The budget has been approved.", "ar": "الميزانية اتعتمدت."},
+    {"en": "If we delayed the launch, we would lose two weeks.", "ar": "لو أخرنا الإطلاق، بنخسروا أسبوعين."},
+    {"en": "I have already sent the agenda.", "ar": "بعثت جدول الأعمال من قبل."},
+    {"en": "We should agree on a new deadline.", "ar": "لازم نتفقوا على آخر موعد جديد."},
+    {"en": "The follow-up meeting has been moved to Monday.", "ar": "اجتماع المتابعة اتنقل للاثنين."}
+  ],
+  "dialogue": [
+    {"who": "المدير", "en": "Has everyone seen the agenda?", "ar": "الكل شاف جدول الأعمال؟"},
+    {"who": "أنت", "en": "I sent it this morning. The budget has been approved.", "ar": "بعثته الصباح. والميزانية اتعتمدت."},
+    {"who": "المدير", "en": "If we delayed, we would lose two weeks.", "ar": "لو أخرنا، بنخسروا أسبوعين."},
+    {"who": "أنت", "en": "Then we should agree on a new deadline today.", "ar": "إذاً لازم نتفقوا على آخر موعد جديد اليوم."}
+  ],
+  "tip": "«has been approved» مجهول في المضارع التام. و«If we delayed, we would lose» شرط ثاني."
+},
+{
+  "id": "lost-passport",
+  "title": "ضياع الجواز",
+  "level": "B1",
+  "words": [
+    {"en": "embassy", "ar": "سفارة", "said": "إِمْبَسِي", "ex": "The embassy has been informed.", "exAr": "السفارة اتبلغت."},
+    {"en": "report", "ar": "محضر", "said": "رِبُوغْت", "ex": "I have already reported it.", "exAr": "عملت محضر من قبل."},
+    {"en": "stolen", "ar": "مسروق", "said": "سْتُولِن", "ex": "My bag was stolen.", "exAr": "شنطتي اتسرقت."},
+    {"en": "replace", "ar": "يبدّل", "said": "رِبْلِيس", "ex": "They cannot replace it today.", "exAr": "ما يقدروش يبدّلوه اليوم."},
+    {"en": "document", "ar": "وثيقة", "said": "دُوكْيُومِنْت", "ex": "You should keep a copy of every document.", "exAr": "لازم تحفظ نسخة من كل وثيقة."},
+    {"en": "urgent", "ar": "مستعجل", "said": "أُوغْجِنْت", "ex": "It is urgent.", "exAr": "مستعجل."}
+  ],
+  "sentences": [
+    {"en": "My bag was stolen near the market.", "ar": "شنطتي اتسرقت حدا السوق."},
+    {"en": "I have already reported it to the police.", "ar": "عملت محضر في الشرطة من قبل."},
+    {"en": "The embassy has been informed.", "ar": "السفارة اتبلغت."},
+    {"en": "If I do not get a new passport, I might miss my flight.", "ar": "لو ما خديتش جواز جديد، يمكن تفوتني الطيارة."},
+    {"en": "You should keep a copy of every document.", "ar": "لازم تحفظ نسخة من كل وثيقة."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "What happened?", "ar": "شنو صار؟"},
+    {"who": "أنت", "en": "My bag was stolen yesterday. My passport was inside.", "ar": "شنطتي اتسرقت البارح. وجوازي كان داخلها."},
+    {"who": "الموظف", "en": "Have you reported it to the police?", "ar": "عملت محضر في الشرطة؟"},
+    {"who": "أنت", "en": "Yes. If the embassy cannot replace it today, I might miss my flight.", "ar": "أي. لو السفارة ما بدّلتوش اليوم، يمكن تفوتني الطيارة."}
+  ],
+  "tip": "«was stolen» مجهول في الماضي، و«has been informed» مجهول في المضارع التام. و«might» للاحتمال."
+},
+{
+  "id": "rent-flat",
+  "title": "إيجار شقة",
+  "level": "B1",
+  "words": [
+    {"en": "deposit", "ar": "تأمين", "said": "دِبُوزِت", "ex": "The deposit must be paid first.", "exAr": "التأمين لازم يتخلص الأول."},
+    {"en": "furnished", "ar": "مفروشة", "said": "فَرْنِشْت", "ex": "The flat is furnished.", "exAr": "الشقة مفروشة."},
+    {"en": "contract", "ar": "عقد", "said": "كُنْتْرَاكْت", "ex": "You should read the contract.", "exAr": "لازم تقرا العقد."},
+    {"en": "neighbour", "ar": "جار", "said": "نِيبَر", "ex": "The neighbour told me about the water.", "exAr": "الجار قالي على المية."},
+    {"en": "utilities", "ar": "الخدمات", "said": "يُوتِلِتِيز", "ex": "Utilities are not included.", "exAr": "الخدمات مش داخلة."},
+    {"en": "sign", "ar": "يوقّع", "said": "سَايْن", "ex": "If I sign today, I can move in on Sunday.", "exAr": "لو وقّعت اليوم، نقدر ننقل الأحد."}
+  ],
+  "sentences": [
+    {"en": "I have rented two flats before.", "ar": "كريت شقتين من قبل."},
+    {"en": "The flat is furnished, but the utilities are not included.", "ar": "الشقة مفروشة، بس الخدمات مش داخلة."},
+    {"en": "If I sign the contract, I must pay a deposit.", "ar": "لو وقّعت العقد، لازم نخلص تأمين."},
+    {"en": "The neighbour said the water has been cut twice this month.", "ar": "الجار قال المية اتقطعت مرتين هذا الشهر."},
+    {"en": "You should read the contract before signing.", "ar": "لازم تقرا العقد قبل ما توقّع."}
+  ],
+  "dialogue": [
+    {"who": "المالك", "en": "Have you rented a flat before?", "ar": "كريت شقة قبل؟"},
+    {"who": "أنت", "en": "Yes, I have rented two flats. Is it furnished?", "ar": "أي، كريت شقتين. مفروشة؟"},
+    {"who": "المالك", "en": "It is furnished. The deposit must be paid before you move in.", "ar": "مفروشة. والتأمين لازم يتخلص قبل ما تنقل."},
+    {"who": "أنت", "en": "If I sign today, when can I move in?", "ar": "لو وقّعت اليوم، إمتى نقدر ننقل؟"}
+  ],
+  "tip": "«must be paid» إلزام بالمجهول، و«Have you rented...?» سؤال بالمضارع التام."
+},
+{
+  "id": "book-table",
+  "title": "حجز طاولة بالتلفون",
+  "level": "B1",
+  "words": [
+    {"en": "reserve", "ar": "يحجز", "said": "رِزَاف", "ex": "I would like to reserve a table.", "exAr": "نحب نحجز طاولة."},
+    {"en": "available", "ar": "متوفر", "said": "أَفِيلَبِل", "ex": "Is a table available tonight?", "exAr": "فيه طاولة متوفرة الليلة؟"},
+    {"en": "confirm", "ar": "يأكد", "said": "كُنْفِيرْم", "ex": "The booking has been confirmed.", "exAr": "الحجز اتأكد."},
+    {"en": "outside", "ar": "برّا", "said": "أَوْتْسَايْد", "ex": "We would prefer to sit outside.", "exAr": "نفضّلوا نقعدوا برّا."},
+    {"en": "vegetarian", "ar": "نباتي", "said": "فِيجِتِيرْيَن", "ex": "Have you got vegetarian dishes?", "exAr": "عندكم أكل نباتي؟"},
+    {"en": "table", "ar": "طاولة", "said": "تِيبِل", "ex": "A table for four, please.", "exAr": "طاولة لأربعة، بالله."}
+  ],
+  "sentences": [
+    {"en": "I have booked a table for four.", "ar": "حجزت طاولة لأربعة."},
+    {"en": "Would it be possible to sit outside?", "ar": "ممكن نقعدوا برّا؟"},
+    {"en": "If you arrive after nine, the table might be given to someone else.", "ar": "لو جيت بعد التسعة، يمكن الطاولة تتعطى لحدا آخر."},
+    {"en": "Have you got any vegetarian dishes?", "ar": "عندكم أكل نباتي؟"},
+    {"en": "The booking has been confirmed.", "ar": "الحجز اتأكد."}
+  ],
+  "dialogue": [
+    {"who": "المطعم", "en": "Good evening. How can I help?", "ar": "مسا الخير. شنو نعاونك؟"},
+    {"who": "أنت", "en": "I would like to reserve a table for four tonight.", "ar": "نحب نحجز طاولة لأربعة الليلة."},
+    {"who": "المطعم", "en": "Inside or outside?", "ar": "داخل ولا برّا؟"},
+    {"who": "أنت", "en": "Outside, if possible. Have you got any vegetarian dishes?", "ar": "برّا، لو ممكن. وعندكم أكل نباتي؟"}
+  ],
+  "tip": "«I would like to...» أأدب من «I want». و«might be given» مجهول مع might."
+}
+]

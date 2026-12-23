@@ -1,0 +1,164 @@
+[
+{
+  "id": "b2-refund",
+  "title": "منتج معطوب واسترجاع",
+  "level": "B2",
+  "words": [
+    {"en": "warranty", "ar": "ضمان", "said": "وُورَنْتِي", "ex": "The warranty has expired.", "exAr": "الضمان انتهى."},
+    {"en": "receipt", "ar": "وصل", "said": "رِيسِيت", "ex": "The receipt must be shown.", "exAr": "الوصل لازم يبان."},
+    {"en": "replacement", "ar": "بديل", "said": "رِبْلِيسْمِنْت", "ex": "A replacement has been offered.", "exAr": "بديل اتعرض."},
+    {"en": "faulty", "ar": "فيه عيب", "said": "فُولْتِي", "ex": "The device was faulty from day one.", "exAr": "الجهاز كان فيه عيب من أول يوم."},
+    {"en": "refund", "ar": "ترجيع الفلوس", "said": "رِيفَنْد", "ex": "A refund has not been issued yet.", "exAr": "ترجيع الفلوس ما اتعملش بعد."},
+    {"en": "policy", "ar": "السياسة", "said": "بُولِسِي", "ex": "The policy says fourteen days.", "exAr": "السياسة تقول أربعتاش يوم."}
+  ],
+  "sentences": [
+    {"en": "The device stopped working after two weeks.", "ar": "الجهاز وقف بعد أسبوعين."},
+    {"en": "I have been trying to contact support since Monday.", "ar": "قاعد نحاول نكلم الدعم من الاثنين."},
+    {"en": "They said the item had been tested before shipping.", "ar": "قالوا إن الحاجة اتجربت قبل الشحن."},
+    {"en": "I would prefer a replacement rather than a refund.", "ar": "نفضّل بديل بدل ترجيع الفلوس."},
+    {"en": "Unless the policy changes, I will escalate the complaint.", "ar": "إلا إذا تبدّلت السياسة، بنرفع الشكوى."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "Do you have the receipt?", "ar": "عندك الوصل؟"},
+    {"who": "أنت", "en": "Yes. The device was bought three weeks ago.", "ar": "أي. الجهاز اشرى قبل ثلاثة أسابيع."},
+    {"who": "الموظف", "en": "It must be tested before a refund is given.", "ar": "لازم يتجرب قبل ما يتعطى ترجيع الفلوس."},
+    {"who": "أنت", "en": "I would rather have a replacement than wait for a refund.", "ar": "نفضّل بديل على ما نستنى ترجيع الفلوس."}
+  ],
+  "tip": "«would rather ... than ...» تفضيل. و«must be tested» مجهول مع إلزام."
+},
+{
+  "id": "b2-loan",
+  "title": "طلب قرض من البنك",
+  "level": "B2",
+  "words": [
+    {"en": "loan", "ar": "قرض", "said": "لُون", "ex": "The loan was approved last week.", "exAr": "القرض اتعتمد الأسبوع اللي فات."},
+    {"en": "interest", "ar": "فايدة", "said": "إِنْتَرِسْت", "ex": "The interest has been fixed for two years.", "exAr": "الفايدة اتثبتت سنتين."},
+    {"en": "collateral", "ar": "ضمانة", "said": "كُولَاتَرَل", "ex": "Collateral is required.", "exAr": "الضمانة مطلوبة."},
+    {"en": "repayment", "ar": "سداد", "said": "رِبِيمِنْت", "ex": "The repayment plan was explained.", "exAr": "خطة السداد اتنشرحت."},
+    {"en": "approval", "ar": "موافقة", "said": "أَبْرُوفَل", "ex": "Approval took ten days.", "exAr": "الموافقة خدت عشرة أيام."},
+    {"en": "terms", "ar": "شروط", "said": "تِيرْمْز", "ex": "The terms should be read carefully.", "exAr": "الشروط لازم تتقرا بالراحة."}
+  ],
+  "sentences": [
+    {"en": "I have been saving for two years.", "ar": "قاعد نجمع فلوس سنتين."},
+    {"en": "The application was approved last week.", "ar": "الطلب اتعتمد الأسبوع اللي فات."},
+    {"en": "The officer asked how much I earned.", "ar": "الموظف سألني قدّاش نقبض."},
+    {"en": "If the interest were lower, I would borrow more.", "ar": "لو الفايدة أقل، كنت استلفت أكثر."},
+    {"en": "The terms should be explained before signing.", "ar": "الشروط لازم تتنشرح قبل التوقيع."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "How long have you been with your employer?", "ar": "قدّاش قاعد تخدم في نفس الشركة؟"},
+    {"who": "أنت", "en": "I have been working there for four years.", "ar": "قاعد نخدم فيها أربع سنين."},
+    {"who": "الموظف", "en": "The loan can be approved if collateral is provided.", "ar": "القرض يتعتمد لو تعطيت ضمانة."},
+    {"who": "أنت", "en": "If the interest were fixed, I would sign today.", "ar": "لو الفايدة ثابتة، كنت وقّعت اليوم."}
+  ],
+  "tip": "«can be approved» مجهول مع can. و«If the interest were...» شرط ثاني (were لكل الضمائر)."
+},
+{
+  "id": "b2-visa",
+  "title": "مقابلة فيزا للدراسة",
+  "level": "B2",
+  "words": [
+    {"en": "enrolment", "ar": "تسجيل", "said": "إِنْرُولْمِنْت", "ex": "My enrolment has been confirmed.", "exAr": "تسجيلي اتأكد."},
+    {"en": "sponsor", "ar": "الراعي", "said": "سْبُونْسَر", "ex": "My sponsor sent the letter.", "exAr": "الراعي بعث الخطاب."},
+    {"en": "funds", "ar": "مبالغ", "said": "فَنْدْز", "ex": "The funds must be shown.", "exAr": "المبالغ لازم تبان."},
+    {"en": "interview", "ar": "مقابلة", "said": "إِنْتَرْفْيُو", "ex": "The interview was short.", "exAr": "المقابلة كانت قصيرة."},
+    {"en": "intention", "ar": "نية", "said": "إِنْتِنْشِن", "ex": "He asked about my intention to return.", "exAr": "سألني على نيتي إني نرجع."},
+    {"en": "document", "ar": "وثيقة", "said": "دُوكْيُومِنْت", "ex": "The document has been uploaded.", "exAr": "الوثيقة اترفعت."}
+  ],
+  "sentences": [
+    {"en": "My enrolment has been confirmed by the university.", "ar": "تسجيلي اتأكد من الجامعة."},
+    {"en": "The officer asked why I had chosen that course.", "ar": "الموظف سألني علاش اخترت الكورس هذاك."},
+    {"en": "I have been preparing the documents for a month.", "ar": "قاعد نجهّز في الأوراق شهر."},
+    {"en": "If my sponsor had sent the letter earlier, the process would have been faster.", "ar": "لو الراعي بعث الخطاب بكري، الإجراء كان أسرع."},
+    {"en": "Although the funds are sufficient, they asked for a bank statement.", "ar": "مع إن المبالغ كافية، طلبوا كشف حساب."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "Have your documents been checked?", "ar": "الأوراق اتأكدوا منها؟"},
+    {"who": "أنت", "en": "The enrolment letter has been confirmed, but the bank statement is being prepared.", "ar": "خطاب التسجيل اتأكد، وكشف الحساب قاعد يتجهّز."},
+    {"who": "الموظف", "en": "Why have you chosen this university?", "ar": "علاش اخترت الجامعة هذه؟"},
+    {"who": "أنت", "en": "It was recommended by my professor, who studied there.", "ar": "رشّحها لي الأستاذ متاعي، اللي قرا فيها."}
+  ],
+  "tip": "«is being prepared» مجهول في الحاضر المستمر. و«my professor, who studied there» جملة وصلية غير محددة بفاصلة."
+},
+{
+  "id": "b2-training",
+  "title": "خطة تدريب رياضي",
+  "level": "B2",
+  "words": [
+    {"en": "schedule", "ar": "جدول", "said": "شِيدْيُول", "ex": "The schedule has been changed.", "exAr": "الجدول اتبدّل."},
+    {"en": "recovery", "ar": "استرجاع", "said": "رِيكَفَرِي", "ex": "Recovery is as important as training.", "exAr": "الاسترجاع مهم قد التدريب."},
+    {"en": "endurance", "ar": "تحمّل", "said": "إِنْدْيُورَنْس", "ex": "My endurance has improved.", "exAr": "تحمّلي اتحسّن."},
+    {"en": "injury", "ar": "إصابة", "said": "إِنْجَرِي", "ex": "The injury was caused by overtraining.", "exAr": "الإصابة سبّبها التدريب الزايد."},
+    {"en": "progress", "ar": "تقدّم", "said": "بْرُوغْرِس", "ex": "Progress has been slower than expected.", "exAr": "التقدّم كان أبطأ من المتوقع."},
+    {"en": "routine", "ar": "روتين", "said": "رُوتِين", "ex": "The routine was designed by a coach.", "exAr": "الروتين صمّمه مدرب."}
+  ],
+  "sentences": [
+    {"en": "I have been training four times a week.", "ar": "قاعد نتدرب أربع مرات في الأسبوع."},
+    {"en": "My routine was designed by a coach.", "ar": "الروتين صمّمه مدرب."},
+    {"en": "He suggested that I should add a recovery day.", "ar": "اقترح إني نزيد يوم استرجاع."},
+    {"en": "If I had stretched properly, I would not have injured my knee.", "ar": "لو سخّنت صح، ما كنتش جرحت ركبتي."},
+    {"en": "Progress has been slower than expected.", "ar": "التقدّم كان أبطأ من المتوقع."}
+  ],
+  "dialogue": [
+    {"who": "المدرب", "en": "How long have you been following this routine?", "ar": "قدّاش قاعد تتبع في الروتين هذا؟"},
+    {"who": "أنت", "en": "I have been training with it for two months.", "ar": "قاعد نتدرب بيه شهرين."},
+    {"who": "المدرب", "en": "Your endurance has improved, although the recovery is slow.", "ar": "تحمّلك اتحسّن، مع إن الاسترجاع بطيء."},
+    {"who": "أنت", "en": "If I had rested more, I would have avoided the injury.", "ar": "لو استرحت أكثر، كنت تفاديت الإصابة."}
+  ],
+  "tip": "«would not have injured» نتيجة شرط ثالث منفي. و«although» تناقض بين جملتين."
+},
+{
+  "id": "b2-opinion",
+  "title": "نقاش رأي في مناسبة",
+  "level": "B2",
+  "words": [
+    {"en": "argument", "ar": "حجة", "said": "أَغْيُمِنْت", "ex": "Her argument was convincing.", "exAr": "حجّتها كانت مقنعة."},
+    {"en": "evidence", "ar": "دليل", "said": "إِفِدِنْس", "ex": "The evidence is weak.", "exAr": "الدليل ضعيف."},
+    {"en": "persuade", "ar": "يقنع", "said": "بَرْسْوِيد", "ex": "I was persuaded by her argument.", "exAr": "اقتنعت بحجّتها."},
+    {"en": "perspective", "ar": "منظور", "said": "بَرْسْبِكْتِيف", "ex": "From my perspective, it is simple.", "exAr": "من منظوري، الحكاية بسيطة."},
+    {"en": "however", "ar": "لكن", "said": "هَاوِيفَر", "ex": "However, the data says otherwise.", "exAr": "لكن البيانات تقول حاجة ثانية."},
+    {"en": "whereas", "ar": "بينما", "said": "وِيرَاز", "ex": "I agree with part of it, whereas the rest is unclear.", "exAr": "نوافق على جزء، بينما الباقي مش واضح."}
+  ],
+  "sentences": [
+    {"en": "I have been reading about this topic recently.", "ar": "قاعد نقرا على الموضوع هذا مؤخراً."},
+    {"en": "The report, which was published last month, says otherwise.", "ar": "التقرير، اللي تنشر الشهر اللي فات، يقول العكس."},
+    {"en": "Although I respect your view, the evidence points elsewhere.", "ar": "مع إني نحترم رأيك، الدليل يشير لحاجة ثانية."},
+    {"en": "If we looked at the data, we would see a different picture.", "ar": "لو شفنا البيانات، بنشوفوا صورة مختلفة."},
+    {"en": "I was persuaded by her argument.", "ar": "اقتنعت بحجّتها."}
+  ],
+  "dialogue": [
+    {"who": "الصاحب", "en": "Have you changed your mind?", "ar": "بدّلت رأيك؟"},
+    {"who": "أنت", "en": "Not really. I have been reading about it, though.", "ar": "مش بالضبط. بس قاعد نقرا عليه."},
+    {"who": "الصاحب", "en": "The article, which I sent you, explains the other side.", "ar": "المقال، اللي بعثتهولك، يشرح الجهة الثانية."},
+    {"who": "أنت", "en": "Whereas I agree with part of it, the evidence is weak.", "ar": "بينما نوافق على جزء منه، الدليل ضعيف."}
+  ],
+  "tip": "«which was published» جملة وصلية غير محددة بين فاصلتين. و«whereas» تقارن بين فكرتين متضادتين."
+},
+{
+  "id": "b2-video-call",
+  "title": "اجتماع فيديو مع فريق",
+  "level": "B2",
+  "words": [
+    {"en": "connection", "ar": "اتصال", "said": "كُنِكْشِن", "ex": "The connection has been unstable.", "exAr": "الاتصال ما كانش ثابت."},
+    {"en": "agenda", "ar": "جدول الأعمال", "said": "أَجِنْدَ", "ex": "The agenda has been shared.", "exAr": "جدول الأعمال اتبعت."},
+    {"en": "mute", "ar": "يكتم", "said": "مْيُوت", "ex": "Please mute your microphone.", "exAr": "بالله اكتم المايك."},
+    {"en": "share", "ar": "يشارك", "said": "شِير", "ex": "The file was shared this morning.", "exAr": "الملف اتبعت الصباح."},
+    {"en": "update", "ar": "تحديث", "said": "أَبْدِيت", "ex": "The update has been sent by email.", "exAr": "التحديث اتبعت بالإيميل."},
+    {"en": "deadline", "ar": "آخر موعد", "said": "دِدْلايْن", "ex": "The deadline has been moved to Thursday.", "exAr": "آخر موعد اتنقل للخميس."}
+  ],
+  "sentences": [
+    {"en": "The meeting has been moved to Thursday.", "ar": "الاجتماع اتنقل للخميس."},
+    {"en": "I have been trying to reconnect for ten minutes.", "ar": "قاعد نحاول نعاود نتصل عشر دقايق."},
+    {"en": "She said the update had been sent by email.", "ar": "قالت إن التحديث اتبعت بالإيميل."},
+    {"en": "If the connection improves, I will share the screen.", "ar": "لو تحسّن الاتصال، بنشارك الشاشة."},
+    {"en": "Could you mute your microphone, please?", "ar": "تقدر تكتم المايك، بالله؟"}
+  ],
+  "dialogue": [
+    {"who": "الزميل", "en": "Can you hear me?", "ar": "تسمعني؟"},
+    {"who": "أنت", "en": "I have been trying to reconnect. The connection is poor.", "ar": "قاعد نحاول نعاود نتصل. الاتصال ضعيف."},
+    {"who": "الزميل", "en": "The update was sent this morning.", "ar": "التحديث اتبعت الصباح."},
+    {"who": "أنت", "en": "If the file had been shared earlier, we would have reviewed it.", "ar": "لو الملف اتبعت بكري، كنا راجعناه."}
+  ],
+  "tip": "«Could you...?» طلب مؤدب. و«had been shared» مجهول في الماضي التام جوه شرط ثالث."
+}
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "c1-refusal",
+    "title": "رفض طلب بلباقة",
+    "level": "C1",
+    "words": [
+      { "en": "hesitate", "ar": "يتردد", "said": "هِزيتِيت", "ex": "Don't hesitate to ask.", "exAr": "ما تترددش في السؤال." },
+      { "en": "commitment", "ar": "التزام", "said": "كُمِتمَنت", "ex": "I have other commitments this week.", "exAr": "عندي التزامات ثانية هذا الأسبوع." },
+      { "en": "capacity", "ar": "طاقة استيعاب", "said": "كَباسِتي", "ex": "We're at full capacity.", "exAr": "احنا عامرين بالكامل." },
+      { "en": "prior engagement", "ar": "ارتباط سابق", "said": "برايَر إنجِيدجمَنت", "ex": "I have a prior engagement.", "exAr": "عندي ارتباط سابق." },
+      { "en": "alternative", "ar": "بديل", "said": "ألتِرنَتِف", "ex": "Is there an alternative?", "exAr": "فيه بديل؟" },
+      { "en": "appreciate", "ar": "يقدّر", "said": "أبرِيشيِيت", "ex": "I appreciate the trust.", "exAr": "نقدر الثقة." }
+    ],
+    "sentences": [
+      { "en": "I'm afraid I won't be able to take that on this week.", "ar": "للأسف ما نقدرش ناخذ هذا الأسبوع." },
+      { "en": "Much as I'd like to help, my plate is already full.", "ar": "قد ما نبي نساعد، شغلي عامر من قبل." },
+      { "en": "Would it be acceptable if I looked at it after Thursday?", "ar": "مقبول لو نشوفه بعد الخميس؟" },
+      { "en": "It might be worth asking Rania, who has more capacity right now.", "ar": "يمكن يستاهل تسأل رانيا، عندها مجال أكثر توا." },
+      { "en": "I'd be happy to review it once the draft is ready.", "ar": "يسعدني نراجعه أول ما المسودة تجهز." }
+    ],
+    "dialogue": [
+      { "who": "المدير", "en": "Could you take on the extra report this week?", "ar": "تقدر تاخذ التقرير الزايد هذا الأسبوع؟" },
+      { "who": "أنت", "en": "I'm afraid not, to be honest — I'm already at capacity.", "ar": "للأسف لا، بصراحة، أنا عامر شغل." },
+      { "who": "المدير", "en": "Understood. Any suggestion?", "ar": "مفهوم. فيه اقتراح؟" },
+      { "who": "أنت", "en": "It might be worth asking Rania; otherwise I could start on Sunday.", "ar": "يمكن تسأل رانيا؛ وإلا نقدر نبدأ الأحد." }
+    ],
+    "tip": "الرفض في C1 ما يكونش «لا» جافة: «I'm afraid…» و«Much as I'd like to…» و«It might be worth…» بتحافظ على العلاقة وتبقى واضحة."
+  },
+  {
+    "id": "c1-report",
+    "title": "تقديم تقرير إداري",
+    "level": "C1",
+    "words": [
+      { "en": "implementation", "ar": "تنفيذ", "said": "إمبلمِنتِيشِن", "ex": "Implementation starts in March.", "exAr": "التنفيذ يبدأ في مارس." },
+      { "en": "assessment", "ar": "تقييم", "said": "أسِسمَنت", "ex": "The assessment took two days.", "exAr": "التقييم خذ يومين." },
+      { "en": "compliance", "ar": "التزام بالقواعد", "said": "كُمبلايَنس", "ex": "Compliance is still uneven.", "exAr": "الالتزام مازال متفاوت." },
+      { "en": "expenditure", "ar": "مصروفات", "said": "إكسبِندِتشَر", "ex": "Expenditure fell by ten percent.", "exAr": "المصروفات نقصت عشرة بالمئة." },
+      { "en": "recommendation", "ar": "توصية", "said": "رِكُمِندِيشِن", "ex": "The recommendation was accepted.", "exAr": "التوصية اتقبلت." },
+      { "en": "timeframe", "ar": "إطار زمني", "said": "تايمفريم", "ex": "The timeframe is too tight.", "exAr": "الإطار الزمني ضيّق هلبا." }
+    ],
+    "sentences": [
+      { "en": "The implementation of the new system has been delayed by two weeks.", "ar": "تنفيذ النظام الجديد اتأخر أسبوعين." },
+      { "en": "An assessment of compliance was carried out in November.", "ar": "تقييم الالتزام اتعمل في نوفمبر." },
+      { "en": "The reduction in expenditure is largely due to renegotiated contracts.", "ar": "نقص المصروفات سببه الأساسي إعادة التفاوض على العقود." },
+      { "en": "Our recommendation is that the rollout be phased.", "ar": "توصيتنا إن التنفيذ يكون على مراحل." },
+      { "en": "A clearer timeframe would improve accountability.", "ar": "إطار زمني أوضح بيحسّن المسؤولية." }
+    ],
+    "dialogue": [
+      { "who": "المدير", "en": "What's the headline of the report?", "ar": "شنو عنوان التقرير؟" },
+      { "who": "أنت", "en": "In short, the delay stems from a lack of compliance, not from funding.", "ar": "باختصار، التأخير سببه نقص الالتزام، مش التمويل." },
+      { "who": "المدير", "en": "And the recommendation?", "ar": "والتوصية؟" },
+      { "who": "أنت", "en": "Phased implementation, with an assessment after each stage.", "ar": "تنفيذ على مراحل، مع تقييم بعد كل مرحلة." }
+    ],
+    "tip": "الاسمية (nominalisation) هي روح التقارير: «the implementation of» بدل «we implemented»، و«a reduction in expenditure» بدل «we spent less». بتخلي النص رسمي وأقصر."
+  },
+  {
+    "id": "c1-debate",
+    "title": "مناظرة على الأرقام",
+    "level": "C1",
+    "words": [
+      { "en": "assertion", "ar": "ادعاء", "said": "أسِرشِن", "ex": "That's a strong assertion.", "exAr": "هذا ادعاء قوي." },
+      { "en": "premise", "ar": "فرضية", "said": "بريمِيس", "ex": "The premise is questionable.", "exAr": "الفرضية فيها كلام." },
+      { "en": "concede", "ar": "يعترف بصحة نقطة", "said": "كُنسِيد", "ex": "I concede that point.", "exAr": "نعترف بالنقطة هذي." },
+      { "en": "undermine", "ar": "يقوّض", "said": "أندَرماين", "ex": "That doesn't undermine the case.", "exAr": "هذا ما يقوّضش الحجة." },
+      { "en": "evidence", "ar": "دليل", "said": "إفِدَنس", "ex": "The evidence is thin.", "exAr": "الدليل ضعيف." },
+      { "en": "bias", "ar": "تحيّز", "said": "بايَس", "ex": "There's a clear bias in the sample.", "exAr": "فيه تحيّز واضح في العينة." }
+    ],
+    "sentences": [
+      { "en": "Not only is the premise weak, but the evidence contradicts it.", "ar": "مش بس الفرضية ضعيفة، الدليل يناقضها." },
+      { "en": "While I concede the point, it doesn't undermine my argument.", "ar": "مع إني نعترف بالنقطة، ما تقوّضش حجتي." },
+      { "en": "Seldom have I heard such a confident assertion without data.", "ar": "قليل وين سمعت ادعاء بهذه الثقة بلا بيانات." },
+      { "en": "Having said that, the study does show a clear bias.", "ar": "مع هذا، الدراسة فيها تحيّز واضح." },
+      { "en": "Were the sample larger, the conclusion might hold.", "ar": "لو العينة أكبر، يمكن النتيجة تصح." }
+    ],
+    "dialogue": [
+      { "who": "المتحدث", "en": "The numbers speak for themselves.", "ar": "الأرقام تحكي على روحها." },
+      { "who": "أنت", "en": "Do they, though? The sample was tiny.", "ar": "صحيح؟ العينة كانت صغيرة هلبا." },
+      { "who": "المتحدث", "en": "I concede that, but the trend is consistent.", "ar": "نعترف بهذا، بس الاتجاه ثابت." },
+      { "who": "أنت", "en": "Consistency without a larger sample proves very little.", "ar": "الثبات بلا عينة أكبر ما يثبتش شي." }
+    ],
+    "tip": "في المناظرة اعترف بالنقطة اللي معاهم («I concede…» بعدها «Having said that…») — ده يخلي حجتك أقوى، ويبيّن إنك سامع مش بس بترد."
+  },
+  {
+    "id": "c1-narrative",
+    "title": "حكاية موقف صار",
+    "level": "C1",
+    "words": [
+      { "en": "stranded", "ar": "عالق", "said": "ستراندِد", "ex": "We were stranded for hours.", "exAr": "علّقنا ساعات." },
+      { "en": "coincidence", "ar": "صدفة", "said": "كوإنسِدَنس", "ex": "It was pure coincidence.", "exAr": "كانت صدفة بحتة." },
+      { "en": "delay", "ar": "تأخير", "said": "دِلاي", "ex": "The delay ruined the plan.", "exAr": "التأخير خرّب الخطة." },
+      { "en": "generous", "ar": "كريم", "said": "جِنَرَس", "ex": "They were incredibly generous.", "exAr": "كانوا كرماء بلا حدود." },
+      { "en": "overwhelming", "ar": "كاسح", "said": "أوفَروِلمِنق", "ex": "The delay was overwhelming.", "exAr": "التأخير كان كاسح." },
+      { "en": "eventually", "ar": "في الآخر", "said": "إفِنتشوالي", "ex": "We eventually got home.", "exAr": "في الآخر وصلنا للدار." }
+    ],
+    "sentences": [
+      { "en": "Having missed the last bus, we were stranded in the middle of nowhere.", "ar": "بعد ما فوتنا آخر بص، علقنا في نص اللامكان." },
+      { "en": "Walking back, we ran into an old friend by pure coincidence.", "ar": "وقت رجعنا مشي، صادفنا صاحب قديم بصدفة." },
+      { "en": "Faced with an overwhelming delay, we decided to stay the night.", "ar": "قدام تأخير كبير، قررنا نباتوا." },
+      { "en": "The family we stayed with were unexpectedly generous.", "ar": "العايلة اللي بتنا عندها كانت كريمة بلا ما نتوقعوا." },
+      { "en": "Eventually, the whole thing turned into a good story.", "ar": "في الآخر، القصة كلها ولات حكاية تتحكى." }
+    ],
+    "dialogue": [
+      { "who": "صاحبك", "en": "So what happened in the end?", "ar": "شن صار في الآخر؟" },
+      { "who": "أنت", "en": "Having missed the bus, we walked for an hour.", "ar": "بعد ما فوتنا البص، مشينا ساعة." },
+      { "who": "صاحبك", "en": "And then?", "ar": "وبعدها؟" },
+      { "who": "أنت", "en": "Then, soaked and exhausted, we knocked on the nearest door.", "ar": "بعدها، مبلولين ومهدودين، دقينا على أقرب باب." }
+    ],
+    "tip": "جمل الـparticiple بتختصر الحكي: «Having missed the bus, we walked…» بدل «After we had missed the bus…». و«Faced with…» و«Soaked and exhausted» بيوصفوا الحالة في نفس الجملة."
+  },
+  {
+    "id": "c1-hedging",
+    "title": "رأي حساس في اجتماع",
+    "level": "C1",
+    "words": [
+      { "en": "arguably", "ar": "يمكن القول", "said": "أرقيوَبلي", "ex": "Arguably, it was too early.", "exAr": "يمكن القول إنه كان بكري هلبا." },
+      { "en": "tendency", "ar": "ميل", "said": "تِندَنسي", "ex": "There's a tendency to rush.", "exAr": "فيه ميل للاستعجال." },
+      { "en": "somewhat", "ar": "نوعا ما", "said": "سَم وَت", "ex": "The plan is somewhat vague.", "exAr": "الخطة نوعا ما غامضة." },
+      { "en": "reservation", "ar": "تحفظ", "said": "رِزَرۑِيشِن", "ex": "I have one reservation.", "exAr": "عندي تحفظ واحد." },
+      { "en": "constructive", "ar": "بنّاء", "said": "كُنسترَكِتِف", "ex": "Keep it constructive.", "exAr": "خليها بنّاءة." },
+      { "en": "in hindsight", "ar": "بعد ما فات الوقت", "said": "إن هايندسايت", "ex": "In hindsight, it was obvious.", "exAr": "بعد ما فات الوقت، كان واضح." }
+    ],
+    "sentences": [
+      { "en": "I'd argue, somewhat cautiously, that the timing was off.", "ar": "نقول، بنوع من الحذر، إن التوقيت ما كانش مناسب." },
+      { "en": "There is a tendency to overlook the cost of delays.", "ar": "فيه ميل لتجاهل تكلفة التأخير." },
+      { "en": "Arguably, the decision would have worked better later.", "ar": "يمكن القول إن القرار كان بينجح أكثر لو تأخر." },
+      { "en": "I have one reservation, and I'd like to raise it constructively.", "ar": "عندي تحفظ واحد، ونبي نطرحه بشكل بنّاء." },
+      { "en": "In hindsight, we should probably have consulted the team.", "ar": "بعد ما فات الوقت، الأغلب كان لازم نستشيروا الفريق." }
+    ],
+    "dialogue": [
+      { "who": "الزميلة", "en": "So you think the launch was a mistake?", "ar": "يعني ترى الإطلاق كان غلط؟" },
+      { "who": "أنت", "en": "Not exactly — I'd say the timing was somewhat rushed.", "ar": "مش بالضبط، نقول التوقيت كان مستعجل شوية." },
+      { "who": "الزميلة", "en": "Fair. What would you suggest?", "ar": "معقول. شن تقترح؟" },
+      { "who": "أنت", "en": "In hindsight, a two-week buffer would have helped.", "ar": "بعد ما فات الوقت، أسبوعين احتياط كانوا بيساعدوا." }
+    ],
+    "tip": "التحوّط (hedging) مش ضعف، هو أدب ودقة: «somewhat»، «arguably»، «I'd argue»، «there is a tendency to». بتخفف الحكم من غير ما تلغي الرأي."
+  }
+]

@@ -1,0 +1,626 @@
+{
+ "license_source": "https://www.pexels.com/license/",
+ "license_terms": "All photos and videos on Pexels are free to use. Attribution is not required. You can modify the photos. Not allowed: selling unaltered copies, implying endorsement, redistributing on other stock platforms.",
+ "scenes": {
+  "airport": {
+   "source": "Pexels",
+   "photo_id": "6726195",
+   "page": "https://www.pexels.com/photo/6726195/",
+   "photographer": "Magic K",
+   "title": "Busy People on the Airport Terminal",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/airport.webp",
+   "bytes": 0
+  },
+  "bakery": {
+   "source": "Pexels",
+   "photo_id": "30632259",
+   "page": "https://www.pexels.com/photo/30632259/",
+   "photographer": "Natalia Olivera",
+   "title": "Close-up of Freshly Baked Croissants with Nuts",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/bakery.webp",
+   "bytes": 53598
+  },
+  "bank": {
+   "source": "Pexels",
+   "photo_id": "38815862",
+   "page": "https://www.pexels.com/photo/38815862/",
+   "photographer": "Thang Nguyen",
+   "title": "Smiling Bank Teller Assisting Customers Indoors",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/bank.webp",
+   "bytes": 34982
+  },
+  "barber": {
+   "source": "Pexels",
+   "photo_id": "9992819",
+   "page": "https://www.pexels.com/photo/9992819/",
+   "photographer": "Alex Urezkov",
+   "title": "Bearded Man in a Barber Shop",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/barber.webp",
+   "bytes": 84590
+  },
+  "beach": {
+   "source": "Pexels",
+   "photo_id": "3224231",
+   "page": "https://www.pexels.com/photo/3224231/",
+   "photographer": "Hert Niks",
+   "title": "Photo of Trees on Beach",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/beach.webp",
+   "bytes": 88734
+  },
+  "birthday": {
+   "source": "Pexels",
+   "photo_id": "15211704",
+   "page": "https://www.pexels.com/photo/15211704/",
+   "photographer": "Shuvalova Natalia",
+   "title": "Burning Candles on Birthday Cake",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/birthday.webp",
+   "bytes": 99564
+  },
+  "book-flight": {
+   "source": "Pexels",
+   "photo_id": "41372561",
+   "page": "https://www.pexels.com/photo/41372561/",
+   "photographer": "Hafize Balcı",
+   "title": "Book Held by Airplane Window in Flight",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/book-flight.webp",
+   "bytes": 42220
+  },
+  "book-table": {
+   "source": "Pexels",
+   "photo_id": "17057034",
+   "page": "https://www.pexels.com/photo/17057034/",
+   "photographer": "Matheus Bertelli",
+   "title": "Table in Restaurant",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/book-table.webp",
+   "bytes": 50558
+  },
+  "bookshop": {
+   "source": "Pexels",
+   "photo_id": "8045884",
+   "page": "https://www.pexels.com/photo/8045884/",
+   "photographer": "Erik Mclean",
+   "title": "Books on Brown Wooden Shelves",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/bookshop.webp",
+   "bytes": 54616
+  },
+  "buying-car": {
+   "source": "Pexels",
+   "photo_id": "7144183",
+   "page": "https://www.pexels.com/photo/7144183/",
+   "photographer": "Antoni Shkraba",
+   "title": "Man in Blue Business Suit Holding Blue Folder",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/buying-car.webp",
+   "bytes": 46472
+  },
+  "cafe": {
+   "source": "Pexels",
+   "photo_id": "1855214",
+   "page": "https://www.pexels.com/photo/1855214/",
+   "photographer": "Lisa Fotios",
+   "title": "Food Inside Display Chiller",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/cafe.webp",
+   "bytes": 88624
+  },
+  "classroom": {
+   "source": "Pexels",
+   "photo_id": "8617627",
+   "page": "https://www.pexels.com/photo/8617627/",
+   "photographer": "Yan Krukau",
+   "title": "Man in Dress Shirt Standing Beside a Girl",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/classroom.webp",
+   "bytes": 57740
+  },
+  "clothes-shop": {
+   "source": "Pexels",
+   "photo_id": "8311880",
+   "page": "https://www.pexels.com/photo/8311880/",
+   "photographer": "Ron Lach ",
+   "title": "A Two Women Doing Shopping ",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/clothes-shop.webp",
+   "bytes": 76608
+  },
+  "doctor": {
+   "source": "Pexels",
+   "photo_id": "7579823",
+   "page": "https://www.pexels.com/photo/7579823/",
+   "photographer": "cottonbro studio",
+   "title": "Woman in White Suit with Stethoscope Talking to a Person",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/doctor.webp",
+   "bytes": 0
+  },
+  "emergency": {
+   "source": "Pexels",
+   "photo_id": "5364345",
+   "page": "https://www.pexels.com/photo/5364345/",
+   "photographer": "Antonio Batinić",
+   "title": "Ambulances on a Parking Lot ",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/emergency.webp",
+   "bytes": 65764
+  },
+  "first-day-work": {
+   "source": "Pexels",
+   "photo_id": "12903168",
+   "page": "https://www.pexels.com/photo/12903168/",
+   "photographer": "Mizuno K",
+   "title": "Employees Cooperating in Office",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/first-day-work.webp",
+   "bytes": 61284
+  },
+  "government-office": {
+   "source": "Pexels",
+   "photo_id": "6077915",
+   "page": "https://www.pexels.com/photo/6077915/",
+   "photographer": "KATRIN BOLOVTSOVA",
+   "title": "Person Holding Documents with Paper Clips",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/government-office.webp",
+   "bytes": 11406
+  },
+  "gym": {
+   "source": "Pexels",
+   "photo_id": "3838705",
+   "page": "https://www.pexels.com/photo/3838705/",
+   "photographer": "Andrea Piacquadio",
+   "title": "Tired muscular male athlete resting after weightlifting workout in modern fitness center",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/gym.webp",
+   "bytes": 45980
+  },
+  "hotel": {
+   "source": "Pexels",
+   "photo_id": "3771087",
+   "page": "https://www.pexels.com/photo/3771087/",
+   "photographer": "Andrea Piacquadio",
+   "title": "Hospitable Woman Standing Behind Front Desk ",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/hotel.webp",
+   "bytes": 30028
+  },
+  "hotel-complaint": {
+   "source": "Pexels",
+   "photo_id": "279805",
+   "page": "https://www.pexels.com/photo/279805/",
+   "photographer": "Pixabay",
+   "title": "Silver and White Desk Lamp Beside Bed",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/hotel-complaint.webp",
+   "bytes": 55114
+  },
+  "job-interview": {
+   "source": "Pexels",
+   "photo_id": "5398879",
+   "page": "https://www.pexels.com/photo/5398879/",
+   "photographer": "kaboompics",
+   "title": "Two People Shaking Hands",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/job-interview.webp",
+   "bytes": 21366
+  },
+  "laundry": {
+   "source": "Pexels",
+   "photo_id": "6196694",
+   "page": "https://www.pexels.com/photo/6196694/",
+   "photographer": "Tima Miroshnichenko",
+   "title": "Photo of a Woman Using a Vacuum Cleaner",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/laundry.webp",
+   "bytes": 24352
+  },
+  "lost-passport": {
+   "source": "Pexels",
+   "photo_id": "7714736",
+   "page": "https://www.pexels.com/photo/7714736/",
+   "photographer": "Kindel Media",
+   "title": "Police Officers in Uniforms",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/lost-passport.webp",
+   "bytes": 31138
+  },
+  "mall": {
+   "source": "Pexels",
+   "photo_id": "19287629",
+   "page": "https://www.pexels.com/photo/19287629/",
+   "photographer": "Seher Doğan",
+   "title": "Interior of the Karum Mall in Ankara, Turkey",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/mall.webp",
+   "bytes": 85544
+  },
+  "market": {
+   "source": "Pexels",
+   "photo_id": "37796900",
+   "page": "https://www.pexels.com/photo/37796900/",
+   "photographer": "Susan Flores",
+   "title": "Vibrant Fruit Market Stall in Mexico City",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/market.webp",
+   "bytes": 82424
+  },
+  "mechanic": {
+   "source": "Pexels",
+   "photo_id": "34337558",
+   "page": "https://www.pexels.com/photo/34337558/",
+   "photographer": "Paco DP",
+   "title": "Rustic Car Workshop with Tools and Machinery",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/mechanic.webp",
+   "bytes": 96182
+  },
+  "meet-someone": {
+   "source": "Pexels",
+   "photo_id": "2422280",
+   "page": "https://www.pexels.com/photo/2422280/",
+   "photographer": "Jopwell",
+   "title": "Woman Wearing Teal Dress Sitting on Chair Talking to Man",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/meet-someone.webp",
+   "bytes": 81196
+  },
+  "party": {
+   "source": "Pexels",
+   "photo_id": "36393878",
+   "page": "https://www.pexels.com/photo/36393878/",
+   "photographer": "Letícia Alvares",
+   "title": "Joyful Dance at Celebratory Event Indoors",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/party.webp",
+   "bytes": 32142
+  },
+  "passport-control": {
+   "source": "Pexels",
+   "photo_id": "4922086",
+   "page": "https://www.pexels.com/photo/4922086/",
+   "photographer": "Ekaterina Belinskaya",
+   "title": "Person Holding an Opened Passport",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/passport-control.webp",
+   "bytes": 80936
+  },
+  "petrol-station": {
+   "source": "Pexels",
+   "photo_id": "3971795",
+   "page": "https://www.pexels.com/photo/3971795/",
+   "photographer": "Connor Forsyth",
+   "title": "White and Black Gas Pumps",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/petrol-station.webp",
+   "bytes": 50710
+  },
+  "pharmacy": {
+   "source": "Pexels",
+   "photo_id": "19471014",
+   "page": "https://www.pexels.com/photo/19471014/",
+   "photographer": "BYB BYB",
+   "title": "Woman Working in a Laboratory",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/pharmacy.webp",
+   "bytes": 38788
+  },
+  "phone-call": {
+   "source": "Pexels",
+   "photo_id": "36698415",
+   "page": "https://www.pexels.com/photo/36698415/",
+   "photographer": "Vitaly Gariev",
+   "title": "Man Smiling While Talking on Phone at Sunset",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/phone-call.webp",
+   "bytes": 17562
+  },
+  "phone-shop": {
+   "source": "Pexels",
+   "photo_id": "9814931",
+   "page": "https://www.pexels.com/photo/9814931/",
+   "photographer": "Debendra Das",
+   "title": "Store Full of Radios",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/phone-shop.webp",
+   "bytes": 55200
+  },
+  "post-office": {
+   "source": "Pexels",
+   "photo_id": "37947882",
+   "page": "https://www.pexels.com/photo/37947882/",
+   "photographer": "Fiona Murray",
+   "title": "Vintage Handwritten Letter on Textured Paper",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/post-office.webp",
+   "bytes": 26714
+  },
+  "rent-flat": {
+   "source": "Pexels",
+   "photo_id": "19239905",
+   "page": "https://www.pexels.com/photo/19239905/",
+   "photographer": "Moussa Idrissi",
+   "title": "Bright Living Room Interior with a TV Set",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/rent-flat.webp",
+   "bytes": 38554
+  },
+  "restaurant": {
+   "source": "Pexels",
+   "photo_id": "4255388",
+   "page": "https://www.pexels.com/photo/4255388/",
+   "photographer": "cottonbro studio",
+   "title": "Woman in Green Coat Holding White Paper",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/restaurant.webp",
+   "bytes": 0
+  },
+  "supermarket": {
+   "source": "Pexels",
+   "photo_id": "15491784",
+   "page": "https://www.pexels.com/photo/15491784/",
+   "photographer": "Wallace Chuck",
+   "title": "Empty Grocery Store after Closing",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/supermarket.webp",
+   "bytes": 95050
+  },
+  "taxi": {
+   "source": "Pexels",
+   "photo_id": "5834947",
+   "page": "https://www.pexels.com/photo/5834947/",
+   "photographer": "Tim Samuel",
+   "title": "Faceless person driving contemporary cab in city",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/taxi.webp",
+   "bytes": 37246
+  },
+  "university": {
+   "source": "Pexels",
+   "photo_id": "7972324",
+   "page": "https://www.pexels.com/photo/7972324/",
+   "photographer": "George Pak ",
+   "title": "Group of People Walking on a Sidewalk",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/university.webp",
+   "bytes": 81200
+  },
+  "work-meeting": {
+   "source": "Pexels",
+   "photo_id": "6949865",
+   "page": "https://www.pexels.com/photo/6949865/",
+   "photographer": "Werner Pfennig",
+   "title": "Professional People Sitting at the Table",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/work-meeting.webp",
+   "bytes": 55392
+  },
+  "b2-complaint": {
+   "source": "Pexels",
+   "photo_id": 6830863,
+   "page": "https://www.pexels.com/photo/6830863/",
+   "photographer": "cottonbro studio",
+   "title": "A Man Writing a Letter",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-complaint.webp",
+   "bytes": 43028
+  },
+  "b2-salary": {
+   "source": "Pexels",
+   "photo_id": 5668863,
+   "page": "https://www.pexels.com/photo/5668863/",
+   "photographer": "Sora Shimazaki",
+   "title": "Professional Man Interviewing an Applicant",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-salary.webp",
+   "bytes": 54806
+  },
+  "b2-landlord": {
+   "source": "Pexels",
+   "photo_id": 7642004,
+   "page": "https://www.pexels.com/photo/7642004/",
+   "photographer": "Alena Darmel",
+   "title": "Giving Keys to a Buyer",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-landlord.webp",
+   "bytes": 23832
+  },
+  "b2-hospital": {
+   "source": "Pexels",
+   "photo_id": 6010866,
+   "page": "https://www.pexels.com/photo/6010866/",
+   "photographer": "Tima Miroshnichenko",
+   "title": "A Doctor and Patient in the Hospital Ward",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-hospital.webp",
+   "bytes": 31036
+  },
+  "b2-supervisor": {
+   "source": "Pexels",
+   "photo_id": 6549913,
+   "page": "https://www.pexels.com/photo/6549913/",
+   "photographer": "Tima Miroshnichenko",
+   "title": "College Students Studying and Researching",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-supervisor.webp",
+   "bytes": 56618
+  },
+  "b2-cancelled-flight": {
+   "source": "Pexels",
+   "photo_id": 39611747,
+   "page": "https://www.pexels.com/photo/39611747/",
+   "photographer": "Andreas Klug",
+   "title": "Airline Passenger Waiting in Airport Terminal",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-cancelled-flight.webp",
+   "bytes": 27456
+  },
+  "b2-refund": {
+   "source": "Pexels",
+   "photo_id": 6347513,
+   "page": "https://www.pexels.com/photo/6347513/",
+   "photographer": "Liza Summer",
+   "title": "Woman preparing box with parcel for sending",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-refund.webp",
+   "bytes": 44634
+  },
+  "b2-loan": {
+   "source": "Pexels",
+   "photo_id": 5849563,
+   "page": "https://www.pexels.com/photo/5849563/",
+   "photographer": "Monstera Production",
+   "title": "Person signing loan agreement for purchase of apartment",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-loan.webp",
+   "bytes": 56544
+  },
+  "b2-visa": {
+   "source": "Pexels",
+   "photo_id": 39356211,
+   "page": "https://www.pexels.com/photo/39356211/",
+   "photographer": "DΛVΞ GΛRCIΛ",
+   "title": "International Travel Documents and Visa Preparation",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-visa.webp",
+   "bytes": 92434
+  },
+  "b2-training": {
+   "source": "Pexels",
+   "photo_id": 4853332,
+   "page": "https://www.pexels.com/photo/4853332/",
+   "photographer": "Ketut Subiyanto",
+   "title": "Man Lifting Weights with His Trainer",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-training.webp",
+   "bytes": 89472
+  },
+  "b2-opinion": {
+   "source": "Pexels",
+   "photo_id": 8554325,
+   "page": "https://www.pexels.com/photo/8554325/",
+   "photographer": "Liliana Drew",
+   "title": "Two People Talking at a Cafe Table",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-opinion.webp",
+   "bytes": 81084
+  },
+  "b2-video-call": {
+   "source": "Pexels",
+   "photo_id": 7690315,
+   "page": "https://www.pexels.com/photo/7690315/",
+   "photographer": "Jep Gambardella",
+   "title": "A Woman Having a Video Call on a Laptop",
+   "license": "Pexels License (free to use, attribution not required)",
+   "file": "scenes/b2-video-call.webp",
+   "bytes": 73524
+  },
+  "c1-ellipsis": {
+   "source": "Pexels",
+   "photo_id": "3182811",
+   "page": "https://www.pexels.com/photo/3182811/",
+   "photographer": "fauxels",
+   "title": "Photo Of People Walking On Hallway",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-ellipsis.webp",
+   "bytes": 60666
+  },
+  "c1-narrative": {
+   "source": "Pexels",
+   "photo_id": "19582963",
+   "page": "https://www.pexels.com/photo/19582963/",
+   "photographer": "Nguyễn Hoàng Văn",
+   "title": "People Waiting at Bus Stop at Night",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-narrative.webp",
+   "bytes": 59902
+  },
+  "c1-cleft": {
+   "source": "Pexels",
+   "photo_id": "7869118",
+   "page": "https://www.pexels.com/photo/7869118/",
+   "photographer": "Pavel Danilyuk",
+   "title": "Group of People Near a White Board",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-cleft.webp",
+   "bytes": 37496
+  },
+  "c1-refusal": {
+   "source": "Pexels",
+   "photo_id": "8872397",
+   "page": "https://www.pexels.com/photo/8872397/",
+   "photographer": "MART PRODUCTION",
+   "title": "An Employee Talking to His Boss",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-refusal.webp",
+   "bytes": 58668
+  },
+  "c1-idioms": {
+   "source": "Pexels",
+   "photo_id": "8884996",
+   "page": "https://www.pexels.com/photo/8884996/",
+   "photographer": "MART PRODUCTION",
+   "title": "Couple in Apartment",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-idioms.webp",
+   "bytes": 55550
+  },
+  "c1-hedging": {
+   "source": "Pexels",
+   "photo_id": "7964412",
+   "page": "https://www.pexels.com/photo/7964412/",
+   "photographer": "Felicity Tai",
+   "title": "Discussion in Conference Room",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-hedging.webp",
+   "bytes": 47650
+  },
+  "c1-debate": {
+   "source": "Pexels",
+   "photo_id": "7693745",
+   "page": "https://www.pexels.com/photo/7693745/",
+   "photographer": "Yan Krukau",
+   "title": "Colleagues Looking at Graphs",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-debate.webp",
+   "bytes": 54704
+  },
+  "c1-report": {
+   "source": "Pexels",
+   "photo_id": "7681077",
+   "page": "https://www.pexels.com/photo/7681077/",
+   "photographer": "kaboompics",
+   "title": "Close-Up Photo of Accounting Documents",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-report.webp",
+   "bytes": 24838
+  },
+  "c1-negotiation": {
+   "source": "Pexels",
+   "photo_id": "18848927",
+   "page": "https://www.pexels.com/photo/18848927/",
+   "photographer": "Resume Genius",
+   "title": "Young Woman in Business Attire Shaking Hands With Recruiting Manager After Job Interview",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-negotiation.webp",
+   "bytes": 32952
+  },
+  "c1-formal-complaint": {
+   "source": "Pexels",
+   "photo_id": "8560834",
+   "page": "https://www.pexels.com/photo/8560834/",
+   "photographer": "Timur Weber",
+   "title": "A Woman Typing on a Laptop",
+   "license": "Free (Pexels License)",
+   "file": "public/scenes/c1-formal-complaint.webp",
+   "bytes": 31306
+  }
+ }
+}

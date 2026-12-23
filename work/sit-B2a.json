@@ -1,0 +1,566 @@
+[
+ {
+  "id": "b2-complaint",
+  "title": "شكوى رسمية لشركة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "complaint",
+    "ar": "شكوى",
+    "said": "كَمْبْلِينْت",
+    "ex": "I have been waiting for an answer to my complaint.",
+    "exAr": "قاعد نستنى رد على شكواي."
+   },
+   {
+    "en": "refund",
+    "ar": "ترجيع الفلوس",
+    "said": "رِيفَنْد",
+    "ex": "A refund was promised three weeks ago.",
+    "exAr": "ترجيع الفلوس اتوعدوا بيه قبل ثلاثة أسابيع."
+   },
+   {
+    "en": "faulty",
+    "ar": "فيه عيب",
+    "said": "فُولْتِي",
+    "ex": "The item was faulty when it arrived.",
+    "exAr": "الحاجة وصلت وفيه عيب."
+   },
+   {
+    "en": "policy",
+    "ar": "السياسة",
+    "said": "بُولِسِي",
+    "ex": "The policy has been changed since then.",
+    "exAr": "السياسة تبدّلت من وقتها."
+   },
+   {
+    "en": "escalate",
+    "ar": "يرفع الشكوى",
+    "said": "إِسْكَلِيت",
+    "ex": "I have decided to escalate the complaint.",
+    "exAr": "قررت نرفع الشكوى."
+   },
+   {
+    "en": "respond",
+    "ar": "يرد",
+    "said": "رِسْبُونْد",
+    "ex": "Nobody has responded to my emails.",
+    "exAr": "حدا ما ردش على إيميلاتي."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been waiting for a reply for three weeks.",
+    "ar": "قاعد نستنى في رد ثلاثة أسابيع."
+   },
+   {
+    "en": "The item was delivered damaged, so I asked for a refund.",
+    "ar": "الحاجة وصلت مكسورة، فطلبت ترجيع الفلوس."
+   },
+   {
+    "en": "They said they had sent a replacement, but nothing arrived.",
+    "ar": "قالوا إنهم بعثوا بديل، بس ما وصلش حاجة."
+   },
+   {
+    "en": "If I had read the policy, I would have known about the fee.",
+    "ar": "لو قريت السياسة، كنت عرفت على الرسم."
+   },
+   {
+    "en": "Although the team was polite, nothing was done.",
+    "ar": "مع إن الفريق كان مؤدب، ما اتعملش حاجة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have you been waiting long?",
+    "ar": "قاعد تستنى من وقت طويل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been waiting for a reply for three weeks.",
+    "ar": "قاعد نستنى في رد ثلاثة أسابيع."
+   },
+   {
+    "who": "الموظف",
+    "en": "They told me the case had been escalated.",
+    "ar": "قالولي إن الملف اترفع."
+   },
+   {
+    "who": "أنت",
+    "en": "If it had been escalated, I would have received an email.",
+    "ar": "لو اترفع فعلاً، كان وصلني إيميل."
+   }
+  ],
+  "tip": "«I have been waiting for three weeks» مضارع تام مستمر: بدا في الماضي ولسه مستمر. و«had been escalated» كلام منقول في المجهول."
+ },
+ {
+  "id": "b2-salary",
+  "title": "تفاوض على الراتب",
+  "level": "B2",
+  "words": [
+   {
+    "en": "offer",
+    "ar": "عرض",
+    "said": "أُوفَر",
+    "ex": "An offer was made last Monday.",
+    "exAr": "العرض اتعمل الاثنين اللي فات."
+   },
+   {
+    "en": "negotiate",
+    "ar": "يتفاوض",
+    "said": "نِغُوشِيِيت",
+    "ex": "I would like to negotiate the package.",
+    "exAr": "نحب نتفاوض على الحزمة."
+   },
+   {
+    "en": "package",
+    "ar": "الحزمة",
+    "said": "بَاكِج",
+    "ex": "The package includes benefits.",
+    "exAr": "الحزمة فيها مزايا."
+   },
+   {
+    "en": "raise",
+    "ar": "زيادة",
+    "said": "رِيز",
+    "ex": "I have not asked for a raise yet.",
+    "exAr": "ما طلبتش زيادة بعد."
+   },
+   {
+    "en": "benefits",
+    "ar": "مزايا",
+    "said": "بِنِفِتْس",
+    "ex": "The benefits can be discussed.",
+    "exAr": "المزايا نقدر نتناقشوا فيها."
+   },
+   {
+    "en": "probation",
+    "ar": "فترة تجربة",
+    "said": "بْرُوبِيشِن",
+    "ex": "The probation period is six months.",
+    "exAr": "فترة التجربة ستة شهور."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "They offered me the role, and I have been considering it since Monday.",
+    "ar": "عرضوا عليّ الوظيفة، وقاعد نفكر فيها من الاثنين."
+   },
+   {
+    "en": "The salary was discussed in the second interview.",
+    "ar": "الراتب اتناقشنا عليه في المقابلة الثانية."
+   },
+   {
+    "en": "If I had accepted the first offer, I would have lost two thousand.",
+    "ar": "لو قبلت أول عرض، كنت خسرت ألفين."
+   },
+   {
+    "en": "I would like to negotiate the package, including the benefits.",
+    "ar": "نحب نتفاوض على الحزمة، ومنها المزايا."
+   },
+   {
+    "en": "Although the role is interesting, the probation period is long.",
+    "ar": "مع إن الوظيفة مليحة، فترة التجربة طويلة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Have you thought about our offer?",
+    "ar": "فكرت في عرضنا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been thinking about it all week.",
+    "ar": "قاعد نفكر فيه الأسبوع كله."
+   },
+   {
+    "who": "المدير",
+    "en": "The salary is fixed, but the benefits can be discussed.",
+    "ar": "الراتب ثابت، بس المزايا نقدر نتناقشوا فيها."
+   },
+   {
+    "who": "أنت",
+    "en": "If the package were more flexible, I would sign today.",
+    "ar": "لو الحزمة كانت أمرن، كنت وقّعت اليوم."
+   }
+  ],
+  "tip": "«I have been thinking about it all week» مستمر مع مدة. و«If the package were... I would...» شرط ثاني للتفاوض بلباقة."
+ },
+ {
+  "id": "b2-landlord",
+  "title": "نزاع مع مالك الشقة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "deposit",
+    "ar": "تأمين",
+    "said": "دِبُوزِت",
+    "ex": "The deposit has not been returned.",
+    "exAr": "التأمين ما اترجعش."
+   },
+   {
+    "en": "damage",
+    "ar": "ضرر",
+    "said": "دَامِج",
+    "ex": "No damage was found.",
+    "exAr": "ما تلقى ضرر."
+   },
+   {
+    "en": "inspection",
+    "ar": "معاينة",
+    "said": "إِنْسْبِكْشِن",
+    "ex": "The inspection was carried out in June.",
+    "exAr": "المعاينة اتعملت في جوان."
+   },
+   {
+    "en": "deduct",
+    "ar": "يخصم",
+    "said": "دِيدَكْت",
+    "ex": "They deducted two hundred dinars.",
+    "exAr": "خصموا ميتين دينار."
+   },
+   {
+    "en": "agreement",
+    "ar": "اتفاق",
+    "said": "أَغْرِيمِنْت",
+    "ex": "The agreement was signed by both sides.",
+    "exAr": "الاتفاق وقّعوه الطرفين."
+   },
+   {
+    "en": "notice",
+    "ar": "إشعار",
+    "said": "نُوتِس",
+    "ex": "I have not received any notice.",
+    "exAr": "ما وصلنيش أي إشعار."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The landlord has been promising to return the deposit since June.",
+    "ar": "المالك قاعد يوعد يرجّع التأمين من جوان."
+   },
+   {
+    "en": "He said the wall had been damaged.",
+    "ar": "قال إن الحيط اتدمر."
+   },
+   {
+    "en": "The inspection was carried out before I moved in.",
+    "ar": "المعاينة اتعملت قبل ما ننقل."
+   },
+   {
+    "en": "If he had done the inspection, we would have avoided this.",
+    "ar": "لو عمل المعاينة، كنا تفادينا هذا كله."
+   },
+   {
+    "en": "I am considering taking legal advice.",
+    "ar": "قاعد نفكر ناخد رأي قانوني."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المالك",
+    "en": "We have been waiting for the inspection report.",
+    "ar": "قاعدين نستنوا في تقرير المعاينة."
+   },
+   {
+    "who": "أنت",
+    "en": "The report was sent last week. It shows no damage.",
+    "ar": "التقرير اتبعت الأسبوع اللي فات. وما فيهش أي ضرر."
+   },
+   {
+    "who": "المالك",
+    "en": "He told me the kitchen had been repainted.",
+    "ar": "قالي إن المطبخ اتصبغ."
+   },
+   {
+    "who": "أنت",
+    "en": "If that had been done, it would have been in the report.",
+    "ar": "لو اتعمل، كان ذكر في التقرير."
+   }
+  ],
+  "tip": "«has been promising» مستمر مع دلالة الاستمرار والتكرار. و«had been damaged» مجهول في الماضي التام داخل كلام منقول."
+ },
+ {
+  "id": "b2-hospital",
+  "title": "شرح حالة في المستشفى",
+  "level": "B2",
+  "words": [
+   {
+    "en": "symptoms",
+    "ar": "أعراض",
+    "said": "سِمْبْتَمْز",
+    "ex": "The symptoms have been getting worse.",
+    "exAr": "الأعراض قاعدة تزيد."
+   },
+   {
+    "en": "treatment",
+    "ar": "علاج",
+    "said": "تْرِيتْمِنْت",
+    "ex": "A new treatment was suggested.",
+    "exAr": "علاج جديد اترشح."
+   },
+   {
+    "en": "referral",
+    "ar": "تحويل",
+    "said": "رِيفِيرَل",
+    "ex": "I was given a referral to a specialist.",
+    "exAr": "عطوني تحويل لطبيب مختص."
+   },
+   {
+    "en": "chronic",
+    "ar": "مزمن",
+    "said": "كْرُونِيك",
+    "ex": "It is a chronic problem.",
+    "exAr": "المشكلة مزمنة."
+   },
+   {
+    "en": "dosage",
+    "ar": "الجرعة",
+    "said": "دُوسِج",
+    "ex": "The dosage has been reduced.",
+    "exAr": "الجرعة اتنقّصت."
+   },
+   {
+    "en": "follow-up",
+    "ar": "متابعة",
+    "said": "فُولُو أَب",
+    "ex": "A follow-up appointment was arranged.",
+    "exAr": "موعد متابعة اترتب."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been taking this medicine for six months.",
+    "ar": "قاعد ناخد الدوا هذا ستة شهور."
+   },
+   {
+    "en": "I was referred to a specialist last week.",
+    "ar": "اتحولت لطبيب مختص الأسبوع اللي فات."
+   },
+   {
+    "en": "She asked whether I had had any side effects.",
+    "ar": "سألتني واش عندي أي أعراض جانبية."
+   },
+   {
+    "en": "Unless the pain stops, I will need a follow-up.",
+    "ar": "إلا إذا وقف الوجع، بنحتاج متابعة."
+   },
+   {
+    "en": "I stopped taking the pills because of the side effects.",
+    "ar": "وقفت الحبوب بسبب الأعراض الجانبية."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الدكتور",
+    "en": "How long have you been feeling like this?",
+    "ar": "قدّاش عندك هكذا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been feeling tired for about a month.",
+    "ar": "قاعد نحس بروح تعبانة حوالي شهر."
+   },
+   {
+    "who": "الدكتور",
+    "en": "Have you been taking anything?",
+    "ar": "قاعد تاخد في أي دوا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been taking painkillers, but I stopped taking them last week.",
+    "ar": "كنت ناخد مسكنات، بس وقفتهم الأسبوع اللي فات."
+   }
+  ],
+  "tip": "«I stopped taking» و«I stopped to take» مختلفين: الأولى وقفت الحاجة، والثانية وقفت عشان تاخدها."
+ },
+ {
+  "id": "b2-supervisor",
+  "title": "مناقشة مع مشرف الجامعة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "draft",
+    "ar": "مسودة",
+    "said": "دْرَافْت",
+    "ex": "The draft has been revised twice.",
+    "exAr": "المسودة اتراجعت مرتين."
+   },
+   {
+    "en": "feedback",
+    "ar": "ملاحظات",
+    "said": "فِيدْبَاك",
+    "ex": "Feedback was given last week.",
+    "exAr": "الملاحظات اتعطت الأسبوع اللي فات."
+   },
+   {
+    "en": "deadline",
+    "ar": "آخر موعد",
+    "said": "دِدْلايْن",
+    "ex": "The deadline cannot be extended.",
+    "exAr": "آخر موعد ما ينفعش يتمدد."
+   },
+   {
+    "en": "extension",
+    "ar": "تمديد",
+    "said": "إِكْسْتِنْشِن",
+    "ex": "I have applied for an extension.",
+    "exAr": "قدّمت طلب تمديد."
+   },
+   {
+    "en": "methodology",
+    "ar": "المنهجية",
+    "said": "مِيثُودُولُوجِي",
+    "ex": "The methodology was questioned.",
+    "exAr": "المنهجية اتعرضت للنقد."
+   },
+   {
+    "en": "literature",
+    "ar": "الدراسات السابقة",
+    "said": "لِيتْرِتْشَر",
+    "ex": "The literature review is not finished.",
+    "exAr": "مراجعة الدراسات ما كملتش."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been working on the draft since March.",
+    "ar": "قاعد نخدم في المسودة من مارس."
+   },
+   {
+    "en": "The methodology was questioned in the last meeting.",
+    "ar": "المنهجية اتعرضت للنقد في آخر اجتماع."
+   },
+   {
+    "en": "My supervisor suggested that I should narrow the topic.",
+    "ar": "المشرف اقترح إني أضيّق الموضوع."
+   },
+   {
+    "en": "If I had started earlier, I would have finished the literature review.",
+    "ar": "لو بديت بكري، كنت كمّلت مراجعة الدراسات."
+   },
+   {
+    "en": "However, the deadline is fixed.",
+    "ar": "بس آخر موعد ثابت."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المشرف",
+    "en": "Have you finished the literature review?",
+    "ar": "كمّلت مراجعة الدراسات؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been reading for three weeks, but the draft is not ready.",
+    "ar": "قاعد نقرا ثلاثة أسابيع، بس المسودة ما تجهزتش."
+   },
+   {
+    "who": "المشرف",
+    "en": "You should focus on two authors only.",
+    "ar": "لازم تركّز على مؤلفين بس."
+   },
+   {
+    "who": "أنت",
+    "en": "If I had known the scope, I would have started with them.",
+    "ar": "لو عرفت الحجم، كنت بديت بيهم."
+   }
+  ],
+  "tip": "«suggested that I should...» كلام منقول مع should. و«However» تربط جملة تناقض اللي قبلها."
+ },
+ {
+  "id": "b2-cancelled-flight",
+  "title": "رحلة ملغية وتعويض",
+  "level": "B2",
+  "words": [
+   {
+    "en": "cancellation",
+    "ar": "إلغاء",
+    "said": "كَانْسِلِيشِن",
+    "ex": "The cancellation was announced at six.",
+    "exAr": "الإلغاء اتعرف عليه الساعة ستة."
+   },
+   {
+    "en": "compensation",
+    "ar": "تعويض",
+    "said": "كَمْبِنْسِيشِن",
+    "ex": "Compensation was refused at the desk.",
+    "exAr": "التعويض اترفض في المكتب."
+   },
+   {
+    "en": "alternative",
+    "ar": "بديل",
+    "said": "أَلْتِرْنَتِيف",
+    "ex": "An alternative flight has been arranged.",
+    "exAr": "رحلة بديلة اترتبت."
+   },
+   {
+    "en": "accommodation",
+    "ar": "إقامة",
+    "said": "أَكُومُودِيشِن",
+    "ex": "Accommodation was provided for one night.",
+    "exAr": "إقامة ليلة اتعطت."
+   },
+   {
+    "en": "claim",
+    "ar": "مطالبة",
+    "said": "كْلِيم",
+    "ex": "The claim can be made online.",
+    "exAr": "المطالبة تتعمل أونلاين."
+   },
+   {
+    "en": "policy",
+    "ar": "السياسة",
+    "said": "بُولِسِي",
+    "ex": "The policy has been updated.",
+    "exAr": "السياسة اتحدّثت."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "My flight was cancelled two hours before departure.",
+    "ar": "طيارتي اتلغت ساعتين قبل المغادرة."
+   },
+   {
+    "en": "They told me that a replacement flight had been arranged.",
+    "ar": "قالولي إن رحلة بديلة اترتبت."
+   },
+   {
+    "en": "I have been waiting at the airport since six.",
+    "ar": "قاعد نستنى في المطار من ستة."
+   },
+   {
+    "en": "If the airline had informed us earlier, we would have booked another flight.",
+    "ar": "لو الشركة بلغتنا بكري، كنا حجزنا رحلة ثانية."
+   },
+   {
+    "en": "Although the hotel was provided, the compensation was refused.",
+    "ar": "مع إن الفندق اتعطى، التعويض اترفض."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have you been given a new boarding pass?",
+    "ar": "عطوك بوردنغ باس جديد؟"
+   },
+   {
+    "who": "أنت",
+    "en": "No. I was told a flight had been arranged, but nothing was confirmed.",
+    "ar": "لا. قالولي رحلة اترتبت، بس ما تأكدش حاجة."
+   },
+   {
+    "who": "الموظف",
+    "en": "The compensation can be claimed online.",
+    "ar": "التعويض يتطالب بيه أونلاين."
+   },
+   {
+    "who": "أنت",
+    "en": "If it had been offered at the desk, I would have accepted.",
+    "ar": "لو عرضوه في المكتب، كنت قبلت."
+   }
+  ],
+  "tip": "«had been arranged» مجهول في الماضي التام بعد كلام منقول. و«would have booked» نتيجة شرط ثالث."
+ }
+]

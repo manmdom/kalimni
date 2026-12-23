@@ -1,0 +1,83 @@
+[
+{
+  "id": "mall",
+  "title": "في المول",
+  "level": "A1",
+  "words": [
+    {"en": "floor", "ar": "طابق", "said": "فْلُوغ", "ex": "The shop is on the first floor.", "exAr": "المحل في الطابق الأول."},
+    {"en": "lift", "ar": "مصعد", "said": "لِيفْت", "ex": "The lift is over there.", "exAr": "المصعد هناك."},
+    {"en": "shop", "ar": "محل", "said": "شُوب", "ex": "This shop is open.", "exAr": "المحل هذا حلاّل."},
+    {"en": "sale", "ar": "تخفيض", "said": "سِيل", "ex": "There is a sale today.", "exAr": "فيه تخفيض اليوم."},
+    {"en": "exit", "ar": "مخرج", "said": "إِكْسِت", "ex": "Where is the exit?", "exAr": "وين المخرج؟"},
+    {"en": "parking", "ar": "موقف الكرهبة", "said": "بَاغْكِنْغ", "ex": "The parking is outside.", "exAr": "الموقف برّا."}
+  ],
+  "sentences": [
+    {"en": "Where is the lift?", "ar": "وين المصعد؟"},
+    {"en": "Is this shop open today?", "ar": "المحل هذا حلاّل اليوم؟"},
+    {"en": "There is a sale on the second floor.", "ar": "فيه تخفيض في الطابق الثاني."},
+    {"en": "I want to go to the exit.", "ar": "نحب نمشي للمخرج."},
+    {"en": "The parking is near the door.", "ar": "الموقف حدا الباب."}
+  ],
+  "dialogue": [
+    {"who": "الحارس", "en": "Can I help you?", "ar": "نقدر نعاونك؟"},
+    {"who": "أنت", "en": "Where is the lift, please?", "ar": "وين المصعد، بالله؟"},
+    {"who": "الحارس", "en": "It is near the exit, on your right.", "ar": "قريب من المخرج، على يمينك."},
+    {"who": "أنت", "en": "Thank you. And where is the parking?", "ar": "شكراً. ووين الموقف؟"}
+  ],
+  "tip": "«On your right» يعني «على يمينك»، و«on your left» على يسارك. و«first floor» في الإنجليزي الأمريكي هو الأرضي، في البريطاني هو اللي فوقه — في ليبيا نقصدوا نفس الأول."
+},
+{
+  "id": "party",
+  "title": "في مناسبة",
+  "level": "A1",
+  "words": [
+    {"en": "wedding", "ar": "عرس", "said": "وِيدِنْغ", "ex": "The wedding is on Friday.", "exAr": "العرس يوم الجمعة."},
+    {"en": "gift", "ar": "هدية", "said": "غِيفْت", "ex": "This gift is for the family.", "exAr": "الهدية هذه للعائلة."},
+    {"en": "congratulations", "ar": "مبروك", "said": "كُونْغْرَاتْشُولِيشِنْز", "ex": "Congratulations!", "exAr": "مبروك!"},
+    {"en": "food", "ar": "أكل", "said": "فُود", "ex": "The food is very good.", "exAr": "الأكل مليح هلبا."},
+    {"en": "guest", "ar": "ضيف", "said": "غِسْت", "ex": "There are many guests.", "exAr": "فيه ضيوف هلبا."},
+    {"en": "welcome", "ar": "مرحبا", "said": "وِلْكَم", "ex": "Welcome to our home.", "exAr": "مرحبا في دارنا."}
+  ],
+  "sentences": [
+    {"en": "Congratulations on your wedding!", "ar": "مبروك على عرسكم!"},
+    {"en": "Welcome to our home.", "ar": "مرحبا في دارنا."},
+    {"en": "There are many guests today.", "ar": "فيه ضيوف هلبا اليوم."},
+    {"en": "The food is very good.", "ar": "الأكل مليح هلبا."},
+    {"en": "This gift is for you.", "ar": "الهدية هذه ليك."}
+  ],
+  "dialogue": [
+    {"who": "المضيف", "en": "Welcome! Come in, please.", "ar": "مرحبا! ادخل، بالله."},
+    {"who": "أنت", "en": "Congratulations! This gift is for you.", "ar": "مبروك! الهدية هذه ليك."},
+    {"who": "المضيف", "en": "Thank you very much. Do you want food?", "ar": "شكراً هلبا. تحب أكل؟"},
+    {"who": "أنت", "en": "Yes, please. Everything looks good.", "ar": "أي، بالله. كل حاجة تبان مليحة."}
+  ],
+  "tip": "«Congratulations» نقولوها في الأعراس والنجاح، مش في عيد الميلاد (هناك «Happy birthday»). و«Come in» هي «ادخل»."
+},
+{
+  "id": "bookshop",
+  "title": "في المكتبة",
+  "level": "A1",
+  "words": [
+    {"en": "dictionary", "ar": "قاموس", "said": "دِيكْشِنْرِي", "ex": "Do you have a dictionary?", "exAr": "عندك قاموس؟"},
+    {"en": "author", "ar": "مؤلف", "said": "أُوثَر", "ex": "Who is the author?", "exAr": "شنو المؤلف؟"},
+    {"en": "shelf", "ar": "رف", "said": "شِلْف", "ex": "The books are on that shelf.", "exAr": "الكتب على الرف هذاك."},
+    {"en": "copy", "ar": "نسخة", "said": "كُوبِي", "ex": "I want one copy.", "exAr": "نحب نسخة وحدة."},
+    {"en": "English", "ar": "إنجليزي", "said": "إِنْغْلِيش", "ex": "I want an English book.", "exAr": "نحب كتاب إنجليزي."},
+    {"en": "price", "ar": "السعر", "said": "بْرَايْس", "ex": "The price is on the book.", "exAr": "السعر على الكتاب."}
+  ],
+  "sentences": [
+    {"en": "Do you have English books?", "ar": "عندكم كتب إنجليزية؟"},
+    {"en": "I want a dictionary, please.", "ar": "نحب قاموس، بالله."},
+    {"en": "Who is the author of this book?", "ar": "شنو مؤلف الكتاب هذا؟"},
+    {"en": "How much is one copy?", "ar": "النسخة بكم؟"},
+    {"en": "The books are on the shelf.", "ar": "الكتب على الرف."}
+  ],
+  "dialogue": [
+    {"who": "البائع", "en": "Can I help you?", "ar": "نقدر نعاونك؟"},
+    {"who": "أنت", "en": "Yes. I want an English dictionary.", "ar": "أي. نحب قاموس إنجليزي."},
+    {"who": "البائع", "en": "It is on that shelf, near the door.", "ar": "على الرف هذاك، حدا الباب."},
+    {"who": "أنت", "en": "How much is one copy?", "ar": "النسخة بكم؟"}
+  ],
+  "tip": "«مكتبة» عندنا معناها حاجتين: محل الكتب (bookshop) والمكتبة اللي تقرض (library) — في الإنجليزي مختلفين."
+}
+]

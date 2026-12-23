@@ -1,0 +1,83 @@
+[
+{
+  "id": "birthday",
+  "title": "عيد ميلاد",
+  "level": "A1",
+  "words": [
+    {"en": "birthday", "ar": "عيد الميلاد", "said": "بِيرْثْدِي", "ex": "Happy birthday!", "exAr": "عيد ميلاد سعيد!"},
+    {"en": "present", "ar": "هدية", "said": "بْرِيزِنْت", "ex": "This present is for you.", "exAr": "الهدية هذه ليك."},
+    {"en": "cake", "ar": "كيك", "said": "كِيك", "ex": "The cake is on the table.", "exAr": "الكيك على الطاولة."},
+    {"en": "candle", "ar": "شمعة", "said": "كَانْدِل", "ex": "There are five candles.", "exAr": "فيه خمس شمعات."},
+    {"en": "friend", "ar": "صاحب", "said": "فْرِنْد", "ex": "My friend is here.", "exAr": "صاحبي هنا."},
+    {"en": "happy", "ar": "فرحان", "said": "هَابِي", "ex": "I am very happy.", "exAr": "أنا فرحان هلبا."}
+  ],
+  "sentences": [
+    {"en": "Happy birthday to you!", "ar": "عيد ميلاد سعيد ليك!"},
+    {"en": "I have a present for you.", "ar": "عندي هدية ليك."},
+    {"en": "There are seven candles on the cake.", "ar": "فيه سبع شمعات على الكيك."},
+    {"en": "My friends are happy today.", "ar": "صحابي فرحانين اليوم."},
+    {"en": "Do you want cake?", "ar": "تحب كيك؟"}
+  ],
+  "dialogue": [
+    {"who": "الصاحب", "en": "Happy birthday! This present is for you.", "ar": "عيد ميلاد سعيد! الهدية هذه ليك."},
+    {"who": "أنت", "en": "Thank you very much!", "ar": "شكراً هلبا!"},
+    {"who": "الصاحب", "en": "Do you want cake and tea?", "ar": "تحب كيك وشاي؟"},
+    {"who": "أنت", "en": "Yes, please. I am very happy.", "ar": "أي، بالله. أنا فرحان هلبا."}
+  ],
+  "tip": "«Happy birthday» هي اللي تقولها أول ما تشوفه — مافيش «عيد ميلاد مبارك» في الإنجليزي. و«This is for you» تعني «هذا ليك»."
+},
+{
+  "id": "classroom",
+  "title": "في الصف",
+  "level": "A1",
+  "words": [
+    {"en": "book", "ar": "كتاب", "said": "بُوك", "ex": "Open your book, please.", "exAr": "حلّ كتابك، بالله."},
+    {"en": "page", "ar": "صفحة", "said": "بِيدْج", "ex": "Page ten, please.", "exAr": "الصفحة عشرة، بالله."},
+    {"en": "homework", "ar": "واجب", "said": "هُومْوُورْك", "ex": "I have homework today.", "exAr": "عندي واجب اليوم."},
+    {"en": "question", "ar": "سؤال", "said": "كْوِسْتْشِن", "ex": "I have a question.", "exAr": "عندي سؤال."},
+    {"en": "word", "ar": "كلمة", "said": "وُوغْد", "ex": "This word is new.", "exAr": "الكلمة هذه جديدة."},
+    {"en": "repeat", "ar": "يعاود", "said": "رِيْبِيت", "ex": "Repeat after me.", "exAr": "عاود وراي."}
+  ],
+  "sentences": [
+    {"en": "Can I ask a question?", "ar": "نقدر نسأل سؤال؟"},
+    {"en": "I do not understand this word.", "ar": "ما فهمتش الكلمة هذه."},
+    {"en": "We have homework every day.", "ar": "عندنا واجب كل يوم."},
+    {"en": "Please repeat the word.", "ar": "عاود الكلمة، بالله."},
+    {"en": "The book is on the desk.", "ar": "الكتاب على الطاولة."}
+  ],
+  "dialogue": [
+    {"who": "الأستاذ", "en": "Open your book at page ten.", "ar": "حلّوا كتابكم على الصفحة عشرة."},
+    {"who": "أنت", "en": "Can I ask a question?", "ar": "نقدر نسأل سؤال؟"},
+    {"who": "الأستاذ", "en": "Yes. What is the problem?", "ar": "أي. شنو المشكلة؟"},
+    {"who": "أنت", "en": "I do not understand this word.", "ar": "ما فهمتش الكلمة هذه."}
+  ],
+  "tip": "«I have a question» أفضل من «I want to ask» — والأستاذ يقول «Repeat after me» يعني «عاود وراي»."
+},
+{
+  "id": "meet-someone",
+  "title": "تعارف في قهوة",
+  "level": "A1",
+  "words": [
+    {"en": "name", "ar": "اسم", "said": "نِيم", "ex": "My name is Ahmed.", "exAr": "اسمي أحمد."},
+    {"en": "from", "ar": "من", "said": "فْرُوم", "ex": "I am from Libya.", "exAr": "أنا من ليبيا."},
+    {"en": "work", "ar": "شغل", "said": "وُوغْك", "ex": "I work in a school.", "exAr": "نخدم في مدرسة."},
+    {"en": "nice", "ar": "زين", "said": "نَايْس", "ex": "Nice to meet you.", "exAr": "تشرّفت بيك."},
+    {"en": "city", "ar": "مدينة", "said": "سِيتِي", "ex": "I live in this city.", "exAr": "نسكن في المدينة هذه."},
+    {"en": "family", "ar": "عائلة", "said": "فَامِلِي", "ex": "My family is small.", "exAr": "عائلتي صغيرة."}
+  ],
+  "sentences": [
+    {"en": "What is your name?", "ar": "شنو اسمك؟"},
+    {"en": "Where are you from?", "ar": "من وين انت؟"},
+    {"en": "I am from Tripoli.", "ar": "أنا من طرابلس."},
+    {"en": "Do you work here?", "ar": "تخدم هنا؟"},
+    {"en": "Nice to meet you.", "ar": "تشرّفت بيك."}
+  ],
+  "dialogue": [
+    {"who": "هو", "en": "Hi. My name is Omar. And you?", "ar": "أهلا. اسمي عمر. وانت؟"},
+    {"who": "أنت", "en": "I am Salem. I am from Tripoli.", "ar": "أنا سالم. أنا من طرابلس."},
+    {"who": "هو", "en": "Do you work here?", "ar": "تخدم هنا؟"},
+    {"who": "أنت", "en": "Yes, I work near this cafe. Nice to meet you.", "ar": "أي، نخدم حدا المقهى هذا. تشرّفت بيك."}
+  ],
+  "tip": "«Nice to meet you» هي «تشرّفت بيك» — والرد عليها نفس الجملة. «Where are you from?» أهم سؤال في أول لقاء."
+}
+]

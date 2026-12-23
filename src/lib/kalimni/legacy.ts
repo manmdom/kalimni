@@ -19,6 +19,10 @@ export interface LegacyState {
   dark: boolean;
   openLevels: string[];
   certName: string;
+  /** Situation ids the learner marked as finished in «أدوات الذكاء». */
+  sitDone: string[];
+  /** Situation ids that already paid their XP, so re-marking never pays twice. */
+  sitXp: string[];
   [key: string]: unknown;
 }
 
@@ -45,6 +49,8 @@ function defaults(): LegacyState {
     dark: false,
     openLevels: [],
     certName: "",
+    sitDone: [],
+    sitXp: [],
   };
 }
 
@@ -94,6 +100,8 @@ function sanitizeLegacy(value: unknown): LegacyState {
     dark: value.dark === true,
     openLevels: asStringArray(value.openLevels),
     certName: asString(value.certName),
+    sitDone: asStringArray(value.sitDone),
+    sitXp: asStringArray(value.sitXp),
   };
 }
 

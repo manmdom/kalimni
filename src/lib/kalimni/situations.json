@@ -1,0 +1,5830 @@
+[
+ {
+  "id": "barber",
+  "title": "عند الحلاق",
+  "level": "A0",
+  "words": [
+   {
+    "en": "hair",
+    "ar": "شعر",
+    "said": "هِير",
+    "ex": "My hair is long.",
+    "exAr": "شعري طويل."
+   },
+   {
+    "en": "short",
+    "ar": "قصير",
+    "said": "شُوت",
+    "ex": "Short, please.",
+    "exAr": "قصير، بالله."
+   },
+   {
+    "en": "beard",
+    "ar": "لحية",
+    "said": "بِيرْد",
+    "ex": "My beard is long.",
+    "exAr": "لحيتي طويلة."
+   },
+   {
+    "en": "cut",
+    "ar": "يقص",
+    "said": "كَت",
+    "ex": "Cut my hair, please.",
+    "exAr": "اقص لي شعري، بالله."
+   },
+   {
+    "en": "wait",
+    "ar": "يستنى",
+    "said": "وِيت",
+    "ex": "Wait five minutes.",
+    "exAr": "استنى خمس دقايق."
+   },
+   {
+    "en": "clean",
+    "ar": "نظيف",
+    "said": "كْلِين",
+    "ex": "This is clean.",
+    "exAr": "هذا نظيف."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I want short hair.",
+    "ar": "نحب شعري قصير."
+   },
+   {
+    "en": "Can you cut my beard?",
+    "ar": "تقدر تقص لحيتي؟"
+   },
+   {
+    "en": "Wait five minutes, please.",
+    "ar": "استنى خمس دقايق، بالله."
+   },
+   {
+    "en": "The shop is clean.",
+    "ar": "المحل نظيف."
+   },
+   {
+    "en": "My hair is not long.",
+    "ar": "شعري مش طويل."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الحلاق",
+    "en": "Good morning. Sit here.",
+    "ar": "صباح الخير. اقعد هنا."
+   },
+   {
+    "who": "أنت",
+    "en": "Cut my hair, please. Short.",
+    "ar": "اقص لي شعري، بالله. قصير."
+   },
+   {
+    "who": "الحلاق",
+    "en": "And your beard?",
+    "ar": "ولحيتك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, please. Clean.",
+    "ar": "أي، بالله. نظيف."
+   }
+  ],
+  "tip": "الحلاق يسألك «How short?» — جاوب «Short» ولا «A little». و«اقعد هنا» هي «Sit here»."
+ },
+ {
+  "id": "cafe",
+  "title": "في المقهى",
+  "level": "A0",
+  "words": [
+   {
+    "en": "coffee",
+    "ar": "قهوة",
+    "said": "كُوفِي",
+    "ex": "A coffee, please.",
+    "exAr": "قهوة، بالله."
+   },
+   {
+    "en": "tea",
+    "ar": "شاي",
+    "said": "تِي",
+    "ex": "I want tea.",
+    "exAr": "نحب شاي."
+   },
+   {
+    "en": "water",
+    "ar": "ماء",
+    "said": "وُوتَر",
+    "ex": "Water, please.",
+    "exAr": "ماء، بالله."
+   },
+   {
+    "en": "cup",
+    "ar": "فنجان",
+    "said": "كَب",
+    "ex": "One cup, please.",
+    "exAr": "فنجان واحد، بالله."
+   },
+   {
+    "en": "sugar",
+    "ar": "سكّر",
+    "said": "شُوغَر",
+    "ex": "No sugar.",
+    "exAr": "بلا سكّر."
+   },
+   {
+    "en": "bill",
+    "ar": "الحساب",
+    "said": "بِل",
+    "ex": "The bill, please.",
+    "exAr": "الحساب، بالله."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I want a coffee.",
+    "ar": "نحب قهوة."
+   },
+   {
+    "en": "Can I have tea?",
+    "ar": "نقدر ناخد شاي؟"
+   },
+   {
+    "en": "There is no sugar here.",
+    "ar": "ما فيهش سكّر هنا."
+   },
+   {
+    "en": "This cup is small.",
+    "ar": "الفنجان هذا صغير."
+   },
+   {
+    "en": "Give me the bill, please.",
+    "ar": "عطيني الحساب، بالله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الجرسون",
+    "en": "Good morning. What do you want?",
+    "ar": "صباح الخير. شنو تحب؟"
+   },
+   {
+    "who": "أنت",
+    "en": "A coffee and a water, please.",
+    "ar": "قهوة وماء، بالله."
+   },
+   {
+    "who": "الجرسون",
+    "en": "Sugar?",
+    "ar": "سكّر؟"
+   },
+   {
+    "who": "أنت",
+    "en": "No sugar. Thank you.",
+    "ar": "بلا سكّر. شكراً."
+   }
+  ],
+  "tip": "في المقهى تقول «Can I have...؟» ولا «I want...» — والحساب بالإنجليزي «the bill». الجرسون يسألك «Anything else?» معناها «حاجة أخرى؟»."
+ },
+ {
+  "id": "bakery",
+  "title": "في المخبز",
+  "level": "A0",
+  "words": [
+   {
+    "en": "bread",
+    "ar": "خبز",
+    "said": "بْرِد",
+    "ex": "I want bread.",
+    "exAr": "نحب خبز."
+   },
+   {
+    "en": "cake",
+    "ar": "كيك",
+    "said": "كِيك",
+    "ex": "This cake is good.",
+    "exAr": "الكيك هذا مليح."
+   },
+   {
+    "en": "bag",
+    "ar": "كيس",
+    "said": "بَاغ",
+    "ex": "One bag, please.",
+    "exAr": "كيس واحد، بالله."
+   },
+   {
+    "en": "hot",
+    "ar": "سخون",
+    "said": "هُوت",
+    "ex": "The bread is hot.",
+    "exAr": "الخبز سخون."
+   },
+   {
+    "en": "fresh",
+    "ar": "طازج",
+    "said": "فْرِيش",
+    "ex": "Is it fresh?",
+    "exAr": "طازج؟"
+   },
+   {
+    "en": "how much",
+    "ar": "كم",
+    "said": "هَاو مَاتْش",
+    "ex": "How much is it?",
+    "exAr": "كم حقّه؟"
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I want two cakes.",
+    "ar": "نحب كيكتين."
+   },
+   {
+    "en": "Is the bread hot?",
+    "ar": "الخبز سخون؟"
+   },
+   {
+    "en": "This bag is small.",
+    "ar": "الكيس هذا صغير."
+   },
+   {
+    "en": "How much is one cake?",
+    "ar": "الكيكة بكم؟"
+   },
+   {
+    "en": "Give me one bag, please.",
+    "ar": "عطيني كيس، بالله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Good morning. What do you want?",
+    "ar": "صباح الخير. شنو تحب؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Bread and one cake, please.",
+    "ar": "خبز وكيكة، بالله."
+   },
+   {
+    "who": "البائع",
+    "en": "The bread is hot now.",
+    "ar": "الخبز سخون توا."
+   },
+   {
+    "who": "أنت",
+    "en": "How much?",
+    "ar": "بكم؟"
+   }
+  ],
+  "tip": "«كم؟» في المحل نقولوها «How much?» — و«كيس» هو «a bag». لو تحب حاجة طازجة قول «fresh»."
+ },
+ {
+  "id": "supermarket",
+  "title": "في السوبرماركت",
+  "level": "A1",
+  "words": [
+   {
+    "en": "basket",
+    "ar": "سلة",
+    "said": "بَاسْكِت",
+    "ex": "I need a basket.",
+    "exAr": "نحتاج سلة."
+   },
+   {
+    "en": "milk",
+    "ar": "حليب",
+    "said": "مِيلْك",
+    "ex": "Where is the milk?",
+    "exAr": "وين الحليب؟"
+   },
+   {
+    "en": "cashier",
+    "ar": "الكاشير",
+    "said": "كَاشِير",
+    "ex": "The cashier is there.",
+    "exAr": "الكاشير هناك."
+   },
+   {
+    "en": "total",
+    "ar": "المجموع",
+    "said": "تُوتَل",
+    "ex": "What is the total?",
+    "exAr": "شنو المجموع؟"
+   },
+   {
+    "en": "card",
+    "ar": "كارت",
+    "said": "كَاغْد",
+    "ex": "Can I pay by card?",
+    "exAr": "نقدر نخلص بالكارت؟"
+   },
+   {
+    "en": "bag",
+    "ar": "كيس",
+    "said": "بَاغ",
+    "ex": "Two bags, please.",
+    "exAr": "كيسين، بالله."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Where is the milk?",
+    "ar": "وين الحليب؟"
+   },
+   {
+    "en": "I need bread and water.",
+    "ar": "نحتاج خبز وماء."
+   },
+   {
+    "en": "The cashier is near the door.",
+    "ar": "الكاشير حدا الباب."
+   },
+   {
+    "en": "Can I pay by card?",
+    "ar": "نقدر نخلص بالكارت؟"
+   },
+   {
+    "en": "Two bags, please.",
+    "ar": "كيسين، بالله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الكاشير",
+    "en": "Do you want a bag?",
+    "ar": "تحب كيس؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, two bags, please.",
+    "ar": "أي، كيسين، بالله."
+   },
+   {
+    "who": "الكاشير",
+    "en": "The total is thirty dinars.",
+    "ar": "المجموع ثلاثين دينار."
+   },
+   {
+    "who": "أنت",
+    "en": "Can I pay by card?",
+    "ar": "نقدر نخلص بالكارت؟"
+   }
+  ],
+  "tip": "«Where is...?» هي «وين...؟» — تقدر تقولها لأي حاجة في السوبرماركت. و«by card» يعني «بالكارت»."
+ },
+ {
+  "id": "restaurant",
+  "title": "في المطعم",
+  "level": "A1",
+  "words": [
+   {
+    "en": "menu",
+    "ar": "قائمة الأكل",
+    "said": "مِينْيُو",
+    "ex": "The menu, please.",
+    "exAr": "القائمة، بالله."
+   },
+   {
+    "en": "order",
+    "ar": "يطلب",
+    "said": "أُوغْدَر",
+    "ex": "I want to order now.",
+    "exAr": "نحب نطلب توا."
+   },
+   {
+    "en": "waiter",
+    "ar": "الجرسون",
+    "said": "وِيْتَر",
+    "ex": "The waiter is here.",
+    "exAr": "الجرسون هنا."
+   },
+   {
+    "en": "chicken",
+    "ar": "دجاج",
+    "said": "تْشِيكِن",
+    "ex": "I want chicken, please.",
+    "exAr": "نحب دجاج، بالله."
+   },
+   {
+    "en": "spicy",
+    "ar": "حرّاق",
+    "said": "سْبَايْسِي",
+    "ex": "Is it spicy?",
+    "exAr": "حرّاق؟"
+   },
+   {
+    "en": "water",
+    "ar": "ماء",
+    "said": "وُوتَر",
+    "ex": "One water, please.",
+    "exAr": "ماء واحد، بالله."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Can I see the menu?",
+    "ar": "نقدر نشوف القائمة؟"
+   },
+   {
+    "en": "I want chicken and rice.",
+    "ar": "نحب دجاج ورز."
+   },
+   {
+    "en": "Is this food spicy?",
+    "ar": "الأكل هذا حرّاق؟"
+   },
+   {
+    "en": "There are two waiters here.",
+    "ar": "فيه جرسونين هنا."
+   },
+   {
+    "en": "We want the bill, please.",
+    "ar": "نحبوا الحساب، بالله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الجرسون",
+    "en": "Good evening. Do you want the menu?",
+    "ar": "مسا الخير. تحب القائمة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, please. And one water.",
+    "ar": "أي، بالله. وماء واحد."
+   },
+   {
+    "who": "الجرسون",
+    "en": "Do you want chicken or fish?",
+    "ar": "تحب دجاج ولا حوت؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Chicken, please. Not spicy.",
+    "ar": "دجاج، بالله. مش حرّاق."
+   }
+  ],
+  "tip": "«Not spicy» معناها «مش حرّاق». لو تحب تقول «بلا» حاجة قول «No ... , please» — والجرسون يسألك «Anything to drink?» يعني «حاجة تشربها؟»."
+ },
+ {
+  "id": "meet-someone",
+  "title": "تعارف في قهوة",
+  "level": "A1",
+  "words": [
+   {
+    "en": "name",
+    "ar": "اسم",
+    "said": "نِيم",
+    "ex": "My name is Ahmed.",
+    "exAr": "اسمي أحمد."
+   },
+   {
+    "en": "from",
+    "ar": "من",
+    "said": "فْرُوم",
+    "ex": "I am from Libya.",
+    "exAr": "أنا من ليبيا."
+   },
+   {
+    "en": "work",
+    "ar": "شغل",
+    "said": "وُوغْك",
+    "ex": "I work in a school.",
+    "exAr": "نخدم في مدرسة."
+   },
+   {
+    "en": "nice",
+    "ar": "زين",
+    "said": "نَايْس",
+    "ex": "Nice to meet you.",
+    "exAr": "تشرّفت بيك."
+   },
+   {
+    "en": "city",
+    "ar": "مدينة",
+    "said": "سِيتِي",
+    "ex": "I live in this city.",
+    "exAr": "نسكن في المدينة هذه."
+   },
+   {
+    "en": "family",
+    "ar": "عائلة",
+    "said": "فَامِلِي",
+    "ex": "My family is small.",
+    "exAr": "عائلتي صغيرة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "What is your name?",
+    "ar": "شنو اسمك؟"
+   },
+   {
+    "en": "Where are you from?",
+    "ar": "من وين انت؟"
+   },
+   {
+    "en": "I am from Tripoli.",
+    "ar": "أنا من طرابلس."
+   },
+   {
+    "en": "Do you work here?",
+    "ar": "تخدم هنا؟"
+   },
+   {
+    "en": "Nice to meet you.",
+    "ar": "تشرّفت بيك."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "هو",
+    "en": "Hi. My name is Omar. And you?",
+    "ar": "أهلا. اسمي عمر. وانت؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I am Salem. I am from Tripoli.",
+    "ar": "أنا سالم. أنا من طرابلس."
+   },
+   {
+    "who": "هو",
+    "en": "Do you work here?",
+    "ar": "تخدم هنا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, I work near this cafe. Nice to meet you.",
+    "ar": "أي، نخدم حدا المقهى هذا. تشرّفت بيك."
+   }
+  ],
+  "tip": "«Nice to meet you» هي «تشرّفت بيك» — والرد عليها نفس الجملة. «Where are you from?» أهم سؤال في أول لقاء."
+ },
+ {
+  "id": "market",
+  "title": "في السوق",
+  "level": "A1",
+  "words": [
+   {
+    "en": "price",
+    "ar": "السعر",
+    "said": "بْرَايْس",
+    "ex": "What is the price?",
+    "exAr": "شنو السعر؟"
+   },
+   {
+    "en": "cheap",
+    "ar": "رخيص",
+    "said": "تْشِيب",
+    "ex": "This is cheap.",
+    "exAr": "هذا رخيص."
+   },
+   {
+    "en": "expensive",
+    "ar": "غالي",
+    "said": "إِكْسْبِنْسِيف",
+    "ex": "That is expensive.",
+    "exAr": "هذاك غالي."
+   },
+   {
+    "en": "size",
+    "ar": "القياس",
+    "said": "سَايْز",
+    "ex": "I want this size.",
+    "exAr": "نحب هذا القياس."
+   },
+   {
+    "en": "kilo",
+    "ar": "كيلو",
+    "said": "كِيلُو",
+    "ex": "One kilo, please.",
+    "exAr": "كيلو، بالله."
+   },
+   {
+    "en": "money",
+    "ar": "فلوس",
+    "said": "مَانِي",
+    "ex": "I have no money today.",
+    "exAr": "ما عنديش فلوس اليوم."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "How much is one kilo?",
+    "ar": "الكيلو بكم؟"
+   },
+   {
+    "en": "This is very expensive.",
+    "ar": "هذا غالي هلبا."
+   },
+   {
+    "en": "I want two kilos, please.",
+    "ar": "نحب كيلوين، بالله."
+   },
+   {
+    "en": "Do you have a small size?",
+    "ar": "عندك قياس صغير؟"
+   },
+   {
+    "en": "I have ten dinars.",
+    "ar": "عندي عشرة دينار."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "What do you want today?",
+    "ar": "شنو تحب اليوم؟"
+   },
+   {
+    "who": "أنت",
+    "en": "One kilo of tomatoes, please.",
+    "ar": "كيلو طماطم، بالله."
+   },
+   {
+    "who": "البائع",
+    "en": "Five dinars.",
+    "ar": "خمسة دينار."
+   },
+   {
+    "who": "أنت",
+    "en": "That is expensive. Four?",
+    "ar": "هذا غالي. أربعة؟"
+   }
+  ],
+  "tip": "في السوق التفاوض عادي: «That is expensive» و«Can you make it cheaper?» معناها «تنقص شوي؟»."
+ },
+ {
+  "id": "mall",
+  "title": "في المول",
+  "level": "A1",
+  "words": [
+   {
+    "en": "floor",
+    "ar": "طابق",
+    "said": "فْلُوغ",
+    "ex": "The shop is on the first floor.",
+    "exAr": "المحل في الطابق الأول."
+   },
+   {
+    "en": "lift",
+    "ar": "مصعد",
+    "said": "لِيفْت",
+    "ex": "The lift is over there.",
+    "exAr": "المصعد هناك."
+   },
+   {
+    "en": "shop",
+    "ar": "محل",
+    "said": "شُوب",
+    "ex": "This shop is open.",
+    "exAr": "المحل هذا حلاّل."
+   },
+   {
+    "en": "sale",
+    "ar": "تخفيض",
+    "said": "سِيل",
+    "ex": "There is a sale today.",
+    "exAr": "فيه تخفيض اليوم."
+   },
+   {
+    "en": "exit",
+    "ar": "مخرج",
+    "said": "إِكْسِت",
+    "ex": "Where is the exit?",
+    "exAr": "وين المخرج؟"
+   },
+   {
+    "en": "parking",
+    "ar": "موقف الكرهبة",
+    "said": "بَاغْكِنْغ",
+    "ex": "The parking is outside.",
+    "exAr": "الموقف برّا."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Where is the lift?",
+    "ar": "وين المصعد؟"
+   },
+   {
+    "en": "Is this shop open today?",
+    "ar": "المحل هذا حلاّل اليوم؟"
+   },
+   {
+    "en": "There is a sale on the second floor.",
+    "ar": "فيه تخفيض في الطابق الثاني."
+   },
+   {
+    "en": "I want to go to the exit.",
+    "ar": "نحب نمشي للمخرج."
+   },
+   {
+    "en": "The parking is near the door.",
+    "ar": "الموقف حدا الباب."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الحارس",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Where is the lift, please?",
+    "ar": "وين المصعد، بالله؟"
+   },
+   {
+    "who": "الحارس",
+    "en": "It is near the exit, on your right.",
+    "ar": "قريب من المخرج، على يمينك."
+   },
+   {
+    "who": "أنت",
+    "en": "Thank you. And where is the parking?",
+    "ar": "شكراً. ووين الموقف؟"
+   }
+  ],
+  "tip": "«On your right» يعني «على يمينك»، و«on your left» على يسارك. و«first floor» في الإنجليزي الأمريكي هو الأرضي، في البريطاني هو اللي فوقه — في ليبيا نقصدوا نفس الأول."
+ },
+ {
+  "id": "party",
+  "title": "في مناسبة",
+  "level": "A1",
+  "words": [
+   {
+    "en": "wedding",
+    "ar": "عرس",
+    "said": "وِيدِنْغ",
+    "ex": "The wedding is on Friday.",
+    "exAr": "العرس يوم الجمعة."
+   },
+   {
+    "en": "gift",
+    "ar": "هدية",
+    "said": "غِيفْت",
+    "ex": "This gift is for the family.",
+    "exAr": "الهدية هذه للعائلة."
+   },
+   {
+    "en": "congratulations",
+    "ar": "مبروك",
+    "said": "كُونْغْرَاتْشُولِيشِنْز",
+    "ex": "Congratulations!",
+    "exAr": "مبروك!"
+   },
+   {
+    "en": "food",
+    "ar": "أكل",
+    "said": "فُود",
+    "ex": "The food is very good.",
+    "exAr": "الأكل مليح هلبا."
+   },
+   {
+    "en": "guest",
+    "ar": "ضيف",
+    "said": "غِسْت",
+    "ex": "There are many guests.",
+    "exAr": "فيه ضيوف هلبا."
+   },
+   {
+    "en": "welcome",
+    "ar": "مرحبا",
+    "said": "وِلْكَم",
+    "ex": "Welcome to our home.",
+    "exAr": "مرحبا في دارنا."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Congratulations on your wedding!",
+    "ar": "مبروك على عرسكم!"
+   },
+   {
+    "en": "Welcome to our home.",
+    "ar": "مرحبا في دارنا."
+   },
+   {
+    "en": "There are many guests today.",
+    "ar": "فيه ضيوف هلبا اليوم."
+   },
+   {
+    "en": "The food is very good.",
+    "ar": "الأكل مليح هلبا."
+   },
+   {
+    "en": "This gift is for you.",
+    "ar": "الهدية هذه ليك."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المضيف",
+    "en": "Welcome! Come in, please.",
+    "ar": "مرحبا! ادخل، بالله."
+   },
+   {
+    "who": "أنت",
+    "en": "Congratulations! This gift is for you.",
+    "ar": "مبروك! الهدية هذه ليك."
+   },
+   {
+    "who": "المضيف",
+    "en": "Thank you very much. Do you want food?",
+    "ar": "شكراً هلبا. تحب أكل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, please. Everything looks good.",
+    "ar": "أي، بالله. كل حاجة تبان مليحة."
+   }
+  ],
+  "tip": "«Congratulations» نقولوها في الأعراس والنجاح، مش في عيد الميلاد (هناك «Happy birthday»). و«Come in» هي «ادخل»."
+ },
+ {
+  "id": "birthday",
+  "title": "عيد ميلاد",
+  "level": "A1",
+  "words": [
+   {
+    "en": "birthday",
+    "ar": "عيد الميلاد",
+    "said": "بِيرْثْدِي",
+    "ex": "Happy birthday!",
+    "exAr": "عيد ميلاد سعيد!"
+   },
+   {
+    "en": "present",
+    "ar": "هدية",
+    "said": "بْرِيزِنْت",
+    "ex": "This present is for you.",
+    "exAr": "الهدية هذه ليك."
+   },
+   {
+    "en": "cake",
+    "ar": "كيك",
+    "said": "كِيك",
+    "ex": "The cake is on the table.",
+    "exAr": "الكيك على الطاولة."
+   },
+   {
+    "en": "candle",
+    "ar": "شمعة",
+    "said": "كَانْدِل",
+    "ex": "There are five candles.",
+    "exAr": "فيه خمس شمعات."
+   },
+   {
+    "en": "friend",
+    "ar": "صاحب",
+    "said": "فْرِنْد",
+    "ex": "My friend is here.",
+    "exAr": "صاحبي هنا."
+   },
+   {
+    "en": "happy",
+    "ar": "فرحان",
+    "said": "هَابِي",
+    "ex": "I am very happy.",
+    "exAr": "أنا فرحان هلبا."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Happy birthday to you!",
+    "ar": "عيد ميلاد سعيد ليك!"
+   },
+   {
+    "en": "I have a present for you.",
+    "ar": "عندي هدية ليك."
+   },
+   {
+    "en": "There are seven candles on the cake.",
+    "ar": "فيه سبع شمعات على الكيك."
+   },
+   {
+    "en": "My friends are happy today.",
+    "ar": "صحابي فرحانين اليوم."
+   },
+   {
+    "en": "Do you want cake?",
+    "ar": "تحب كيك؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الصاحب",
+    "en": "Happy birthday! This present is for you.",
+    "ar": "عيد ميلاد سعيد! الهدية هذه ليك."
+   },
+   {
+    "who": "أنت",
+    "en": "Thank you very much!",
+    "ar": "شكراً هلبا!"
+   },
+   {
+    "who": "الصاحب",
+    "en": "Do you want cake and tea?",
+    "ar": "تحب كيك وشاي؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, please. I am very happy.",
+    "ar": "أي، بالله. أنا فرحان هلبا."
+   }
+  ],
+  "tip": "«Happy birthday» هي اللي تقولها أول ما تشوفه — مافيش «عيد ميلاد مبارك» في الإنجليزي. و«This is for you» تعني «هذا ليك»."
+ },
+ {
+  "id": "classroom",
+  "title": "في الصف",
+  "level": "A1",
+  "words": [
+   {
+    "en": "book",
+    "ar": "كتاب",
+    "said": "بُوك",
+    "ex": "Open your book, please.",
+    "exAr": "حلّ كتابك، بالله."
+   },
+   {
+    "en": "page",
+    "ar": "صفحة",
+    "said": "بِيدْج",
+    "ex": "Page ten, please.",
+    "exAr": "الصفحة عشرة، بالله."
+   },
+   {
+    "en": "homework",
+    "ar": "واجب",
+    "said": "هُومْوُورْك",
+    "ex": "I have homework today.",
+    "exAr": "عندي واجب اليوم."
+   },
+   {
+    "en": "question",
+    "ar": "سؤال",
+    "said": "كْوِسْتْشِن",
+    "ex": "I have a question.",
+    "exAr": "عندي سؤال."
+   },
+   {
+    "en": "word",
+    "ar": "كلمة",
+    "said": "وُوغْد",
+    "ex": "This word is new.",
+    "exAr": "الكلمة هذه جديدة."
+   },
+   {
+    "en": "repeat",
+    "ar": "يعاود",
+    "said": "رِيْبِيت",
+    "ex": "Repeat after me.",
+    "exAr": "عاود وراي."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Can I ask a question?",
+    "ar": "نقدر نسأل سؤال؟"
+   },
+   {
+    "en": "I do not understand this word.",
+    "ar": "ما فهمتش الكلمة هذه."
+   },
+   {
+    "en": "We have homework every day.",
+    "ar": "عندنا واجب كل يوم."
+   },
+   {
+    "en": "Please repeat the word.",
+    "ar": "عاود الكلمة، بالله."
+   },
+   {
+    "en": "The book is on the desk.",
+    "ar": "الكتاب على الطاولة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الأستاذ",
+    "en": "Open your book at page ten.",
+    "ar": "حلّوا كتابكم على الصفحة عشرة."
+   },
+   {
+    "who": "أنت",
+    "en": "Can I ask a question?",
+    "ar": "نقدر نسأل سؤال؟"
+   },
+   {
+    "who": "الأستاذ",
+    "en": "Yes. What is the problem?",
+    "ar": "أي. شنو المشكلة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I do not understand this word.",
+    "ar": "ما فهمتش الكلمة هذه."
+   }
+  ],
+  "tip": "«I have a question» أفضل من «I want to ask» — والأستاذ يقول «Repeat after me» يعني «عاود وراي»."
+ },
+ {
+  "id": "bookshop",
+  "title": "في المكتبة",
+  "level": "A1",
+  "words": [
+   {
+    "en": "dictionary",
+    "ar": "قاموس",
+    "said": "دِيكْشِنْرِي",
+    "ex": "Do you have a dictionary?",
+    "exAr": "عندك قاموس؟"
+   },
+   {
+    "en": "author",
+    "ar": "مؤلف",
+    "said": "أُوثَر",
+    "ex": "Who is the author?",
+    "exAr": "شنو المؤلف؟"
+   },
+   {
+    "en": "shelf",
+    "ar": "رف",
+    "said": "شِلْف",
+    "ex": "The books are on that shelf.",
+    "exAr": "الكتب على الرف هذاك."
+   },
+   {
+    "en": "copy",
+    "ar": "نسخة",
+    "said": "كُوبِي",
+    "ex": "I want one copy.",
+    "exAr": "نحب نسخة وحدة."
+   },
+   {
+    "en": "English",
+    "ar": "إنجليزي",
+    "said": "إِنْغْلِيش",
+    "ex": "I want an English book.",
+    "exAr": "نحب كتاب إنجليزي."
+   },
+   {
+    "en": "price",
+    "ar": "السعر",
+    "said": "بْرَايْس",
+    "ex": "The price is on the book.",
+    "exAr": "السعر على الكتاب."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Do you have English books?",
+    "ar": "عندكم كتب إنجليزية؟"
+   },
+   {
+    "en": "I want a dictionary, please.",
+    "ar": "نحب قاموس، بالله."
+   },
+   {
+    "en": "Who is the author of this book?",
+    "ar": "شنو مؤلف الكتاب هذا؟"
+   },
+   {
+    "en": "How much is one copy?",
+    "ar": "النسخة بكم؟"
+   },
+   {
+    "en": "The books are on the shelf.",
+    "ar": "الكتب على الرف."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. I want an English dictionary.",
+    "ar": "أي. نحب قاموس إنجليزي."
+   },
+   {
+    "who": "البائع",
+    "en": "It is on that shelf, near the door.",
+    "ar": "على الرف هذاك، حدا الباب."
+   },
+   {
+    "who": "أنت",
+    "en": "How much is one copy?",
+    "ar": "النسخة بكم؟"
+   }
+  ],
+  "tip": "«مكتبة» عندنا معناها حاجتين: محل الكتب (bookshop) والمكتبة اللي تقرض (library) — في الإنجليزي مختلفين."
+ },
+ {
+  "id": "beach",
+  "title": "في الشاطئ",
+  "level": "A2",
+  "words": [
+   {
+    "en": "waves",
+    "ar": "أمواج",
+    "said": "وِيفْز",
+    "ex": "The waves were very big yesterday.",
+    "exAr": "الأمواج كانت كبيرة هلبا البارح."
+   },
+   {
+    "en": "sunburn",
+    "ar": "حرقان الشمس",
+    "said": "سَانْبَرْن",
+    "ex": "I got sunburn on my back.",
+    "exAr": "حرقتني الشمس في ظهري."
+   },
+   {
+    "en": "shade",
+    "ar": "ظل",
+    "said": "شِيد",
+    "ex": "We sat in the shade.",
+    "exAr": "قعدنا في الظل."
+   },
+   {
+    "en": "deep",
+    "ar": "عميق",
+    "said": "دِيب",
+    "ex": "This part is deeper.",
+    "exAr": "الجزء هذا أعمق."
+   },
+   {
+    "en": "towel",
+    "ar": "فوطة",
+    "said": "تَاوِل",
+    "ex": "I forgot my towel.",
+    "exAr": "نسيت فوطتي."
+   },
+   {
+    "en": "swim",
+    "ar": "يعوم",
+    "said": "سْوِيم",
+    "ex": "We swam for two hours.",
+    "exAr": "عّمنا ساعتين."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "We swam for two hours.",
+    "ar": "عّمنا ساعتين."
+   },
+   {
+    "en": "The water was colder than yesterday.",
+    "ar": "الماء كان أبرد من البارح."
+   },
+   {
+    "en": "I got sunburn because I sat in the sun.",
+    "ar": "حرقتني الشمس لأني قعدت في الشمس."
+   },
+   {
+    "en": "This part of the beach is deeper.",
+    "ar": "الجزء هذا من الشاطئ أعمق."
+   },
+   {
+    "en": "I am going to bring a bigger towel next time.",
+    "ar": "بمشي نجيب فوطة أكبر المرة الجاية."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الصاحب",
+    "en": "Did you swim yesterday?",
+    "ar": "عّمت البارح؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, we swam for two hours. The waves were big.",
+    "ar": "أي، عّمنا ساعتين. الأمواج كانت كبيرة."
+   },
+   {
+    "who": "الصاحب",
+    "en": "You look red. You got sunburn.",
+    "ar": "تبان محروق. حرقتك الشمس."
+   },
+   {
+    "who": "أنت",
+    "en": "I know. Next time I am going to sit in the shade.",
+    "ar": "ندري. المرة الجاية بمشي نقعد في الظل."
+   }
+  ],
+  "tip": "«I got sunburn» تعني «حرقتني الشمس». و«in the shade» = في الظل، و«deeper» = أعمق."
+ },
+ {
+  "id": "clothes-shop",
+  "title": "في محل الملابس",
+  "level": "A2",
+  "words": [
+   {
+    "en": "fitting room",
+    "ar": "غرفة القياس",
+    "said": "فِيتِنْغ رُوم",
+    "ex": "I tried the shirt in the fitting room.",
+    "exAr": "قست القميص في غرفة القياس."
+   },
+   {
+    "en": "tight",
+    "ar": "ضيّق",
+    "said": "تَايْت",
+    "ex": "This shirt is too tight.",
+    "exAr": "القميص هذا ضيّق هلبا."
+   },
+   {
+    "en": "loose",
+    "ar": "واسع",
+    "said": "لُوز",
+    "ex": "The other one is looser.",
+    "exAr": "الثاني أوسع."
+   },
+   {
+    "en": "size",
+    "ar": "قياس",
+    "said": "سَايْز",
+    "ex": "I asked for a bigger size.",
+    "exAr": "طلبت قياس أكبر."
+   },
+   {
+    "en": "return",
+    "ar": "يرجّع",
+    "said": "رِيتَرْن",
+    "ex": "Can I return it?",
+    "exAr": "نقدر نرجّعه؟"
+   },
+   {
+    "en": "colour",
+    "ar": "لون",
+    "said": "كَلَر",
+    "ex": "This colour is nicer.",
+    "exAr": "اللون هذا أحلى."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I tried the shirt in the fitting room.",
+    "ar": "قست القميص في غرفة القياس."
+   },
+   {
+    "en": "It was too tight, so I asked for a bigger size.",
+    "ar": "كان ضيّق هلبا، فطلبت قياس أكبر."
+   },
+   {
+    "en": "This colour is nicer than the black one.",
+    "ar": "اللون هذا أحلى من الأسود."
+   },
+   {
+    "en": "Is it possible to return it later?",
+    "ar": "ممكن نرجّعه بعدين؟"
+   },
+   {
+    "en": "I am going to buy two shirts.",
+    "ar": "بمشي نشري قميصين."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I tried this shirt, but it was too tight.",
+    "ar": "قست القميص هذا، بس كان ضيّق هلبا."
+   },
+   {
+    "who": "البائع",
+    "en": "Do you want a bigger size? This one is looser.",
+    "ar": "تحب قياس أكبر؟ هذا أوسع."
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. And is it possible to return it later?",
+    "ar": "أي. وممكن نرجّعه بعدين؟"
+   }
+  ],
+  "tip": "«too tight» = ضيّق أكثر من اللازم، و«bigger» و«looser» و«nicer» كلهم مقارنة."
+ },
+ {
+  "id": "post-office",
+  "title": "في مكتب البريد",
+  "level": "A2",
+  "words": [
+   {
+    "en": "parcel",
+    "ar": "طرد",
+    "said": "بَاغْسِل",
+    "ex": "I sent a parcel last week.",
+    "exAr": "بعثت طرد الأسبوع اللي فات."
+   },
+   {
+    "en": "weight",
+    "ar": "الوزن",
+    "said": "وِيت",
+    "ex": "The weight is two kilos.",
+    "exAr": "الوزن كيلوين."
+   },
+   {
+    "en": "express",
+    "ar": "سريع",
+    "said": "إِكْسْبْرِس",
+    "ex": "Express delivery is faster.",
+    "exAr": "التوصيل السريع أسرع."
+   },
+   {
+    "en": "delivery",
+    "ar": "التوصيل",
+    "said": "دِلِيفَرِي",
+    "ex": "Delivery takes three days.",
+    "exAr": "التوصيل ياخد ثلاثة أيام."
+   },
+   {
+    "en": "stamp",
+    "ar": "طابع",
+    "said": "سْتَامْب",
+    "ex": "I need three stamps.",
+    "exAr": "نحتاج ثلاثة طوابع."
+   },
+   {
+    "en": "address",
+    "ar": "العنوان",
+    "said": "أَدْرِس",
+    "ex": "I wrote the address on the box.",
+    "exAr": "كتبت العنوان على الكرتونة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I sent a parcel to Benghazi last week.",
+    "ar": "بعثت طرد لبنغازي الأسبوع اللي فات."
+   },
+   {
+    "en": "The parcel was heavier than I thought.",
+    "ar": "الطرد كان أثقل من ما توقعت."
+   },
+   {
+    "en": "Express delivery is faster but more expensive.",
+    "ar": "التوصيل السريع أسرع بس أغلى."
+   },
+   {
+    "en": "I wrote the address on the box.",
+    "ar": "كتبت العنوان على الكرتونة."
+   },
+   {
+    "en": "I am going to buy three stamps.",
+    "ar": "بمشي نشري ثلاثة طوابع."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "What is in the parcel?",
+    "ar": "شنو في الطرد؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Books. I sent one last week too.",
+    "ar": "كتب. بعثت واحد الأسبوع اللي فات زادة."
+   },
+   {
+    "who": "الموظف",
+    "en": "It is two kilos. Express is faster, but it costs more.",
+    "ar": "كيلوين. السريع أسرع، بس يكلّف أكثر."
+   },
+   {
+    "who": "أنت",
+    "en": "Normal is fine. I am going to pay now.",
+    "ar": "العادي مليح. بمشي نخلص توا."
+   }
+  ],
+  "tip": "«heavier than I thought» = أثقل من ما توقعت. و«express» أسرع وأغلى من العادي."
+ },
+ {
+  "id": "taxi",
+  "title": "في التاكسي",
+  "level": "A2",
+  "words": [
+   {
+    "en": "fare",
+    "ar": "الأجرة",
+    "said": "فِير",
+    "ex": "The fare was ten dinars.",
+    "exAr": "الأجرة كانت عشرة دينار."
+   },
+   {
+    "en": "address",
+    "ar": "العنوان",
+    "said": "أَدْرِس",
+    "ex": "I gave him the address.",
+    "exAr": "عطيته العنوان."
+   },
+   {
+    "en": "traffic",
+    "ar": "زحمة",
+    "said": "تْرَافِيك",
+    "ex": "There was a lot of traffic.",
+    "exAr": "كانت زحمة هلبا."
+   },
+   {
+    "en": "stop",
+    "ar": "يوقّف",
+    "said": "سْتُوب",
+    "ex": "Stop here, please.",
+    "exAr": "وقّف هنا، بالله."
+   },
+   {
+    "en": "meter",
+    "ar": "العدّاد",
+    "said": "مِيتَر",
+    "ex": "The meter was not working.",
+    "exAr": "العدّاد ما كانش خدّام."
+   },
+   {
+    "en": "change",
+    "ar": "باقي",
+    "said": "تْشِينْج",
+    "ex": "I do not have change.",
+    "exAr": "ما عنديش باقي."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I called a taxi ten minutes ago.",
+    "ar": "طلبت تاكسي قبل عشر دقايق."
+   },
+   {
+    "en": "There was a lot of traffic this morning.",
+    "ar": "كانت زحمة هلبا الصباح."
+   },
+   {
+    "en": "The driver was very fast.",
+    "ar": "السواق كان سريع هلبا."
+   },
+   {
+    "en": "I am going to pay by card.",
+    "ar": "بمشي نخلص بالكارت."
+   },
+   {
+    "en": "This street is shorter than the other one.",
+    "ar": "الشارع هذا أقصر من الثاني."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "السواق",
+    "en": "Where are you going?",
+    "ar": "وين بمشي؟"
+   },
+   {
+    "who": "أنت",
+    "en": "To the bank, please. It is near the post office.",
+    "ar": "للبنك، بالله. قريب من مكتب البريد."
+   },
+   {
+    "who": "السواق",
+    "en": "There is traffic today. The other road is faster.",
+    "ar": "فيه زحمة اليوم. الطريق الثاني أسرع."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. Stop here, please. How much is the fare?",
+    "ar": "مليح. وقّف هنا، بالله. الأجرة بكم؟"
+   }
+  ],
+  "tip": "«Stop here» هي «وقّف هنا». و«ten minutes ago» للماضي. لو حسّيت الأجرة غالية قول «That is too much»."
+ },
+ {
+  "id": "laundry",
+  "title": "في المغسلة",
+  "level": "A2",
+  "words": [
+   {
+    "en": "stain",
+    "ar": "بقعة",
+    "said": "سْتَين",
+    "ex": "There was a stain on the shirt.",
+    "exAr": "كانت فيه بقعة على القميص."
+   },
+   {
+    "en": "iron",
+    "ar": "يكوي",
+    "said": "آيَرْن",
+    "ex": "Can you iron this shirt?",
+    "exAr": "تقدر تكوي القميص هذا؟"
+   },
+   {
+    "en": "pick up",
+    "ar": "ياخد",
+    "said": "بِيك أَب",
+    "ex": "I am going to pick them up at six.",
+    "exAr": "بمشي ناخدهم الساعة ستة."
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "said": "رِيدِي",
+    "ex": "Are they ready now?",
+    "exAr": "جاهزين توا؟"
+   },
+   {
+    "en": "shirt",
+    "ar": "قميص",
+    "said": "شِيرْت",
+    "ex": "I left three shirts.",
+    "exAr": "خليت ثلاثة قمصان."
+   },
+   {
+    "en": "wash",
+    "ar": "غسيل",
+    "said": "وَاش",
+    "ex": "We washed it twice.",
+    "exAr": "غسلناه مرتين."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I left three shirts last Monday.",
+    "ar": "خليت ثلاثة قمصان الاثنين اللي فات."
+   },
+   {
+    "en": "There was a stain on the white shirt.",
+    "ar": "كانت فيه بقعة على القميص الأبيض."
+   },
+   {
+    "en": "The other shop was cheaper but slower.",
+    "ar": "المحل الثاني كان أرخص بس أبطأ."
+   },
+   {
+    "en": "I am going to pick them up at six.",
+    "ar": "بمشي ناخدهم الساعة ستة."
+   },
+   {
+    "en": "Are they ready now?",
+    "ar": "جاهزين توا؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "العامل",
+    "en": "When did you leave the shirts?",
+    "ar": "إمتى خليت القمصان؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Last Monday. There was a stain on the white one.",
+    "ar": "الاثنين اللي فات. كانت فيه بقعة على الأبيض."
+   },
+   {
+    "who": "العامل",
+    "en": "We washed it twice. It is ready now.",
+    "ar": "غسلناه مرتين. جاهز توا."
+   },
+   {
+    "who": "أنت",
+    "en": "Good. I am going to pick them up at six.",
+    "ar": "مليح. بمشي ناخدهم الساعة ستة."
+   }
+  ],
+  "tip": "«pick up» = تاخد الحاجة بعد ما تتجهز. و«last Monday» و«twice» علامات ماضي."
+ },
+ {
+  "id": "petrol-station",
+  "title": "في محطة البنزين",
+  "level": "A2",
+  "words": [
+   {
+    "en": "petrol",
+    "ar": "بنزين",
+    "said": "بِتْرُول",
+    "ex": "I put twenty litres of petrol.",
+    "exAr": "حطيت عشرين لتر بنزين."
+   },
+   {
+    "en": "diesel",
+    "ar": "ديزل",
+    "said": "دِيزِل",
+    "ex": "The diesel was cheaper last week.",
+    "exAr": "الديزل كان أرخص الأسبوع اللي فات."
+   },
+   {
+    "en": "litre",
+    "ar": "لتر",
+    "said": "لِيتَر",
+    "ex": "Ten litres, please.",
+    "exAr": "عشرة لتر، بالله."
+   },
+   {
+    "en": "tyre",
+    "ar": "عجلة",
+    "said": "تَايَر",
+    "ex": "The tyres were low.",
+    "exAr": "العجلات كانوا ناقصين هوا."
+   },
+   {
+    "en": "oil",
+    "ar": "زيت",
+    "said": "أُويْل",
+    "ex": "He checked the oil.",
+    "exAr": "تأكد من الزيت."
+   },
+   {
+    "en": "wash",
+    "ar": "غسيل",
+    "said": "وَاش",
+    "ex": "I am going to wash the car.",
+    "exAr": "بمشي نغسل الكرهبة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I stopped at the station because the tank was empty.",
+    "ar": "وقفت في المحطة لأن التنكة كانت فاضية."
+   },
+   {
+    "en": "I put twenty litres of petrol.",
+    "ar": "حطيت عشرين لتر بنزين."
+   },
+   {
+    "en": "The diesel was cheaper last week.",
+    "ar": "الديزل كان أرخص الأسبوع اللي فات."
+   },
+   {
+    "en": "The tyres were low, so I checked them.",
+    "ar": "العجلات كانوا ناقصين، فتأكدت منهم."
+   },
+   {
+    "en": "I am going to wash the car tomorrow.",
+    "ar": "بمشي نغسل الكرهبة غدوة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "العامل",
+    "en": "Petrol or diesel?",
+    "ar": "بنزين ولا ديزل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Petrol, please. Twenty litres.",
+    "ar": "بنزين، بالله. عشرين لتر."
+   },
+   {
+    "who": "العامل",
+    "en": "Your tyres are low. Do you want me to check them?",
+    "ar": "عجلاتك ناقصين هوا. تحب نتأكد منهم؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, please. And I am going to wash the car after.",
+    "ar": "أي، بالله. وبعدها بمشي نغسل الكرهبة."
+   }
+  ],
+  "tip": "«the tank was empty» = التنكة كانت فاضية. و«litres of petrol» = لترات بنزين."
+ },
+ {
+  "id": "book-flight",
+  "title": "حجز تذكرة",
+  "level": "A2",
+  "words": [
+   {
+    "en": "flight",
+    "ar": "رحلة",
+    "said": "فْلايْت",
+    "ex": "I booked a flight last night.",
+    "exAr": "حجزت رحلة البارح بالليل."
+   },
+   {
+    "en": "one way",
+    "ar": "ذهاب فقط",
+    "said": "وَن وِي",
+    "ex": "I want a one way ticket.",
+    "exAr": "نحب تذكرة ذهاب فقط."
+   },
+   {
+    "en": "departure",
+    "ar": "المغادرة",
+    "said": "دِبَاغْتْشَر",
+    "ex": "The departure was delayed an hour.",
+    "exAr": "المغادرة تأخرت ساعة."
+   },
+   {
+    "en": "seat",
+    "ar": "كرسي",
+    "said": "سِيت",
+    "ex": "Can I choose a window seat?",
+    "exAr": "نقدر نختار كرسي حدا الشباك؟"
+   },
+   {
+    "en": "baggage",
+    "ar": "عفش",
+    "said": "بَاغِج",
+    "ex": "I am going to take one bag only.",
+    "exAr": "بمشي ناخد شنطة وحدة بس."
+   },
+   {
+    "en": "confirm",
+    "ar": "يأكد",
+    "said": "كُنْفِيرْم",
+    "ex": "They confirmed the booking by email.",
+    "exAr": "أكدوا الحجز بالإيميل."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I booked a flight last night.",
+    "ar": "حجزت رحلة البارح بالليل."
+   },
+   {
+    "en": "The morning flight was cheaper.",
+    "ar": "رحلة الصباح كانت أرخص."
+   },
+   {
+    "en": "I am going to take one bag only.",
+    "ar": "بمشي ناخد شنطة وحدة بس."
+   },
+   {
+    "en": "Can I choose a window seat?",
+    "ar": "نقدر نختار كرسي حدا الشباك؟"
+   },
+   {
+    "en": "The departure was delayed an hour.",
+    "ar": "المغادرة تأخرت ساعة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "One way or return?",
+    "ar": "ذهاب ولا ذهاب ورجوع؟"
+   },
+   {
+    "who": "أنت",
+    "en": "One way, please. I booked last night.",
+    "ar": "ذهاب فقط، بالله. حجزت البارح بالليل."
+   },
+   {
+    "who": "الموظف",
+    "en": "Do you want a window seat?",
+    "ar": "تحب كرسي حدا الشباك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. And I am going to take one bag only.",
+    "ar": "أي. وبمشي ناخد شنطة وحدة بس."
+   }
+  ],
+  "tip": "«one way» = ذهاب فقط، و«return» = ذهاب ورجوع. و«window seat» = كرسي حدا الشباك."
+ },
+ {
+  "id": "passport-control",
+  "title": "في الجوازات",
+  "level": "A2",
+  "words": [
+   {
+    "en": "passport",
+    "ar": "جواز",
+    "said": "بَاسْبُوغْت",
+    "ex": "I gave him my passport.",
+    "exAr": "عطيته جوازي."
+   },
+   {
+    "en": "purpose",
+    "ar": "الغرض",
+    "said": "بَرْبَس",
+    "ex": "He asked about the purpose of my visit.",
+    "exAr": "سألني على غرض الزيارة."
+   },
+   {
+    "en": "tourism",
+    "ar": "سياحة",
+    "said": "تُورِيزْم",
+    "ex": "I came for tourism.",
+    "exAr": "جيت للسياحة."
+   },
+   {
+    "en": "stay",
+    "ar": "إقامة",
+    "said": "سْتَي",
+    "ex": "I stayed two weeks last time.",
+    "exAr": "قعدت أسبوعين المرة اللي فاتت."
+   },
+   {
+    "en": "return ticket",
+    "ar": "تذكرة رجوع",
+    "said": "رِيتَرْن تِيكِت",
+    "ex": "Do I need a return ticket?",
+    "exAr": "نحتاج تذكرة رجوع؟"
+   },
+   {
+    "en": "luggage",
+    "ar": "شنطة",
+    "said": "لَاغِجْ",
+    "ex": "My luggage was heavier this time.",
+    "exAr": "شنطتي كانت أثقل المرة هذه."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I gave him my passport.",
+    "ar": "عطيته جوازي."
+   },
+   {
+    "en": "I stayed two weeks last time.",
+    "ar": "قعدت أسبوعين المرة اللي فاتت."
+   },
+   {
+    "en": "My luggage was heavier than this time.",
+    "ar": "شنطتي كانت أثقل من المرة هذه."
+   },
+   {
+    "en": "I am going to stay for ten days.",
+    "ar": "بمشي نقعد عشرة أيام."
+   },
+   {
+    "en": "Do I need a return ticket?",
+    "ar": "نحتاج تذكرة رجوع؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Passport, please. What is the purpose of your visit?",
+    "ar": "الجواز، بالله. شنو غرض الزيارة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Tourism. I am going to stay for ten days.",
+    "ar": "سياحة. بمشي نقعد عشرة أيام."
+   },
+   {
+    "who": "الموظف",
+    "en": "Do you have a return ticket?",
+    "ar": "عندك تذكرة رجوع؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. I bought it last week.",
+    "ar": "أي. شريتها الأسبوع اللي فات."
+   }
+  ],
+  "tip": "«purpose of your visit» = غرض الزيارة. و«I bought it last week» ماضي بسيط."
+ },
+ {
+  "id": "mechanic",
+  "title": "عند الميكانيكي",
+  "level": "A2",
+  "words": [
+   {
+    "en": "engine",
+    "ar": "محرك",
+    "said": "إِنْجِن",
+    "ex": "He checked the engine.",
+    "exAr": "تأكد من المحرك."
+   },
+   {
+    "en": "brakes",
+    "ar": "فرامل",
+    "said": "بْرِيكْس",
+    "ex": "The brakes were old.",
+    "exAr": "الفرامل كانوا قدام."
+   },
+   {
+    "en": "repair",
+    "ar": "تصليح",
+    "said": "رِبِير",
+    "ex": "The repair took two days.",
+    "exAr": "التصليح خد يومين."
+   },
+   {
+    "en": "battery",
+    "ar": "بطارية",
+    "said": "بَاتَرِي",
+    "ex": "The battery was old.",
+    "exAr": "البطارية كانت قديمة."
+   },
+   {
+    "en": "noise",
+    "ar": "حسّة",
+    "said": "نُويْز",
+    "ex": "There was a strange noise.",
+    "exAr": "كانت فيه حسّة غريبة."
+   },
+   {
+    "en": "cost",
+    "ar": "يكلّف",
+    "said": "كُوسْت",
+    "ex": "It cost more than I expected.",
+    "exAr": "كلّف أكثر من ما توقعت."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "There was a strange noise last week.",
+    "ar": "كانت فيه حسّة غريبة الأسبوع اللي فات."
+   },
+   {
+    "en": "The mechanic checked the engine and the brakes.",
+    "ar": "الميكانيكي تأكد من المحرك والفرامل."
+   },
+   {
+    "en": "The battery was old, so he changed it.",
+    "ar": "البطارية كانت قديمة، فبدّلها."
+   },
+   {
+    "en": "The repair cost more than I expected.",
+    "ar": "التصليح كلّف أكثر من ما توقعت."
+   },
+   {
+    "en": "I am going to bring the car back on Thursday.",
+    "ar": "بمشي نرجّع الكرهبة الخميس."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الميكانيكي",
+    "en": "What is the problem?",
+    "ar": "شنو المشكلة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "There was a noise when I used the brakes.",
+    "ar": "كانت فيه حسّة وقت ما استعملت الفرامل."
+   },
+   {
+    "who": "الميكانيكي",
+    "en": "The brakes were old. I changed them and the battery.",
+    "ar": "الفرامل كانوا قدام. بدّلتهم وبدّلت البطارية."
+   },
+   {
+    "who": "أنت",
+    "en": "How much did it cost?",
+    "ar": "كم كلّف؟"
+   }
+  ],
+  "tip": "«It cost more than I expected» = كلّف أكثر من ما توقعت. و«changed them» = بدّلتهم."
+ },
+ {
+  "id": "bank",
+  "title": "في البنك",
+  "level": "A2",
+  "words": [
+   {
+    "en": "account",
+    "ar": "حساب",
+    "said": "أَكَاوْنْت",
+    "ex": "I opened an account last year.",
+    "exAr": "حلّيت حساب العام اللي فات."
+   },
+   {
+    "en": "withdraw",
+    "ar": "يسحب",
+    "said": "وِيثْدْرُو",
+    "ex": "I withdrew two hundred dinars.",
+    "exAr": "سحبت ميتين دينار."
+   },
+   {
+    "en": "deposit",
+    "ar": "يودع",
+    "said": "دِبُوزِت",
+    "ex": "I am going to deposit the money.",
+    "exAr": "بمشي نودع الفلوس."
+   },
+   {
+    "en": "exchange",
+    "ar": "صرف",
+    "said": "إِكْسْتْشِينْج",
+    "ex": "Where can I exchange dollars?",
+    "exAr": "وين نقدر نصرف دولارات؟"
+   },
+   {
+    "en": "receipt",
+    "ar": "وصل",
+    "said": "رِيسِيت",
+    "ex": "Keep the receipt.",
+    "exAr": "حفظ الوصل."
+   },
+   {
+    "en": "card",
+    "ar": "كارت",
+    "said": "كَاغْد",
+    "ex": "Do you have your card?",
+    "exAr": "عندك الكارت؟"
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I opened an account last year.",
+    "ar": "حلّيت حساب العام اللي فات."
+   },
+   {
+    "en": "I withdrew two hundred dinars yesterday.",
+    "ar": "سحبت ميتين دينار البارح."
+   },
+   {
+    "en": "The exchange rate was better last week.",
+    "ar": "سعر الصرف كان أحسن الأسبوع اللي فات."
+   },
+   {
+    "en": "I am going to deposit the money on Sunday.",
+    "ar": "بمشي نودع الفلوس يوم الأحد."
+   },
+   {
+    "en": "This queue is shorter than the other one.",
+    "ar": "الصف هذا أقصر من الثاني."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Good morning. What do you need?",
+    "ar": "صباح الخير. شنو تحتاج؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I want to withdraw two hundred dinars.",
+    "ar": "نحب نسحب ميتين دينار."
+   },
+   {
+    "who": "الموظف",
+    "en": "Do you have your card?",
+    "ar": "عندك الكارت؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. And I am going to exchange some dollars after.",
+    "ar": "أي. وبعدها بمشي نصرف شوية دولارات."
+   }
+  ],
+  "tip": "«withdraw» = تسحب، «deposit» = تودع، و«exchange rate» = سعر الصرف."
+ },
+ {
+  "id": "gym",
+  "title": "في النادي",
+  "level": "A2",
+  "words": [
+   {
+    "en": "membership",
+    "ar": "عضوية",
+    "said": "مِمْبَشِيب",
+    "ex": "I paid for a membership last month.",
+    "exAr": "خلصت عضوية الشهر اللي فات."
+   },
+   {
+    "en": "trainer",
+    "ar": "مدرّب",
+    "said": "تْرِينَر",
+    "ex": "The trainer showed me the machines.",
+    "exAr": "المدرّب ورّاني الأجهزة."
+   },
+   {
+    "en": "weights",
+    "ar": "أثقال",
+    "said": "وِيتْس",
+    "ex": "I lifted weights for the first time.",
+    "exAr": "رفعت أثقال أول مرة."
+   },
+   {
+    "en": "warm up",
+    "ar": "تسخين",
+    "said": "وُوغْم أَب",
+    "ex": "Warm up before the weights.",
+    "exAr": "سخّن قبل الأثقال."
+   },
+   {
+    "en": "tired",
+    "ar": "تعبان",
+    "said": "تَايَغْد",
+    "ex": "I was very tired after the first day.",
+    "exAr": "كنت تعبان هلبا بعد أول يوم."
+   },
+   {
+    "en": "stronger",
+    "ar": "أقوى",
+    "said": "سْتْرُونْغَر",
+    "ex": "I am stronger than before.",
+    "exAr": "صرت أقوى من قبل."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I joined the gym last month.",
+    "ar": "سجّلت في النادي الشهر اللي فات."
+   },
+   {
+    "en": "The trainer showed me the weights.",
+    "ar": "المدرّب ورّاني الأثقال."
+   },
+   {
+    "en": "I was very tired after the first day.",
+    "ar": "كنت تعبان هلبا بعد أول يوم."
+   },
+   {
+    "en": "I am getting stronger than before.",
+    "ar": "قاعد نزيد قوة من قبل."
+   },
+   {
+    "en": "I am going to warm up before the weights.",
+    "ar": "بمشي نسخّن قبل الأثقال."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدرّب",
+    "en": "Is this your first day?",
+    "ar": "هذا أول يوم ليك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. I joined last week.",
+    "ar": "أي. سجّلت الأسبوع اللي فات."
+   },
+   {
+    "who": "المدرّب",
+    "en": "Warm up first, then we are going to use the weights.",
+    "ar": "سخّن الأول، وبعدها بمشي نستعملوا الأثقال."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. I was tired after the first time, but now it is easier.",
+    "ar": "مليح. كنت تعبان بعد أول مرة، بس توا أسهل."
+   }
+  ],
+  "tip": "«I joined» = سجّلت. و«getting stronger» = قاعدة تزيد قوة، وهي حاضر مستمر مع مقارنة."
+ },
+ {
+  "id": "airport",
+  "title": "في المطار",
+  "level": "A2",
+  "words": [
+   {
+    "en": "boarding pass",
+    "ar": "بوردنغ باس",
+    "said": "بُورْدِنْغ بَاس",
+    "ex": "I showed my boarding pass at the gate.",
+    "exAr": "ورّيت بوردنغ باسي على البوابة."
+   },
+   {
+    "en": "luggage",
+    "ar": "شنطة",
+    "said": "لَاغِجْ",
+    "ex": "My luggage did not arrive.",
+    "exAr": "شنطتي ما وصلتش."
+   },
+   {
+    "en": "delayed",
+    "ar": "متأخرة",
+    "said": "دِلَايِدْ",
+    "ex": "The flight was delayed two hours.",
+    "exAr": "الطيارة تأخرت ساعتين."
+   },
+   {
+    "en": "gate",
+    "ar": "بوابة",
+    "said": "غِيتْ",
+    "ex": "Which gate is boarding now?",
+    "exAr": "أي بوابة تسجّل توا؟"
+   },
+   {
+    "en": "lost and found",
+    "ar": "مكتب المفقودات",
+    "said": "لُوسْت أَنْدْ فَاوْنْدْ",
+    "ex": "I went to lost and found.",
+    "exAr": "مشيت لمكتب المفقودات."
+   },
+   {
+    "en": "claim tag",
+    "ar": "ورقة الشنطة",
+    "said": "كْلِيمْ تَاغْ",
+    "ex": "Did you keep your claim tag?",
+    "exAr": "حفظت ورقة الشنطة؟"
+   }
+  ],
+  "sentences": [
+   {
+    "en": "My flight was delayed two hours.",
+    "ar": "طيارتي تأخرت ساعتين."
+   },
+   {
+    "en": "My luggage did not arrive at the belt.",
+    "ar": "شنطتي ما وصلتش على السير."
+   },
+   {
+    "en": "I am going to report it at lost and found.",
+    "ar": "بمشي نمشي نسجّلها في مكتب المفقودات."
+   },
+   {
+    "en": "The queue was longer than yesterday.",
+    "ar": "الصف كان أطول من أمس."
+   },
+   {
+    "en": "I am waiting at gate four now.",
+    "ar": "نستنى في البوابة أربعة توا."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Good morning. What happened?",
+    "ar": "صباح الخير. شنو صار؟"
+   },
+   {
+    "who": "أنت",
+    "en": "My luggage did not come. I was at the belt for an hour.",
+    "ar": "شنطتي ما جاتش. قعدت على السير ساعة."
+   },
+   {
+    "who": "الموظف",
+    "en": "Do you have your claim tag?",
+    "ar": "عندك ورقة الشنطة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. I am going to report it now.",
+    "ar": "أي. بمشي نسجّلها توا."
+   }
+  ],
+  "tip": "«I was at the belt for an hour» — الماضي البسيط مع مدة. و«I am going to report it» تعني «بمشي نسجّلها»، مش «رايح أسجّل» الحين."
+ },
+ {
+  "id": "phone-shop",
+  "title": "شراء تليفون",
+  "level": "A2",
+  "words": [
+   {
+    "en": "warranty",
+    "ar": "ضمان",
+    "said": "وُورَنْتِي",
+    "ex": "The warranty was for one year.",
+    "exAr": "الضمان كان سنة."
+   },
+   {
+    "en": "charger",
+    "ar": "شاحن",
+    "said": "تْشَاغْجَر",
+    "ex": "I lost the charger.",
+    "exAr": "ضيّعت الشاحن."
+   },
+   {
+    "en": "screen",
+    "ar": "شاشة",
+    "said": "سْكْرِين",
+    "ex": "The screen broke last year.",
+    "exAr": "الشاشة خربت العام اللي فات."
+   },
+   {
+    "en": "memory",
+    "ar": "ذاكرة",
+    "said": "مِمُورِي",
+    "ex": "This phone has more memory.",
+    "exAr": "التليفون هذا فيه ذاكرة أكبر."
+   },
+   {
+    "en": "used",
+    "ar": "مستعمل",
+    "said": "يُوزْد",
+    "ex": "I do not want a used phone.",
+    "exAr": "ما نحبش تليفون مستعمل."
+   },
+   {
+    "en": "price",
+    "ar": "السعر",
+    "said": "بْرَايْس",
+    "ex": "The price was higher last month.",
+    "exAr": "السعر كان أعلى الشهر اللي فات."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I bought a phone here last year.",
+    "ar": "شريت تليفون من هنا العام اللي فات."
+   },
+   {
+    "en": "The screen broke, so I changed it.",
+    "ar": "الشاشة خربت، فبدّلتها."
+   },
+   {
+    "en": "This one has more memory than the other one.",
+    "ar": "هذا فيه ذاكرة أكثر من الثاني."
+   },
+   {
+    "en": "Is the warranty for one year?",
+    "ar": "الضمان سنة؟"
+   },
+   {
+    "en": "I am going to pay by card.",
+    "ar": "بمشي نخلص بالكارت."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Are you looking for a new phone?",
+    "ar": "تدوّر على تليفون جديد؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. Not used, and with a warranty.",
+    "ar": "أي. مش مستعمل، وفيه ضمان."
+   },
+   {
+    "who": "البائع",
+    "en": "This one has more memory. The price is higher.",
+    "ar": "هذا فيه ذاكرة أكثر. بس السعر أعلى."
+   },
+   {
+    "who": "أنت",
+    "en": "How long is the warranty? I am going to pay by card.",
+    "ar": "الضمان قدّاش؟ بمشي نخلص بالكارت."
+   }
+  ],
+  "tip": "«How long is the warranty?» = الضمان قدّاش؟ و«more memory» و«higher» مقارنة."
+ },
+ {
+  "id": "phone-call",
+  "title": "في التلفون",
+  "level": "A2",
+  "words": [
+   {
+    "en": "call back",
+    "ar": "يعاود يتصل",
+    "said": "كُول بَاك",
+    "ex": "I called back ten minutes later.",
+    "exAr": "عاودت اتصلت بعد عشر دقايق."
+   },
+   {
+    "en": "busy",
+    "ar": "مشغول",
+    "said": "بِيزِي",
+    "ex": "The line was busy.",
+    "exAr": "الخط كان مشغول."
+   },
+   {
+    "en": "message",
+    "ar": "رسالة",
+    "said": "مِسِج",
+    "ex": "I left a message yesterday.",
+    "exAr": "خليت رسالة البارح."
+   },
+   {
+    "en": "wrong number",
+    "ar": "رقم غلط",
+    "said": "رُونْغ نَمْبَر",
+    "ex": "I called the wrong number.",
+    "exAr": "اتصلت في رقم غلط."
+   },
+   {
+    "en": "hang up",
+    "ar": "يسكّر",
+    "said": "هَانْغ أَب",
+    "ex": "He hung up before I spoke.",
+    "exAr": "سكّر قبل ما نتكلم."
+   },
+   {
+    "en": "missed call",
+    "ar": "مكالمة فايتة",
+    "said": "مِيسْت كُول",
+    "ex": "I had two missed calls.",
+    "exAr": "كان عندي مكالمتين فايتين."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I called you twice yesterday.",
+    "ar": "اتصلت بيك مرتين البارح."
+   },
+   {
+    "en": "The line was busy, so I sent a message.",
+    "ar": "الخط كان مشغول، فبعثت رسالة."
+   },
+   {
+    "en": "He is going to call back after lunch.",
+    "ar": "بمشي يعاود يتصل بعد الغدا."
+   },
+   {
+    "en": "Sorry, I have the wrong number.",
+    "ar": "معلش، عندي رقم غلط."
+   },
+   {
+    "en": "I was waiting for your call all morning.",
+    "ar": "كنت نستنى في مكالمتك الصباح كله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "هو",
+    "en": "Hello. Who is speaking?",
+    "ar": "أهلا. منو معايا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "This is Salem. I called you yesterday but the line was busy.",
+    "ar": "أنا سالم. اتصلت بيك البارح بس الخط كان مشغول."
+   },
+   {
+    "who": "هو",
+    "en": "Sorry, I was in a meeting. I am going to call you back.",
+    "ar": "معلش، كنت في اجتماع. بمشي نعاود نكلمك."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. Please leave a message on my phone.",
+    "ar": "مليح. بالله خلي رسالة على تليفوني."
+   }
+  ],
+  "tip": "«Who is speaking?» هي اللي تسأل بيها منو المتكلم. و«call back» = يعاود يتصل، «hang up» = يسكّر."
+ },
+ {
+  "id": "hotel",
+  "title": "في الفندق",
+  "level": "A2",
+  "words": [
+   {
+    "en": "reservation",
+    "ar": "حجز",
+    "said": "رِزَافِيشِن",
+    "ex": "I made a reservation last week.",
+    "exAr": "حجزت الأسبوع اللي فات."
+   },
+   {
+    "en": "key",
+    "ar": "مفتاح",
+    "said": "كِي",
+    "ex": "I lost my key yesterday.",
+    "exAr": "ضيّعت مفتاحي البارح."
+   },
+   {
+    "en": "breakfast",
+    "ar": "فطور",
+    "said": "بْرِيكْفَسْت",
+    "ex": "Breakfast is from seven to ten.",
+    "exAr": "الفطور من سبعة لعشرة."
+   },
+   {
+    "en": "checkout",
+    "ar": "الخروج",
+    "said": "تْشِيكْ أَوْت",
+    "ex": "I am going to check out at eleven.",
+    "exAr": "بمشي نخرج الساعة حداش."
+   },
+   {
+    "en": "wifi",
+    "ar": "واي فاي",
+    "said": "وَايْ فَاي",
+    "ex": "The wifi was not working yesterday.",
+    "exAr": "الواي فاي ما كانش خدّام البارح."
+   },
+   {
+    "en": "floor",
+    "ar": "طابق",
+    "said": "فْلُوغ",
+    "ex": "My room was on the third floor.",
+    "exAr": "غرفتي كانت في الطابق الثالث."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I booked a room last week.",
+    "ar": "حجزت غرفة الأسبوع اللي فات."
+   },
+   {
+    "en": "The room was smaller than the photo.",
+    "ar": "الغرفة كانت أصغر من الصورة."
+   },
+   {
+    "en": "I am going to check out at eleven.",
+    "ar": "بمشي نخرج الساعة حداش."
+   },
+   {
+    "en": "Is breakfast included?",
+    "ar": "الفطور داخل في السعر؟"
+   },
+   {
+    "en": "The wifi was not working yesterday.",
+    "ar": "الواي فاي ما كانش خدّام البارح."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Good evening. Do you have a reservation?",
+    "ar": "مسا الخير. عندك حجز؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, I booked it last week. Two nights.",
+    "ar": "أي، حجزته الأسبوع اللي فات. ليلتين."
+   },
+   {
+    "who": "الموظف",
+    "en": "Your room is on the third floor.",
+    "ar": "غرفتك في الطابق الثالث."
+   },
+   {
+    "who": "أنت",
+    "en": "Is breakfast included? And what time is checkout?",
+    "ar": "الفطور داخل؟ وإمتى الخروج؟"
+   }
+  ],
+  "tip": "«Is breakfast included?» أهم سؤال في الفندق — و«included» تعني «داخل في السعر». و«for two nights» تعني «ليلتين»."
+ },
+ {
+  "id": "hotel-complaint",
+  "title": "شكوى في الفندق",
+  "level": "A2",
+  "words": [
+   {
+    "en": "complain",
+    "ar": "يشتكي",
+    "said": "كَمْبْلِين",
+    "ex": "I complained at the reception.",
+    "exAr": "شكيت في الاستقبال."
+   },
+   {
+    "en": "noise",
+    "ar": "حسّة",
+    "said": "نُويْز",
+    "ex": "There was a lot of noise last night.",
+    "exAr": "كانت فيه حسّة هلبا البارح بالليل."
+   },
+   {
+    "en": "air conditioner",
+    "ar": "مكيّف",
+    "said": "إِير كُنْدِيشِنَر",
+    "ex": "The air conditioner was not working.",
+    "exAr": "المكيّف ما كانش خدّام."
+   },
+   {
+    "en": "clean",
+    "ar": "نظيف",
+    "said": "كْلِين",
+    "ex": "The room was not clean.",
+    "exAr": "الغرفة ما كانتش نظيفة."
+   },
+   {
+    "en": "refund",
+    "ar": "ترجيع الفلوس",
+    "said": "رِيفَنْد",
+    "ex": "Can I get a refund?",
+    "exAr": "نقدر ناخد فلوسي؟"
+   },
+   {
+    "en": "change",
+    "ar": "يبدّل",
+    "said": "تْشِينْج",
+    "ex": "They changed my room.",
+    "exAr": "بدّلولي الغرفة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I complained at the reception last night.",
+    "ar": "شكيت في الاستقبال البارح بالليل."
+   },
+   {
+    "en": "The air conditioner was not working.",
+    "ar": "المكيّف ما كانش خدّام."
+   },
+   {
+    "en": "The room was not clean.",
+    "ar": "الغرفة ما كانتش نظيفة."
+   },
+   {
+    "en": "I am going to ask for another room.",
+    "ar": "بمشي نطلب غرفة ثانية."
+   },
+   {
+    "en": "Can I get a refund for one night?",
+    "ar": "نقدر ناخد فلوس ليلة وحدة؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I complained last night. The air conditioner was not working.",
+    "ar": "شكيت البارح بالليل. المكيّف ما كانش خدّام."
+   },
+   {
+    "who": "الموظف",
+    "en": "Sorry. We are going to change your room now.",
+    "ar": "معلش. بمشي نبدّلولك الغرفة توا."
+   },
+   {
+    "who": "أنت",
+    "en": "Thank you. And can I get a refund for one night?",
+    "ar": "شكراً. ونقدر ناخد فلوس ليلة وحدة؟"
+   }
+  ],
+  "tip": "«I complained» = شكيت. و«not working» أنعم من «broken» في الشكوى."
+ },
+ {
+  "id": "emergency",
+  "title": "في الطوارئ",
+  "level": "A2",
+  "words": [
+   {
+    "en": "ambulance",
+    "ar": "إسعاف",
+    "said": "أَمْبْيُولَنْس",
+    "ex": "We called an ambulance.",
+    "exAr": "طلبنا إسعاف."
+   },
+   {
+    "en": "bleeding",
+    "ar": "ينزّف",
+    "said": "بْلِيدِنْغ",
+    "ex": "He was bleeding from his hand.",
+    "exAr": "كان ينزّف من إيده."
+   },
+   {
+    "en": "urgent",
+    "ar": "مستعجل",
+    "said": "أُوغْجِنْت",
+    "ex": "It was urgent.",
+    "exAr": "كان مستعجل."
+   },
+   {
+    "en": "accident",
+    "ar": "حادث",
+    "said": "أَكْسِدِنْت",
+    "ex": "There was an accident near the market.",
+    "exAr": "كان فيه حادث حدا السوق."
+   },
+   {
+    "en": "police",
+    "ar": "شرطة",
+    "said": "بُولِيس",
+    "ex": "The police came quickly.",
+    "exAr": "الشرطة جات بسرعة."
+   },
+   {
+    "en": "hospital",
+    "ar": "مستشفى",
+    "said": "هُوسْبِيتَل",
+    "ex": "The hospital is closer than the clinic.",
+    "exAr": "المستشفى أقرب من العيادة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "There was an accident near the market.",
+    "ar": "كان فيه حادث حدا السوق."
+   },
+   {
+    "en": "We called an ambulance ten minutes ago.",
+    "ar": "طلبنا إسعاف قبل عشر دقايق."
+   },
+   {
+    "en": "He was bleeding from his hand.",
+    "ar": "كان ينزّف من إيده."
+   },
+   {
+    "en": "The hospital is closer than the clinic.",
+    "ar": "المستشفى أقرب من العيادة."
+   },
+   {
+    "en": "I am going to call the police now.",
+    "ar": "بمشي نكلم الشرطة توا."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "What happened?",
+    "ar": "شنو صار؟"
+   },
+   {
+    "who": "أنت",
+    "en": "There was an accident. A man was bleeding.",
+    "ar": "كان فيه حادث. راجل كان ينزّف."
+   },
+   {
+    "who": "الموظف",
+    "en": "Did you call an ambulance?",
+    "ar": "طلبتوا إسعاف؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, ten minutes ago. They are going to take him to the hospital.",
+    "ar": "أي، قبل عشر دقايق. بمشي ياخدوه للمستشفى."
+   }
+  ],
+  "tip": "«Call an ambulance» = طلب إسعاف. و«He was bleeding» ماضي مستمر — حاجة كانت قاعدة تصير."
+ },
+ {
+  "id": "pharmacy",
+  "title": "في الصيدلية",
+  "level": "A2",
+  "words": [
+   {
+    "en": "headache",
+    "ar": "وجع راس",
+    "said": "هِيدِيك",
+    "ex": "I had a headache since morning.",
+    "exAr": "عندي وجع في راسي من الصباح."
+   },
+   {
+    "en": "cough",
+    "ar": "كحّة",
+    "said": "كُوف",
+    "ex": "I had a cough last week.",
+    "exAr": "كانت عندي كحّة الأسبوع اللي فات."
+   },
+   {
+    "en": "allergy",
+    "ar": "حساسية",
+    "said": "أَلَاجِي",
+    "ex": "I have an allergy to penicillin.",
+    "exAr": "عندي حساسية من البنسلين."
+   },
+   {
+    "en": "pills",
+    "ar": "حبوب",
+    "said": "بِيلْز",
+    "ex": "I am going to take two pills a day.",
+    "exAr": "بناخد حبتين في اليوم."
+   },
+   {
+    "en": "dose",
+    "ar": "الجرعة",
+    "said": "دُوز",
+    "ex": "This dose is stronger than the other one.",
+    "exAr": "الجرعة هذه أقوى من الثانية."
+   },
+   {
+    "en": "prescription",
+    "ar": "ورقة الدوا",
+    "said": "بْرِسْكْرِبْشِن",
+    "ex": "Do I need a prescription?",
+    "exAr": "نحتاج ورقة دوا؟"
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I had a cough last week.",
+    "ar": "كانت عندي كحّة الأسبوع اللي فات."
+   },
+   {
+    "en": "I am allergic to penicillin.",
+    "ar": "عندي حساسية من البنسلين."
+   },
+   {
+    "en": "I am going to take one pill a day.",
+    "ar": "بناخد حبة في اليوم."
+   },
+   {
+    "en": "This dose is stronger than the other one.",
+    "ar": "الجرعة هذه أقوى من الثانية."
+   },
+   {
+    "en": "Do I need a prescription for this?",
+    "ar": "نحتاج ورقة دوا لهذا؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الصيدلي",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I had a headache since morning, and I have a cough.",
+    "ar": "عندي وجع في راسي من الصباح، وعندي كحّة."
+   },
+   {
+    "who": "الصيدلي",
+    "en": "Are you allergic to anything?",
+    "ar": "عندك حساسية من حاجة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, I am allergic to penicillin. I am going to take something else.",
+    "ar": "أي، عندي حساسية من البنسلين. بناخد حاجة ثانية."
+   }
+  ],
+  "tip": "«I am allergic to...» تعني «عندي حساسية من...». و«twice a day» = مرتين في اليوم، «after food» = بعد الأكل."
+ },
+ {
+  "id": "doctor",
+  "title": "عند الدكتور",
+  "level": "A2",
+  "words": [
+   {
+    "en": "appointment",
+    "ar": "موعد",
+    "said": "أَبُويْنْتْمِنْت",
+    "ex": "I made an appointment yesterday.",
+    "exAr": "خدت موعد أمس."
+   },
+   {
+    "en": "fever",
+    "ar": "حرارة",
+    "said": "فِيفَر",
+    "ex": "I had a fever last night.",
+    "exAr": "كانت عندي حرارة البارح بالليل."
+   },
+   {
+    "en": "pain",
+    "ar": "وجع",
+    "said": "بِين",
+    "ex": "The pain started two days ago.",
+    "exAr": "الوجع بدا من يومين."
+   },
+   {
+    "en": "prescription",
+    "ar": "ورقة الدوا",
+    "said": "بْرِسْكْرِبْشِن",
+    "ex": "He wrote a prescription for me.",
+    "exAr": "كتب لي ورقة دوا."
+   },
+   {
+    "en": "medicine",
+    "ar": "دوا",
+    "said": "مِيدِسِن",
+    "ex": "I am going to take this medicine after food.",
+    "exAr": "بناخد الدوا هذا بعد الأكل."
+   },
+   {
+    "en": "pharmacy",
+    "ar": "صيدلية",
+    "said": "فَاغْمَسِي",
+    "ex": "The pharmacy was closed yesterday.",
+    "exAr": "الصيدلية كانت مسكّرة البارح."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I had a fever last night.",
+    "ar": "كانت عندي حرارة البارح بالليل."
+   },
+   {
+    "en": "The pain started two days ago.",
+    "ar": "الوجع بدا من يومين."
+   },
+   {
+    "en": "I am going to take one pill after food.",
+    "ar": "بناخد حبة وحدة بعد الأكل."
+   },
+   {
+    "en": "This pharmacy is closer than the one near my house.",
+    "ar": "الصيدلية هذه أقرب من اللي حدا داري."
+   },
+   {
+    "en": "I was at the clinic last week too.",
+    "ar": "كنت في العيادة الأسبوع اللي فات زادة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الدكتور",
+    "en": "Good morning. What is the problem?",
+    "ar": "صباح الخير. شنو المشكلة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I had a headache yesterday, and now I have a fever.",
+    "ar": "كان عندي وجع في راسي البارح، وتوا عندي حرارة."
+   },
+   {
+    "who": "الدكتور",
+    "en": "Did you take any medicine?",
+    "ar": "خديت أي دوا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "No. I am going to buy the prescription now.",
+    "ar": "لا. بمشي نشري الدوا توا."
+   }
+  ],
+  "tip": "«since» للمدة («I had a headache since morning»)، و«ago» للماضي («two days ago»). الدكتور يسألك «Any allergies?» يعني «عندك حساسية؟»."
+ },
+ {
+  "id": "book-table",
+  "title": "حجز طاولة بالتلفون",
+  "level": "B1",
+  "words": [
+   {
+    "en": "reserve",
+    "ar": "يحجز",
+    "said": "رِزَاف",
+    "ex": "I would like to reserve a table.",
+    "exAr": "نحب نحجز طاولة."
+   },
+   {
+    "en": "available",
+    "ar": "متوفر",
+    "said": "أَفِيلَبِل",
+    "ex": "Is a table available tonight?",
+    "exAr": "فيه طاولة متوفرة الليلة؟"
+   },
+   {
+    "en": "confirm",
+    "ar": "يأكد",
+    "said": "كُنْفِيرْم",
+    "ex": "The booking has been confirmed.",
+    "exAr": "الحجز اتأكد."
+   },
+   {
+    "en": "outside",
+    "ar": "برّا",
+    "said": "أَوْتْسَايْد",
+    "ex": "We would prefer to sit outside.",
+    "exAr": "نفضّلوا نقعدوا برّا."
+   },
+   {
+    "en": "vegetarian",
+    "ar": "نباتي",
+    "said": "فِيجِتِيرْيَن",
+    "ex": "Have you got vegetarian dishes?",
+    "exAr": "عندكم أكل نباتي؟"
+   },
+   {
+    "en": "table",
+    "ar": "طاولة",
+    "said": "تِيبِل",
+    "ex": "A table for four, please.",
+    "exAr": "طاولة لأربعة، بالله."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have booked a table for four.",
+    "ar": "حجزت طاولة لأربعة."
+   },
+   {
+    "en": "Would it be possible to sit outside?",
+    "ar": "ممكن نقعدوا برّا؟"
+   },
+   {
+    "en": "If you arrive after nine, the table might be given to someone else.",
+    "ar": "لو جيت بعد التسعة، يمكن الطاولة تتعطى لحدا آخر."
+   },
+   {
+    "en": "Have you got any vegetarian dishes?",
+    "ar": "عندكم أكل نباتي؟"
+   },
+   {
+    "en": "The booking has been confirmed.",
+    "ar": "الحجز اتأكد."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المطعم",
+    "en": "Good evening. How can I help?",
+    "ar": "مسا الخير. شنو نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I would like to reserve a table for four tonight.",
+    "ar": "نحب نحجز طاولة لأربعة الليلة."
+   },
+   {
+    "who": "المطعم",
+    "en": "Inside or outside?",
+    "ar": "داخل ولا برّا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Outside, if possible. Have you got any vegetarian dishes?",
+    "ar": "برّا، لو ممكن. وعندكم أكل نباتي؟"
+   }
+  ],
+  "tip": "«I would like to...» أأدب من «I want». و«might be given» مجهول مع might."
+ },
+ {
+  "id": "lost-passport",
+  "title": "ضياع الجواز",
+  "level": "B1",
+  "words": [
+   {
+    "en": "embassy",
+    "ar": "سفارة",
+    "said": "إِمْبَسِي",
+    "ex": "The embassy has been informed.",
+    "exAr": "السفارة اتبلغت."
+   },
+   {
+    "en": "report",
+    "ar": "محضر",
+    "said": "رِبُوغْت",
+    "ex": "I have already reported it.",
+    "exAr": "عملت محضر من قبل."
+   },
+   {
+    "en": "stolen",
+    "ar": "مسروق",
+    "said": "سْتُولِن",
+    "ex": "My bag was stolen.",
+    "exAr": "شنطتي اتسرقت."
+   },
+   {
+    "en": "replace",
+    "ar": "يبدّل",
+    "said": "رِبْلِيس",
+    "ex": "They cannot replace it today.",
+    "exAr": "ما يقدروش يبدّلوه اليوم."
+   },
+   {
+    "en": "document",
+    "ar": "وثيقة",
+    "said": "دُوكْيُومِنْت",
+    "ex": "You should keep a copy of every document.",
+    "exAr": "لازم تحفظ نسخة من كل وثيقة."
+   },
+   {
+    "en": "urgent",
+    "ar": "مستعجل",
+    "said": "أُوغْجِنْت",
+    "ex": "It is urgent.",
+    "exAr": "مستعجل."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "My bag was stolen near the market.",
+    "ar": "شنطتي اتسرقت حدا السوق."
+   },
+   {
+    "en": "I have already reported it to the police.",
+    "ar": "عملت محضر في الشرطة من قبل."
+   },
+   {
+    "en": "The embassy has been informed.",
+    "ar": "السفارة اتبلغت."
+   },
+   {
+    "en": "If I do not get a new passport, I might miss my flight.",
+    "ar": "لو ما خديتش جواز جديد، يمكن تفوتني الطيارة."
+   },
+   {
+    "en": "You should keep a copy of every document.",
+    "ar": "لازم تحفظ نسخة من كل وثيقة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "What happened?",
+    "ar": "شنو صار؟"
+   },
+   {
+    "who": "أنت",
+    "en": "My bag was stolen yesterday. My passport was inside.",
+    "ar": "شنطتي اتسرقت البارح. وجوازي كان داخلها."
+   },
+   {
+    "who": "الموظف",
+    "en": "Have you reported it to the police?",
+    "ar": "عملت محضر في الشرطة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. If the embassy cannot replace it today, I might miss my flight.",
+    "ar": "أي. لو السفارة ما بدّلتوش اليوم، يمكن تفوتني الطيارة."
+   }
+  ],
+  "tip": "«was stolen» مجهول في الماضي، و«has been informed» مجهول في المضارع التام. و«might» للاحتمال."
+ },
+ {
+  "id": "work-meeting",
+  "title": "اجتماع في الشغل",
+  "level": "B1",
+  "words": [
+   {
+    "en": "agenda",
+    "ar": "جدول الأعمال",
+    "said": "أَجِنْدَ",
+    "ex": "I have sent the agenda.",
+    "exAr": "بعثت جدول الأعمال."
+   },
+   {
+    "en": "budget",
+    "ar": "ميزانية",
+    "said": "بَجِت",
+    "ex": "The budget has been approved.",
+    "exAr": "الميزانية اتعتمدت."
+   },
+   {
+    "en": "deadline",
+    "ar": "آخر موعد",
+    "said": "دِدْلايْن",
+    "ex": "We should agree on a new deadline.",
+    "exAr": "لازم نتفقوا على آخر موعد جديد."
+   },
+   {
+    "en": "suggest",
+    "ar": "يقترح",
+    "said": "سَجِسْت",
+    "ex": "I suggest we start earlier.",
+    "exAr": "نقترح نبداو بكري."
+   },
+   {
+    "en": "agree",
+    "ar": "يوافق",
+    "said": "أَغْرِي",
+    "ex": "Everyone agreed on the plan.",
+    "exAr": "الكل وافق على الخطة."
+   },
+   {
+    "en": "follow up",
+    "ar": "يتابع",
+    "said": "فُولُو أَب",
+    "ex": "The follow-up meeting has been moved.",
+    "exAr": "اجتماع المتابعة اتنقل."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The budget has been approved.",
+    "ar": "الميزانية اتعتمدت."
+   },
+   {
+    "en": "If we delayed the launch, we would lose two weeks.",
+    "ar": "لو أخرنا الإطلاق، بنخسروا أسبوعين."
+   },
+   {
+    "en": "I have already sent the agenda.",
+    "ar": "بعثت جدول الأعمال من قبل."
+   },
+   {
+    "en": "We should agree on a new deadline.",
+    "ar": "لازم نتفقوا على آخر موعد جديد."
+   },
+   {
+    "en": "The follow-up meeting has been moved to Monday.",
+    "ar": "اجتماع المتابعة اتنقل للاثنين."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Has everyone seen the agenda?",
+    "ar": "الكل شاف جدول الأعمال؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I sent it this morning. The budget has been approved.",
+    "ar": "بعثته الصباح. والميزانية اتعتمدت."
+   },
+   {
+    "who": "المدير",
+    "en": "If we delayed, we would lose two weeks.",
+    "ar": "لو أخرنا، بنخسروا أسبوعين."
+   },
+   {
+    "who": "أنت",
+    "en": "Then we should agree on a new deadline today.",
+    "ar": "إذاً لازم نتفقوا على آخر موعد جديد اليوم."
+   }
+  ],
+  "tip": "«has been approved» مجهول في المضارع التام. و«If we delayed, we would lose» شرط ثاني."
+ },
+ {
+  "id": "buying-car",
+  "title": "شراء كرهبة",
+  "level": "B1",
+  "words": [
+   {
+    "en": "mileage",
+    "ar": "عدد الكيلومترات",
+    "said": "مَايْلِج",
+    "ex": "The mileage is very low.",
+    "exAr": "عدد الكيلومترات قليل هلبا."
+   },
+   {
+    "en": "insurance",
+    "ar": "تأمين",
+    "said": "إِنْشُورَنْس",
+    "ex": "The insurance has been paid.",
+    "exAr": "التأمين اتخلص."
+   },
+   {
+    "en": "test drive",
+    "ar": "تجربة سواقة",
+    "said": "تِسْت دْرَايْف",
+    "ex": "Can I take a test drive?",
+    "exAr": "نقدر نجرّبها في السواقة؟"
+   },
+   {
+    "en": "papers",
+    "ar": "أوراق",
+    "said": "بِيبَرْز",
+    "ex": "The papers were checked yesterday.",
+    "exAr": "الأوراق اتأكدوا منها البارح."
+   },
+   {
+    "en": "engine",
+    "ar": "محرك",
+    "said": "إِنْجِن",
+    "ex": "The engine has been repaired.",
+    "exAr": "المحرك اتصّلح."
+   },
+   {
+    "en": "offer",
+    "ar": "عرض",
+    "said": "أُوفَر",
+    "ex": "I made an offer yesterday.",
+    "exAr": "قدّمت عرض البارح."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I used to drive an old car.",
+    "ar": "كنت نسوق كرهبة قديمة."
+   },
+   {
+    "en": "The car has been checked by a mechanic.",
+    "ar": "الكرهبة اتأكد منها ميكانيكي."
+   },
+   {
+    "en": "The mileage is lower than I expected.",
+    "ar": "عدد الكيلومترات أقل من ما توقعت."
+   },
+   {
+    "en": "If the price were lower, I would buy it today.",
+    "ar": "لو السعر كان أقل، بنشريها اليوم."
+   },
+   {
+    "en": "You should ask for the service history.",
+    "ar": "لازم تسأل على تاريخ الصيانة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Have you driven this model before?",
+    "ar": "سُقت هذا الموديل قبل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "No, but I used to drive an older one. Can I take a test drive?",
+    "ar": "لا، بس كنت نسوق واحدة أقدم. نقدر نجرّبها؟"
+   },
+   {
+    "who": "البائع",
+    "en": "Sure. The car has been checked this week.",
+    "ar": "أكيد. الكرهبة اتأكدوا منها هذا الأسبوع."
+   },
+   {
+    "who": "أنت",
+    "en": "If the price were a little lower, I would take it today.",
+    "ar": "لو السعر كان أقل شوي، بناخدها اليوم."
+   }
+  ],
+  "tip": "«used to + فعل» لحاجة كانت في الماضي وما بقاتش. و«If the price were...» شرط ثاني."
+ },
+ {
+  "id": "rent-flat",
+  "title": "إيجار شقة",
+  "level": "B1",
+  "words": [
+   {
+    "en": "deposit",
+    "ar": "تأمين",
+    "said": "دِبُوزِت",
+    "ex": "The deposit must be paid first.",
+    "exAr": "التأمين لازم يتخلص الأول."
+   },
+   {
+    "en": "furnished",
+    "ar": "مفروشة",
+    "said": "فَرْنِشْت",
+    "ex": "The flat is furnished.",
+    "exAr": "الشقة مفروشة."
+   },
+   {
+    "en": "contract",
+    "ar": "عقد",
+    "said": "كُنْتْرَاكْت",
+    "ex": "You should read the contract.",
+    "exAr": "لازم تقرا العقد."
+   },
+   {
+    "en": "neighbour",
+    "ar": "جار",
+    "said": "نِيبَر",
+    "ex": "The neighbour told me about the water.",
+    "exAr": "الجار قالي على المية."
+   },
+   {
+    "en": "utilities",
+    "ar": "الخدمات",
+    "said": "يُوتِلِتِيز",
+    "ex": "Utilities are not included.",
+    "exAr": "الخدمات مش داخلة."
+   },
+   {
+    "en": "sign",
+    "ar": "يوقّع",
+    "said": "سَايْن",
+    "ex": "If I sign today, I can move in on Sunday.",
+    "exAr": "لو وقّعت اليوم، نقدر ننقل الأحد."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have rented two flats before.",
+    "ar": "كريت شقتين من قبل."
+   },
+   {
+    "en": "The flat is furnished, but the utilities are not included.",
+    "ar": "الشقة مفروشة، بس الخدمات مش داخلة."
+   },
+   {
+    "en": "If I sign the contract, I must pay a deposit.",
+    "ar": "لو وقّعت العقد، لازم نخلص تأمين."
+   },
+   {
+    "en": "The neighbour said the water has been cut twice this month.",
+    "ar": "الجار قال المية اتقطعت مرتين هذا الشهر."
+   },
+   {
+    "en": "You should read the contract before signing.",
+    "ar": "لازم تقرا العقد قبل ما توقّع."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المالك",
+    "en": "Have you rented a flat before?",
+    "ar": "كريت شقة قبل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, I have rented two flats. Is it furnished?",
+    "ar": "أي، كريت شقتين. مفروشة؟"
+   },
+   {
+    "who": "المالك",
+    "en": "It is furnished. The deposit must be paid before you move in.",
+    "ar": "مفروشة. والتأمين لازم يتخلص قبل ما تنقل."
+   },
+   {
+    "who": "أنت",
+    "en": "If I sign today, when can I move in?",
+    "ar": "لو وقّعت اليوم، إمتى نقدر ننقل؟"
+   }
+  ],
+  "tip": "«must be paid» إلزام بالمجهول، و«Have you rented...?» سؤال بالمضارع التام."
+ },
+ {
+  "id": "first-day-work",
+  "title": "أول يوم في الشغل",
+  "level": "B1",
+  "words": [
+   {
+    "en": "colleague",
+    "ar": "زميل",
+    "said": "كُولِيغ",
+    "ex": "I have just met my colleagues.",
+    "exAr": "تعرفت على زملائي توا."
+   },
+   {
+    "en": "manager",
+    "ar": "مدير",
+    "said": "مَانِجَر",
+    "ex": "The training was given by the manager.",
+    "exAr": "التدريب عطاه المدير."
+   },
+   {
+    "en": "training",
+    "ar": "تدريب",
+    "said": "تْرِينِنْغ",
+    "ex": "The training starts at ten.",
+    "exAr": "التدريب يبدا الساعة عشرة."
+   },
+   {
+    "en": "desk",
+    "ar": "مكتب",
+    "said": "دِسْك",
+    "ex": "My desk is near the window.",
+    "exAr": "مكتبي حدا الشباك."
+   },
+   {
+    "en": "task",
+    "ar": "مهمة",
+    "said": "تَاسْك",
+    "ex": "My first task has been finished.",
+    "exAr": "أول مهمة خلصت."
+   },
+   {
+    "en": "introduce",
+    "ar": "يعرّف",
+    "said": "إِنْتْرُودْيُوس",
+    "ex": "You should introduce yourself.",
+    "exAr": "لازم تعرّف روحك."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have just met my new colleagues.",
+    "ar": "تعرفت على زملائي الجدد توا."
+   },
+   {
+    "en": "The training was given by the manager.",
+    "ar": "التدريب عطاه المدير."
+   },
+   {
+    "en": "I used to work in a smaller office.",
+    "ar": "كنت نخدم في مكتب أصغر."
+   },
+   {
+    "en": "My first task has already been finished.",
+    "ar": "أول مهمة خلصت من قبل."
+   },
+   {
+    "en": "You should introduce yourself to the team.",
+    "ar": "لازم تعرّف روحك للفريق."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Have you met the team yet?",
+    "ar": "تعرفت على الفريق بعد؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have just met two colleagues. Everyone has been very friendly.",
+    "ar": "تعرفت على زميلين توا. الكل كان ودود هلبا."
+   },
+   {
+    "who": "المدير",
+    "en": "Your desk is near the window. The training starts at ten.",
+    "ar": "مكتبك حدا الشباك. التدريب يبدا الساعة عشرة."
+   },
+   {
+    "who": "أنت",
+    "en": "Great. I used to work in a smaller office, so this is a big change.",
+    "ar": "مليح. كنت نخدم في مكتب أصغر، فهذا تغيير كبير."
+   }
+  ],
+  "tip": "«Have you ... yet?» و«I have just ...» المضارع التام مع yet وjust. و«was given» مجهول."
+ },
+ {
+  "id": "government-office",
+  "title": "في مكتب حكومي",
+  "level": "B1",
+  "words": [
+   {
+    "en": "form",
+    "ar": "استمارة",
+    "said": "فُوغْم",
+    "ex": "The form must be signed here.",
+    "exAr": "الاستمارة لازم تتوقّع هنا."
+   },
+   {
+    "en": "queue",
+    "ar": "صف",
+    "said": "كْيُو",
+    "ex": "I have been in the queue for two hours.",
+    "exAr": "قاعد في الصف ساعتين."
+   },
+   {
+    "en": "signature",
+    "ar": "توقيع",
+    "said": "سِيغْنِتْشَر",
+    "ex": "Your signature is needed.",
+    "exAr": "نحتاجوا توقيعك."
+   },
+   {
+    "en": "appointment",
+    "ar": "موعد",
+    "said": "أَبُويْنْتْمِنْت",
+    "ex": "The appointment was given last week.",
+    "exAr": "الموعد اتعطى الأسبوع اللي فات."
+   },
+   {
+    "en": "application",
+    "ar": "طلب",
+    "said": "أَبْلِكِيشِن",
+    "ex": "My application was refused last year.",
+    "exAr": "طلبي اترفض العام اللي فات."
+   },
+   {
+    "en": "copy",
+    "ar": "نسخة",
+    "said": "كُوبِي",
+    "ex": "You should bring a copy.",
+    "exAr": "لازم تجيب نسخة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The form must be signed here.",
+    "ar": "الاستمارة لازم تتوقّع هنا."
+   },
+   {
+    "en": "I have been in the queue for two hours.",
+    "ar": "قاعد في الصف ساعتين."
+   },
+   {
+    "en": "My application was refused last year.",
+    "ar": "طلبي اترفض العام اللي فات."
+   },
+   {
+    "en": "You should bring a copy of your passport.",
+    "ar": "لازم تجيب نسخة من جوازك."
+   },
+   {
+    "en": "If the appointment is late, you might wait all morning.",
+    "ar": "لو الموعد تأخر، يمكن تستنى الصباح كله."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have you filled the form?",
+    "ar": "عمّرت الاستمارة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, but it has not been signed yet.",
+    "ar": "أي، بس ما اتوقّعتش بعد."
+   },
+   {
+    "who": "الموظف",
+    "en": "It must be signed by you, not by your brother.",
+    "ar": "لازم تتوقّع منك انت، مش من خوك."
+   },
+   {
+    "who": "أنت",
+    "en": "OK. If I sign now, might I get an appointment today?",
+    "ar": "مليح. لو وقّعت توا، يمكن ناخد موعد اليوم؟"
+   }
+  ],
+  "tip": "«has not been signed» مجهول في المضارع التام، و«must be signed» إلزام بالمجهول. و«might» للاحتمال."
+ },
+ {
+  "id": "job-interview",
+  "title": "مقابلة عمل",
+  "level": "B1",
+  "words": [
+   {
+    "en": "experience",
+    "ar": "خبرة",
+    "said": "إِكْسْبِيرِيَنْس",
+    "ex": "I have five years of experience.",
+    "exAr": "عندي خمس سنين خبرة."
+   },
+   {
+    "en": "skills",
+    "ar": "مهارات",
+    "said": "سْكِيلْز",
+    "ex": "I have learned new skills here.",
+    "exAr": "تعلمت مهارات جديدة هنا."
+   },
+   {
+    "en": "salary",
+    "ar": "راتب",
+    "said": "سَالَرِي",
+    "ex": "The salary was discussed in the interview.",
+    "exAr": "الراتب تناقشنا عليه في المقابلة."
+   },
+   {
+    "en": "responsibility",
+    "ar": "مسؤولية",
+    "said": "رِسْبُونْسِبِلِتِي",
+    "ex": "I want more responsibility.",
+    "exAr": "نحب مسؤولية أكثر."
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "said": "كُنْفِدِنْت",
+    "ex": "I am confident with customers.",
+    "exAr": "أنا واثق في التعامل مع العملاء."
+   },
+   {
+    "en": "notice period",
+    "ar": "مدة الإشعار",
+    "said": "نُوتِس بِيرِيَد",
+    "ex": "My notice period is one month.",
+    "exAr": "مدة الإشعار عندي شهر."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have worked in sales for five years.",
+    "ar": "خدمت في البيع خمس سنين."
+   },
+   {
+    "en": "The position was advertised last month.",
+    "ar": "الوظيفة تنشرت الشهر اللي فات."
+   },
+   {
+    "en": "I have already managed a small team.",
+    "ar": "دُرت فريق صغير من قبل."
+   },
+   {
+    "en": "If I were offered the job, I would start next month.",
+    "ar": "لو عرضوا عليّ الوظيفة، بنبدا الشهر الجاي."
+   },
+   {
+    "en": "You should ask about the notice period.",
+    "ar": "لازم تسأل على مدة الإشعار."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Why have you applied for this position?",
+    "ar": "علاش قدّمت على الوظيفة هذه؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have worked in sales for five years, and I want more responsibility.",
+    "ar": "خدمت في البيع خمس سنين، ونحب مسؤولية أكثر."
+   },
+   {
+    "who": "المدير",
+    "en": "What skills can you bring to the team?",
+    "ar": "شنو المهارات اللي تجيبها للفريق؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I am confident with customers. If I were offered the job, I would start next month.",
+    "ar": "أنا واثق مع العملاء. لو عرضوا عليّ الوظيفة، بنبدا الشهر الجاي."
+   }
+  ],
+  "tip": "«I have worked ... for five years» مضارع تام مع for. و«If I were offered...» شرط ثاني: الحاضر «were» والنتيجة «would»."
+ },
+ {
+  "id": "university",
+  "title": "التسجيل في الجامعة",
+  "level": "B1",
+  "words": [
+   {
+    "en": "registration",
+    "ar": "تسجيل",
+    "said": "رِجِسْتْرِيشِن",
+    "ex": "Registration has already started.",
+    "exAr": "التسجيل بدا من قبل."
+   },
+   {
+    "en": "transcript",
+    "ar": "كشف الدرجات",
+    "said": "تْرَانْسْكْرِبْت",
+    "ex": "I have sent my transcript.",
+    "exAr": "بعثت كشف درجاتي."
+   },
+   {
+    "en": "semester",
+    "ar": "فصل دراسي",
+    "said": "سِمِسْتَر",
+    "ex": "The semester starts in October.",
+    "exAr": "الفصل الدراسي يبدا في أكتوبر."
+   },
+   {
+    "en": "fee",
+    "ar": "رسوم",
+    "said": "فِي",
+    "ex": "The fee must be paid before Thursday.",
+    "exAr": "الرسوم لازم تخلص قبل الخميس."
+   },
+   {
+    "en": "deadline",
+    "ar": "آخر موعد",
+    "said": "دِدْلايْن",
+    "ex": "The deadline has been extended.",
+    "exAr": "آخر موعد اتمدد."
+   },
+   {
+    "en": "faculty",
+    "ar": "كلية",
+    "said": "فَاكَلْتِي",
+    "ex": "My papers were checked by the faculty.",
+    "exAr": "أوراقي اتأكدوا منها في الكلية."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have already sent my transcript.",
+    "ar": "بعثت كشف درجاتي من قبل."
+   },
+   {
+    "en": "The registration deadline has been extended.",
+    "ar": "آخر موعد للتسجيل اتمدد."
+   },
+   {
+    "en": "You must pay the fee before the semester starts.",
+    "ar": "لازم تخلص الرسوم قبل ما يبدا الفصل."
+   },
+   {
+    "en": "If you miss the deadline, you will have to wait a year.",
+    "ar": "لو فوّتت آخر موعد، لازم تستنى سنة."
+   },
+   {
+    "en": "My documents were checked by the faculty office.",
+    "ar": "أوراقي اتأكدوا منها في مكتب الكلية."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have you completed the registration?",
+    "ar": "كمّلت التسجيل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have sent the transcript, but I have not paid the fee yet.",
+    "ar": "بعثت كشف الدرجات، بس ما خلصتش الرسوم بعد."
+   },
+   {
+    "who": "الموظف",
+    "en": "The deadline is Thursday. It must be paid before then.",
+    "ar": "آخر موعد الخميس. لازم تتخلص قبل هذاك."
+   },
+   {
+    "who": "أنت",
+    "en": "If I pay tomorrow, will my registration be accepted?",
+    "ar": "لو خلصت غدوة، تسجيلي يتقبل؟"
+   }
+  ],
+  "tip": "«Have you ... yet?» و«I have not ... yet» سؤال ونفي بالمضارع التام. و«must be paid» إلزام بالمجهول."
+ },
+ {
+  "id": "b2-refund",
+  "title": "منتج معطوب واسترجاع",
+  "level": "B2",
+  "words": [
+   {
+    "en": "warranty",
+    "ar": "ضمان",
+    "said": "وُورَنْتِي",
+    "ex": "The warranty has expired.",
+    "exAr": "الضمان انتهى."
+   },
+   {
+    "en": "receipt",
+    "ar": "وصل",
+    "said": "رِيسِيت",
+    "ex": "The receipt must be shown.",
+    "exAr": "الوصل لازم يبان."
+   },
+   {
+    "en": "replacement",
+    "ar": "بديل",
+    "said": "رِبْلِيسْمِنْت",
+    "ex": "A replacement has been offered.",
+    "exAr": "بديل اتعرض."
+   },
+   {
+    "en": "faulty",
+    "ar": "فيه عيب",
+    "said": "فُولْتِي",
+    "ex": "The device was faulty from day one.",
+    "exAr": "الجهاز كان فيه عيب من أول يوم."
+   },
+   {
+    "en": "refund",
+    "ar": "ترجيع الفلوس",
+    "said": "رِيفَنْد",
+    "ex": "A refund has not been issued yet.",
+    "exAr": "ترجيع الفلوس ما اتعملش بعد."
+   },
+   {
+    "en": "policy",
+    "ar": "السياسة",
+    "said": "بُولِسِي",
+    "ex": "The policy says fourteen days.",
+    "exAr": "السياسة تقول أربعتاش يوم."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The device stopped working after two weeks.",
+    "ar": "الجهاز وقف بعد أسبوعين."
+   },
+   {
+    "en": "I have been trying to contact support since Monday.",
+    "ar": "قاعد نحاول نكلم الدعم من الاثنين."
+   },
+   {
+    "en": "They said the item had been tested before shipping.",
+    "ar": "قالوا إن الحاجة اتجربت قبل الشحن."
+   },
+   {
+    "en": "I would prefer a replacement rather than a refund.",
+    "ar": "نفضّل بديل بدل ترجيع الفلوس."
+   },
+   {
+    "en": "Unless the policy changes, I will escalate the complaint.",
+    "ar": "إلا إذا تبدّلت السياسة، بنرفع الشكوى."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Do you have the receipt?",
+    "ar": "عندك الوصل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. The device was bought three weeks ago.",
+    "ar": "أي. الجهاز اشرى قبل ثلاثة أسابيع."
+   },
+   {
+    "who": "الموظف",
+    "en": "It must be tested before a refund is given.",
+    "ar": "لازم يتجرب قبل ما يتعطى ترجيع الفلوس."
+   },
+   {
+    "who": "أنت",
+    "en": "I would rather have a replacement than wait for a refund.",
+    "ar": "نفضّل بديل على ما نستنى ترجيع الفلوس."
+   }
+  ],
+  "tip": "«would rather ... than ...» تفضيل. و«must be tested» مجهول مع إلزام."
+ },
+ {
+  "id": "b2-opinion",
+  "title": "نقاش رأي في مناسبة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "argument",
+    "ar": "حجة",
+    "said": "أَغْيُمِنْت",
+    "ex": "Her argument was convincing.",
+    "exAr": "حجّتها كانت مقنعة."
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "said": "إِفِدِنْس",
+    "ex": "The evidence is weak.",
+    "exAr": "الدليل ضعيف."
+   },
+   {
+    "en": "persuade",
+    "ar": "يقنع",
+    "said": "بَرْسْوِيد",
+    "ex": "I was persuaded by her argument.",
+    "exAr": "اقتنعت بحجّتها."
+   },
+   {
+    "en": "perspective",
+    "ar": "منظور",
+    "said": "بَرْسْبِكْتِيف",
+    "ex": "From my perspective, it is simple.",
+    "exAr": "من منظوري، الحكاية بسيطة."
+   },
+   {
+    "en": "however",
+    "ar": "لكن",
+    "said": "هَاوِيفَر",
+    "ex": "However, the data says otherwise.",
+    "exAr": "لكن البيانات تقول حاجة ثانية."
+   },
+   {
+    "en": "whereas",
+    "ar": "بينما",
+    "said": "وِيرَاز",
+    "ex": "I agree with part of it, whereas the rest is unclear.",
+    "exAr": "نوافق على جزء، بينما الباقي مش واضح."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been reading about this topic recently.",
+    "ar": "قاعد نقرا على الموضوع هذا مؤخراً."
+   },
+   {
+    "en": "The report, which was published last month, says otherwise.",
+    "ar": "التقرير، اللي تنشر الشهر اللي فات، يقول العكس."
+   },
+   {
+    "en": "Although I respect your view, the evidence points elsewhere.",
+    "ar": "مع إني نحترم رأيك، الدليل يشير لحاجة ثانية."
+   },
+   {
+    "en": "If we looked at the data, we would see a different picture.",
+    "ar": "لو شفنا البيانات، بنشوفوا صورة مختلفة."
+   },
+   {
+    "en": "I was persuaded by her argument.",
+    "ar": "اقتنعت بحجّتها."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الصاحب",
+    "en": "Have you changed your mind?",
+    "ar": "بدّلت رأيك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Not really. I have been reading about it, though.",
+    "ar": "مش بالضبط. بس قاعد نقرا عليه."
+   },
+   {
+    "who": "الصاحب",
+    "en": "The article, which I sent you, explains the other side.",
+    "ar": "المقال، اللي بعثتهولك، يشرح الجهة الثانية."
+   },
+   {
+    "who": "أنت",
+    "en": "Whereas I agree with part of it, the evidence is weak.",
+    "ar": "بينما نوافق على جزء منه، الدليل ضعيف."
+   }
+  ],
+  "tip": "«which was published» جملة وصلية غير محددة بين فاصلتين. و«whereas» تقارن بين فكرتين متضادتين."
+ },
+ {
+  "id": "b2-loan",
+  "title": "طلب قرض من البنك",
+  "level": "B2",
+  "words": [
+   {
+    "en": "loan",
+    "ar": "قرض",
+    "said": "لُون",
+    "ex": "The loan was approved last week.",
+    "exAr": "القرض اتعتمد الأسبوع اللي فات."
+   },
+   {
+    "en": "interest",
+    "ar": "فايدة",
+    "said": "إِنْتَرِسْت",
+    "ex": "The interest has been fixed for two years.",
+    "exAr": "الفايدة اتثبتت سنتين."
+   },
+   {
+    "en": "collateral",
+    "ar": "ضمانة",
+    "said": "كُولَاتَرَل",
+    "ex": "Collateral is required.",
+    "exAr": "الضمانة مطلوبة."
+   },
+   {
+    "en": "repayment",
+    "ar": "سداد",
+    "said": "رِبِيمِنْت",
+    "ex": "The repayment plan was explained.",
+    "exAr": "خطة السداد اتنشرحت."
+   },
+   {
+    "en": "approval",
+    "ar": "موافقة",
+    "said": "أَبْرُوفَل",
+    "ex": "Approval took ten days.",
+    "exAr": "الموافقة خدت عشرة أيام."
+   },
+   {
+    "en": "terms",
+    "ar": "شروط",
+    "said": "تِيرْمْز",
+    "ex": "The terms should be read carefully.",
+    "exAr": "الشروط لازم تتقرا بالراحة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been saving for two years.",
+    "ar": "قاعد نجمع فلوس سنتين."
+   },
+   {
+    "en": "The application was approved last week.",
+    "ar": "الطلب اتعتمد الأسبوع اللي فات."
+   },
+   {
+    "en": "The officer asked how much I earned.",
+    "ar": "الموظف سألني قدّاش نقبض."
+   },
+   {
+    "en": "If the interest were lower, I would borrow more.",
+    "ar": "لو الفايدة أقل، كنت استلفت أكثر."
+   },
+   {
+    "en": "The terms should be explained before signing.",
+    "ar": "الشروط لازم تتنشرح قبل التوقيع."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "How long have you been with your employer?",
+    "ar": "قدّاش قاعد تخدم في نفس الشركة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been working there for four years.",
+    "ar": "قاعد نخدم فيها أربع سنين."
+   },
+   {
+    "who": "الموظف",
+    "en": "The loan can be approved if collateral is provided.",
+    "ar": "القرض يتعتمد لو تعطيت ضمانة."
+   },
+   {
+    "who": "أنت",
+    "en": "If the interest were fixed, I would sign today.",
+    "ar": "لو الفايدة ثابتة، كنت وقّعت اليوم."
+   }
+  ],
+  "tip": "«can be approved» مجهول مع can. و«If the interest were...» شرط ثاني (were لكل الضمائر)."
+ },
+ {
+  "id": "b2-hospital",
+  "title": "شرح حالة في المستشفى",
+  "level": "B2",
+  "words": [
+   {
+    "en": "symptoms",
+    "ar": "أعراض",
+    "said": "سِمْبْتَمْز",
+    "ex": "The symptoms have been getting worse.",
+    "exAr": "الأعراض قاعدة تزيد."
+   },
+   {
+    "en": "treatment",
+    "ar": "علاج",
+    "said": "تْرِيتْمِنْت",
+    "ex": "A new treatment was suggested.",
+    "exAr": "علاج جديد اترشح."
+   },
+   {
+    "en": "referral",
+    "ar": "تحويل",
+    "said": "رِيفِيرَل",
+    "ex": "I was given a referral to a specialist.",
+    "exAr": "عطوني تحويل لطبيب مختص."
+   },
+   {
+    "en": "chronic",
+    "ar": "مزمن",
+    "said": "كْرُونِيك",
+    "ex": "It is a chronic problem.",
+    "exAr": "المشكلة مزمنة."
+   },
+   {
+    "en": "dosage",
+    "ar": "الجرعة",
+    "said": "دُوسِج",
+    "ex": "The dosage has been reduced.",
+    "exAr": "الجرعة اتنقّصت."
+   },
+   {
+    "en": "follow-up",
+    "ar": "متابعة",
+    "said": "فُولُو أَب",
+    "ex": "A follow-up appointment was arranged.",
+    "exAr": "موعد متابعة اترتب."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been taking this medicine for six months.",
+    "ar": "قاعد ناخد الدوا هذا ستة شهور."
+   },
+   {
+    "en": "I was referred to a specialist last week.",
+    "ar": "اتحولت لطبيب مختص الأسبوع اللي فات."
+   },
+   {
+    "en": "She asked whether I had had any side effects.",
+    "ar": "سألتني واش عندي أي أعراض جانبية."
+   },
+   {
+    "en": "Unless the pain stops, I will need a follow-up.",
+    "ar": "إلا إذا وقف الوجع، بنحتاج متابعة."
+   },
+   {
+    "en": "I stopped taking the pills because of the side effects.",
+    "ar": "وقفت الحبوب بسبب الأعراض الجانبية."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الدكتور",
+    "en": "How long have you been feeling like this?",
+    "ar": "قدّاش عندك هكذا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been feeling tired for about a month.",
+    "ar": "قاعد نحس بروح تعبانة حوالي شهر."
+   },
+   {
+    "who": "الدكتور",
+    "en": "Have you been taking anything?",
+    "ar": "قاعد تاخد في أي دوا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been taking painkillers, but I stopped taking them last week.",
+    "ar": "كنت ناخد مسكنات، بس وقفتهم الأسبوع اللي فات."
+   }
+  ],
+  "tip": "«I stopped taking» و«I stopped to take» مختلفين: الأولى وقفت الحاجة، والثانية وقفت عشان تاخدها."
+ },
+ {
+  "id": "b2-video-call",
+  "title": "اجتماع فيديو مع فريق",
+  "level": "B2",
+  "words": [
+   {
+    "en": "connection",
+    "ar": "اتصال",
+    "said": "كُنِكْشِن",
+    "ex": "The connection has been unstable.",
+    "exAr": "الاتصال ما كانش ثابت."
+   },
+   {
+    "en": "agenda",
+    "ar": "جدول الأعمال",
+    "said": "أَجِنْدَ",
+    "ex": "The agenda has been shared.",
+    "exAr": "جدول الأعمال اتبعت."
+   },
+   {
+    "en": "mute",
+    "ar": "يكتم",
+    "said": "مْيُوت",
+    "ex": "Please mute your microphone.",
+    "exAr": "بالله اكتم المايك."
+   },
+   {
+    "en": "share",
+    "ar": "يشارك",
+    "said": "شِير",
+    "ex": "The file was shared this morning.",
+    "exAr": "الملف اتبعت الصباح."
+   },
+   {
+    "en": "update",
+    "ar": "تحديث",
+    "said": "أَبْدِيت",
+    "ex": "The update has been sent by email.",
+    "exAr": "التحديث اتبعت بالإيميل."
+   },
+   {
+    "en": "deadline",
+    "ar": "آخر موعد",
+    "said": "دِدْلايْن",
+    "ex": "The deadline has been moved to Thursday.",
+    "exAr": "آخر موعد اتنقل للخميس."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The meeting has been moved to Thursday.",
+    "ar": "الاجتماع اتنقل للخميس."
+   },
+   {
+    "en": "I have been trying to reconnect for ten minutes.",
+    "ar": "قاعد نحاول نعاود نتصل عشر دقايق."
+   },
+   {
+    "en": "She said the update had been sent by email.",
+    "ar": "قالت إن التحديث اتبعت بالإيميل."
+   },
+   {
+    "en": "If the connection improves, I will share the screen.",
+    "ar": "لو تحسّن الاتصال، بنشارك الشاشة."
+   },
+   {
+    "en": "Could you mute your microphone, please?",
+    "ar": "تقدر تكتم المايك، بالله؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الزميل",
+    "en": "Can you hear me?",
+    "ar": "تسمعني؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been trying to reconnect. The connection is poor.",
+    "ar": "قاعد نحاول نعاود نتصل. الاتصال ضعيف."
+   },
+   {
+    "who": "الزميل",
+    "en": "The update was sent this morning.",
+    "ar": "التحديث اتبعت الصباح."
+   },
+   {
+    "who": "أنت",
+    "en": "If the file had been shared earlier, we would have reviewed it.",
+    "ar": "لو الملف اتبعت بكري، كنا راجعناه."
+   }
+  ],
+  "tip": "«Could you...?» طلب مؤدب. و«had been shared» مجهول في الماضي التام جوه شرط ثالث."
+ },
+ {
+  "id": "b2-salary",
+  "title": "تفاوض على الراتب",
+  "level": "B2",
+  "words": [
+   {
+    "en": "offer",
+    "ar": "عرض",
+    "said": "أُوفَر",
+    "ex": "An offer was made last Monday.",
+    "exAr": "العرض اتعمل الاثنين اللي فات."
+   },
+   {
+    "en": "negotiate",
+    "ar": "يتفاوض",
+    "said": "نِغُوشِيِيت",
+    "ex": "I would like to negotiate the package.",
+    "exAr": "نحب نتفاوض على الحزمة."
+   },
+   {
+    "en": "package",
+    "ar": "الحزمة",
+    "said": "بَاكِج",
+    "ex": "The package includes benefits.",
+    "exAr": "الحزمة فيها مزايا."
+   },
+   {
+    "en": "raise",
+    "ar": "زيادة",
+    "said": "رِيز",
+    "ex": "I have not asked for a raise yet.",
+    "exAr": "ما طلبتش زيادة بعد."
+   },
+   {
+    "en": "benefits",
+    "ar": "مزايا",
+    "said": "بِنِفِتْس",
+    "ex": "The benefits can be discussed.",
+    "exAr": "المزايا نقدر نتناقشوا فيها."
+   },
+   {
+    "en": "probation",
+    "ar": "فترة تجربة",
+    "said": "بْرُوبِيشِن",
+    "ex": "The probation period is six months.",
+    "exAr": "فترة التجربة ستة شهور."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "They offered me the role, and I have been considering it since Monday.",
+    "ar": "عرضوا عليّ الوظيفة، وقاعد نفكر فيها من الاثنين."
+   },
+   {
+    "en": "The salary was discussed in the second interview.",
+    "ar": "الراتب اتناقشنا عليه في المقابلة الثانية."
+   },
+   {
+    "en": "If I had accepted the first offer, I would have lost two thousand.",
+    "ar": "لو قبلت أول عرض، كنت خسرت ألفين."
+   },
+   {
+    "en": "I would like to negotiate the package, including the benefits.",
+    "ar": "نحب نتفاوض على الحزمة، ومنها المزايا."
+   },
+   {
+    "en": "Although the role is interesting, the probation period is long.",
+    "ar": "مع إن الوظيفة مليحة، فترة التجربة طويلة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Have you thought about our offer?",
+    "ar": "فكرت في عرضنا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been thinking about it all week.",
+    "ar": "قاعد نفكر فيه الأسبوع كله."
+   },
+   {
+    "who": "المدير",
+    "en": "The salary is fixed, but the benefits can be discussed.",
+    "ar": "الراتب ثابت، بس المزايا نقدر نتناقشوا فيها."
+   },
+   {
+    "who": "أنت",
+    "en": "If the package were more flexible, I would sign today.",
+    "ar": "لو الحزمة كانت أمرن، كنت وقّعت اليوم."
+   }
+  ],
+  "tip": "«I have been thinking about it all week» مستمر مع مدة. و«If the package were... I would...» شرط ثاني للتفاوض بلباقة."
+ },
+ {
+  "id": "b2-supervisor",
+  "title": "مناقشة مع مشرف الجامعة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "draft",
+    "ar": "مسودة",
+    "said": "دْرَافْت",
+    "ex": "The draft has been revised twice.",
+    "exAr": "المسودة اتراجعت مرتين."
+   },
+   {
+    "en": "feedback",
+    "ar": "ملاحظات",
+    "said": "فِيدْبَاك",
+    "ex": "Feedback was given last week.",
+    "exAr": "الملاحظات اتعطت الأسبوع اللي فات."
+   },
+   {
+    "en": "deadline",
+    "ar": "آخر موعد",
+    "said": "دِدْلايْن",
+    "ex": "The deadline cannot be extended.",
+    "exAr": "آخر موعد ما ينفعش يتمدد."
+   },
+   {
+    "en": "extension",
+    "ar": "تمديد",
+    "said": "إِكْسْتِنْشِن",
+    "ex": "I have applied for an extension.",
+    "exAr": "قدّمت طلب تمديد."
+   },
+   {
+    "en": "methodology",
+    "ar": "المنهجية",
+    "said": "مِيثُودُولُوجِي",
+    "ex": "The methodology was questioned.",
+    "exAr": "المنهجية اتعرضت للنقد."
+   },
+   {
+    "en": "literature",
+    "ar": "الدراسات السابقة",
+    "said": "لِيتْرِتْشَر",
+    "ex": "The literature review is not finished.",
+    "exAr": "مراجعة الدراسات ما كملتش."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been working on the draft since March.",
+    "ar": "قاعد نخدم في المسودة من مارس."
+   },
+   {
+    "en": "The methodology was questioned in the last meeting.",
+    "ar": "المنهجية اتعرضت للنقد في آخر اجتماع."
+   },
+   {
+    "en": "My supervisor suggested that I should narrow the topic.",
+    "ar": "المشرف اقترح إني أضيّق الموضوع."
+   },
+   {
+    "en": "If I had started earlier, I would have finished the literature review.",
+    "ar": "لو بديت بكري، كنت كمّلت مراجعة الدراسات."
+   },
+   {
+    "en": "However, the deadline is fixed.",
+    "ar": "بس آخر موعد ثابت."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المشرف",
+    "en": "Have you finished the literature review?",
+    "ar": "كمّلت مراجعة الدراسات؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been reading for three weeks, but the draft is not ready.",
+    "ar": "قاعد نقرا ثلاثة أسابيع، بس المسودة ما تجهزتش."
+   },
+   {
+    "who": "المشرف",
+    "en": "You should focus on two authors only.",
+    "ar": "لازم تركّز على مؤلفين بس."
+   },
+   {
+    "who": "أنت",
+    "en": "If I had known the scope, I would have started with them.",
+    "ar": "لو عرفت الحجم، كنت بديت بيهم."
+   }
+  ],
+  "tip": "«suggested that I should...» كلام منقول مع should. و«However» تربط جملة تناقض اللي قبلها."
+ },
+ {
+  "id": "b2-landlord",
+  "title": "نزاع مع مالك الشقة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "deposit",
+    "ar": "تأمين",
+    "said": "دِبُوزِت",
+    "ex": "The deposit has not been returned.",
+    "exAr": "التأمين ما اترجعش."
+   },
+   {
+    "en": "damage",
+    "ar": "ضرر",
+    "said": "دَامِج",
+    "ex": "No damage was found.",
+    "exAr": "ما تلقى ضرر."
+   },
+   {
+    "en": "inspection",
+    "ar": "معاينة",
+    "said": "إِنْسْبِكْشِن",
+    "ex": "The inspection was carried out in June.",
+    "exAr": "المعاينة اتعملت في جوان."
+   },
+   {
+    "en": "deduct",
+    "ar": "يخصم",
+    "said": "دِيدَكْت",
+    "ex": "They deducted two hundred dinars.",
+    "exAr": "خصموا ميتين دينار."
+   },
+   {
+    "en": "agreement",
+    "ar": "اتفاق",
+    "said": "أَغْرِيمِنْت",
+    "ex": "The agreement was signed by both sides.",
+    "exAr": "الاتفاق وقّعوه الطرفين."
+   },
+   {
+    "en": "notice",
+    "ar": "إشعار",
+    "said": "نُوتِس",
+    "ex": "I have not received any notice.",
+    "exAr": "ما وصلنيش أي إشعار."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The landlord has been promising to return the deposit since June.",
+    "ar": "المالك قاعد يوعد يرجّع التأمين من جوان."
+   },
+   {
+    "en": "He said the wall had been damaged.",
+    "ar": "قال إن الحيط اتدمر."
+   },
+   {
+    "en": "The inspection was carried out before I moved in.",
+    "ar": "المعاينة اتعملت قبل ما ننقل."
+   },
+   {
+    "en": "If he had done the inspection, we would have avoided this.",
+    "ar": "لو عمل المعاينة، كنا تفادينا هذا كله."
+   },
+   {
+    "en": "I am considering taking legal advice.",
+    "ar": "قاعد نفكر ناخد رأي قانوني."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المالك",
+    "en": "We have been waiting for the inspection report.",
+    "ar": "قاعدين نستنوا في تقرير المعاينة."
+   },
+   {
+    "who": "أنت",
+    "en": "The report was sent last week. It shows no damage.",
+    "ar": "التقرير اتبعت الأسبوع اللي فات. وما فيهش أي ضرر."
+   },
+   {
+    "who": "المالك",
+    "en": "He told me the kitchen had been repainted.",
+    "ar": "قالي إن المطبخ اتصبغ."
+   },
+   {
+    "who": "أنت",
+    "en": "If that had been done, it would have been in the report.",
+    "ar": "لو اتعمل، كان ذكر في التقرير."
+   }
+  ],
+  "tip": "«has been promising» مستمر مع دلالة الاستمرار والتكرار. و«had been damaged» مجهول في الماضي التام داخل كلام منقول."
+ },
+ {
+  "id": "b2-visa",
+  "title": "مقابلة فيزا للدراسة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "enrolment",
+    "ar": "تسجيل",
+    "said": "إِنْرُولْمِنْت",
+    "ex": "My enrolment has been confirmed.",
+    "exAr": "تسجيلي اتأكد."
+   },
+   {
+    "en": "sponsor",
+    "ar": "الراعي",
+    "said": "سْبُونْسَر",
+    "ex": "My sponsor sent the letter.",
+    "exAr": "الراعي بعث الخطاب."
+   },
+   {
+    "en": "funds",
+    "ar": "مبالغ",
+    "said": "فَنْدْز",
+    "ex": "The funds must be shown.",
+    "exAr": "المبالغ لازم تبان."
+   },
+   {
+    "en": "interview",
+    "ar": "مقابلة",
+    "said": "إِنْتَرْفْيُو",
+    "ex": "The interview was short.",
+    "exAr": "المقابلة كانت قصيرة."
+   },
+   {
+    "en": "intention",
+    "ar": "نية",
+    "said": "إِنْتِنْشِن",
+    "ex": "He asked about my intention to return.",
+    "exAr": "سألني على نيتي إني نرجع."
+   },
+   {
+    "en": "document",
+    "ar": "وثيقة",
+    "said": "دُوكْيُومِنْت",
+    "ex": "The document has been uploaded.",
+    "exAr": "الوثيقة اترفعت."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "My enrolment has been confirmed by the university.",
+    "ar": "تسجيلي اتأكد من الجامعة."
+   },
+   {
+    "en": "The officer asked why I had chosen that course.",
+    "ar": "الموظف سألني علاش اخترت الكورس هذاك."
+   },
+   {
+    "en": "I have been preparing the documents for a month.",
+    "ar": "قاعد نجهّز في الأوراق شهر."
+   },
+   {
+    "en": "If my sponsor had sent the letter earlier, the process would have been faster.",
+    "ar": "لو الراعي بعث الخطاب بكري، الإجراء كان أسرع."
+   },
+   {
+    "en": "Although the funds are sufficient, they asked for a bank statement.",
+    "ar": "مع إن المبالغ كافية، طلبوا كشف حساب."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have your documents been checked?",
+    "ar": "الأوراق اتأكدوا منها؟"
+   },
+   {
+    "who": "أنت",
+    "en": "The enrolment letter has been confirmed, but the bank statement is being prepared.",
+    "ar": "خطاب التسجيل اتأكد، وكشف الحساب قاعد يتجهّز."
+   },
+   {
+    "who": "الموظف",
+    "en": "Why have you chosen this university?",
+    "ar": "علاش اخترت الجامعة هذه؟"
+   },
+   {
+    "who": "أنت",
+    "en": "It was recommended by my professor, who studied there.",
+    "ar": "رشّحها لي الأستاذ متاعي، اللي قرا فيها."
+   }
+  ],
+  "tip": "«is being prepared» مجهول في الحاضر المستمر. و«my professor, who studied there» جملة وصلية غير محددة بفاصلة."
+ },
+ {
+  "id": "b2-training",
+  "title": "خطة تدريب رياضي",
+  "level": "B2",
+  "words": [
+   {
+    "en": "schedule",
+    "ar": "جدول",
+    "said": "شِيدْيُول",
+    "ex": "The schedule has been changed.",
+    "exAr": "الجدول اتبدّل."
+   },
+   {
+    "en": "recovery",
+    "ar": "استرجاع",
+    "said": "رِيكَفَرِي",
+    "ex": "Recovery is as important as training.",
+    "exAr": "الاسترجاع مهم قد التدريب."
+   },
+   {
+    "en": "endurance",
+    "ar": "تحمّل",
+    "said": "إِنْدْيُورَنْس",
+    "ex": "My endurance has improved.",
+    "exAr": "تحمّلي اتحسّن."
+   },
+   {
+    "en": "injury",
+    "ar": "إصابة",
+    "said": "إِنْجَرِي",
+    "ex": "The injury was caused by overtraining.",
+    "exAr": "الإصابة سبّبها التدريب الزايد."
+   },
+   {
+    "en": "progress",
+    "ar": "تقدّم",
+    "said": "بْرُوغْرِس",
+    "ex": "Progress has been slower than expected.",
+    "exAr": "التقدّم كان أبطأ من المتوقع."
+   },
+   {
+    "en": "routine",
+    "ar": "روتين",
+    "said": "رُوتِين",
+    "ex": "The routine was designed by a coach.",
+    "exAr": "الروتين صمّمه مدرب."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been training four times a week.",
+    "ar": "قاعد نتدرب أربع مرات في الأسبوع."
+   },
+   {
+    "en": "My routine was designed by a coach.",
+    "ar": "الروتين صمّمه مدرب."
+   },
+   {
+    "en": "He suggested that I should add a recovery day.",
+    "ar": "اقترح إني نزيد يوم استرجاع."
+   },
+   {
+    "en": "If I had stretched properly, I would not have injured my knee.",
+    "ar": "لو سخّنت صح، ما كنتش جرحت ركبتي."
+   },
+   {
+    "en": "Progress has been slower than expected.",
+    "ar": "التقدّم كان أبطأ من المتوقع."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدرب",
+    "en": "How long have you been following this routine?",
+    "ar": "قدّاش قاعد تتبع في الروتين هذا؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been training with it for two months.",
+    "ar": "قاعد نتدرب بيه شهرين."
+   },
+   {
+    "who": "المدرب",
+    "en": "Your endurance has improved, although the recovery is slow.",
+    "ar": "تحمّلك اتحسّن، مع إن الاسترجاع بطيء."
+   },
+   {
+    "who": "أنت",
+    "en": "If I had rested more, I would have avoided the injury.",
+    "ar": "لو استرحت أكثر، كنت تفاديت الإصابة."
+   }
+  ],
+  "tip": "«would not have injured» نتيجة شرط ثالث منفي. و«although» تناقض بين جملتين."
+ },
+ {
+  "id": "b2-complaint",
+  "title": "شكوى رسمية لشركة",
+  "level": "B2",
+  "words": [
+   {
+    "en": "complaint",
+    "ar": "شكوى",
+    "said": "كَمْبْلِينْت",
+    "ex": "I have been waiting for an answer to my complaint.",
+    "exAr": "قاعد نستنى رد على شكواي."
+   },
+   {
+    "en": "refund",
+    "ar": "ترجيع الفلوس",
+    "said": "رِيفَنْد",
+    "ex": "A refund was promised three weeks ago.",
+    "exAr": "ترجيع الفلوس اتوعدوا بيه قبل ثلاثة أسابيع."
+   },
+   {
+    "en": "faulty",
+    "ar": "فيه عيب",
+    "said": "فُولْتِي",
+    "ex": "The item was faulty when it arrived.",
+    "exAr": "الحاجة وصلت وفيه عيب."
+   },
+   {
+    "en": "policy",
+    "ar": "السياسة",
+    "said": "بُولِسِي",
+    "ex": "The policy has been changed since then.",
+    "exAr": "السياسة تبدّلت من وقتها."
+   },
+   {
+    "en": "escalate",
+    "ar": "يرفع الشكوى",
+    "said": "إِسْكَلِيت",
+    "ex": "I have decided to escalate the complaint.",
+    "exAr": "قررت نرفع الشكوى."
+   },
+   {
+    "en": "respond",
+    "ar": "يرد",
+    "said": "رِسْبُونْد",
+    "ex": "Nobody has responded to my emails.",
+    "exAr": "حدا ما ردش على إيميلاتي."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have been waiting for a reply for three weeks.",
+    "ar": "قاعد نستنى في رد ثلاثة أسابيع."
+   },
+   {
+    "en": "The item was delivered damaged, so I asked for a refund.",
+    "ar": "الحاجة وصلت مكسورة، فطلبت ترجيع الفلوس."
+   },
+   {
+    "en": "They said they had sent a replacement, but nothing arrived.",
+    "ar": "قالوا إنهم بعثوا بديل، بس ما وصلش حاجة."
+   },
+   {
+    "en": "If I had read the policy, I would have known about the fee.",
+    "ar": "لو قريت السياسة، كنت عرفت على الرسم."
+   },
+   {
+    "en": "Although the team was polite, nothing was done.",
+    "ar": "مع إن الفريق كان مؤدب، ما اتعملش حاجة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have you been waiting long?",
+    "ar": "قاعد تستنى من وقت طويل؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I have been waiting for a reply for three weeks.",
+    "ar": "قاعد نستنى في رد ثلاثة أسابيع."
+   },
+   {
+    "who": "الموظف",
+    "en": "They told me the case had been escalated.",
+    "ar": "قالولي إن الملف اترفع."
+   },
+   {
+    "who": "أنت",
+    "en": "If it had been escalated, I would have received an email.",
+    "ar": "لو اترفع فعلاً، كان وصلني إيميل."
+   }
+  ],
+  "tip": "«I have been waiting for three weeks» مضارع تام مستمر: بدا في الماضي ولسه مستمر. و«had been escalated» كلام منقول في المجهول."
+ },
+ {
+  "id": "b2-cancelled-flight",
+  "title": "رحلة ملغية وتعويض",
+  "level": "B2",
+  "words": [
+   {
+    "en": "cancellation",
+    "ar": "إلغاء",
+    "said": "كَانْسِلِيشِن",
+    "ex": "The cancellation was announced at six.",
+    "exAr": "الإلغاء اتعرف عليه الساعة ستة."
+   },
+   {
+    "en": "compensation",
+    "ar": "تعويض",
+    "said": "كَمْبِنْسِيشِن",
+    "ex": "Compensation was refused at the desk.",
+    "exAr": "التعويض اترفض في المكتب."
+   },
+   {
+    "en": "alternative",
+    "ar": "بديل",
+    "said": "أَلْتِرْنَتِيف",
+    "ex": "An alternative flight has been arranged.",
+    "exAr": "رحلة بديلة اترتبت."
+   },
+   {
+    "en": "accommodation",
+    "ar": "إقامة",
+    "said": "أَكُومُودِيشِن",
+    "ex": "Accommodation was provided for one night.",
+    "exAr": "إقامة ليلة اتعطت."
+   },
+   {
+    "en": "claim",
+    "ar": "مطالبة",
+    "said": "كْلِيم",
+    "ex": "The claim can be made online.",
+    "exAr": "المطالبة تتعمل أونلاين."
+   },
+   {
+    "en": "policy",
+    "ar": "السياسة",
+    "said": "بُولِسِي",
+    "ex": "The policy has been updated.",
+    "exAr": "السياسة اتحدّثت."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "My flight was cancelled two hours before departure.",
+    "ar": "طيارتي اتلغت ساعتين قبل المغادرة."
+   },
+   {
+    "en": "They told me that a replacement flight had been arranged.",
+    "ar": "قالولي إن رحلة بديلة اترتبت."
+   },
+   {
+    "en": "I have been waiting at the airport since six.",
+    "ar": "قاعد نستنى في المطار من ستة."
+   },
+   {
+    "en": "If the airline had informed us earlier, we would have booked another flight.",
+    "ar": "لو الشركة بلغتنا بكري، كنا حجزنا رحلة ثانية."
+   },
+   {
+    "en": "Although the hotel was provided, the compensation was refused.",
+    "ar": "مع إن الفندق اتعطى، التعويض اترفض."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Have you been given a new boarding pass?",
+    "ar": "عطوك بوردنغ باس جديد؟"
+   },
+   {
+    "who": "أنت",
+    "en": "No. I was told a flight had been arranged, but nothing was confirmed.",
+    "ar": "لا. قالولي رحلة اترتبت، بس ما تأكدش حاجة."
+   },
+   {
+    "who": "الموظف",
+    "en": "The compensation can be claimed online.",
+    "ar": "التعويض يتطالب بيه أونلاين."
+   },
+   {
+    "who": "أنت",
+    "en": "If it had been offered at the desk, I would have accepted.",
+    "ar": "لو عرضوه في المكتب، كنت قبلت."
+   }
+  ],
+  "tip": "«had been arranged» مجهول في الماضي التام بعد كلام منقول. و«would have booked» نتيجة شرط ثالث."
+ },
+ {
+  "id": "c1-ellipsis",
+  "title": "محادثة سريعة في الشغل",
+  "level": "C1",
+  "words": [
+   {
+    "en": "likewise",
+    "ar": "وكذلك",
+    "said": "لايكوايز",
+    "ex": "Likewise, the client agreed.",
+    "exAr": "وكذلك العميل وافق."
+   },
+   {
+    "en": "presumably",
+    "ar": "على ما يبدو",
+    "said": "بريزيومَبلي",
+    "ex": "Presumably they forgot.",
+    "exAr": "على ما يبدو نساوا."
+   },
+   {
+    "en": "frankly",
+    "ar": "بصراحة",
+    "said": "فرانكلي",
+    "ex": "Frankly, it's too late.",
+    "exAr": "بصراحة، فات الوقت."
+   },
+   {
+    "en": "neither",
+    "ar": "ولا واحد فيهم",
+    "said": "نايذَر",
+    "ex": "Neither of them replied.",
+    "exAr": "ولا واحد فيهم رد."
+   },
+   {
+    "en": "go ahead",
+    "ar": "اتفضل، كمّل",
+    "said": "قو أهد",
+    "ex": "Go ahead and send it.",
+    "exAr": "اتفضل ابعثه."
+   },
+   {
+    "en": "in that case",
+    "ar": "في الحالة هذي",
+    "said": "إن ذا كيس",
+    "ex": "In that case, we wait.",
+    "exAr": "في الحالة هذي، نستنوا."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I'd rather not, if you don't mind.",
+    "ar": "نفضل لا، لو ما عندكش مانع."
+   },
+   {
+    "en": "Neither did the client, apparently.",
+    "ar": "ولا العميل، على ما يبدو."
+   },
+   {
+    "en": "So do I — but not at that price.",
+    "ar": "وأنا كذلك، بس مش بالسعر هذا."
+   },
+   {
+    "en": "Frankly, I'd have said the same.",
+    "ar": "بصراحة، كنت بنقول نفس الشي."
+   },
+   {
+    "en": "In that case, let's leave it for Monday.",
+    "ar": "في الحالة هذي، نخلوه للتنين."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الزميل",
+    "en": "Are you coming to the review?",
+    "ar": "جاي للمراجعة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I'd rather not, if you don't mind.",
+    "ar": "نفضل لا، لو ما عندكش مانع."
+   },
+   {
+    "who": "الزميل",
+    "en": "Neither is Sam, apparently.",
+    "ar": "ولا سام، على ما يبدو."
+   },
+   {
+    "who": "أنت",
+    "en": "In that case, send me the notes and I'll catch up.",
+    "ar": "في الحالة هذي، ابعثلي الملاحظات ونلحق."
+   }
+  ],
+  "tip": "في C1 ما تعيدش الكلام كله: «So do I» و«Neither did she» و«I'd rather not» بتختصر جملة كاملة. الإنجليزي بيحب الاختصار هذا، والعربي فيه «وأنا كذلك» بنفس الفكرة."
+ },
+ {
+  "id": "c1-narrative",
+  "title": "حكاية موقف صار",
+  "level": "C1",
+  "words": [
+   {
+    "en": "stranded",
+    "ar": "عالق",
+    "said": "ستراندِد",
+    "ex": "We were stranded for hours.",
+    "exAr": "علّقنا ساعات."
+   },
+   {
+    "en": "coincidence",
+    "ar": "صدفة",
+    "said": "كوإنسِدَنس",
+    "ex": "It was pure coincidence.",
+    "exAr": "كانت صدفة بحتة."
+   },
+   {
+    "en": "delay",
+    "ar": "تأخير",
+    "said": "دِلاي",
+    "ex": "The delay ruined the plan.",
+    "exAr": "التأخير خرّب الخطة."
+   },
+   {
+    "en": "generous",
+    "ar": "كريم",
+    "said": "جِنَرَس",
+    "ex": "They were incredibly generous.",
+    "exAr": "كانوا كرماء بلا حدود."
+   },
+   {
+    "en": "overwhelming",
+    "ar": "كاسح",
+    "said": "أوفَروِلمِنق",
+    "ex": "The delay was overwhelming.",
+    "exAr": "التأخير كان كاسح."
+   },
+   {
+    "en": "eventually",
+    "ar": "في الآخر",
+    "said": "إفِنتشوالي",
+    "ex": "We eventually got home.",
+    "exAr": "في الآخر وصلنا للدار."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Having missed the last bus, we were stranded in the middle of nowhere.",
+    "ar": "بعد ما فوتنا آخر بص، علقنا في نص اللامكان."
+   },
+   {
+    "en": "Walking back, we ran into an old friend by pure coincidence.",
+    "ar": "وقت رجعنا مشي، صادفنا صاحب قديم بصدفة."
+   },
+   {
+    "en": "Faced with an overwhelming delay, we decided to stay the night.",
+    "ar": "قدام تأخير كبير، قررنا نباتوا."
+   },
+   {
+    "en": "The family we stayed with were unexpectedly generous.",
+    "ar": "العايلة اللي بتنا عندها كانت كريمة بلا ما نتوقعوا."
+   },
+   {
+    "en": "Eventually, the whole thing turned into a good story.",
+    "ar": "في الآخر، القصة كلها ولات حكاية تتحكى."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "صاحبك",
+    "en": "So what happened in the end?",
+    "ar": "شن صار في الآخر؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Having missed the bus, we walked for an hour.",
+    "ar": "بعد ما فوتنا البص، مشينا ساعة."
+   },
+   {
+    "who": "صاحبك",
+    "en": "And then?",
+    "ar": "وبعدها؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Then, soaked and exhausted, we knocked on the nearest door.",
+    "ar": "بعدها، مبلولين ومهدودين، دقينا على أقرب باب."
+   }
+  ],
+  "tip": "جمل الـparticiple بتختصر الحكي: «Having missed the bus, we walked…» بدل «After we had missed the bus…». و«Faced with…» و«Soaked and exhausted» بيوصفوا الحالة في نفس الجملة."
+ },
+ {
+  "id": "c1-cleft",
+  "title": "نقاش على تأخر المشروع",
+  "level": "C1",
+  "words": [
+   {
+    "en": "bottleneck",
+    "ar": "نقطة اختناق",
+    "said": "بوتلنِك",
+    "ex": "The approval is the bottleneck.",
+    "exAr": "الموافقة هي نقطة الاختناق."
+   },
+   {
+    "en": "scope",
+    "ar": "نطاق الشغل",
+    "said": "سكوب",
+    "ex": "The scope doubled this month.",
+    "exAr": "نطاق الشغل تضاعف هذا الشهر."
+   },
+   {
+    "en": "trade-off",
+    "ar": "مقايضة",
+    "said": "تريد أوف",
+    "ex": "It's a trade-off between speed and quality.",
+    "exAr": "مقايضة بين السرعة والجودة."
+   },
+   {
+    "en": "deliverable",
+    "ar": "تسليمة",
+    "said": "دِليفَرَبِل",
+    "ex": "One deliverable per week is enough.",
+    "exAr": "تسليمة وحدة في الأسبوع تكفي."
+   },
+   {
+    "en": "stakeholder",
+    "ar": "صاحب مصلحة",
+    "said": "ستيكهولدر",
+    "ex": "Every stakeholder wants a say.",
+    "exAr": "كل صاحب مصلحة يبي رأي."
+   },
+   {
+    "en": "milestone",
+    "ar": "مرحلة",
+    "said": "مايلستون",
+    "ex": "The milestone slipped again.",
+    "exAr": "المرحلة تأخرت مرة ثانية."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "What's holding us back is the approval, not the work itself.",
+    "ar": "اللي مأخرنا هو الموافقة، مش الشغل نفسه."
+   },
+   {
+    "en": "It was the scope that changed, not the deadline.",
+    "ar": "النطاق هو اللي تبدل، مش الموعد."
+   },
+   {
+    "en": "All we need is one clear deliverable per week.",
+    "ar": "كل اللي نحتاجوه تسليمة واضحة في الأسبوع."
+   },
+   {
+    "en": "The reason the milestone slipped was that nobody owned it.",
+    "ar": "سبب تأخر المرحلة إن حدا ما كانش مسؤول عليها."
+   },
+   {
+    "en": "What matters now is keeping the stakeholders informed.",
+    "ar": "المهم توا إننا نخلوا أصحاب المصلحة على علم."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Why did the milestone slip again?",
+    "ar": "علاش تأخرت المرحلة مرة ثانية؟"
+   },
+   {
+    "who": "أنت",
+    "en": "It wasn't the workload — it was the approval that held us up.",
+    "ar": "مش الشغل الزايد، الموافقة هي اللي أخرتنا."
+   },
+   {
+    "who": "المدير",
+    "en": "So what you're saying is that we need fewer handoffs.",
+    "ar": "يعني اللي تقوله إننا نحتاجوا تسليمات أقل."
+   },
+   {
+    "who": "أنت",
+    "en": "Exactly. What would help most is one owner per deliverable.",
+    "ar": "بالضبط. اللي بيساعد أكثر مسؤول واحد لكل تسليمة."
+   }
+  ],
+  "tip": "الجمل المشقوقة (cleft) بتحدد المعلومة المهمة: «What's holding us back is…» و«It was X that…». في العربي نفس الفكرة بتجي بـ«اللي… هو» و«X هو اللي…»."
+ },
+ {
+  "id": "c1-refusal",
+  "title": "رفض طلب بلباقة",
+  "level": "C1",
+  "words": [
+   {
+    "en": "hesitate",
+    "ar": "يتردد",
+    "said": "هِزيتِيت",
+    "ex": "Don't hesitate to ask.",
+    "exAr": "ما تترددش في السؤال."
+   },
+   {
+    "en": "commitment",
+    "ar": "التزام",
+    "said": "كُمِتمَنت",
+    "ex": "I have other commitments this week.",
+    "exAr": "عندي التزامات ثانية هذا الأسبوع."
+   },
+   {
+    "en": "capacity",
+    "ar": "طاقة استيعاب",
+    "said": "كَباسِتي",
+    "ex": "We're at full capacity.",
+    "exAr": "احنا عامرين بالكامل."
+   },
+   {
+    "en": "prior engagement",
+    "ar": "ارتباط سابق",
+    "said": "برايَر إنجِيدجمَنت",
+    "ex": "I have a prior engagement.",
+    "exAr": "عندي ارتباط سابق."
+   },
+   {
+    "en": "alternative",
+    "ar": "بديل",
+    "said": "ألتِرنَتِف",
+    "ex": "Is there an alternative?",
+    "exAr": "فيه بديل؟"
+   },
+   {
+    "en": "appreciate",
+    "ar": "يقدّر",
+    "said": "أبرِيشيِيت",
+    "ex": "I appreciate the trust.",
+    "exAr": "نقدر الثقة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I'm afraid I won't be able to take that on this week.",
+    "ar": "للأسف ما نقدرش ناخذ هذا الأسبوع."
+   },
+   {
+    "en": "Much as I'd like to help, my plate is already full.",
+    "ar": "قد ما نبي نساعد، شغلي عامر من قبل."
+   },
+   {
+    "en": "Would it be acceptable if I looked at it after Thursday?",
+    "ar": "مقبول لو نشوفه بعد الخميس؟"
+   },
+   {
+    "en": "It might be worth asking Rania, who has more capacity right now.",
+    "ar": "يمكن يستاهل تسأل رانيا، عندها مجال أكثر توا."
+   },
+   {
+    "en": "I'd be happy to review it once the draft is ready.",
+    "ar": "يسعدني نراجعه أول ما المسودة تجهز."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "Could you take on the extra report this week?",
+    "ar": "تقدر تاخذ التقرير الزايد هذا الأسبوع؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I'm afraid not, to be honest — I'm already at capacity.",
+    "ar": "للأسف لا، بصراحة، أنا عامر شغل."
+   },
+   {
+    "who": "المدير",
+    "en": "Understood. Any suggestion?",
+    "ar": "مفهوم. فيه اقتراح؟"
+   },
+   {
+    "who": "أنت",
+    "en": "It might be worth asking Rania; otherwise I could start on Sunday.",
+    "ar": "يمكن تسأل رانيا؛ وإلا نقدر نبدأ الأحد."
+   }
+  ],
+  "tip": "الرفض في C1 ما يكونش «لا» جافة: «I'm afraid…» و«Much as I'd like to…» و«It might be worth…» بتحافظ على العلاقة وتبقى واضحة."
+ },
+ {
+  "id": "c1-idioms",
+  "title": "قرار صعب مع صاحبك",
+  "level": "C1",
+  "words": [
+   {
+    "en": "bite the bullet",
+    "ar": "تصبر وتواجه",
+    "said": "بايت ذا بولِت",
+    "ex": "I bit the bullet and paid.",
+    "exAr": "صبرت وواجهت وخلصت."
+   },
+   {
+    "en": "on the fence",
+    "ar": "متردد",
+    "said": "أون ذا فِنس",
+    "ex": "He's still on the fence.",
+    "exAr": "مازال متردد."
+   },
+   {
+    "en": "cut corners",
+    "ar": "يختصر على حساب الجودة",
+    "said": "كَت كورنَرز",
+    "ex": "They cut corners on the pipes.",
+    "exAr": "اختصروا في المواسير."
+   },
+   {
+    "en": "in the long run",
+    "ar": "على المدى الطويل",
+    "said": "إن ذا لونج رَن",
+    "ex": "In the long run it's cheaper.",
+    "exAr": "على المدى الطويل أرخص."
+   },
+   {
+    "en": "weigh up",
+    "ar": "يوازن بين",
+    "said": "وِي أَب",
+    "ex": "Weigh up the costs first.",
+    "exAr": "وازن في التكاليف الأول."
+   },
+   {
+    "en": "back out",
+    "ar": "يتراجع",
+    "said": "باك آوت",
+    "ex": "He backed out at the last minute.",
+    "exAr": "تراجع في آخر لحظة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I've been on the fence about it for weeks, to be honest.",
+    "ar": "صراحة، أنا متردد فيه من أسابيع."
+   },
+   {
+    "en": "Sooner or later you'll have to bite the bullet and decide.",
+    "ar": "عاجل ولا آجل لازم تصبر وتقرر."
+   },
+   {
+    "en": "Cutting corners now will cost you more in the long run.",
+    "ar": "لو اختصرت توا، باش يكلفك أكثر على المدى الطويل."
+   },
+   {
+    "en": "Having weighed up both options, I think the smaller one is safer.",
+    "ar": "بعد ما وازنت بين الاختيارين، أرى الأصغر أضمن."
+   },
+   {
+    "en": "If he backs out at the last minute, we're the ones who'll look bad.",
+    "ar": "لو تراجع في آخر لحظة، احنا اللي بنبان وحشين."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "صاحبك",
+    "en": "Are you still on the fence about the flat?",
+    "ar": "مازلت متردد في الشقة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Sort of. It's cheaper, but they clearly cut corners on the building.",
+    "ar": "نوعا ما. أرخص، بس واضح اختصروا في البناية."
+   },
+   {
+    "who": "صاحبك",
+    "en": "In the long run, that matters more than the rent.",
+    "ar": "على المدى الطويل، هذا يهم أكثر من الكراء."
+   },
+   {
+    "who": "أنت",
+    "en": "You're right. I'll bite the bullet and look somewhere else.",
+    "ar": "معاك حق. نصبر ونشوف بلاصة ثانية."
+   }
+  ],
+  "tip": "التعبيرات الاصطلاحية ما تترجمش كلمة بكلمة: «bite the bullet» معناها اصبر وواجه، مش «عض الرصاصة». استعملها في الكلام العادي، مش في البريد الرسمي."
+ },
+ {
+  "id": "c1-hedging",
+  "title": "رأي حساس في اجتماع",
+  "level": "C1",
+  "words": [
+   {
+    "en": "arguably",
+    "ar": "يمكن القول",
+    "said": "أرقيوَبلي",
+    "ex": "Arguably, it was too early.",
+    "exAr": "يمكن القول إنه كان بكري هلبا."
+   },
+   {
+    "en": "tendency",
+    "ar": "ميل",
+    "said": "تِندَنسي",
+    "ex": "There's a tendency to rush.",
+    "exAr": "فيه ميل للاستعجال."
+   },
+   {
+    "en": "somewhat",
+    "ar": "نوعا ما",
+    "said": "سَم وَت",
+    "ex": "The plan is somewhat vague.",
+    "exAr": "الخطة نوعا ما غامضة."
+   },
+   {
+    "en": "reservation",
+    "ar": "تحفظ",
+    "said": "رِزَرۑِيشِن",
+    "ex": "I have one reservation.",
+    "exAr": "عندي تحفظ واحد."
+   },
+   {
+    "en": "constructive",
+    "ar": "بنّاء",
+    "said": "كُنسترَكِتِف",
+    "ex": "Keep it constructive.",
+    "exAr": "خليها بنّاءة."
+   },
+   {
+    "en": "in hindsight",
+    "ar": "بعد ما فات الوقت",
+    "said": "إن هايندسايت",
+    "ex": "In hindsight, it was obvious.",
+    "exAr": "بعد ما فات الوقت، كان واضح."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I'd argue, somewhat cautiously, that the timing was off.",
+    "ar": "نقول، بنوع من الحذر، إن التوقيت ما كانش مناسب."
+   },
+   {
+    "en": "There is a tendency to overlook the cost of delays.",
+    "ar": "فيه ميل لتجاهل تكلفة التأخير."
+   },
+   {
+    "en": "Arguably, the decision would have worked better later.",
+    "ar": "يمكن القول إن القرار كان بينجح أكثر لو تأخر."
+   },
+   {
+    "en": "I have one reservation, and I'd like to raise it constructively.",
+    "ar": "عندي تحفظ واحد، ونبي نطرحه بشكل بنّاء."
+   },
+   {
+    "en": "In hindsight, we should probably have consulted the team.",
+    "ar": "بعد ما فات الوقت، الأغلب كان لازم نستشيروا الفريق."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الزميلة",
+    "en": "So you think the launch was a mistake?",
+    "ar": "يعني ترى الإطلاق كان غلط؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Not exactly — I'd say the timing was somewhat rushed.",
+    "ar": "مش بالضبط، نقول التوقيت كان مستعجل شوية."
+   },
+   {
+    "who": "الزميلة",
+    "en": "Fair. What would you suggest?",
+    "ar": "معقول. شن تقترح؟"
+   },
+   {
+    "who": "أنت",
+    "en": "In hindsight, a two-week buffer would have helped.",
+    "ar": "بعد ما فات الوقت، أسبوعين احتياط كانوا بيساعدوا."
+   }
+  ],
+  "tip": "التحوّط (hedging) مش ضعف، هو أدب ودقة: «somewhat»، «arguably»، «I'd argue»، «there is a tendency to». بتخفف الحكم من غير ما تلغي الرأي."
+ },
+ {
+  "id": "c1-debate",
+  "title": "مناظرة على الأرقام",
+  "level": "C1",
+  "words": [
+   {
+    "en": "assertion",
+    "ar": "ادعاء",
+    "said": "أسِرشِن",
+    "ex": "That's a strong assertion.",
+    "exAr": "هذا ادعاء قوي."
+   },
+   {
+    "en": "premise",
+    "ar": "فرضية",
+    "said": "بريمِيس",
+    "ex": "The premise is questionable.",
+    "exAr": "الفرضية فيها كلام."
+   },
+   {
+    "en": "concede",
+    "ar": "يعترف بصحة نقطة",
+    "said": "كُنسِيد",
+    "ex": "I concede that point.",
+    "exAr": "نعترف بالنقطة هذي."
+   },
+   {
+    "en": "undermine",
+    "ar": "يقوّض",
+    "said": "أندَرماين",
+    "ex": "That doesn't undermine the case.",
+    "exAr": "هذا ما يقوّضش الحجة."
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "said": "إفِدَنس",
+    "ex": "The evidence is thin.",
+    "exAr": "الدليل ضعيف."
+   },
+   {
+    "en": "bias",
+    "ar": "تحيّز",
+    "said": "بايَس",
+    "ex": "There's a clear bias in the sample.",
+    "exAr": "فيه تحيّز واضح في العينة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Not only is the premise weak, but the evidence contradicts it.",
+    "ar": "مش بس الفرضية ضعيفة، الدليل يناقضها."
+   },
+   {
+    "en": "While I concede the point, it doesn't undermine my argument.",
+    "ar": "مع إني نعترف بالنقطة، ما تقوّضش حجتي."
+   },
+   {
+    "en": "Seldom have I heard such a confident assertion without data.",
+    "ar": "قليل وين سمعت ادعاء بهذه الثقة بلا بيانات."
+   },
+   {
+    "en": "Having said that, the study does show a clear bias.",
+    "ar": "مع هذا، الدراسة فيها تحيّز واضح."
+   },
+   {
+    "en": "Were the sample larger, the conclusion might hold.",
+    "ar": "لو العينة أكبر، يمكن النتيجة تصح."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المتحدث",
+    "en": "The numbers speak for themselves.",
+    "ar": "الأرقام تحكي على روحها."
+   },
+   {
+    "who": "أنت",
+    "en": "Do they, though? The sample was tiny.",
+    "ar": "صحيح؟ العينة كانت صغيرة هلبا."
+   },
+   {
+    "who": "المتحدث",
+    "en": "I concede that, but the trend is consistent.",
+    "ar": "نعترف بهذا، بس الاتجاه ثابت."
+   },
+   {
+    "who": "أنت",
+    "en": "Consistency without a larger sample proves very little.",
+    "ar": "الثبات بلا عينة أكبر ما يثبتش شي."
+   }
+  ],
+  "tip": "في المناظرة اعترف بالنقطة اللي معاهم («I concede…» بعدها «Having said that…») — ده يخلي حجتك أقوى، ويبيّن إنك سامع مش بس بترد."
+ },
+ {
+  "id": "c1-report",
+  "title": "تقديم تقرير إداري",
+  "level": "C1",
+  "words": [
+   {
+    "en": "implementation",
+    "ar": "تنفيذ",
+    "said": "إمبلمِنتِيشِن",
+    "ex": "Implementation starts in March.",
+    "exAr": "التنفيذ يبدأ في مارس."
+   },
+   {
+    "en": "assessment",
+    "ar": "تقييم",
+    "said": "أسِسمَنت",
+    "ex": "The assessment took two days.",
+    "exAr": "التقييم خذ يومين."
+   },
+   {
+    "en": "compliance",
+    "ar": "التزام بالقواعد",
+    "said": "كُمبلايَنس",
+    "ex": "Compliance is still uneven.",
+    "exAr": "الالتزام مازال متفاوت."
+   },
+   {
+    "en": "expenditure",
+    "ar": "مصروفات",
+    "said": "إكسبِندِتشَر",
+    "ex": "Expenditure fell by ten percent.",
+    "exAr": "المصروفات نقصت عشرة بالمئة."
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "said": "رِكُمِندِيشِن",
+    "ex": "The recommendation was accepted.",
+    "exAr": "التوصية اتقبلت."
+   },
+   {
+    "en": "timeframe",
+    "ar": "إطار زمني",
+    "said": "تايمفريم",
+    "ex": "The timeframe is too tight.",
+    "exAr": "الإطار الزمني ضيّق هلبا."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The implementation of the new system has been delayed by two weeks.",
+    "ar": "تنفيذ النظام الجديد اتأخر أسبوعين."
+   },
+   {
+    "en": "An assessment of compliance was carried out in November.",
+    "ar": "تقييم الالتزام اتعمل في نوفمبر."
+   },
+   {
+    "en": "The reduction in expenditure is largely due to renegotiated contracts.",
+    "ar": "نقص المصروفات سببه الأساسي إعادة التفاوض على العقود."
+   },
+   {
+    "en": "Our recommendation is that the rollout be phased.",
+    "ar": "توصيتنا إن التنفيذ يكون على مراحل."
+   },
+   {
+    "en": "A clearer timeframe would improve accountability.",
+    "ar": "إطار زمني أوضح بيحسّن المسؤولية."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "What's the headline of the report?",
+    "ar": "شنو عنوان التقرير؟"
+   },
+   {
+    "who": "أنت",
+    "en": "In short, the delay stems from a lack of compliance, not from funding.",
+    "ar": "باختصار، التأخير سببه نقص الالتزام، مش التمويل."
+   },
+   {
+    "who": "المدير",
+    "en": "And the recommendation?",
+    "ar": "والتوصية؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Phased implementation, with an assessment after each stage.",
+    "ar": "تنفيذ على مراحل، مع تقييم بعد كل مرحلة."
+   }
+  ],
+  "tip": "الاسمية (nominalisation) هي روح التقارير: «the implementation of» بدل «we implemented»، و«a reduction in expenditure» بدل «we spent less». بتخلي النص رسمي وأقصر."
+ },
+ {
+  "id": "c1-negotiation",
+  "title": "تفاوض على عرض عمل",
+  "level": "C1",
+  "words": [
+   {
+    "en": "leverage",
+    "ar": "ورقة ضغط",
+    "said": "لِفَرِج",
+    "ex": "Experience is your leverage.",
+    "exAr": "الخبرة هي ورقة الضغط متاعك."
+   },
+   {
+    "en": "counter-offer",
+    "ar": "عرض مقابل",
+    "said": "كاونتر أوفَر",
+    "ex": "They sent a counter-offer on Monday.",
+    "exAr": "بعثوا عرض مقابل نهار التنين."
+   },
+   {
+    "en": "probation",
+    "ar": "فترة تجربة",
+    "said": "بروبِيشِن",
+    "ex": "The probation lasts three months.",
+    "exAr": "فترة التجربة ثلاثة أشهر."
+   },
+   {
+    "en": "relocation",
+    "ar": "نقل السكن",
+    "said": "رِيلوكِيشِن",
+    "ex": "Relocation support was not mentioned.",
+    "exAr": "دعم نقل السكن ما اتذكرش."
+   },
+   {
+    "en": "package",
+    "ar": "الحزمة كاملة",
+    "said": "باكِج",
+    "ex": "The package includes a car allowance.",
+    "exAr": "الحزمة فيها بدل سيارة."
+   },
+   {
+    "en": "deadline",
+    "ar": "آخر موعد",
+    "said": "دِدلاين",
+    "ex": "The deadline is Friday.",
+    "exAr": "آخر موعد نهار الجمعة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Not only does the role match my skills, but it also offers room to grow.",
+    "ar": "مش بس الوظيفة تناسب مهاراتي، بعدها تفتح مجال للنمو."
+   },
+   {
+    "en": "Were the package to include relocation, I would sign immediately.",
+    "ar": "لو الحزمة فيها نقل السكن، نمضي دغري."
+   },
+   {
+    "en": "What concerns me most is the length of the probation period.",
+    "ar": "اللي يقلقني أكثر هو طول فترة التجربة."
+   },
+   {
+    "en": "Rarely have I seen a team this well organised.",
+    "ar": "قليل وين شفت فريق منظم بالشكل هذا."
+   },
+   {
+    "en": "I would rather negotiate the basics than accept a rushed offer.",
+    "ar": "نفضل نتفاوض على الأساسيات بدل ما نقبل عرض متسرع."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "المدير",
+    "en": "We're prepared to offer you the position, subject to references.",
+    "ar": "احنا مستعدين نعطيك الوظيفة، بشرط الشهادات."
+   },
+   {
+    "who": "أنت",
+    "en": "I appreciate that. Would it be possible to discuss the package before I decide?",
+    "ar": "نقدرها. ممكن نتناقش في الحزمة قبل ما نقرر؟"
+   },
+   {
+    "who": "المدير",
+    "en": "Of course. Had we known your expectations earlier, we would have adjusted the figure.",
+    "ar": "طبعا. لو عرفنا توقعاتك من قبل، كنا عدلنا الرقم."
+   },
+   {
+    "who": "أنت",
+    "en": "Then let me be clear: relocation support is what would make the difference.",
+    "ar": "خليني أوضح: دعم نقل السكن هو اللي بيفرق."
+   }
+  ],
+  "tip": "في C1 اللباقة جزء من القاعدة: «Would it be possible…» و«I would rather…» أنعم من «أنا نبي». وفي التفاوض قدّم السبب قبل الطلب."
+ },
+ {
+  "id": "c1-formal-complaint",
+  "title": "شكوى رسمية بالبريد",
+  "level": "C1",
+  "words": [
+   {
+    "en": "discrepancy",
+    "ar": "فرق ما ينشرهش",
+    "said": "دِسكريبانسي",
+    "ex": "There is a discrepancy in the total.",
+    "exAr": "فيه فرق في المجموع."
+   },
+   {
+    "en": "reimbursement",
+    "ar": "استرجاع المصاريف",
+    "said": "رِيمبَرسمنت",
+    "ex": "The reimbursement is still pending.",
+    "exAr": "استرجاع المصاريف مازال معلق."
+   },
+   {
+    "en": "acknowledgement",
+    "ar": "إقرار بالاستلام",
+    "said": "أكنولدجمَنت",
+    "ex": "I never received an acknowledgement.",
+    "exAr": "عمري ما وصلني إقرار بالاستلام."
+   },
+   {
+    "en": "resolution",
+    "ar": "حل نهائي",
+    "said": "رِزولوشِن",
+    "ex": "We expect a resolution this week.",
+    "exAr": "نتوقعوا حل نهائي هذا الأسبوع."
+   },
+   {
+    "en": "escalation",
+    "ar": "تصعيد",
+    "said": "إسكالِيشِن",
+    "ex": "Escalation is the last resort.",
+    "exAr": "التصعيد آخر حل."
+   },
+   {
+    "en": "clause",
+    "ar": "بند في العقد",
+    "said": "كلوز",
+    "ex": "That clause is easy to miss.",
+    "exAr": "البند هذا ساهل تفوته."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "It has been brought to my attention that the invoice contains a discrepancy.",
+    "ar": "وصل لسمعي إن الفاتورة فيها فرق."
+   },
+   {
+    "en": "Had the clause been explained, this misunderstanding would have been avoided.",
+    "ar": "لو البند اتشرح، سوء الفهم هذا كان اتمنع."
+   },
+   {
+    "en": "What I am requesting is a written acknowledgement within five working days.",
+    "ar": "اللي نطلبه إقرار مكتوب في خمسة أيام عمل."
+   },
+   {
+    "en": "Not until the reimbursement is processed will I consider the matter closed.",
+    "ar": "مش قبل ما تتعالج المصاريف باش نعتبر الموضوع مقفول."
+   },
+   {
+    "en": "Should no reply arrive, I will escalate the complaint formally.",
+    "ar": "لو ما وصلش رد، نصعّد الشكوى رسمياً."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "أنت",
+    "en": "I'm writing to follow up on the reimbursement I requested last month.",
+    "ar": "نكتب نتابع المصاريف اللي طلبتها الشهر اللي فات."
+   },
+   {
+    "who": "الموظف",
+    "en": "Your request has been received, though it hasn't yet been reviewed.",
+    "ar": "طلبك اتوصل، بس ما اتراجعش بعد."
+   },
+   {
+    "who": "أنت",
+    "en": "With respect, three weeks without an acknowledgement is not acceptable.",
+    "ar": "مع الاحترام، ثلاثة أسابيع بلا إقرار ما تتقبلش."
+   },
+   {
+    "who": "الموظف",
+    "en": "Understood. It will be reviewed today, and you'll have a written reply by Thursday.",
+    "ar": "مفهوم. بيتراجع اليوم، ويكون عندك رد مكتوب قبل الخميس."
+   }
+  ],
+  "tip": "البريد الرسمي في C1: مجهول + اسمية + تحوّط. «It has been brought to my attention» و«With respect» أنعم من الاتهام المباشر، و«Should no reply arrive» بدل «لو ما ردّوش»."
+ }
+]

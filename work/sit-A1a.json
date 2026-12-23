@@ -1,0 +1,83 @@
+[
+{
+  "id": "restaurant",
+  "title": "في المطعم",
+  "level": "A1",
+  "words": [
+    {"en": "menu", "ar": "قائمة الأكل", "said": "مِينْيُو", "ex": "The menu, please.", "exAr": "القائمة، بالله."},
+    {"en": "order", "ar": "يطلب", "said": "أُوغْدَر", "ex": "I want to order now.", "exAr": "نحب نطلب توا."},
+    {"en": "waiter", "ar": "الجرسون", "said": "وِيْتَر", "ex": "The waiter is here.", "exAr": "الجرسون هنا."},
+    {"en": "chicken", "ar": "دجاج", "said": "تْشِيكِن", "ex": "I want chicken, please.", "exAr": "نحب دجاج، بالله."},
+    {"en": "spicy", "ar": "حرّاق", "said": "سْبَايْسِي", "ex": "Is it spicy?", "exAr": "حرّاق؟"},
+    {"en": "water", "ar": "ماء", "said": "وُوتَر", "ex": "One water, please.", "exAr": "ماء واحد، بالله."}
+  ],
+  "sentences": [
+    {"en": "Can I see the menu?", "ar": "نقدر نشوف القائمة؟"},
+    {"en": "I want chicken and rice.", "ar": "نحب دجاج ورز."},
+    {"en": "Is this food spicy?", "ar": "الأكل هذا حرّاق؟"},
+    {"en": "There are two waiters here.", "ar": "فيه جرسونين هنا."},
+    {"en": "We want the bill, please.", "ar": "نحبوا الحساب، بالله."}
+  ],
+  "dialogue": [
+    {"who": "الجرسون", "en": "Good evening. Do you want the menu?", "ar": "مسا الخير. تحب القائمة؟"},
+    {"who": "أنت", "en": "Yes, please. And one water.", "ar": "أي، بالله. وماء واحد."},
+    {"who": "الجرسون", "en": "Do you want chicken or fish?", "ar": "تحب دجاج ولا حوت؟"},
+    {"who": "أنت", "en": "Chicken, please. Not spicy.", "ar": "دجاج، بالله. مش حرّاق."}
+  ],
+  "tip": "«Not spicy» معناها «مش حرّاق». لو تحب تقول «بلا» حاجة قول «No ... , please» — والجرسون يسألك «Anything to drink?» يعني «حاجة تشربها؟»."
+},
+{
+  "id": "market",
+  "title": "في السوق",
+  "level": "A1",
+  "words": [
+    {"en": "price", "ar": "السعر", "said": "بْرَايْس", "ex": "What is the price?", "exAr": "شنو السعر؟"},
+    {"en": "cheap", "ar": "رخيص", "said": "تْشِيب", "ex": "This is cheap.", "exAr": "هذا رخيص."},
+    {"en": "expensive", "ar": "غالي", "said": "إِكْسْبِنْسِيف", "ex": "That is expensive.", "exAr": "هذاك غالي."},
+    {"en": "size", "ar": "القياس", "said": "سَايْز", "ex": "I want this size.", "exAr": "نحب هذا القياس."},
+    {"en": "kilo", "ar": "كيلو", "said": "كِيلُو", "ex": "One kilo, please.", "exAr": "كيلو، بالله."},
+    {"en": "money", "ar": "فلوس", "said": "مَانِي", "ex": "I have no money today.", "exAr": "ما عنديش فلوس اليوم."}
+  ],
+  "sentences": [
+    {"en": "How much is one kilo?", "ar": "الكيلو بكم؟"},
+    {"en": "This is very expensive.", "ar": "هذا غالي هلبا."},
+    {"en": "I want two kilos, please.", "ar": "نحب كيلوين، بالله."},
+    {"en": "Do you have a small size?", "ar": "عندك قياس صغير؟"},
+    {"en": "I have ten dinars.", "ar": "عندي عشرة دينار."}
+  ],
+  "dialogue": [
+    {"who": "البائع", "en": "What do you want today?", "ar": "شنو تحب اليوم؟"},
+    {"who": "أنت", "en": "One kilo of tomatoes, please.", "ar": "كيلو طماطم، بالله."},
+    {"who": "البائع", "en": "Five dinars.", "ar": "خمسة دينار."},
+    {"who": "أنت", "en": "That is expensive. Four?", "ar": "هذا غالي. أربعة؟"}
+  ],
+  "tip": "في السوق التفاوض عادي: «That is expensive» و«Can you make it cheaper?» معناها «تنقص شوي؟»."
+},
+{
+  "id": "supermarket",
+  "title": "في السوبرماركت",
+  "level": "A1",
+  "words": [
+    {"en": "basket", "ar": "سلة", "said": "بَاسْكِت", "ex": "I need a basket.", "exAr": "نحتاج سلة."},
+    {"en": "milk", "ar": "حليب", "said": "مِيلْك", "ex": "Where is the milk?", "exAr": "وين الحليب؟"},
+    {"en": "cashier", "ar": "الكاشير", "said": "كَاشِير", "ex": "The cashier is there.", "exAr": "الكاشير هناك."},
+    {"en": "total", "ar": "المجموع", "said": "تُوتَل", "ex": "What is the total?", "exAr": "شنو المجموع؟"},
+    {"en": "card", "ar": "كارت", "said": "كَاغْد", "ex": "Can I pay by card?", "exAr": "نقدر نخلص بالكارت؟"},
+    {"en": "bag", "ar": "كيس", "said": "بَاغ", "ex": "Two bags, please.", "exAr": "كيسين، بالله."}
+  ],
+  "sentences": [
+    {"en": "Where is the milk?", "ar": "وين الحليب؟"},
+    {"en": "I need bread and water.", "ar": "نحتاج خبز وماء."},
+    {"en": "The cashier is near the door.", "ar": "الكاشير حدا الباب."},
+    {"en": "Can I pay by card?", "ar": "نقدر نخلص بالكارت؟"},
+    {"en": "Two bags, please.", "ar": "كيسين، بالله."}
+  ],
+  "dialogue": [
+    {"who": "الكاشير", "en": "Do you want a bag?", "ar": "تحب كيس؟"},
+    {"who": "أنت", "en": "Yes, two bags, please.", "ar": "أي، كيسين، بالله."},
+    {"who": "الكاشير", "en": "The total is thirty dinars.", "ar": "المجموع ثلاثين دينار."},
+    {"who": "أنت", "en": "Can I pay by card?", "ar": "نقدر نخلص بالكارت؟"}
+  ],
+  "tip": "«Where is...?» هي «وين...؟» — تقدر تقولها لأي حاجة في السوبرماركت. و«by card» يعني «بالكارت»."
+}
+]

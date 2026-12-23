@@ -1,0 +1,137 @@
+[
+{
+  "id": "petrol-station",
+  "title": "في محطة البنزين",
+  "level": "A2",
+  "words": [
+    {"en": "petrol", "ar": "بنزين", "said": "بِتْرُول", "ex": "I put twenty litres of petrol.", "exAr": "حطيت عشرين لتر بنزين."},
+    {"en": "diesel", "ar": "ديزل", "said": "دِيزِل", "ex": "The diesel was cheaper last week.", "exAr": "الديزل كان أرخص الأسبوع اللي فات."},
+    {"en": "litre", "ar": "لتر", "said": "لِيتَر", "ex": "Ten litres, please.", "exAr": "عشرة لتر، بالله."},
+    {"en": "tyre", "ar": "عجلة", "said": "تَايَر", "ex": "The tyres were low.", "exAr": "العجلات كانوا ناقصين هوا."},
+    {"en": "oil", "ar": "زيت", "said": "أُويْل", "ex": "He checked the oil.", "exAr": "تأكد من الزيت."},
+    {"en": "wash", "ar": "غسيل", "said": "وَاش", "ex": "I am going to wash the car.", "exAr": "بمشي نغسل الكرهبة."}
+  ],
+  "sentences": [
+    {"en": "I stopped at the station because the tank was empty.", "ar": "وقفت في المحطة لأن التنكة كانت فاضية."},
+    {"en": "I put twenty litres of petrol.", "ar": "حطيت عشرين لتر بنزين."},
+    {"en": "The diesel was cheaper last week.", "ar": "الديزل كان أرخص الأسبوع اللي فات."},
+    {"en": "The tyres were low, so I checked them.", "ar": "العجلات كانوا ناقصين، فتأكدت منهم."},
+    {"en": "I am going to wash the car tomorrow.", "ar": "بمشي نغسل الكرهبة غدوة."}
+  ],
+  "dialogue": [
+    {"who": "العامل", "en": "Petrol or diesel?", "ar": "بنزين ولا ديزل؟"},
+    {"who": "أنت", "en": "Petrol, please. Twenty litres.", "ar": "بنزين، بالله. عشرين لتر."},
+    {"who": "العامل", "en": "Your tyres are low. Do you want me to check them?", "ar": "عجلاتك ناقصين هوا. تحب نتأكد منهم؟"},
+    {"who": "أنت", "en": "Yes, please. And I am going to wash the car after.", "ar": "أي، بالله. وبعدها بمشي نغسل الكرهبة."}
+  ],
+  "tip": "«the tank was empty» = التنكة كانت فاضية. و«litres of petrol» = لترات بنزين."
+},
+{
+  "id": "laundry",
+  "title": "في المغسلة",
+  "level": "A2",
+  "words": [
+    {"en": "stain", "ar": "بقعة", "said": "سْتَين", "ex": "There was a stain on the shirt.", "exAr": "كانت فيه بقعة على القميص."},
+    {"en": "iron", "ar": "يكوي", "said": "آيَرْن", "ex": "Can you iron this shirt?", "exAr": "تقدر تكوي القميص هذا؟"},
+    {"en": "pick up", "ar": "ياخد", "said": "بِيك أَب", "ex": "I am going to pick them up at six.", "exAr": "بمشي ناخدهم الساعة ستة."},
+    {"en": "ready", "ar": "جاهز", "said": "رِيدِي", "ex": "Are they ready now?", "exAr": "جاهزين توا؟"},
+    {"en": "shirt", "ar": "قميص", "said": "شِيرْت", "ex": "I left three shirts.", "exAr": "خليت ثلاثة قمصان."},
+    {"en": "wash", "ar": "غسيل", "said": "وَاش", "ex": "We washed it twice.", "exAr": "غسلناه مرتين."}
+  ],
+  "sentences": [
+    {"en": "I left three shirts last Monday.", "ar": "خليت ثلاثة قمصان الاثنين اللي فات."},
+    {"en": "There was a stain on the white shirt.", "ar": "كانت فيه بقعة على القميص الأبيض."},
+    {"en": "The other shop was cheaper but slower.", "ar": "المحل الثاني كان أرخص بس أبطأ."},
+    {"en": "I am going to pick them up at six.", "ar": "بمشي ناخدهم الساعة ستة."},
+    {"en": "Are they ready now?", "ar": "جاهزين توا؟"}
+  ],
+  "dialogue": [
+    {"who": "العامل", "en": "When did you leave the shirts?", "ar": "إمتى خليت القمصان؟"},
+    {"who": "أنت", "en": "Last Monday. There was a stain on the white one.", "ar": "الاثنين اللي فات. كانت فيه بقعة على الأبيض."},
+    {"who": "العامل", "en": "We washed it twice. It is ready now.", "ar": "غسلناه مرتين. جاهز توا."},
+    {"who": "أنت", "en": "Good. I am going to pick them up at six.", "ar": "مليح. بمشي ناخدهم الساعة ستة."}
+  ],
+  "tip": "«pick up» = تاخد الحاجة بعد ما تتجهز. و«last Monday» و«twice» علامات ماضي."
+},
+{
+  "id": "post-office",
+  "title": "في مكتب البريد",
+  "level": "A2",
+  "words": [
+    {"en": "parcel", "ar": "طرد", "said": "بَاغْسِل", "ex": "I sent a parcel last week.", "exAr": "بعثت طرد الأسبوع اللي فات."},
+    {"en": "weight", "ar": "الوزن", "said": "وِيت", "ex": "The weight is two kilos.", "exAr": "الوزن كيلوين."},
+    {"en": "express", "ar": "سريع", "said": "إِكْسْبْرِس", "ex": "Express delivery is faster.", "exAr": "التوصيل السريع أسرع."},
+    {"en": "delivery", "ar": "التوصيل", "said": "دِلِيفَرِي", "ex": "Delivery takes three days.", "exAr": "التوصيل ياخد ثلاثة أيام."},
+    {"en": "stamp", "ar": "طابع", "said": "سْتَامْب", "ex": "I need three stamps.", "exAr": "نحتاج ثلاثة طوابع."},
+    {"en": "address", "ar": "العنوان", "said": "أَدْرِس", "ex": "I wrote the address on the box.", "exAr": "كتبت العنوان على الكرتونة."}
+  ],
+  "sentences": [
+    {"en": "I sent a parcel to Benghazi last week.", "ar": "بعثت طرد لبنغازي الأسبوع اللي فات."},
+    {"en": "The parcel was heavier than I thought.", "ar": "الطرد كان أثقل من ما توقعت."},
+    {"en": "Express delivery is faster but more expensive.", "ar": "التوصيل السريع أسرع بس أغلى."},
+    {"en": "I wrote the address on the box.", "ar": "كتبت العنوان على الكرتونة."},
+    {"en": "I am going to buy three stamps.", "ar": "بمشي نشري ثلاثة طوابع."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "What is in the parcel?", "ar": "شنو في الطرد؟"},
+    {"who": "أنت", "en": "Books. I sent one last week too.", "ar": "كتب. بعثت واحد الأسبوع اللي فات زادة."},
+    {"who": "الموظف", "en": "It is two kilos. Express is faster, but it costs more.", "ar": "كيلوين. السريع أسرع، بس يكلّف أكثر."},
+    {"who": "أنت", "en": "Normal is fine. I am going to pay now.", "ar": "العادي مليح. بمشي نخلص توا."}
+  ],
+  "tip": "«heavier than I thought» = أثقل من ما توقعت. و«express» أسرع وأغلى من العادي."
+},
+{
+  "id": "bank",
+  "title": "في البنك",
+  "level": "A2",
+  "words": [
+    {"en": "account", "ar": "حساب", "said": "أَكَاوْنْت", "ex": "I opened an account last year.", "exAr": "حلّيت حساب العام اللي فات."},
+    {"en": "withdraw", "ar": "يسحب", "said": "وِيثْدْرُو", "ex": "I withdrew two hundred dinars.", "exAr": "سحبت ميتين دينار."},
+    {"en": "deposit", "ar": "يودع", "said": "دِبُوزِت", "ex": "I am going to deposit the money.", "exAr": "بمشي نودع الفلوس."},
+    {"en": "exchange", "ar": "صرف", "said": "إِكْسْتْشِينْج", "ex": "Where can I exchange dollars?", "exAr": "وين نقدر نصرف دولارات؟"},
+    {"en": "receipt", "ar": "وصل", "said": "رِيسِيت", "ex": "Keep the receipt.", "exAr": "حفظ الوصل."},
+    {"en": "card", "ar": "كارت", "said": "كَاغْد", "ex": "Do you have your card?", "exAr": "عندك الكارت؟"}
+  ],
+  "sentences": [
+    {"en": "I opened an account last year.", "ar": "حلّيت حساب العام اللي فات."},
+    {"en": "I withdrew two hundred dinars yesterday.", "ar": "سحبت ميتين دينار البارح."},
+    {"en": "The exchange rate was better last week.", "ar": "سعر الصرف كان أحسن الأسبوع اللي فات."},
+    {"en": "I am going to deposit the money on Sunday.", "ar": "بمشي نودع الفلوس يوم الأحد."},
+    {"en": "This queue is shorter than the other one.", "ar": "الصف هذا أقصر من الثاني."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "Good morning. What do you need?", "ar": "صباح الخير. شنو تحتاج؟"},
+    {"who": "أنت", "en": "I want to withdraw two hundred dinars.", "ar": "نحب نسحب ميتين دينار."},
+    {"who": "الموظف", "en": "Do you have your card?", "ar": "عندك الكارت؟"},
+    {"who": "أنت", "en": "Yes. And I am going to exchange some dollars after.", "ar": "أي. وبعدها بمشي نصرف شوية دولارات."}
+  ],
+  "tip": "«withdraw» = تسحب، «deposit» = تودع، و«exchange rate» = سعر الصرف."
+},
+{
+  "id": "mechanic",
+  "title": "عند الميكانيكي",
+  "level": "A2",
+  "words": [
+    {"en": "engine", "ar": "محرك", "said": "إِنْجِن", "ex": "He checked the engine.", "exAr": "تأكد من المحرك."},
+    {"en": "brakes", "ar": "فرامل", "said": "بْرِيكْس", "ex": "The brakes were old.", "exAr": "الفرامل كانوا قدام."},
+    {"en": "repair", "ar": "تصليح", "said": "رِبِير", "ex": "The repair took two days.", "exAr": "التصليح خد يومين."},
+    {"en": "battery", "ar": "بطارية", "said": "بَاتَرِي", "ex": "The battery was old.", "exAr": "البطارية كانت قديمة."},
+    {"en": "noise", "ar": "حسّة", "said": "نُويْز", "ex": "There was a strange noise.", "exAr": "كانت فيه حسّة غريبة."},
+    {"en": "cost", "ar": "يكلّف", "said": "كُوسْت", "ex": "It cost more than I expected.", "exAr": "كلّف أكثر من ما توقعت."}
+  ],
+  "sentences": [
+    {"en": "There was a strange noise last week.", "ar": "كانت فيه حسّة غريبة الأسبوع اللي فات."},
+    {"en": "The mechanic checked the engine and the brakes.", "ar": "الميكانيكي تأكد من المحرك والفرامل."},
+    {"en": "The battery was old, so he changed it.", "ar": "البطارية كانت قديمة، فبدّلها."},
+    {"en": "The repair cost more than I expected.", "ar": "التصليح كلّف أكثر من ما توقعت."},
+    {"en": "I am going to bring the car back on Thursday.", "ar": "بمشي نرجّع الكرهبة الخميس."}
+  ],
+  "dialogue": [
+    {"who": "الميكانيكي", "en": "What is the problem?", "ar": "شنو المشكلة؟"},
+    {"who": "أنت", "en": "There was a noise when I used the brakes.", "ar": "كانت فيه حسّة وقت ما استعملت الفرامل."},
+    {"who": "الميكانيكي", "en": "The brakes were old. I changed them and the battery.", "ar": "الفرامل كانوا قدام. بدّلتهم وبدّلت البطارية."},
+    {"who": "أنت", "en": "How much did it cost?", "ar": "كم كلّف؟"}
+  ],
+  "tip": "«It cost more than I expected» = كلّف أكثر من ما توقعت. و«changed them» = بدّلتهم."
+}
+]

@@ -1,0 +1,472 @@
+[
+ {
+  "id": "phone-shop",
+  "title": "شراء تليفون",
+  "level": "A2",
+  "words": [
+   {
+    "en": "warranty",
+    "ar": "ضمان",
+    "said": "وُورَنْتِي",
+    "ex": "The warranty was for one year.",
+    "exAr": "الضمان كان سنة."
+   },
+   {
+    "en": "charger",
+    "ar": "شاحن",
+    "said": "تْشَاغْجَر",
+    "ex": "I lost the charger.",
+    "exAr": "ضيّعت الشاحن."
+   },
+   {
+    "en": "screen",
+    "ar": "شاشة",
+    "said": "سْكْرِين",
+    "ex": "The screen broke last year.",
+    "exAr": "الشاشة خربت العام اللي فات."
+   },
+   {
+    "en": "memory",
+    "ar": "ذاكرة",
+    "said": "مِمُورِي",
+    "ex": "This phone has more memory.",
+    "exAr": "التليفون هذا فيه ذاكرة أكبر."
+   },
+   {
+    "en": "used",
+    "ar": "مستعمل",
+    "said": "يُوزْد",
+    "ex": "I do not want a used phone.",
+    "exAr": "ما نحبش تليفون مستعمل."
+   },
+   {
+    "en": "price",
+    "ar": "السعر",
+    "said": "بْرَايْس",
+    "ex": "The price was higher last month.",
+    "exAr": "السعر كان أعلى الشهر اللي فات."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I bought a phone here last year.",
+    "ar": "شريت تليفون من هنا العام اللي فات."
+   },
+   {
+    "en": "The screen broke, so I changed it.",
+    "ar": "الشاشة خربت، فبدّلتها."
+   },
+   {
+    "en": "This one has more memory than the other one.",
+    "ar": "هذا فيه ذاكرة أكثر من الثاني."
+   },
+   {
+    "en": "Is the warranty for one year?",
+    "ar": "الضمان سنة؟"
+   },
+   {
+    "en": "I am going to pay by card.",
+    "ar": "بمشي نخلص بالكارت."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "البائع",
+    "en": "Are you looking for a new phone?",
+    "ar": "تدوّر على تليفون جديد؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. Not used, and with a warranty.",
+    "ar": "أي. مش مستعمل، وفيه ضمان."
+   },
+   {
+    "who": "البائع",
+    "en": "This one has more memory. The price is higher.",
+    "ar": "هذا فيه ذاكرة أكثر. بس السعر أعلى."
+   },
+   {
+    "who": "أنت",
+    "en": "How long is the warranty? I am going to pay by card.",
+    "ar": "الضمان قدّاش؟ بمشي نخلص بالكارت."
+   }
+  ],
+  "tip": "«How long is the warranty?» = الضمان قدّاش؟ و«more memory» و«higher» مقارنة."
+ },
+ {
+  "id": "emergency",
+  "title": "في الطوارئ",
+  "level": "A2",
+  "words": [
+   {
+    "en": "ambulance",
+    "ar": "إسعاف",
+    "said": "أَمْبْيُولَنْس",
+    "ex": "We called an ambulance.",
+    "exAr": "طلبنا إسعاف."
+   },
+   {
+    "en": "bleeding",
+    "ar": "ينزّف",
+    "said": "بْلِيدِنْغ",
+    "ex": "He was bleeding from his hand.",
+    "exAr": "كان ينزّف من إيده."
+   },
+   {
+    "en": "urgent",
+    "ar": "مستعجل",
+    "said": "أُوغْجِنْت",
+    "ex": "It was urgent.",
+    "exAr": "كان مستعجل."
+   },
+   {
+    "en": "accident",
+    "ar": "حادث",
+    "said": "أَكْسِدِنْت",
+    "ex": "There was an accident near the market.",
+    "exAr": "كان فيه حادث حدا السوق."
+   },
+   {
+    "en": "police",
+    "ar": "شرطة",
+    "said": "بُولِيس",
+    "ex": "The police came quickly.",
+    "exAr": "الشرطة جات بسرعة."
+   },
+   {
+    "en": "hospital",
+    "ar": "مستشفى",
+    "said": "هُوسْبِيتَل",
+    "ex": "The hospital is closer than the clinic.",
+    "exAr": "المستشفى أقرب من العيادة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "There was an accident near the market.",
+    "ar": "كان فيه حادث حدا السوق."
+   },
+   {
+    "en": "We called an ambulance ten minutes ago.",
+    "ar": "طلبنا إسعاف قبل عشر دقايق."
+   },
+   {
+    "en": "He was bleeding from his hand.",
+    "ar": "كان ينزّف من إيده."
+   },
+   {
+    "en": "The hospital is closer than the clinic.",
+    "ar": "المستشفى أقرب من العيادة."
+   },
+   {
+    "en": "I am going to call the police now.",
+    "ar": "بمشي نكلم الشرطة توا."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "What happened?",
+    "ar": "شنو صار؟"
+   },
+   {
+    "who": "أنت",
+    "en": "There was an accident. A man was bleeding.",
+    "ar": "كان فيه حادث. راجل كان ينزّف."
+   },
+   {
+    "who": "الموظف",
+    "en": "Did you call an ambulance?",
+    "ar": "طلبتوا إسعاف؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes, ten minutes ago. They are going to take him to the hospital.",
+    "ar": "أي، قبل عشر دقايق. بمشي ياخدوه للمستشفى."
+   }
+  ],
+  "tip": "«Call an ambulance» = طلب إسعاف. و«He was bleeding» ماضي مستمر — حاجة كانت قاعدة تصير."
+ },
+ {
+  "id": "passport-control",
+  "title": "في الجوازات",
+  "level": "A2",
+  "words": [
+   {
+    "en": "passport",
+    "ar": "جواز",
+    "said": "بَاسْبُوغْت",
+    "ex": "I gave him my passport.",
+    "exAr": "عطيته جوازي."
+   },
+   {
+    "en": "purpose",
+    "ar": "الغرض",
+    "said": "بَرْبَس",
+    "ex": "He asked about the purpose of my visit.",
+    "exAr": "سألني على غرض الزيارة."
+   },
+   {
+    "en": "tourism",
+    "ar": "سياحة",
+    "said": "تُورِيزْم",
+    "ex": "I came for tourism.",
+    "exAr": "جيت للسياحة."
+   },
+   {
+    "en": "stay",
+    "ar": "إقامة",
+    "said": "سْتَي",
+    "ex": "I stayed two weeks last time.",
+    "exAr": "قعدت أسبوعين المرة اللي فاتت."
+   },
+   {
+    "en": "return ticket",
+    "ar": "تذكرة رجوع",
+    "said": "رِيتَرْن تِيكِت",
+    "ex": "Do I need a return ticket?",
+    "exAr": "نحتاج تذكرة رجوع؟"
+   },
+   {
+    "en": "luggage",
+    "ar": "شنطة",
+    "said": "لَاغِجْ",
+    "ex": "My luggage was heavier this time.",
+    "exAr": "شنطتي كانت أثقل المرة هذه."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I gave him my passport.",
+    "ar": "عطيته جوازي."
+   },
+   {
+    "en": "I stayed two weeks last time.",
+    "ar": "قعدت أسبوعين المرة اللي فاتت."
+   },
+   {
+    "en": "My luggage was heavier than this time.",
+    "ar": "شنطتي كانت أثقل من المرة هذه."
+   },
+   {
+    "en": "I am going to stay for ten days.",
+    "ar": "بمشي نقعد عشرة أيام."
+   },
+   {
+    "en": "Do I need a return ticket?",
+    "ar": "نحتاج تذكرة رجوع؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Passport, please. What is the purpose of your visit?",
+    "ar": "الجواز، بالله. شنو غرض الزيارة؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Tourism. I am going to stay for ten days.",
+    "ar": "سياحة. بمشي نقعد عشرة أيام."
+   },
+   {
+    "who": "الموظف",
+    "en": "Do you have a return ticket?",
+    "ar": "عندك تذكرة رجوع؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. I bought it last week.",
+    "ar": "أي. شريتها الأسبوع اللي فات."
+   }
+  ],
+  "tip": "«purpose of your visit» = غرض الزيارة. و«I bought it last week» ماضي بسيط."
+ },
+ {
+  "id": "book-flight",
+  "title": "حجز تذكرة",
+  "level": "A2",
+  "words": [
+   {
+    "en": "flight",
+    "ar": "رحلة",
+    "said": "فْلايْت",
+    "ex": "I booked a flight last night.",
+    "exAr": "حجزت رحلة البارح بالليل."
+   },
+   {
+    "en": "one way",
+    "ar": "ذهاب فقط",
+    "said": "وَن وِي",
+    "ex": "I want a one way ticket.",
+    "exAr": "نحب تذكرة ذهاب فقط."
+   },
+   {
+    "en": "departure",
+    "ar": "المغادرة",
+    "said": "دِبَاغْتْشَر",
+    "ex": "The departure was delayed an hour.",
+    "exAr": "المغادرة تأخرت ساعة."
+   },
+   {
+    "en": "seat",
+    "ar": "كرسي",
+    "said": "سِيت",
+    "ex": "Can I choose a window seat?",
+    "exAr": "نقدر نختار كرسي حدا الشباك؟"
+   },
+   {
+    "en": "baggage",
+    "ar": "عفش",
+    "said": "بَاغِج",
+    "ex": "I am going to take one bag only.",
+    "exAr": "بمشي ناخد شنطة وحدة بس."
+   },
+   {
+    "en": "confirm",
+    "ar": "يأكد",
+    "said": "كُنْفِيرْم",
+    "ex": "They confirmed the booking by email.",
+    "exAr": "أكدوا الحجز بالإيميل."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I booked a flight last night.",
+    "ar": "حجزت رحلة البارح بالليل."
+   },
+   {
+    "en": "The morning flight was cheaper.",
+    "ar": "رحلة الصباح كانت أرخص."
+   },
+   {
+    "en": "I am going to take one bag only.",
+    "ar": "بمشي ناخد شنطة وحدة بس."
+   },
+   {
+    "en": "Can I choose a window seat?",
+    "ar": "نقدر نختار كرسي حدا الشباك؟"
+   },
+   {
+    "en": "The departure was delayed an hour.",
+    "ar": "المغادرة تأخرت ساعة."
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "One way or return?",
+    "ar": "ذهاب ولا ذهاب ورجوع؟"
+   },
+   {
+    "who": "أنت",
+    "en": "One way, please. I booked last night.",
+    "ar": "ذهاب فقط، بالله. حجزت البارح بالليل."
+   },
+   {
+    "who": "الموظف",
+    "en": "Do you want a window seat?",
+    "ar": "تحب كرسي حدا الشباك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "Yes. And I am going to take one bag only.",
+    "ar": "أي. وبمشي ناخد شنطة وحدة بس."
+   }
+  ],
+  "tip": "«one way» = ذهاب فقط، و«return» = ذهاب ورجوع. و«window seat» = كرسي حدا الشباك."
+ },
+ {
+  "id": "hotel-complaint",
+  "title": "شكوى في الفندق",
+  "level": "A2",
+  "words": [
+   {
+    "en": "complain",
+    "ar": "يشتكي",
+    "said": "كَمْبْلِين",
+    "ex": "I complained at the reception.",
+    "exAr": "شكيت في الاستقبال."
+   },
+   {
+    "en": "noise",
+    "ar": "حسّة",
+    "said": "نُويْز",
+    "ex": "There was a lot of noise last night.",
+    "exAr": "كانت فيه حسّة هلبا البارح بالليل."
+   },
+   {
+    "en": "air conditioner",
+    "ar": "مكيّف",
+    "said": "إِير كُنْدِيشِنَر",
+    "ex": "The air conditioner was not working.",
+    "exAr": "المكيّف ما كانش خدّام."
+   },
+   {
+    "en": "clean",
+    "ar": "نظيف",
+    "said": "كْلِين",
+    "ex": "The room was not clean.",
+    "exAr": "الغرفة ما كانتش نظيفة."
+   },
+   {
+    "en": "refund",
+    "ar": "ترجيع الفلوس",
+    "said": "رِيفَنْد",
+    "ex": "Can I get a refund?",
+    "exAr": "نقدر ناخد فلوسي؟"
+   },
+   {
+    "en": "change",
+    "ar": "يبدّل",
+    "said": "تْشِينْج",
+    "ex": "They changed my room.",
+    "exAr": "بدّلولي الغرفة."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I complained at the reception last night.",
+    "ar": "شكيت في الاستقبال البارح بالليل."
+   },
+   {
+    "en": "The air conditioner was not working.",
+    "ar": "المكيّف ما كانش خدّام."
+   },
+   {
+    "en": "The room was not clean.",
+    "ar": "الغرفة ما كانتش نظيفة."
+   },
+   {
+    "en": "I am going to ask for another room.",
+    "ar": "بمشي نطلب غرفة ثانية."
+   },
+   {
+    "en": "Can I get a refund for one night?",
+    "ar": "نقدر ناخد فلوس ليلة وحدة؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "الموظف",
+    "en": "Can I help you?",
+    "ar": "نقدر نعاونك؟"
+   },
+   {
+    "who": "أنت",
+    "en": "I complained last night. The air conditioner was not working.",
+    "ar": "شكيت البارح بالليل. المكيّف ما كانش خدّام."
+   },
+   {
+    "who": "الموظف",
+    "en": "Sorry. We are going to change your room now.",
+    "ar": "معلش. بمشي نبدّلولك الغرفة توا."
+   },
+   {
+    "who": "أنت",
+    "en": "Thank you. And can I get a refund for one night?",
+    "ar": "شكراً. ونقدر ناخد فلوس ليلة وحدة؟"
+   }
+  ],
+  "tip": "«I complained» = شكيت. و«not working» أنعم من «broken» في الشكوى."
+ }
+]

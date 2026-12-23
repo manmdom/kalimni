@@ -1,0 +1,110 @@
+[
+{
+  "id": "airport",
+  "title": "في المطار",
+  "level": "A2",
+  "words": [
+    {"en": "boarding pass", "ar": "بوردنغ باس", "said": "بُورْدِنْغ بَاس", "ex": "I showed my boarding pass at the gate.", "exAr": "ورّيت بوردنغ باسي على البوابة."},
+    {"en": "luggage", "ar": "شنطة", "said": "لَاغِجْ", "ex": "My luggage did not arrive.", "exAr": "شنطتي ما وصلتش."},
+    {"en": "delayed", "ar": "متأخرة", "said": "دِلَايِدْ", "ex": "The flight was delayed two hours.", "exAr": "الطيارة تأخرت ساعتين."},
+    {"en": "gate", "ar": "بوابة", "said": "غِيتْ", "ex": "Which gate is boarding now?", "exAr": "أي بوابة تسجّل توا؟"},
+    {"en": "lost and found", "ar": "مكتب المفقودات", "said": "لُوسْت أَنْدْ فَاوْنْدْ", "ex": "I went to lost and found.", "exAr": "مشيت لمكتب المفقودات."},
+    {"en": "claim tag", "ar": "ورقة الشنطة", "said": "كْلِيمْ تَاغْ", "ex": "Did you keep your claim tag?", "exAr": "حفظت ورقة الشنطة؟"}
+  ],
+  "sentences": [
+    {"en": "My flight was delayed two hours.", "ar": "طيارتي تأخرت ساعتين."},
+    {"en": "My luggage did not arrive at the belt.", "ar": "شنطتي ما وصلتش على السير."},
+    {"en": "I am going to report it at lost and found.", "ar": "بمشي نمشي نسجّلها في مكتب المفقودات."},
+    {"en": "The queue was longer than yesterday.", "ar": "الصف كان أطول من أمس."},
+    {"en": "I am waiting at gate four now.", "ar": "نستنى في البوابة أربعة توا."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "Good morning. What happened?", "ar": "صباح الخير. شنو صار؟"},
+    {"who": "أنت", "en": "My luggage did not come. I was at the belt for an hour.", "ar": "شنطتي ما جاتش. قعدت على السير ساعة."},
+    {"who": "الموظف", "en": "Do you have your claim tag?", "ar": "عندك ورقة الشنطة؟"},
+    {"who": "أنت", "en": "Yes. I am going to report it now.", "ar": "أي. بمشي نسجّلها توا."}
+  ],
+  "tip": "«I was at the belt for an hour» — الماضي البسيط مع مدة. و«I am going to report it» تعني «بمشي نسجّلها»، مش «رايح أسجّل» الحين."
+},
+{
+  "id": "doctor",
+  "title": "عند الدكتور",
+  "level": "A2",
+  "words": [
+    {"en": "appointment", "ar": "موعد", "said": "أَبُويْنْتْمِنْت", "ex": "I made an appointment yesterday.", "exAr": "خدت موعد أمس."},
+    {"en": "fever", "ar": "حرارة", "said": "فِيفَر", "ex": "I had a fever last night.", "exAr": "كانت عندي حرارة البارح بالليل."},
+    {"en": "pain", "ar": "وجع", "said": "بِين", "ex": "The pain started two days ago.", "exAr": "الوجع بدا من يومين."},
+    {"en": "prescription", "ar": "ورقة الدوا", "said": "بْرِسْكْرِبْشِن", "ex": "He wrote a prescription for me.", "exAr": "كتب لي ورقة دوا."},
+    {"en": "medicine", "ar": "دوا", "said": "مِيدِسِن", "ex": "I am going to take this medicine after food.", "exAr": "بناخد الدوا هذا بعد الأكل."},
+    {"en": "pharmacy", "ar": "صيدلية", "said": "فَاغْمَسِي", "ex": "The pharmacy was closed yesterday.", "exAr": "الصيدلية كانت مسكّرة البارح."}
+  ],
+  "sentences": [
+    {"en": "I had a fever last night.", "ar": "كانت عندي حرارة البارح بالليل."},
+    {"en": "The pain started two days ago.", "ar": "الوجع بدا من يومين."},
+    {"en": "I am going to take one pill after food.", "ar": "بناخد حبة وحدة بعد الأكل."},
+    {"en": "This pharmacy is closer than the one near my house.", "ar": "الصيدلية هذه أقرب من اللي حدا داري."},
+    {"en": "I was at the clinic last week too.", "ar": "كنت في العيادة الأسبوع اللي فات زادة."}
+  ],
+  "dialogue": [
+    {"who": "الدكتور", "en": "Good morning. What is the problem?", "ar": "صباح الخير. شنو المشكلة؟"},
+    {"who": "أنت", "en": "I had a headache yesterday, and now I have a fever.", "ar": "كان عندي وجع في راسي البارح، وتوا عندي حرارة."},
+    {"who": "الدكتور", "en": "Did you take any medicine?", "ar": "خديت أي دوا؟"},
+    {"who": "أنت", "en": "No. I am going to buy the prescription now.", "ar": "لا. بمشي نشري الدوا توا."}
+  ],
+  "tip": "«since» للمدة («I had a headache since morning»)، و«ago» للماضي («two days ago»). الدكتور يسألك «Any allergies?» يعني «عندك حساسية؟»."
+},
+{
+  "id": "hotel",
+  "title": "في الفندق",
+  "level": "A2",
+  "words": [
+    {"en": "reservation", "ar": "حجز", "said": "رِزَافِيشِن", "ex": "I made a reservation last week.", "exAr": "حجزت الأسبوع اللي فات."},
+    {"en": "key", "ar": "مفتاح", "said": "كِي", "ex": "I lost my key yesterday.", "exAr": "ضيّعت مفتاحي البارح."},
+    {"en": "breakfast", "ar": "فطور", "said": "بْرِيكْفَسْت", "ex": "Breakfast is from seven to ten.", "exAr": "الفطور من سبعة لعشرة."},
+    {"en": "checkout", "ar": "الخروج", "said": "تْشِيكْ أَوْت", "ex": "I am going to check out at eleven.", "exAr": "بمشي نخرج الساعة حداش."},
+    {"en": "wifi", "ar": "واي فاي", "said": "وَايْ فَاي", "ex": "The wifi was not working yesterday.", "exAr": "الواي فاي ما كانش خدّام البارح."},
+    {"en": "floor", "ar": "طابق", "said": "فْلُوغ", "ex": "My room was on the third floor.", "exAr": "غرفتي كانت في الطابق الثالث."}
+  ],
+  "sentences": [
+    {"en": "I booked a room last week.", "ar": "حجزت غرفة الأسبوع اللي فات."},
+    {"en": "The room was smaller than the photo.", "ar": "الغرفة كانت أصغر من الصورة."},
+    {"en": "I am going to check out at eleven.", "ar": "بمشي نخرج الساعة حداش."},
+    {"en": "Is breakfast included?", "ar": "الفطور داخل في السعر؟"},
+    {"en": "The wifi was not working yesterday.", "ar": "الواي فاي ما كانش خدّام البارح."}
+  ],
+  "dialogue": [
+    {"who": "الموظف", "en": "Good evening. Do you have a reservation?", "ar": "مسا الخير. عندك حجز؟"},
+    {"who": "أنت", "en": "Yes, I booked it last week. Two nights.", "ar": "أي، حجزته الأسبوع اللي فات. ليلتين."},
+    {"who": "الموظف", "en": "Your room is on the third floor.", "ar": "غرفتك في الطابق الثالث."},
+    {"who": "أنت", "en": "Is breakfast included? And what time is checkout?", "ar": "الفطور داخل؟ وإمتى الخروج؟"}
+  ],
+  "tip": "«Is breakfast included?» أهم سؤال في الفندق — و«included» تعني «داخل في السعر». و«for two nights» تعني «ليلتين»."
+},
+{
+  "id": "pharmacy",
+  "title": "في الصيدلية",
+  "level": "A2",
+  "words": [
+    {"en": "headache", "ar": "وجع راس", "said": "هِيدِيك", "ex": "I had a headache since morning.", "exAr": "عندي وجع في راسي من الصباح."},
+    {"en": "cough", "ar": "كحّة", "said": "كُوف", "ex": "I had a cough last week.", "exAr": "كانت عندي كحّة الأسبوع اللي فات."},
+    {"en": "allergy", "ar": "حساسية", "said": "أَلَاجِي", "ex": "I have an allergy to penicillin.", "exAr": "عندي حساسية من البنسلين."},
+    {"en": "pills", "ar": "حبوب", "said": "بِيلْز", "ex": "I am going to take two pills a day.", "exAr": "بناخد حبتين في اليوم."},
+    {"en": "dose", "ar": "الجرعة", "said": "دُوز", "ex": "This dose is stronger than the other one.", "exAr": "الجرعة هذه أقوى من الثانية."},
+    {"en": "prescription", "ar": "ورقة الدوا", "said": "بْرِسْكْرِبْشِن", "ex": "Do I need a prescription?", "exAr": "نحتاج ورقة دوا؟"}
+  ],
+  "sentences": [
+    {"en": "I had a cough last week.", "ar": "كانت عندي كحّة الأسبوع اللي فات."},
+    {"en": "I am allergic to penicillin.", "ar": "عندي حساسية من البنسلين."},
+    {"en": "I am going to take one pill a day.", "ar": "بناخد حبة في اليوم."},
+    {"en": "This dose is stronger than the other one.", "ar": "الجرعة هذه أقوى من الثانية."},
+    {"en": "Do I need a prescription for this?", "ar": "نحتاج ورقة دوا لهذا؟"}
+  ],
+  "dialogue": [
+    {"who": "الصيدلي", "en": "Can I help you?", "ar": "نقدر نعاونك؟"},
+    {"who": "أنت", "en": "I had a headache since morning, and I have a cough.", "ar": "عندي وجع في راسي من الصباح، وعندي كحّة."},
+    {"who": "الصيدلي", "en": "Are you allergic to anything?", "ar": "عندك حساسية من حاجة؟"},
+    {"who": "أنت", "en": "Yes, I am allergic to penicillin. I am going to take something else.", "ar": "أي، عندي حساسية من البنسلين. بناخد حاجة ثانية."}
+  ],
+  "tip": "«I am allergic to...» تعني «عندي حساسية من...». و«twice a day» = مرتين في اليوم، «after food» = بعد الأكل."
+}
+]

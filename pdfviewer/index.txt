@@ -1,0 +1,129 @@
+1:"$Sreact.fragment"
+2:I[5244,[],""]
+3:I[3866,[],""]
+7:I[7033,[],"ClientPageRoot"]
+8:I[3766,["448","static/chunks/448-b13611128869d4e6.js","125","static/chunks/app/pdfviewer/page-e8072a69e0d85d9f.js"],"default"]
+b:I[6213,[],"OutletBoundary"]
+d:I[6213,[],"MetadataBoundary"]
+f:I[6213,[],"ViewportBoundary"]
+11:I[4835,[],""]
+:HL["/kalimni/_next/static/css/e00fc5fedf99a141.css","style"]
+4:T4fe,(function(){
+  try{
+    var P=Promise;
+    if(P&&typeof P.withResolvers!=='function'){
+      P.withResolvers=function(){
+        var resolve,reject;
+        var promise=new P(function(res,rej){resolve=res;reject=rej});
+        return {promise:promise,resolve:resolve,reject:reject};
+      };
+    }
+  }catch(e){}
+  try{
+    if(typeof window.structuredClone!=='function'){
+      window.structuredClone=function(v){
+        if(v===null||typeof v!=='object') return v;
+        try{ return JSON.parse(JSON.stringify(v)); }catch(e){ return v; }
+      };
+    }
+  }catch(e){}
+  try{
+    if(!Array.prototype.at){
+      Object.defineProperty(Array.prototype,'at',{configurable:true,writable:true,value:function(n){
+        var len=this.length>>>0;var i=Math.trunc(n)||0;if(i<0)i+=len;return i<0||i>=len?undefined:this[i];
+      }});
+    }
+    if(!String.prototype.at){
+      Object.defineProperty(String.prototype,'at',{configurable:true,writable:true,value:function(n){
+        var s=String(this);var len=s.length;var i=Math.trunc(n)||0;if(i<0)i+=len;return i<0||i>=len?undefined:s.charAt(i);
+      }});
+    }
+  }catch(e){}
+  try{
+    if(typeof Object.hasOwn!=='function'){
+      Object.hasOwn=function(o,k){ return Object.prototype.hasOwnProperty.call(o,k); };
+    }
+  }catch(e){}
+})();5:Tc2b,(function(){
+  var AFTER=14000;
+  function line(parent,tag,str,style){
+    var el=document.createElement(tag);
+    el.textContent=str;
+    if(style) el.setAttribute('style',style);
+    parent.appendChild(el);
+    return el;
+  }
+  function show(){
+    try{
+      if(document.getElementById('boot-fail')||!document.body) return;
+      var D=window.__kalimniDiag||{errs:[],failed:[]};
+      var box=document.createElement('div');
+      box.id='boot-fail';
+      box.setAttribute('role','alert');
+      box.setAttribute('style','position:fixed;inset:0;z-index:99999;background:#f7f8fc;color:#182033;font:14px/1.8 system-ui,Arial;padding:22px;overflow:auto;direction:rtl;display:flex;align-items:center;justify-content:center');
+      var card=document.createElement('div');
+      card.setAttribute('style','max-width:420px;width:100%;background:#fff;border:1px solid #e9ebf2;border-radius:16px;padding:20px;text-align:center;box-shadow:0 12px 30px #18203314');
+      box.appendChild(card);
+      line(card,'div','كَلِّمْني','font-weight:700;font-size:20px;color:#5145d8;margin:0 0 10px');
+      line(card,'h3','التطبيق ما قدرش يفتح','margin:0 0 6px;font-size:17px');
+      line(card,'p','صار خطأ وقت التحميل. عاود المحاولة، وإذا تكرّرت المشكلة سكّر الصفحة وافتحها من جديد.','margin:0 0 14px;font-size:13px;color:#6b6685');
+      var again=document.createElement('button');
+      again.textContent='عاود المحاولة';
+      again.setAttribute('style','border:0;border-radius:12px;background:#5145d8;color:#fff;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer');
+      again.onclick=function(){ try{ location.reload(); }catch(e){} };
+      card.appendChild(again);
+      var det=document.createElement('details');
+      det.setAttribute('style','margin-top:16px;text-align:start;font-size:11px;color:#6b6685');
+      line(det,'summary','التفاصيل','cursor:pointer');
+      line(det,'pre',(D.errs||[]).slice(0,6).join('\n')||'مافيش أخطاء مسجّلة','white-space:pre-wrap;background:#f7f8fc;border-radius:8px;padding:8px;margin:6px 0;direction:ltr;text-align:left;word-break:break-word');
+      line(det,'pre',((D.failed||[]).slice(0,10)).join('\n')||'مافيش ملفات فاشلة','white-space:pre-wrap;background:#f7f8fc;border-radius:8px;padding:8px;margin:0;direction:ltr;text-align:left;word-break:break-all');
+      card.appendChild(det);
+      document.body.appendChild(box);
+      // if the app does come up late, take the message away again
+      var tries=0;
+      var t=setInterval(function(){
+        tries++;
+        try{ if(document.querySelector('.app')){ clearInterval(t); if(box.parentNode) box.parentNode.removeChild(box); } }catch(e){}
+        if(tries>80) clearInterval(t);
+      },1500);
+    }catch(e){}
+  }
+  try{
+    window.__kalimniRecover=show;
+    setTimeout(function(){
+      try{
+        if(document.querySelector('.app')) return;
+        if(document.querySelector('[data-nf]')) return;
+        show();
+      }catch(e){}
+    },AFTER);
+  }catch(e){}
+})();6:T434,(function(){
+  try{
+    if(false){
+      // the app has no service worker at all: an old one left in the webview cache served stale
+      // pages and froze every launch after the first. Clear whatever an earlier build left behind.
+      if('serviceWorker' in navigator){
+        navigator.serviceWorker.getRegistrations().then(function(rs){
+          rs.forEach(function(r){ try{ r.unregister(); }catch(e){} });
+          try{ console.log('[KALIMNI sw] '+rs.length+' registrations, unregistered'); }catch(e){}
+        }).catch(function(){});
+      }
+      if(window.caches&&caches.keys){
+        caches.keys().then(function(ks){
+          ks.forEach(function(k){ try{ caches.delete(k); }catch(e){} });
+          try{ console.log('[KALIMNI caches] '+ks.length+' cleared'); }catch(e){}
+        }).catch(function(){});
+      }
+    } else if('serviceWorker' in navigator){
+      window.addEventListener('load',function(){
+        navigator.serviceWorker.register('/kalimni/sw.js',{scope:'/kalimni/',updateViaCache:'none'}).catch(function(){});
+      });
+    }
+  }catch(e){}
+})();0:{"P":null,"b":"OvTmuT9XAX0e8fBDuOhC0","p":"/kalimni","c":["","pdfviewer",""],"i":false,"f":[[["",{"children":["pdfviewer",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kalimni/_next/static/css/e00fc5fedf99a141.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","children":["$","body",null,{"className":"$undefined","children":[["$","div",null,{"id":"launch","className":"launch","aria-hidden":"true","children":["$","div",null,{"className":"launch-inner","children":[["$","div",null,{"className":"launch-word","children":"كَلِّمْني"}],["$","div",null,{"className":"launch-tag","children":"ENGLISH, YOUR WAY"}],["$","div",null,{"className":"launch-bar","children":["$","i",null,{}]}]]}]}],["$","$L2",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],["$","main",null,{"data-nf":"1","dir":"rtl","style":{"minHeight":"100vh","display":"grid","placeItems":"center","padding":"24px","background":"var(--bg)","color":"var(--ink)"},"children":["$","div",null,{"style":{"textAlign":"center","maxWidth":"420px"},"children":[["$","div",null,{"style":{"width":"64px","height":"64px","margin":"0 auto","borderRadius":"20px","background":"linear-gradient(145deg,#6459e6,#4438c3)","color":"#fff","display":"grid","placeItems":"center","fontSize":"30px","fontWeight":700,"boxShadow":"0 8px 20px rgba(81,69,216,.28)"},"children":"ك"}],["$","p",null,{"style":{"margin":"18px 0 0","fontSize":"12px","letterSpacing":"1px","color":"var(--muted)","fontFamily":"Inter, sans-serif"},"children":"404"}],["$","h1",null,{"style":{"margin":"6px 0 8px","fontSize":"23px","fontWeight":700},"children":"ما لقيناش الصفحة"}],["$","p",null,{"style":{"margin":"0 0 22px","fontSize":"13px","lineHeight":1.9,"color":"var(--muted)"},"children":"يمكن الرابط قديم ولا مكتوب بالغلط. كل دروسك وتقدمك مازالوا في مكانهم."}],["$","a",null,{"href":"/kalimni/","style":{"display":"inline-flex","alignItems":"center","justifyContent":"center","gap":"8px","minHeight":"46px","padding":"0 22px","borderRadius":"12px","background":"var(--primary)","color":"#fff","fontWeight":700,"fontSize":"13px","textDecoration":"none"},"children":"ارجع للرئيسية"}]]}]}]],"forbidden":"$undefined","unauthorized":"$undefined"}],false,["$","noscript",null,{"children":["$","div",null,{"style":{"position":"fixed","inset":0,"zIndex":99999,"background":"#f7f8fc","color":"#182033","font":"14px/1.8 system-ui,Arial","padding":"22px","direction":"rtl","display":"flex","alignItems":"center","justifyContent":"center","textAlign":"center"},"children":["$","div",null,{"style":{"maxWidth":420,"background":"#fff","border":"1px solid #e9ebf2","borderRadius":16,"padding":20},"children":[["$","div",null,{"style":{"fontWeight":700,"fontSize":20,"color":"#5145d8","marginBottom":10},"children":"كَلِّمْني"}],["$","h3",null,{"style":{"margin":"0 0 6px","fontSize":17},"children":"التطبيق يحتاج JavaScript"}],["$","p",null,{"style":{"margin":0,"fontSize":13,"color":"#6b6685"},"children":"فعّل JavaScript في المتصفح وعاود فتح الصفحة."}]]}]}]}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){\n  try{\n    var D={errs:[],failed:[],debug:/[?&]debug=1/.test(location.search)};\n    window.__kalimniDiag=D;\n    D.nlog=function(m){\n      if(!D.debug) return;\n      try{ window.KalimniNative&&window.KalimniNative.log&&window.KalimniNative.log(m); }catch(e){}\n      try{ console.log('[KALIMNI] '+m); }catch(e){}\n    };\n    window.addEventListener('error',function(e){\n      try{\n        var t=(e&&e.target&&(e.target.src||e.target.href))||'';\n        if(t){ D.failed.push(t); return; }\n        var m=(e&&e.message)||'error';\n        D.errs.push(m);\n        D.nlog('ERROR '+m+' @'+(e&&e.filename||'?')+':'+(e&&e.lineno||0));\n      }catch(_){}\n    },true);\n    window.addEventListener('unhandledrejection',function(e){\n      try{\n        var m='promise: '+((e&&e.reason&&(e.reason.message||e.reason))||'');\n        D.errs.push(m);\n        D.nlog('ERROR '+m);\n      }catch(_){}\n    });\n  }catch(e){}\n})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){\n  try{ if(/[?&]splash=1/.test(location.search)) document.documentElement.classList.add('keep-splash'); }catch(e){}\n})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){\n  function hide(){\n    try{\n      var l=document.getElementById('launch');\n      if(!l||!l.parentNode) return;\n      l.classList.add('launch-hide');\n      l.style.pointerEvents='none';\n      setTimeout(function(){ try{ if(l.parentNode) l.parentNode.removeChild(l); }catch(e){} },460);\n    }catch(e){}\n  }\n  try{\n    window.__kalimniHideSplash=hide;\n    if(/[?&]splash=1/.test(location.search)) return;\n    // never wait for the load event: one slow external file must not hold the splash\n    if(document.readyState!=='loading'){ setTimeout(hide,120); }\n    else { document.addEventListener('DOMContentLoaded',function(){ setTimeout(hide,120); }); }\n    setTimeout(hide,3000);\n    setTimeout(hide,8000);\n    if(window.requestAnimationFrame){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ setTimeout(hide,900); }); }); }\n  }catch(e){ try{ setTimeout(hide,0); }catch(_){} }\n})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){\n  try{\n    if(!/[?&]debug=1/.test(location.search)) return;\n    // resource log: which file is still loading when the app looks stuck (shows up in logcat)\n    function logRes(tag){\n      var done={};\n      performance.getEntriesByType('resource').forEach(function(r){done[r.name]=Math.round(r.duration)});\n      console.log('[KALIMNI '+tag+'] ready='+document.readyState+' resources='+Object.keys(done).length);\n      Object.keys(done).slice(0,80).forEach(function(k){console.log('[KALIMNI res] '+done[k]+'ms '+k)});\n      var slow=Object.keys(done).filter(function(k){return done[k]>1500});\n      if(slow.length)console.log('[KALIMNI slow] '+slow.join(' | '));\n    }\n    setTimeout(function(){logRes('t3')},3000);\n    setTimeout(function(){logRes('t8')},8000);\n  }catch(e){}\n})();"}}]]}]}]]}],{"children":["pdfviewer",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","segmentPath":["children","pdfviewer","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"Component":"$8","searchParams":{},"params":{},"promises":["$@9","$@a"]}],null,["$","$Lb",null,{"children":"$Lc"}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","hIUOY6Pg7zZiyc1tz91lS",{"children":[["$","$Ld",null,{"children":"$Le"}],["$","$Lf",null,{"children":"$L10"}],null]}]]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+9:{}
+a:{}
+10:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","1",{"name":"theme-color","content":"#f7f8fc"}]]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"كَلِّمْني | تعلّم الإنجليزية"}],["$","meta","2",{"name":"description","content":"تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية."}],["$","meta","3",{"name":"application-name","content":"كَلِّمْني"}],["$","link","4",{"rel":"manifest","href":"/kalimni/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","5",{"rel":"canonical","href":"https://manmdom.github.io/kalimni/"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"كَلِّمْني"}],["$","link","8",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","9",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","10",{"href":"/kalimni/splash/splash-1170x2532.png","media":"(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","11",{"href":"/kalimni/splash/splash-1284x2778.png","media":"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","12",{"href":"/kalimni/splash/splash-1284x2778.png","media":"(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","link","13",{"href":"/kalimni/splash/splash-1125x2436.png","media":"(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)","rel":"apple-touch-startup-image"}],["$","meta","14",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","15",{"property":"og:title","content":"كَلِّمْني | تعلّم الإنجليزية"}],["$","meta","16",{"property":"og:description","content":"تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية."}],["$","meta","17",{"property":"og:url","content":"https://manmdom.github.io/kalimni/"}],["$","meta","18",{"property":"og:site_name","content":"كَلِّمْني"}],["$","meta","19",{"property":"og:locale","content":"ar_LY"}],["$","meta","20",{"property":"og:image","content":"https://manmdom.github.io/kalimni/og-image.png"}],["$","meta","21",{"property":"og:image:width","content":"1200"}],["$","meta","22",{"property":"og:image:height","content":"630"}],["$","meta","23",{"property":"og:image:alt","content":"كَلِّمْني — تعلّم الإنجليزية"}],["$","meta","24",{"property":"og:type","content":"website"}],["$","meta","25",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","26",{"name":"twitter:title","content":"كَلِّمْني | تعلّم الإنجليزية"}],["$","meta","27",{"name":"twitter:description","content":"تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية."}],["$","meta","28",{"name":"twitter:image","content":"https://manmdom.github.io/kalimni/og-image.png"}],["$","link","29",{"rel":"icon","href":"/kalimni/icons/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","30",{"rel":"apple-touch-icon","href":"/kalimni/icons/apple-touch-icon-180.png","sizes":"180x180","type":"image/png"}]]
+c:null

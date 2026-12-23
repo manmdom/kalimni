@@ -665,7 +665,7 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
   const [freeBusy, setFreeBusy] = useState(false);
   const [freeErr, setFreeErr] = useState('');
 
-  const scenarios = (CONVERSATIONS as { scenarios: ConvScenario[] }).scenarios;
+  const scenarios = (CONVERSATIONS as unknown as { scenarios: ConvScenario[] }).scenarios;
   const scenario = scenarios.find((s) => s.id === scenarioId) || null;
   const node = scenario ? scenario.nodes[nodeId] : null;
 

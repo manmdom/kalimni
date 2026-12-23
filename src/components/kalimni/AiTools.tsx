@@ -7,7 +7,7 @@
 // worker holds that rule and this screen shows the refusal when it applies.
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import READY_SITUATIONS from '../../lib/kalimni/situations.json';
 import { BASE } from '../../app/base';
 import {
@@ -416,11 +416,73 @@ function SaveWord({
 
 function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
   const inputRef = useRef<HTMLInputElement | null>(null);
+  const galleryRef = useRef<HTMLInputElement | null>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const streamRef = useRef<MediaStream | null>(null);
+  const [cam, setCam] = useState<'idle' | 'starting' | 'live' | 'error'>('idle');
+  const [camMsg, setCamMsg] = useState('');
   const [photo, setPhoto] = useState<{ mime: string; data: string; preview: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [refusal, setRefusal] = useState<Refusal | null>(null);
   const [result, setResult] = useState<CameraWord | null>(null);
+
+  // The camera can fail three ways on a phone: no camera, the learner said no to the
+  // permission, or another app is holding it. Each one says what happened and leaves
+  // the gallery (and the phone's own camera app) one tap away.
+  const stopCam = () => {
+    if (streamRef.current) streamRef.current.getTracks().forEach((t) => t.stop());
+    streamRef.current = null;
+    setCam('idle');
+  };
+  useEffect(() => () => { if (streamRef.current) streamRef.current.getTracks().forEach((t) => t.stop()); }, []);
+
+  const openCamera = async () => {
+    setCamMsg('');
+    setError('');
+    if (typeof navigator === 'undefined' || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      setCam('error');
+      setCamMsg('المتصفح هذا ما يدعمش الكاميرا مباشرة. صوّر بكاميرا التلفون، ولا اختار صورة من معرضك.');
+      return;
+    }
+    setCam('starting');
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false });
+      streamRef.current = stream;
+      setCam('live');
+      requestAnimationFrame(() => {
+        const v = videoRef.current;
+        if (v) { v.srcObject = stream; v.play().catch(() => {}); }
+      });
+    } catch (e) {
+      const name = (e as { name?: string })?.name || '';
+      setCam('error');
+      setCamMsg(
+        name === 'NotAllowedError' || name === 'SecurityError'
+          ? 'ما عطيتناش إذن الكاميرا. تقدر تسمح بيها من إعدادات المتصفح، ولا صوّر بكاميرا التلفون، ولا اختار صورة من معرضك.'
+          : name === 'NotFoundError' || name === 'OverconstrainedError'
+            ? 'ما لقيناش كاميرا على الجهاز. اختار صورة من معرضك.'
+            : name === 'NotReadableError' || name === 'TrackStartError' || name === 'AbortError'
+              ? 'الكاميرا مشغولة في تطبيق ثاني. سكّر التطبيق الثاني وجرّب، ولا اختار صورة من معرضك.'
+              : 'ما قدرناش نفتح الكاميرا. صوّر بكاميرا التلفون، ولا اختار صورة من معرضك.'
+      );
+    }
+  };
+
+  const shoot = () => {
+    const v = videoRef.current;
+    if (!v) return;
+    const canvas = document.createElement('canvas');
+    canvas.width = v.videoWidth || 1280;
+    canvas.height = v.videoHeight || 960;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.drawImage(v, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob((blob) => {
+      if (blob) pick(new File([blob], 'camera.jpg', { type: 'image/jpeg' }));
+      stopCam();
+    }, 'image/jpeg', 0.9);
+  };
 
   const pick = async (file: File | undefined) => {
     if (!file) return;
@@ -462,6 +524,13 @@ function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
           className="ai-file"
           onChange={(e) => pick(e.target.files ? e.target.files[0] : undefined)}
         />
+        <input
+          ref={galleryRef}
+          type="file"
+          accept="image/*"
+          className="ai-file"
+          onChange={(e) => pick(e.target.files ? e.target.files[0] : undefined)}
+        />
         {photo ? (
           <div className="ai-shot">
             <img src={photo.preview} alt="الصورة اللي صورتها" />
@@ -477,12 +546,35 @@ function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
               <X size={16} />
             </button>
           </div>
+        ) : cam === 'live' ? (
+          <div className="ai-cam-live">
+            <video ref={videoRef} playsInline muted className="ai-cam-video" />
+            <div className="ai-cam-actions">
+              <button className="primary-btn full" onClick={shoot}>
+                صوّر هذي
+              </button>
+              <button className="text-button" onClick={stopCam}>
+                سكّر الكاميرا
+              </button>
+            </div>
+          </div>
         ) : (
-          <button className="ai-drop" onClick={() => inputRef.current && inputRef.current.click()}>
-            <Camera size={30} />
-            <b>افتح الكاميرا</b>
-            <small>ولا اختار صورة من معرضك</small>
-          </button>
+          <>
+            <button className="ai-drop" onClick={openCamera} disabled={cam === 'starting'}>
+              <Camera size={30} />
+              <b>{cam === 'starting' ? 'نفتحوا الكاميرا…' : 'صوّر بالكاميرا'}</b>
+              <small>أو اختار صورة من معرضك</small>
+            </button>
+            <div className="ai-cam-fallback">
+              <button className="text-button" onClick={() => galleryRef.current && galleryRef.current.click()}>
+                اختار صورة من معرضك
+              </button>
+              <button className="text-button" onClick={() => inputRef.current && inputRef.current.click()}>
+                صوّر بكاميرا التلفون
+              </button>
+            </div>
+            {camMsg && <p className="ai-error">{camMsg}</p>}
+          </>
         )}
         {photo && (
           <button className="primary-btn full" disabled={busy} onClick={run}>

@@ -10,6 +10,7 @@ node scripts/gen-version.mjs
 rm -rf .deploy && mkdir .deploy
 cp -r out/. .deploy/
 cp -r audio .deploy/          # the audio clips live at the repo root, not in public/
+node scripts/check-audio.mjs --deploy .deploy   # fails if any sound would 404
 touch .deploy/.nojekyll       # so _next/ is served as-is
 git -C .deploy init -q
 git -C .deploy config user.email "deploy@kalimni.local"

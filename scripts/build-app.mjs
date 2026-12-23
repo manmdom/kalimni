@@ -40,6 +40,8 @@ const audioDir = path.join(root, 'audio');
 const pdfDir = path.join(root, 'public/pdf');
 if (!fs.existsSync(audioDir)) fail('audio/ is missing at the repo root');
 if (!fs.existsSync(pdfDir)) fail('public/pdf/ is missing');
+// every text the app can speak must have a real mp3 before it goes into media-audio.zip
+execSync('node scripts/check-audio.mjs', { cwd: root, stdio: 'inherit' });
 
 // the app bundle itself carries no media: only the shell stays in assets/public
 fs.rmSync(path.join(dest, 'audio'), { recursive: true, force: true });

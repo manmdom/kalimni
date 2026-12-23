@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0",
-    "build": "next build && node scripts/pwa.mjs && node scripts/check-inline-scripts.mjs",
+    "build": "next build && node scripts/pwa.mjs && node scripts/check-inline-scripts.mjs && node scripts/check-audio.mjs",
     "start": "next start -H 0.0.0.0",
     "check:content": "node scripts/check-content.mjs",
     "test:browser": "node tests/run-all.mjs",
@@ -12,7 +12,8 @@
     "build:app": "node scripts/build-app.mjs",
     "apk": "bash scripts/build-apk.sh",
     "verify:apk": "node scripts/verify-apk.mjs",
-    "version:json": "node scripts/gen-version.mjs"
+    "version:json": "node scripts/gen-version.mjs",
+    "check:audio": "node scripts/check-audio.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",

@@ -633,23 +633,16 @@ function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
 // Ready-made branching conversation: the whole dialogue ships as data, so it needs
 // no key, no network and no quota. Each turn offers two or three replies and the
 // path changes with the pick. A learner who wants free chat can paste their own
-// provider key — it is kept in this browser only and never leaves the device.
+// provider key — it lives in memory only, for this page view, and is never stored:
+// no localStorage, no sessionStorage, no IndexedDB, no log, no export. Reloading
+// the page forgets it.
 type ConvChoice = { en: string; ar: string; next: string; quality: 'best' | 'ok'; hint?: string };
 type ConvNode = { who: string; en: string; ar: string; choices?: ConvChoice[]; end?: boolean; path?: string };
 type ConvScenario = { id: string; title: string; level: string; goal: string; start: string; nodes: Record<string, ConvNode> };
 
-const KEY_STORE = 'kalimni:ai-key';
-
-function readKey(): { provider: string; key: string } | null {
-  try {
-    const raw = localStorage.getItem(KEY_STORE);
-    if (!raw) return null;
-    const v = JSON.parse(raw);
-    return v && v.key ? v : null;
-  } catch {
-    return null;
-  }
-}
+// A key used to be written to localStorage under this name. It is no longer read;
+// the name survives only so an old copy is wiped from a returning visitor's browser.
+const LEGACY_KEY_STORE = 'kalimni:ai-key';
 
 function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'onOpenLesson' | 'level'>) {
   const [scenarioId, setScenarioId] = useState('');
@@ -657,13 +650,19 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
   const [picked, setPicked] = useState<ConvChoice | null>(null);
   const [turns, setTurns] = useState(0);
   const [showKey, setShowKey] = useState(false);
-  const [saved, setSaved] = useState<{ provider: string; key: string } | null>(() => (typeof window === 'undefined' ? null : readKey()));
-  const [provider, setProvider] = useState(() => (readKey() || {}).provider || 'gemini');
+  const [saved, setSaved] = useState<{ provider: string; key: string } | null>(null);
+  const [provider, setProvider] = useState('openrouter');
   const [keyDraft, setKeyDraft] = useState('');
   const [freeDraft, setFreeDraft] = useState('');
   const [freeReply, setFreeReply] = useState('');
   const [freeBusy, setFreeBusy] = useState(false);
   const [freeErr, setFreeErr] = useState('');
+
+  useEffect(() => {
+    try {
+      localStorage.removeItem(LEGACY_KEY_STORE);
+    } catch {}
+  }, []);
 
   const scenarios = (CONVERSATIONS as unknown as { scenarios: ConvScenario[] }).scenarios;
   const scenario = scenarios.find((s) => s.id === scenarioId) || null;
@@ -690,22 +689,17 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
     setPicked(null);
   };
 
-  const saveKey = () => {
+  // The key never leaves this component's state: nothing is written to any storage.
+  const useKey = () => {
     const key = keyDraft.trim();
     if (!key) return;
-    const value = { provider, key };
-    try {
-      localStorage.setItem(KEY_STORE, JSON.stringify(value));
-      setSaved(value);
-      setKeyDraft('');
-    } catch {}
+    setSaved({ provider, key });
+    setKeyDraft('');
   };
 
   const clearKey = () => {
-    try {
-      localStorage.removeItem(KEY_STORE);
-    } catch {}
     setSaved(null);
+    setKeyDraft('');
     setFreeReply('');
   };
 
@@ -716,25 +710,14 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
     setFreeErr('');
     try {
       const sys = 'You are a friendly English conversation partner for a Libyan Arabic speaker. Reply in simple English (2 sentences max), then one short Arabic hint line starting with «تلميح:». Stay on everyday topics.';
-      if (saved.provider === 'openrouter') {
-        const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-          method: 'POST',
-          headers: { 'content-type': 'application/json', authorization: 'Bearer ' + saved.key },
-          body: JSON.stringify({ model: 'openai/gpt-4o-mini', messages: [{ role: 'system', content: sys }, { role: 'user', content: text }] }),
-        });
-        const d = await r.json();
-        if (!r.ok) throw new Error((d && d.error && d.error.message) || 'المفتاح ما اشتغلش');
-        setFreeReply(d.choices[0].message.content);
-      } else {
-        const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=' + encodeURIComponent(saved.key), {
-          method: 'POST',
-          headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text }] }] }),
-        });
-        const d = await r.json();
-        if (!r.ok) throw new Error((d && d.error && d.error.message) || 'المفتاح ما اشتغلش');
-        setFreeReply(d.candidates[0].content.parts[0].text);
-      }
+      const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', authorization: 'Bearer ' + saved.key },
+        body: JSON.stringify({ model: 'openai/gpt-4o-mini', messages: [{ role: 'system', content: sys }, { role: 'user', content: text }] }),
+      });
+      const d = await r.json();
+      if (!r.ok) throw new Error((d && d.error && d.error.message) || 'المفتاح ما اشتغلش');
+      setFreeReply(d.choices[0].message.content);
       setFreeDraft('');
     } catch (e) {
       setFreeErr((e as Error).message.slice(0, 140));
@@ -760,16 +743,15 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
 
         <div className="ai-keybox">
           <button className="text-button ai-key-toggle" onClick={() => setShowKey((v) => !v)}>
-            {saved ? 'مفتاحك مربوط على هذا الجهاز' : 'اربط مفتاحك (اختياري)'}
+            {saved ? 'مفتاحك في الذاكرة (لحد ما تسكّر الصفحة)' : 'اربط مفتاحك (اختياري)'}
           </button>
           {showKey && (
             <div className="ai-card ai-keycard">
               <p className="ai-help">
-                لو تحب محادثة حرّة مع مساعد، حط مفتاحك انت. <b>المفتاح يبقى على جهازك بس</b> (في ذاكرة المتصفح)، ما يترفعش لأي سيرفر ولا يدخل التطبيق، وانت اللي تتحمّل استخدامه.
+                لو تحب محادثة حرّة مع مساعد، حط مفتاحك انت. <b>المفتاح بيبقى في الذاكرة بس لحد ما تسكّر الصفحة</b> — ما يتخزّنش على جهازك ولا في أي ملف، وما يتبعتش لأي مكان غير المزوّد اللي تختاره، وانت اللي تتحمّل استخدامه.
               </p>
               <div className="ai-keyrow">
                 <select className="name-input" value={provider} onChange={(e) => setProvider(e.target.value)} aria-label="المزوّد">
-                  <option value="gemini">Google Gemini</option>
                   <option value="openrouter">OpenRouter</option>
                 </select>
                 <input
@@ -778,13 +760,13 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
                   type="password"
                   value={keyDraft}
                   onChange={(e) => setKeyDraft(e.target.value)}
-                  placeholder={saved ? '•••••• (مفتاح محفوظ)' : 'الصق المفتاح هنا'}
+                  placeholder={saved ? '•••••• (مستخدم في هذه الصفحة)' : 'الصق المفتاح هنا'}
                   aria-label="مفتاحك"
                 />
               </div>
               <div className="ai-keyrow">
-                <button className="primary-btn" disabled={!keyDraft.trim()} onClick={saveKey}>
-                  احفظ على جهازي
+                <button className="primary-btn" disabled={!keyDraft.trim()} onClick={useKey}>
+                  استخدم المفتاح
                 </button>
                 {saved && (
                   <button className="text-button" onClick={clearKey}>

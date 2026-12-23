@@ -3148,7 +3148,7 @@
     "often"
    ],
    "answer": "travel",
-   "why": "الجملة كاملة: «How often do you travel» — قداش مرة تسافر. كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
+   "why": "الجملة كاملة: «How often do you travel» — كم مرة تسافر. كلمة السؤال تجي أول، وبعدها do/does، وبعدها الفاعل، وبعدها الفعل: Where does he work? ما نقولش Where he works?"
   },
   {
    "type": "choice",
@@ -3225,7 +3225,7 @@
     "you"
    ],
    "answer": "How much sugar do you need",
-   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «كم»."
   },
   {
    "type": "fill",
@@ -3263,7 +3263,7 @@
     "How"
    ],
    "answer": "How many eggs do we have",
-   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «كم»."
   },
   {
    "type": "fill",
@@ -3287,7 +3287,7 @@
     "A packet of tea, please."
    ],
    "answer": "How much is a kilo of rice?",
-   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «قداش»."
+   "why": "How much مع غير المعدود والسعر، وHow many مع المعدود. الاثنين فيهم نفس المعنى: «كم»."
   }
  ],
  "أسأل عن الطريق": [
@@ -3388,10 +3388,10 @@
    "sentence": "How long have you had it?",
    "options": [
     "عندي كحة وسخونة.",
-    "قداش من وقت عندك هذا؟",
+    "كم وقت عندك هذا؟",
     "هذي وصفتك."
    ],
-   "answer": "قداش من وقت عندك هذا؟",
+   "answer": "كم وقت عندك هذا؟",
    "why": "How long have you had it? سؤال الطبيب المعتاد عن مدة العرض. allergy = حساسية، والجمع allergies."
   },
   {
@@ -3655,7 +3655,7 @@
    "sentence": "I can't come tomorrow.",
    "options": [
     "نستخدم كمبيوتر في الشغل.",
-    "قداش لغة تقدر تحكي؟",
+    "كم لغة تقدر تحكي؟",
     "ما نقدرش نجي بكرة."
    ],
    "answer": "ما نقدرش نجي بكرة.",
@@ -5068,7 +5068,7 @@
    "prompt": "شن معنى هذه الجملة؟",
    "sentence": "I don't smoke.",
    "options": [
-    "قداش مرة تتدرب؟",
+    "كم مرة تتدرب؟",
     "حاول ترتاح بعد الشغل.",
     "ما ندخّنش."
    ],
@@ -5157,10 +5157,10 @@
    "sentence": "How much salt do I need?",
    "options": [
     "اغلي الماء الأول.",
-    "قداش ملح نحتاج؟",
+    "كم ملح نحتاج؟",
     "طعمه لذيذ."
    ],
-   "answer": "قداش ملح نحتاج؟",
+   "answer": "كم ملح نحتاج؟",
    "why": "recipe = وصفة طبخ، ingredient = مكوّن. المقادير تاخذ some / a little / a lot of مع غير المعدود: some flour، a little salt."
   },
   {
@@ -6203,7 +6203,7 @@
     "have"
    ],
    "answer": "worked",
-   "why": "الجملة كاملة: «How long have you worked here» — قداش من وقت تشتغل هنا. How long تسأل عن المدة، والجواب يكون for + مدة أو since + بداية."
+   "why": "الجملة كاملة: «How long have you worked here» — كم وقت تشتغل هنا. How long تسأل عن المدة، والجواب يكون for + مدة أو since + بداية."
   },
   {
    "type": "choice",
@@ -6294,7 +6294,7 @@
     "you"
    ],
    "answer": "money",
-   "why": "الجملة كاملة: «How much money do you need» — قداش فلوس تحتاج. much مع غير المعدود (وقت، فلوس، ماء)، وmany مع المعدود (ناس، كتب). في الإثبات نستخدم a lot of أكثر."
+   "why": "الجملة كاملة: «How much money do you need» — كم فلوس تحتاج. much مع غير المعدود (وقت، فلوس، ماء)، وmany مع المعدود (ناس، كتب). في الإثبات نستخدم a lot of أكثر."
   },
   {
    "type": "choice",
@@ -6941,7 +6941,7 @@
    "prompt": "شن معنى هذه الجملة؟",
    "sentence": "I'd like to make a complaint.",
    "options": [
-    "التوصيل ياخذ قداش؟",
+    "التوصيل ياخذ كم ساعة؟",
     "التوصيل ياخذ يومين.",
     "نبي نقدّم شكوى."
    ],
@@ -8320,7 +8320,7 @@
     "you"
    ],
    "answer": "start",
-   "why": "الجملة كاملة: «How long ago did you start» — قداش من وقت بديت. ago مع الماضي البسيط، ومعناها «قبل»: two years ago. ما تجيش مع المضارع التام."
+   "why": "الجملة كاملة: «How long ago did you start» — كم وقت بديت. ago مع الماضي البسيط، ومعناها «قبل»: two years ago. ما تجيش مع المضارع التام."
   },
   {
    "type": "choice",
@@ -8452,7 +8452,7 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "قداش من وقت تتعلم إنجليزي؟",
+   "sentence": "كم وقت تتعلم إنجليزي؟",
    "options": [
     "They've been waiting since nine.",
     "How long have you been learning English?",
@@ -9857,7 +9857,7 @@
    "sentence": "We don't have any bread.",
    "options": [
     "إمداد الماء تقطع.",
-    "قداش من وقت عندنا؟",
+    "كم وقت عندنا؟",
     "ما عندناش خبز."
    ],
    "answer": "ما عندناش خبز.",
@@ -9891,7 +9891,7 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "قداش من كرسي نحتاجوا؟",
+   "sentence": "كم من كرسي نحتاجوا؟",
    "options": [
     "We need more storage space.",
     "There isn't much traffic today.",
@@ -9923,7 +9923,7 @@
     "much"
    ],
    "answer": "much",
-   "why": "الجملة كاملة: «How much time do we have» — قداش من وقت عندنا. many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
+   "why": "الجملة كاملة: «How much time do we have» — كم وقت عندنا. many مع المعدود، much مع غير المعدود. how many / how much للسؤال عن الكمية."
   },
   {
    "type": "choice",

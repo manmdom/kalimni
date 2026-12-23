@@ -21,8 +21,8 @@ else
   rm -rf .deploy
   git clone -q -b gh-pages "$URL" .deploy
 fi
-# the site itself: mirror out/, so removed files disappear
-rsync -a --delete --exclude .git out/ .deploy/
+# the site itself: mirror out/, so removed files disappear (audio/ is kept: it lives at the repo root)
+rsync -a --delete --exclude .git --exclude audio out/ .deploy/
 # the audio clips live at the repo root, not in public/: copy new and newer clips only
 rsync -a -u audio/ .deploy/audio/
 node scripts/check-audio.mjs --deploy .deploy   # fails if any sound would 404

@@ -1459,3 +1459,10 @@ body.nav-lock{overflow:hidden}
 .vp-wrap .cap-overlay{bottom:52px}
 .video-stage:fullscreen .vp-wrap .cap-overlay{bottom:56px}
 .video-stage:fullscreen .cap-overlay .cap-ar,.video-stage:fullscreen .cap-overlay .cap-en{font-size:16px;padding:10px 16px;max-width:80%}
+/* الماسكوت الحيّ: نفس مقاسات الصورة، والخلفية الفاتحة تتلاشى بـmultiply على لون الهيرو */
+.hm-hero-art video.hm-mascot-video{height:190px;width:auto;border-radius:18px;background:#f5f9fb;filter:drop-shadow(0 10px 18px rgba(81,69,216,.22))}
+.app.dark .hm-hero-art video.hm-mascot-video{background:#2b3150}
+.ls-banner-mascot.hm-mascot-video{border-radius:16px;background:#f5f9fb}
+.hm-loading-mascot.hm-mascot-video{height:120px;width:auto;border-radius:16px;background:#f5f9fb}
+@media(max-width:420px){.hm-hero-art video.hm-mascot-video{height:150px}}
+@media(max-width:360px){.hm-hero-art video.hm-mascot-video{height:130px}}

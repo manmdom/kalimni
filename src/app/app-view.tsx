@@ -284,11 +284,11 @@ if(tab==='dialogues')return <><Heading title="مواقف من الحياة" subt
 if(tab==='aitools')return <AiTools speak={speak} onToast={setToast} onXp={(n:number)=>setXp(xp+n)} level={level} sitDone={sitDone} sitXp={sitXp} onToggleSituation={(id:string)=>{const has=sitDone.includes(id);if(has){setSitDone(sitDone.filter(x=>x!==id));setToast('شلنا العلامة — تقدر ترجع تعلّمه كمخلص وقت ما تحب.');return}setSitDone([...sitDone,id]);if(!sitXp.includes(id)){setSitXp([...sitXp,id]);setXp(xp+15);setToast('تعلّم كمخلص ✓ و15 XP')}else setToast('تعلّم كمخلص ✓')}} onOpenLesson={(t:string)=>{const lv=levels.find(l=>l.lessons.some(x=>x.title===t));if(!lv){setToast('الدرس «'+t+'» مش في النسخة اللي عندك.');return}setModal('lesson:'+t)}}/>;
 if(tab==='achievements')return <><Heading title="إنجازاتك" subtitle="كل خطوة صغيرة تستاهل الاحتفال."/><button className="text-button" style={{marginBottom:12}} onClick={()=>setModal('mistakes')}>دفتر الأخطاء ←</button><div className="achievement-stats"><Stat label="مجموع النقاط" value={arNum(xp)+' XP'} icon={<Zap/>}/><Stat label="أيام متتالية" value={arNum(shownStreak)+' '+daysLabel(shownStreak)} icon={<Flame/>}/></div><div className="section-head"><h2>الشارات</h2></div><div className="badges">{[['🌱','أول خطوة','كمّل أول درس',done.length>0],['📚','جامع الكلمات','تعلّم 100 كلمة',learned.length>=100],['🔥','أسبوع قوي','تعلّم لمدة 7 أيام متتالية',streak>=7],['🎧','أذن ذهبية','كمّل 10 تمارين استماع',listenDone.length>=10],['🗣️','متكلّم المواقف','خلّص 10 مواقف من «أدوات الذكاء»',(readLegacy().sitDone||[]).length>=10],['🏁','صيّاد المواقف','خلّص 25 موقف',(readLegacy().sitDone||[]).length>=25]].map(([i,t,d,ok])=><div className={'badge '+(ok?'earned':'')} key={String(t)}><span className="badge-ico">{BADGE_ICON[String(i)]||<Trophy size={24}/>}</span><b>{t}</b><small>{d}</small></div>)}</div><div className="section-head"><h2>شارات المستويات</h2><span className="muted">{arNum(levelDone.length)} من {arNum(levels.length)}</span></div><div className="level-badges">{levels.map(lv=>{const st=levelStatus(lv.id);const earned=levelDone.includes(lv.id)||!!(st&&st.eligible);const pending=!!(st&&st.allLessons&&!st.eligible&&!earned);return <button key={lv.id} className={'level-badge '+(earned?'earned':'')} onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}><span className="badge-ico"><Trophy size={20}/></span><b>{lv.id}</b><small>{earned?'شهادة':(pending?'باقي الواجبات':'مازال')}</small></button>})}</div><p className="muted level-badge-note">كل مستوى تكمّله يفتح شارته وشهادته باسمك.</p></>;
 return <>
-{!mounted?<div className="hm-loading" role="status" aria-live="polite"><span className="hm-spinner" aria-hidden="true"/><b>قاعدين نحمّلوا لوحتك…</b><small>ثانية وحدة وكل حاجة تظهر.</small></div>:<>
+{!mounted?<div className="hm-loading" role="status" aria-live="polite"><MascotHero state="think" className="hm-loading-mascot"/><span className="hm-spinner" aria-hidden="true"/><b>قاعدين نحمّلوا لوحتك…</b><small>ثانية وحدة وكل حاجة تظهر.</small></div>:<>
 <div className="hm">
   <section className="hm-hero">
     <div className="hm-hero-art" aria-hidden="true">
-      <img className="hm-mascot-still" src={BASE+'/mascot/hero-ram.webp'} alt="" width={620} height={1020} loading="eager" decoding="async" />
+      <MascotHero state={mascotMoment?mascotMoment.state:undefined} className="hm-mascot-still"/>
     </div>
     <div className="hm-hero-txt">
       <span className="hm-date"><Calendar size={13}/> {today}</span>
@@ -511,7 +511,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
     <div className="ls-banner">
       <div className="ls-banner-txt"><h2>{st.title}</h2><p>{data.goal}</p></div>
       <span className="ls-banner-art" aria-hidden="true"><BookOpen size={38}/></span>
-      <img className="ls-banner-mascot" src={BASE+'/mascot/hero-ram.webp'} alt="" aria-hidden="true"/>
+      <MascotHero className="ls-banner-mascot"/>
     </div>
     {shortEx?<div className="ls-letters">{gridEx.map((ex:any,i:number)=><div className="ls-letter" key={i}>
       <div className="ls-letter-top"><b dir="ltr">{ex.en}</b><button className="ls-sound" onClick={()=>speak(ex.en)} aria-label={'اسمع نطق: '+ex.en}><Volume2 size={16}/></button></div>
@@ -830,6 +830,16 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
 }
 
 
+// الماسكوت الحيّ: نفس الصورة تبقى poster وfallback، والمقطع يتغيّر مع حالة اللحظة
+// (idle=blink · greet=wave · cheer/celebrate=happy · oops=sad · think=انتظار)
+const MASCOT_CLIP:Record<string,string>={idle:'ram-blink',greet:'ram-wave',cheer:'ram-happy',celebrate:'ram-happy',oops:'ram-sad',think:'ram-think',press:'ram-think'};
+function MascotHero({state,className}:{state?:string;className?:string}){
+  const [failed,setFailed]=useState(false);
+  const clip=MASCOT_CLIP[state||'idle']||'ram-blink';
+  if(failed)return <img className={className} src={BASE+'/mascot/hero-ram.webp'} alt="" width={620} height={1020} loading="eager" decoding="async"/>;
+  return <video key={clip} className={(className||'')+' hm-mascot-video'} src={BASE+'/mascot/video/'+clip+'.mp4'} poster={BASE+'/mascot/hero-ram.webp'}
+    autoPlay muted loop={clip==='ram-blink'} playsInline preload="metadata" onError={()=>setFailed(true)} aria-hidden="true"/>;
+}
 // Nothing external is requested until the learner presses play: the app must open offline.
 let kalimniActiveVideo:any=null; // one player at a time: starting a video pauses the rest
 function VideoPlayer({src,poster,onTime,onFail,capMode,onCap,children}:{src:string;poster?:string;onTime?:(t:number)=>void;onFail?:()=>void;capMode?:'off'|'ar'|'en';onCap?:()=>void;children?:any}){

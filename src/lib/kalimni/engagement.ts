@@ -1,3 +1,4 @@
+import { BASE } from '../../app/base';
 // One place for the things that decide when كَلِّمْني is allowed to nudge the learner.
 // The site and the Android app share this file, so the rules cannot drift:
 //   - a streak survives STREAK_GRACE quiet days and only breaks after that;
@@ -108,7 +109,7 @@ export const showWebNotification = async (title: string, body: string): Promise<
     if (!('serviceWorker' in navigator)) return false;
     const reg: any = await navigator.serviceWorker.ready;
     if (!reg || typeof reg.showNotification !== 'function') return false;
-    await reg.showNotification(title, { body, icon: '/kalimni/icons/icon-192.png', badge: '/kalimni/icons/icon-192.png', tag: 'kalimni-streak' });
+    await reg.showNotification(title, { body, icon: BASE + '/icons/icon-192.png', badge: BASE + '/icons/icon-192.png', tag: 'kalimni-streak' });
     markNotified(lastActivity());
     return true;
   } catch {

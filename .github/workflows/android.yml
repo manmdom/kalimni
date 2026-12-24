@@ -1,0 +1,61 @@
+name: Android APK
+
+# Builds the release APK on a clean GitHub runner so the app always matches the source in this
+# branch. Mirrors scripts/build-apk.sh: web bundle -> gradle assembleRelease -> inject the bundle
+# and the two media zips -> zipalign -> sign with the same keystore the published releases use,
+# so an update installs over the previous version without uninstalling.
+on:
+  push:
+    branches: [apk-ci]
+  workflow_dispatch:
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      # ubuntu-latest already ships the Android command-line tools and ANDROID_HOME;
+      # android-actions/setup-android@v3 fails on the current SDK repo ("Failed to find package 'tools'"),
+      # so the packages are installed directly instead.
+      - name: Android SDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager --install "platforms;android-36" "build-tools;36.1.0"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Web bundle and media zips
+        run: node scripts/build-app.mjs
+
+      - name: Gradle release build
+        run: cd android && ./gradlew --no-daemon --console=plain :app:assembleRelease
+
+      - name: Inject assets, align, sign
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          STORE_PASS: ${{ secrets.STORE_PASS }}
+          KEY_PASS: ${{ secrets.KEY_PASS }}
+        run: bash scripts/ci-sign-apk.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kalimni-apk
+          path: dist/*.apk
+          if-no-files-found: error

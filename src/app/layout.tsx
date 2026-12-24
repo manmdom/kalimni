@@ -4,6 +4,7 @@ import './pwa.css';
 import type { Metadata, Viewport } from 'next';
 import { BASE as base, IS_APP } from './base';
 import UpdateBar from '../components/kalimni/UpdateBar';
+import { fontFaceCss } from './fonts';
 
 const SITE_TITLE = 'كَلِّمْني | تعلّم الإنجليزية';
 const SITE_DESC = 'تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية.';
@@ -262,6 +263,7 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
   return (
     <html lang="ar" dir="rtl">
       <body className={IS_APP ? 'is-app' : undefined}>
+        <style id="kalimni-fonts" dangerouslySetInnerHTML={{ __html: fontFaceCss() }} />
         {/* the app has no loading screen at all: a blank page is more honest than a splash that hides a stall */}
         {!IS_APP && <div id="launch" className="launch" aria-hidden="true">
           <div className="launch-inner">

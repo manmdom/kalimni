@@ -40,14 +40,15 @@ export function assessSpeech(target: string, transcript: string, durationMs: num
   const missed = tw.filter((_, i) => !hit.includes(i));
   const wps = durationMs > 0 ? tw.length / (durationMs / 1000) : 0;
   const pace: Take['pace'] = wps > 0 && wps < 1.2 ? 'slow' : wps > 4.5 ? 'fast' : 'ok';
-  const level: Verdict = accuracy >= 0.85 && pace === 'ok' ? 'clear' : accuracy >= 0.6 ? 'almost' : 'again';
+  const paceApplies = tw.length >= 4;
+  const level: Verdict = accuracy >= 0.85 && (!paceApplies || pace === 'ok') ? 'clear' : accuracy >= 0.6 ? 'almost' : 'again';
   const label = level === 'clear' ? 'واضحة' : level === 'almost' ? 'تقريباً' : 'نعاودو';
   let note = '';
-  if (level === 'clear') note = 'نطقت ' + Math.round(accuracy * 100) + '% من الكلمات صح.';
+  if (level === 'clear') note = 'نطقت ' + Math.round(accuracy * 100) + '% من الكلمات صح — هكذا بالضبط.';
   else if (missed.length) note = 'ما سمعناش: ' + missed.slice(0, 6).join(' · ');
   else note = 'السرعة مش مناسبة — قولها بسرعة طبيعية.';
-  if (pace === 'slow' && level !== 'clear') note = note + ' (بطيء شوية)';
-  if (pace === 'fast' && level !== 'clear') note = note + ' (سريع شوية)';
+  if (paceApplies && pace === 'slow' && level !== 'clear') note = note + ' (بطيء شوية)';
+  if (paceApplies && pace === 'fast' && level !== 'clear') note = note + ' (سريع شوية)';
   return { method: 'speech', level, label, accuracy, missed, pace, note };
 }
 

@@ -1101,27 +1101,18 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 .done-icon{display:grid;place-items:center;color:#e0a51f}
 /* pass 7: mascot reactions (video with still fallback) */
 .hm-mascot-vid,.hm-mascot-still{display:block;width:150px;height:auto;max-width:none;filter:drop-shadow(0 14px 22px rgba(81,69,216,.20))}
-.hm-mascot-still{display:none}
 @media (min-width:900px){.hm-mascot-vid,.hm-mascot-still{width:auto;height:330px}}
 @media (max-width:760px){.hm-mascot-vid,.hm-mascot-still{width:140px}}
 .gate-mascot-vid,.gate-mascot-still{width:148px;height:auto;filter:drop-shadow(0 10px 18px rgba(81,69,216,.18))}
-.gate-mascot-still{display:none}
-.quiz-card .ram-cheer{width:96px;height:auto;display:block;margin:0 auto 8px;pointer-events:none}
 @media (prefers-reduced-motion:reduce){
   .hm-mascot-vid,.gate-mascot-vid,.ram-cheer{display:none}
   .hm-mascot-still,.gate-mascot-still{display:block}
 }
 /* pass 8: fix still/video stacking (specificity over .hm-hero-art img) */
-.hm-hero-art .hm-mascot-still{display:none}
-.hm-hero-art .hm-mascot-vid{display:block}
-.gate-mascot .gate-mascot-still{display:none}
-.gate-mascot .gate-mascot-vid{display:block}
-@media (prefers-reduced-motion:reduce){
+.hm-hero-art .gate-mascot @media (prefers-reduced-motion:reduce){
   .hm-hero-art .hm-mascot-vid,.gate-mascot .gate-mascot-vid{display:none}
   .hm-hero-art .hm-mascot-still,.gate-mascot .gate-mascot-still{display:block}
 }
-.ram-think{width:88px;height:auto;display:block;margin:0 auto 6px}
-@media (prefers-reduced-motion:reduce){.ram-think{display:none}}
 /* pass 9: bonus quest, today's progress ring, game-mode cards, placement centering */
 .hm-prog{display:flex;align-items:center;gap:12px;margin-top:10px}
 .hm-prog-ring{position:relative;flex:0 0 auto;width:62px;height:62px;border-radius:50%;display:grid;place-items:center}
@@ -1462,8 +1453,6 @@ body.nav-lock{overflow:hidden}
 /* الماسكوت الحيّ: نفس مقاسات الصورة، والخلفية الفاتحة تتلاشى بـmultiply على لون الهيرو */
 .hm-hero-art video.hm-mascot-video{height:190px;width:auto;border-radius:18px;background:transparent;filter:drop-shadow(0 10px 18px rgba(81,69,216,.22))}
 .app.dark .hm-hero-art video.hm-mascot-video{background:#2b3150}
-.ls-banner-mascot.hm-mascot-video{border-radius:16px;background:transparent}
-.hm-loading-mascot.hm-mascot-video{height:120px;width:auto;border-radius:16px;background:transparent}
 @media(max-width:420px){.hm-hero-art video.hm-mascot-video{height:150px}}
 @media(max-width:360px){.hm-hero-art video.hm-mascot-video{height:130px}}
 
@@ -1568,7 +1557,9 @@ body.nav-lock{overflow:hidden}
 
 /* حركة الدخول: ظهور + ارتفاع بسيط، بتأخير متزايد */
 @keyframes hm-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.hm > *{animation:hm-in .26s var(--ease) both}
+.hm > :not(.hm-hero){animation:hm-in .26s var(--ease) both}
+/* الهيرو ثابت: بلا أنيميشن دخول ولا transition على الكابشن (محمد 24 Dec) */
+.hm-hero,.hm-hero *{animation:none!important;transition:none!important}
 .hm > :nth-child(1){animation-delay:0ms}.hm > :nth-child(2){animation-delay:40ms}
 .hm > :nth-child(3){animation-delay:80ms}.hm > :nth-child(4){animation-delay:120ms}
 .hm > :nth-child(5){animation-delay:160ms}.hm > :nth-child(n+6){animation-delay:200ms}
@@ -1593,3 +1584,31 @@ body.nav-lock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* ---- pass 12: الماسكوت صورة شفافة في كل الشاشات (أندرويد ما يدعمش alpha في VP9) ---- */
+.hm-loading-mascot{height:120px;width:auto;background:transparent;border-radius:0}
+.hm-hero-art .hm-mascot-still{display:block;background:transparent}
+.gate-mascot .gate-mascot-still{display:block;background:transparent}
+.ls-banner-mascot{background:transparent}
+
+/* ---- pass 13: هيرو ثابت بلا قفزة/قصّ بعد الرجوع من الدرس ---- */
+/* مفيش nowrap ولا line-clamp: النص ياخد مساحته الطبيعية، والهيرو يكبر معاه بدل ما يقصّه */
+.hm-hero{min-height:200px;overflow:hidden}
+.hm-hero-txt{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.hm-hero-txt h1{white-space:normal;overflow:visible;text-overflow:clip;font-size:21px;line-height:1.4;margin:6px 0 4px}
+.hm-hero-txt p{display:block;-webkit-line-clamp:unset;overflow:visible;margin:0 0 12px}
+/* مساحة الماسكوت محجوزة مقدماً بنسبة الصورة، فما يدفعش النص وقت ما يتحمّل */
+.hm-hero-art{flex:0 0 150px;width:150px;display:flex;align-items:center;justify-content:center}
+.hm-hero-art img,.hm-hero-art .hm-mascot-still{width:auto;height:190px;aspect-ratio:620/1020;object-fit:contain;display:block}
+@media (max-width:760px){
+  .hm-hero-art{flex:0 0 108px;width:108px}
+  .hm-hero-art img,.hm-hero-art .hm-mascot-still{height:150px}
+  .hm-hero-txt h1{font-size:19px}
+}
+
+/* ---- pass 14: صورة العلمين في شاشة البداية (شفافة، ثابتة، متوسّطة) ---- */
+.gate-mascot{display:flex;justify-content:center;background:transparent}
+.gate-mascot .gate-mascot-still{width:172px;height:auto;aspect-ratio:428/760;object-fit:contain;display:block;margin:0 auto;
+  background:transparent;filter:drop-shadow(0 10px 18px rgba(81,69,216,.18))}
+@media (max-width:400px){.gate-mascot .gate-mascot-still{width:150px}}
+.lp-mascot img{width:120px;height:auto;aspect-ratio:428/760;object-fit:contain;display:block;margin:0 auto;background:transparent}

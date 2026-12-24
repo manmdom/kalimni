@@ -1072,7 +1072,7 @@ function YouTubePlayer({id,capMode,onCap,onTime,children}:{id:string;capMode?:'o
       const f=host.current&&host.current.querySelector('iframe');
       if(!f||e.source!==f.contentWindow)return;
       try{const d=typeof e.data==='string'?JSON.parse(e.data):e.data;
-        if(d&&d.event==='infoDelivery'&&d.info&&typeof d.info.currentTime==='number')onTimeRef.current&&onTimeRef.current(d.info.currentTime);
+        if(d&&d.event==='infoDelivery'&&d.info&&typeof d.info.currentTime==='number'&&d.info.playerState===1)onTimeRef.current&&onTimeRef.current(d.info.currentTime);
       }catch{}
     };
     window.addEventListener('message',onMsg);
@@ -1085,7 +1085,7 @@ function YouTubePlayer({id,capMode,onCap,onTime,children}:{id:string;capMode?:'o
         player.current=new Y.Player(inner,{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,origin:typeof location!=='undefined'?location.origin:''},events:{onReady:()=>{try{player.current.unloadModule('captions')}catch{};try{player.current.setOption&&player.current.setOption('captions','track',{})}catch{}}}});
       }catch{}
       if(tick.current)clearInterval(tick.current);
-      tick.current=setInterval(()=>{const pl=player.current;if(!pl||typeof pl.getCurrentTime!=='function')return;try{const t=pl.getCurrentTime();if(typeof t==='number')onTimeRef.current&&onTimeRef.current(t)}catch{}},250);
+      tick.current=setInterval(()=>{const pl=player.current;if(!pl||typeof pl.getCurrentTime!=='function')return;try{const st=typeof pl.getPlayerState==='function'?pl.getPlayerState():1;if(st!==1)return;const t=pl.getCurrentTime();if(typeof t==='number')onTimeRef.current&&onTimeRef.current(t)}catch{}},250);
     }).catch(()=>{});
     return ()=>{dead=true;window.removeEventListener('message',onMsg);if(tick.current){clearInterval(tick.current);tick.current=null}try{player.current&&player.current.destroy&&player.current.destroy()}catch{};player.current=null};
   },[id]);

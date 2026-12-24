@@ -74,8 +74,8 @@ function lessonIcon(l:any){const t=(l.title||'')+' '+(l.topic||'');for(const [re
 function HeroMascot(){
   // WebM VP9 بقناة شفافية: الخلفية البيضا اتشالت. لو المتصفح ما دعمش alpha (Safari)، بنرجع للصورة المدوّرة.
   const [failed,setFailed]=useState(false);
-  if(failed)return <img className="ls-hero-mascot" src={BASE+'/mascot/hero-ram.webp'} alt="" width={620} height={1020}/>;
-  return <video className="ls-hero-mascot" poster={BASE+'/mascot/hero-ram.webp'} autoPlay muted loop playsInline preload="metadata" onError={()=>setFailed(true)} aria-hidden="true">
+  if(failed)return <img className="ls-hero-mascot" src={BASE+'/mascot/hero-ram-alpha.webp'} alt="" width={620} height={1020}/>;
+  return <video className="ls-hero-mascot" poster={BASE+'/mascot/hero-ram-alpha.webp'} autoPlay muted loop playsInline preload="metadata" onError={()=>setFailed(true)} aria-hidden="true">
     <source src={BASE+'/mascot/video/ram-wave.webm'} type="video/webm"/>
     <source src={BASE+'/mascot/video/ram-wave.mp4'} type="video/mp4"/>
   </video>;

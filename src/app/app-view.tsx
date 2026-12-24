@@ -11,6 +11,7 @@ import type {VideoItem} from './videos';
 import {checkSlot,checkOpenAnswer} from './grammar';
 import {assessSpeech,assessSignal,arSpell} from './assess';
 import type {Take} from './assess';
+import {startNativeSpeech,stopNativeSpeech} from './native-speech';
 import type {LessonContent} from './lessons';
 import {getDailyMissions,claimMission,getDueSrsItems,getSrsMasteredCount,getWordOfDay,recordMissionProgress,addToReviewQueue,rateSrsItem,addMistake as addMistakeRaw,useKalimniStoreVersion,migrateMissionBonusToLegacyXp} from '../lib/kalimni/store';
 import {getXp as getStoredXp,readLegacy} from '../lib/kalimni/legacy';
@@ -1057,7 +1058,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
   const [err,setErr]=useState('');
   const [take,setTake]=useState<Take|null>(null);
   const [tries,setTries]=useState(0);
-  const recog=useRef<any>(null);const heard=useRef<string>('');const startedAt=useRef<number>(0);
+  const recog=useRef<any>(null);const heard=useRef<string>('');const startedAt=useRef<number>(0);const nativeRec=useRef<boolean>(false);
   const rec=useRef<any>(null);const chunks=useRef<Blob[]>([]);const item=items[i];
   useEffect(()=>{let on=true;if(!item)return;recLoad('rec:'+lessonId+':'+i).then(b=>{if(on&&b){setUrl(URL.createObjectURL(b));setState('ready')}});return()=>{on=false}}, [lessonId,i]);
   if(!item)return null;
@@ -1078,6 +1079,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         setUrl(URL.createObjectURL(blob));
         setState('ready');
         try{recog.current&&recog.current.stop()}catch{}
+        if(nativeRec.current){try{await stopNativeSpeech()}catch{};nativeRec.current=false}
         const w=sleepMs(700);await w;
         let res:Take|null=null;
         if(heard.current.trim().length>1)res=assessSpeech(target,heard.current,durMs);
@@ -1103,6 +1105,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       mr.start();rec.current=mr;setState('rec');setTake(null);
       const SR=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition;
       if(SR){try{const r=new SR();r.lang='en-US';r.continuous=true;r.interimResults=true;r.onresult=(e:any)=>{let t='';for(let k=0;k<e.results.length;k++){t+=e.results[k][0].transcript+' '}heard.current=t};r.onerror=()=>{};r.start();recog.current=r}catch{}}
+      else {const started=await startNativeSpeech((t:string)=>{heard.current=t});if(started)nativeRec.current=true}
 
     }catch(e:any){setErr('ما قدرناش نوصلوا للمايك. سمح للموقع بالميكروفون من إعدادات المتصفح، ولا جرّب من التطبيق.');setState('ask')}
   };

@@ -1,0 +1,160 @@
+/* ==========================================================================
+   k-* — داشبورد كَلِّمْني (المسودة المعتمدة 24 ديسمبر 2026)
+   ملف جديد: src/app/k-home.css  —  يُستورد من src/app/app-view.tsx
+   CSS عادي، بلا Tailwind. كل الأسماء ببادئة k- حتى ما تتعارضش مع hx-* القديمة.
+   ========================================================================== */
+
+/* ---------- شريط علوي ---------- */
+.k-top{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.k-burger{width:34px;height:34px;border:0;background:transparent;color:#4b556a;display:grid;place-items:center;border-radius:10px;cursor:pointer}
+.k-xp{margin-inline-start:auto;display:flex;align-items:center;gap:5px;background:var(--surface);border:1px solid var(--line);
+  border-radius:999px;padding:5px 11px;font:600 11px Inter,'IBM Plex Sans Arabic',sans-serif;color:#ad7418}
+.k-xp svg{color:#efa934;fill:#efa934;stroke:none}
+.k-moon{width:34px;height:34px;border:0;background:transparent;color:#798397;display:grid;place-items:center;cursor:pointer}
+.k-avatar{width:34px;height:34px;border:0;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;
+  font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 4px 10px rgba(81,69,216,.28)}
+
+/* ---------- الهيرو ---------- */
+.k-hero{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(110deg,#4539c7 0%,#5b4ee0 53%,#766df0 100%);
+  color:#fff;min-height:196px;padding:18px 18px 16px;display:flex;align-items:center;gap:10px;
+  box-shadow:0 14px 34px rgba(78,66,205,.19);animation:k-rise .32s var(--k-ease,cubic-bezier(.2,.7,.3,1)) both}
+.k-hero::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.16) 48%,transparent 66%);
+  transform:translateX(-120%);animation:k-sheen 7s cubic-bezier(.2,.7,.3,1) 1.2s infinite}
+.k-stage{flex:0 0 auto;width:100px;height:100px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;
+  box-shadow:0 0 0 10px rgba(255,255,255,.10),0 0 0 22px rgba(255,255,255,.06);color:#8b83d9;font-weight:700}
+.k-stage img,.k-stage canvas{width:100%;height:100%;object-fit:contain}
+.k-hero-copy{flex:1 1 auto;min-width:0;text-align:right;position:relative;z-index:1}
+.k-hero-date{font-size:10px;color:rgba(255,255,255,.72);margin-bottom:6px}
+.k-hero h1{font-size:20px;line-height:1.5;margin:0 0 4px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-hero-sub{font-size:11.5px;color:#e6e3ff;margin:0 0 10px;line-height:1.7;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.k-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:3px 9px;font-size:10px;color:#efeaff;white-space:nowrap;margin-bottom:9px}
+.k-bar{position:relative;height:8px;border-radius:999px;background:rgba(255,255,255,.24);overflow:hidden}
+.k-bar i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:999px;background:#fff;
+  transition:width .6s cubic-bezier(.2,.7,.3,1)}
+.k-hero-foot{display:flex;justify-content:space-between;align-items:center;font-size:9.5px;color:rgba(255,255,255,.82);margin-top:6px}
+.k-hero-foot b{font:700 10px Inter,sans-serif;color:#fff}
+
+/* ---------- بطاقات الإحصاء ---------- */
+.k-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.k-stat{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:12px 8px;text-align:center;
+  font-family:inherit;color:var(--ink);cursor:pointer;box-shadow:0 10px 30px rgba(30,40,80,.055);
+  transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s cubic-bezier(.2,.7,.3,1);animation:k-rise .3s cubic-bezier(.2,.7,.3,1) both}
+.k-stat .tile{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;margin:0 auto 6px}
+.k-stat b{display:block;font:700 17px Inter,'IBM Plex Sans Arabic',sans-serif;line-height:1.3}
+.k-stat small{display:block;font-size:10px;color:var(--muted)}
+.k-stat em{display:block;font-style:normal;font-size:9.5px;margin-top:2px}
+.k-stat:nth-child(1){animation-delay:.10s}.k-stat:nth-child(2){animation-delay:.15s}.k-stat:nth-child(3){animation-delay:.20s}
+.k-stat.s1 .tile{background:#fff2e6;color:#f39b47}.k-stat.s1 em{color:#c98a2b}
+.k-stat.s2 .tile{background:#eaf1ff;color:#4a7fe0}.k-stat.s2 em{color:#5b86d6}
+.k-stat.s3 .tile{background:#e9fbf5;color:#2bbd8f}.k-stat.s3 em{color:#22a67c}
+
+/* ---------- كارت الدرس ---------- */
+.k-lesson{width:100%;display:flex;align-items:center;gap:12px;background:var(--primary);color:#fff;border:0;border-radius:16px;
+  padding:14px 16px;font-family:inherit;text-align:right;cursor:pointer;position:relative;overflow:hidden;
+  box-shadow:0 12px 26px rgba(81,69,216,.24);animation:k-rise .3s cubic-bezier(.2,.7,.3,1) .24s both;
+  transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s cubic-bezier(.2,.7,.3,1)}
+.k-lesson::before{content:'';position:absolute;inset-inline-end:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.08)}
+.k-lesson-copy{flex:1 1 auto;min-width:0;position:relative;z-index:1}
+.k-lesson .k-eyebrow{display:block;font-size:9.5px;color:#d9d4ff;margin-bottom:2px}
+.k-lesson b{display:block;font-size:15px;font-weight:700;margin-bottom:3px}
+.k-lesson .k-chip{display:inline-block;background:rgba(255,255,255,.16);border-radius:999px;padding:1px 8px;font-size:9px;color:#efeaff}
+.k-play{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;flex:0 0 auto;position:relative;z-index:1}
+.k-play svg{fill:#fff;stroke:none;margin-inline-start:2px}
+.k-btn-start{flex:0 0 auto;background:#fff;color:var(--primary);border-radius:11px;padding:9px 14px;font-weight:700;font-size:11px;
+  box-shadow:0 4px 10px rgba(32,23,155,.18);position:relative;z-index:1;white-space:nowrap}
+
+/* ---------- المهام ---------- */
+.k-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:14px;
+  box-shadow:0 10px 30px rgba(30,40,80,.055);animation:k-rise .3s cubic-bezier(.2,.7,.3,1) .30s both}
+.k-card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.k-card-head h2{font-size:13.5px;margin:0;font-weight:700}
+.k-chip-count{background:var(--soft);color:#6259d4;border-radius:999px;padding:2px 9px;font-size:9.5px}
+.k-task{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0f1f5}
+.k-task:last-child{border-bottom:0}
+.k-task .tile{width:28px;height:28px;border-radius:9px;background:#f4f3ff;color:#7770d9;display:grid;place-items:center;flex:0 0 auto;font-size:14px}
+.k-task-info{flex:1 1 auto;min-width:0}
+.k-task-info b{display:block;font-size:11.5px;font-weight:600;margin-bottom:5px}
+.k-mini{height:4px;border-radius:999px;background:#efeff5;overflow:hidden}
+.k-mini i{display:block;height:100%;border-radius:999px;background:var(--primary);transition:width .6s cubic-bezier(.2,.7,.3,1)}
+.k-task .frac{font:600 9.5px Inter,sans-serif;color:#9ba3b1;flex:0 0 auto}
+.k-task.is-done .k-task-info b{color:var(--muted);text-decoration:line-through}
+.k-claim{border:0;background:var(--mint);color:#0d6b52;border-radius:9px;padding:5px 9px;font-family:inherit;font-size:9.5px;font-weight:700;cursor:pointer}
+.k-done{color:#19b886;display:grid;place-items:center}
+.k-pending{font:600 9.5px Inter;color:#9ba3b1}
+
+/* ---------- كروت ثانوية (كلمة اليوم/المراجعة/الأسبوع/الشارات) ---------- */
+.k-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.k-duo .k-card{margin-top:0}
+.k-word small{font-size:9.5px;color:var(--muted)}
+.k-word b{display:block;font:700 18px Inter;margin:4px 0 2px;direction:ltr;text-align:right}
+.k-word p{margin:0;font-size:11px;color:#6d7690}
+.k-word em{display:block;font-style:normal;font-size:10px;color:#9ba3b1;margin-top:4px;direction:ltr;text-align:right}
+.k-word-actions{display:flex;gap:6px;margin-top:8px}
+.k-word-actions button{border:1px solid var(--line);background:var(--surface);color:var(--primary);border-radius:9px;
+  padding:5px 8px;font-family:inherit;font-size:9.5px;cursor:pointer}
+.k-review{border:1px dashed #d9d4ff;background:#faf9ff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;
+  cursor:pointer;font-family:inherit;color:var(--ink);text-align:right}
+.k-review b{font:700 22px Inter;color:var(--primary)}
+.k-review span{font-size:10.5px;color:#6d7690}
+.k-review em{font-style:normal;font-size:10px;color:var(--primary);font-weight:600;margin-top:4px}
+.k-week{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.k-week-item{background:#f8f8fc;border-radius:12px;padding:8px;text-align:center}
+.k-week-item b{display:block;font:700 15px Inter}
+.k-week-item small{font-size:9.5px;color:var(--muted)}
+.k-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px}
+.k-badge{background:#f8f8fc;border-radius:12px;padding:9px 6px;text-align:center;opacity:.55}
+.k-badge.earned{opacity:1;background:#fffdf6;border:1px solid #f2e4b9}
+.k-badge i{font-style:normal;font-size:18px;display:block}
+.k-badge small{font-size:9px;color:#7e889d}
+
+/* ---------- الشريط السفلي ---------- */
+.k-nav{display:none}
+@media (max-width:820px){
+  .k-nav{display:grid;position:fixed;inset-inline:0;bottom:0;height:60px;background:var(--surface);border-top:1px solid var(--line);
+    grid-template-columns:repeat(5,1fr);box-shadow:0 -6px 20px rgba(24,32,51,.06);
+    padding-bottom:env(safe-area-inset-bottom);z-index:9}
+  .k-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;background:transparent;
+    color:var(--muted);font-family:inherit;font-size:9.5px;cursor:pointer;position:relative;transition:color .2s}
+  .k-nav button.on{color:var(--primary);font-weight:600}
+  .k-nav button.on::after{content:'';position:absolute;bottom:6px;width:4px;height:4px;border-radius:50%;background:var(--primary)}
+  .page-content{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .k-top{display:none}      /* في الموبايل الشريط السفلي يكفي؛ شيل الهمبرغر من الكونتنت */
+}
+
+/* ---------- الحركة ---------- */
+@keyframes k-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes k-sheen{0%,72%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+
+@media (hover:hover){
+  .k-stat:hover,.k-lesson:hover,.k-card:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(30,40,80,.10)}
+  .k-stat:hover{box-shadow:0 14px 34px rgba(30,40,80,.10)}
+  .k-nav button:hover{color:var(--primary)}
+}
+.k-stat:active,.k-lesson:active,.k-avatar:active{transform:scale(.985)}
+.k-stat:focus-visible,.k-lesson:active:focus-visible,.k-nav button:focus-visible{outline:3px solid #9b95ff;outline-offset:2px}
+
+@media (prefers-reduced-motion:reduce){
+  .k-hero,.k-hero::after,.k-stat,.k-lesson,.k-card{animation:none!important}
+  .k-bar i,.k-mini i,.k-stat,.k-lesson,.k-card,.k-nav button{transition-duration:.01ms!important}
+}
+
+/* ---------- الدارك مود ---------- */
+.app.dark .k-stat,.app.dark .k-card{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.app.dark .k-xp{background:var(--surface);border-color:var(--line)}
+.app.dark .k-burger,.app.dark .k-moon{color:#a2aac0}
+.app.dark .k-task{border-color:var(--line)}
+.app.dark .k-mini{background:#2b2f42}
+.app.dark .k-task .tile{background:#2a2d44;color:#9b93ef}
+.app.dark .k-week-item,.app.dark .k-badge{background:#272a3d}
+.app.dark .k-badge.earned{background:#2f2b1f;border-color:#4a3f22}
+.app.dark .k-review{background:#232135;border-color:#3a3760}
+.app.dark .k-word b{color:#eef0f8}
+.app.dark .k-nav{background:var(--surface);border-color:var(--line)}
+
+/* ---- تركيب كَلِّمْني: الماسكوت شفاف على التدرّج (بلا دايرة بيضاء ولا هالة) ---- */
+.k-hero .k-stage{width:104px;height:134px;border-radius:0;background:transparent;box-shadow:none;overflow:visible;align-self:flex-end}
+.k-hero .k-stage img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 20px rgba(20,10,80,.35))}
+@media (max-width:400px){.k-hero .k-stage{width:96px;height:124px}}

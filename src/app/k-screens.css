@@ -1,0 +1,152 @@
+/* ==========================================================================
+   k-screens.css — شاشات كَلِّمْني: الدروس · المفردات · الفيديوهات · الإنجازات
+   ملف جديد: src/app/k-screens.css  (يُستورد بعد k-home.css)
+   نفس لغة داشبورد k-*: CSS عادي بلا Tailwind، RTL، دارك مود، حركات محترمة.
+   ========================================================================== */
+
+/* ---------- عنوان الصفحة ---------- */
+.k-head{margin:2px 0 16px}
+.k-head h1{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:-.2px}
+.k-head p{margin:0;font-size:12px;color:var(--muted);line-height:1.7}
+
+/* ---------- صندوق البداية (تحديد المستوى) ---------- */
+.k-intro{background:var(--soft);border:1px solid #e3e0ff;border-radius:16px;padding:14px;margin-bottom:18px}
+.k-intro b{display:block;font-size:13px;margin-bottom:6px}
+.k-intro .k-intro-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.k-intro .k-intro-links button{border:1px solid #dcd7ff;background:#fff;color:var(--primary);border-radius:10px;
+  padding:7px 10px;font-family:inherit;font-size:10.5px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+
+/* ---------- كارت المستوى ---------- */
+.k-lvl{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:14px;
+  box-shadow:0 10px 30px rgba(30,40,80,.055);animation:k-rise .3s cubic-bezier(.2,.7,.3,1) both}
+.k-lvl-top{display:flex;align-items:center;gap:11px;margin-bottom:10px}
+.k-lvl-dot{width:42px;height:42px;border-radius:13px;background:var(--soft);color:var(--primary);
+  display:grid;place-items:center;font:700 14px Inter,sans-serif;flex:0 0 auto}
+.k-lvl-name{flex:1 1 auto;min-width:0}
+.k-lvl-name b{display:block;font-size:14px}
+.k-lvl-name p{margin:1px 0 0;font-size:10.5px;color:var(--muted);line-height:1.6}
+.k-lvl-pct{font:700 12px Inter;color:var(--primary);flex:0 0 auto}
+.k-lvl-bar{height:6px;border-radius:999px;background:#efeff5;overflow:hidden;margin:0 0 10px}
+.k-lvl-bar i{display:block;height:100%;border-radius:999px;background:var(--primary);transition:width .6s cubic-bezier(.2,.7,.3,1)}
+.k-lvl-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.k-chip{font-size:9.5px;border-radius:999px;padding:2px 9px;background:#f4f3ff;color:#6a62d6}
+.k-chip.mine{background:var(--primary);color:#fff}
+.k-chip.review{background:#fff2e6;color:#b4762a}
+.k-chip.done{background:#e9fbf5;color:#17876a}
+.k-chip.pending{background:#fdf1f1;color:#b45b5b}
+.k-lvl-open{margin-inline-start:auto;border:1px solid var(--line);background:var(--surface);color:var(--primary);
+  border-radius:10px;padding:6px 10px;font-family:inherit;font-size:10px;cursor:pointer}
+
+/* ---------- صفوف الدروس ---------- */
+.k-lessons{display:grid;gap:6px}
+.k-lrow{display:flex;align-items:center;gap:10px;width:100%;background:transparent;border:0;border-radius:12px;
+  padding:9px 8px;font-family:inherit;color:var(--ink);text-align:right;cursor:pointer;
+  transition:background .2s cubic-bezier(.2,.7,.3,1),transform .2s cubic-bezier(.2,.7,.3,1)}
+@media (hover:hover){.k-lrow:hover{background:#fafaff;transform:translateY(-1px)}}
+.k-lrow.locked{opacity:.62;cursor:not-allowed}
+.k-lrow-idx{width:32px;height:32px;border-radius:50%;border:1px solid #e8e8f0;display:grid;place-items:center;
+  font:600 11px Inter;color:#929bad;flex:0 0 auto}
+.k-lrow.done .k-lrow-idx{background:#e5faf3;border-color:transparent;color:#17a97f}
+.k-lrow-txt{flex:1 1 auto;min-width:0}
+.k-lrow-txt b{display:block;font-size:12px;font-weight:600}
+.k-lrow-txt small{display:block;font-size:10px;color:var(--muted)}
+.k-lrow-meta{font:600 9.5px Inter;color:#9ba3b1;flex:0 0 auto}
+.k-lrow-tools{display:flex;gap:5px;flex:0 0 auto}
+.k-tool{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--surface);
+  border-radius:9px;padding:5px 7px;font-size:9px;color:#69748a;text-decoration:none;font-family:inherit;cursor:pointer}
+.k-tool.done{border-color:#bfe9db;color:#17906f;background:#f2fdf9}
+.k-unlock{display:flex;align-items:center;gap:7px;background:#f8f8fc;border-radius:11px;padding:9px 11px;
+  font-size:10px;color:#7e889d;margin-top:8px}
+
+/* ---------- المفردات ---------- */
+.k-chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.k-chips button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;
+  font-family:inherit;font-size:10.5px;color:#778196;cursor:pointer;transition:all .2s cubic-bezier(.2,.7,.3,1)}
+.k-chips button b{margin-inline-start:4px;font:700 10px Inter}
+.k-chips button.active{background:var(--soft);border-color:#e2dfff;color:var(--primary);font-weight:600}
+.k-flash{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;
+  min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  box-shadow:0 10px 30px rgba(30,40,80,.055);cursor:pointer;transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s}
+@media (hover:hover){.k-flash:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(30,40,80,.10)}}
+.k-flash-top{position:absolute;inset-inline:20px;top:16px;display:flex;justify-content:space-between;
+  font-size:10px;color:#9ba3b1}
+.k-flash-word{font:700 36px Inter,sans-serif;color:#242b41;direction:ltr;margin:8px 0 6px}
+.k-flash-ex{font:500 13px Inter;color:#59637a;direction:ltr;margin:6px 0 2px}
+.k-flash-ar{font-size:11.5px;color:#878fa1;margin:0}
+.k-flash-hint{font-size:10px;color:#a2a9b5;margin-top:14px}
+.k-audio{margin-top:14px;border:1px solid #e6e4fb;background:#f8f7ff;color:#5a51d2;border-radius:10px;
+  padding:8px 13px;font-family:inherit;font-size:10.5px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.k-review-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.k-review-row button{border:1px solid var(--line);background:var(--surface);border-radius:11px;padding:10px 6px;
+  font-family:inherit;font-size:10.5px;color:#606b80;cursor:pointer;transition:all .2s}
+.k-review-row button:nth-child(2){background:var(--primary);color:#fff;border-color:var(--primary)}
+@media (hover:hover){.k-review-row button:hover{transform:translateY(-1px)}}
+.k-note{display:flex;gap:8px;background:#fff8e9;border-radius:12px;padding:10px 12px;color:#aa7a28;font-size:10.5px;margin-top:14px}
+.k-skel{background:linear-gradient(90deg,#f1f2f7 25%,#e9ebf2 37%,#f1f2f7 63%);background-size:400% 100%;
+  animation:k-shimmer 1.4s ease infinite;border-radius:14px;height:90px;margin-bottom:10px}
+@keyframes k-shimmer{0%{background-position:100% 0}100%{background-position:0 0}}
+
+/* ---------- الفيديوهات ---------- */
+.k-videos .video-series{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
+.k-videos .video-series .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:6px 12px;font-family:inherit;font-size:10.5px;color:#778196;cursor:pointer}
+.k-videos .video-series .chip.active{background:var(--soft);border-color:#e2dfff;color:var(--primary);font-weight:600}
+.k-videos .video-series-note{font-size:11px;color:var(--muted);margin:0 0 14px;line-height:1.7}
+.k-videos .video-list{display:grid;gap:12px}
+.k-videos .video-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;
+  box-shadow:0 10px 30px rgba(30,40,80,.055);transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s}
+@media (hover:hover){.k-videos .video-card:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(30,40,80,.10)}}
+.k-videos .video-head{display:flex;align-items:center;gap:7px;margin-bottom:9px;flex-wrap:wrap}
+.k-videos .video-head b{font-size:12.5px;direction:ltr;text-align:left}
+.k-videos .video-player{width:100%;border-radius:13px;background:#000;aspect-ratio:16/9}
+.k-videos .video-note{font-size:11px;color:var(--muted);margin:9px 0 6px}
+.k-videos .video-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:10px;color:var(--muted)}
+.k-videos .video-foot a{color:var(--primary);font-weight:700;text-decoration:none}
+.k-videos .tag{font-size:9px;border-radius:999px;padding:2px 8px;background:var(--soft);color:#6259d4}
+.k-videos .tag-audio{background:#fff2e6;color:#b4762a}
+
+/* ---------- الإنجازات ---------- */
+.k-ach-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.k-ach-stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;
+  box-shadow:0 10px 30px rgba(30,40,80,.055);display:flex;align-items:center;gap:10px}
+.k-ach-stat .tile{width:34px;height:34px;border-radius:11px;background:var(--soft);color:var(--primary);display:grid;place-items:center}
+.k-ach-stat small{display:block;font-size:10px;color:var(--muted)}
+.k-ach-stat b{display:block;font:700 16px Inter,'IBM Plex Sans Arabic'}
+.k-badges-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
+.k-badge-card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:13px 10px;text-align:center;
+  opacity:.55;transition:transform .2s cubic-bezier(.2,.7,.3,1),opacity .2s}
+.k-badge-card.earned{opacity:1;background:#fffdf6;border-color:#f2e4b9}
+@media (hover:hover){.k-badge-card.earned:hover{transform:translateY(-2px)}}
+.k-badge-card span{font-size:24px;display:block;margin-bottom:4px}
+.k-badge-card b{display:block;font-size:11px}
+.k-badge-card small{display:block;font-size:9px;color:var(--muted);margin-top:2px;line-height:1.5}
+.k-lvl-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.k-lvl-badge{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center;
+  font-family:inherit;color:var(--ink);cursor:pointer;opacity:.6}
+.k-lvl-badge.earned{opacity:1;background:#fffdf6;border-color:#f2e4b9}
+.k-lvl-badge span{display:block;font-size:20px}
+.k-lvl-badge b{display:block;font:700 11px Inter;margin-top:3px}
+.k-lvl-badge small{display:block;font-size:9px;color:var(--muted)}
+.k-section-title{font-size:14px;font-weight:700;margin:16px 0 10px}
+
+/* ---------- دارك مود ---------- */
+.app.dark .k-intro{background:#292744;border-color:#3a3760}
+.app.dark .k-intro .k-intro-links button{background:#232135;border-color:#3a3760}
+.app.dark .k-lvl,.app.dark .k-flash,.app.dark .k-ach-stat,.app.dark .k-badge-card,.app.dark .k-lvl-badge,
+.app.dark .k-videos .video-card{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.app.dark .k-lvl-bar{background:#2b2f42}
+.app.dark .k-lrow-idx{border-color:var(--line);color:#9ba3b1}
+.app.dark .k-lrow.done .k-lrow-idx{background:#1f3b34;color:#5fd6b0}
+.app.dark .k-flash-word{color:#eef0f8}
+.app.dark .k-flash-ex{color:#b9c0d2}
+.app.dark .k-unlock{background:#272a3d;color:#a2aac0}
+.app.dark .k-chips button{background:var(--surface);border-color:var(--line);color:#b1b8c8}
+.app.dark .k-chips button.active{background:#302d56;border-color:#3a3760;color:#b9b2ff}
+.app.dark .k-note{background:#3a2b1c;color:#ffc37d}
+.app.dark .k-tool{background:var(--surface);border-color:var(--line);color:#b1b8c8}
+.app.dark .k-badge-card.earned,.app.dark .k-lvl-badge.earned{background:#2f2b1f;border-color:#4a3f22}
+
+/* الفيديوهات: العنوان يجي من <Heading> الموجود (page-heading) */
+.k-videos .page-heading{margin:2px 0 16px}
+.k-videos .page-heading h1{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:-.2px}
+.k-videos .page-heading p{margin:0;font-size:12px;color:var(--muted);line-height:1.7}

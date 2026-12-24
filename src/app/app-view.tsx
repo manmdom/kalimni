@@ -19,6 +19,8 @@ import {PdfView} from './pdf-view';
 import {CertificateCard,prepareSignature} from '../components/kalimni/CertificateCard';
 import {ReviewToday} from '../components/kalimni/ReviewToday';
 import {WordOfDay} from '../components/kalimni/WordOfDay';
+import './k-home.css';
+import './k-screens.css';
 import {MistakesNotebook} from '../components/kalimni/MistakesNotebook';
 import {AiTools} from '../components/kalimni/AiTools';
 import {LearnScreen} from '../components/kalimni/LearnScreen';
@@ -281,92 +283,254 @@ const beginSync=async(uid:string)=>{if(!uid)return;try{const fb=await getFirebas
 const onAvatarFile=async(e:any)=>{const f=e.target.files&&e.target.files[0];try{e.target.value=''}catch{}if(!f)return;try{const url=await new Promise<string>((res,rej)=>{const fr=new FileReader();fr.onload=()=>res(String(fr.result));fr.onerror=rej;fr.readAsDataURL(f)});const img=await new Promise<HTMLImageElement>((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=rej;im.src=url});const S=200;const cv=document.createElement('canvas');cv.width=S;cv.height=S;const cx=cv.getContext('2d');if(!cx)throw 0;const m=Math.min(img.width,img.height);cx.drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,S,S);setAvatar(cv.toDataURL('image/jpeg',.86));setToast('تبدّلت صورتك')}catch{setToast('ما قدرناش نقراو الصورة — جرّب صورة ثانية')}};
 const finishSignup=(acc:{type:string;email?:string;pw?:string})=>{setAccount(acc);setSignupOpen(false);setSignupMode('choose');setSignupErr('');setSignupPass('');if(!introDone)setLevelPrompt(true)};
 const content=()=>{if(tab==='placement')return <><Heading title={placementFinished?'نتيجة تحديد المستوى':'اختبار تحديد المستوى'} subtitle={placementFinished?'هدا مستواك حسب إجاباتك — اتحفظ في حسابك. تقدر تبدأ من مستوى أقل لو تبي تراجع.':''+arNum(placementQuestions.length)+' سؤالاً من السهل للصعب. جاوب على اللي تعرفه باش نحدد بداية مناسبة.'}/>{placementFinished?<div className="placement-result"><span className="tag tag-ok"><Check size={12}/> تم تحديد مستواك</span><div className="result-level">{levels[placementIndex].id}</div><h2>مستواك: {levels[placementIndex].id} — {levels[placementIndex].name}</h2><p>إجابات صحيحة: {arNum(placementScore)} من {arNum(placementQuestions.length)} · {levels.map((lv,i)=>lv.id+' '+arNum(placementPer[i])+'/'+arNum(placementTotal[i])).join(' · ')}</p><p className="muted">المستوى اتحفظ في حسابك، والرئيسية والمفردات والفيديوهات صاروا يعرضوا محتوى {levels[placementIndex].id}. تقدر تختار تبدأ من الأول، وتبدّل مستواك وقت ما تحب من «حسابي».</p><div className="result-actions"><button className="primary-btn" onClick={()=>{setTab('learn')}}>يلا نبدأ من {levels[placementIndex].id} <ArrowLeft size={16}/></button><button className="text-button result-alt" onClick={()=>{chooseLevel(levels[0].id);setTab('learn');setToast('مستواك: '+levels[0].id+' — بنبدأ من الأول')}}>أفضّل أبدأ من {levels[0].id} (من الأول)</button></div><button className="text-button" onClick={startPlacement}>عاود الاختبار</button></div>:<><div className="placement-count">السؤال {arNum(placementAt+1)} من {arNum(placementQuestions.length)}<div className="mini-progress"><i style={{width:`${(placementAt+1)/placementQuestions.length*100}%`}}/></div></div><div className="quiz-card placement-card"><span className="tag">{curQ.skill} · {levels[Math.min(curQ.level,levels.length-1)].id}</span><h2 dir="ltr">{curQ.q}</h2>{(()=>{const ord=perm(curQ.opts.length,'pl|'+placementAt+'|'+curQ.q);return ord.map(real=><button key={real} disabled={placementLocked} className={'answer-option '+(placementLocked?(real===curQ.correct?'correct':(placementAnswer===real?'wrong':'')):(placementAnswer===real?'picked':''))} onClick={()=>{if(!placementLocked)setPlacementAnswer(real)}} dir="auto">{curQ.opts[real]}</button>)})()}<button className="primary-btn full" disabled={placementAnswer===null} onClick={()=>{if(!placementLocked){setPlacementLocked(true);return}answerPlacement()}}>{placementLocked?'التالي':'تأكيد الإجابة'} <ArrowLeft size={16}/></button></div></>}</>;
-if(tab==='learn')return <LearnScreen levels={levels} level={level} done={done} hw={hw} openLevels={openLevels} setOpenLevels={setOpenLevels} setModal={setModal} setToast={setToast} setTab={setTab} avatar={avatar} name={name}/>;
+if(tab==='learn')return <>
+<div className="k-head"><h1>مسار التعلّم</h1><p>ستة مستويات واضحة — كل درس يفتح بعد ما تكمّل اللي قبله.</p></div>
+
+<div className="k-intro">
+  <b>بدايتك المقترحة: {level??'مستواك ما تحددش توا.'}</b>
+  <div className="k-intro-links">
+    <button onClick={()=>setTab('placement')}>تغيّر مستواك بالاختبار <ArrowLeft size={13}/></button>
+    <button onClick={()=>setTab('videos')}>فيديوهات المستوى <ArrowLeft size={13}/></button>
+  </div>
+</div>
+
+{levels.map((lv,li)=>{
+  const startIndex=level?levels.findIndex(x=>x.id===level):0;
+  const review=li<startIndex;
+  const eligible=li>=startIndex;
+  const hwOK=(t:string)=>!!(hw[t]&&(hw[t].passed||hw[t].remPassed));
+  const priorCompleted=levels.slice(startIndex,li).every(prev=>prev.lessons.every(x=>done.includes(x.title)&&hwOK(x.title)));
+  const levelLessons=lv.lessons;
+  const freeLevel=openLevels.includes(lv.id);
+  const completed=levelLessons.filter(x=>done.includes(x.title)).length;
+  const allDone=completed===levelLessons.length;
+  const levelComplete=allDone&&levelLessons.every(x=>hwOK(x.title));
+  const pct=Math.round(completed/levelLessons.length*100);
+  return <section className="k-lvl" key={lv.id} id={'lvl-'+lv.id}>
+    <div className="k-lvl-top">
+      <span className="k-lvl-dot">{lv.id}</span>
+      <div className="k-lvl-name"><b>{lv.name}</b><p>{lv.goal}</p></div>
+      <span className="k-lvl-pct">{arNum(pct)}%</span>
+    </div>
+    <div className="k-lvl-bar"><i style={{width:pct+'%'}}/></div>
+    <div className="k-lvl-chips">
+      {li===startIndex&&<span className="k-chip mine">مستواك الحالي</span>}
+      {review&&<span className="k-chip review">مراجعة — تعرفه</span>}
+      {levelComplete&&<span className="k-chip done">مكتمل ✓</span>}
+      {!levelComplete&&allDone&&<span className="k-chip pending">باقي الواجب</span>}
+      {!freeLevel&&<button className="k-lvl-open" onClick={()=>setModal('openlevel:'+lv.id)}>شوف كل الدروس</button>}
+    </div>
+    <div className="k-lessons">
+      {levelLessons.map((l,idx)=>{
+        const prevL=levelLessons[idx-1];
+        const prevHw=prevL?hw[prevL.title]:undefined;
+        const prevOK=idx===0||(done.includes(prevL?.title)&&(!!prevHw?.passed||!!prevHw?.remPassed));
+        const unlocked=freeLevel||review||(priorCompleted&&prevOK);
+        const pdfHref=IS_APP?(BASE+'/pdfviewer/index.html?f=')+encodeURIComponent(mediaUrl('pdf',(lessonIdByTitle[l.title]||'')+'.pdf'))+'&t='+encodeURIComponent(l.title):BASE+'/pdf/'+(lessonIdByTitle[l.title]||'')+'.pdf';
+        const hwDone=!!(hw[l.title]?.passed||hw[l.title]?.remPassed);
+        return <div key={l.title}>
+          <button className={'k-lrow'+(done.includes(l.title)?' done':'')+(unlocked?'':' locked')}
+            aria-disabled={!unlocked}
+            onClick={()=>{if(!unlocked){setToast('المستوى هذا مسكّر توه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح');return}setModal('lesson:'+l.title)}}>
+            <span className="k-lrow-idx">{done.includes(l.title)?<Check size={15}/>:String(idx+1).padStart(2,'0')}</span>
+            <span className="k-lrow-txt"><b>{l.title}</b><small>{l.topic}</small></span>
+            <span className="k-lrow-meta">{arNum(l.minutes)} د</span>
+            {!unlocked?<Lock size={14} className="lock"/>:<ChevronLeft size={15}/>}
+          </button>
+          {unlocked&&<div className="k-lrow-tools" style={{marginInlineStart:42,marginBottom:6}}>
+            <a className={'k-tool'+(offlinePdfIds.includes('pdf:'+(lessonIdByTitle[l.title]||''))?' done':'')}
+              href={pdfHref} {...(IS_APP?{}:{download:true})} title="درس PDF"
+              onClick={e=>{e.stopPropagation();guardDownload(e,pdfHref)}}>
+              {offlinePdfIds.includes('pdf:'+(lessonIdByTitle[l.title]||''))?<Check size={12}/>:<FileText size={12}/>} PDF
+            </a>
+            <button className={'k-tool'+(hwDone?' done':'')} title="واجب الدرس"
+              onClick={e=>{e.stopPropagation();setModal('homework:'+l.title)}}>
+              {hwDone?<Check size={12}/>:<Star size={12}/>} الواجب
+            </button>
+          </div>}
+        </div>;
+      })}
+    </div>
+    {li<levels.length-1&&<div className="k-unlock"><Lock size={13}/><span>{freeLevel?'كل دروس المستوى مفتوحة للتجربة':!eligible?'مراجعة اختيارية — مهارات هذا المستوى سبق اختبارها':levelComplete?'المستوى مكتمل — تقدر تراجع أي درس':allDone?'باقي واجبات الدروس — النجاح في واجب كل درس يفتح المستوى الجاي':priorCompleted?'كمّل الدروس واختبر مستواك باش ينفتح المستوى الجاي':'كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح'}</span></div>}
+  </section>;
+})}
+</>;
 if(tab==='patterns')return <PatternsSection speak={speak} level={level} onSeen={(en:string,q:number)=>{scheduleItem('p',en,patterns.find(x=>x.en===en)?.ar||'',q);if(q>=2){if(!learned.includes('p:'+en))setLearned([...learned,'p:'+en]);setXp(xp+3);markActive()}}}/>;
-if(tab==='vocabulary'){preloadAudio(current.en);if(!dataLoaded)return <><Heading title="مفرداتك" subtitle="كلمات مفيدة تستعملها في حياتك كل يوم."/><Skeleton rows={2} label="قاعدين نحملوا المفردات…"/></>;return <><Heading title="مفرداتك" subtitle="كلمات مفيدة تستعملها في حياتك كل يوم."/><div className="vocab-controls">{levels.map(l=>l.id).filter(lv=>words.some(w=>w.level===lv)).map(lv=><div key={lv} className={"chip "+(vocabLevel===lv?"active":"")} {...kbAct(()=>{setVocabLevel(lv);setWordIndex(0);setFlipped(false)})}>{lv} <b>{arNum(words.filter(w=>w.level===lv).length)}</b></div>)}<div className={"chip "+(vocabLevel===""?"active":"")} {...kbAct(()=>{setVocabLevel("");setWordIndex(0);setFlipped(false)})}>الكل <b>{arNum(words.length)}</b></div></div><div className="flashcard" {...kbAct(()=>setFlipped(!flipped))}><div className="card-top"><span>{current.category}</span><span dir="ltr">{arNum(wordIndex+1)} / {arNum(vocabList.length)}</span></div><div className="word-main" dir="ltr">{flipped?current.ar:current.en}</div>{flipped&&<><p className="meaning-example" dir="ltr">{current.example}</p><p className="arabic-example">{current.exAr}</p></>}<div className="card-hint">{flipped?'اضغط باش تشوف الكلمة':'اضغط للكشف عن المعنى'}</div><span className="audio-btn-say" onClick={e=>e.stopPropagation()}><SayBtn text={current.en} size={18} label="اسمع النطق"/></span></div><div className="review-actions"><button onClick={()=>scheduleReview(1)}>صعبة · بكرة</button><button onClick={()=>scheduleReview(2)}>عرفتها · 3 أيام</button><button onClick={()=>scheduleReview(3)}>سهلة · أسبوع</button></div><div className="note-box"><Sparkles size={14}/> <span>راجع الكلمات من وقت لوقت باش تثبت في ذاكرتك.</span></div></>;}
+if(tab==='vocabulary'){
+  if(!dataLoaded)return <>
+    <div className="k-head"><h1>مفرداتك</h1><p>كلمات مفيدة تستعملها في حياتك كل يوم.</p></div>
+    <div className="k-skel"/><div className="k-skel" style={{height:220}}/>
+  </>;
+  return <>
+  <div className="k-head"><h1>مفرداتك</h1><p>كلمات مفيدة تستعملها في حياتك كل يوم.</p></div>
+
+  <div className="k-chips">
+    <button className={vocabLevel===''?'active':''} {...kbAct(()=>{setVocabLevel('');setWordIndex(0);setFlipped(false)})}>الكل <b>{arNum(words.length)}</b></button>
+    {levels.map(l=>l.id).filter(lv=>words.some(w=>w.level===lv)).map(lv=>
+      <button key={lv} className={vocabLevel===lv?'active':''} {...kbAct(()=>{setVocabLevel(lv);setWordIndex(0);setFlipped(false)})}>
+        {lv} <b>{arNum(words.filter(w=>w.level===lv).length)}</b>
+      </button>)}
+  </div>
+
+  <div className="k-flash" {...kbAct(()=>setFlipped(!flipped))}>
+    <div className="k-flash-top"><span>{current.category}</span><span dir="ltr">{arNum(wordIndex+1)} / {arNum(vocabList.length)}</span></div>
+    <div className="k-flash-word">{flipped?current.ar:current.en}</div>
+    {flipped&&<><p className="k-flash-ex">{current.example}</p><p className="k-flash-ar">{current.exAr}</p></>}
+    <div className="k-flash-hint">{flipped?'اضغط باش ترجع للكلمة':'اضغط للكشف عن المعنى'}</div>
+    <button className="k-audio" onClick={e=>{e.stopPropagation();speak(current.en)}}><Volume2 size={16}/> اسمع النطق</button>
+  </div>
+
+  <div className="k-review-row">
+    <button onClick={()=>scheduleReview(1)}>صعبة · بكرة</button>
+    <button onClick={()=>scheduleReview(2)}>عرفتها · 3 أيام</button>
+    <button onClick={()=>scheduleReview(3)}>سهلة · أسبوع</button>
+  </div>
+
+  <div className="k-note">💡 <span>راجع الكلمات من وقت لوقت باش تثبت في ذاكرتك.</span></div>
+  </>;
+}
 if(tab==='listening')return <ListeningSection speak={speak} addXP={(id:number)=>{const k=String(id);if(listenDone.includes(k))return;setListenDone([...listenDone,k]);setXp(xp+5);markActive();recordMissionProgress('listening-exercises');bumpWeek('m',2)}}/>;
 if(tab==='videos')return <VideosSection level={level}/>;
 if(tab==='dialogues')return <><Heading title="مواقف من الحياة" subtitle={arNum(dialogueScenarios.length)+" حوارات من مواقف يومية في ليبيا والسفر والدراسة والخدمة، من الصفر للمستوى المتقدم."}/><div className="scenario-grid">{dialogueScenarios.map(([title,lvl,desc],i)=><button className="scenario" key={title} onClick={()=>setModal('dialogue:'+title)}><span className="scenario-icon">{scenarioIconNode(i)}</span><span className="tag">{lvl}</span><b>{title}</b><small>{desc}</small><span className="scenario-bar"><i style={{width:'0%'}}/></span><span className="scenario-foot"><span className="scenario-lvl">Lvl {lvl}</span><span className="scenario-play">ابدأ <Play size={11} fill="currentColor"/></span></span></button>)}</div></>;
 if(tab==='aitools')return <AiTools speak={speak} onToast={setToast} onXp={(n:number)=>setXp(xp+n)} level={level} sitDone={sitDone} sitXp={sitXp} onToggleSituation={(id:string)=>{const has=sitDone.includes(id);if(has){setSitDone(sitDone.filter(x=>x!==id));setToast('شلنا العلامة — تقدر ترجع تعلّمه كمخلص وقت ما تحب.');return}setSitDone([...sitDone,id]);if(!sitXp.includes(id)){setSitXp([...sitXp,id]);setXp(xp+15);setToast('تعلّم كمخلص ✓ و15 XP')}else setToast('تعلّم كمخلص ✓')}} onOpenLesson={(t:string)=>{const lv=levels.find(l=>l.lessons.some(x=>x.title===t));if(!lv){setToast('الدرس «'+t+'» مش في النسخة اللي عندك.');return}setModal('lesson:'+t)}}/>;
-if(tab==='achievements')return <><Heading title="إنجازاتك" subtitle="كل خطوة صغيرة تستاهل الاحتفال."/><button className="text-button" style={{marginBottom:12}} onClick={()=>setModal('mistakes')}>دفتر الأخطاء ←</button><div className="achievement-stats"><Stat label="مجموع النقاط" value={arNum(xp)+' XP'} icon={<Zap/>}/><Stat label="أيام متتالية" value={arNum(shownStreak)+' '+daysLabel(shownStreak)} icon={<Flame/>}/></div><div className="section-head"><h2>الشارات</h2></div><div className="badges">{[['🌱','أول خطوة','كمّل أول درس',done.length>0],['📚','جامع الكلمات','تعلّم 100 كلمة',learned.length>=100],['🔥','أسبوع قوي','تعلّم لمدة 7 أيام متتالية',streak>=7],['🎧','أذن ذهبية','كمّل 10 تمارين استماع',listenDone.length>=10],['🗣️','متكلّم المواقف','خلّص 10 مواقف من «أدوات الذكاء»',(readLegacy().sitDone||[]).length>=10],['🏁','صيّاد المواقف','خلّص 25 موقف',(readLegacy().sitDone||[]).length>=25]].map(([i,t,d,ok])=><div className={'badge '+(ok?'earned':'')} key={String(t)}><span className="badge-ico">{BADGE_ICON[String(i)]||<Trophy size={24}/>}</span><b>{t}</b><small>{d}</small></div>)}</div><div className="section-head"><h2>شارات المستويات</h2><span className="muted">{arNum(levelDone.length)} من {arNum(levels.length)}</span></div><div className="level-badges">{levels.map(lv=>{const st=levelStatus(lv.id);const earned=levelDone.includes(lv.id)||!!(st&&st.eligible);const pending=!!(st&&st.allLessons&&!st.eligible&&!earned);return <button key={lv.id} className={'level-badge '+(earned?'earned':'')} onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}><span className="badge-ico"><Trophy size={20}/></span><b>{lv.id}</b><small>{earned?'شهادة':(pending?'باقي الواجبات':'مازال')}</small></button>})}</div><p className="muted level-badge-note">كل مستوى تكمّله يفتح شارته وشهادته باسمك.</p></>;
+if(tab==='achievements')return <>
+<div className="k-head"><h1>إنجازاتك</h1><p>كل خطوة صغيرة تستاهل الاحتفال.</p></div>
+<button className="text-button" style={{marginBottom:14}} onClick={()=>setModal('mistakes')}>دفتر الأخطاء ←</button>
+
+<div className="k-ach-stats">
+  <div className="k-ach-stat">
+    <span className="tile"><Zap size={17}/></span>
+    <div><b>{arNum(xp)} XP</b><small>مجموع النقاط</small></div>
+  </div>
+  <div className="k-ach-stat">
+    <span className="tile"><Flame size={17}/></span>
+    <div><b>{arNum(shownStreak)} {daysLabel(shownStreak)}</b><small>سلسلة متواصلة</small></div>
+  </div>
+</div>
+
+<h2 className="k-section-title">الشارات</h2>
+<div className="k-badges-grid">
+  {[[<Sparkles size={18}/>,'أول خطوة','كمّل أول درس',done.length>0],
+    [<BookOpen size={18}/>,'جامع الكلمات','تعلّم 100 كلمة',learned.length>=100],
+    [<Flame size={18}/>,'أسبوع قوي','تعلّم 7 أيام متتالية',streak>=7],
+    [<Headphones size={18}/>,'أذن ذهبية','كمّل 10 تمارين استماع',listenDone.length>=10],
+    [<Mic size={18}/>,'متكلّم المواقف','خلّص 10 مواقف',(readLegacy().sitDone||[]).length>=10],
+    [<Target size={18}/>,'صيّاد المواقف','خلّص 25 موقف',(readLegacy().sitDone||[]).length>=25]
+  ].map(([i,t,d,ok])=>
+    <div className={'k-badge-card '+(ok?'earned':'')} key={String(t)}>
+      <span>{i}</span><b>{t}</b><small>{d}</small>
+    </div>)}
+</div>
+
+<h2 className="k-section-title">شارات المستويات <span className="muted" style={{fontSize:11,fontWeight:400}}>{arNum(levelDone.length)} من {arNum(levels.length)}</span></h2>
+<div className="k-lvl-badges">
+  {levels.map(lv=>{
+    const st=levelStatus(lv.id);
+    const earned=levelDone.includes(lv.id)||!!(st&&st.eligible);
+    const pending=!!(st&&st.allLessons&&!st.eligible&&!earned);
+    return <button key={lv.id} className={'k-lvl-badge '+(earned?'earned':'')}
+      onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}>
+      <span>{earned?<Trophy size={18}/>:<Star size={18}/>}</span><b>{lv.id}</b>
+      <small>{earned?'شهادة':(pending?'باقي الواجبات':'مازال')}</small>
+    </button>;
+  })}
+</div>
+<p className="muted" style={{fontSize:11,marginTop:12,lineHeight:1.7}}>كل مستوى تكمّله يفتح شارته وشهادته باسمك.</p>
+</>;
 return <>
 {!mounted?<div className="hm-loading" role="status" aria-live="polite"><MascotHero state="think" className="hm-loading-mascot"/><span className="hm-spinner" aria-hidden="true"/><b>قاعدين نحمّلوا لوحتك…</b><small>ثانية وحدة وكل حاجة تظهر.</small></div>:<>
-<div className="hm">
-  <section className="hm-hero">
-    <div className="hm-hero-art" aria-hidden="true">
-      <MascotHero state={mascotMoment?mascotMoment.state:undefined} className="hm-mascot-still"/>
-    </div>
-    <div className="hm-hero-txt">
-      <span className="hm-date"><Calendar size={13}/> {today}</span>
-      <h1>أهلاً بك، {name}!</h1>
-      <p>مرحباً بك مجدداً — مستعد تواصل رحلتك في تعلّم الإنجليزية؟</p>
-      <div className="hm-goal">
-        <span className="hm-goal-lbl"><Target size={13}/> هدف اليوم</span>
-        <div className="hm-goal-bar"><i style={{width:Math.min(100,Math.round((dailyMin/(goalMin||1))*100))+'%'}}/></div>
-        <b className="hm-goal-pct">{arNum(Math.min(100,Math.round((dailyMin/(goalMin||1))*100)))}%</b>
-      </div>
-      <small className="hm-goal-note">{dailyMin>0?'كمّل اللي بديتو — باقي '+(arNum(Math.max(0,(goalMin||1)-dailyMin)))+' دقيقة على هدف اليوم':'كمّل درس واحد عشان توصل لهدف اليوم'}</small>
-    </div>
-  </section>
+{/* ---------- شريط علوي (ديسكتوب فقط) ---------- */}
+<div className="k-top">
+  <button className="k-burger" onClick={()=>setMobileOpen(true)} aria-label="القائمة"><Menu size={18}/></button>
+  <div className="k-xp"><Zap size={13}/> {arNum(shownXp)} XP</div>
+  <button className="k-moon" onClick={()=>setDark(!dark)} aria-label="تغيير المظهر">{dark?<Sun size={18}/>:<Moon size={18}/>}</button>
+  <button className="k-avatar" onClick={()=>setModal('profile')} aria-label={name}>{name.slice(0,1)}</button>
+</div>
 
-  <div className="hm-stats">
-    <button className="hm-stat lvl" onClick={()=>{if(level){setModal('stats');return}if(placementFinished||placementAt===0)startPlacement();setTab('placement')}}><i><Trophy size={18}/></i><b>{level||levels[0].id}</b><small>{level?'مستواك الحالي':'المستوى المقترح'}</small></button>
-    <button className="hm-stat xp" onClick={()=>setModal('stats')}><i><Zap size={18}/></i><b>{arNum(xp)}</b><small>XP الخاص بك</small></button>
-    <button className="hm-stat streak" onClick={()=>setModal('stats')}><i><Flame size={18}/></i><b>{arNum(shownStreak)}</b><small>أيام متتالية</small></button>
+{/* ---------- الهيرو: الماسكوت المتحرك شفاف على التدرّج، والكابشن ثابت ---------- */}
+<section className="k-hero">
+  <span className="k-stage" aria-hidden="true"><MascotHero className="k-hero-mascot"/></span>
+  <div className="k-hero-copy">
+    <div className="k-hero-date">{today}</div>
+    <h1>أهلاً بيك، {name}!</h1>
+    <p className="k-hero-sub">مرحباً بك مجدداً — مستعد تواصل رحلتك في تعلّم الإنجليزية؟</p>
+    <span className="k-pill"><Target size={12}/> هدف اليوم · {arNum(goalMin)} دقيقة</span>
+    <div className="k-bar"><i style={{width:Math.min(100,Math.round((dailyMin/(goalMin||1))*100))+'%'}}/></div>
+    <div className="k-hero-foot"><span>{dailyMin>=goalMin?'كملت هدف اليوم':'تقدمك نحو هدف اليوم'}</span><b>{arNum(Math.min(100,Math.round((dailyMin/(goalMin||1))*100)))}%</b></div>
   </div>
+</section>
 
-  <div className="hm-lesson">
-    <span className="hm-lesson-art" aria-hidden="true"><BookOpen size={40}/></span>
-    <span className="hm-lesson-txt"><small>الدرس اليوم</small><b>{nextUp.title}</b><em><bdi>المستوى {nextUp.lv}</bdi> · <bdi>{arNum(nextUp.minutes)} دقيقة</bdi></em></span>
-    <button className="hm-lesson-cta" onClick={()=>setModal('lesson:'+nextUp.title)}><Play size={14} fill="currentColor"/> ابدأ الدرس</button>
-  </div>
-
-  <button className="hm-bonus" onClick={()=>goMission('review-words')}>
-    <i className="hm-bonus-tag">BONUS</i>
-    <span className="hm-bonus-star"><Star size={20}/></span>
-    <span className="hm-bonus-txt"><b>مهمة إضافية</b><small>راجع 10 كلمات من مفرداتك — تركيز مضاعف، ومكافأة مضاعفة.</small></span>
-    <span className="hm-bonus-xp"><Zap size={12}/> +20 XP</span>
+{/* ---------- بطاقات الإحصاء ---------- */}
+<section className="k-stats">
+  <button className="k-stat s1" onClick={()=>{if(level){setModal('stats');return}if(placementFinished||placementAt===0)startPlacement();setTab('placement')}}>
+    <span className="tile"><Trophy size={16}/></span>
+    <b>{level||levels[0].id}</b><small>مستواك الحالي</small><em>{learnerRank(level)}</em>
   </button>
-  <section className="hm-card hm-tasks">
-    <div className="hm-card-head"><h2><Check size={16}/> مهام اليوم</h2><span>{arNum(Math.max(0,missions.length-missionsDone))} مهام متبقية</span></div>
-    {missions.map(m=>{const pct=Math.min(100,Math.round(m.progress/(m.target||1)*100));const state=m.claimed?'done':m.completed?'ready':'live';return <div className={'hm-task '+state} key={m.id}>
-      <button className="hm-task-main" onClick={()=>goMission(m.type)} aria-label={m.title}>
-        <span className={'hm-task-ico '+m.type}>{missionIconNode(m.type)}</span>
-        <span className="hm-task-txt"><b>{m.title}</b><small>{missionDesc(m.type)}</small></span>
+  <button className="k-stat s2" onClick={()=>setModal('stats')}>
+    <span className="tile"><Zap size={16}/></span>
+    <b>{arNum(xp)}</b><small>XP الخاص بك</small><em>نقطة</em>
+  </button>
+  <button className="k-stat s3" onClick={()=>setModal('stats')}>
+    <span className="tile"><Flame size={16}/></span>
+    <b>{arNum(shownStreak)}</b><small>أيام متتالية</small><em>{shownStreak>0?'استمرار رائع!':'ابدأ اليوم'}</em>
+  </button>
+</section>
+
+{/* ---------- كارت الدرس ---------- */}
+<button className="k-lesson" onClick={()=>setModal('lesson:'+nextUp.title)}>
+  <span className="k-play" aria-hidden="true"><Play size={16}/></span>
+  <span className="k-lesson-copy">
+    <span className="k-eyebrow">{nextProgress>0?'كمّل من وين وقفت':'الدرس اليوم'}</span>
+    <b>{nextUp.title}</b>
+    <span className="k-chip">{nextUp.lv} · {arNum(nextUp.minutes)} دقايق</span>
+  </span>
+  <span className="k-btn-start">{nextProgress>0?'كمّل':'ابدأ الدرس'}</span>
+</button>
+
+{/* ---------- مهام اليوم ---------- */}
+<section className="k-card">
+  <div className="k-card-head"><h2>مهام اليوم</h2><span className="k-chip-count">{arNum(Math.max(0,missions.length-missionsDone))} مهام متبقية</span></div>
+  {missions.map(m=>(
+    <div className={'k-task'+(m.claimed?' is-done':'')} key={m.id}>
+      <button className="k-task-info" onClick={()=>goMission(m.type)} aria-label={m.title} style={{border:0,background:'transparent',padding:0,textAlign:'right',fontFamily:'inherit',color:'inherit',cursor:'pointer'}}>
+        <b>{m.title}</b>
+        <div className="k-mini"><i style={{width:(m.target?Math.min(100,Math.round(m.progress/m.target*100)):0)+'%'}}/></div>
       </button>
-      {m.completed&&!m.claimed?<button className="hm-task-xp claim" onClick={()=>{const gained=claimMission(m.id);if(gained>0){setXp(getStoredXp());setToast('خدت '+arNum(m.rewardXp)+' نقطة — كمّل!')}}}>خُذ {arNum(m.rewardXp)} XP</button>:<span className={'hm-task-xp'+(m.claimed?' done':'')}>{m.claimed?<Check size={12}/>:<Zap size={12}/>} {arNum(m.rewardXp)} XP</span>}
-      <div className="hm-task-bar"><i style={{width:pct+'%'}}/></div>
-      <span className="hm-task-count">{arNum(m.progress)}/{arNum(m.target)}</span>
-    </div>})}
-    {!missions.length&&<p className="muted" style={{fontSize:12}}>تجهيز مهام اليوم…</p>}
-    {missions.length>0&&missionsDone===missions.length&&<p className="hx-cheer">كملت مهام اليوم كلهن — كمّل شوية زيادة باش تكسب مكافأة اليوم.</p>}
-  </section>
-
-  <div className="hm-duo">
-    <div className="hm-card hm-word">
-      <small>كلمة اليوم</small>
-      {wod?<><b dir="ltr">{wod.english}</b><p>{wod.arabic}</p><em dir="ltr">{wod.example}</em>
-        <div className="hm-word-actions"><SayBtn text={wod.english} size={13} label={'اسمع نطق الكلمة: '+wod.english}/><button onClick={()=>setModal('wordquiz')}>اختبر نفسك</button></div></>
-      :<p className="muted">تجهيز كلمة اليوم…</p>}
+      <span className="frac">{arNum(m.progress)}/{arNum(m.target)}</span>
+      {m.claimed?<span className="k-done"><Check size={14}/></span>:m.completed?<button className="k-claim" onClick={()=>{const gained=claimMission(m.id);if(gained>0){setXp(getStoredXp());setToast('خدت '+arNum(m.rewardXp)+' نقطة — كمّل!')}}}>خُذ {arNum(m.rewardXp)} XP</button>:null}
     </div>
-    {dueCount>0&&<button className="hm-card hm-review" onClick={()=>setModal('review')}>
-      <b>{arNum(dueCount)}</b><span>{countLabel(dueCount,'عنصر مستحق','عنصرين مستحقين','عناصر مستحقة','عنصر مستحق')} للمراجعة</span><small>ابدأ المراجعة ←</small>
-    </button>}
-  </div>
+  ))}
+  {!missions.length&&<p className="muted" style={{fontSize:12}}>تجهيز مهام اليوم…</p>}
+</section>
 
-  <div className="hm-card">
-    <div className="hm-card-head"><h2>تقدمك هذا الأسبوع</h2><span>آخر 7 أيام</span></div>
-    <div className="hm-week">
-      <div className="hm-week-item"><b>{arNum(weekTotals.l)}</b><small>دروس</small></div>
-      <div className="hm-week-item"><b>{arNum(weekTotals.w)}</b><small>كلمات</small></div>
-      <div className="hm-week-item"><b>{arNum(weekTotals.m)}</b><small>دقيقة</small></div>
-    </div>
+{/* ---------- كلمة اليوم + المراجعة ---------- */}
+<div className="k-duo">
+  <div className="k-card k-word">
+    <small>كلمة اليوم</small>
+    {wod?<><b dir="ltr">{wod.english}</b><p>{wod.arabic}</p><em dir="ltr">{wod.example}</em>
+      <div className="k-word-actions"><button onClick={()=>speak(wod.english)} aria-label={'اسمع نطق الكلمة: '+wod.english}>🔊 اسمع</button><button onClick={()=>setModal('wordquiz')}>اختبر نفسك</button></div></>:<p>—</p>}
   </div>
+  <button className="k-card k-review" onClick={()=>setModal('review')}>
+    <b>{arNum(dueCount)}</b>
+    <span>{countLabel(dueCount,'عنصر مستحق','عنصرين مستحقين','عناصر مستحقة','عنصر مستحق')} للمراجعة</span>
+    <em>ابدأ المراجعة ←</em>
+  </button>
+</div>
 
-  <div className="hm-card">
-    <div className="hm-card-head"><h2>إنجازاتك</h2><button className="text-button" onClick={()=>setTab('achievements')}>الكل ←</button></div>
-    <div className="hm-badges">{badges.slice(0,3).map(b=><div key={b.id} className={'hm-badge'+(b.earned?'':' locked')}><i>{b.id==='first'?<Star size={20}/>:b.id==='streak7'?<Flame size={20}/>:b.id==='words100'?<BookOpen size={20}/>:b.id==='listen10'?<Headphones size={20}/>:b.id==='level1'?<Trophy size={20}/>:<Zap size={20}/>}</i><small>{b.title}</small></div>)}</div>
+{/* ---------- تقدم الأسبوع ---------- */}
+<div className="k-card">
+  <div className="k-card-head"><h2>تقدمك هذا الأسبوع</h2><span>آخر 7 أيام</span></div>
+  <div className="k-week">
+    <div className="k-week-item"><b>{arNum(weekTotals.l)}</b><small>دروس</small></div>
+    <div className="k-week-item"><b>{arNum(weekTotals.w)}</b><small>كلمات</small></div>
+    <div className="k-week-item"><b>{arNum(weekTotals.m)}</b><small>دقيقة</small></div>
   </div>
+</div>
+
+{/* ---------- الشارات ---------- */}
+<div className="k-card">
+  <div className="k-card-head"><h2>إنجازاتك</h2><button className="text-button" onClick={()=>setTab('achievements')}>الكل ←</button></div>
+  <div className="k-badges">{badges.slice(0,3).map(b=><div key={b.id} className={'k-badge'+(b.earned?' earned':'')}><i>{b.icon}</i><small>{b.title}</small></div>)}</div>
 </div>
 </>}
 </>};
@@ -386,7 +550,12 @@ backRef.current=()=>{
 useEffect(()=>{(window as any).__kalimniBack=()=>{try{return backRef.current()}catch{return false}};return()=>{delete (window as any).__kalimniBack}},[]);
 
 localRef.current={xp,done,name,streak,level,levelAt,reviewDue,dailyMin,lastDay,goalMin,levelDone,learned,listenDone,dailyDay,hw,openLevels,certName,weekLog,sitDone,sitXp,avatar,introDone,account};
-return <div className={(dark?'app dark':'app')+(mobileOpen?' nav-open':'')}><OfflineBanner/>{prep&&prep.started&&!prep.audio&&<div className="media-prep" role="status" aria-live="polite"><span>{'تجهيز الصوت'}{prep.pct>0?' '+arNum(prep.pct)+'%':''}</span><div className="media-prep-bar"><i style={{width:Math.max(6,prep.pct)+'%'}}/></div></div>}<div className={'sidebar-scrim '+(mobileOpen?'show':'')}/><aside className={'sidebar '+(mobileOpen?'mobile-show':'')}><div className="brand"><div className="brand-mark"><img src={BASE+'/mascot/avatar-ram.webp'} alt=""/></div><div><b>كَلِّمْني</b><small>ENGLISH, YOUR WAY</small></div><button className="close-menu" aria-label="إغلاق القائمة" onClick={()=>setMobileOpen(false)}><X/></button></div><button className="profile-mini" onClick={()=>setModal('profile')} aria-label="حسابي"><div className="avatar"><img src={avatar||BASE+'/mascot/avatar-ram.webp'} alt=""/></div><div><b>{name}</b><small>{learnerRank(level)}{level?' · '+level:''}</small></div><span className="profile-xp"><Zap size={13}/>{arNum(shownXp)}</span></button><span className="nav-label">قائمة التعلّم</span><nav>{nav.map(([label,id,Icon])=><button key={id} className={'nav-link '+(tab===id?'active':'')} onClick={()=>{try{const n:any=(window as any).KalimniNative;n&&n.log&&n.log('nav start '+id);setTimeout(()=>{try{n&&n.log&&n.log('nav done '+id)}catch{}},1200)}catch{}if(id==='placement'&&(placementFinished||placementAt===0))startPlacement();setTab(id);setMobileOpen(false)}}><Icon size={19}/><span>{label}</span>{id==='vocabulary'&&dueCount>0&&<i className="nav-count">{arNum(dueCount)}</i>}</button>)}</nav><div className="sidebar-bottom"><div className="sidebar-promo"><div className="promo-icon">✦</div><b>كل يوم كلمة جديدة</b><p>20 دقيقة يومياً توصّلك لهدفك.</p><button onClick={()=>setTab('learn')}>ابدأ درس اليوم <ArrowLeft size={14}/></button></div><p className="storage-note mini">تقدمك محفوظ في متصفحك</p><div className="sidebar-foot"><button onClick={()=>setDark(!dark)}>{dark?<Sun size={17}/>:<Moon size={17}/>}<span>{dark?'الوضع الفاتح':'الوضع الداكن'}</span></button><button onClick={()=>setModal('profile')}><User size={17}/><span>حسابي</span></button></div></div></aside><a className="skip-link" href="#main-content" onClick={(e)=>{e.preventDefault();const el=document.getElementById('main-content');if(el){el.focus();el.scrollIntoView()}}}>تخطى إلى المحتوى</a><main className="main" id="main-content" tabIndex={-1}><header className="topbar"><button className="menu-btn" onClick={()=>setMobileOpen(true)} aria-label="القائمة"><Menu/></button><div className="crumb">كَلِّمْني <ChevronLeft size={14}/><b>{nav.find(x=>x[1]===tab)?.[0]||'الرئيسية'}</b></div><div className="top-actions"><button className="icon-button" onClick={()=>setDark(!dark)} aria-label="تغيير المظهر">{dark?<Sun size={18}/>:<Moon size={18}/>}</button><div className="top-xp"><Zap size={16}/>{arNum(shownXp)} <small>XP</small></div><label className="top-avatar" title="غيّر صورتك"><img src={avatar||BASE+'/mascot/avatar-ram.webp'} alt="حسابي"/><input type="file" accept="image/*" onChange={onAvatarFile} hidden/></label></div></header><section className="page-content">{content()}</section><footer>مصمّم بحب للمتعلّمين في ليبيا <span>✦</span><a className="footer-legal" href={BASE+'/licenses/'}>الحقوق والتراخيص</a></footer><nav className="hm-bottomnav" aria-label="تنقل سريع">{[['الرئيسية','dashboard',Home],['الدروس','learn',BookOpen],['المفردات','vocabulary',Library],['الفيديوهات','videos',Play],['الإنجازات','achievements',Trophy]].map(([label,id,Icon]:any)=><button key={id} className={tab===id?'active':''} aria-current={tab===id?'page':undefined} onClick={()=>{setTab(id);setMobileOpen(false)}}><Icon size={20}/><span>{label}</span><i className="hm-nav-dot" aria-hidden="true"/></button>)}</nav></main>{importGate&&<div className="name-gate"><div className="name-gate-card import-card"><div className="gate-mascot"><img className="gate-mascot-still" src={BASE+'/mascot/hero-flags.webp'} alt="" width={428} height={760}/></div><div className="name-gate-brand">كَلِّمْني</div><h1>هذا التطبيق الجديد</h1><p>كل الدروس والصوت والـPDF جوّا التطبيق، ويخدم بلا نت. لو كنت تستعمل الموقع من قبل، صدّر تقدمك من «حسابي» في المتصفح (ملف JSON) واستورده هنا باش ما تخسروش.</p><label className="primary-btn full import-btn">استورد تقدمك من الموقع<input type="file" accept="application/json,.json" onChange={async(e)=>{await importProgress(e);setImportGate(false);setTimeout(()=>location.reload(),600)}}/></label>{(window as any).KalimniNative&&<button className="text-button import-skip import-old" onClick={()=>{(window as any).KalimniNative.openOldApp()}}>افتح النسخة القديمة باش تصدّر تقدمك</button>}<button className="text-button import-skip" onClick={()=>setImportGate(false)}>ابدأ من جديد</button></div></div>}{nameGate&&<div className="name-gate"><div className="name-gate-card"><div className="gate-mascot"><img className="gate-mascot-still" src={BASE+'/mascot/hero-flags.webp'} alt="" width={428} height={760}/></div><div className="name-gate-brand">كَلِّمْني</div>{gateStep===0?<><h1>شنو تحب نناديك؟</h1><p>الاسم يبان في الترحيب وفي تمارين التهجئة، وتقدر تبدّلو وقت ما تحب من «حسابي».</p><label className="sr-only" htmlFor="gate-name">اسمك</label><input id="gate-name" autoFocus value={gateName} onChange={e=>setGateName(e.target.value)} placeholder="اسمك" maxLength={24} onKeyDown={e=>{if(e.key==='Enter'&&gateName.trim())setGateStep(1)}} /><button className="primary-btn full" disabled={!gateName.trim()} onClick={()=>{if(gateName.trim())setGateStep(1)}}>التالي <ArrowLeft size={16}/></button><small className="name-gate-note">تقدّمك محفوظ في متصفحك بس.</small></>:gateStep===1?<><h1>توقيعك على الشهادة</h1><p>اختياري — لو حبيت، ارفع صورة توقيعك وتنحط في شهادتك. تقدر تضيفه بعدين من «إنجازاتك».</p>{certSign?<div className="sign-preview"><img src={certSign} alt="توقيعك"/><div className="sign-btns"><label className="text-button sign-file">بدّلو<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label><button className="text-button" onClick={()=>saveCertSign('')}>امسحو</button></div></div>:<label className="primary-btn full sign-file">ارفع صورة توقيعك<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label>}<button className="primary-btn full" onClick={()=>setGateStep(2)}>التالي <ArrowLeft size={16}/></button><button className="text-button import-skip" onClick={()=>setGateStep(2)}>فوته</button></>:<><h1>تذكير بدرسك</h1><p>اختياري — ننبّهك على وقت تختاره انت. بلا وقت، ما نفعّلوش.</p><div className="reminder-controls"><input className="name-input reminder-time" type="time" dir="ltr" value={reminderTime} onChange={e=>applyReminder(reminderOn,e.target.value)} aria-label="وقت التذكير"/><button className={'reminder-toggle '+(reminderOn?'on':'')} onClick={()=>applyReminder(!reminderOn,reminderTime)} aria-pressed={reminderOn}>{reminderOn?'مفعّل':'مطفي'}</button></div><small className="name-gate-note">وفي كل الأحوال، لو غبت 3 أيام نذكّرك مرة وحدة بس.</small><button className="primary-btn full" onClick={()=>{const v=gateName.trim()||'صديقي';setName(v);if(reminderOn&&reminderTime){applyReminder(true,reminderTime);if(!isNative())askWebPermission()}setNameGate(false);setGateStep(0);setSignupOpen(true);setToast('أهلاً بيك، '+v+'!')}}>يلا نبدوا <ArrowLeft size={16}/></button><button className="text-button import-skip" onClick={()=>{const v=gateName.trim()||'صديقي';setName(v);applyReminder(false,'');setNameGate(false);setGateStep(0);setSignupOpen(true);setToast('أهلاً بيك، '+v+'!')}}>بلا تذكير، نبدوا</button></>}</div></div>}{signupOpen&&!nameGate&&!importGate&&<div className="name-gate"><div className="name-gate-card signup-card"><div className="gate-mascot"><img className="gate-mascot-still" src={BASE+'/mascot/hero-flags.webp'} alt="" width={428} height={760}/></div><div className="name-gate-brand">كَلِّمْني</div>{signupMode==='choose'?<><h1>سجّل حسابك</h1><p>الحساب يحفظ اسمك وصورتك وتقدمك على جهازك. تقدر تكمّل كضيف — كل الدروس مفتوحة.</p><button className="auth-btn email" onClick={()=>{setSignupMode('email');setSignupErr('')}}><Mail size={18}/> سجّل بالإيميل</button><button className="auth-btn google" disabled={signupBusy} onClick={googleSignIn}><span className="g-ico">G</span> سجّل بحساب جوجل</button>{signupErr?<small className="auth-err">{signupErr}</small>:null}<button className="text-button import-skip" onClick={()=>finishSignup({type:'guest'})}>كمّل كضيف</button></>:<><h1>سجّل بالإيميل</h1><p>حساب حقيقي على Firebase — تقدر تدخل من أي جهاز، والباسورد ما ينحفظش عندنا.</p><input className="name-input" dir="ltr" type="email" inputMode="email" autoComplete="email" placeholder="you@example.com" value={signupEmail} onChange={e=>setSignupEmail(e.target.value)}/><input className="name-input" dir="ltr" type="password" autoComplete="new-password" placeholder="كلمة السر (6 حروف على الأقل)" value={signupPass} onChange={e=>setSignupPass(e.target.value)}/>{signupErr?<small className="auth-err">{signupErr}</small>:null}<button className="primary-btn full" disabled={signupBusy} onClick={()=>emailAuth('signup')}>{signupBusy?'ننتظر…':'أنشئ الحساب'} <ArrowLeft size={16}/></button><button className="text-button import-skip" onClick={()=>emailAuth('signin')}>عندي حساب — سجّل دخول</button><button className="text-button import-skip" onClick={resetPassword}>نسيت كلمة السر؟</button><button className="text-button import-skip" onClick={()=>{setSignupMode('choose');setSignupErr('')}}>رجّع للخلف</button></>}</div></div>}{levelPrompt&&!signupOpen&&!nameGate&&!importGate&&<div className="modal-backdrop level-prompt-backdrop"><div className="modal level-prompt" role="dialog" aria-modal="true" aria-label="من وين تحب تبدأ"><button className="modal-close" onClick={()=>{setLevelPrompt(false);setIntroDone(true)}} aria-label="إغلاق"><X/></button><div className="lp-mascot"><img src={BASE+'/mascot/hero-flags.webp'} alt="" width={428} height={760}/></div><h2>من وين تحب تبدأ؟</h2><p>تقدر تدير اختبار قصير يقيس مستواك في دقايق، ولا تبدأ من الأول خطوة بخطوة. تقدر تبدّل رأيك في أي وقت من «تحديد المستوى».</p><button className="primary-btn full" onClick={()=>{setLevelPrompt(false);setIntroDone(true);if(placementFinished||placementAt===0)startPlacement();setTab('placement')}}>اختبار تحديد المستوى</button><button className="text-button lp-skip" onClick={()=>{setLevelPrompt(false);setIntroDone(true);setTab('dashboard');setToast('يلا نبدأ من الأول — بالتوفيق!')}}>ابدأ من الأول</button></div></div>}{!mounted&&<div className="boot-cover" aria-hidden="true"/>}{toast&&<div className="toast" role="status" aria-live="polite">{toast}</div>}{comeback&&<div className="comeback" role="status"><div><b>{SMART_TEXT.title}</b><small>{SMART_TEXT.body}</small></div><button className="primary-btn" onClick={()=>setComeback(false)}>يلا نكمّل</button></div>}{modal&&<div className="modal-backdrop"><div className={"modal"+(modal.startsWith("cert:")?" cert-modal":"")} role="dialog" aria-modal="true" aria-label={dialogLabel} tabIndex={-1} ref={modalRef}><button className="modal-close" onClick={()=>setModal('')} aria-label="إغلاق"><X/></button>{modal.startsWith('lesson:')?<LessonModal title={modal.slice(7)} content={fillContent(lessonContent[modal.slice(7)])} fill={fillContent} onFinish={()=>finish(modal.slice(7))} speak={speak}/>:modal.startsWith('dialogue:')?<DialogueModal title={modal.slice(9)} arLines={fillContent(dialogueAr[modal.slice(9)])} speak={speak} onClose={()=>setModal('')}/>:modal.startsWith('levelup:')?<LevelUpModal lv={modal.slice(8)} onCert={()=>setModal('cert:'+modal.slice(8))} onClose={()=>setModal('')}/>:modal.startsWith('cert:')?<Certificate studentSignature={certSign} done={done} hw={hw} weekLog={weekLog} lv={modal.slice(5).split(':')[0]} fresh={modal.slice(5).indexOf(':fresh')>=0} name={name} certName={certName} onAchievements={()=>{setModal('');setTab('achievements')}}/>:modal.startsWith('homework:')?<HomeworkModal title={modal.slice(9)} content={fillContent(lessonContent[modal.slice(9)])} state={hw[modal.slice(9)]||{score:0,passed:false,attempts:0}} speak={speak} onClose={()=>setModal('')} onResult={(sc:number,passed:boolean)=>{const t=modal.slice(9);const cur=hw[t]||{score:0,passed:false,attempts:0};const nextHw={...hw,[t]:{...cur,score:Math.max(cur.score,sc),passed:cur.passed||passed,attempts:cur.attempts+1}};setHw(nextHw);recordMissionProgress('correct-answers',sc);if(passed){const lv=levels.find(l=>l.lessons.some(x=>x.title===t));if(lv){const titles=lv.lessons.map(x=>x.title);const allLessons=titles.every(x=>done.includes(x));const allHw=titles.every(x=>nextHw[x]&&nextHw[x].passed);if(allLessons&&allHw&&!levelDone.includes(lv.id)){setLevelDone([...levelDone,lv.id]);setXp(xp+100);setToast('كملت مستوى '+lv.id+' كامل — شهادتك جاهزة');setModal('cert:'+lv.id+':fresh')}}}}} onRemediation={(sc:number,passed:boolean)=>{const t=modal.slice(9);const cur=hw[t]||{score:0,passed:false,attempts:0};setHw({...hw,[t]:{...cur,remPassed:cur.remPassed||passed,remAttempts:(cur.remAttempts||0)+1}})}} onMistake={(m)=>{const t=modal.slice(9);addMistake({source:'homework',lessonId:lessonIdByTitle[t]||t,lessonTitle:t,...m})}}/>:modal==='review'?<ReviewToday/>:modal==='wordquiz'?<WordOfDay vocabulary={vocabWords}/>:modal==='stats'?<div className="hx-sheet"><h2>تقدّمك</h2><div className="hx-sheet-row"><span>مجموع النقاط</span><b>{arNum(xp)} XP</b></div><div className="hx-sheet-row"><span>السلسلة</span><b>{arNum(shownStreak)} أيام</b></div><div className="hx-sheet-row"><span>مستواك</span><b>{level||'ما تحدد'}</b></div><div className="hx-sheet-row"><span>دروس مكتملة</span><b>{arNum(done.length)}</b></div><div className="hx-sheet-row"><span>كلمات تعلمتها</span><b>{arNum(learned.length)}</b></div><div className="hx-sheet-row"><span>هذا الأسبوع</span><b>{arNum(weekTotals.l)} درس · {arNum(weekTotals.w)} كلمة · {arNum(weekTotals.m)} دقيقة</b></div><button className="primary-btn full" onClick={()=>setModal('')}>إغلاق</button></div>:modal==='mistakes'?<MistakesNotebook/>:modal==='offline'?<OfflineModal tick={offlineTick} onChange={()=>setOfflineTick(offlineTick+1)}/>:modal.startsWith('openlevel:')?<div className="done-modal"><h2>تنفتح كل دروس مستوى {modal.split(':')[1]}؟</h2><p>كل دروس المستوى تنفتح للتجربة، والنقاط ما تتحسبش إلا على الدروس اللي تكمّلها فعلاً.</p><button className="primary-btn full" onClick={()=>{const id=modal.split(':')[1];if(!openLevels.includes(id))setOpenLevels([...openLevels,id]);setModal('')}}>افتح الكل <Check size={16}/></button><button className="text-button" onClick={()=>setModal('')}>إلغاء</button></div>:modal==='done'?<div className="done-modal"><div className="done-icon"><Trophy size={44}/></div><h2>{awarded?'ممتاز، كملت الدرس!':'راجعت الدرس من جديد'}</h2><p>{awarded?'خطوة حلوة في رحلتك. كسبت 25 نقطة.':'المراجعة تنفع، بس النقاط تتحسب مرة وحدة لكل درس.'}</p><div className="xp-reward">{awarded?<><Zap/> +25 XP</>:<>مراجعة</>}</div><button className="primary-btn" onClick={()=>setModal('homework:'+lastLesson)}>افتح الواجب <ArrowLeft size={16}/></button><button className="text-button" style={{marginTop:10,justifyContent:'center',width:'100%'}} onClick={()=>setModal('')}>بعدين</button></div>:modal==='profile'?<><h2>أهلاً بيك في كَلِّمْني</h2><div className="avatar-row"><label className="avatar-big"><img src={avatar||BASE+'/mascot/avatar-ram.webp'} alt="صورة الحساب"/><input type="file" accept="image/*" onChange={onAvatarFile} hidden/><span className="avatar-cam"><Camera size={13}/></span></label><div className="avatar-copy"><b>صورة الحساب</b><small>دوس على الصورة واختار صورة من تلفونك.</small>{avatar?<button className="text-button" onClick={()=>setAvatar('')}>شيل الصورة</button>:null}</div></div><div className="level-pick"><b>مستواك الحالي</b><div className="level-chips">{levels.map(lv=><button key={lv.id} className={'chip '+(level===lv.id?'active':'')} onClick={()=>{chooseLevel(lv.id);setToast('مستواك صار '+lv.id)}}>{lv.id}</button>)}</div><small className="muted">تبديل المستوى يفتح دروسه، وتقدمك القديم ما يضيعش.</small></div><p className="muted">شنو تحب نناديك؟</p><input className="name-input" value={name} onChange={e=>setName(e.target.value)} placeholder="اسمك"/><p className="muted" style={{marginTop:12,marginBottom:4,fontSize:13}}>الاسم كما يظهر في الشهادة (بالإنجليزي)</p><input className="name-input" dir="ltr" value={certName} onChange={e=>setCertName(e.target.value)} placeholder="Salem Ali"/>{/* توقيع الطالب على الشهادة */}<div className="sign-box"><div className="sign-head"><b>توقيعك على الشهادة</b><small>ارفع صورة توقيعك (PNG أو JPG) وتنحط في خانة الطالب.</small></div>{certSign?<div className="sign-preview"><img src={certSign} alt="توقيعك"/><div className="sign-btns"><label className="text-button sign-file">بدّلو<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label><button className="text-button" onClick={()=>saveCertSign('')}>امسحو</button></div></div>:<label className="text-button sign-file">ارفع صورة توقيعك<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label>}<small className="muted sign-note">لو ما رفعت، نكتب اسمك بخط اليد في الشهادة.</small></div>{IS_APP&&<div className="reminder-box"><div className="reminder-head"><b>تذكير يومي</b><small>ننبّهك كل يوم باش ما يطيرش درس اليوم. اختياري — بلا وقت ما نفعّلوش، وفي كل الأحوال لو غبت 3 أيام نذكّرك مرة وحدة.</small></div><div className="reminder-controls"><input className="name-input reminder-time" type="time" dir="ltr" value={reminderTime} onChange={e=>applyReminder(reminderOn,e.target.value)} aria-label="وقت التذكير"/><button className={'reminder-toggle '+(reminderOn?'on':'')} onClick={()=>applyReminder(!reminderOn,reminderTime)} aria-pressed={reminderOn}>{reminderOn?'مفعّل':'مطفي'}</button></div></div>}<div className="backup-row"><button className="text-button" onClick={()=>setModal('offline')}>المحمّل أوفلاين</button><button className="text-button" onClick={exportProgress}>صدّر تقدمك (ملف JSON)</button><label className="text-button backup-import">استورد تقدمك<input type="file" accept="application/json,.json" onChange={importProgress}/></label></div><p className="storage-note">تقدمك محفوظ في متصفحك بس. لو مسحت بيانات المتصفح أو فتحت الموقع من جهاز ثاني، النقاط والدروس يرجعوا من الأول — مافيش حساب ولا سيرفر.</p><button className="primary-btn full" onClick={()=>setModal('')}>حفظ <Check size={16}/></button></>:modal==='goal'?<><h2>هدفك اليومي</h2><p className="muted">اختار الوقت اللي يناسبك كل يوم.</p><div className="goal-options">{[10,20,30].map(n=><button key={n} className={goalMin===n?'active':''} onClick={()=>{setGoalMin(n);setModal('')}}>{arNum(n)} دقيقة</button>)}</div></>:<div className="done-modal"><h2>أهلاً بيك!</h2><p>يلا نبدوا أول درس إنجليزي.</p><button className="primary-btn" onClick={()=>{setModal('');setTab('learn')}}>ابدأ التعلّم <ArrowLeft size={16}/></button></div>}</div></div>}{pdfOpen&&<div className="pdfview-overlay"><PdfView file={pdfOpen.url} title={pdfOpen.title} onClose={()=>setPdfOpen(null)}/></div>}</div>}
+return <div className={(dark?'app dark':'app')+(mobileOpen?' nav-open':'')}><OfflineBanner/>{prep&&prep.started&&!prep.audio&&<div className="media-prep" role="status" aria-live="polite"><span>{'تجهيز الصوت'}{prep.pct>0?' '+arNum(prep.pct)+'%':''}</span><div className="media-prep-bar"><i style={{width:Math.max(6,prep.pct)+'%'}}/></div></div>}<div className={'sidebar-scrim '+(mobileOpen?'show':'')}/><aside className={'sidebar '+(mobileOpen?'mobile-show':'')}><div className="brand"><div className="brand-mark"><img src={BASE+'/mascot/avatar-ram.webp'} alt=""/></div><div><b>كَلِّمْني</b><small>ENGLISH, YOUR WAY</small></div><button className="close-menu" aria-label="إغلاق القائمة" onClick={()=>setMobileOpen(false)}><X/></button></div><button className="profile-mini" onClick={()=>setModal('profile')} aria-label="حسابي"><div className="avatar"><img src={avatar||BASE+'/mascot/avatar-ram.webp'} alt=""/></div><div><b>{name}</b><small>{learnerRank(level)}{level?' · '+level:''}</small></div><span className="profile-xp"><Zap size={13}/>{arNum(shownXp)}</span></button><span className="nav-label">قائمة التعلّم</span><nav>{nav.map(([label,id,Icon])=><button key={id} className={'nav-link '+(tab===id?'active':'')} onClick={()=>{try{const n:any=(window as any).KalimniNative;n&&n.log&&n.log('nav start '+id);setTimeout(()=>{try{n&&n.log&&n.log('nav done '+id)}catch{}},1200)}catch{}if(id==='placement'&&(placementFinished||placementAt===0))startPlacement();setTab(id);setMobileOpen(false)}}><Icon size={19}/><span>{label}</span>{id==='vocabulary'&&dueCount>0&&<i className="nav-count">{arNum(dueCount)}</i>}</button>)}</nav><div className="sidebar-bottom"><div className="sidebar-promo"><div className="promo-icon">✦</div><b>كل يوم كلمة جديدة</b><p>20 دقيقة يومياً توصّلك لهدفك.</p><button onClick={()=>setTab('learn')}>ابدأ درس اليوم <ArrowLeft size={14}/></button></div><p className="storage-note mini">تقدمك محفوظ في متصفحك</p><div className="sidebar-foot"><button onClick={()=>setDark(!dark)}>{dark?<Sun size={17}/>:<Moon size={17}/>}<span>{dark?'الوضع الفاتح':'الوضع الداكن'}</span></button><button onClick={()=>setModal('profile')}><User size={17}/><span>حسابي</span></button></div></div></aside><a className="skip-link" href="#main-content" onClick={(e)=>{e.preventDefault();const el=document.getElementById('main-content');if(el){el.focus();el.scrollIntoView()}}}>تخطى إلى المحتوى</a><main className="main" id="main-content" tabIndex={-1}><header className="topbar"><button className="menu-btn" onClick={()=>setMobileOpen(true)} aria-label="القائمة"><Menu/></button><div className="crumb">كَلِّمْني <ChevronLeft size={14}/><b>{nav.find(x=>x[1]===tab)?.[0]||'الرئيسية'}</b></div><div className="top-actions"><button className="icon-button" onClick={()=>setDark(!dark)} aria-label="تغيير المظهر">{dark?<Sun size={18}/>:<Moon size={18}/>}</button><div className="top-xp"><Zap size={16}/>{arNum(shownXp)} <small>XP</small></div><label className="top-avatar" title="غيّر صورتك"><img src={avatar||BASE+'/mascot/avatar-ram.webp'} alt="حسابي"/><input type="file" accept="image/*" onChange={onAvatarFile} hidden/></label></div></header><section className="page-content">{content()}</section><footer>مصمّم بحب للمتعلّمين في ليبيا <span>✦</span><a className="footer-legal" href={BASE+'/licenses/'}>الحقوق والتراخيص</a></footer><nav className="k-nav" aria-label="تنقل سريع">
+  {[['الرئيسية','dashboard',Home],['الدروس','learn',BookOpen],['المفردات','vocabulary',Languages],['الفيديوهات','videos',Play],['الإنجازات','achievements',Trophy]].map(([label,id,Icon]:any)=>
+    <button key={id} className={tab===id?'on':''} aria-current={tab===id?'page':undefined} onClick={()=>{setTab(id);setMobileOpen(false)}} aria-label={label}>
+      <Icon size={19}/><span>{label}</span>
+    </button>)}
+</nav></main>{importGate&&<div className="name-gate"><div className="name-gate-card import-card"><div className="gate-mascot"><img className="gate-mascot-still" src={BASE+'/mascot/hero-flags.webp'} alt="" width={758} height={760}/></div><div className="name-gate-brand">كَلِّمْني</div><h1>هذا التطبيق الجديد</h1><p>كل الدروس والصوت والـPDF جوّا التطبيق، ويخدم بلا نت. لو كنت تستعمل الموقع من قبل، صدّر تقدمك من «حسابي» في المتصفح (ملف JSON) واستورده هنا باش ما تخسروش.</p><label className="primary-btn full import-btn">استورد تقدمك من الموقع<input type="file" accept="application/json,.json" onChange={async(e)=>{await importProgress(e);setImportGate(false);setTimeout(()=>location.reload(),600)}}/></label>{(window as any).KalimniNative&&<button className="text-button import-skip import-old" onClick={()=>{(window as any).KalimniNative.openOldApp()}}>افتح النسخة القديمة باش تصدّر تقدمك</button>}<button className="text-button import-skip" onClick={()=>setImportGate(false)}>ابدأ من جديد</button></div></div>}{nameGate&&<div className="name-gate"><div className="name-gate-card"><div className="gate-mascot"><img className="gate-mascot-still" src={BASE+'/mascot/hero-flags.webp'} alt="" width={758} height={760}/></div><div className="name-gate-brand">كَلِّمْني</div>{gateStep===0?<><h1>شنو تحب نناديك؟</h1><p>الاسم يبان في الترحيب وفي تمارين التهجئة، وتقدر تبدّلو وقت ما تحب من «حسابي».</p><label className="sr-only" htmlFor="gate-name">اسمك</label><input id="gate-name" autoFocus value={gateName} onChange={e=>setGateName(e.target.value)} placeholder="اسمك" maxLength={24} onKeyDown={e=>{if(e.key==='Enter'&&gateName.trim())setGateStep(1)}} /><button className="primary-btn full" disabled={!gateName.trim()} onClick={()=>{if(gateName.trim())setGateStep(1)}}>التالي <ArrowLeft size={16}/></button><small className="name-gate-note">تقدّمك محفوظ في متصفحك بس.</small></>:gateStep===1?<><h1>توقيعك على الشهادة</h1><p>اختياري — لو حبيت، ارفع صورة توقيعك وتنحط في شهادتك. تقدر تضيفه بعدين من «إنجازاتك».</p>{certSign?<div className="sign-preview"><img src={certSign} alt="توقيعك"/><div className="sign-btns"><label className="text-button sign-file">بدّلو<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label><button className="text-button" onClick={()=>saveCertSign('')}>امسحو</button></div></div>:<label className="primary-btn full sign-file">ارفع صورة توقيعك<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label>}<button className="primary-btn full" onClick={()=>setGateStep(2)}>التالي <ArrowLeft size={16}/></button><button className="text-button import-skip" onClick={()=>setGateStep(2)}>فوته</button></>:<><h1>تذكير بدرسك</h1><p>اختياري — ننبّهك على وقت تختاره انت. بلا وقت، ما نفعّلوش.</p><div className="reminder-controls"><input className="name-input reminder-time" type="time" dir="ltr" value={reminderTime} onChange={e=>applyReminder(reminderOn,e.target.value)} aria-label="وقت التذكير"/><button className={'reminder-toggle '+(reminderOn?'on':'')} onClick={()=>applyReminder(!reminderOn,reminderTime)} aria-pressed={reminderOn}>{reminderOn?'مفعّل':'مطفي'}</button></div><small className="name-gate-note">وفي كل الأحوال، لو غبت 3 أيام نذكّرك مرة وحدة بس.</small><button className="primary-btn full" onClick={()=>{const v=gateName.trim()||'صديقي';setName(v);if(reminderOn&&reminderTime){applyReminder(true,reminderTime);if(!isNative())askWebPermission()}setNameGate(false);setGateStep(0);setSignupOpen(true);setToast('أهلاً بيك، '+v+'!')}}>يلا نبدوا <ArrowLeft size={16}/></button><button className="text-button import-skip" onClick={()=>{const v=gateName.trim()||'صديقي';setName(v);applyReminder(false,'');setNameGate(false);setGateStep(0);setSignupOpen(true);setToast('أهلاً بيك، '+v+'!')}}>بلا تذكير، نبدوا</button></>}</div></div>}{signupOpen&&!nameGate&&!importGate&&<div className="name-gate"><div className="name-gate-card signup-card"><div className="gate-mascot"><img className="gate-mascot-still" src={BASE+'/mascot/hero-flags.webp'} alt="" width={758} height={760}/></div><div className="name-gate-brand">كَلِّمْني</div>{signupMode==='choose'?<><h1>سجّل حسابك</h1><p>الحساب يحفظ اسمك وصورتك وتقدمك على جهازك. تقدر تكمّل كضيف — كل الدروس مفتوحة.</p><button className="auth-btn email" onClick={()=>{setSignupMode('email');setSignupErr('')}}><Mail size={18}/> سجّل بالإيميل</button><button className="auth-btn google" disabled={signupBusy} onClick={googleSignIn}><span className="g-ico">G</span> سجّل بحساب جوجل</button>{signupErr?<small className="auth-err">{signupErr}</small>:null}<button className="text-button import-skip" onClick={()=>finishSignup({type:'guest'})}>كمّل كضيف</button></>:<><h1>سجّل بالإيميل</h1><p>حساب حقيقي على Firebase — تقدر تدخل من أي جهاز، والباسورد ما ينحفظش عندنا.</p><input className="name-input" dir="ltr" type="email" inputMode="email" autoComplete="email" placeholder="you@example.com" value={signupEmail} onChange={e=>setSignupEmail(e.target.value)}/><input className="name-input" dir="ltr" type="password" autoComplete="new-password" placeholder="كلمة السر (6 حروف على الأقل)" value={signupPass} onChange={e=>setSignupPass(e.target.value)}/>{signupErr?<small className="auth-err">{signupErr}</small>:null}<button className="primary-btn full" disabled={signupBusy} onClick={()=>emailAuth('signup')}>{signupBusy?'ننتظر…':'أنشئ الحساب'} <ArrowLeft size={16}/></button><button className="text-button import-skip" onClick={()=>emailAuth('signin')}>عندي حساب — سجّل دخول</button><button className="text-button import-skip" onClick={resetPassword}>نسيت كلمة السر؟</button><button className="text-button import-skip" onClick={()=>{setSignupMode('choose');setSignupErr('')}}>رجّع للخلف</button></>}</div></div>}{levelPrompt&&!signupOpen&&!nameGate&&!importGate&&<div className="modal-backdrop level-prompt-backdrop"><div className="modal level-prompt" role="dialog" aria-modal="true" aria-label="من وين تحب تبدأ"><button className="modal-close" onClick={()=>{setLevelPrompt(false);setIntroDone(true)}} aria-label="إغلاق"><X/></button><div className="lp-mascot"><img src={BASE+'/mascot/hero-flags.webp'} alt="" width={758} height={760}/></div><h2>من وين تحب تبدأ؟</h2><p>تقدر تدير اختبار قصير يقيس مستواك في دقايق، ولا تبدأ من الأول خطوة بخطوة. تقدر تبدّل رأيك في أي وقت من «تحديد المستوى».</p><button className="primary-btn full" onClick={()=>{setLevelPrompt(false);setIntroDone(true);if(placementFinished||placementAt===0)startPlacement();setTab('placement')}}>اختبار تحديد المستوى</button><button className="text-button lp-skip" onClick={()=>{setLevelPrompt(false);setIntroDone(true);setTab('dashboard');setToast('يلا نبدأ من الأول — بالتوفيق!')}}>ابدأ من الأول</button></div></div>}{!mounted&&<div className="boot-cover" aria-hidden="true"/>}{toast&&<div className="toast" role="status" aria-live="polite">{toast}</div>}{comeback&&<div className="comeback" role="status"><div><b>{SMART_TEXT.title}</b><small>{SMART_TEXT.body}</small></div><button className="primary-btn" onClick={()=>setComeback(false)}>يلا نكمّل</button></div>}{modal&&<div className="modal-backdrop"><div className={"modal"+(modal.startsWith("cert:")?" cert-modal":"")} role="dialog" aria-modal="true" aria-label={dialogLabel} tabIndex={-1} ref={modalRef}><button className="modal-close" onClick={()=>setModal('')} aria-label="إغلاق"><X/></button>{modal.startsWith('lesson:')?<LessonModal title={modal.slice(7)} content={fillContent(lessonContent[modal.slice(7)])} fill={fillContent} onFinish={()=>finish(modal.slice(7))} speak={speak}/>:modal.startsWith('dialogue:')?<DialogueModal title={modal.slice(9)} arLines={fillContent(dialogueAr[modal.slice(9)])} speak={speak} onClose={()=>setModal('')}/>:modal.startsWith('levelup:')?<LevelUpModal lv={modal.slice(8)} onCert={()=>setModal('cert:'+modal.slice(8))} onClose={()=>setModal('')}/>:modal.startsWith('cert:')?<Certificate studentSignature={certSign} done={done} hw={hw} weekLog={weekLog} lv={modal.slice(5).split(':')[0]} fresh={modal.slice(5).indexOf(':fresh')>=0} name={name} certName={certName} onAchievements={()=>{setModal('');setTab('achievements')}}/>:modal.startsWith('homework:')?<HomeworkModal title={modal.slice(9)} content={fillContent(lessonContent[modal.slice(9)])} state={hw[modal.slice(9)]||{score:0,passed:false,attempts:0}} speak={speak} onClose={()=>setModal('')} onResult={(sc:number,passed:boolean)=>{const t=modal.slice(9);const cur=hw[t]||{score:0,passed:false,attempts:0};const nextHw={...hw,[t]:{...cur,score:Math.max(cur.score,sc),passed:cur.passed||passed,attempts:cur.attempts+1}};setHw(nextHw);recordMissionProgress('correct-answers',sc);if(passed){const lv=levels.find(l=>l.lessons.some(x=>x.title===t));if(lv){const titles=lv.lessons.map(x=>x.title);const allLessons=titles.every(x=>done.includes(x));const allHw=titles.every(x=>nextHw[x]&&nextHw[x].passed);if(allLessons&&allHw&&!levelDone.includes(lv.id)){setLevelDone([...levelDone,lv.id]);setXp(xp+100);setToast('كملت مستوى '+lv.id+' كامل — شهادتك جاهزة');setModal('cert:'+lv.id+':fresh')}}}}} onRemediation={(sc:number,passed:boolean)=>{const t=modal.slice(9);const cur=hw[t]||{score:0,passed:false,attempts:0};setHw({...hw,[t]:{...cur,remPassed:cur.remPassed||passed,remAttempts:(cur.remAttempts||0)+1}})}} onMistake={(m)=>{const t=modal.slice(9);addMistake({source:'homework',lessonId:lessonIdByTitle[t]||t,lessonTitle:t,...m})}}/>:modal==='review'?<ReviewToday/>:modal==='wordquiz'?<WordOfDay vocabulary={vocabWords}/>:modal==='stats'?<div className="hx-sheet"><h2>تقدّمك</h2><div className="hx-sheet-row"><span>مجموع النقاط</span><b>{arNum(xp)} XP</b></div><div className="hx-sheet-row"><span>السلسلة</span><b>{arNum(shownStreak)} أيام</b></div><div className="hx-sheet-row"><span>مستواك</span><b>{level||'ما تحدد'}</b></div><div className="hx-sheet-row"><span>دروس مكتملة</span><b>{arNum(done.length)}</b></div><div className="hx-sheet-row"><span>كلمات تعلمتها</span><b>{arNum(learned.length)}</b></div><div className="hx-sheet-row"><span>هذا الأسبوع</span><b>{arNum(weekTotals.l)} درس · {arNum(weekTotals.w)} كلمة · {arNum(weekTotals.m)} دقيقة</b></div><button className="primary-btn full" onClick={()=>setModal('')}>إغلاق</button></div>:modal==='mistakes'?<MistakesNotebook/>:modal==='offline'?<OfflineModal tick={offlineTick} onChange={()=>setOfflineTick(offlineTick+1)}/>:modal.startsWith('openlevel:')?<div className="done-modal"><h2>تنفتح كل دروس مستوى {modal.split(':')[1]}؟</h2><p>كل دروس المستوى تنفتح للتجربة، والنقاط ما تتحسبش إلا على الدروس اللي تكمّلها فعلاً.</p><button className="primary-btn full" onClick={()=>{const id=modal.split(':')[1];if(!openLevels.includes(id))setOpenLevels([...openLevels,id]);setModal('')}}>افتح الكل <Check size={16}/></button><button className="text-button" onClick={()=>setModal('')}>إلغاء</button></div>:modal==='done'?<div className="done-modal"><div className="done-icon"><Trophy size={44}/></div><h2>{awarded?'ممتاز، كملت الدرس!':'راجعت الدرس من جديد'}</h2><p>{awarded?'خطوة حلوة في رحلتك. كسبت 25 نقطة.':'المراجعة تنفع، بس النقاط تتحسب مرة وحدة لكل درس.'}</p><div className="xp-reward">{awarded?<><Zap/> +25 XP</>:<>مراجعة</>}</div><button className="primary-btn" onClick={()=>setModal('homework:'+lastLesson)}>افتح الواجب <ArrowLeft size={16}/></button><button className="text-button" style={{marginTop:10,justifyContent:'center',width:'100%'}} onClick={()=>setModal('')}>بعدين</button></div>:modal==='profile'?<><h2>أهلاً بيك في كَلِّمْني</h2><div className="avatar-row"><label className="avatar-big"><img src={avatar||BASE+'/mascot/avatar-ram.webp'} alt="صورة الحساب"/><input type="file" accept="image/*" onChange={onAvatarFile} hidden/><span className="avatar-cam"><Camera size={13}/></span></label><div className="avatar-copy"><b>صورة الحساب</b><small>دوس على الصورة واختار صورة من تلفونك.</small>{avatar?<button className="text-button" onClick={()=>setAvatar('')}>شيل الصورة</button>:null}</div></div><div className="level-pick"><b>مستواك الحالي</b><div className="level-chips">{levels.map(lv=><button key={lv.id} className={'chip '+(level===lv.id?'active':'')} onClick={()=>{chooseLevel(lv.id);setToast('مستواك صار '+lv.id)}}>{lv.id}</button>)}</div><small className="muted">تبديل المستوى يفتح دروسه، وتقدمك القديم ما يضيعش.</small></div><p className="muted">شنو تحب نناديك؟</p><input className="name-input" value={name} onChange={e=>setName(e.target.value)} placeholder="اسمك"/><p className="muted" style={{marginTop:12,marginBottom:4,fontSize:13}}>الاسم كما يظهر في الشهادة (بالإنجليزي)</p><input className="name-input" dir="ltr" value={certName} onChange={e=>setCertName(e.target.value)} placeholder="Salem Ali"/>{/* توقيع الطالب على الشهادة */}<div className="sign-box"><div className="sign-head"><b>توقيعك على الشهادة</b><small>ارفع صورة توقيعك (PNG أو JPG) وتنحط في خانة الطالب.</small></div>{certSign?<div className="sign-preview"><img src={certSign} alt="توقيعك"/><div className="sign-btns"><label className="text-button sign-file">بدّلو<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label><button className="text-button" onClick={()=>saveCertSign('')}>امسحو</button></div></div>:<label className="text-button sign-file">ارفع صورة توقيعك<input type="file" accept="image/png,image/jpeg" onChange={onSignFile}/></label>}<small className="muted sign-note">لو ما رفعت، نكتب اسمك بخط اليد في الشهادة.</small></div>{IS_APP&&<div className="reminder-box"><div className="reminder-head"><b>تذكير يومي</b><small>ننبّهك كل يوم باش ما يطيرش درس اليوم. اختياري — بلا وقت ما نفعّلوش، وفي كل الأحوال لو غبت 3 أيام نذكّرك مرة وحدة.</small></div><div className="reminder-controls"><input className="name-input reminder-time" type="time" dir="ltr" value={reminderTime} onChange={e=>applyReminder(reminderOn,e.target.value)} aria-label="وقت التذكير"/><button className={'reminder-toggle '+(reminderOn?'on':'')} onClick={()=>applyReminder(!reminderOn,reminderTime)} aria-pressed={reminderOn}>{reminderOn?'مفعّل':'مطفي'}</button></div></div>}<div className="backup-row"><button className="text-button" onClick={()=>setModal('offline')}>المحمّل أوفلاين</button><button className="text-button" onClick={exportProgress}>صدّر تقدمك (ملف JSON)</button><label className="text-button backup-import">استورد تقدمك<input type="file" accept="application/json,.json" onChange={importProgress}/></label></div><p className="storage-note">تقدمك محفوظ في متصفحك بس. لو مسحت بيانات المتصفح أو فتحت الموقع من جهاز ثاني، النقاط والدروس يرجعوا من الأول — مافيش حساب ولا سيرفر.</p><button className="primary-btn full" onClick={()=>setModal('')}>حفظ <Check size={16}/></button></>:modal==='goal'?<><h2>هدفك اليومي</h2><p className="muted">اختار الوقت اللي يناسبك كل يوم.</p><div className="goal-options">{[10,20,30].map(n=><button key={n} className={goalMin===n?'active':''} onClick={()=>{setGoalMin(n);setModal('')}}>{arNum(n)} دقيقة</button>)}</div></>:<div className="done-modal"><h2>أهلاً بيك!</h2><p>يلا نبدوا أول درس إنجليزي.</p><button className="primary-btn" onClick={()=>{setModal('');setTab('learn')}}>ابدأ التعلّم <ArrowLeft size={16}/></button></div>}</div></div>}{pdfOpen&&<div className="pdfview-overlay"><PdfView file={pdfOpen.url} title={pdfOpen.title} onClose={()=>setPdfOpen(null)}/></div>}</div>}
 function ListeningSection({speak,addXP}:{speak:(s:string)=>void,addXP:(id:number)=>void}){
   const [lvl,setLvl]=useState(''),[i,setI]=useState(0),[answer,setAnswer]=useState(-1),[picked,setPicked]=useState(-1);
   const list=lvl?listeningItems.filter(x=>x[0]===lvl):listeningItems;
@@ -514,7 +683,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
     <div className="ls-banner">
       <div className="ls-banner-txt"><h2>{st.title}</h2><p>{data.goal}</p></div>
       <span className="ls-banner-art" aria-hidden="true"><BookOpen size={38}/></span>
-      <MascotHero className="ls-banner-mascot"/>
+      <img className="ls-banner-mascot" src={BASE+'/mascot/ram-book.webp'} alt="" width={290} height={380} loading="eager" decoding="async" aria-hidden="true"/>
     </div>
     {shortEx?<div className="ls-letters">{gridEx.map((ex:any,i:number)=><div className="ls-letter" key={i}>
       <div className="ls-letter-top"><b dir="ltr">{ex.en}</b><SayBtn text={ex.en} size={16} label={'اسمع نطق: '+ex.en}/></div>
@@ -604,7 +773,7 @@ function VideosSection({level}:{level:string|null}){
   const countAt=(l:string)=>videoSeries.filter((sv:any)=>seriesLevels(sv).includes(l)).reduce((n:number,sv:any)=>n+sv.items.length,0);
   const visible=videoSeries.filter((sv:any)=>seriesLevels(sv).includes(lvl));
   const active=visible.find((x:any)=>x.id===sid)||visible[0];
-  return <><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English — صوت واضح ومتدرّج، ومحتواها متاح للاستخدام العام."/>
+  return <div className="k-videos"><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English — صوت واضح ومتدرّج، ومحتواها متاح للاستخدام العام."/>
   <div className="video-series video-levels">{LV.map(l=><button key={l} className={'chip '+(lvl===l?'active':'')} onClick={()=>{setLvl(l);setPlay({i:-1,t:0})}}>{l} <b>{arNum(countAt(l))}</b></button>)}</div>
   {lvl===level&&<p className="video-mine">محتوى لمستواك · {lvl}</p>}
   {!active?<p className="video-note">ما زال ما عندناش فيديوهات لهذا المستوى — قاعدين نجهّزوا محتواه.</p>:<>
@@ -648,7 +817,7 @@ function VideosSection({level}:{level:string|null}){
     <div className="video-foot"><a href={it.page} target="_blank" rel="noopener noreferrer">صفحة الدرس على VOA</a><small>{credit}</small></div>
   </div>})}</div></>}
   <div className="note-box"><Sparkles size={14}/> <span>الترجمة اختيارية وبتتخزن: اضغط زر <bdi>CC</bdi> جوّا المشغّل (حتى في الشاشة الكاملة) تبدّل عربي / إنجليزي / بدون، والفيديو ما يوقفش. توقيتها تقريبي، وتلقى المصدر الأصلي في صفحة الدرس.</span></div>
-  </>;
+  </div>;
 }
 
 const SCEN_ICONS=[MessageCircle,Mic,Languages,BookOpen,Headphones,Library,Star,Trophy,Sparkles,Clock,User,Target];
@@ -839,9 +1008,17 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
 // الماسكوت الحيّ: نفس الصورة تبقى poster وfallback، والمقطع يتغيّر مع حالة اللحظة
 // (idle=blink · greet=wave · cheer/celebrate=happy · oops=sad · think=انتظار)
 function MascotHero({state,className}:{state?:string;className?:string}){
-  // صورة ثابتة بقناة شفافية (u2net). مقاطع VP9 alpha ما تنعرضش شفافة على أندرويد
-  // (كروم/برايف، خصوصاً في وضع الـWebView)، فالصورة هي اللي تضمن ما يبانش مستطيل ورا الكبش.
-  return <img className={className} src={BASE+'/mascot/hero-ram-alpha.webp'} alt="" width={620} height={1020} loading="eager" decoding="async" aria-hidden="true"/>;
+  // حركة التحية: animated WebP بشفافية (VP9 alpha ما ينعرضش شفاف في كروم أندرويد).
+  // لو الملف ما تحمّلش، أو المستخدم طالب تقليل الحركة، نرجع للصورة الثابتة بنفس الوضع.
+  const [waveFailed,setWaveFailed]=useState(false);
+  if(!waveFailed){
+    return <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcSet={BASE+'/mascot/hero-ram-wave.webp'}/>
+      <img className={className} src={BASE+'/mascot/hero-wave.webp'} alt="" width={440} height={782}
+        loading="eager" decoding="async" aria-hidden="true" onError={()=>setWaveFailed(true)}/>
+    </picture>;
+  }
+  return <img className={className} src={BASE+'/mascot/hero-ram-wave.webp'} alt="" width={582} height={854} loading="eager" decoding="async" aria-hidden="true"/>;
 }
 // Nothing external is requested until the learner presses play: the app must open offline.
 let kalimniActiveVideo:any=null; // one player at a time: starting a video pauses the rest

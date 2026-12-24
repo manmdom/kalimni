@@ -30,10 +30,13 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
-
+      # ubuntu-latest already ships the Android command-line tools and ANDROID_HOME;
+      # android-actions/setup-android@v3 fails on the current SDK repo ("Failed to find package 'tools'"),
+      # so the packages are installed directly instead.
       - name: Android SDK packages
-        run: sdkmanager --install "platforms;android-36" "build-tools;36.1.0" > /dev/null
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager --install "platforms;android-36" "build-tools;36.1.0"
 
       - name: Install dependencies
         run: npm ci

@@ -1474,10 +1474,10 @@ body.nav-lock{overflow:hidden}
 .ls-head h1{font-size:22px;margin:0 0 4px}
 .ls-head p{font-size:12.5px;color:var(--muted);margin:0}
 .ls-level{margin-bottom:22px}
-.ls-hero{position:relative;display:flex;flex-direction:row-reverse;align-items:center;gap:10px;background:linear-gradient(135deg,#5b46e0,#7a63ff 60%,#8f7bff);border-radius:20px;padding:14px 14px;color:#fff;overflow:hidden;min-height:112px}
+.ls-hero{position:relative;display:flex;flex-direction:row-reverse;align-items:center;gap:10px;background:linear-gradient(135deg,#5b46e0,#7a63ff 60%,#8f7bff);border-radius:20px;padding:14px 14px;color:#fff;overflow:hidden;min-height:120px}
 .ls-hero:before{content:'';position:absolute;inset-inline-start:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.10)}
-.ls-hero-art{flex:0 0 74px;display:grid;place-items:center;z-index:1}
-.ls-hero-mascot{height:92px;width:auto;border-radius:14px}
+.ls-hero-art{flex:0 0 86px;display:grid;place-items:end center;z-index:1;align-self:stretch}
+.ls-hero-mascot{height:118px;width:auto;border-radius:0;margin-bottom:-15px;display:block}
 .ls-hero-mid{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px;z-index:1}
 .ls-chip{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.22);border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700;width:fit-content}
 .ls-hero-title{font-size:19px;font-weight:800;line-height:1.25}
@@ -1513,7 +1513,7 @@ body.nav-lock{overflow:hidden}
 .dark .ls-ico{background:#302c52;color:#b9a8ff}
 .dark .ls-num{background:#302c52;color:#c9c3ff;border-color:#242840}
 .dark .ls-tool,.dark .ls-sort{background:#242840;border-color:#31354f;color:#e6e6f0}
-@media(max-width:400px){.ls-hero{padding:12px}.ls-hero-mascot{height:80px}.ls-ring{width:66px;height:66px}.ls-ring>span{width:54px;height:54px}.ls-hero-title{font-size:17px}}
+@media(max-width:400px){.ls-hero{padding:12px}.ls-hero-mascot{height:104px}.ls-ring{width:66px;height:66px}.ls-ring>span{width:54px;height:54px}.ls-hero-title{font-size:17px}}
 /* زر الصوت: أيقونة واحدة فيها تشغيل + سهم تنزيل صغير جوّاها، والحالة بتظهر تحتها بلا ما توسّع الصف */
 .say-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center}
 .say{position:relative;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid #e2ddff;background:#f4f1ff;color:#5145d8;cursor:pointer;padding:0;font-family:inherit;flex:0 0 auto}

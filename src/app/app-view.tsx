@@ -1067,16 +1067,27 @@ function YouTubePlayer({id,capMode,onCap,onTime,children}:{id:string;capMode?:'o
   const tick=useRef<any>(null);
   const onTimeRef=useRef(onTime);onTimeRef.current=onTime;
   useEffect(()=>{
+    // وقت المشغّل من رسائل infoDelivery تاع IFrame API (أدق من الاستقصاء)
+    const onMsg=(e:MessageEvent)=>{
+      const f=host.current&&host.current.querySelector('iframe');
+      if(!f||e.source!==f.contentWindow)return;
+      try{const d=typeof e.data==='string'?JSON.parse(e.data):e.data;
+        if(d&&d.event==='infoDelivery'&&d.info&&typeof d.info.currentTime==='number')onTimeRef.current&&onTimeRef.current(d.info.currentTime);
+      }catch{}
+    };
+    window.addEventListener('message',onMsg);
     let dead=false;
     loadYT().then((Y:any)=>{
       if(dead||!Y||!Y.Player||!host.current)return;
       try{
-        player.current=new Y.Player(host.current,{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,origin:typeof location!=='undefined'?location.origin:''}});
+        const inner=document.createElement('div');
+        if(host.current){host.current.innerHTML='';host.current.appendChild(inner)}
+        player.current=new Y.Player(inner,{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,origin:typeof location!=='undefined'?location.origin:''}});
       }catch{}
       if(tick.current)clearInterval(tick.current);
       tick.current=setInterval(()=>{const pl=player.current;if(!pl||typeof pl.getCurrentTime!=='function')return;try{const t=pl.getCurrentTime();if(typeof t==='number')onTimeRef.current&&onTimeRef.current(t)}catch{}},250);
     }).catch(()=>{});
-    return ()=>{dead=true;if(tick.current){clearInterval(tick.current);tick.current=null}try{player.current&&player.current.destroy&&player.current.destroy()}catch{};player.current=null};
+    return ()=>{dead=true;window.removeEventListener('message',onMsg);if(tick.current){clearInterval(tick.current);tick.current=null}try{player.current&&player.current.destroy&&player.current.destroy()}catch{};player.current=null};
   },[id]);
   return <div className="vp-wrap yt-wrap">
     <div className="yt-player" ref={host}/>

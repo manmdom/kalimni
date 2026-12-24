@@ -584,10 +584,12 @@ function VideosSection({level}:{level:string|null}){
   const [credit,setCredit]=useState('');
   useEffect(()=>{let live=true;import('./videos').then(m=>{if(live){setSeries(m.videoSeries);setCredit(m.VOA_CREDIT)}}).catch(()=>{if(live)setSeries([])}) ;return()=>{live=false}},[]);
   const [off,setOff]=useState<Record<string,string>>(()=>offlineMap());
-  const [capMode,setCapMode]=useState<'off'|'ar'|'en'>('off');
+  // لغة الترجمة اختيار عام للمكتبة كلها: يبقى محفوظ، ويخدم على كل مشغّل (فيديو مرفوع أو يوتيوب)
+  const [capMode,setCapMode]=useState<'off'|'ar'|'en'>(()=>{try{const v=localStorage.getItem('kalimni:captions');return v==='ar'||v==='en'?v:'off'}catch{return 'off'}});
+  const pickCap=(m:'off'|'ar'|'en')=>{setCapMode(m);try{localStorage.setItem('kalimni:captions',m)}catch{}};
   const [lvl,setLvl]=useState<string>(level||'A1');
   useEffect(()=>{if(level)setLvl(level)},[level]);
-  const cycleCap=()=>setCapMode(m=>m==='off'?'ar':m==='ar'?'en':'off');
+  const cycleCap=()=>pickCap(capMode==='off'?'ar':capMode==='ar'?'en':'off');
   const [play,setPlay]=useState<{i:number;t:number}>({i:-1,t:0});
   const stages=useRef<Record<string,any>>({});
   const [isFs,setIsFs]=useState('');
@@ -608,23 +610,30 @@ function VideosSection({level}:{level:string|null}){
   <p className="video-series-note">{active.note}</p>
   <div className="video-list">{active.items.map((it:any,i:number)=>{
     const cues=it.cues||[];
-    let cue:any=null;if(play.i===i){for(const c of cues){if(play.t>=c.s)cue=c;else break}}
+    // آخر جملة بدات، وتنطفي كي يخلص وقتها (بين الجمل فترات سكوت)
+    let cue:any=null;if(play.i===i){for(const c of cues){if(play.t>=c.s)cue=c;else break}if(cue&&play.t>cue.e+0.35)cue=null}
     return <div className="video-card" key={it.page+i}>
-    <div className="video-head"><span className="tag">{it.level}</span>{!it.mp4&&<span className="tag tag-audio">صوت فقط</span>}<b dir="ltr">{it.short}</b></div>
+    <div className="video-head"><span className="tag">{it.level}</span>{!it.mp4&&!it.yt&&<span className="tag tag-audio">صوت فقط</span>}<b dir="ltr">{it.short}</b></div>
     {it.mp4?<div className="video-stage" data-stage={it.page+i} ref={(el:any)=>{stages.current[it.page+i]=el}}>
-      <VideoPlayer src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} onTime={(t)=>setPlay({i,t})} onFail={()=>{if(isOffline())announceOffline('video')}} capMode={capMode} onCap={cycleCap}/>
-      {capMode!=='off'&&<div className="cap-overlay" aria-live="polite">
-        {capMode==='ar'&&play.i===i&&cue&&<p className="cap-ar">{cue.ar}</p>}
-        {capMode==='en'&&play.i===i&&cue&&<p className="cap-en" dir="ltr">{cue.en}</p>}
-      </div>}
+      <VideoPlayer src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} onTime={(t)=>setPlay({i,t})} onFail={()=>{if(isOffline())announceOffline('video')}} capMode={capMode} onCap={cues.length?cycleCap:undefined}>
+        {capMode!=='off'&&<div className="cap-overlay" aria-live="polite">
+          {capMode==='ar'&&play.i===i&&cue&&<p className="cap-ar">{cue.ar}</p>}
+          {capMode==='en'&&play.i===i&&cue&&<p className="cap-en" dir="ltr">{cue.en}</p>}
+        </div>}
+      </VideoPlayer>
       <button className="stage-fs" onClick={()=>toggleFs(it.page+i)} aria-label={isFs===String(it.page+i)?'اخرج من الشاشة الكاملة':'شاشة كاملة'}>{isFs===String(it.page+i)?<Minimize size={17}/>:<Maximize size={17}/>}</button>
     </div>
-          :<><LazyMedia kind="audio" remote={it.audio}/><p className="video-note">درس صوتي من غير فيديو ولا ترجمة مكتوبة. شغّله واسمع.</p></>}
+    :it.yt?<div className="video-stage yt-stage" data-stage={it.page+i} ref={(el:any)=>{stages.current[it.page+i]=el}}>
+      <YouTubePlayer id={it.yt} capMode={capMode} onCap={cycleCap}/>
+      <button className="stage-fs" onClick={()=>toggleFs(it.page+i)} aria-label={isFs===String(it.page+i)?'اخرج من الشاشة الكاملة':'شاشة كاملة'}>{isFs===String(it.page+i)?<Minimize size={17}/>:<Maximize size={17}/>}</button>
+    </div>
+          :<><LazyMedia kind="audio" remote={it.audio}/><p className="video-note">درس صوتي: ما فيهاش ترجمة مكتوبة. شغّله واسمع.</p></>}
     {it.mp4&&cues.length===0&&<p className="cap-note cap-none">ما فيهاش ترجمة مكتوبة لهذا الفيديو.</p>}
+    {it.yt&&<p className="cap-note">الترجمة من مشغّل يوتيوب: زر الترجمة اللي في شريط المشغّل يفتح ترجمة يوتيوب ويقفلها.</p>}
     {it.mp4&&cues.length>0&&<div className="cap-tools">
       <div className="cap-langs">
-        <button className={'cap-toggle '+(capMode==='ar'?'on':'')} onClick={()=>setCapMode(capMode==='ar'?'off':'ar')} aria-pressed={capMode==='ar'}><bdi>عربي</bdi></button>
-        <button className={'cap-toggle '+(capMode==='en'?'on':'')} onClick={()=>setCapMode(capMode==='en'?'off':'en')} aria-pressed={capMode==='en'}><bdi dir="ltr">English</bdi></button>
+        <button className={'cap-toggle '+(capMode==='ar'?'on':'')} onClick={()=>pickCap(capMode==='ar'?'off':'ar')} aria-pressed={capMode==='ar'}><bdi>عربي</bdi></button>
+        <button className={'cap-toggle '+(capMode==='en'?'on':'')} onClick={()=>pickCap(capMode==='en'?'off':'en')} aria-pressed={capMode==='en'}><bdi dir="ltr">English</bdi></button>
       </div>
       <small className="cap-note">توقيت الترجمة تقريبي ومأخوذ من الصوت.</small>
     </div>}
@@ -632,7 +641,7 @@ function VideosSection({level}:{level:string|null}){
     {it.mp4&&<VideoSave url={it.mp4} title={it.short} saved={!!off[it.mp4]} onSaved={()=>setOff(offlineMap())}/>}
     <div className="video-foot"><a href={it.page} target="_blank" rel="noopener noreferrer">صفحة الدرس على VOA</a><small>{credit}</small></div>
   </div>})}</div></>}
-  <div className="note-box"><Sparkles size={14}/> <span>الترجمة العربية اختيارية: تقدر تشغّلها من زر «ترجمة عربية» اللي تحت الفيديو. توقيتها تقريبي، وتلقى المصدر الأصلي في صفحة الدرس.</span></div>
+  <div className="note-box"><Sparkles size={14}/> <span>الترجمة اختيارية وبتتخزن: اضغط زر <bdi>CC</bdi> جوّا المشغّل (حتى في الشاشة الكاملة) تبدّل عربي / إنجليزي / بدون، والفيديو ما يوقفش. توقيتها تقريبي، وتلقى المصدر الأصلي في صفحة الدرس.</span></div>
   </>;
 }
 
@@ -823,7 +832,7 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
 
 // Nothing external is requested until the learner presses play: the app must open offline.
 let kalimniActiveVideo:any=null; // one player at a time: starting a video pauses the rest
-function VideoPlayer({src,onTime,onFail,capMode,onCap}:{src:string;onTime?:(t:number)=>void;onFail?:()=>void;capMode?:'off'|'ar'|'en';onCap?:()=>void}){
+function VideoPlayer({src,onTime,onFail,capMode,onCap,children}:{src:string;onTime?:(t:number)=>void;onFail?:()=>void;capMode?:'off'|'ar'|'en';onCap?:()=>void;children?:any}){
   const ref=useRef<any>(null);
   const claim=()=>{const v=ref.current;if(!v)return;const prev=kalimniActiveVideo;if(prev&&prev!==v){try{prev.pause()}catch{}}kalimniActiveVideo=v;};
   useEffect(()=>{const v=ref.current;if(!v)return;const io=new IntersectionObserver((es)=>{es.forEach(en=>{if(!en.isIntersecting&&!v.paused){try{v.pause()}catch{}}})},{threshold:0.25});io.observe(v);return()=>{try{io.disconnect()}catch{}}},[]);
@@ -839,12 +848,29 @@ function VideoPlayer({src,onTime,onFail,capMode,onCap}:{src:string;onTime?:(t:nu
       onTimeUpdate={(e:any)=>{const v=e.target;setCur(v.currentTime);onTime&&onTime(v.currentTime)}}
       onLoadedMetadata={(e:any)=>setDur(e.target.duration||0)}
       onError={()=>{onFail&&onFail()}}/>
+    {children}
     <div className="vctl">
       <button className="vctl-btn" onClick={toggle} aria-label={playing?'وقف':'شغّل'}>{playing?<Pause size={17}/>:<Play size={17} fill="currentColor"/>}</button>
-      {onCap&&<button className={'vctl-cap '+(capMode&&capMode!=='off'?'on':'')} onClick={onCap} aria-label="لغة الترجمة"><Languages size={15}/><span>{capMode==='ar'?'عربي':capMode==='en'?'EN':'CC'}</span></button>}
+      {onCap&&<button className={'vctl-cap '+(capMode&&capMode!=='off'?'on':'')} onClick={onCap} aria-label={'لغة الترجمة: '+(capMode==='ar'?'عربي':capMode==='en'?'إنجليزي':'بدون')} aria-pressed={capMode&&capMode!=='off'}><Languages size={15}/><span>{capMode==='ar'?'عربي':capMode==='en'?'EN':'CC'}</span></button>}
       <input className="vctl-seek" type="range" min={0} max={Math.max(1,Math.floor(dur))} step={1} value={Math.min(Math.floor(cur),Math.max(1,Math.floor(dur)))} onChange={(e)=>seek(Number(e.target.value))} aria-label="تقدّم الفيديو"/>
       <span className="vctl-time" dir="ltr">{fmt(cur)} / {fmt(dur)}</span>
     </div>
+  </div>;
+}
+// مشغّل يوتيوب: نفس زر الترجمة اللي في المشغّل المرفوع، لكنه يوصّل ترجمة يوتيوب
+// نفسها عن طريق IFrame API (loadModule / setOption) — بلا تحميل وبلا إعادة رفع.
+function YouTubePlayer({id,capMode,onCap}:{id:string;capMode?:'off'|'ar'|'en';onCap?:()=>void}){
+  const ref=useRef<HTMLIFrameElement|null>(null);
+  const send=(func:string,args:any[]=[])=>{try{const w=ref.current&&ref.current.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func,args}),'*')}catch{}};
+  const applyCap=(m?:'off'|'ar'|'en')=>{if(!m||m==='off'){send('unloadModule',['captions']);return}send('loadModule',['captions']);setTimeout(()=>send('setOption',['captions','track',{languageCode:m==='ar'?'ar':'en'}]),700)};
+  useEffect(()=>{applyCap(capMode)},[capMode]);
+  const origin=typeof location!=='undefined'?location.origin:'';
+  const src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?enablejsapi=1&playsinline=1&rel=0&modestbranding=1&origin='+encodeURIComponent(origin);
+  return <div className="vp-wrap yt-wrap">
+    <iframe ref={ref} className="yt-player" src={src} title="فيديو" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowFullScreen onLoad={()=>{send('addEventListener',['onReady']);applyCap(capMode)}}/>
+    {onCap&&<button className={'stage-cap '+(capMode&&capMode!=='off'?'on':'')} onClick={onCap} aria-label={'لغة الترجمة: '+(capMode==='ar'?'عربي':capMode==='en'?'إنجليزي':'بدون')} aria-pressed={capMode&&capMode!=='off'}><Languages size={16}/><span>{capMode==='ar'?'عربي':capMode==='en'?'EN':'CC'}</span></button>}
   </div>;
 }
 function LazyMedia({kind,remote,local,onTime}:{kind:'video'|'audio';remote:string;local?:string;onTime?:(t:number)=>void}){

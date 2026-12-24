@@ -1445,3 +1445,17 @@ body.nav-lock{overflow:hidden}
 .video-levels{gap:5px}
 .video-levels .chip{min-width:0;padding:6px 8px;font-size:12px}
 .video-levels .chip b{font-size:11px}
+/* مشغّل يوتيوب: نفس إطار المشغّل، وزر الترجمة عائم فوق الشريط عشان ما يغطّيش تحكّم يوتيوب */
+.yt-stage .yt-wrap{position:relative;width:100%}
+.yt-stage .yt-player{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+.video-stage:fullscreen .yt-player{height:100%;aspect-ratio:auto}
+.stage-cap{position:absolute;top:10px;inset-inline-end:10px;display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 10px;
+  border:0;border-radius:10px;background:rgba(10,12,22,.66);color:#fff;font-size:11.5px;font-weight:700;
+  backdrop-filter:blur(6px);z-index:2;cursor:pointer}
+.stage-cap.on{background:#7c5cff}
+.stage-cap:active{transform:scale(.95)}
+.video-stage:fullscreen .stage-cap{top:18px;inset-inline-end:18px;height:40px;font-size:13px}
+/* الترجمة جوّا صندوق الفيديو نفسه: تبقى ملازقة للصورة حتى في الشاشة الكاملة */
+.vp-wrap .cap-overlay{bottom:52px}
+.video-stage:fullscreen .vp-wrap .cap-overlay{bottom:56px}
+.video-stage:fullscreen .cap-overlay .cap-ar,.video-stage:fullscreen .cap-overlay .cap-en{font-size:16px;padding:10px 16px;max-width:80%}

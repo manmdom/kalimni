@@ -79,24 +79,71 @@ export async function assessSignal(blob: Blob, target: string): Promise<Take> {
   };
 }
 
-// كتابة النطق بالحروف العربية: مساعدة مباشرة للمتعلم باش يعرف كيف يقول الكلمة
-const AR_RULES: [RegExp, string][] = [
-  [/tion\b/g, 'شن'], [/sion\b/g, 'ژن'], [/ough\b/g, 'وف'], [/augh\b/g, 'اف'],
-  [/ight\b/g, 'ايت'], [/eigh/g, 'اي'], [/tch/g, 'تش'], [/ch/g, 'تش'], [/sh/g, 'ش'],
-  [/th/g, 'ث'], [/ph/g, 'ف'], [/wh/g, 'و'], [/ck/g, 'ك'], [/ng\b/g, 'نغ'], [/qu/g, 'كو'],
-  [/oo/g, 'و'], [/ee/g, 'ي'], [/ea/g, 'ي'], [/ai/g, 'ي'], [/ay/g, 'ي'], [/oa/g, 'و'],
-  [/ou/g, 'او'], [/ow\b/g, 'و'], [/oi/g, 'وي'], [/oy/g, 'وي'], [/au/g, 'و'], [/aw/g, 'و'],
-  [/er\b/g, 'ر'], [/ar\b/g, 'ار'], [/or\b/g, 'ور'],
-  [/x/g, 'كس'],
-  [/a/g, 'ا'], [/b/g, 'ب'], [/c/g, 'ك'], [/d/g, 'د'], [/e/g, 'ِ'], [/f/g, 'ف'], [/g/g, 'غ'],
-  [/h/g, 'ه'], [/i/g, 'ي'], [/j/g, 'ج'], [/k/g, 'ك'], [/l/g, 'ل'], [/m/g, 'م'], [/n/g, 'ن'],
-  [/o/g, 'و'], [/p/g, 'ب'], [/q/g, 'ق'], [/r/g, 'ر'], [/s/g, 'س'], [/t/g, 'ت'], [/u/g, 'ا'],
-  [/v/g, 'ف'], [/w/g, 'و'], [/y/g, 'ي'], [/z/g, 'ز'],
+// كتابة النطق بالحروف العربية — الصوت ماشي الحروف
+const EXC: Record<string,string> = {
+  is:'إز', his:'هز', has:'هَز', have:'هَڤ', was:'وُز', were:'وِر',
+  are:'آر', am:'آم', the:'ذَ', this:'ذِس', that:'ذات', these:'ذيز',
+  those:'ذوز', they:'ذَي', their:'ذير', there:'ذير', then:'ذِن', than:'ذَن',
+  them:'ذِم', with:'وِذ', of:'أُڤ', off:'أُف', one:'وَن', two:'تو',
+  do:'دو', does:'دَز', done:'دَن', said:'سِد', says:'سِز', who:'هو',
+  what:'وات', where:'وير', when:'وِن', why:'واي', how:'هاو', which:'وِچ',
+  know:'نو', knew:'نيو', knife:'نايف', write:'رايت', right:'رايت', night:'نايت',
+  light:'لايت', might:'مايت', fight:'فايت', talk:'تاك', walk:'واك', half:'هاف',
+  could:'كود', would:'وود', should:'شود', friend:'فرِند', people:'پيپَل', water:'واتَر',
+  woman:'وومَن', women:'ويمِن', man:'مان', men:'مِن', child:'چايلد', children:'چِلدَرَن',
+  school:'سكوول', book:'بوك', look:'لوك', good:'گود', food:'فوود', blood:'بلَد',
+  bread:'برِد', head:'هِد', read:'ريد', great:'گرَيت', break:'برَيك', heart:'هارت',
+  love:'لَڤ', live:'لِڤ', give:'گِڤ', come:'كَم', some:'سَم', gone:'گون',
+  son:'سَن', won:'وَن', month:'مَنث', money:'مَني', many:'مِني', any:'إني',
+  very:'ڤيري', only:'ونلي', once:'وَنس', again:'أگِن', because:'بِكوز', beautiful:'بيوتِفُل',
+  business:'بِزنس', busy:'بِزي', buy:'باي', by:'باي', city:'سِتي', circle:'سِركَل',
+  laugh:'لاف', cough:'كوف', enough:'إنَف', though:'ذو', through:'ثرو', thought:'ثوت',
+  english:'إنگلِش', language:'لانگويچ', teacher:'تيتشر', letter:'ليتر', got:'گات', brothers:'برَذَرز',
+  sisters:'سِسْتَرز', brother:'برَذَر', sister:'سِستَر', mother:'مَذَر', father:'فاذَر', family:'فامِلي',
+  name:'نِيم', make:'مِيك', take:'تِيك', time:'تايم', life:'لايف', wife:'وايف',
+  like:'لايك', my:'ماي', try:'تراي', say:'سَي', day:'دَي', way:'وَي',
+  play:'بلَي', please:'پليز', learn:'لِرن', word:'وِرد', work:'وِرك', world:'وِرلد',
+  first:'فِرست', girl:'گِرل', turn:'تِرن', hello:'هَلو', hi:'هاي', yes:'يِس',
+  no:'نو', ok:'أوكَي', okay:'أوكَي', different:'دِفرِنت', tomorrow:'تومورو', information:'إنفورمَيشن',
+  evening:'إڤنِنگ', answer:'آنسَر', question:'كوِسچِن', together:'توگِذَر', yesterday:'يِستَردَي', important:'إمپورتِنت',
+  student:'ستيودِنت', coffee:'كوفي', window:'وِندو', kitchen:'كِچِن', alphabet:'آلفَبِت', vowel:'ڤاول',
+  consonant:'كونسِنَنت', morning:'مورنِنگ', market:'ماركِت', hospital:'هوسپِتَل', restaurant:'رِسترانت',
+};
+
+
+const AR_VOW = 'aeiou';
+const AR_MAP: [RegExp, string][] = [
+  [/tch/g,'CH'],[/ch/g,'CH'],[/sh/g,'SH'],[/ph/g,'F'],[/wh/g,'W'],[/ck/g,'K'],[/qu/g,'KW'],
+  [/th/g,'TH'],[/ng/g,'NG'],[/oo/g,'UW'],[/ee/g,'IY'],[/ea/g,'IY'],[/ai/g,'AY'],[/ay/g,'AY'],
+  [/oi/g,'OY'],[/oy/g,'OY'],[/ou/g,'AW'],[/ow/g,'AW'],[/oa/g,'OW'],[/au/g,'AO'],[/aw/g,'AO'],
+  [/ie/g,'AY'],[/ei/g,'AY'],[/igh/g,'AY'],[/ar/g,'AAR'],[/or/g,'AOR'],[/er/g,'ER'],[/ir/g,'ER'],[/ur/g,'ER'],
+  [/a/g,'A'],[/b/g,'B'],[/c/g,'K'],[/d/g,'D'],[/e/g,'E'],[/f/g,'F'],[/g/g,'G'],[/h/g,'H'],
+  [/i/g,'I'],[/j/g,'J'],[/k/g,'K'],[/l/g,'L'],[/m/g,'M'],[/n/g,'N'],[/o/g,'O'],[/p/g,'P'],
+  [/r/g,'R'],[/s/g,'S'],[/t/g,'T'],[/u/g,'U'],[/v/g,'V'],[/w/g,'W'],[/x/g,'KS'],[/y/g,'Y'],[/z/g,'Z'],
 ];
-export function arSpell(en: string): string {
-  let w = en.toLowerCase().replace(/[^a-z]/g, '');
-  if (w.length > 3 && /e$/.test(w)) w = w.slice(0, -1);
-  let out = w;
-  for (const [re, ar] of AR_RULES) out = out.replace(re, ar);
-  return out.replace(/ـ+/g, '');
+const AR_PH: Record<string,string> = {
+  CH:'چ',SH:'ش',TH:'ث',PH:'ف',NG:'نگ',K:'ك',W:'و',KS:'كس',
+  AY:'اي',IY:'ي',UW:'و',OY:'وي',AW:'او',OW:'و',AO:'و',
+  AAR:'ار',AOR:'ور',ER:'ر',
+  A:'ا',B:'ب',D:'د',E:'ِ',F:'ف',G:'گ',H:'ه',I:'ِ',J:'ج',L:'ل',M:'م',N:'ن',O:'و',P:'پ',R:'ر',S:'س',T:'ت',U:'ا',V:'ڤ',Y:'ي',Z:'ز',
+};
+// النطق بالعربي: نكتب الصوت ماشي الحروف. ڤ = v، گ = g، پ = p، چ = ch، ذ = th المجهورة، ث = th المهموسة
+export function arSpell(w: string): string {
+  const word = w.toLowerCase().replace(/[^a-z']/g, '');
+  if (!word) return '';
+  if (EXC[word]) return EXC[word];
+  let s = word;
+  s = s.replace(/^kn/, 'n').replace(/^wr/, 'r').replace(/^ps/, 's').replace(/^gn/, 'n');
+  s = s.replace(/mb$/, 'm').replace(/mn$/, 'm');
+  s = s.replace(/gh/g, '');
+  for (const [re, ph] of AR_MAP) s = s.replace(re, ph);
+  s = s.replace(/AYE$/, 'AY').replace(/IYE$/, 'AY').replace(/IE$/, 'AY').replace(/AE$/, 'AY').replace(/OE$/, 'OW').replace(/UE$/, 'UW');
+  s = s.replace(/E$/, '');
+  let out = s.replace(/CH|SH|TH|PH|NG|KS|AY|IY|UW|OY|AW|OW|AO|AAR|AOR|ER|[A-Z]/g, (m) => AR_PH[m] || '');
+  out = out.replace(/^ث(?=[اِ])/, 'ذ');
+  out = out.replace(/س(?=[اِوي])/g, (m, off: number, str: string) => (/[اِوي]/.test(str[off - 1] || '') ? 'ز' : 'س'));
+  out = out.replace(/س$/, 'ز');
+  out = out.replace(/^[ِْ]+/, '');
+  if (!out || out.length < 2) return '';
+  return out;
 }

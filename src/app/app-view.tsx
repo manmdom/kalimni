@@ -1082,7 +1082,7 @@ function YouTubePlayer({id,capMode,onCap,onTime,children}:{id:string;capMode?:'o
       try{
         const inner=document.createElement('div');
         if(host.current){host.current.innerHTML='';host.current.appendChild(inner)}
-        player.current=new Y.Player(inner,{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,origin:typeof location!=='undefined'?location.origin:''}});
+        player.current=new Y.Player(inner,{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,origin:typeof location!=='undefined'?location.origin:''},events:{onReady:()=>{try{player.current.unloadModule('captions')}catch{};try{player.current.setOption&&player.current.setOption('captions','track',{})}catch{}}}});
       }catch{}
       if(tick.current)clearInterval(tick.current);
       tick.current=setInterval(()=>{const pl=player.current;if(!pl||typeof pl.getCurrentTime!=='function')return;try{const t=pl.getCurrentTime();if(typeof t==='number')onTimeRef.current&&onTimeRef.current(t)}catch{}},250);

@@ -1443,6 +1443,11 @@ body.nav-lock{overflow:hidden}
 .yt-stage .yt-wrap{position:relative;width:100%;aspect-ratio:16/9}
 .yt-stage .yt-player{display:block;position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .yt-stage .yt-player iframe,.yt-stage .yt-player>div{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* ترجمة يوتيوب: تحت الفيديو زي الترجمة العادية، سطرين كحد أقصى، وما تغطّيش الصورة */
+.yt-stage .vp-wrap .cap-overlay{bottom:8px;padding:0 8px}
+.yt-stage .vp-wrap .cap-ar,.yt-stage .vp-wrap .cap-en{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;font-size:13px;line-height:1.5;padding:5px 10px;border-radius:10px;background:rgba(10,12,22,.82);color:#fff;text-align:center}
+.yt-stage .vp-wrap .cap-en{text-align:left}
+
 .video-stage:fullscreen .yt-player{height:100%;aspect-ratio:auto}
 .stage-cap{position:absolute;top:10px;inset-inline-start:56px;display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 10px;
   border:0;border-radius:10px;background:rgba(10,12,22,.66);color:#fff;font-size:11.5px;font-weight:700;

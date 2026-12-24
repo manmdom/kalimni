@@ -8,6 +8,7 @@ import { SayBtn } from '../components/kalimni/SayBtn';
 import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText, Sparkles, Mail, Camera, Maximize, Minimize, Pause, Square } from 'lucide-react';
 import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
 import type {VideoItem} from './videos';
+import {checkSlot,checkOpenAnswer} from './grammar';
 import type {LessonContent} from './lessons';
 import {getDailyMissions,claimMission,getDueSrsItems,getSrsMasteredCount,getWordOfDay,recordMissionProgress,addToReviewQueue,rateSrsItem,addMistake as addMistakeRaw,useKalimniStoreVersion,migrateMissionBonusToLegacyXp} from '../lib/kalimni/store';
 import {getXp as getStoredXp,readLegacy} from '../lib/kalimni/legacy';
@@ -1047,6 +1048,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
   const [i,setI]=useState(0);
   const [typing,setTyping]=useState('');
   const [built,setBuilt]=useState<string>('');
+  const [note,setNote]=useState<string>('');
   const [state,setState]=useState<'ask'|'rec'|'ready'>('ask');
   const [url,setUrl]=useState<string>('');
   const [err,setErr]=useState('');
@@ -1091,9 +1093,10 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       <p className="sayit-tmpl" dir="ltr">{blank.before} <span className="sayit-blank">___</span> {blank.after}</p>
       <p className="sayit-hint">القالب هذا تستعمله {item.use||'في الكلام اليومي'} — اكتب كلمة من عندك تملا الفراغ.</p>
       <input className="prod-input" dir="ltr" lang="en" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={typing} placeholder="كلمتك" onChange={e=>setTyping(e.target.value)}/>
-      <div className="lesson-actions"><button className="primary-btn full" disabled={!/^[A-Za-z][A-Za-z'\-]{1,20}$/.test(typing.trim())} onClick={()=>{setBuilt([blank.before,typing.trim(),blank.after].filter(Boolean).join(' '))}}>ركّب الجملة</button></div>
+      <div className="lesson-actions"><button className="primary-btn full" disabled={!/^[A-Za-z][A-Za-z'\-]{1,20}$/.test(typing.trim())} onClick={()=>{const chk=checkSlot(item.en,blank.word,typing.trim(),isRealEnglishWord);setBuilt(chk.corrected);setNote(chk.ok?'':chk.note)}}>ركّب الجملة</button></div>
     </>:<>
       <p className="sayit-sentence" dir="ltr">{target}</p>
+      {note&&<p className="sayit-fix"><b>صحّحناها:</b> {note} قول الجملة الصحيحة.</p>}
       {item.ar&&<p className="sayit-ar">{isoAr(item.kind==='template'?(item.ar||''):item.ar)}</p>}
       <div className="sayit-row">
         <button className="sayit-listen" onClick={()=>speak(target)}><Volume2 size={16}/> اسمع الأصلي</button>
@@ -1114,6 +1117,8 @@ function OpenAnswerStep({lessonId,title,data,items,speak,onDone}:{lessonId:strin
   const model=items.map(x=>x.en).join(' ');
   const [state,setState]=useState<'ask'|'rec'|'ready'>('ask');
   const [url,setUrl]=useState('');
+  const [ans,setAns]=useState('');
+  const [probs,setProbs]=useState<string[]|null>(null);
   const rec=useRef<any>(null);const chunks=useRef<Blob[]>([]);
   useEffect(()=>{let on=true;recLoad('rec:open:'+lessonId).then(b=>{if(on&&b){setUrl(URL.createObjectURL(b));setState('ready')}});return()=>{on=false}},[lessonId]);
   const startRec=async()=>{try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st);chunks.current=[];mr.ondataavailable=(e:any)=>{if(e.data&&e.data.size)chunks.current.push(e.data)};mr.onstop=async()=>{st.getTracks().forEach((t:any)=>t.stop());const b=new Blob(chunks.current,{type:chunks.current[0]?.type||'audio/webm'});await recSave('rec:open:'+lessonId,b);setUrl(URL.createObjectURL(b));setState('ready');recordMissionProgress('speaking-practice')};mr.start();rec.current=mr;setState('rec')}catch{setState('ask')}};
@@ -1121,6 +1126,9 @@ function OpenAnswerStep({lessonId,title,data,items,speak,onDone}:{lessonId:strin
     <div className="lesson-modal-top"><span className="tag">جاوب من عندك</span><span>سؤال مفتوح</span></div>
     <h2 className="sayit-title">جاوب في جملتين ولا ثلاث</h2>
     <p className="sayit-q">شن تقدر تقول عن «{title}»؟ استعمل القوالب اللي تعلمتها وقول شي من حياتك.</p>
+    <textarea className="openq-input" dir="ltr" lang="en" rows={3} value={ans} placeholder="Write your answer in 2-3 sentences…" onChange={e=>{setAns(e.target.value);setProbs(null)}}/>
+    <div className="lesson-actions"><button className="primary-btn full" disabled={ans.trim().length<6} onClick={()=>{const r=checkOpenAnswer(ans,items.map((x:any)=>x.en));setProbs(r.ok?[]:r.problems)}}>صحّح جوابي</button></div>
+    {probs&&<div className={'openq-fb '+(probs.length?'no':'ok')}>{probs.length?<><b>راجع هذي الحوايج:</b><ul>{probs.map((p:any,i2:number)=><li key={i2}>{p}</li>)}</ul></>:<b>جوابك ماشي غالط في القواعد اللي في الدرس 👌</b>}</div>}
     <div className="openq-model"><b>جواب نموذجي:</b><p dir="ltr">{model}</p><button className="sayit-listen" onClick={()=>speak(model)}><Volume2 size={16}/> اسمعوه</button></div>
     <div className="sayit-row">{state!=='rec'?<button className="sayit-rec" onClick={startRec}><Mic size={16}/> {url?'سجّل من جديد':'سجّل جوابك'}</button>:<button className="sayit-rec on" onClick={()=>{try{rec.current&&rec.current.stop()}catch{}}}><Square size={14}/> وقّف</button>}</div>
     {url&&<div className="sayit-play"><span>جوابك:</span><audio src={url} controls preload="metadata"/></div>}

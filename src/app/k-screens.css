@@ -150,3 +150,31 @@
 .k-videos .page-heading{margin:2px 0 16px}
 .k-videos .page-heading h1{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:-.2px}
 .k-videos .page-heading p{margin:0;font-size:12px;color:var(--muted);line-height:1.7}
+
+/* ===== «قولها»: خطوة التسجيل داخل الدرس ===== */
+.sayit{padding:2px 0 8px}
+.sayit-title{margin:6px 0 4px;font-size:20px}
+.sayit-q{margin:0 0 10px;color:#4a5a52;font-size:14px;line-height:1.7}
+.sayit-sentence{margin:10px 0 4px;padding:14px 12px;border-radius:14px;background:#f2f7f3;border:1px solid #dfe9e1;font-size:19px;font-weight:700;line-height:1.6;color:#173a2b;text-align:center}
+.sayit-ar{margin:0 0 10px;color:#5b6b62;font-size:14px;text-align:center;line-height:1.7}
+.sayit-tmpl{margin:10px 0;padding:14px 12px;border-radius:14px;background:#f2f7f3;border:1px dashed #b9d2c2;font-size:18px;font-weight:700;color:#173a2b;text-align:center}
+.sayit-blank{display:inline-block;min-width:64px;border-bottom:2px solid #2f7d57;color:#2f7d57}
+.sayit-hint{margin:0 0 10px;font-size:13px;color:#66756c;line-height:1.7}
+.sayit-row{display:flex;gap:8px;margin:12px 0 8px}
+.sayit-listen,.sayit-rec{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:12px;border:1px solid #cfe0d6;background:#fff;color:#1f4a37;font-size:14px;font-weight:700;cursor:pointer}
+.sayit-rec{background:#1f6b46;border-color:#1f6b46;color:#fff}
+.sayit-rec.on{background:#b3261e;border-color:#b3261e}
+.sayit-err{margin:6px 0;font-size:13px;color:#b3261e;line-height:1.6}
+.sayit-play{margin:8px 0 4px;display:flex;align-items:center;gap:8px;font-size:13px;color:#41544a}
+.sayit-play audio{flex:1;height:36px}
+.sayit-rate{margin-top:10px;padding:12px;border-radius:14px;background:#fbf7ee;border:1px solid #ecdfc6}
+.sayit-rate b{display:block;margin-bottom:8px;font-size:14px}
+.sayit-rate small{display:block;margin-top:8px;font-size:12px;color:#7a6a4d;line-height:1.6}
+.rate-row{display:flex;gap:8px}
+.rate-btn{flex:1;min-height:42px;border-radius:11px;border:1px solid #ddd0b4;background:#fff;font-size:14px;font-weight:700;cursor:pointer}
+.rate-btn.easy{background:#1f6b46;border-color:#1f6b46;color:#fff}
+.rate-btn.good{background:#eef5ef;border-color:#cfe0d6;color:#1f4a37}
+.rate-btn.hard{background:#fff;color:#8a4a1f}
+.openq-model{margin:10px 0;padding:12px;border-radius:14px;background:#f2f7f3;border:1px solid #dfe9e1}
+.openq-model b{font-size:13px;color:#41544a}
+.openq-model p{margin:6px 0 10px;font-size:16px;font-weight:600;color:#173a2b;line-height:1.7}

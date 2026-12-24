@@ -5,7 +5,7 @@ import {BASE,IS_APP} from './base';
 import {isNative,fileSrc,offlineLeft,offlineUsed,offlineFind,readOffline,savePdfOffline,saveVideoOffline,removeOffline,OFFLINE,installLinkHandler,mediaUrl,mediaReady,mediaPrep,notifyUiReady,ensureAudio,refreshOffline,subscribeOffline,nativeLoadProfile,nativeSaveProfile} from './appkit';
 import { setStatus, setPlayer, getEntry } from '../lib/kalimni/audioStatus';
 import { SayBtn } from '../components/kalimni/SayBtn';
-import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText, Sparkles, Mail, Camera, Maximize, Minimize, Pause } from 'lucide-react';
+import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText, Sparkles, Mail, Camera, Maximize, Minimize, Pause, Square } from 'lucide-react';
 import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
 import type {VideoItem} from './videos';
 import type {LessonContent} from './lessons';
@@ -228,7 +228,7 @@ const importProgress=async(e:any)=>{
 // Streak rules live in ../lib/kalimni/engagement so the site and the app cannot drift.
 const markActive=()=>{reportActivity();const t=dayKey();if(lastDay===t)return;const r=nextStreak(lastDay,streak);setStreak(r.streak);setLastDay(t);if(r.continued&&streak>0)setToast('كمّلت سلسلتك: '+arNum(r.streak)+' '+daysLabel(r.streak)+' متتالية 🔥')};
 const levelStatus=(lid:string)=>{const lv=levels.find(l=>l.id===lid);if(!lv)return null;const titles=lv.lessons.map(x=>x.title);const lessonsDone=titles.filter(t=>done.includes(t)).length;const allLessons=lessonsDone===titles.length;const hwPassed=titles.filter(t=>hw&&hw[t]&&hw[t].passed).length;const allHomework=titles.every(t=>hw&&hw[t]&&hw[t].passed);return {lv,titles,lessonsDone,total:titles.length,allLessons,hwPassed,allHomework,eligible:allLessons&&allHomework};};
-const finish=(id:string)=>{const isNew=!done.includes(id);if(isNew)mascotMood('happy');const newDone=isNew?[...done,id]:done;if(isNew){setDone(newDone);setDailyMin(Math.min(goalMin,dailyMin+8));setDailyDay(dayKey(0))}setAwarded(isNew);setLastLesson(id);markActive();const lv=levels.find(l=>l.lessons.some(x=>x.title===id));const lvTitles=lv?lv.lessons.map(x=>x.title):[];const lvLessonsAll=!!lv&&lvTitles.every(x=>newDone.includes(x));const lvHwAll=!!lv&&lvTitles.every(x=>hw&&hw[x]&&hw[x].passed);const lvFinished=!!lv&&isNew&&lvLessonsAll&&lvHwAll&&!levelDone.includes(lv.id);if(isNew){setXp(xp+25);recordMissionProgress('complete-lesson');bumpWeek('l',1);bumpWeek('m',8)}if(lvFinished){setLevelDone([...levelDone,lv.id]);setXp(xp+25+100);setModal('cert:'+lv.id+':fresh')}else{if(lv&&lvLessonsAll&&!lvHwAll&&!levelDone.includes(lv.id)){setToast('باقي واجبات المستوى عشان تنفتح الشهادة')}setModal('done')}};
+const finish=(id:string)=>{const isNew=!done.includes(id);if(isNew)mascotMood('happy');const newDone=isNew?[...done,id]:done;if(isNew){setDone(newDone);setDailyMin(Math.min(goalMin,dailyMin+8));setDailyDay(dayKey(0))}setAwarded(isNew);setLastLesson(id);markActive();const lv=levels.find(l=>l.lessons.some(x=>x.title===id));const lvTitles=lv?lv.lessons.map(x=>x.title):[];const lvLessonsAll=!!lv&&lvTitles.every(x=>newDone.includes(x));const lvHwAll=!!lv&&lvTitles.every(x=>hw&&hw[x]&&hw[x].passed);const lvFinished=!!lv&&isNew&&lvLessonsAll&&lvHwAll&&!levelDone.includes(lv.id);if(isNew){setXp(xp+25);recordMissionProgress('complete-lesson');bumpWeek('l',1);bumpWeek('m',8);try{const c=lessonContent[id];if(c){(c.words||[]).forEach((w:any)=>addToReviewQueue({kind:'word',id:w.en,front:w.en,back:w.ar} as any));(c.patterns||[]).forEach((p:any)=>addToReviewQueue({kind:'pattern',id:p.en,front:p.en,back:p.ar,example:p.use} as any));(lessonProduction[id]||[]).filter((x:any)=>x.type==='translate').forEach((x:any)=>addToReviewQueue({kind:'speak',id:x.answer,front:x.answer,back:x.cue} as any))}}catch{}}if(lvFinished){setLevelDone([...levelDone,lv.id]);setXp(xp+25+100);setModal('cert:'+lv.id+':fresh')}else{if(lv&&lvLessonsAll&&!lvHwAll&&!levelDone.includes(lv.id)){setToast('باقي واجبات المستوى عشان تنفتح الشهادة')}setModal('done')}};
 const flat=levels.flatMap(lv=>lv.lessons.map(l=>({...l,lv:lv.id})));
 const myLevelId=(level||levels[0].id) as string;const myLevelLessons=flat.filter(l=>l.lv===myLevelId);const nextUp=(myLevelLessons.find(l=>!done.includes(l.title))||myLevelLessons[0]||flat.find(l=>!done.includes(l.title))||flat[0]);
 const shownStreak=shownStreakOf(lastDay,streak);
@@ -237,7 +237,7 @@ const startPlacement=()=>{setPlacementList(shuffleIdx());setPlacementAt(0);setPl
 const curQ=placementQuestions[placementList[placementAt]]||placementQuestions[0];const placementTotal=levels.map((_,i)=>placementQuestions.filter(q=>Math.min(q.level,levels.length-1)===i).length);
 const answerPlacement=()=>{if(placementAnswer===null)return;const ok=placementAnswer===curQ.correct;if(!ok)addMistake({source:'placement-test',lessonId:'placement-'+placementAt,lessonTitle:'تحديد المستوى',question:curQ.q,userAnswer:curQ.opts[placementAnswer]||'',correctAnswer:curQ.opts[curQ.correct]||'',explanation:curQ.skill||''});const per=[...placementPer];const ql=Math.min(curQ.level,levels.length-1);if(ok)per[ql]=per[ql]+1;setPlacementPer(per);setPlacementScore(placementScore+(ok?1:0));setPlacementAnswer(null);setPlacementLocked(false);if(placementAt===placementQuestions.length-1){const passed=(i:number)=>placementTotal[i]>0&&per[i]>=Math.ceil(placementTotal[i]*0.6);let idx=0;for(let i=0;i<levels.length;i++){if(passed(i))idx=Math.min(i+1,levels.length-1);else break}const acc=(placementScore+(ok?1:0))/Math.max(1,placementQuestions.length);if(acc<0.5)idx=0;if(idx>0&&per[0]<2)idx=Math.min(idx,1);idx=Math.max(0,Math.min(levels.length-1,idx));setPlacementIndex(idx);setSelectedLevel(levels[idx].id);setPlacementFinished(true);setIntroDone(true);chooseLevel(levels[idx].id)}else setPlacementAt(placementAt+1)};
 const shownXp=xp;const offlinePdfIds=readOffline().items.filter(i=>i.kind==='pdf').map(i=>i.id);
-const vocabList=vocabLevel?words.filter(w=>w.level===vocabLevel):words;const current=vocabList[wordIndex%vocabList.length]||words[0];const scheduleItem=(kind:'w'|'p',en:string,back:string,quality:number)=>{const rating=quality<2?'hard':quality===2?'good':'easy';const item={kind:(kind==='w'?'word':'pattern') as 'word'|'pattern',id:en,front:en,back};addToReviewQueue(item);rateSrsItem(item,rating);recordMissionProgress('review-words');if(quality>=2){setXp(xp+2);markActive();if(kind==='w'&&!learned.includes(en)){setLearned([...learned,en]);recordMissionProgress('learn-words');bumpWeek('w',1)}}};
+const vocabList=vocabLevel?words.filter(w=>w.level===vocabLevel):words;const current=vocabList[wordIndex%vocabList.length]||words[0];const scheduleItem=(kind:'w'|'p'|'s',en:string,back:string,quality:number)=>{const rating=quality<2?'hard':quality===2?'good':'easy';const item={kind:(kind==='w'?'word':kind==='s'?'speak':'pattern') as 'word'|'pattern'|'speak',id:en,front:en,back};addToReviewQueue(item);rateSrsItem(item,rating);recordMissionProgress('review-words');if(quality>=2){setXp(xp+2);markActive();if(kind==='w'&&!learned.includes(en)){setLearned([...learned,en]);recordMissionProgress('learn-words');bumpWeek('w',1)}}};
 const scheduleReview=(quality:number)=>{scheduleItem('w',current.en,current.ar,quality);setFlipped(false);setWordIndex((wordIndex+1)%vocabList.length)};
 const bumpWeek=(field:'l'|'w'|'m',amount:number)=>{const k=dayKey(0);setWeekLog(prev=>{const cur=prev[k]||{l:0,w:0,m:0};return {...prev,[k]:{...cur,[field]:(cur[field]||0)+amount}}})};
 const weekTotals=(()=>{let l=0,w=0,m=0;for(let i=0;i<7;i++){const v=weekLog[dayKey(i)];if(v){l+=v.l||0;w+=v.w||0;m+=v.m||0}}return {l,w,m}})();
@@ -266,7 +266,8 @@ const badges=[
 const missionIcon=(t:string)=>t==='complete-lesson'?'📘':t==='review-words'?'🔁':t==='learn-words'?'📚':t==='listening-exercises'?'🎧':t==='correct-answers'?'✅':'🗣️';
 const missionIconNode=(t:string)=>t==='complete-lesson'?<BookOpen size={17}/>:t==='review-words'?<RefreshCw size={17}/>:t==='learn-words'?<Layers size={17}/>:t==='listening-exercises'?<Headphones size={17}/>:t==='correct-answers'?<CheckCircle2 size={17}/>:<Mic size={17}/>;
 const missionDesc=(t:string)=>t==='complete-lesson'?'كمّل درس واحد كامل':t==='review-words'?'راجع الكلمات المستحقة عليك':t==='learn-words'?'تعلّم كلمات جديدة':t==='listening-exercises'?'تمرين استماع واحد':t==='correct-answers'?'جاوب صح على أسئلة الدرس':'اتكلم بصوت عالي';
-const reviewItems=(()=>{const now=Date.now();const out:{kind:'w'|'p';en:string;ar:string;use?:string}[]=[];for(const k of Object.keys(reviewDue)){const t=reviewDue[k];if(typeof t!=='number'||t>now)continue;const cut=k.indexOf('|');const kind=(cut>0?k.slice(0,cut):'w') as 'w'|'p';const en=cut>0?k.slice(cut+1):k;if(kind==='w'){const w=words.find(x=>x.en===en);if(w)out.push({kind:'w',en,ar:w.ar})}else{const pa=patterns.find(x=>x.en===en);if(pa)out.push({kind:'p',en,ar:pa.ar,use:pa.use})}}return out.sort((a,b)=>reviewDue[a.kind+'|'+a.en]-reviewDue[b.kind+'|'+b.en]).slice(0,20)})();
+const speakAr=(en:string)=>{for(const kk of Object.keys(lessonProduction)){const it=(lessonProduction as any)[kk].find((x:any)=>x.answer===en);if(it)return it.cue as string}return ''};
+const reviewItems=(()=>{const now=Date.now();const out:{kind:'w'|'p'|'s';en:string;ar:string;use?:string}[]=[];for(const k of Object.keys(reviewDue)){const t=reviewDue[k];if(typeof t!=='number'||t>now)continue;const cut=k.indexOf('|');const kind=(cut>0?k.slice(0,cut):'word') as 'word'|'pattern'|'speak';const en=cut>0?k.slice(cut+1):k;if(kind==='word'){const w=words.find(x=>x.en===en);if(w)out.push({kind:'w',en,ar:w.ar})}else if(kind==='speak'){out.push({kind:'s',en,ar:speakAr(en)})}else{const pa=patterns.find(x=>x.en===en);if(pa)out.push({kind:'p',en,ar:pa.ar,use:pa.use})}}return out.sort((a,b)=>reviewDue[(a.kind==='w'?'word':a.kind==='s'?'speak':'pattern')+'|'+a.en]-reviewDue[(b.kind==='w'?'word':b.kind==='s'?'speak':'pattern')+'|'+b.en]).slice(0,20)})();
 const FIREBASE_CONFIG={apiKey:'AIzaSyBcc9F1EpqnPdizN4T61lUl9r1WMRgH5Gs',authDomain:'kalimni-ceaa6.firebaseapp.com',projectId:'kalimni-ceaa6',storageBucket:'kalimni-ceaa6.firebasestorage.app',messagingSenderId:'783592897722',appId:'1:783592897722:web:7a1a8e4ad81bfafe0e9683'};
 const loadScript=(src:string)=>new Promise<void>((res,rej)=>{const sc=document.createElement('script');sc.src=src;sc.async=true;sc.onload=()=>res();sc.onerror=()=>rej(new Error('script'));document.head.appendChild(sc)});
 const getFirebase=async()=>{const w:any=window as any;if(w.__kalimniFb)return w.__kalimniFb;await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js');const fb=w.firebase;if(!fb)throw new Error('no-firebase');if(!fb.apps.length)fb.initializeApp(FIREBASE_CONFIG);w.__kalimniFb=fb;return fb};
@@ -668,7 +669,13 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   const prod:ProductionItem[]=(lessonProduction[title]||[]).map((x:any)=>fill(x));
   const offlinePdfIds=readOffline().items.filter(i=>i.kind==='pdf').map(i=>i.id);
   if(!data) return <div className="lesson-modal"><p className="eyebrow">{title}</p><h2>الدرس قيد الإعداد</h2><button className="primary-btn full" onClick={onFinish}>رجوع <ArrowLeft size={16}/></button></div>;
-  if(step>=data.steps.length&&prod.length) return <div className="lesson-modal"><ProductionStep title={title} lessonId={data.id||title} items={prod} fill={fill} speak={speak} onDone={onFinish}/></div>;
+  const lvlId=lvl||'A1';
+  const speakItems=buildSpeakItems(title,data,lvlId);
+  const openItems=(data.patterns||[]).slice(0,2).map((p:any)=>({en:p.en,ar:p.ar}));
+  if(step===data.steps.length&&prod.length) return <div className="lesson-modal"><ProductionStep title={title} lessonId={data.id||title} items={prod} fill={fill} speak={speak} onDone={()=>setStep(step+1)}/></div>;
+  if(step===data.steps.length+1&&speakItems.length) return <div className="lesson-modal"><SpeakStep lessonId={data.id||title} lvl={lvlId} items={speakItems} speak={speak} onDone={()=>setStep(step+1)}/></div>;
+  if(step===data.steps.length+2&&openItems.length&&['B1','B2','C1','C2'].includes(lvlId)) return <div className="lesson-modal"><OpenAnswerStep lessonId={data.id||title} title={title} data={data} items={openItems} speak={speak} onDone={onFinish}/></div>;
+  if(step>data.steps.length) return <div className="lesson-modal"><h2>خلصت الدرس 👏</h2><p className="muted">كل خطوات الدرس كملت.</p><button className="primary-btn full" onClick={onFinish}>كمّل <ArrowLeft size={16}/></button></div>;
   const st=data.steps[step];
   if(!st) return <div className="lesson-modal"><p className="eyebrow">{title}</p><h2>الدرس قيد الإعداد</h2><button className="primary-btn full" onClick={onFinish}>رجوع <ArrowLeft size={16}/></button></div>;
   const last=step===data.steps.length-1;
@@ -737,7 +744,7 @@ function DialogueModal({title,arLines:arLinesProp,speak,onClose}:{title:string;a
         <div className="role-line">{cur[2]}</div>
         {shown&&<><p className="role-turn" style={{marginTop:12}}>بالإنجليزي</p><div className="role-line" dir="ltr">{cur[1]}</div></>}
         <div className="role-actions">
-          {!shown&&<button className="primary" onClick={()=>{setShown(true);speak(cur[1]);recordMissionProgress('speaking-practice')}}>شوف الجملة واسمعها.</button>}
+          {!shown&&<button className="primary" onClick={()=>{setShown(true);speak(cur[1])}}>شوف الجملة واسمعها.</button>}
           {shown&&ti<userTurns.length-1&&<button className="primary" onClick={()=>{setTi(ti+1);setShown(false)}}>الدور اللي بعده</button>}
           {shown&&ti>=userTurns.length-1&&<button className="primary" onClick={onClose}>كملت، ارجع للدروس.</button>}
           <button onClick={()=>setMode('listen')}>رجوع للحوار كامل</button>
@@ -873,14 +880,14 @@ function Certificate({lv,name,certName,fresh,studentSignature,done,hw,weekLog,on
   return <CertificateCard name={who} level={l.id} number={certNo(l.id,name,new Date())} fresh={freshNote} studentSignature={studentSignature} hours={hours} assessment={assessment} onAchievements={onAchievements}/>;
 }
 
-function ReviewModal({items,onGrade,onClose}:{items:{kind:'w'|'p';en:string;ar:string;use?:string}[];onGrade:(kind:'w'|'p',en:string,q:number)=>void;onClose:()=>void}){
+function ReviewModal({items,onGrade,onClose}:{items:{kind:'w'|'p'|'s';en:string;ar:string;use?:string}[];onGrade:(kind:'w'|'p'|'s',en:string,q:number)=>void;onClose:()=>void}){
   const [i,setI]=useState(0),[show,setShow]=useState(false);
   if(!items.length) return <div><span className="tag">مراجعة اليوم</span><h2>مافيش حاجة مستحقة للمراجعة.</h2><p className="muted">عاود بكرة — الكلمات اللي تعرفها ترجع بعد 3 أيام.</p><button className="primary-btn full" onClick={onClose}>إغلاق</button></div>;
   if(i>=items.length) return <div><span className="tag">مراجعة اليوم</span><h2>كملت مراجعة اليوم.</h2><p className="muted">الكلمات اللي تعرفها ترجع بعد 3 أيام، والسهلة بعد أسبوع، والصعبة بكرة.</p><button className="primary-btn full" onClick={onClose}>إغلاق</button></div>;
   const it=items[i];
   const grade=(q:number)=>{onGrade(it.kind,it.en,q);setShow(false);setI(i+1)};
   return <div>
-    <div className="review-top"><span className="tag">{it.kind==='w'?'كلمة':'نمط'}</span><span dir="ltr">{arNum(i+1)} / {arNum(items.length)}</span></div>
+    <div className="review-top"><span className="tag">{it.kind==='w'?'كلمة':it.kind==='s'?'جملة تقولها':'نمط'}</span><span dir="ltr">{arNum(i+1)} / {arNum(items.length)}</span></div>
     <div className="review-en" dir="ltr" {...kbAct(()=>setShow(!show))}>{it.en}</div>
     {show?<div className="review-ar">{it.ar}{it.use?<small>استخدمه: {it.use}</small>:null}</div>:<p className="muted">اضغط على النص باش تشوف معناه.</p>}
     <div className="review-actions"><button onClick={()=>grade(1)}>صعبة · بكرة</button><button onClick={()=>grade(2)}>عرفتها · 3 أيام</button><button onClick={()=>grade(3)}>سهلة · أسبوع</button></div>
@@ -1007,6 +1014,120 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
 
 // الماسكوت الحيّ: نفس الصورة تبقى poster وfallback، والمقطع يتغيّر مع حالة اللحظة
 // (idle=blink · greet=wave · cheer/celebrate=happy · oops=sad · think=انتظار)
+
+/* ===== «قولها»: تسجيل صوت المتعلم داخل الدرس — بلا سيرفر وبلا فلوس ===== */
+const STOP=new Set(['the','a','an','to','of','in','on','at','is','are','am','was','were','and','or','but','for','with','my','your','his','her','it','this','that','these','those','you','i','we','they','he','she','do','does','did','not','no','yes','have','has','had','can','could','would','will','be','been','from','by','as','so','if','please','very','quite','just','about','into','over','up','out','me','him','them','us','what','how','when','where','who','why','which','there','here']);
+function blankOf(en:string){
+  const parts=en.split(/\s+/);
+  let best=-1,bestLen=0;
+  parts.forEach((w,i)=>{const c=w.replace(/[^A-Za-z']/g,'');if(c.length>=4&&!STOP.has(c.toLowerCase())&&c.length>bestLen){best=i;bestLen=c.length}});
+  if(best<0){for(let i=parts.length-1;i>=0;i--){const c=parts[i].replace(/[^A-Za-z']/g,'');if(c.length>=3){best=i;break}}}
+  if(best<0)return null;
+  const before=parts.slice(0,best).join(' ');
+  const word=parts[best].replace(/[^A-Za-z'\-]/g,'');
+  const after=parts.slice(best+1).join(' ');
+  if(!word)return null;
+  return {before,word,after};
+}
+function buildSpeakItems(title:string,data:LessonContent,lvl:string){
+  const out:{kind:'word'|'sentence'|'template';en:string;ar:string;use?:string}[]=[];
+  if(lvl==='A0'){
+    (data.words||[]).slice(0,3).forEach(w=>out.push({kind:'word',en:w.en,ar:w.ar}));
+    return out;
+  }
+  const tr=(lessonProduction[title]||[]).filter((x:any)=>x.type==='translate')[0];
+  if(tr)out.push({kind:'sentence',en:tr.answer,ar:tr.cue});
+  (data.patterns||[]).slice(0,2).forEach((p:any)=>out.push({kind:'template',en:p.en,ar:p.ar,use:p.use}));
+  return out;
+}
+function openRecDB():Promise<any>{return new Promise((res,rej)=>{try{const r=indexedDB.open('kalimni-rec',1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch{}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+async function recSave(k:string,b:Blob){try{const db=await openRecDB();await new Promise((res,rej)=>{const tx=db.transaction('rec','readwrite');tx.objectStore('rec').put(b,k);tx.oncomplete=()=>res(null);tx.onerror=()=>rej(tx.error)})}catch{}}
+async function recLoad(k:string):Promise<Blob|null>{try{const db=await openRecDB();return await new Promise((res,rej)=>{const tx=db.transaction('rec','readonly');const g=tx.objectStore('rec').get(k);g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)})}catch{return null}}
+function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string;items:{kind:'word'|'sentence'|'template';en:string;ar:string;use?:string}[];speak:(s:string)=>void;onDone:()=>void}){
+  const [i,setI]=useState(0);
+  const [typing,setTyping]=useState('');
+  const [built,setBuilt]=useState<string>('');
+  const [state,setState]=useState<'ask'|'rec'|'ready'>('ask');
+  const [url,setUrl]=useState<string>('');
+  const [err,setErr]=useState('');
+  const rec=useRef<any>(null);const chunks=useRef<Blob[]>([]);const item=items[i];
+  useEffect(()=>{let on=true;if(!item)return;recLoad('rec:'+lessonId+':'+i).then(b=>{if(on&&b){setUrl(URL.createObjectURL(b));setState('ready')}});return()=>{on=false}}, [lessonId,i]);
+  if(!item)return null;
+  const blank=item.kind==='template'?blankOf(item.en):null;
+  const target=item.kind==='template'?(built||item.en):item.en;
+  const startRec=async()=>{
+    setErr('');
+    try{
+      const st=await navigator.mediaDevices.getUserMedia({audio:true});
+      const mr=new MediaRecorder(st);
+      chunks.current=[];
+      mr.ondataavailable=(e:any)=>{if(e.data&&e.data.size)chunks.current.push(e.data)};
+      mr.onstop=async()=>{
+        st.getTracks().forEach((t:any)=>t.stop());
+        const blob=new Blob(chunks.current,{type:chunks.current[0]?.type||'audio/webm'});
+        await recSave('rec:'+lessonId+':'+i,blob);
+        setUrl(URL.createObjectURL(blob));
+        setState('ready');
+        recordMissionProgress('speaking-practice');
+      };
+      mr.start();rec.current=mr;setState('rec');
+    }catch(e:any){setErr('ما قدرناش نوصلوا للمايك. سمح للموقع بالميكروفون من إعدادات المتصفح، ولا جرّب من التطبيق.');setState('ask')}
+  };
+  const stopRec=()=>{try{rec.current&&rec.current.state!=='inactive'&&rec.current.stop()}catch{}};
+  const rate=(q:number)=>{
+    const rating=q<2?'hard':q===2?'good':'easy';
+    const it={kind:'speak' as any,id:target,front:target,back:item.ar};
+    addToReviewQueue(it as any);rateSrsItem(it as any,rating as any);
+    if(q>=2)recordMissionProgress('speaking-practice');
+    if(i+1>=items.length){onDone();return}
+    setI(i+1);setState('ask');setTyping('');setBuilt('');setUrl('');setErr('');
+  };
+  return <div className="sayit">
+    <div className="lesson-modal-top"><span className="tag">قولها بصوتك</span><span dir="ltr">{arNum(i+1)} / {arNum(items.length)}</span></div>
+    <div className="lesson-progress"><i style={{width:((i+1)/items.length*100)+'%'}}/></div>
+    <h2 className="sayit-title">{item.kind==='word'?'قول الكلمة':item.kind==='template'?'كمّل القالب وقوله':'قول الجملة'}</h2>
+    {item.kind==='template'&&blank&&!built?<>
+      <p className="sayit-ar">{isoAr(item.ar)}</p>
+      <p className="sayit-tmpl" dir="ltr">{blank.before} <span className="sayit-blank">___</span> {blank.after}</p>
+      <p className="sayit-hint">القالب هذا تستعمله {item.use||'في الكلام اليومي'} — اكتب كلمة من عندك تملا الفراغ.</p>
+      <input className="prod-input" dir="ltr" lang="en" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={typing} placeholder="كلمتك" onChange={e=>setTyping(e.target.value)}/>
+      <div className="lesson-actions"><button className="primary-btn full" disabled={!/^[A-Za-z][A-Za-z'\-]{1,20}$/.test(typing.trim())} onClick={()=>{setBuilt([blank.before,typing.trim(),blank.after].filter(Boolean).join(' '))}}>ركّب الجملة</button></div>
+    </>:<>
+      <p className="sayit-sentence" dir="ltr">{target}</p>
+      {item.ar&&<p className="sayit-ar">{isoAr(item.kind==='template'?(item.ar||''):item.ar)}</p>}
+      <div className="sayit-row">
+        <button className="sayit-listen" onClick={()=>speak(target)}><Volume2 size={16}/> اسمع الأصلي</button>
+        {state!=='rec'?<button className="sayit-rec" onClick={startRec}><Mic size={16}/> {url?'سجّل من جديد':'سجّل صوتك'}</button>:<button className="sayit-rec on" onClick={stopRec}><Square size={14}/> وقّف التسجيل</button>}
+      </div>
+      {err&&<p className="sayit-err">{err}</p>}
+      {url&&<div className="sayit-play"><span>تسجيلك:</span><audio src={url} controls preload="metadata"/></div>}
+      {state==='ready'&&<div className="sayit-rate"><b>كيف طلعت؟</b><div className="rate-row">
+        <button className="rate-btn easy" onClick={()=>rate(3)}>واضحة</button>
+        <button className="rate-btn good" onClick={()=>rate(2)}>تقريباً</button>
+        <button className="rate-btn hard" onClick={()=>rate(0)}>نعاودو</button>
+      </div><small>الجملة تدخل المراجعة، ونرجعو نسمعوها معاك بعدين.</small></div>}
+      {state==='ready'&&<div className="lesson-actions"><button className="primary-btn full" onClick={()=>rate(2)}>التالي <ArrowLeft size={16}/></button></div>}
+    </>}
+  </div>;
+}
+function OpenAnswerStep({lessonId,title,data,items,speak,onDone}:{lessonId:string;title:string;data:LessonContent;items:{en:string;ar:string}[];speak:(s:string)=>void;onDone:()=>void}){
+  const model=items.map(x=>x.en).join(' ');
+  const [state,setState]=useState<'ask'|'rec'|'ready'>('ask');
+  const [url,setUrl]=useState('');
+  const rec=useRef<any>(null);const chunks=useRef<Blob[]>([]);
+  useEffect(()=>{let on=true;recLoad('rec:open:'+lessonId).then(b=>{if(on&&b){setUrl(URL.createObjectURL(b));setState('ready')}});return()=>{on=false}},[lessonId]);
+  const startRec=async()=>{try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st);chunks.current=[];mr.ondataavailable=(e:any)=>{if(e.data&&e.data.size)chunks.current.push(e.data)};mr.onstop=async()=>{st.getTracks().forEach((t:any)=>t.stop());const b=new Blob(chunks.current,{type:chunks.current[0]?.type||'audio/webm'});await recSave('rec:open:'+lessonId,b);setUrl(URL.createObjectURL(b));setState('ready');recordMissionProgress('speaking-practice')};mr.start();rec.current=mr;setState('rec')}catch{setState('ask')}};
+  return <div className="sayit">
+    <div className="lesson-modal-top"><span className="tag">جاوب من عندك</span><span>سؤال مفتوح</span></div>
+    <h2 className="sayit-title">جاوب في جملتين ولا ثلاث</h2>
+    <p className="sayit-q">شن تقدر تقول عن «{title}»؟ استعمل القوالب اللي تعلمتها وقول شي من حياتك.</p>
+    <div className="openq-model"><b>جواب نموذجي:</b><p dir="ltr">{model}</p><button className="sayit-listen" onClick={()=>speak(model)}><Volume2 size={16}/> اسمعوه</button></div>
+    <div className="sayit-row">{state!=='rec'?<button className="sayit-rec" onClick={startRec}><Mic size={16}/> {url?'سجّل من جديد':'سجّل جوابك'}</button>:<button className="sayit-rec on" onClick={()=>{try{rec.current&&rec.current.stop()}catch{}}}><Square size={14}/> وقّف</button>}</div>
+    {url&&<div className="sayit-play"><span>جوابك:</span><audio src={url} controls preload="metadata"/></div>}
+    <div className="lesson-actions"><button className="primary-btn full" onClick={onDone}>{state==='ready'?'كمّل الدرس':'فوته وكمّل'}<ArrowLeft size={16}/></button></div>
+  </div>;
+}
+
 function MascotHero({state,className}:{state?:string;className?:string}){
   // حركة التحية: animated WebP بشفافية (VP9 alpha ما ينعرضش شفاف في كروم أندرويد).
   // لو الملف ما تحمّلش، أو المستخدم طالب تقليل الحركة، نرجع للصورة الثابتة بنفس الوضع.

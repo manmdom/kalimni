@@ -1049,22 +1049,37 @@ function VideoPlayer({src,poster,onTime,onFail,capMode,onCap,children}:{src:stri
 }
 // مشغّل يوتيوب: نفس زر الترجمة اللي في المشغّل المرفوع، لكنه يوصّل ترجمة يوتيوب
 // نفسها عن طريق IFrame API (loadModule / setOption) — بلا تحميل وبلا إعادة رفع.
-function YouTubePlayer({id,capMode,onCap,cues,onTime,children}:{id:string;capMode?:'off'|'ar'|'en';onCap?:()=>void;cues?:any[];onTime?:(t:number)=>void;children?:any}){
-  const ref=useRef<HTMLIFrameElement|null>(null);
-  // وقت المشغّل من يوتيوب نفسه: infoDelivery من IFrame API، بلا ما نلمس الفيديو
+const YT_API='https://www.youtube.com/iframe_api';
+let ytApiPromise:Promise<any>|null=null;
+function loadYT():Promise<any>{
+  if(typeof window==='undefined')return Promise.resolve(null);
+  const w:any=window;
+  if(w.YT&&w.YT.Player)return Promise.resolve(w.YT);
+  if(ytApiPromise)return ytApiPromise;
+  ytApiPromise=new Promise((res)=>{const prev=w.onYouTubeIframeAPIReady;w.onYouTubeIframeAPIReady=()=>{try{prev&&prev()}catch{};res(w.YT)};if(!document.getElementById('yt-iframe-api')){const sc=document.createElement('script');sc.id='yt-iframe-api';sc.src=YT_API;sc.async=true;document.head.appendChild(sc)}});
+  return ytApiPromise;
+}
+// مشغّل يوتيوب: نقرا الوقت من IFrame API كل 250ms ونعرض الترجمة تاعنا فوق الفيديو،
+// ماشي ترجمة يوتيوب (C1/C2 ما عندهاش ترجمة عربية عند يوتيوب، وعندنا هي موجودة).
+function YouTubePlayer({id,capMode,onCap,onTime,children}:{id:string;capMode?:'off'|'ar'|'en';onCap?:()=>void;onTime?:(t:number)=>void;cues?:any[];children?:any}){
+  const host=useRef<HTMLDivElement|null>(null);
+  const player=useRef<any>(null);
+  const tick=useRef<any>(null);
+  const onTimeRef=useRef(onTime);onTimeRef.current=onTime;
   useEffect(()=>{
-    const onMsg=(e:MessageEvent)=>{if(!ref.current||e.source!==ref.current.contentWindow)return;try{const d=typeof e.data==='string'?JSON.parse(e.data):e.data;if(d&&d.event==='infoDelivery'&&d.info&&typeof d.info.currentTime==='number')onTime&&onTime(d.info.currentTime)}catch{}};
-    window.addEventListener('message',onMsg);return()=>window.removeEventListener('message',onMsg);
-  },[onTime]);
-  const send=(func:string,args:any[]=[])=>{try{const w=ref.current&&ref.current.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func,args}),'*')}catch{}};
-  const applyCap=(m?:'off'|'ar'|'en')=>{if(!m||m==='off'){send('unloadModule',['captions']);return}send('loadModule',['captions']);setTimeout(()=>send('setOption',['captions','track',{languageCode:m==='ar'?'ar':'en'}]),700)};
-  useEffect(()=>{applyCap(capMode)},[capMode]);
-  const origin=typeof location!=='undefined'?location.origin:'';
-  const src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?enablejsapi=1&playsinline=1&rel=0&modestbranding=1&origin='+encodeURIComponent(origin);
+    let dead=false;
+    loadYT().then((Y:any)=>{
+      if(dead||!Y||!Y.Player||!host.current)return;
+      try{
+        player.current=new Y.Player(host.current,{videoId:id,playerVars:{playsinline:1,rel:0,modestbranding:1,origin:typeof location!=='undefined'?location.origin:''}});
+      }catch{}
+      if(tick.current)clearInterval(tick.current);
+      tick.current=setInterval(()=>{const pl=player.current;if(!pl||typeof pl.getCurrentTime!=='function')return;try{const t=pl.getCurrentTime();if(typeof t==='number')onTimeRef.current&&onTimeRef.current(t)}catch{}},250);
+    }).catch(()=>{});
+    return ()=>{dead=true;if(tick.current){clearInterval(tick.current);tick.current=null}try{player.current&&player.current.destroy&&player.current.destroy()}catch{};player.current=null};
+  },[id]);
   return <div className="vp-wrap yt-wrap">
-    <iframe ref={ref} className="yt-player" src={src} title="فيديو" loading="lazy"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowFullScreen onLoad={()=>{send('addEventListener',['onReady']);send('addEventListener',['onStateChange']);applyCap(capMode)}}/>
+    <div className="yt-player" ref={host}/>
     {children}
     {onCap&&<button className={'stage-cap '+(capMode&&capMode!=='off'?'on':'')} onClick={onCap} aria-label={'لغة الترجمة: '+(capMode==='ar'?'عربي':capMode==='en'?'إنجليزي':'بدون')} aria-pressed={capMode&&capMode!=='off'}><Languages size={16}/><span>{capMode==='ar'?'عربي':capMode==='en'?'EN':'CC'}</span></button>}
   </div>;

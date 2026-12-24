@@ -1442,6 +1442,7 @@ body.nav-lock{overflow:hidden}
 /* مشغّل يوتيوب: نفس إطار المشغّل، وزر الترجمة عائم فوق الشريط عشان ما يغطّيش تحكّم يوتيوب */
 .yt-stage .yt-wrap{position:relative;width:100%;aspect-ratio:16/9}
 .yt-stage .yt-player{display:block;position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.yt-stage .yt-player iframe,.yt-stage .yt-player>div{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video-stage:fullscreen .yt-player{height:100%;aspect-ratio:auto}
 .stage-cap{position:absolute;top:10px;inset-inline-start:56px;display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 10px;
   border:0;border-radius:10px;background:rgba(10,12,22,.66);color:#fff;font-size:11.5px;font-weight:700;

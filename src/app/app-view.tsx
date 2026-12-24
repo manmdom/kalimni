@@ -9,6 +9,8 @@ import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, 
 import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
 import type {VideoItem} from './videos';
 import {checkSlot,checkOpenAnswer} from './grammar';
+import {assessSpeech,assessSignal} from './assess';
+import type {Take} from './assess';
 import type {LessonContent} from './lessons';
 import {getDailyMissions,claimMission,getDueSrsItems,getSrsMasteredCount,getWordOfDay,recordMissionProgress,addToReviewQueue,rateSrsItem,addMistake as addMistakeRaw,useKalimniStoreVersion,migrateMissionBonusToLegacyXp} from '../lib/kalimni/store';
 import {getXp as getStoredXp,readLegacy} from '../lib/kalimni/legacy';
@@ -1041,6 +1043,7 @@ function buildSpeakItems(title:string,data:LessonContent,lvl:string){
   (data.patterns||[]).slice(0,2).forEach((p:any)=>out.push({kind:'template',en:p.en,ar:p.ar,use:p.use}));
   return out;
 }
+const sleepMs=(ms:number)=>new Promise(r=>setTimeout(r,ms));
 function openRecDB():Promise<any>{return new Promise((res,rej)=>{try{const r=indexedDB.open('kalimni-rec',1);r.onupgradeneeded=()=>{try{r.result.createObjectStore('rec')}catch{}};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
 async function recSave(k:string,b:Blob){try{const db=await openRecDB();await new Promise((res,rej)=>{const tx=db.transaction('rec','readwrite');tx.objectStore('rec').put(b,k);tx.oncomplete=()=>res(null);tx.onerror=()=>rej(tx.error)})}catch{}}
 async function recLoad(k:string):Promise<Blob|null>{try{const db=await openRecDB();return await new Promise((res,rej)=>{const tx=db.transaction('rec','readonly');const g=tx.objectStore('rec').get(k);g.onsuccess=()=>res(g.result||null);g.onerror=()=>rej(g.error)})}catch{return null}}
@@ -1052,6 +1055,9 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
   const [state,setState]=useState<'ask'|'rec'|'ready'>('ask');
   const [url,setUrl]=useState<string>('');
   const [err,setErr]=useState('');
+  const [take,setTake]=useState<Take|null>(null);
+  const [tries,setTries]=useState(0);
+  const recog=useRef<any>(null);const heard=useRef<string>('');const startedAt=useRef<number>(0);
   const rec=useRef<any>(null);const chunks=useRef<Blob[]>([]);const item=items[i];
   useEffect(()=>{let on=true;if(!item)return;recLoad('rec:'+lessonId+':'+i).then(b=>{if(on&&b){setUrl(URL.createObjectURL(b));setState('ready')}});return()=>{on=false}}, [lessonId,i]);
   if(!item)return null;
@@ -1067,12 +1073,26 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       mr.onstop=async()=>{
         st.getTracks().forEach((t:any)=>t.stop());
         const blob=new Blob(chunks.current,{type:chunks.current[0]?.type||'audio/webm'});
+        const durMs=Date.now()-startedAt.current;
         await recSave('rec:'+lessonId+':'+i,blob);
         setUrl(URL.createObjectURL(blob));
         setState('ready');
-        recordMissionProgress('speaking-practice');
+        try{recog.current&&recog.current.stop()}catch{}
+        const w=sleepMs(700);await w;
+        let res:Take|null=null;
+        if(heard.current.trim().length>1)res=assessSpeech(target,heard.current,durMs);
+        if(!res)res=await assessSignal(blob,target);
+        setTake(res);
+        setTries(t=>t+1);
+        if(res.level==='again'){
+          try{(res.missed||[]).slice(0,6).forEach((w:any)=>{if(w.length>2){const it={kind:'word' as any,id:w,front:w,back:''};addToReviewQueue(it as any);rateSrsItem(it as any,'hard' as any)}})}catch{}
+        } else recordMissionProgress('speaking-practice');
       };
-      mr.start();rec.current=mr;setState('rec');
+      startedAt.current=Date.now();heard.current='';
+      mr.start();rec.current=mr;setState('rec');setTake(null);
+      const SR=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition;
+      if(SR){try{const r=new SR();r.lang='en-US';r.continuous=true;r.interimResults=true;r.onresult=(e:any)=>{let t='';for(let k=0;k<e.results.length;k++){t+=e.results[k][0].transcript+' '}heard.current=t};r.onerror=()=>{};r.start();recog.current=r}catch{}}
+
     }catch(e:any){setErr('ما قدرناش نوصلوا للمايك. سمح للموقع بالميكروفون من إعدادات المتصفح، ولا جرّب من التطبيق.');setState('ask')}
   };
   const stopRec=()=>{try{rec.current&&rec.current.state!=='inactive'&&rec.current.stop()}catch{}};
@@ -1080,10 +1100,10 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
     const rating=q<2?'hard':q===2?'good':'easy';
     const it={kind:'speak' as any,id:target,front:target,back:item.ar};
     addToReviewQueue(it as any);rateSrsItem(it as any,rating as any);
-    if(q>=2)recordMissionProgress('speaking-practice');
     if(i+1>=items.length){onDone();return}
-    setI(i+1);setState('ask');setTyping('');setBuilt('');setUrl('');setErr('');
+    setI(i+1);setState('ask');setTyping('');setBuilt('');setUrl('');setErr('');setTake(null);
   };
+  const nextFromVerdict=()=>{const q=take?take.level==='clear'?3:take.level==='almost'?2:0:2;rate(q)};
   return <div className="sayit">
     <div className="lesson-modal-top"><span className="tag">قولها بصوتك</span><span dir="ltr">{arNum(i+1)} / {arNum(items.length)}</span></div>
     <div className="lesson-progress"><i style={{width:((i+1)/items.length*100)+'%'}}/></div>
@@ -1104,12 +1124,19 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       </div>
       {err&&<p className="sayit-err">{err}</p>}
       {url&&<div className="sayit-play"><span>تسجيلك:</span><audio src={url} controls preload="metadata"/></div>}
-      {state==='ready'&&<div className="sayit-rate"><b>كيف طلعت؟</b><div className="rate-row">
-        <button className="rate-btn easy" onClick={()=>rate(3)}>واضحة</button>
-        <button className="rate-btn good" onClick={()=>rate(2)}>تقريباً</button>
-        <button className="rate-btn hard" onClick={()=>rate(0)}>نعاودو</button>
-      </div><small>الجملة تدخل المراجعة، ونرجعو نسمعوها معاك بعدين.</small></div>}
-      {state==='ready'&&<div className="lesson-actions"><button className="primary-btn full" onClick={()=>rate(2)}>التالي <ArrowLeft size={16}/></button></div>}
+      {state==='ready'&&!take&&<p className="sayit-checking">قاعدين نقيّموا نطقك…</p>}
+      {state==='ready'&&take&&<div className={'sayit-verdict '+take.level}>
+        <b className="verdict-label">{take.label}</b>
+        {take.method==='speech'?<span className="verdict-acc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>:<span className="verdict-acc">تقييم تقريبي</span>}
+        <p className="verdict-note">{take.note}</p>
+        {take.missed.length>0&&<div className="verdict-missed">{take.missed.slice(0,8).map((w:any,k:number)=><span key={k} dir="ltr">{w}</span>)}</div>}
+        {take.level==='again'&&tries>0&&<small className="verdict-try">محاولة {arNum(tries)} — قولها معايا: اسمع الأصلي وقولها كلمة كلمة.</small>}
+        <small className="verdict-src">{take.method==='speech'?'التقييم من تعرّف المتصفح على كلامك، مقارن بكلمات الجملة.':'التقييم من المدة والصوت برك.'}</small>
+      </div>}
+      {state==='ready'&&take&&take.level!=='again'&&<div className="lesson-actions"><button className="primary-btn full" onClick={nextFromVerdict}>التالي <ArrowLeft size={16}/></button></div>}
+      {state==='ready'&&take&&take.level==='again'&&tries<3&&<div className="lesson-actions"><button className="primary-btn full" onClick={()=>{setTake(null);setState('ask')}}>جرّب مرة ثانية <Mic size={16}/></button></div>}
+      {state==='ready'&&take&&take.level==='again'&&tries>=3&&<div className="lesson-actions"><button className="primary-btn full" onClick={nextFromVerdict}>كمّل (ترجع في المراجعة)</button></div>}
+      {state==='ready'&&take&&take.level!=='again'&&<button className="text-button sayit-retry" onClick={()=>{setTake(null);setState('ask')}}>سجّل من جديد</button>}
     </>}
   </div>;
 }

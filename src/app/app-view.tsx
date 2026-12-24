@@ -9,7 +9,7 @@ import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, 
 import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
 import type {VideoItem} from './videos';
 import {checkSlot,checkOpenAnswer} from './grammar';
-import {assessSpeech,assessSignal} from './assess';
+import {assessSpeech,assessSignal,arSpell} from './assess';
 import type {Take} from './assess';
 import type {LessonContent} from './lessons';
 import {getDailyMissions,claimMission,getDueSrsItems,getSrsMasteredCount,getWordOfDay,recordMissionProgress,addToReviewQueue,rateSrsItem,addMistake as addMistakeRaw,useKalimniStoreVersion,migrateMissionBonusToLegacyXp} from '../lib/kalimni/store';
@@ -1085,7 +1085,18 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         setTake(res);
         setTries(t=>t+1);
         if(res.level==='again'){
-          try{(res.missed||[]).slice(0,6).forEach((w:any)=>{if(w.length>2){const it={kind:'word' as any,id:w,front:w,back:''};addToReviewQueue(it as any);rateSrsItem(it as any,'hard' as any)}})}catch{}
+          try{
+            const key='kalimni:v1:weak-words';
+            const all=JSON.parse(localStorage.getItem(key)||'{}');
+            (res.missed||[]).slice(0,6).forEach((w:any)=>{
+              if(w.length>2){
+                const it={kind:'word' as any,id:w,front:w,back:''};
+                addToReviewQueue(it as any);rateSrsItem(it as any,'hard' as any);
+                all[w]=(all[w]||0)+1;
+              }
+            });
+            localStorage.setItem(key,JSON.stringify(all));
+          }catch{}
         } else recordMissionProgress('speaking-practice');
       };
       startedAt.current=Date.now();heard.current='';
@@ -1129,7 +1140,14 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         <b className="verdict-label">{take.label}</b>
         {take.method==='speech'?<span className="verdict-acc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>:<span className="verdict-acc">تقييم تقريبي</span>}
         <p className="verdict-note">{take.note}</p>
-        {take.missed.length>0&&<div className="verdict-missed">{take.missed.slice(0,8).map((w:any,k:number)=><span key={k} dir="ltr">{w}</span>)}</div>}
+        {take.missed.length>0&&<div className="verdict-missed">
+          <b className="missed-title">هذي نقاط ضعفك في الجملة — قولها معايا:</b>
+          {take.missed.slice(0,8).map((w:any,k:number)=>{let rep=0;try{rep=(JSON.parse(localStorage.getItem('kalimni:v1:weak-words')||'{}')[w]||0)}catch{};return <button className="missed-word" key={k} onClick={()=>speak(w)}>
+            <span className="mw-en" dir="ltr">{w}</span>
+            <span className="mw-ar">{arSpell(w)}</span>
+            {rep>1&&<span className="mw-rep">ثاني مرة تغلط فيها</span>}
+          </button>})}
+        </div>}
         {take.level==='again'&&tries>0&&<small className="verdict-try">محاولة {arNum(tries)} — قولها معايا: اسمع الأصلي وقولها كلمة كلمة.</small>}
         <small className="verdict-src">{take.method==='speech'?'التقييم من تعرّف المتصفح على كلامك، مقارن بكلمات الجملة.':'التقييم من المدة والصوت برك.'}</small>
       </div>}

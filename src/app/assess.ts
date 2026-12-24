@@ -77,3 +77,25 @@ export async function assessSignal(blob: Blob, target: string): Promise<Take> {
     note: 'المتصفح هذا ما فيهش التعرّف على الكلام، فقارنّا المدة والصوت برك (' + dur.toFixed(1) + ' ثانية). التقييم تقريبي — جرّب من التطبيق باش نحسبوا الكلمات.',
   };
 }
+
+// كتابة النطق بالحروف العربية: مساعدة مباشرة للمتعلم باش يعرف كيف يقول الكلمة
+const AR_RULES: [RegExp, string][] = [
+  [/tion\b/g, 'شن'], [/sion\b/g, 'ژن'], [/ough\b/g, 'وف'], [/augh\b/g, 'اف'],
+  [/ight\b/g, 'ايت'], [/eigh/g, 'اي'], [/tch/g, 'تش'], [/ch/g, 'تش'], [/sh/g, 'ش'],
+  [/th/g, 'ث'], [/ph/g, 'ف'], [/wh/g, 'و'], [/ck/g, 'ك'], [/ng\b/g, 'نغ'], [/qu/g, 'كو'],
+  [/oo/g, 'و'], [/ee/g, 'ي'], [/ea/g, 'ي'], [/ai/g, 'ي'], [/ay/g, 'ي'], [/oa/g, 'و'],
+  [/ou/g, 'او'], [/ow\b/g, 'و'], [/oi/g, 'وي'], [/oy/g, 'وي'], [/au/g, 'و'], [/aw/g, 'و'],
+  [/er\b/g, 'ر'], [/ar\b/g, 'ار'], [/or\b/g, 'ور'],
+  [/x/g, 'كس'],
+  [/a/g, 'ا'], [/b/g, 'ب'], [/c/g, 'ك'], [/d/g, 'د'], [/e/g, 'ِ'], [/f/g, 'ف'], [/g/g, 'غ'],
+  [/h/g, 'ه'], [/i/g, 'ي'], [/j/g, 'ج'], [/k/g, 'ك'], [/l/g, 'ل'], [/m/g, 'م'], [/n/g, 'ن'],
+  [/o/g, 'و'], [/p/g, 'ب'], [/q/g, 'ق'], [/r/g, 'ر'], [/s/g, 'س'], [/t/g, 'ت'], [/u/g, 'ا'],
+  [/v/g, 'ف'], [/w/g, 'و'], [/y/g, 'ي'], [/z/g, 'ز'],
+];
+export function arSpell(en: string): string {
+  let w = en.toLowerCase().replace(/[^a-z]/g, '');
+  if (w.length > 3 && /e$/.test(w)) w = w.slice(0, -1);
+  let out = w;
+  for (const [re, ar] of AR_RULES) out = out.replace(re, ar);
+  return out.replace(/ـ+/g, '');
+}

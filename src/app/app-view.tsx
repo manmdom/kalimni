@@ -584,8 +584,10 @@ function VideosSection({level}:{level:string|null}){
   const [credit,setCredit]=useState('');
   useEffect(()=>{let live=true;import('./videos').then(m=>{if(live){setSeries(m.videoSeries);setCredit(m.VOA_CREDIT)}}).catch(()=>{if(live)setSeries([])}) ;return()=>{live=false}},[]);
   const [off,setOff]=useState<Record<string,string>>(()=>offlineMap());
-  const [arOn,setArOn]=useState(false);
-  const [enOn,setEnOn]=useState(false);
+  const [capMode,setCapMode]=useState<'off'|'ar'|'en'>('off');
+  const [lvl,setLvl]=useState<string>(level||'A1');
+  useEffect(()=>{if(level)setLvl(level)},[level]);
+  const cycleCap=()=>setCapMode(m=>m==='off'?'ar':m==='ar'?'en':'off');
   const [play,setPlay]=useState<{i:number;t:number}>({i:-1,t:0});
   const stages=useRef<Record<string,any>>({});
   const [isFs,setIsFs]=useState('');
@@ -593,10 +595,16 @@ function VideosSection({level}:{level:string|null}){
   useEffect(()=>{const h=()=>{const d:any=document;const cur=d.fullscreenElement||d.webkitFullscreenElement;setIsFs(cur&&cur.dataset?cur.dataset.stage||'':'')};document.addEventListener('fullscreenchange',h);document.addEventListener('webkitfullscreenchange',h);return()=>{document.removeEventListener('fullscreenchange',h);document.removeEventListener('webkitfullscreenchange',h)}},[]);
   const videoSeries=series||[];
   if(!series)return <><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English."/><Skeleton rows={3} label="قاعدين نحملوا مكتبة الفيديو…"/></>;
-  const active=videoSeries.find((x:any)=>x.id===sid)||videoSeries[0];
-  if(!active)return <><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English."/><p className="video-note">ما فيهاش فيديوهات توا — جرّب تحدّث الصفحة.</p></>;
+  const LV=['A0','A1','A2','B1','B2','C1','C2'];
+  const seriesLevels=(sv:any)=>String(sv.level||'').split(/[–-]/).map((t:string)=>t.trim());
+  const countAt=(l:string)=>videoSeries.filter((sv:any)=>seriesLevels(sv).includes(l)).reduce((n:number,sv:any)=>n+sv.items.length,0);
+  const visible=videoSeries.filter((sv:any)=>seriesLevels(sv).includes(lvl));
+  const active=visible.find((x:any)=>x.id===sid)||visible[0];
   return <><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English — صوت واضح ومتدرّج، ومحتواها متاح للاستخدام العام."/>
-  <div className="video-series">{videoSeries.map(sv=><button key={sv.id} className={'chip '+(sv.id===sid?'active':'')} onClick={()=>{setSid(sv.id);setPlay({i:-1,t:0})}}>{sv.name} <b>{sv.level}</b></button>)}</div>
+  <div className="video-series video-levels">{LV.map(l=><button key={l} className={'chip '+(lvl===l?'active':'')} onClick={()=>{setLvl(l);setPlay({i:-1,t:0})}}>{l} <b>{arNum(countAt(l))}</b></button>)}</div>
+  {lvl===level&&<p className="video-mine">محتوى لمستواك · {lvl}</p>}
+  {!active?<p className="video-note">ما زال ما عندناش فيديوهات لهذا المستوى — قاعدين نجهّزوا محتواه.</p>:<>
+  <div className="video-series">{visible.map(sv=><button key={sv.id} className={'chip '+(sv.id===sid?'active':'')} onClick={()=>{setSid(sv.id);setPlay({i:-1,t:0})}}>{sv.name} <b>{sv.level}</b></button>)}</div>
   <p className="video-series-note">{active.note}</p>
   <div className="video-list">{active.items.map((it:any,i:number)=>{
     const cues=it.cues||[];
@@ -604,25 +612,26 @@ function VideosSection({level}:{level:string|null}){
     return <div className="video-card" key={it.page+i}>
     <div className="video-head"><span className="tag">{it.level}</span>{!it.mp4&&<span className="tag tag-audio">صوت فقط</span>}<b dir="ltr">{it.short}</b></div>
     {it.mp4?<div className="video-stage" data-stage={it.page+i} ref={(el:any)=>{stages.current[it.page+i]=el}}>
-      <VideoPlayer src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} onTime={(t)=>setPlay({i,t})} onFail={()=>{if(isOffline())announceOffline('video')}}/>
-      {(arOn||enOn)&&<div className="cap-overlay" aria-live="polite">
-        {arOn&&play.i===i&&cue&&<p className="cap-ar">{cue.ar}</p>}
-        {enOn&&play.i===i&&cue&&<p className="cap-en" dir="ltr">{cue.en}</p>}
+      <VideoPlayer src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} onTime={(t)=>setPlay({i,t})} onFail={()=>{if(isOffline())announceOffline('video')}} capMode={capMode} onCap={cycleCap}/>
+      {capMode!=='off'&&<div className="cap-overlay" aria-live="polite">
+        {capMode==='ar'&&play.i===i&&cue&&<p className="cap-ar">{cue.ar}</p>}
+        {capMode==='en'&&play.i===i&&cue&&<p className="cap-en" dir="ltr">{cue.en}</p>}
       </div>}
       <button className="stage-fs" onClick={()=>toggleFs(it.page+i)} aria-label={isFs===String(it.page+i)?'اخرج من الشاشة الكاملة':'شاشة كاملة'}>{isFs===String(it.page+i)?<Minimize size={17}/>:<Maximize size={17}/>}</button>
     </div>
           :<><LazyMedia kind="audio" remote={it.audio}/><p className="video-note">درس صوتي من غير فيديو ولا ترجمة مكتوبة. شغّله واسمع.</p></>}
+    {it.mp4&&cues.length===0&&<p className="cap-note cap-none">ما فيهاش ترجمة مكتوبة لهذا الفيديو.</p>}
     {it.mp4&&cues.length>0&&<div className="cap-tools">
       <div className="cap-langs">
-        <button className={'cap-toggle '+(arOn?'on':'')} onClick={()=>setArOn(!arOn)} aria-pressed={arOn}><bdi>عربي</bdi></button>
-        <button className={'cap-toggle '+(enOn?'on':'')} onClick={()=>setEnOn(!enOn)} aria-pressed={enOn}><bdi dir="ltr">English</bdi></button>
+        <button className={'cap-toggle '+(capMode==='ar'?'on':'')} onClick={()=>setCapMode(capMode==='ar'?'off':'ar')} aria-pressed={capMode==='ar'}><bdi>عربي</bdi></button>
+        <button className={'cap-toggle '+(capMode==='en'?'on':'')} onClick={()=>setCapMode(capMode==='en'?'off':'en')} aria-pressed={capMode==='en'}><bdi dir="ltr">English</bdi></button>
       </div>
       <small className="cap-note">توقيت الترجمة تقريبي ومأخوذ من الصوت.</small>
     </div>}
     <p className="video-note">{it.note}</p>
     {it.mp4&&<VideoSave url={it.mp4} title={it.short} saved={!!off[it.mp4]} onSaved={()=>setOff(offlineMap())}/>}
     <div className="video-foot"><a href={it.page} target="_blank" rel="noopener noreferrer">صفحة الدرس على VOA</a><small>{credit}</small></div>
-  </div>})}</div>
+  </div>})}</div></>}
   <div className="note-box"><Sparkles size={14}/> <span>الترجمة العربية اختيارية: تقدر تشغّلها من زر «ترجمة عربية» اللي تحت الفيديو. توقيتها تقريبي، وتلقى المصدر الأصلي في صفحة الدرس.</span></div>
   </>;
 }
@@ -814,7 +823,7 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
 
 // Nothing external is requested until the learner presses play: the app must open offline.
 let kalimniActiveVideo:any=null; // one player at a time: starting a video pauses the rest
-function VideoPlayer({src,onTime,onFail}:{src:string;onTime?:(t:number)=>void;onFail?:()=>void}){
+function VideoPlayer({src,onTime,onFail,capMode,onCap}:{src:string;onTime?:(t:number)=>void;onFail?:()=>void;capMode?:'off'|'ar'|'en';onCap?:()=>void}){
   const ref=useRef<any>(null);
   const claim=()=>{const v=ref.current;if(!v)return;const prev=kalimniActiveVideo;if(prev&&prev!==v){try{prev.pause()}catch{}}kalimniActiveVideo=v;};
   useEffect(()=>{const v=ref.current;if(!v)return;const io=new IntersectionObserver((es)=>{es.forEach(en=>{if(!en.isIntersecting&&!v.paused){try{v.pause()}catch{}}})},{threshold:0.25});io.observe(v);return()=>{try{io.disconnect()}catch{}}},[]);
@@ -832,6 +841,7 @@ function VideoPlayer({src,onTime,onFail}:{src:string;onTime?:(t:number)=>void;on
       onError={()=>{onFail&&onFail()}}/>
     <div className="vctl">
       <button className="vctl-btn" onClick={toggle} aria-label={playing?'وقف':'شغّل'}>{playing?<Pause size={17}/>:<Play size={17} fill="currentColor"/>}</button>
+      {onCap&&<button className={'vctl-cap '+(capMode&&capMode!=='off'?'on':'')} onClick={onCap} aria-label="لغة الترجمة"><Languages size={15}/><span>{capMode==='ar'?'عربي':capMode==='en'?'EN':'CC'}</span></button>}
       <input className="vctl-seek" type="range" min={0} max={Math.max(1,Math.floor(dur))} step={1} value={Math.min(Math.floor(cur),Math.max(1,Math.floor(dur)))} onChange={(e)=>seek(Number(e.target.value))} aria-label="تقدّم الفيديو"/>
       <span className="vctl-time" dir="ltr">{fmt(cur)} / {fmt(dur)}</span>
     </div>

@@ -235,9 +235,31 @@ const bootServiceWorker = `(function(){
         }).catch(function(){});
       }
     } else if('serviceWorker' in navigator){
-      window.addEventListener('load',function(){
-        navigator.serviceWorker.register('${base}/sw.js',{scope:'${base}/',updateViaCache:'none'}).catch(function(){});
+      // تحديث النسخة: نسجّل بلا كاش، ونسأل السيرفر عن نسخة جديدة عند كل فتحة وعند الرجوع للتطبيق،
+      // ولما الـSW الجديد ياخد التحكم نعمل إعادة تحميل واحدة بس عشان الصفحة تبقى على النسخة الجديدة.
+      var reloaded=false;
+      navigator.serviceWorker.addEventListener('controllerchange',function(){
+        if(reloaded)return; reloaded=true;
+        try{ if(sessionStorage.getItem('kalimni:sw-reloaded')===location.pathname) return; sessionStorage.setItem('kalimni:sw-reloaded',location.pathname); }catch(e){}
+        location.reload();
       });
+      function checkUpdate(){
+        try{
+          navigator.serviceWorker.getRegistration().then(function(r){
+            if(r&&r.update){ r.update().catch(function(){}); }
+            if(r&&r.waiting){ try{ r.waiting.postMessage({type:'SKIP_WAITING'}); }catch(e){} }
+          }).catch(function(){});
+        }catch(e){}
+      }
+      window.addEventListener('load',function(){
+        navigator.serviceWorker.register('${base}/sw.js',{scope:'${base}/',updateViaCache:'none'}).then(function(r){
+          try{ r.update(); }catch(e){}
+          if(r&&r.waiting){ try{ r.waiting.postMessage({type:'SKIP_WAITING'}); }catch(e){} }
+        }).catch(function(){});
+        setTimeout(checkUpdate,3000);
+        setInterval(checkUpdate,300000);
+      });
+      document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='visible') checkUpdate(); });
     }
   }catch(e){}
 })();`;

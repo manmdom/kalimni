@@ -64,6 +64,8 @@ const hash = crypto.createHash('sha1');
 for (const f of files) {
   const st = fs.statSync(path.join(out, f));
   hash.update(f + ':' + st.size + ';');
+  // نضمّن محتوى الـHTML: تغيير نصي بنفس الحجم لازم يغيّر رقم النسخة
+  if (f === 'index.html') hash.update(crypto.createHash('sha1').update(fs.readFileSync(path.join(out, f))).digest('hex'));
 }
 const version = hash.digest('hex').slice(0, 12);
 
@@ -95,6 +97,10 @@ const isAsset = url =>
   url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/') || url.pathname.includes('/fonts/');
 
 // tapping a notification opens the app instead of leaving a dead entry in the tray
+self.addEventListener('message', event => {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
+});
+
 self.addEventListener('notificationclick', event => {
   event.notification.close();
   const target = '${BASE}';
@@ -181,4 +187,26 @@ self.addEventListener('fetch', event => {
 });
 `;
 fs.writeFileSync(path.join(out, 'sw.js'), sw);
+
+// A new deploy has to reach the learner on the first or second visit: the worker itself and the
+// HTML must never be served from a stale browser/CDN cache. Everything under /_next/static is
+// content-hashed, so it can be cached forever.
+fs.writeFileSync(path.join(out, '_headers'), [
+  '/sw.js',
+  '  Cache-Control: no-cache, no-store, must-revalidate',
+  '  Service-Worker-Allowed: ' + BASE,
+  '',
+  '/index.html',
+  '  Cache-Control: no-cache, must-revalidate',
+  '',
+  '/*.html',
+  '  Cache-Control: no-cache, must-revalidate',
+  '',
+  '/',
+  '  Cache-Control: no-cache, must-revalidate',
+  '',
+  '/_next/static/*',
+  '  Cache-Control: public, max-age=31536000, immutable',
+  ''
+].join('\n'));
 console.log('sw.js written: ' + files.length + ' precached files, version ' + version);

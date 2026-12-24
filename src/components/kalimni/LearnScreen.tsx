@@ -95,6 +95,8 @@ export function LearnScreen({levels,level,done,hw,openLevels,setOpenLevels,setMo
       const pct=Math.round(completed/total*100);
       const allDone=completed===total,levelComplete=allDone&&lv.lessons.every((x:any)=>hwOK(x.title));
       const list=desc?[...lv.lessons].reverse():lv.lessons;
+      // الدرس الجاي في المسار: أول درس لسه ما اتكملش — يتعلّم عليه بشكل مميّز
+      const firstOpen=lv.lessons.findIndex((x:any)=>!done.includes(x.title));
       return <section className="ls-level" key={lv.id} id={'lvl-'+lv.id}>
         <div className="ls-hero">
           <div className="ls-hero-art"><HeroMascot/></div>
@@ -125,12 +127,13 @@ export function LearnScreen({levels,level,done,hw,openLevels,setOpenLevels,setMo
             const prevOK=idx===0||(done.includes(prevL?.title)&&(!!hw[prevL?.title]?.passed||!!hw[prevL?.title]?.remPassed));
             const unlocked=freeLevel||review||(priorCompleted&&prevOK);
             const isDone=done.includes(l.title);
+            const isCur=idx===firstOpen;
             const I=lessonIcon(l);
-            return <li className={'ls-row'+(isDone?' done':'')+(unlocked?'':' locked')} key={l.title}>
-              <span className="ls-num">{isDone?<Check size={15}/>:String(idx+1).padStart(2,'0')}</span>
+            return <li className={'ls-row'+(isDone?' done':'')+(unlocked?'':' locked')+(isCur?' cur':'')} key={l.title}>
+              <span className="ls-num">{String(idx+1).padStart(2,'0')}</span>
               <span className="ls-ico"><I size={20}/></span>
               <span className="ls-txt">
-                <b>{l.title}</b>
+                <b>{l.title}{isDone?<Check size={12} className="ls-check"/>:null}</b>
                 <small dir="ltr">{l.topic}</small>
                 <span className="ls-inline"><Clock size={12}/>{arNum(l.minutes)} دقيقة<span className="ls-dot">·</span><Star size={12}/>+{arNum(25)} XP</span>
               </span>

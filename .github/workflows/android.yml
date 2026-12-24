@@ -48,6 +48,16 @@ jobs:
       - name: Web bundle and media zips
         run: node scripts/build-app.mjs
 
+      # Capacitor generates android/capacitor-cordova-android-plugins (Gradle reads
+      # cordova.variables.gradle from it); the web bundle itself is injected into the APK
+      # after Gradle by scripts/ci-sign-apk.sh, so assets/public is emptied again here.
+      - name: Capacitor sync
+        run: |
+          rm -rf www && cp -r out-app www
+          npx cap sync android
+          rm -rf android/app/src/main/assets/public
+          mkdir -p android/app/src/main/assets/public
+
       - name: Gradle release build
         run: cd android && chmod +x gradlew && ./gradlew --no-daemon --console=plain :app:assembleRelease
 

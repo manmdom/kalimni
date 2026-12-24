@@ -546,7 +546,6 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
       <span className="ls-quiz-tag"><Zap size={11}/> سؤال سريع</span>
       <h3>{isoAr(st.quiz.q)}</h3>
       <div className={'ls-opts'+(shortOpts?' short':'')}>{ord.map((real,j)=><button key={j} className={'ls-opt '+(answer>=0?(answer===real?(real===st.quiz.correct?'correct':'wrong'):(real===st.quiz.correct?'correct':'')):(picked===real?'picked':''))} aria-pressed={picked===real} onClick={()=>{if(answer<0)setPicked(real)}} dir="auto">{st.quiz.opts[real]}</button>)}</div>
-      <span className="ls-target" aria-hidden="true"><Target size={30}/></span>
     </div>
     {answer>=0&&<p className={'quiz-why '+(answer===st.quiz.correct?'ok':'no')} dir={textDir(st.quiz.why)}>{answer===st.quiz.correct?'صح! ':<><b>مش صحيح.</b>{' الإجابة الصح: '}<b dir="auto">{st.quiz.opts[st.quiz.correct]}</b>{' — '}</>}{isoAr(st.quiz.why)}</p>}
     {data.id&&(IS_APP?<a className="text-button lesson-pdf-link" href={(IS_APP?BASE+'/pdfviewer/index.html?f=':BASE+'/pdfviewer/?f=')+encodeURIComponent('/pdf/'+data.id+'.pdf')+'&t='+encodeURIComponent(title)}>افتح الدرس PDF <ArrowLeft size={14}/></a>:<a className="text-button lesson-pdf-link" href={BASE+'/pdf/'+data.id+'.pdf'} download>حمّل الدرس PDF <ArrowLeft size={14}/></a>)}

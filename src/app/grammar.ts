@@ -100,8 +100,12 @@ export function checkOpenAnswer(text: string, patternHints: string[]): AnswerChe
   if (/\ba\s+[aeiou]/i.test(t)) problems.push('قبل الحرف المتحرك نكتب «an» مش «a».');
   const low = t.toLowerCase();
   const hints = patternHints.map((h) => h.toLowerCase()).filter(Boolean);
+  const AUX = ['have', 'has', 'had', 'did', 'do', 'does', 'was', 'were', 'will', 'would', 'can', 'could', 'should', 'am', 'is', 'are'];
   const usesStructure = hints.length === 0 || hints.some((h) => {
-    const core = h.replace(/[^a-z\s']/g, ' ').trim().split(/\s+/).slice(0, 3).join(' ');
+    const words = h.replace(/[^a-z\s']/g, ' ').trim().split(/\s+/).filter(Boolean);
+    const first = words[0] || '';
+    if (AUX.includes(first)) return low.includes(first + ' ') || low.includes(' ' + first);
+    const core = words.slice(0, 3).join(' ');
     return core && low.includes(core);
   });
   if (!usesStructure) problems.push('جرّب تستعمل تركيب الدرس في جوابك: ' + patternHints[0]);

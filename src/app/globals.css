@@ -1515,7 +1515,7 @@ body.nav-lock{overflow:hidden}
 .dark .ls-tool,.dark .ls-sort{background:#242840;border-color:#31354f;color:#e6e6f0}
 @media(max-width:400px){.ls-hero{padding:12px}.ls-hero-mascot{height:80px}.ls-ring{width:66px;height:66px}.ls-ring>span{width:54px;height:54px}.ls-hero-title{font-size:17px}}
 /* زر الصوت: أيقونة واحدة فيها تشغيل + سهم تنزيل صغير جوّاها، والحالة بتظهر تحتها بلا ما توسّع الصف */
-.say-wrap{position:relative;z-index:4;display:inline-flex;align-items:center;justify-content:center}
+.say-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center}
 .say{position:relative;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid #e2ddff;background:#f4f1ff;color:#5145d8;cursor:pointer;padding:0;font-family:inherit;flex:0 0 auto}
 .say.playing{background:#5145d8;color:#fff;border-color:#5145d8}
 .say.loading{color:#5145d8;background:#efeaff}
@@ -1525,11 +1525,7 @@ body.nav-lock{overflow:hidden}
 .say.missing .say-dl{background:#b9bfd0;box-shadow:0 0 0 2px #fff;pointer-events:none}
 .say-spin{animation:say-spin 900ms linear infinite}
 @keyframes say-spin{to{transform:rotate(360deg)}}
-.say-cap{position:absolute;inset-block-start:calc(100% + 4px);inset-inline-start:50%;transform:translateX(-50%);white-space:nowrap;font-size:9.5px;font-weight:700;color:#5145d8;background:#fff;border:1px solid #e6e0ff;border-radius:8px;padding:1px 6px;z-index:9;box-shadow:0 4px 12px rgba(40,30,90,.14)}
-.say-cap.bad{color:#d33;border-color:#ffd6d6;cursor:pointer}
-.say-cap.ok{color:#0a7a5a;border-color:#c9efe3}
 .dark .say{background:#302c52;border-color:#3b3663;color:#c9c3ff}
 .dark .say .say-dl{box-shadow:0 0 0 2px #242840}
-.dark .say-cap{background:#242840;border-color:#3b3663}
-.audio-btn-say{display:inline-flex}
+.dark .audio-btn-say{display:inline-flex}
 .play-large-wrap{display:inline-flex;align-items:center;gap:8px}

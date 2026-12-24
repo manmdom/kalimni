@@ -615,7 +615,7 @@ function VideosSection({level}:{level:string|null}){
     return <div className="video-card" key={it.page+i}>
     <div className="video-head"><span className="tag">{it.level}</span>{!it.mp4&&!it.yt&&<span className="tag tag-audio">صوت فقط</span>}<b dir="ltr">{it.short}</b></div>
     {it.mp4?<div className="video-stage" data-stage={it.page+i} ref={(el:any)=>{stages.current[it.page+i]=el}}>
-      <VideoPlayer src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} onTime={(t)=>setPlay({i,t})} onFail={()=>{if(isOffline())announceOffline('video')}} capMode={capMode} onCap={cues.length?cycleCap:undefined}>
+      <VideoPlayer src={off[it.mp4]?fileSrc(off[it.mp4]):it.mp4} poster={it.poster} onTime={(t)=>setPlay({i,t})} onFail={()=>{if(isOffline())announceOffline('video')}} capMode={capMode} onCap={cues.length?cycleCap:undefined}>
         {capMode!=='off'&&<div className="cap-overlay" aria-live="polite">
           {capMode==='ar'&&play.i===i&&cue&&<p className="cap-ar">{cue.ar}</p>}
           {capMode==='en'&&play.i===i&&cue&&<p className="cap-en" dir="ltr">{cue.en}</p>}
@@ -832,7 +832,7 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
 
 // Nothing external is requested until the learner presses play: the app must open offline.
 let kalimniActiveVideo:any=null; // one player at a time: starting a video pauses the rest
-function VideoPlayer({src,onTime,onFail,capMode,onCap,children}:{src:string;onTime?:(t:number)=>void;onFail?:()=>void;capMode?:'off'|'ar'|'en';onCap?:()=>void;children?:any}){
+function VideoPlayer({src,poster,onTime,onFail,capMode,onCap,children}:{src:string;poster?:string;onTime?:(t:number)=>void;onFail?:()=>void;capMode?:'off'|'ar'|'en';onCap?:()=>void;children?:any}){
   const ref=useRef<any>(null);
   const claim=()=>{const v=ref.current;if(!v)return;const prev=kalimniActiveVideo;if(prev&&prev!==v){try{prev.pause()}catch{}}kalimniActiveVideo=v;};
   useEffect(()=>{const v=ref.current;if(!v)return;const io=new IntersectionObserver((es)=>{es.forEach(en=>{if(!en.isIntersecting&&!v.paused){try{v.pause()}catch{}}})},{threshold:0.25});io.observe(v);return()=>{try{io.disconnect()}catch{}}},[]);
@@ -843,7 +843,7 @@ function VideoPlayer({src,onTime,onFail,capMode,onCap,children}:{src:string;onTi
   const seek=(t:number)=>{const v=ref.current;if(!v)return;try{v.currentTime=t}catch{}};
   const fmt=(t:number)=>{if(!isFinite(t)||t<0)t=0;const m=Math.floor(t/60),sec=Math.floor(t%60);return m+':'+String(sec).padStart(2,'0')};
   return <div className="vp-wrap">
-    <video ref={ref} className="video-player" playsInline preload="none" src={src}
+    <video ref={ref} className="video-player" playsInline preload="none" src={src} poster={poster||undefined}
       onPlay={()=>{setPlaying(true);claim()}} onPause={()=>setPlaying(false)}
       onTimeUpdate={(e:any)=>{const v=e.target;setCur(v.currentTime);onTime&&onTime(v.currentTime)}}
       onLoadedMetadata={(e:any)=>setDur(e.target.duration||0)}

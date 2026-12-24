@@ -51,7 +51,8 @@ export function checkSlot(template: string, originalWord: string, typed: string,
   const typedClean = typed.trim().replace(/[^A-Za-z'\- ]/g, '');
   const first = typedClean.split(/\s+/)[0] || '';
   if (!first) return { ok: false, corrected: template, note: 'اكتب كلمة إنجليزية.' };
-  const real = isRealWord ? isRealWord(first) : true;
+  const looksProper = /^[A-Z]/.test(first);
+  const real = looksProper ? true : (isRealWord ? isRealWord(first) : true);
   const wantPlural = isPlural(originalWord);
   const gotPlural = isPlural(first);
   let word = first;

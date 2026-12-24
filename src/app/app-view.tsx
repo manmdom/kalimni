@@ -576,7 +576,7 @@ function DialogueModal({title,arLines:arLinesProp,speak,onClose}:{title:string;a
     </div>;
   }
   return <div><span className="tag">موقف واقعي · {scenario[1]}</span><h2 className="dialogue-title">{title}</h2><p className="muted">{scenario[2]}. اسمع الحوار وجرّب تقوله بصوت عالي.</p><div className="dialogue-lines">{lines.map(([who,en,ar],i)=><div className={'dialogue-line '+(who==='You'?'mine':'')} key={i}><div className="line-speaker">{who==='You'?'أنت':'المتحدث'}</div><div className="line-en" dir="ltr">{en}<button onClick={()=>speak(en)} aria-label={'اسمع نطق: '+en}><Volume2 size={15}/></button></div><div className="line-ar">{ar}</div></div>)}</div><div className="dialogue-actions"><button onClick={()=>speakSeq(lines.map(x=>x[1]))}><Play size={15} fill="currentColor"/> اسمع الحوار</button><button onClick={startRole}><Mic size={15}/> جرّب الدور</button></div></div>}
-const seriesFor=(lv:string|null)=>{switch(lv){case 'A0':return 'LLE1-0';case 'A1':return 'LLE1';case 'A2':return 'LLE2';case 'B1':return 'EIM';case 'B2':case 'C1':return 'NW';default:return 'LLE1'}};
+const seriesFor=(lv:string|null)=>{switch(lv){case 'A0':return 'LLE1-0';case 'A1':return 'LLE1';case 'A2':return 'LLE2';case 'B1':return 'EIM';case 'B2':return 'NW';case 'C1':return 'TED-C1';case 'C2':return 'TED-C2';default:return 'LLE1'}};
 function VideosSection({level}:{level:string|null}){
   const [sid,setSid]=useState(seriesFor(level));
   useEffect(()=>{setSid(seriesFor(level))},[level]);

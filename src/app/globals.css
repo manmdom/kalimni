@@ -1446,10 +1446,10 @@ body.nav-lock{overflow:hidden}
 .video-levels .chip{min-width:0;padding:6px 8px;font-size:12px}
 .video-levels .chip b{font-size:11px}
 /* مشغّل يوتيوب: نفس إطار المشغّل، وزر الترجمة عائم فوق الشريط عشان ما يغطّيش تحكّم يوتيوب */
-.yt-stage .yt-wrap{position:relative;width:100%}
-.yt-stage .yt-player{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+.yt-stage .yt-wrap{position:relative;width:100%;aspect-ratio:16/9}
+.yt-stage .yt-player{display:block;position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .video-stage:fullscreen .yt-player{height:100%;aspect-ratio:auto}
-.stage-cap{position:absolute;top:10px;inset-inline-end:10px;display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 10px;
+.stage-cap{position:absolute;top:10px;inset-inline-start:56px;display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 10px;
   border:0;border-radius:10px;background:rgba(10,12,22,.66);color:#fff;font-size:11.5px;font-weight:700;
   backdrop-filter:blur(6px);z-index:2;cursor:pointer}
 .stage-cap.on{background:#7c5cff}
@@ -1466,3 +1466,6 @@ body.nav-lock{overflow:hidden}
 .hm-loading-mascot.hm-mascot-video{height:120px;width:auto;border-radius:16px;background:#f5f9fb}
 @media(max-width:420px){.hm-hero-art video.hm-mascot-video{height:150px}}
 @media(max-width:360px){.hm-hero-art video.hm-mascot-video{height:130px}}
+
+/* سبع شرائح مستويات في سطر واحد على ٣٩٠px حتى بالأرقام الثلاثية */
+@media(max-width:430px){.video-levels{gap:4px}.video-levels .chip{padding:5px 6px;font-size:11px}.video-levels .chip b{font-size:10px}}

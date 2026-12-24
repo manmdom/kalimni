@@ -1460,10 +1460,10 @@ body.nav-lock{overflow:hidden}
 .video-stage:fullscreen .vp-wrap .cap-overlay{bottom:56px}
 .video-stage:fullscreen .cap-overlay .cap-ar,.video-stage:fullscreen .cap-overlay .cap-en{font-size:16px;padding:10px 16px;max-width:80%}
 /* الماسكوت الحيّ: نفس مقاسات الصورة، والخلفية الفاتحة تتلاشى بـmultiply على لون الهيرو */
-.hm-hero-art video.hm-mascot-video{height:190px;width:auto;border-radius:18px;background:#f5f9fb;filter:drop-shadow(0 10px 18px rgba(81,69,216,.22))}
+.hm-hero-art video.hm-mascot-video{height:190px;width:auto;border-radius:18px;background:transparent;filter:drop-shadow(0 10px 18px rgba(81,69,216,.22))}
 .app.dark .hm-hero-art video.hm-mascot-video{background:#2b3150}
-.ls-banner-mascot.hm-mascot-video{border-radius:16px;background:#f5f9fb}
-.hm-loading-mascot.hm-mascot-video{height:120px;width:auto;border-radius:16px;background:#f5f9fb}
+.ls-banner-mascot.hm-mascot-video{border-radius:16px;background:transparent}
+.hm-loading-mascot.hm-mascot-video{height:120px;width:auto;border-radius:16px;background:transparent}
 @media(max-width:420px){.hm-hero-art video.hm-mascot-video{height:150px}}
 @media(max-width:360px){.hm-hero-art video.hm-mascot-video{height:130px}}
 
@@ -1539,3 +1539,57 @@ body.nav-lock{overflow:hidden}
 .dark .say .say-dl{box-shadow:0 0 0 2px #242840}
 .dark .audio-btn-say{display:inline-flex}
 .play-large-wrap{display:inline-flex;align-items:center;gap:8px}
+
+/* ---- dashboard v4 · مطابقة مسودة bolt (24 Dec) ---------------------------- */
+:root{--ease:cubic-bezier(.2,.7,.3,1);--shadow-hero:0 14px 34px rgba(78,66,205,.19);--amber-tint:#fff2e6;--blue-tint:#eaf1ff;--mint-tint:#e9fbf5}
+/* الهيرو: تدرّج غامق، 200px على الموبايل، عنوان سطر واحد ونص سطرين */
+.hm-hero{background:linear-gradient(110deg,#4539c7 0%,#5b4ee0 53%,#766df0 100%);box-shadow:var(--shadow-hero);
+  border-radius:22px;min-height:200px;padding:20px;color:#fff;overflow:hidden}
+.hm-hero::after{inset-inline-start:auto;inset-inline-end:-60px;top:-70px;bottom:auto;width:190px;height:190px;background:rgba(255,255,255,.10)}
+.hm-hero-txt h1{font-size:21px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:6px 0 4px}
+.hm-hero-txt p{font-size:13px;line-height:1.6;color:rgba(255,255,255,.88);margin:0 0 12px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hm-date{background:rgba(255,255,255,.18);color:#fff}
+.hm-goal{background:rgba(255,255,255,.16);box-shadow:none;border-radius:999px;padding:8px 12px;gap:10px}
+.hm-goal-lbl{color:#fff;font-size:11.5px;font-weight:600}
+.hm-goal-bar{height:8px;background:rgba(255,255,255,.28)}
+.hm-goal-bar i{background:#fff;transition:width .6s ease-out}
+.hm-goal-pct{color:#fff;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.hm-goal-note{color:rgba(255,255,255,.82);font-size:11px;margin-top:8px;display:block}
+.hm-hero-art img,.hm-hero-art .hm-mascot-still{filter:drop-shadow(0 12px 20px rgba(20,10,80,.35))}
+
+/* كروت: نصف قطر وظل المواصفة */
+.hm-stat{border-radius:16px;box-shadow:var(--shadow);min-height:96px;justify-content:center}
+.hm-stat b{font-variant-numeric:tabular-nums;font-size:21px}
+.hm-lesson{border-radius:22px;box-shadow:var(--shadow)}
+.hm-card{border-radius:16px;box-shadow:var(--shadow)}
+.hm-task-bar{height:7px;border-radius:999px;background:#eceaf7;overflow:hidden;display:block}
+.hm-task-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#7066ed,#5145d8);transition:width .6s ease-out}
+
+/* حركة الدخول: ظهور + ارتفاع بسيط، بتأخير متزايد */
+@keyframes hm-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hm > *{animation:hm-in .26s var(--ease) both}
+.hm > :nth-child(1){animation-delay:0ms}.hm > :nth-child(2){animation-delay:40ms}
+.hm > :nth-child(3){animation-delay:80ms}.hm > :nth-child(4){animation-delay:120ms}
+.hm > :nth-child(5){animation-delay:160ms}.hm > :nth-child(n+6){animation-delay:200ms}
+@media (hover:hover){
+  .hm-stat:hover,.hm-card:hover,.hm-lesson:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(30,40,80,.10)}
+}
+.hm-stat,.hm-card,.hm-lesson,.hm-task,.hm-bottomnav button{transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease)}
+.hm-stat:active,.hm-card:active,.hm-lesson:active,.hm-bottomnav button:active{transform:scale(.985)}
+.hm-bottomnav button:focus-visible,.hm-stat:focus-visible,.hm-lesson:focus-visible{outline:3px solid #9b95ff;outline-offset:2px}
+
+/* الشريط السفلي: 5 أعمدة، 60px، نقطة تحت المفعّل */
+@media (max-width:640px){
+  .hm-bottomnav{height:60px;padding:0;justify-content:space-between;box-shadow:0 -6px 20px rgba(24,32,51,.06)}
+  .hm-bottomnav button{flex:1 1 0;min-width:0;gap:2px;padding:6px 0;border-radius:0;background:none!important;
+    font-size:10px;position:relative;justify-content:center}
+  .hm-bottomnav button span{font-size:10px;line-height:1.2}
+  .hm-bottomnav button.active{color:#5145d8;font-weight:600}
+  .hm-nav-dot{display:block;width:4px;height:4px;border-radius:50%;background:transparent;margin-top:1px}
+  .hm-bottomnav button.active .hm-nav-dot{background:#5145d8}
+  .page-content{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

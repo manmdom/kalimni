@@ -1,0 +1,204 @@
+[
+ {
+  "id": "airport",
+  "title": "في المطار",
+  "level": "A2",
+  "goal": "تسجّل في الرحلة، تشيّك شنطتك، وتعرف البوابة.",
+  "start": "a1",
+  "nodes": {
+   "a1": {
+    "who": "الموظف",
+    "en": "Good morning. Passport and booking, please.",
+    "ar": "صباح الخير. الجواز والحجز، لو سمحت.",
+    "choices": [
+     { "en": "Good morning. Here you are.", "ar": "صباح الخير. اتفضل.", "next": "a2", "quality": "best" },
+     { "en": "Here is my passport.", "ar": "هذا جوازي.", "next": "a2", "quality": "ok", "hint": "ناقص الحجز — الأفضل تجيب الاتنين مع بعض: «Here you are»." },
+     { "en": "Do I need to show my booking?", "ar": "لازم نوريه الحجز؟", "next": "a1b", "quality": "ok", "hint": "سؤال عادي، خصوصاً أول مرة تسافر." }
+    ]
+   },
+   "a1b": {
+    "who": "الموظف",
+    "en": "Yes, the booking reference is enough.",
+    "ar": "أي، رقم الحجز يكفي.",
+    "choices": [
+     { "en": "Then here's my booking.", "ar": "أمال هذا حجزي.", "next": "a2", "quality": "best" },
+     { "en": "I only have it on my phone.", "ar": "عندي في التلفون بس.", "next": "a2", "quality": "ok", "hint": "عادي تماماً — التلفون مقبول في كل المطارات." }
+    ]
+   },
+   "a2": {
+    "who": "الموظف",
+    "en": "Are you checking in any bags?",
+    "ar": "عندك شنط تشيّكها؟",
+    "choices": [
+     { "en": "Just one bag, please.", "ar": "شنطة وحدة بس، لو سمحت.", "next": "a3", "quality": "best" },
+     { "en": "Only hand luggage.", "ar": "شنطة يد بس.", "next": "a3", "quality": "best" },
+     { "en": "How much is an extra bag?", "ar": "الشنطة الزايدة بكم؟", "next": "a2b", "quality": "ok", "hint": "سؤال عملي قبل ما تدفع." }
+    ]
+   },
+   "a2b": {
+    "who": "الموظف",
+    "en": "An extra bag is forty dinars.",
+    "ar": "الشنطة الزايدة بأربعين دينار.",
+    "choices": [
+     { "en": "Then just one bag.", "ar": "أمال شنطة وحدة.", "next": "a3", "quality": "best" },
+     { "en": "Fine, I'll pay for the extra bag.", "ar": "تمام، ندفع للشنطة الزايدة.", "next": "a3", "quality": "ok", "hint": "قرار واضح، بس كان أحسن تقول «I'll take the extra bag» — أخف." }
+    ]
+   },
+   "a3": {
+    "who": "الموظف",
+    "en": "Window or aisle?",
+    "ar": "شباك ولا ممر؟",
+    "choices": [
+     { "en": "Window, please.", "ar": "شباك، لو سمحت.", "next": "a4", "quality": "best" },
+     { "en": "Aisle, please.", "ar": "ممر، لو سمحت.", "next": "a4", "quality": "best" },
+     { "en": "Whichever is free.", "ar": "اللي فاضي.", "next": "a4", "quality": "ok", "hint": "مقبولة، بس «Whichever you have» ألطف شوية." }
+    ]
+   },
+   "a4": {
+    "who": "الموظف",
+    "en": "Here's your boarding pass. Boarding starts at ten.",
+    "ar": "هذا بوردنقك. الصعود يبدأ الساعة عشرة.",
+    "choices": [
+     { "en": "Thank you. Which gate is it?", "ar": "شكراً. أي بوابة؟", "next": "a5", "quality": "best" },
+     { "en": "Thanks. Is the flight on time?", "ar": "شكراً. الرحلة في وقتها؟", "next": "a5b", "quality": "ok", "hint": "سؤال مهم، بس البوابة أهم — اسأل عليها الأول." }
+    ]
+   },
+   "a5": {
+    "who": "الموظف",
+    "en": "Gate twelve, on the left.",
+    "ar": "بوابة اثنعش، على اليسار.",
+    "choices": [
+     { "en": "Thank you very much.", "ar": "شكراً جزيلاً.", "next": "e1", "quality": "best" },
+     { "en": "And where is security?", "ar": "وين التفتيش؟", "next": "a5c", "quality": "ok", "hint": "سؤال مفيد — بيوفر عليك وقت." }
+    ]
+   },
+   "a5b": {
+    "who": "الموظف",
+    "en": "Yes, it's on time. Gate twelve.",
+    "ar": "أي، في وقتها. بوابة اثنعش.",
+    "choices": [
+     { "en": "Great, thank you.", "ar": "حلو، شكراً.", "next": "e1", "quality": "best" },
+     { "en": "Is there a café near the gate?", "ar": "فيه مقهى قريب من البوابة؟", "next": "e2", "quality": "ok", "hint": "سؤال طبيعي لو عندك وقت." }
+    ]
+   },
+   "a5c": {
+    "who": "الموظف",
+    "en": "Straight ahead, after the shops.",
+    "ar": "دغري قدام، بعد المحلات.",
+    "choices": [
+     { "en": "Perfect. Thank you.", "ar": "تمام. شكراً.", "next": "e1", "quality": "best" },
+     { "en": "Is it far from here?", "ar": "بعيد من هنا؟", "next": "e1", "quality": "ok", "hint": "سؤال معقول، بس خليك سريع — الصعود قريب." }
+    ]
+   },
+   "e1": {
+    "who": "الموظف",
+    "en": "Have a good flight!",
+    "ar": "رحلة سعيدة!",
+    "end": true,
+    "path": "تسجيل عادي · شباك/ممر"
+   },
+   "e2": {
+    "who": "الموظف",
+    "en": "Yes, right after security. Enjoy your flight!",
+    "ar": "أي، بعد التفتيش على طول. رحلة سعيدة!",
+    "end": true,
+    "path": "سؤال زيادة · مقهى"
+   }
+  }
+ },
+ {
+  "id": "taxi",
+  "title": "في التاكسي",
+  "level": "A1",
+  "goal": "تقول وين رايح، تسأل على السعر، وتخلّص.",
+  "start": "t1",
+  "nodes": {
+   "t1": {
+    "who": "السواق",
+    "en": "Where to?",
+    "ar": "وين رايح؟",
+    "choices": [
+     { "en": "To the airport, please.", "ar": "للمطار، لو سمحت.", "next": "t2", "quality": "best" },
+     { "en": "Airport.", "ar": "المطار.", "next": "t2", "quality": "ok", "hint": "مفهومة، بس زيادة «please» بتخليها ألطف." },
+     { "en": "How much to the airport?", "ar": "المطار بكم؟", "next": "t1b", "quality": "ok", "hint": "سؤال مهم قبل ما تركب." }
+    ]
+   },
+   "t1b": {
+    "who": "السواق",
+    "en": "About thirty dinars.",
+    "ar": "حوالي ثلاثين دينار.",
+    "choices": [
+     { "en": "That's fine, let's go.", "ar": "تمام، يالله.", "next": "t2", "quality": "best" },
+     { "en": "Can you use the meter?", "ar": "تقدر تشغّل العداد؟", "next": "t2", "quality": "ok", "hint": "طلب معقول، بس في تاكسي المطار السعر غالباً ثابت." }
+    ]
+   },
+   "t2": {
+    "who": "السواق",
+    "en": "Is this your first time in Tripoli?",
+    "ar": "أول مرة في طرابلس؟",
+    "choices": [
+     { "en": "No, I live here.", "ar": "لا، أنا ساكن هنا.", "next": "t3", "quality": "best" },
+     { "en": "Yes, my first time.", "ar": "أي، أول مرة.", "next": "t3", "quality": "best" },
+     { "en": "Sorry, I don't speak much English.", "ar": "سامحني، ما نحكيش إنجليزي هلبا.", "next": "t2b", "quality": "ok", "hint": "صادقة ومقبولة — والأفضل تزيد «I'm learning»." }
+    ]
+   },
+   "t2b": {
+    "who": "السواق",
+    "en": "No problem. We'll take it slowly.",
+    "ar": "مافيش مشكلة. نمشيها بالراحة.",
+    "choices": [
+     { "en": "Thank you. I'm learning.", "ar": "شكراً. أنا بتعلم.", "next": "t3", "quality": "best" },
+     { "en": "Please speak slowly.", "ar": "احكي بالراحة، لو سمحت.", "next": "t3", "quality": "ok", "hint": "مقبولة، بس «slowly, please» أخف." }
+    ]
+   },
+   "t3": {
+    "who": "السواق",
+    "en": "Here we are. Thirty dinars.",
+    "ar": "وصلنا. ثلاثين دينار.",
+    "choices": [
+     { "en": "Here you are. Keep the change.", "ar": "اتفضل. خلّي الباقي.", "next": "e1", "quality": "best" },
+     { "en": "Can I pay by card?", "ar": "نقدر نخلص بالكارت؟", "next": "t4", "quality": "ok", "hint": "تاكسي طرابلس غالباً كاش — بس ما فيها شي تسأل." }
+    ]
+   },
+   "t4": {
+    "who": "السواق",
+    "en": "Cash only, I'm afraid.",
+    "ar": "كاش بس، للأسف.",
+    "choices": [
+     { "en": "No problem, here's thirty.", "ar": "مافيش مشكلة، هذا ثلاثين.", "next": "e2", "quality": "best" },
+     { "en": "Is there an ATM nearby?", "ar": "فيه ماكينة صراف قريب؟", "next": "t4b", "quality": "ok", "hint": "حل عملي." }
+    ]
+   },
+   "t4b": {
+    "who": "السواق",
+    "en": "Yes, just there on the corner.",
+    "ar": "أي، هناك على الناصية.",
+    "choices": [
+     { "en": "I'll get cash. One minute.", "ar": "نجيب كاش. دقيقة وحدة.", "next": "e3", "quality": "best" },
+     { "en": "Can you wait for me?", "ar": "تقدر تستنى؟", "next": "e3", "quality": "ok", "hint": "أحسن لو تقول «Would you mind waiting?» — ألطف." }
+    ]
+   },
+   "e1": {
+    "who": "السواق",
+    "en": "Thank you! Have a good day.",
+    "ar": "شكراً! نهارك سعيد.",
+    "end": true,
+    "path": "كاش · مع الباقي"
+   },
+   "e2": {
+    "who": "السواق",
+    "en": "Thank you. Safe travels!",
+    "ar": "شكراً. رحلة سعيدة!",
+    "end": true,
+    "path": "كاش بعد الكارت"
+   },
+   "e3": {
+    "who": "السواق",
+    "en": "Take your time. I'll wait.",
+    "ar": "خد وقتك. نستنى.",
+    "end": true,
+    "path": "صراف · استنى"
+   }
+  }
+ }
+]

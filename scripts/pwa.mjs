@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'out');
-const BASE = '/kalimni/';
+const BASE = process.env.KALIMNI_ROOT === '1' ? '/' : '/kalimni/';
 
 if (!fs.existsSync(out)) { console.error('out/ missing - run next build first'); process.exit(1); }
 

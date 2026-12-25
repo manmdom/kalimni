@@ -127,7 +127,7 @@ def arabic_line(text: str) -> str:
     return text[:-1].rstrip() if TRAILING_LATIN.search(text.strip()) else text
 
 
-def write_ts(built: dict) -> None:
+def write_ts(built: dict, out: str | None = None) -> None:
     eps = []
     for eid, info in built.items():
         ep = info["ep"]
@@ -156,18 +156,22 @@ def write_ts(built: dict) -> None:
         "sections:PodcastSection[]};\n"
         "export const podcastEpisodes:PodcastEpisode[]="
     )
-    with open(TS, "w", encoding="utf-8") as f:
+    with open(out or TS, "w", encoding="utf-8") as f:
         f.write(head + json.dumps(eps, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 
 async def main() -> None:
     args = sys.argv[1:]
     only = args[args.index("--only") + 1] if "--only" in args else None
+    # --from/--to slice the sorted episode list and --out writes the partial TS somewhere else,
+    # so a long library can be built in chunks that each finish inside one command window.
+    frm = int(args[args.index("--from") + 1]) if "--from" in args else 1
+    to = int(args[args.index("--to") + 1]) if "--to" in args else 10 ** 6
+    out = args[args.index("--out") + 1] if "--out" in args else None
     dry = "--dry-run" in args
     built = {}
-    for name in sorted(os.listdir(CONTENT)):
-        if not name.endswith(".json"):
-            continue
+    files = [n for n in sorted(os.listdir(CONTENT)) if n.endswith(".json")][frm - 1:to]
+    for name in files:
         ep = json.load(open(os.path.join(CONTENT, name), encoding="utf-8"))
         if only and ep["id"] != only:
             continue
@@ -176,8 +180,8 @@ async def main() -> None:
             info["ep"] = ep
             built[ep["id"]] = info
     if built:
-        write_ts(built)
-        print(f"wrote {TS}")
+        write_ts(built, out)
+        print(f"wrote {out or TS} ({len(built)} episodes)")
 
 
 if __name__ == "__main__":

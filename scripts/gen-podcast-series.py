@@ -15,6 +15,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content", "podcast")
 LEVELS = os.path.join(ROOT, "content", "levels")
+# A0 shipped at ~5 minutes and stays as it is. From A1 on, each episode runs about seven
+# minutes: the extra time comes from another round of the words, the dialogue and the pattern
+# plus slightly longer pauses, never from slowing the voices down.
+GAP_EXTRA = 650
 
 MOTIFS = [
     (("حرف", "تهج", "صوت"), "letters"),
@@ -45,7 +49,7 @@ def build(level_doc, idx, lesson, ep_no, eid):
         sections.append({"at": len(lines), "ar": t})
 
     def L(sp, en, ar, gap=800):
-        lines.append({"sp": sp, "en": en, "ar": ar, "gap": gap})
+        lines.append({"sp": sp, "en": en, "ar": ar, "gap": gap + GAP_EXTRA})
 
     title = lesson["title"]
     topic = lesson.get("topic", "")
@@ -127,6 +131,20 @@ def build(level_doc, idx, lesson, ep_no, eid):
         L("D", r, r, 900)
         L("M", "Again.", "عاود.", 400)
         L("D", r, r, 900)
+
+    S("جولة تانية")
+    L("M", "One more round. Same words, same dialogue, a little faster.",
+      "جولة تانية. نفس الكلمات، نفس الحوار، أسرع شوية.", 600)
+    for w in words[:8]:
+        L("D", w["en"], w["en"], 800)
+    for p2 in patterns[:2]:
+        L("D", p2["en"], p2["ar"], 800)
+    if dialogue:
+        for j, ln in enumerate(dialogue[:6]):
+            sp = "D" if j % 2 == 0 else "M"
+            L(sp, ln[0], ln[1], 700)
+    L("M", "Good. Say the hardest one again, slowly.",
+      "باهي. عاود أصعب وحدة، على راحتك.", 900)
 
     if listening.get("en"):
         S("استماع")

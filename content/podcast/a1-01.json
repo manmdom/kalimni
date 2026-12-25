@@ -1,0 +1,98 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "topic": "العائلة والأصحاب",
+  "title": "Family and Friends",
+  "titleAr": "العائلة والأصحاب",
+  "lessons": ["عائلتي وأصدقائي"],
+  "what": "تسمع 8 كلمات عن العائلة، وتتعلم I've got و hasn't got بالصوت، وتسمع حوار تعارف كامل، وتكرر وراي كل جملة.",
+  "voices": {"M": "en-US-JennyNeural", "D": "en-US-GuyNeural"},
+  "rate": "-20%",
+  "image": "podcast/a1-01.jpg",
+  "sections": [
+    {"at": 0, "ar": "البداية"},
+    {"at": 4, "ar": "ثلاث أسئلة قبل ما نبدوا"},
+    {"at": 7, "ar": "الكلمات: العائلة والأصحاب"},
+    {"at": 16, "ar": "القاعدة: I've got و hasn't got"},
+    {"at": 27, "ar": "حوار: تعارف عن العائلة"},
+    {"at": 36, "ar": "كرر وراي"},
+    {"at": 46, "ar": "استماع: عائلتي"},
+    {"at": 50, "ar": "الخلاصة"}
+  ],
+  "lines": [
+    {"sp": "M", "en": "Hello, and welcome to Kalimni podcast. This is episode one, for level A1.", "ar": "هلا بيك في بودكاست كَلِّمْني. هذا الحلقة الأولى، لمستوى A1.", "gap": 500},
+    {"sp": "D", "en": "Today we talk about family and friends.", "ar": "اليوم نحكوا على العائلة والأصحاب.", "gap": 400},
+    {"sp": "M", "en": "We speak slowly. We use short sentences. And when I say, your turn, you repeat.", "ar": "نحكوا بالشوية. نستعملوا جمل قصيرة. وكي نقول: دورك، تعيد وراي.", "gap": 500},
+    {"sp": "D", "en": "Ready? Let's start.", "ar": "واجد؟ يلا نبدوا.", "gap": 900},
+
+    {"sp": "M", "en": "First, three questions. Listen. Do you have a big family?", "ar": "أول حاجة، ثلاثة أسئلة. اسمع. عندك عائلة كبيرة؟", "gap": 900},
+    {"sp": "M", "en": "Do you have brothers and sisters?", "ar": "عندك خوان وخوات؟", "gap": 900},
+    {"sp": "M", "en": "Are you married or single?", "ar": "متزوج ولا عازب؟", "gap": 700},
+    {"sp": "D", "en": "You do not answer now. Keep the questions in your head. We come back to them at the end.", "ar": "ما تجاوبش توا. خلي الأسئلة في بالك. نرجعوا ليها في الآخر.", "gap": 800},
+
+    {"sp": "M", "en": "Now, the words. Eight words about family and friends. Daniel uses every word in a sentence.", "ar": "توا، الكلمات. ثمانية كلمات على العائلة والأصحاب. دانيال يستعمل كل كلمة في جملة.", "gap": 500},
+
+    {"sp": "D", "en": "Married. A married man has a wife. A married woman has a husband.", "ar": "married. الراجل المتزوج عندو مرا. والمرا المتزوجة عندها راجل.", "gap": 500},
+    {"sp": "M", "en": "My brother is married. Married. Your turn.", "ar": "أخوي متزوج. married. دورك.", "gap": 5000},
+
+    {"sp": "D", "en": "Single. Single is not married. She is single. Single. Your turn.", "ar": "single. معناها مش متزوج. هي عازبة. single. دورك.", "gap": 5000},
+
+    {"sp": "M", "en": "Wife. A wife is a woman. His wife is a teacher. Wife. Your turn.", "ar": "wife. الزوجة. مرته معلّمة. wife. دورك.", "gap": 5000},
+
+    {"sp": "D", "en": "Husband. A husband is a man. Her husband works here. Husband. Your turn.", "ar": "husband. الزوج. راجلها يخدم هنا. husband. دورك.", "gap": 5000},
+
+    {"sp": "M", "en": "Baby. A baby is very small. They have got a new baby. Baby. Your turn.", "ar": "baby. البيبي صغير برشا. عندهم بيبي جديد. baby. دورك.", "gap": 5000},
+
+    {"sp": "D", "en": "Child. One child, two children. They have got one child. Child. Your turn.", "ar": "child. طفل. طفل واحد، طفلين. عندهم طفل واحد. child. دورك.", "gap": 5000},
+
+    {"sp": "M", "en": "Young. Young is not old. My sister is young. Young. Your turn.", "ar": "young. صغير في السن، مش كبير. أختي صغيرة. young. دورك.", "gap": 5000},
+
+    {"sp": "D", "en": "Older. Older brother, older sister. My older brother lives in Cairo. Older. Your turn.", "ar": "older. أكبر. أخوي الكبير ساكن في القاهرة. older. دورك.", "gap": 6000},
+
+    {"sp": "M", "en": "Now, a small grammar lesson. Two words: have got. In English we say, I have got. When we speak fast, we say, I've got.", "ar": "توا، درس صغير في القاعدة. كلمتين: have got. بالإنجليزي نقولوا I have got. وكي نحكوا بالخف نقولوا I've got.", "gap": 700},
+    {"sp": "D", "en": "I've got two brothers. I've got two brothers. Your turn.", "ar": "عندي أخوين. I've got two brothers. دورك.", "gap": 6000},
+    {"sp": "M", "en": "She's got a big family. She's got a big family. Your turn.", "ar": "عندها عائلة كبيرة. She's got a big family. دورك.", "gap": 6000},
+    {"sp": "D", "en": "We've got a car. We've got a car. Your turn.", "ar": "عندنا عربية. We've got a car. دورك.", "gap": 6000},
+
+    {"sp": "M", "en": "Good. Now, the negative. I have not got. When we speak fast, we say, I haven't got.", "ar": "باهي. توا النفي. I have not got. وكي نحكوا بالخف نقولوا I haven't got.", "gap": 600},
+    {"sp": "D", "en": "I haven't got a car. I haven't got a car. Your turn.", "ar": "ما عنديش عربية. I haven't got a car. دورك.", "gap": 6000},
+    {"sp": "M", "en": "He hasn't got any brothers. He hasn't got any brothers. Your turn.", "ar": "ما عندوش خوان. He hasn't got any brothers. دورك.", "gap": 6000},
+    {"sp": "D", "en": "We haven't got time today. We haven't got time today. Your turn.", "ar": "ما عندناش وقت اليوم. We haven't got time today. دورك.", "gap": 6000},
+
+    {"sp": "M", "en": "And the question. Listen. Have you got a sister? Have you got a sister? Your turn.", "ar": "والسؤال. اسمع. عندك أخت؟ Have you got a sister? دورك.", "gap": 6000},
+    {"sp": "D", "en": "Two answers. Yes, I have. No, I haven't. Yes, I have. No, I haven't. Your turn.", "ar": "جوابين. أي، عندي. لا، ما عنديش. Yes, I have. No, I haven't. دورك.", "gap": 6000},
+    {"sp": "M", "en": "One more. Has she got a brother? Has she got a brother? Your turn.", "ar": "واحد زايد. عندها أخ؟ Has she got a brother? دورك.", "gap": 6000},
+
+    {"sp": "D", "en": "Now, a short conversation. Two people meet. Maya is Anna. I am Sam.", "ar": "توا، حوار قصير. شخصين يتلاقوا. مايا هي آنا، وأنا سام.", "gap": 700},
+    {"sp": "M", "en": "Hi, Sam. Have you got any brothers or sisters?", "ar": "هلا سام. عندك خوان ولا خوات؟", "gap": 800},
+    {"sp": "D", "en": "I've got two brothers, but I haven't got any sisters.", "ar": "عندي أخوين، بس ما عنديش خوات.", "gap": 800},
+    {"sp": "M", "en": "Is your older brother married?", "ar": "أخوك الكبير متزوج؟", "gap": 800},
+    {"sp": "D", "en": "Yes, he is. He's got a baby girl.", "ar": "أي. عنده بيبي بنت.", "gap": 800},
+    {"sp": "M", "en": "Nice. And you? Are you married?", "ar": "حلو. وانت؟ متزوج؟", "gap": 800},
+    {"sp": "D", "en": "No, I'm single. And you?", "ar": "لا، أنا عازب. وانت؟", "gap": 800},
+    {"sp": "M", "en": "I'm married. I've got one child. A boy. He's young.", "ar": "أنا متزوجة. عندي طفل واحد. ولد. صغير.", "gap": 900},
+
+    {"sp": "D", "en": "Now we do it again. This time, after every line, you repeat. Ready?", "ar": "توا نعيدوها. هالمرة، بعد كل جملة، تعيد وراي. واجد؟", "gap": 900},
+    {"sp": "M", "en": "Hi, Sam. Have you got any brothers or sisters?", "ar": "هلا سام. عندك خوان ولا خوات؟", "gap": 7000},
+    {"sp": "D", "en": "I've got two brothers, but I haven't got any sisters.", "ar": "عندي أخوين، بس ما عنديش خوات.", "gap": 7000},
+    {"sp": "M", "en": "Is your older brother married?", "ar": "أخوك الكبير متزوج؟", "gap": 7000},
+    {"sp": "D", "en": "Yes, he is. He's got a baby girl.", "ar": "أي. عنده بيبي بنت.", "gap": 7000},
+    {"sp": "M", "en": "Nice. And you? Are you married?", "ar": "حلو. وانت؟ متزوج؟", "gap": 7000},
+    {"sp": "D", "en": "No, I'm single. And you?", "ar": "لا، أنا عازب. وانت؟", "gap": 7000},
+    {"sp": "M", "en": "I'm married. I've got one child. A boy. He's young.", "ar": "أنا متزوجة. عندي طفل واحد. ولد. صغير.", "gap": 8000},
+
+    {"sp": "D", "en": "Now, listen. I speak about my family. Do not read. Just listen.", "ar": "توا اسمع. نحكي على عائلتي. ما تقراش. اسمع بس.", "gap": 900},
+    {"sp": "D", "en": "I've got two brothers and one sister. My older brother is married. He's got a baby girl. My sister is young. She hasn't got any children. We've got a big family. We haven't got a big house, but we are happy.", "ar": "عندي أخوين وأخت. أخوي الكبير متزوج. عنده بيبي بنت. أختي صغيرة. ما عندهاش دراري. عندنا عائلة كبيرة. ما عندناش بيت كبير، بس احنا مبسوطين.", "gap": 1200},
+    {"sp": "M", "en": "Three questions. How many brothers has he got?", "ar": "ثلاثة أسئلة. قداش عندو خوان؟", "gap": 2500},
+    {"sp": "D", "en": "Two. He's got two brothers.", "ar": "اثنين. عندو أخوين.", "gap": 900},
+    {"sp": "M", "en": "Is his older brother married?", "ar": "أخوه الكبير متزوج؟", "gap": 2500},
+    {"sp": "D", "en": "Yes, he is. He's got a baby girl.", "ar": "أي. عنده بيبي بنت.", "gap": 900},
+    {"sp": "M", "en": "Has his sister got any children?", "ar": "أخته عندها دراري؟", "gap": 2500},
+    {"sp": "D", "en": "No, she hasn't. She is young.", "ar": "لا، ما عندهاش. هي صغيرة.", "gap": 900},
+
+    {"sp": "M", "en": "That is all for today. Eight words, and one small rule: I've got, I haven't got, have you got.", "ar": "هذا كل شي اليوم. ثمانية كلمات، وقاعدة صغيرة: I've got و I haven't got و have you got.", "gap": 700},
+    {"sp": "D", "en": "Your homework: say five sentences about your family. Out loud. Not in your head.", "ar": "واجبك: قول خمس جمل على عائلتك. بصوت عالي. مش في بالك.", "gap": 700},
+    {"sp": "M", "en": "Now go back to lesson one, in the app. Read the words, and do the questions.", "ar": "توا ارجع لدرس واحد في التطبيق. اقرا الكلمات، ودير الأسئلة.", "gap": 700},
+    {"sp": "D", "en": "Thank you for listening. See you in the next episode.", "ar": "شكراً على الاستماع. نتلاقوا في الحلقة الجاية.", "gap": 400}
+  ]
+}

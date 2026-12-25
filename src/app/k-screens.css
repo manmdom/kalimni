@@ -204,3 +204,40 @@
 .mw-en{font-size:14px;font-weight:700;color:#b3261e}
 .mw-ar{font-size:12px;color:#7a3b31}
 .mw-rep{font-size:10px;color:#b3261e}
+
+/* ===== مكتبة البودكاست: حلقات من إنتاج كَلِّمْني ===== */
+.k-pods .pod-levels{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
+.k-pods .pod-levels .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:11.5px;cursor:pointer;color:var(--ink);font-family:inherit}
+.k-pods .pod-levels .chip b{font-size:9.5px;color:var(--muted);margin-inline-start:3px}
+.k-pods .pod-levels .chip.active{background:var(--soft);border-color:#e2dfff;color:var(--primary);font-weight:600}
+.k-pods .pod-mine{font-size:10.5px;color:var(--primary);margin:0 0 10px;font-weight:600}
+.k-pods .pod-note{font-size:11.5px;color:var(--muted);margin:0 0 14px;line-height:1.8}
+.k-pods .pod-list{display:grid;gap:12px}
+.k-pods .pod-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:box-shadow .2s}
+.k-pods .pod-card.open{box-shadow:0 14px 30px rgba(30,40,80,.08)}
+.k-pods .pod-head{display:flex;align-items:center;gap:10px;width:100%;padding:10px;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-align:start}
+.k-pods .pod-cover{width:72px;height:72px;border-radius:12px;object-fit:cover;flex:0 0 auto;background:var(--soft)}
+.k-pods .pod-title{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.k-pods .pod-title b{font-size:13.5px;font-weight:700;line-height:1.35}
+.k-pods .pod-title small{font-size:10.5px;color:var(--muted)}
+.k-pods .pod-title .tag{align-self:flex-start;font-size:9px;border-radius:999px;padding:2px 8px;background:var(--soft);color:#6259d4}
+.k-pods .pod-toggle{font-size:20px;line-height:1;color:var(--primary);width:22px;text-align:center;flex:0 0 auto}
+.k-pods .pod-body{padding:0 12px 14px}
+.k-pods .pod-what{font-size:11.5px;color:var(--muted);line-height:1.85;margin:0 0 10px}
+.k-pods .pod-player{display:flex;align-items:center;gap:10px}
+.k-pods .pod-play{width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;border:0;display:grid;place-items:center;flex:0 0 auto;cursor:pointer}
+.k-pods .pod-bar{flex:1;height:6px;border-radius:999px;background:var(--soft);position:relative;cursor:pointer}
+.k-pods .pod-bar i{position:absolute;inset-inline-start:0;top:0;bottom:0;border-radius:999px;background:var(--primary)}
+.k-pods .pod-time{font-size:9.5px;color:var(--muted);flex:0 0 auto}
+.k-pods .pod-tx-toggle{margin-top:12px;background:none;border:0;color:var(--primary);font-size:11.5px;font-weight:700;padding:0;cursor:pointer;font-family:inherit}
+.k-pods .pod-lines{margin-top:8px;display:grid;gap:2px}
+.k-pods .pod-sec{font-size:10.5px;font-weight:700;color:var(--primary);margin:12px 0 4px}
+.k-pods .pod-line{display:flex;flex-direction:column;gap:2px;width:100%;text-align:start;background:none;border:0;padding:6px 8px;border-radius:10px;cursor:pointer;color:inherit;font-family:inherit}
+.k-pods .pod-line.on{background:var(--soft)}
+.k-pods .pod-who{font-size:9px;color:var(--muted)}
+.k-pods .pod-en{font-size:12.5px;text-align:left;direction:ltr}
+.k-pods .pod-ar{font-size:11px;color:var(--muted)}
+.k-pods .page-heading{margin:2px 0 16px}
+.k-pods .page-heading h1{font-size:22px;margin:0 0 4px;font-weight:700;letter-spacing:-.2px}
+.k-pods .page-heading p{margin:0;font-size:12px;color:var(--muted);line-height:1.7}
+.pod-cta{margin-top:10px;width:100%}

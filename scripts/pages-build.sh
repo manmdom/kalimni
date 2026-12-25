@@ -19,6 +19,9 @@ done || true
 # the clips and pdfs are served from the root of the deployment, not from the repo
 rm -rf out/audio
 cp -r audio out/audio
+# podcast episodes stream from the site, never from the APK bundle
+rm -rf out/podcast
+cp -r podcast out/podcast
 node -e "
 const fs=require('fs');
 const m='out/manifest.webmanifest';

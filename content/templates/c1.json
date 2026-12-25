@@ -16,7 +16,7 @@
      "you": "It's not that I don't want to, it's just that I'm busy.",
      "them": "I understand, no pressure.",
      "arYou": "ماشي إني ما نبيش، بس أنا مشغول.",
-     "arThem": "فاهمك، مافيس ضغط."
+     "arThem": "فاهمك، مافيش ضغط."
     },
     {
      "where": "في الشغل",
@@ -172,14 +172,14 @@
    "title": "على حد علمي",
    "frame": "As far as I can tell, ___.",
    "sentence": "As far as I can tell, nothing is missing.",
-   "ar": "على حد علمي، مافيس حاجة ناقصة.",
+   "ar": "على حد علمي، مافيش حاجة ناقصة.",
    "why": "«As far as I can tell» = على حد علمي/على ما يبان لي. تحمي بيه نفسك من الجزم بحاجة ما تأكدتش منها.",
    "situations": [
     {
      "where": "في الشغل",
      "you": "As far as I can tell, nothing is missing.",
      "them": "Let's double-check anyway.",
-     "arYou": "على حد علمي، مافيس حاجة ناقصة.",
+     "arYou": "على حد علمي، مافيش حاجة ناقصة.",
      "arThem": "نتأكدوا على كل حال."
     },
     {
@@ -826,7 +826,7 @@
   {
    "id": "c1-21",
    "title": "مسألة توقيت",
-   "frame": "It's more a question of ___ than ___.",
+   "frame": "It's more a question of timing than ___.",
    "sentence": "It's more a question of timing than money.",
    "ar": "المسألة مسألة توقيت أكثر من فلوس.",
    "why": "«more a question of X than Y» = مسألة X أكثر من Y. تفصل بين سببين وتحدّد الأهم.",
@@ -866,49 +866,49 @@
   },
   {
    "id": "c1-22",
-   "title": "مافيس فايدة",
+   "title": "مافيش فايدة",
    "frame": "There's no point in ___ing about it.",
    "sentence": "There's no point in arguing about it.",
-   "ar": "مافيس فايدة نتجادلوا عليها.",
-   "why": "«There's no point in» + فعل بـ-ing = مافيس فايدة. تقفل نقاش ما يوصلش لحل.",
+   "ar": "مافيش فايدة نتجادلوا عليها.",
+   "why": "«There's no point in» + فعل بـ-ing = مافيش فايدة. تقفل نقاش ما يوصلش لحل.",
    "situations": [
     {
      "where": "في الاجتماع",
      "you": "There's no point in arguing about it.",
      "them": "Agreed, let's move on.",
-     "arYou": "مافيس فايدة نتجادلوا عليها.",
+     "arYou": "مافيش فايدة نتجادلوا عليها.",
      "arThem": "متفقين، خلّينا نكمّلوا."
     },
     {
      "where": "مع صاحبك",
      "you": "There's no point in worrying about it now.",
      "them": "You're right.",
-     "arYou": "مافيس فايدة نقلقوا عليها تو.",
+     "arYou": "مافيش فايدة نقلقوا عليها تو.",
      "arThem": "معاك حق."
     },
     {
      "where": "في الشغل",
      "you": "There's no point in blaming each other.",
      "them": "Let's fix the process.",
-     "arYou": "مافيس فايدة نلوموا بعضنا.",
+     "arYou": "مافيش فايدة نلوموا بعضنا.",
      "arThem": "نصلّحوا الطريقة."
     }
    ],
    "swaps": [
     {
      "en": "There's no point in worrying about it now.",
-     "ar": "مافيس فايدة نقلقوا عليها تو."
+     "ar": "مافيش فايدة نقلقوا عليها تو."
     },
     {
      "en": "There's no point in blaming each other.",
-     "ar": "مافيس فايدة نلوموا بعضنا."
+     "ar": "مافيش فايدة نلوموا بعضنا."
     }
    ]
   },
   {
    "id": "c1-23",
    "title": "نفضّل نستنى",
-   "frame": "I'd sooner ___ than ___.",
+   "frame": "I'd sooner wait than ___.",
    "sentence": "I'd sooner wait than risk it.",
    "ar": "نفضّل نستنى على ما نخاطر.",
    "why": "«I'd sooner X than Y» = نفضّل X على Y. مقارنة بين خيارين، الفعل في المصدر بلا to.",
@@ -1137,7 +1137,7 @@
      "you": "Let's cross that bridge when we come to it.",
      "them": "You're right, no need to worry now.",
      "arYou": "كي نوصلوا للجسر، نعدّيوه.",
-     "arThem": "معاك حق، مافيس داعي نقلقوا تو."
+     "arThem": "معاك حق، مافيش داعي نقلقوا تو."
     }
    ],
    "swaps": [
@@ -1146,7 +1146,7 @@
      "ar": "كي نوصلوا للجسر نعدّيوه، العقد مازال ما تمضاش."
     },
     {
-     "en": "Let's cross that bridge when we come to it.",
+     "en": "We'll cross that bridge when we come to it.",
      "ar": "كي نوصلوا للجسر، نعدّيوه."
     }
    ]
@@ -1211,7 +1211,7 @@
      "where": "مع صاحبك",
      "you": "Let's leave it at that, no need to argue.",
      "them": "Fine by me.",
-     "arYou": "خلّينا نخلّيوها هكي، مافيس داعي نتجادلوا.",
+     "arYou": "خلّينا نخلّيوها هكي، مافيش داعي نتجادلوا.",
      "arThem": "يمشي معايا."
     },
     {
@@ -1225,7 +1225,7 @@
    "swaps": [
     {
      "en": "Let's leave it at that, no need to argue.",
-     "ar": "خلّينا نخلّيوها هكي، مافيس داعي نتجادلوا."
+     "ar": "خلّينا نخلّيوها هكي، مافيش داعي نتجادلوا."
     },
     {
      "en": "Let's leave it at that and talk next week.",
@@ -1283,7 +1283,6 @@
     "name": "التفاوض المتقدّم: deal-breaker / assurances / under no obligation",
     "body": "«That's a deal-breaker» = خط أحمر، «I'd want assurances that…» = نبي ضمانات، «We're under no obligation to…» = ماشي مجبورين. هذي لغة تثبّت بيها موقعك.",
     "lessons": [
-     "c1-14",
      "c1-15",
      "c1-16",
      "c1-17"

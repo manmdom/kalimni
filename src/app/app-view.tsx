@@ -301,7 +301,7 @@ if(tab==='learn')return <>
 
 <button className="k-jomal-banner" onClick={()=>setTab('jomal')}>
   <span className="k-jomal-icon"><Languages size={18}/></span>
-  <span className="k-jomal-copy"><b>مسار الجمل — المنهج الجديد</b><small>30 جملة جاهزة في مستوى A1: تسمعها، تقولها، ونحكموا على نطقك. جرّبه وقولنا رأيك.</small></span>
+  <span className="k-jomal-copy"><b>مسار الجمل — المنهج الجديد</b><small>30 جملة جاهزة في مستوى A0: تسمعها، تقولها، ونحكموا على نطقك. جرّبه وقولنا رأيك.</small></span>
   <ArrowLeft size={16}/>
 </button>
 
@@ -450,7 +450,7 @@ if(tab==='achievements')return <>
     const pending=!!(st&&st.allLessons&&!st.eligible&&!earned);
     return <button key={lv.id} className={'k-lvl-badge '+(earned?'earned':'')}
       onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}>
-      <span>{earned?<Trophy size={18}/>:<Star size={18}/>}</span><b>{lv.id}</b>
+      <span className="k-lvl-art"><img src={BASE+'/badges/'+lv.id.toLowerCase()+'.webp'} alt="" width={34} height={64} loading="lazy"/></span><b>{lv.id}</b>
       <small>{earned?'شهادة':(pending?'باقي الواجبات':'مازال')}</small>
     </button>;
   })}

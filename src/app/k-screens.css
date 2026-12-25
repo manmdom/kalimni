@@ -125,6 +125,8 @@
   font-family:inherit;color:var(--ink);cursor:pointer;opacity:.6}
 .k-lvl-badge.earned{opacity:1;background:#fffdf6;border-color:#f2e4b9}
 .k-lvl-badge span{display:block;font-size:20px}
+.k-lvl-badge span.k-lvl-art{height:64px;line-height:0;margin:0 auto 2px}
+.k-lvl-badge span.k-lvl-art img{height:64px;width:auto;display:block;margin:0 auto}
 .k-lvl-badge b{display:block;font:700 11px Inter;margin-top:3px}
 .k-lvl-badge small{display:block;font-size:9px;color:var(--muted)}
 .k-section-title{font-size:14px;font-weight:700;margin:16px 0 10px}

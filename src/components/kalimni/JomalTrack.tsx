@@ -302,12 +302,20 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
   const [step,setStep]=useState(0);
   const [typed,setTyped]=useState('');
   const [built,setBuilt]=useState('');
+  // بعض الـswaps جملة كاملة على صياغة ثانية، ماشي كلمة تتكبّ في الفراغ.
+  // نخزّنوها في full باش المتعلم ما يشوفش «___» ولا جملة مركّبة غلط.
+  const [full,setFull]=useState('');
   const hasSlot=lesson.frame.indexOf('___')>=0;
   const steps=['الجملة','شنو تقول بيها','وين تستعملها','قولها','بدّلها'];
-  const builtSentence=hasSlot?lesson.frame.replace('___',built||'___'):built;
+  const fPre=hasSlot?lesson.frame.split('___')[0]:'';
+  const fSuf=hasSlot?(lesson.frame.split('___')[1]||''):'';
+  const followsFrame=(en:string)=>!!fPre.trim()&&en.toLowerCase().indexOf(fPre.trim().toLowerCase())===0;
+  const fillOf=(en:string)=>en.replace(fPre,'').replace(fSuf,'').replace(/[.,!?]/g,'').trim();
+  const builtSentence=full?full:(hasSlot?(built?lesson.frame.replace('___',built):lesson.frame):built);
   const build=()=>{
     const w=typed.trim().replace(/[^A-Za-z'\- ]/g,'');
     if(!w)return;
+    setFull('');
     setBuilt(w.replace(/^./,c=>c.toUpperCase()));
   };
   return <div className="jm-lesson">
@@ -368,13 +376,13 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
           <b dir="ltr">{lesson.frame}</b>
         </div>
         <div className="jm-swaps">
-          {lesson.swaps.map((w,i)=><button type="button" key={i} onClick={()=>{setTyped(w.en.replace(lesson.frame.split('___')[0],'').replace(lesson.frame.split('___')[1]||'','').replace(/[.,!?]/g,'').trim());setBuilt('')}}>
+          {lesson.swaps.map((w,i)=><button type="button" key={i} className={full===w.en?'on':''} onClick={()=>{if(followsFrame(w.en)){setFull('');setTyped(fillOf(w.en));setBuilt('')}else{setBuilt('');setTyped('');setFull(w.en)}}}>
             <span dir="ltr">{w.en}</span><small>{w.ar}</small>
           </button>)}
         </div>
         <input className="prod-input" dir="ltr" lang="en" value={typed} placeholder="اكتب كلمتك هنا"
-          autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={e=>{setTyped(e.target.value);setBuilt('')}}/>
-        {!built&&<div className="jm-actions"><button type="button" className="primary-btn full" disabled={!/^[A-Za-z][A-Za-z'\- ]{0,24}$/.test(typed.trim())} onClick={build}>ركّب الجملة <Check size={16}/></button></div>}
+          autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={e=>{setTyped(e.target.value);setBuilt('');setFull('')}}/>
+        {!built&&!full&&<div className="jm-actions"><button type="button" className="primary-btn full" disabled={!/^[A-Za-z'\-][A-Za-z'\- ]{0,59}$/.test(typed.trim())} onClick={build}>ركّب الجملة <Check size={16}/></button></div>}
       </>:<>
         <div className="jm-swaps">
           {lesson.swaps.map((w,i)=><button type="button" key={i} className={built===w.en?'on':''} onClick={()=>setBuilt(w.en)}>
@@ -382,7 +390,7 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
           </button>)}
         </div>
       </>}
-      {built&&<SayStep target={builtSentence} speak={speak} lessonId={lesson.id} slot="swap"
+      {(built||full)&&<SayStep target={builtSentence} speak={speak} lessonId={lesson.id} slot="swap"
         heading="قول جملتك انت — نفس الفحص." onWeak={onWeak}
         onPass={()=>onDone()}/>}
     </div>}

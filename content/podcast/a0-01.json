@@ -1,20 +1,20 @@
 {
   "id": "a0-01",
   "level": "A0",
-  "topic": "أهلاً وسهلاً",
-  "title": "Hello and Good Morning",
-  "titleAr": "أهلاً وسهلاً",
+  "topic": "أسماء الحروف وأصواتها، والمتحرك والساكن",
+  "title": "الحروف: اسم وصوت",
+  "titleAr": "الحروف: اسم وصوت",
   "lessons": [
-    "أهلاً وسهلاً"
+    "الحروف: اسم وصوت"
   ],
-  "what": "تسمع التحيات الثلاث حسب الوقت، وتتعلم «How are you؟» والرد عليها، وتسمع أول محادثة كاملة وتكرر وراها.",
+  "what": "حلقة درس «الحروف: اسم وصوت»: أسماء الحروف وأصواتها، والمتحرك والساكن. تسمع كلمات الدرس، وقاعدته، وحواره، وتكرر وراك جملة جملة.",
   "voices": {
     "M": "en-US-JennyNeural",
     "D": "en-US-GuyNeural"
   },
   "rate": "+0%",
   "image": "podcast/a0-01.jpg",
-  "motif": "greeting",
+  "motif": "letters",
   "sections": [
     {
       "at": 0,
@@ -22,467 +22,557 @@
     },
     {
       "at": 4,
-      "ar": "ثلاث تحيات حسب الوقت"
+      "ar": "ثلاثة أسئلة"
     },
     {
-      "at": 12,
-      "ar": "كيف حالك؟ والرد"
+      "at": 8,
+      "ar": "الكلمات"
     },
     {
-      "at": 19,
-      "ar": "محادثة: أول لقاء"
+      "at": 25,
+      "ar": "كرر الكلمات"
     },
     {
-      "at": 27,
+      "at": 50,
+      "ar": "القاعدة"
+    },
+    {
+      "at": 55,
+      "ar": "حوار"
+    },
+    {
+      "at": 60,
+      "ar": "عاود الحوار"
+    },
+    {
+      "at": 63,
       "ar": "كرر وراي"
     },
     {
-      "at": 35,
+      "at": 76,
       "ar": "استماع"
     },
     {
-      "at": 40,
-      "ar": "مراجعة سريعة"
+      "at": 80,
+      "ar": "مراجعة"
     }
   ],
   "lines": [
     {
       "sp": "M",
-      "en": "Hello. Welcome to Kalimni podcast. This is the first episode for level A0.",
-      "ar": "هلا. هلا بيك في بودكاست كَلِّمْني. هاي أول حلقة لمستوى A0.",
+      "en": "Hello, and welcome to Kalimni podcast. This is level A0, episode 1.",
+      "ar": "هلا بيك في بودكاست كَلِّمْني. هذا مستوى A0، الحلقة رقم 1.",
       "gap": 600
     },
     {
       "sp": "D",
-      "en": "Today we learn three greetings, one question, and one answer.",
-      "ar": "اليوم نتعلموا ثلاث تحيات، وسؤال واحد، وجواب واحد.",
+      "en": "Today we take one lesson, and we listen to it slowly, then faster.",
+      "ar": "اليوم ناخذوا درس واحد: الحروف: اسم وصوت. نسمعوه على راحتنا، بعدين بسرعة طبيعية.",
       "gap": 500
     },
     {
       "sp": "M",
-      "en": "We speak clearly. We use short sentences. When I say, your turn, you repeat.",
-      "ar": "نحكوا بوضوح. نستعملوا جمل قصيرة. وكي نقول: دورك، تعيد ورايا.",
+      "en": "Every word comes from your lesson. Nothing new, nothing extra.",
+      "ar": "كل كلمة من درسك. مافيش حاجة جديدة، ومافيش زيادة.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "Listen, repeat after me, and answer. Ready?",
+      "ar": "اسمع، عاود ورايا، وجاوب. جاهز؟",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "First, three small questions. Just think about them.",
+      "ar": "أول حاجة، ثلاثة أسئلة صغار. فكّر فيهم بس.",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Do you know the words of this lesson?",
+      "ar": "تعرف كلمات هذا الدرس؟ الحروف: اسم وصوت؟",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "And can you say one sentence with them?",
+      "ar": "وتقدر تقول جملة وحدة بيهم؟",
+      "gap": 800
+    },
+    {
+      "sp": "M",
+      "en": "We come back to these questions at the end.",
+      "ar": "نرجعولهم في الآخر.",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "Now the words of the lesson. 8 words, one by one.",
+      "ar": "توا كلمات الدرس. 8 كلمات، وحدة وحدة.",
       "gap": 600
     },
     {
       "sp": "D",
-      "en": "Ready? Let's start.",
-      "ar": "جاهز؟ يلا نبدوا.",
-      "gap": 900
-    },
-    {
-      "sp": "M",
-      "en": "First, three greetings. Listen. Good morning.",
-      "ar": "أول حاجة، ثلاث تحيات. اسمع. صباح الخير.",
-      "gap": 900
-    },
-    {
-      "sp": "D",
-      "en": "Good morning is for the morning. From the sun to twelve o'clock. Good morning.",
-      "ar": "«Good morning» للصبح، من طلوع الشمس حتى اثنعش. Good morning.",
+      "en": "Word one: letter.",
+      "ar": "الكلمة الأولى: letter، يعني حرف.",
       "gap": 500
     },
     {
       "sp": "M",
-      "en": "Good morning. Your turn.",
-      "ar": "Good morning. دورك.",
-      "gap": 9000
+      "en": "The letter B is easy.",
+      "ar": "الحرف «B» سهل.",
+      "gap": 700
     },
     {
       "sp": "D",
-      "en": "Good afternoon. After twelve o'clock. Good afternoon.",
-      "ar": "«Good afternoon» بعد اثنعش. Good afternoon.",
+      "en": "Word two: alphabet.",
+      "ar": "الكلمة الثانية: alphabet، يعني الأبجدية.",
       "gap": 500
     },
     {
       "sp": "M",
-      "en": "Good afternoon. Your turn.",
-      "ar": "Good afternoon. دورك.",
-      "gap": 9000
+      "en": "The English alphabet has 26 letters.",
+      "ar": "الأبجدية الإنجليزية فيها 26 حرفاً.",
+      "gap": 700
     },
     {
       "sp": "D",
-      "en": "Good evening. In the evening, after the afternoon. Good evening.",
-      "ar": "«Good evening» في الليل، بعد العصر. Good evening.",
+      "en": "Word three: vowel.",
+      "ar": "الكلمة الثالثة: vowel، يعني حرف متحرك.",
       "gap": 500
     },
     {
       "sp": "M",
-      "en": "Good evening. Your turn.",
-      "ar": "Good evening. دورك.",
-      "gap": 9000
+      "en": "A, E, I, O and U are vowels.",
+      "ar": "«A» و«E» و«I» و«O» و«U» حروف متحركة.",
+      "gap": 700
     },
     {
       "sp": "D",
-      "en": "Three greetings. Good morning, good afternoon, good evening. Your turn.",
-      "ar": "ثلاث تحيات: Good morning, good afternoon, good evening. دورك.",
-      "gap": 10500
-    },
-    {
-      "sp": "M",
-      "en": "Before the question, eight words from the lesson. Listen and repeat.",
-      "ar": "قبل السؤال، ثمانية كلمات من الدرس. اسمع وعيد.",
-      "gap": 800
-    },
-    {
-      "sp": "D",
-      "en": "Hello. Hello, my name is Ali. Hello. Your turn.",
-      "ar": "«hello»: أهلاً. أهلاً، اسمي علي. hello. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "M",
-      "en": "Thanks. Thanks for your help. Thanks. Your turn.",
-      "ar": "«thanks»: شكراً. شكراً على مساعدتك. thanks. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "D",
-      "en": "Meet. Nice to meet you. Meet. Your turn.",
-      "ar": "«meet»: يقابل. تشرفت بمعرفتك. meet. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "M",
-      "en": "See you. See you later. See you. Your turn.",
-      "ar": "«see you»: نشوفك. نشوفك بعدين. see you. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "D",
-      "en": "Fine. I'm fine. Fine. Your turn.",
-      "ar": "«fine»: بخير. أنا بخير. fine. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "M",
-      "en": "Goodbye. Goodbye, teacher. Goodbye. Your turn.",
-      "ar": "«goodbye»: مع السلامة. مع السلامة يا أستاذ. goodbye. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "M",
-      "en": "Now, one question. How are you?",
-      "ar": "توا، سؤال واحد: كيف حالك؟",
-      "gap": 800
-    },
-    {
-      "sp": "D",
-      "en": "How are you? Your turn.",
-      "ar": "How are you? دورك.",
-      "gap": 9000
-    },
-    {
-      "sp": "M",
-      "en": "Two answers. I'm fine, thank you. Or: not bad, thanks.",
-      "ar": "جوابين: «أنا بخير، شكراً»، ولا «ما بأس، شكراً».",
+      "en": "Word four: consonant.",
+      "ar": "الكلمة الرابعة: consonant، يعني حرف ساكن.",
       "gap": 500
     },
     {
-      "sp": "D",
-      "en": "I'm fine, thank you. Your turn.",
-      "ar": "I'm fine, thank you. دورك.",
-      "gap": 9000
-    },
-    {
       "sp": "M",
-      "en": "Not bad, thanks. Your turn.",
-      "ar": "Not bad, thanks. دورك.",
-      "gap": 9000
-    },
-    {
-      "sp": "D",
-      "en": "And you? Always ask: and you? Your turn.",
-      "ar": "و«وانت؟» — دايماً اسأل: and you? دورك.",
-      "gap": 9000
-    },
-    {
-      "sp": "M",
-      "en": "Now, a short conversation. Two people meet in the morning. I am Nadia. Daniel is Sami.",
-      "ar": "توا، محادثة قصيرة. زوز ناس يتلاقوا الصبح. أنا نادية، ودانيال هو سامي.",
-      "gap": 800
-    },
-    {
-      "sp": "D",
-      "en": "Good morning.",
-      "ar": "صباح الخير.",
-      "gap": 700
-    },
-    {
-      "sp": "M",
-      "en": "Good morning. I'm Nadia.",
-      "ar": "صباح الخير. أنا نادية.",
+      "en": "B and C are consonants.",
+      "ar": "«B» و«C» حروف سواكن.",
       "gap": 700
     },
     {
       "sp": "D",
-      "en": "Nice to meet you.",
-      "ar": "تشرفت بمعرفتك.",
-      "gap": 700
+      "en": "Word five: sound.",
+      "ar": "الكلمة الخامسة: sound، يعني صوت.",
+      "gap": 500
     },
     {
       "sp": "M",
-      "en": "Nice to meet you too. How are you?",
-      "ar": "حتى أنا. كيف حالك؟",
-      "gap": 700
-    },
-    {
-      "sp": "D",
-      "en": "I'm fine, thanks. And you?",
-      "ar": "أنا بخير، شكراً. وانت؟",
-      "gap": 700
-    },
-    {
-      "sp": "M",
-      "en": "Not bad, thank you. Goodbye.",
-      "ar": "ما بأس، شكراً. مع السلامة.",
+      "en": "The sound of B is \"b\".",
+      "ar": "صوت «B» هو /b/.",
       "gap": 700
     },
     {
       "sp": "D",
-      "en": "Goodbye. See you tomorrow.",
-      "ar": "مع السلامة. نشوفك بكرة.",
-      "gap": 900
-    },
-    {
-      "sp": "D",
-      "en": "Again. This time, after every line, you repeat. Ready?",
-      "ar": "مرة ثانية. هالمرة، بعد كل جملة، تعيد ورايا. جاهز؟",
-      "gap": 900
+      "en": "Word six: syllable.",
+      "ar": "الكلمة السادسة: syllable، يعني مقطع.",
+      "gap": 500
     },
     {
       "sp": "M",
-      "en": "Good morning. I'm Nadia.",
-      "ar": "صباح الخير. أنا نادية.",
-      "gap": 10000
+      "en": "The word \"letter\" has two syllables.",
+      "ar": "كلمة «letter» فيها زوز مقاطع.",
+      "gap": 700
     },
     {
       "sp": "D",
-      "en": "Nice to meet you.",
-      "ar": "تشرفت بمعرفتك.",
-      "gap": 10000
+      "en": "Word seven: silent.",
+      "ar": "الكلمة السابعة: silent، يعني ما ينطقش.",
+      "gap": 500
     },
     {
       "sp": "M",
-      "en": "Nice to meet you too. How are you?",
-      "ar": "حتى أنا. كيف حالك؟",
-      "gap": 10000
+      "en": "The \"e\" in \"name\" is silent.",
+      "ar": "حرف «e» في «name» ما ينطقش.",
+      "gap": 700
     },
     {
       "sp": "D",
-      "en": "I'm fine, thanks. And you?",
-      "ar": "أنا بخير، شكراً. وانت؟",
-      "gap": 10000
+      "en": "Word eight: pronounce.",
+      "ar": "الكلمة الثامنة: pronounce، يعني ينطق.",
+      "gap": 500
     },
     {
       "sp": "M",
-      "en": "Not bad, thank you. Goodbye.",
-      "ar": "ما بأس، شكراً. مع السلامة.",
-      "gap": 10000
-    },
-    {
-      "sp": "D",
-      "en": "Goodbye. See you tomorrow.",
-      "ar": "مع السلامة. نشوفك بكرة.",
-      "gap": 8000
+      "en": "How do you pronounce this word?",
+      "ar": "كيف تنطق هذي الكلمة؟",
+      "gap": 700
     },
     {
       "sp": "M",
-      "en": "One more thing before we finish. Goodbye has three forms. Listen.",
-      "ar": "حاجة وحدة قبل ما نخلصوا. «مع السلامة» عندها ثلاث صيغ. اسمع.",
-      "gap": 800
-    },
-    {
-      "sp": "D",
-      "en": "Goodbye. See you tomorrow. See you later. Good night.",
-      "ar": "مع السلامة. نشوفك بكرة. نشوفك بعدين. تصبح على خير.",
+      "en": "Now say them with me. I say the word, you say it after me.",
+      "ar": "توا قولهم معايا. نقول الكلمة، وانت تقولها ورايا.",
       "gap": 600
     },
     {
-      "sp": "M",
-      "en": "See you later. Your turn.",
-      "ar": "See you later. دورك.",
-      "gap": 7000
-    },
-    {
       "sp": "D",
-      "en": "Good night. Your turn.",
-      "ar": "Good night. دورك.",
-      "gap": 7000
-    },
-    {
-      "sp": "M",
-      "en": "Now, say it with me. I say the line, you say it at the same time. Ready?",
-      "ar": "توا قولها معايا. نقول الجملة، وانت تقولها في نفس الوقت. جاهز؟",
-      "gap": 900
-    },
-    {
-      "sp": "D",
-      "en": "Good morning. How are you?",
-      "ar": "صباح الخير. كيف حالك؟",
-      "gap": 3000
-    },
-    {
-      "sp": "M",
-      "en": "I'm fine, thank you. And you?",
-      "ar": "أنا بخير، شكراً. وانت؟",
-      "gap": 3000
-    },
-    {
-      "sp": "D",
-      "en": "Nice to meet you.",
-      "ar": "تشرفت بمعرفتك.",
-      "gap": 3000
-    },
-    {
-      "sp": "M",
-      "en": "Nice to meet you too.",
-      "ar": "وأنا كذلك.",
-      "gap": 3000
-    },
-    {
-      "sp": "D",
-      "en": "Goodbye. See you tomorrow.",
-      "ar": "مع السلامة. نشوفك بكرة.",
-      "gap": 3000
-    },
-    {
-      "sp": "M",
-      "en": "Now, listen. This is not a conversation. This is one person. Do not read. Just listen.",
-      "ar": "توا اسمع. هذي مش محادثة، هذا شخص واحد. ما تقراش، اسمع بس.",
-      "gap": 900
-    },
-    {
-      "sp": "D",
-      "en": "Good morning. My name is Sami. I am fine today. Thank you. Goodbye. See you tomorrow.",
-      "ar": "صباح الخير. اسمي سامي. أنا بخير اليوم. شكراً. مع السلامة. نشوفك بكرة.",
-      "gap": 1200
-    },
-    {
-      "sp": "M",
-      "en": "One question. Is it morning or evening?",
-      "ar": "سؤال واحد: صباح ولا ليل؟",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Morning. He says good morning.",
-      "ar": "صباح. قال Good morning.",
+      "en": "letter",
+      "ar": "letter",
       "gap": 900
     },
     {
       "sp": "M",
-      "en": "Is he fine?",
-      "ar": "هو بخير؟",
-      "gap": 2500
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
     },
     {
       "sp": "D",
-      "en": "Yes. He says: I am fine, thank you.",
-      "ar": "أي. قال: أنا بخير، شكراً.",
-      "gap": 900
-    },
-    {
-      "sp": "M",
-      "en": "One more listening. A phone call. Listen for the greeting.",
-      "ar": "استماع واحد زايد. مكالمة تلفون. اسمع التحية.",
+      "en": "letter",
+      "ar": "letter",
       "gap": 900
     },
     {
       "sp": "D",
-      "en": "Hello? Good evening. This is Sami. How are you? I'm fine, thank you. Goodbye. Good night.",
-      "ar": "هلا؟ مساء الخير. أنا سامي. كيف حالك؟ أنا بخير، شكراً. مع السلامة. تصبح على خير.",
-      "gap": 1200
-    },
-    {
-      "sp": "M",
-      "en": "Is it morning or evening?",
-      "ar": "صباح ولا ليل؟",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Evening. He says good evening, and at the end, good night.",
-      "ar": "ليل. قال «مساء الخير»، وفي الآخر «تصبح على خير».",
+      "en": "alphabet",
+      "ar": "alphabet",
       "gap": 900
     },
     {
       "sp": "M",
-      "en": "Quick review. I say the word. You say the meaning in your head.",
-      "ar": "مراجعة سريعة. نقول الكلمة، وانت تقول معناها في بالك.",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "alphabet",
+      "ar": "alphabet",
       "gap": 900
     },
     {
       "sp": "D",
-      "en": "Hello.",
-      "ar": "hello",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Good morning.",
-      "ar": "good morning",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Good evening.",
-      "ar": "good evening",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Fine.",
-      "ar": "fine",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Thanks.",
-      "ar": "thanks",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "Goodbye.",
-      "ar": "goodbye",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "See you.",
-      "ar": "see you",
-      "gap": 2500
-    },
-    {
-      "sp": "D",
-      "en": "One last time, all together. Good morning. How are you? I'm fine, thank you. And you? Not bad. Goodbye. See you tomorrow.",
-      "ar": "مرة أخيرة، كلها مع بعض: صباح الخير. كيف حالك؟ أنا بخير، شكراً. وانت؟ ما بأس. مع السلامة. نشوفك بكرة.",
-      "gap": 10000
+      "en": "vowel",
+      "ar": "vowel",
+      "gap": 900
     },
     {
       "sp": "M",
-      "en": "That is all for today. Three greetings, one question, one answer.",
-      "ar": "هذا كل شي اليوم. ثلاث تحيات، وسؤال، وجواب.",
-      "gap": 700
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
     },
     {
       "sp": "D",
-      "en": "Your homework: say good morning to three people today. Out loud, in English.",
-      "ar": "واجبك: قول good morning لثلاثة ناس اليوم. بصوت عالي، بالإنجليزي.",
+      "en": "vowel",
+      "ar": "vowel",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "consonant",
+      "ar": "consonant",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "consonant",
+      "ar": "consonant",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "sound",
+      "ar": "sound",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "sound",
+      "ar": "sound",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "syllable",
+      "ar": "syllable",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "syllable",
+      "ar": "syllable",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "silent",
+      "ar": "silent",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "silent",
+      "ar": "silent",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "pronounce",
+      "ar": "pronounce",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "pronounce",
+      "ar": "pronounce",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Now the pattern of the day. Two sentences you will use a lot.",
+      "ar": "توا قاعدة اليوم. جملتين بتستعملهم هلبا.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "How many letters are in your name?",
+      "ar": "كم حرف في اسمك؟",
       "gap": 700
     },
     {
       "sp": "M",
-      "en": "Now go back to the lesson in the app, and listen again tomorrow.",
-      "ar": "توا ارجع للدرس في التطبيق، واسمع الحلقة مرة ثانية بكرة.",
+      "en": "You use it when you want to say something simple.",
+      "ar": "تستعملها كي تحب تقول حاجة بسيطة: تسأل عن عدد الحروف.",
       "gap": 700
     },
     {
       "sp": "D",
-      "en": "Thank you for listening. See you in the next episode.",
-      "ar": "شكراً على الاستماع. نتلاقوا في الحلقة الجاية.",
+      "en": "A is a vowel, and B is a consonant.",
+      "ar": "«A» متحرك، و«B» ساكن.",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "You use it when you want to say something simple.",
+      "ar": "تستعملها كي تحب تقول حاجة بسيطة: تفرّق بين المتحرك والساكن.",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Now a short dialogue. Two people, and a simple situation.",
+      "ar": "توا حوار قصير. زوز ناس، وموقف بسيط. أول حرف في اسمك.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "How many letters are in the English alphabet?",
+      "ar": "كم حرف في الأبجدية الإنجليزية؟",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Twenty-six letters.",
+      "ar": "ستة وعشرين حرفاً.",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "And how many vowels?",
+      "ar": "وكم حرف متحرك؟",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Five: a, e, i, o, u.",
+      "ar": "خمسة: «a, e, i, o, u».",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Let us say two lines of the dialogue together.",
+      "ar": "نقولوا سطرين من الحوار مع بعض.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "How many letters are in the English alphabet?",
+      "ar": "كم حرف في الأبجدية الإنجليزية؟",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Twenty-six letters.",
+      "ar": "ستة وعشرين حرفاً.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Repeat after me. Say it out loud.",
+      "ar": "دورك. عاود ورايا. قولها بصوت عالي.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "How many letters are in your name?",
+      "ar": "How many letters are in your name?",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
       "gap": 400
+    },
+    {
+      "sp": "D",
+      "en": "How many letters are in your name?",
+      "ar": "How many letters are in your name?",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "A is a vowel, and B is a consonant.",
+      "ar": "A is a vowel, and B is a consonant.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 400
+    },
+    {
+      "sp": "D",
+      "en": "A is a vowel, and B is a consonant.",
+      "ar": "A is a vowel, and B is a consonant.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "The letter B is easy.",
+      "ar": "The letter B is easy.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 400
+    },
+    {
+      "sp": "D",
+      "en": "The letter B is easy.",
+      "ar": "The letter B is easy.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "The English alphabet has 26 letters.",
+      "ar": "The English alphabet has 26 letters.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 400
+    },
+    {
+      "sp": "D",
+      "en": "The English alphabet has 26 letters.",
+      "ar": "The English alphabet has 26 letters.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Now listen. One sentence, at a normal speed.",
+      "ar": "توا اسمع. جملة وحدة، بسرعة طبيعية.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "The letter B is a consonant. The letter A is a vowel.",
+      "ar": "الحرف «B» ساكن. الحرف «A» متحرك.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "One more time.",
+      "ar": "مرة ثانية.",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "The letter B is a consonant. The letter A is a vowel.",
+      "ar": "الحرف «B» ساكن. الحرف «A» متحرك.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Quick review. Three sentences to keep from this episode.",
+      "ar": "مراجعة سريعة. ثلاث جمل تحفظهم من هذه الحلقة.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "How many letters are in your name?",
+      "ar": "How many letters are in your name?",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "A is a vowel, and B is a consonant.",
+      "ar": "A is a vowel, and B is a consonant.",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "The letter B is easy.",
+      "ar": "The letter B is easy.",
+      "gap": 800
+    },
+    {
+      "sp": "M",
+      "en": "That is the end of episode 1, level A0.",
+      "ar": "هاي نهاية الحلقة رقم 1، مستوى A0.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "Practise one sentence today, and see you next time.",
+      "ar": "تمرّن على جملة وحدة اليوم، ونتلاقوا المرة الجاية.",
+      "gap": 500
     }
   ]
 }

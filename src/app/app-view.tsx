@@ -914,7 +914,7 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
       <div className="pod-list">{eps.map(e=>{const on=!!(ep&&e.id===ep.id);return <div className={'pod-card'+(on?' open':'')} key={e.id}>
         <button className="pod-head" onClick={()=>setOpen(on?'':e.id)} aria-expanded={on}>
           <img className="pod-cover" src={BASE+'/'+e.image} alt="" width={72} height={72}/>
-          <span className="pod-title"><span className="tag">{e.level}</span><b dir="ltr">{e.title}</b><small>{e.titleAr} · {arNum(Math.round(e.dur/60))} دقيقة</small></span>
+          <span className="pod-title"><span className="tag">{e.level}</span><b dir={/[\u0600-\u06FF]/.test(e.title)?'rtl':'ltr'}>{e.title}</b><small>{e.titleAr} · {arNum(Math.round(e.dur/60))} دقيقة</small></span>
           <span className="pod-toggle">{on?'−':'+'}</span>
         </button>
         {on&&<div className="pod-body">

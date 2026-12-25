@@ -137,6 +137,70 @@ def deal_motif(img, x0, y0, color=(255, 255, 255, 42)):
     img.alpha_composite(layer)
 
 
+def letters_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """A big A and a small a: the alphabet."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    f1 = ImageFont.truetype(BOLD, 300)
+    f2 = ImageFont.truetype(BOLD, 190)
+    d.text((x0, y0 - 300), "A", font=f1, fill=color)
+    d.text((x0 + 240, y0 - 190), "a", font=f2, fill=color)
+    img.alpha_composite(layer)
+
+
+def numbers_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """1 2 3, rising."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for i, n in enumerate("123"):
+        f = ImageFont.truetype(BOLD, 120 + i * 55)
+        d.text((x0 + i * 130, y0 - (120 + i * 55) - i * 10), n, font=f, fill=color)
+    img.alpha_composite(layer)
+
+
+def food_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """A cup and a plate."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    d.ellipse([x0, y0 - 120, x0 + 300, y0 + 40], fill=color)
+    d.rounded_rectangle([x0 + 330, y0 - 200, x0 + 480, y0], radius=26, fill=color)
+    d.arc([x0 + 455, y0 - 165, x0 + 545, y0 - 70], 270, 90, fill=color, width=18)
+    img.alpha_composite(layer)
+
+
+def animals_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """Two ears and a face: an animal."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    d.ellipse([x0, y0 - 330, x0 + 320, y0], fill=color)
+    d.polygon([(x0 + 30, y0 - 250), (x0 + 90, y0 - 420), (x0 + 150, y0 - 260)], fill=color)
+    d.polygon([(x0 + 190, y0 - 260), (x0 + 250, y0 - 420), (x0 + 310, y0 - 250)], fill=color)
+    img.alpha_composite(layer)
+
+
+def weather_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """A sun behind a cloud."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    d.ellipse([x0 + 60, y0 - 330, x0 + 260, y0 - 130], fill=color)
+    for cx, cy, r in ((x0 + 110, y0 - 90, 90), (x0 + 220, y0 - 120, 110), (x0 + 330, y0 - 90, 80)):
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=color)
+    d.rectangle([x0 + 110, y0 - 90, x0 + 330, y0 + 10], fill=color)
+    img.alpha_composite(layer)
+
+
+def dots_motif(img, x0, y0, color=(255, 255, 255, 40)):
+    """A quiet grid of dots for the topics without a picture."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for r in range(3):
+        for c in range(4):
+            cx = x0 + c * 90
+            cy = y0 - r * 90
+            d.ellipse([cx - 16, cy - 16, cx + 16, cy + 16], fill=color)
+    img.alpha_composite(layer)
+
+
 def wrap(d, text, font, max_w):
     words = text.split()
     out, line = [], ""
@@ -178,6 +242,18 @@ def cover(ep, out):
         home_motif(img, int(SIZE * 0.08), int(SIZE * 0.96))
     elif motif == "deal":
         deal_motif(img, int(SIZE * 0.06), int(SIZE * 0.94))
+    elif motif == "letters":
+        letters_motif(img, int(SIZE * 0.07), int(SIZE * 0.93))
+    elif motif == "numbers":
+        numbers_motif(img, int(SIZE * 0.09), int(SIZE * 0.93))
+    elif motif == "food":
+        food_motif(img, int(SIZE * 0.07), int(SIZE * 0.95))
+    elif motif == "animals":
+        animals_motif(img, int(SIZE * 0.10), int(SIZE * 0.95))
+    elif motif == "weather":
+        weather_motif(img, int(SIZE * 0.08), int(SIZE * 0.94))
+    elif motif == "dots":
+        dots_motif(img, int(SIZE * 0.08), int(SIZE * 0.92))
 
     mascot = clean_alpha(Image.open(MASCOT))
     mh = int(SIZE * 0.66)
@@ -192,6 +268,11 @@ def cover(ep, out):
 
     # the episode's own title, wrapped, never over the mascot
     title = ep.get("title", ep["id"])
+    # PIL draws Arabic without joining the letters, so an Arabic title comes out broken:
+    # print the lesson number instead and let the card show the Arabic title.
+    import re as _re
+    if _re.search(r"[\u0600-\u06FF]", title):
+        title = "LESSON " + str(int(ep["id"].split("-")[-1]))
     size = int(SIZE * 0.088)
     while size > int(SIZE * 0.045):
         font = ImageFont.truetype(BOLD, size)

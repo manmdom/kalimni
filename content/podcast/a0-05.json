@@ -1,0 +1,488 @@
+{
+  "id": "a0-05",
+  "level": "A0",
+  "topic": "أهلاً وسهلاً",
+  "title": "Hello and Good Morning",
+  "titleAr": "أهلاً وسهلاً",
+  "lessons": [
+    "أهلاً وسهلاً"
+  ],
+  "what": "تسمع التحيات الثلاث حسب الوقت، وتتعلم «How are you؟» والرد عليها، وتسمع أول محادثة كاملة وتكرر وراها.",
+  "voices": {
+    "M": "en-US-JennyNeural",
+    "D": "en-US-GuyNeural"
+  },
+  "rate": "+0%",
+  "image": "podcast/a0-05.jpg",
+  "motif": "greeting",
+  "sections": [
+    {
+      "at": 0,
+      "ar": "البداية"
+    },
+    {
+      "at": 4,
+      "ar": "ثلاث تحيات حسب الوقت"
+    },
+    {
+      "at": 12,
+      "ar": "كيف حالك؟ والرد"
+    },
+    {
+      "at": 19,
+      "ar": "محادثة: أول لقاء"
+    },
+    {
+      "at": 27,
+      "ar": "كرر وراي"
+    },
+    {
+      "at": 35,
+      "ar": "استماع"
+    },
+    {
+      "at": 40,
+      "ar": "مراجعة سريعة"
+    }
+  ],
+  "lines": [
+    {
+      "sp": "M",
+      "en": "Hello. Welcome to Kalimni podcast. This is the first episode for level A0.",
+      "ar": "هلا. هلا بيك في بودكاست كَلِّمْني. هاي أول حلقة لمستوى A0.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "Today we learn three greetings, one question, and one answer.",
+      "ar": "اليوم نتعلموا ثلاث تحيات، وسؤال واحد، وجواب واحد.",
+      "gap": 500
+    },
+    {
+      "sp": "M",
+      "en": "We speak clearly. We use short sentences. When I say, your turn, you repeat.",
+      "ar": "نحكوا بوضوح. نستعملوا جمل قصيرة. وكي نقول: دورك، تعيد ورايا.",
+      "gap": 600
+    },
+    {
+      "sp": "D",
+      "en": "Ready? Let's start.",
+      "ar": "جاهز؟ يلا نبدوا.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "First, three greetings. Listen. Good morning.",
+      "ar": "أول حاجة، ثلاث تحيات. اسمع. صباح الخير.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "Good morning is for the morning. From the sun to twelve o'clock. Good morning.",
+      "ar": "«Good morning» للصبح، من طلوع الشمس حتى اثنعش. Good morning.",
+      "gap": 500
+    },
+    {
+      "sp": "M",
+      "en": "Good morning. Your turn.",
+      "ar": "Good morning. دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "D",
+      "en": "Good afternoon. After twelve o'clock. Good afternoon.",
+      "ar": "«Good afternoon» بعد اثنعش. Good afternoon.",
+      "gap": 500
+    },
+    {
+      "sp": "M",
+      "en": "Good afternoon. Your turn.",
+      "ar": "Good afternoon. دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "D",
+      "en": "Good evening. In the evening, after the afternoon. Good evening.",
+      "ar": "«Good evening» في الليل، بعد العصر. Good evening.",
+      "gap": 500
+    },
+    {
+      "sp": "M",
+      "en": "Good evening. Your turn.",
+      "ar": "Good evening. دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "D",
+      "en": "Three greetings. Good morning, good afternoon, good evening. Your turn.",
+      "ar": "ثلاث تحيات: Good morning, good afternoon, good evening. دورك.",
+      "gap": 10500
+    },
+    {
+      "sp": "M",
+      "en": "Before the question, eight words from the lesson. Listen and repeat.",
+      "ar": "قبل السؤال، ثمانية كلمات من الدرس. اسمع وعيد.",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "Hello. Hello, my name is Ali. Hello. Your turn.",
+      "ar": "«hello»: أهلاً. أهلاً، اسمي علي. hello. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "M",
+      "en": "Thanks. Thanks for your help. Thanks. Your turn.",
+      "ar": "«thanks»: شكراً. شكراً على مساعدتك. thanks. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "D",
+      "en": "Meet. Nice to meet you. Meet. Your turn.",
+      "ar": "«meet»: يقابل. تشرفت بمعرفتك. meet. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "M",
+      "en": "See you. See you later. See you. Your turn.",
+      "ar": "«see you»: نشوفك. نشوفك بعدين. see you. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "D",
+      "en": "Fine. I'm fine. Fine. Your turn.",
+      "ar": "«fine»: بخير. أنا بخير. fine. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "M",
+      "en": "Goodbye. Goodbye, teacher. Goodbye. Your turn.",
+      "ar": "«goodbye»: مع السلامة. مع السلامة يا أستاذ. goodbye. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "M",
+      "en": "Now, one question. How are you?",
+      "ar": "توا، سؤال واحد: كيف حالك؟",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "How are you? Your turn.",
+      "ar": "How are you? دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "M",
+      "en": "Two answers. I'm fine, thank you. Or: not bad, thanks.",
+      "ar": "جوابين: «أنا بخير، شكراً»، ولا «ما بأس، شكراً».",
+      "gap": 500
+    },
+    {
+      "sp": "D",
+      "en": "I'm fine, thank you. Your turn.",
+      "ar": "I'm fine, thank you. دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "M",
+      "en": "Not bad, thanks. Your turn.",
+      "ar": "Not bad, thanks. دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "D",
+      "en": "And you? Always ask: and you? Your turn.",
+      "ar": "و«وانت؟» — دايماً اسأل: and you? دورك.",
+      "gap": 9000
+    },
+    {
+      "sp": "M",
+      "en": "Now, a short conversation. Two people meet in the morning. I am Nadia. Daniel is Sami.",
+      "ar": "توا، محادثة قصيرة. زوز ناس يتلاقوا الصبح. أنا نادية، ودانيال هو سامي.",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "Good morning.",
+      "ar": "صباح الخير.",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Good morning. I'm Nadia.",
+      "ar": "صباح الخير. أنا نادية.",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "Nice to meet you.",
+      "ar": "تشرفت بمعرفتك.",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Nice to meet you too. How are you?",
+      "ar": "حتى أنا. كيف حالك؟",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "I'm fine, thanks. And you?",
+      "ar": "أنا بخير، شكراً. وانت؟",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Not bad, thank you. Goodbye.",
+      "ar": "ما بأس، شكراً. مع السلامة.",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "Goodbye. See you tomorrow.",
+      "ar": "مع السلامة. نشوفك بكرة.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "Again. This time, after every line, you repeat. Ready?",
+      "ar": "مرة ثانية. هالمرة، بعد كل جملة، تعيد ورايا. جاهز؟",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Good morning. I'm Nadia.",
+      "ar": "صباح الخير. أنا نادية.",
+      "gap": 10000
+    },
+    {
+      "sp": "D",
+      "en": "Nice to meet you.",
+      "ar": "تشرفت بمعرفتك.",
+      "gap": 10000
+    },
+    {
+      "sp": "M",
+      "en": "Nice to meet you too. How are you?",
+      "ar": "حتى أنا. كيف حالك؟",
+      "gap": 10000
+    },
+    {
+      "sp": "D",
+      "en": "I'm fine, thanks. And you?",
+      "ar": "أنا بخير، شكراً. وانت؟",
+      "gap": 10000
+    },
+    {
+      "sp": "M",
+      "en": "Not bad, thank you. Goodbye.",
+      "ar": "ما بأس، شكراً. مع السلامة.",
+      "gap": 10000
+    },
+    {
+      "sp": "D",
+      "en": "Goodbye. See you tomorrow.",
+      "ar": "مع السلامة. نشوفك بكرة.",
+      "gap": 8000
+    },
+    {
+      "sp": "M",
+      "en": "One more thing before we finish. Goodbye has three forms. Listen.",
+      "ar": "حاجة وحدة قبل ما نخلصوا. «مع السلامة» عندها ثلاث صيغ. اسمع.",
+      "gap": 800
+    },
+    {
+      "sp": "D",
+      "en": "Goodbye. See you tomorrow. See you later. Good night.",
+      "ar": "مع السلامة. نشوفك بكرة. نشوفك بعدين. تصبح على خير.",
+      "gap": 600
+    },
+    {
+      "sp": "M",
+      "en": "See you later. Your turn.",
+      "ar": "See you later. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "D",
+      "en": "Good night. Your turn.",
+      "ar": "Good night. دورك.",
+      "gap": 7000
+    },
+    {
+      "sp": "M",
+      "en": "Now, say it with me. I say the line, you say it at the same time. Ready?",
+      "ar": "توا قولها معايا. نقول الجملة، وانت تقولها في نفس الوقت. جاهز؟",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "Good morning. How are you?",
+      "ar": "صباح الخير. كيف حالك؟",
+      "gap": 3000
+    },
+    {
+      "sp": "M",
+      "en": "I'm fine, thank you. And you?",
+      "ar": "أنا بخير، شكراً. وانت؟",
+      "gap": 3000
+    },
+    {
+      "sp": "D",
+      "en": "Nice to meet you.",
+      "ar": "تشرفت بمعرفتك.",
+      "gap": 3000
+    },
+    {
+      "sp": "M",
+      "en": "Nice to meet you too.",
+      "ar": "وأنا كذلك.",
+      "gap": 3000
+    },
+    {
+      "sp": "D",
+      "en": "Goodbye. See you tomorrow.",
+      "ar": "مع السلامة. نشوفك بكرة.",
+      "gap": 3000
+    },
+    {
+      "sp": "M",
+      "en": "Now, listen. This is not a conversation. This is one person. Do not read. Just listen.",
+      "ar": "توا اسمع. هذي مش محادثة، هذا شخص واحد. ما تقراش، اسمع بس.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "Good morning. My name is Sami. I am fine today. Thank you. Goodbye. See you tomorrow.",
+      "ar": "صباح الخير. اسمي سامي. أنا بخير اليوم. شكراً. مع السلامة. نشوفك بكرة.",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "One question. Is it morning or evening?",
+      "ar": "سؤال واحد: صباح ولا ليل؟",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Morning. He says good morning.",
+      "ar": "صباح. قال Good morning.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Is he fine?",
+      "ar": "هو بخير؟",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Yes. He says: I am fine, thank you.",
+      "ar": "أي. قال: أنا بخير، شكراً.",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "One more listening. A phone call. Listen for the greeting.",
+      "ar": "استماع واحد زايد. مكالمة تلفون. اسمع التحية.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "Hello? Good evening. This is Sami. How are you? I'm fine, thank you. Goodbye. Good night.",
+      "ar": "هلا؟ مساء الخير. أنا سامي. كيف حالك؟ أنا بخير، شكراً. مع السلامة. تصبح على خير.",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Is it morning or evening?",
+      "ar": "صباح ولا ليل؟",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Evening. He says good evening, and at the end, good night.",
+      "ar": "ليل. قال «مساء الخير»، وفي الآخر «تصبح على خير».",
+      "gap": 900
+    },
+    {
+      "sp": "M",
+      "en": "Quick review. I say the word. You say the meaning in your head.",
+      "ar": "مراجعة سريعة. نقول الكلمة، وانت تقول معناها في بالك.",
+      "gap": 900
+    },
+    {
+      "sp": "D",
+      "en": "Hello.",
+      "ar": "hello",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Good morning.",
+      "ar": "good morning",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Good evening.",
+      "ar": "good evening",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Fine.",
+      "ar": "fine",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Thanks.",
+      "ar": "thanks",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "Goodbye.",
+      "ar": "goodbye",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "See you.",
+      "ar": "see you",
+      "gap": 2500
+    },
+    {
+      "sp": "D",
+      "en": "One last time, all together. Good morning. How are you? I'm fine, thank you. And you? Not bad. Goodbye. See you tomorrow.",
+      "ar": "مرة أخيرة، كلها مع بعض: صباح الخير. كيف حالك؟ أنا بخير، شكراً. وانت؟ ما بأس. مع السلامة. نشوفك بكرة.",
+      "gap": 10000
+    },
+    {
+      "sp": "M",
+      "en": "That is all for today. Three greetings, one question, one answer.",
+      "ar": "هذا كل شي اليوم. ثلاث تحيات، وسؤال، وجواب.",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "Your homework: say good morning to three people today. Out loud, in English.",
+      "ar": "واجبك: قول good morning لثلاثة ناس اليوم. بصوت عالي، بالإنجليزي.",
+      "gap": 700
+    },
+    {
+      "sp": "M",
+      "en": "Now go back to the lesson in the app, and listen again tomorrow.",
+      "ar": "توا ارجع للدرس في التطبيق، واسمع الحلقة مرة ثانية بكرة.",
+      "gap": 700
+    },
+    {
+      "sp": "D",
+      "en": "Thank you for listening. See you in the next episode.",
+      "ar": "شكراً على الاستماع. نتلاقوا في الحلقة الجاية.",
+      "gap": 400
+    }
+  ]
+}

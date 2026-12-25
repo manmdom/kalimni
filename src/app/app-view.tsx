@@ -301,7 +301,7 @@ if(tab==='learn')return <>
 
 <button className="k-jomal-banner" onClick={()=>setTab('jomal')}>
   <span className="k-jomal-icon"><Languages size={18}/></span>
-  <span className="k-jomal-copy"><b>مسار الجمل — المنهج الجديد</b><small>30 جملة جاهزة في مستوى A1: تسمعها، تقولها، ونحكموا على نطقك. جرّبه وقولنا رأيك.</small></span>
+  <span className="k-jomal-copy"><b>مسار الجمل — المنهج الجديد</b><small>30 جملة جاهزة في مستوى A0: تسمعها، تقولها، ونحكموا على نطقك. جرّبه وقولنا رأيك.</small></span>
   <ArrowLeft size={16}/>
 </button>
 

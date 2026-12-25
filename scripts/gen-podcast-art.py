@@ -42,6 +42,28 @@ def glow(img, cx, cy, r, color, alpha=120):
     img.alpha_composite(layer)
 
 
+def clean_alpha(im: Image.Image) -> Image.Image:
+    """Drops the faint white halo and any leftover light background around the mascot.
+
+    The still carries a soft light shadow and a few near-white pixels at low alpha; over the
+    purple they read as a white box behind the legs.
+    """
+    im = im.convert("RGBA")
+    px = im.load()
+    w, h = im.size
+    for y in range(h):
+        for x in range(w):
+            r, g, b, a = px[x, y]
+            if a == 0:
+                continue
+            light = r > 200 and g > 200 and b > 200
+            if a < 40 or (light and a < 200):
+                px[x, y] = (r, g, b, 0)
+            elif light and a < 255:
+                px[x, y] = (r, g, b, int(a * 0.55))
+    return im
+
+
 def cover(level: str, out: str) -> None:
     img = gradient(SIZE, SIZE).convert("RGBA")
     glow(img, int(SIZE * 0.18), int(SIZE * 0.92), int(SIZE * 0.55), MINT, 130)
@@ -56,7 +78,7 @@ def cover(level: str, out: str) -> None:
                   outline=(255, 255, 255, 26), width=3)
     img.alpha_composite(rings)
 
-    mascot = Image.open(MASCOT).convert("RGBA")
+    mascot = clean_alpha(Image.open(MASCOT))
     mh = int(SIZE * 0.86)
     mw = int(mascot.width * mh / mascot.height)
     mascot = mascot.resize((mw, mh), Image.LANCZOS)

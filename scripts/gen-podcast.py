@@ -15,6 +15,7 @@ import asyncio
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -114,6 +115,18 @@ async def build(ep: dict, dry: bool) -> dict:
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+TRAILING_LATIN = re.compile(r"[A-Za-z0-9][.!?]$")
+
+
+def arabic_line(text: str) -> str:
+    """A sentence that ends on a Latin word loses its full stop.
+
+    In a right-to-left line the period after a Latin run lands on the wrong side of it, so the
+    Arabic lines that end in English (لمستوى A1.) simply drop that final stop.
+    """
+    return text[:-1].rstrip() if TRAILING_LATIN.search(text.strip()) else text
+
+
 def write_ts(built: dict) -> None:
     eps = []
     for eid, info in built.items():
@@ -129,7 +142,7 @@ def write_ts(built: dict) -> None:
             "audio": f"podcast/{eid}.mp3",
             "image": ep.get("image", ""),
             "dur": info["dur"],
-            "cues": info["cues"],
+            "cues": [dict(c, ar=arabic_line(c["ar"])) for c in info["cues"]],
             "sections": [{"s": info["cues"][s["at"]]["s"], "ar": s["ar"]}
                          for s in ep.get("sections", []) if s["at"] < len(info["cues"])],
         })

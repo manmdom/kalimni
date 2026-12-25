@@ -1227,7 +1227,7 @@
       "title": "الماضي التام",
       "topic": "had + التصريف الثالث",
       "minutes": 12,
-      "goal": "ترتب حدثين في الماضي وتوضح شن صار قبل شن.",
+      "goal": "ترتب زوز أحداث في الماضي وتوضح شن صار قبل شن.",
       "steps": [
         {
           "title": "حدث قبل حدث",
@@ -1395,7 +1395,7 @@
         {
           "en": "When I arrived, the train had left.",
           "ar": "كي وصلت، كان القطار خرج.",
-          "use": "ترتب حدثين في الماضي"
+          "use": "ترتب زوز أحداث في الماضي"
         },
         {
           "en": "I realised I had forgotten my keys.",
@@ -1405,7 +1405,7 @@
       ],
       "dialogue": {
         "title": "يوم متأخر",
-        "desc": "تحكي موقف فيه حدثين مترتبين",
+        "desc": "تحكي موقف فيه زوز أحداث مترتبين",
         "lines": [
           [
             "Why were you late?",
@@ -1822,7 +1822,7 @@
           "en": "identical",
           "ar": "مطابق",
           "example": "The two rooms are identical.",
-          "exAr": "الغرفتين مطابقتين.",
+          "exAr": "الزوز غرف مطابقتين.",
           "category": "الصفات"
         },
         {
@@ -1921,7 +1921,7 @@
           "answer": "identical",
           "accepted": [],
           "hint": "تبدأ بـ I وفيها 9 حروف",
-          "why": "«identical» معناها «مطابق». مثال: The two rooms are identical. — الغرفتين مطابقتين."
+          "why": "«identical» معناها «مطابق». مثال: The two rooms are identical. — الزوز غرف مطابقتين."
         },
         {
           "id": "b1-08-p2",
@@ -1945,13 +1945,13 @@
         {
           "id": "b1-08-p4",
           "type": "translate",
-          "cue": "الغرفتين مطابقتين.",
+          "cue": "الزوز غرف مطابقتين.",
           "answer": "The two rooms are identical.",
           "accepted": [
             "The two rooms are identical"
           ],
           "hint": "الجملة فيها 5 كلمات",
-          "why": "الجملة الصح: «The two rooms are identical.» — يعني: «الغرفتين مطابقتين.»"
+          "why": "الجملة الصح: «The two rooms are identical.» — يعني: «الزوز غرف مطابقتين.»"
         }
       ]
     },
@@ -2516,7 +2516,7 @@
           }
         },
         {
-          "title": "إضافة بين فاصلتين",
+          "title": "إضافة بين زوز فواصل",
           "examples": [
             {
               "en": "My brother, who lives in Cairo, is a teacher.",
@@ -2531,7 +2531,7 @@
               "ar": "كريم، اللي مراته ممرضة، يشتغل في المستشفى."
             }
           ],
-          "note": "الجملة الوصلية غير المعرّفة تجي بين فاصلتين وتعطي معلومة إضافية، ما تحتاجهاش باش تعرف الشخص. ما نستخدموش that فيها.",
+          "note": "الجملة الوصلية غير المعرّفة تجي بين زوز فواصل وتعطي معلومة إضافية، ما تحتاجهاش باش تعرف الشخص. ما نستخدموش that فيها.",
           "quiz": {
             "q": "My brother, ___ lives in Cairo, is a teacher.",
             "opts": [
@@ -2542,7 +2542,7 @@
             "correct": 1,
             "why": "في الجملة غير المعرّفة نستخدم who، وممنوع that.",
             "whyWrong": [
-              "خطأ: that ما تجيش بين فاصلتين.",
+              "خطأ: that ما تجيش بين زوز فواصل.",
               "صح: who lives.",
               "خطأ: which للأشياء."
             ]
@@ -4643,7 +4643,7 @@
       "title": "الربط بين الأفكار",
       "topic": "although / however / because / so",
       "minutes": 12,
-      "goal": "تربط جملتين بالسبب والتناقض والنتيجة بأساليب متنوعة.",
+      "goal": "تربط زوز جمل بالسبب والتناقض والنتيجة بأساليب متنوعة.",
       "steps": [
         {
           "title": "السبب والنتيجة",
@@ -5029,7 +5029,7 @@
           "en": "contract",
           "ar": "عقد",
           "example": "I signed a two-year contract.",
-          "exAr": "وقعت عقد زوج سنين.",
+          "exAr": "وقعت عقد سنتين.",
           "category": "العمل والدراسة"
         },
         {
@@ -5787,7 +5787,7 @@
         {
           "en": "My phone has a bigger screen than yours.",
           "ar": "تليفوني شاشته أكبر من تليفونك.",
-          "use": "تقارن بين جهازين"
+          "use": "تقارن بين زوز أجهزة"
         },
         {
           "en": "We keep in touch by video call.",
@@ -5797,7 +5797,7 @@
       ],
       "dialogue": {
         "title": "أي تليفون؟",
-        "desc": "تقارنوا بين جهازين",
+        "desc": "تقارنوا بين زوز أجهزة",
         "lines": [
           [
             "Which phone do you recommend?",
@@ -5932,7 +5932,7 @@
           }
         },
         {
-          "title": "المقارنة بين مدينتين",
+          "title": "المقارنة بين زوز مدن",
           "examples": [
             {
               "en": "Tripoli is more crowded than Misrata.",
@@ -6988,7 +6988,7 @@
           "en": "fluent",
           "ar": "طليق",
           "example": "He's fluent in two languages.",
-          "exAr": "هو طليق في لغتين.",
+          "exAr": "هو طليق في زوز لغات.",
           "category": "الصفات"
         },
         {
@@ -7180,7 +7180,7 @@
             "whyWrong": [
               "صح: Although the salary is lower.",
               "خطأ: Despite تحتاج اسم.",
-              "خطأ: However ما تربطش جملتين داخل جملة واحدة."
+              "خطأ: However ما تربطش زوز جمل داخل جملة واحدة."
             ]
           }
         }

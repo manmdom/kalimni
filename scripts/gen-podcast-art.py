@@ -76,6 +76,30 @@ def family_motif(img, x0, y0, color=(255, 255, 255, 42)):
     img.alpha_composite(layer)
 
 
+def bubbles_motif(img, x0, y0, color=(255, 255, 255, 44)):
+    """Two speech bubbles: a greeting episode."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    w, h = 210, 140
+    d.rounded_rectangle([x0, y0 - h, x0 + w, y0], radius=38, fill=color)
+    d.polygon([(x0 + 40, y0 - 6), (x0 + 40, y0 + 34), (x0 + 86, y0 - 6)], fill=color)
+    x1, y1 = x0 + 120, y0 - 96
+    d.rounded_rectangle([x1, y1 - h + 30, x1 + w - 30, y1 + 30], radius=34, fill=color)
+    d.polygon([(x1 + 150, y1 + 24), (x1 + 150, y1 + 58), (x1 + 108, y1 + 24)], fill=color)
+    img.alpha_composite(layer)
+
+
+def trip_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """Mountains and a sun: a weekend trip."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    base = y0
+    d.polygon([(x0, base), (x0 + 190, base - 210), (x0 + 360, base)], fill=color)
+    d.polygon([(x0 + 210, base), (x0 + 360, base - 150), (x0 + 520, base)], fill=color)
+    d.ellipse([x0 + 400, base - 300, x0 + 480, base - 220], fill=color)
+    img.alpha_composite(layer)
+
+
 def wrap(d, text, font, max_w):
     words = text.split()
     out, line = [], ""
@@ -104,8 +128,13 @@ def cover(ep, out):
                    outline=(255, 255, 255, 26), width=3)
     img.alpha_composite(rings)
 
-    if ep.get("motif") == "family":
+    motif = ep.get("motif")
+    if motif == "family":
         family_motif(img, int(SIZE * 0.07), int(SIZE * 0.96))
+    elif motif == "greeting":
+        bubbles_motif(img, int(SIZE * 0.08), int(SIZE * 0.94))
+    elif motif == "trip":
+        trip_motif(img, int(SIZE * 0.03), int(SIZE * 0.98))
 
     mascot = clean_alpha(Image.open(MASCOT))
     mh = int(SIZE * 0.66)

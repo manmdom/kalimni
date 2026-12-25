@@ -140,6 +140,7 @@ def write_ts(built: dict) -> None:
             "lessons": ep.get("lessons", []),
             "what": ep.get("what", ""),
             "audio": f"podcast/{eid}.mp3",
+            "mb": round(os.path.getsize(os.path.join(OUT, eid + ".mp3")) / 1e6, 1),
             "image": ep.get("image", ""),
             "dur": info["dur"],
             "cues": [dict(c, ar=arabic_line(c["ar"])) for c in info["cues"]],
@@ -151,7 +152,7 @@ def write_ts(built: dict) -> None:
         "export type PodcastCue={s:number;e:number;sp:'M'|'D';en:string;ar:string};\n"
         "export type PodcastSection={s:number;ar:string};\n"
         "export type PodcastEpisode={id:string;level:string;topic:string;title:string;titleAr:string;"
-        "lessons:string[];what:string;audio:string;image:string;dur:number;cues:PodcastCue[];"
+        "lessons:string[];what:string;audio:string;image:string;mb:number;dur:number;cues:PodcastCue[];"
         "sections:PodcastSection[]};\n"
         "export const podcastEpisodes:PodcastEpisode[]="
     )

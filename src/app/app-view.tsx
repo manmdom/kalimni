@@ -5,7 +5,7 @@ import {BASE,IS_APP} from './base';
 import {isNative,fileSrc,offlineLeft,offlineUsed,offlineFind,readOffline,savePdfOffline,saveVideoOffline,removeOffline,OFFLINE,installLinkHandler,mediaUrl,mediaReady,mediaPrep,notifyUiReady,ensureAudio,refreshOffline,subscribeOffline,nativeLoadProfile,nativeSaveProfile} from './appkit';
 import { setStatus, setPlayer, getEntry } from '../lib/kalimni/audioStatus';
 import { SayBtn } from '../components/kalimni/SayBtn';
-import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText, Sparkles, Mail, Camera, Maximize, Minimize, Pause, Square } from 'lucide-react';
+import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText, Sparkles, Mail, Camera, Maximize, Download, Minimize, Pause, Square } from 'lucide-react';
 import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,LevelId} from './curriculum';
 import type {VideoItem} from './videos';
 import {podcastEpisodes} from './podcasts';
@@ -873,6 +873,7 @@ function LessonPodcast({lesson}:{lesson:string}){
         <span className="lp-meta">{arNum(Math.round(ep.dur/60))} دقايق · {ep.level}</span>
       </button>
       <small className="lp-time" dir="ltr">{podClock(t)} / {podClock(dur||ep.dur)}</small>
+      <a className="lp-dl" href={BASE+'/'+ep.audio} download={'kalimni-'+ep.id+'.mp3'} aria-label="نزّل الحلقة" title={'نزّل الحلقة ('+arNum(ep.mb)+' ميغا)'}><Download size={15}/></a>
     </div>
     {open&&<div className="lp-lines">{ep.cues.map((c,i)=><button key={i} className={'lp-line'+(t>=c.s&&t<=c.e+0.5?' on':'')} onClick={()=>seek(c.s)}><span className="lp-en" dir="ltr">{c.en}</span><span className="lp-ar">{bidiAr(c.ar)}</span></button>)}</div>}
   </div>;
@@ -917,7 +918,10 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
             </div>
             <small className="pod-time" dir="ltr">{podClock(t)} / {podClock(dur||e.dur)}</small>
           </div>
-          <button className="pod-tx-toggle" onClick={()=>setShowTx(!showTx)}>{showTx?'خبّي النص':'وريّني النص'}</button>
+          <div className="pod-tools">
+            <a className="pod-dl" href={BASE+'/'+e.audio} download={'kalimni-'+e.id+'.mp3'}><Download size={14}/> نزّل الحلقة <small>{arNum(e.mb)} ميغا</small></a>
+            <button className="pod-tx-toggle" onClick={()=>setShowTx(!showTx)}>{showTx?'خبّي النص':'وريّني النص'}</button>
+          </div>
           {showTx&&<div className="pod-lines">{e.cues.map((c,i)=>{const sec=e.sections.find(s=>Math.abs(s.s-c.s)<0.25);const act=!!(active&&active.s===c.s);return <div key={i}>
             {sec&&<p className="pod-sec">{sec.ar}</p>}
             <button className={'pod-line'+(act?' on':'')} onClick={()=>seek(c.s)}>

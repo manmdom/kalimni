@@ -21,6 +21,9 @@ listening podcast for A1 learners. For each numbered pair below, check two thing
 2. Wording: is it natural spoken Libyan Arabic as a Libyan would say it, not Modern Standard
    Arabic, not Egyptian, not Tunisian, and not a word-for-word rendering of the English?
 
+
+Libyan for 'two' is زوز, never زوج (زوج is husband). Write زوز خوت، زوز غرف، زوز ضيوف.
+Time duals stay as they are: سنتين، يومين، أسبوعين، ليلتين، ساعتين، دقيقتين.
 Examples of what Mohammed has rejected: "Ready?" translated as «واجد» (wrong: «جاهز»),
 "place" as «بلاصة» (wrong: «مكان»).
 

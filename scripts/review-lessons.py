@@ -41,6 +41,9 @@ deliberately kept in English (grammar terms, the target sentence). Do NOT propos
 the existing word is normal Libyan usage (عربية for car, تلفون for phone, أخيب for worse, مليح
 for good are all fine and must stay). Keep the fix as close to the original as possible: change
 only the defective part and leave the rest of the sentence exactly as it is.
+
+Libyan for 'two' is زوز, never زوج (زوج is husband). Write زوز خوت، زوز غرف، زوز ضيوف.
+Time duals stay as they are: سنتين، يومين، أسبوعين، ليلتين، ساعتين، دقيقتين.
 If you are not sure, do not flag it.
 
 Return ONLY JSON: [{"id": "<id>", "problem": "<short reason>", "fix": "<corrected Arabic>"}]

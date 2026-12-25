@@ -1,0 +1,776 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "topic": "الشغل وأول مقابلة",
+  "title": "Your First Job Interview",
+  "titleAr": "الشغل: أول مقابلة",
+  "lessons": [
+    "التجربة والوقت المحدد"
+  ],
+  "what": "تسمع 8 كلمات عن الشغل، وتتعلم المضارع التام: have worked و Have you ever، وتسمع مقابلة شغل كاملة، وتكرر وراي كل جملة.",
+  "voices": {
+    "M": "en-US-JennyNeural",
+    "D": "en-US-GuyNeural"
+  },
+  "rate": "+0%",
+  "image": "podcast/b1-01.jpg",
+  "motif": "work",
+  "sections": [
+    {
+      "at": 0,
+      "ar": "البداية"
+    },
+    {
+      "at": 4,
+      "ar": "ثلاثة أسئلة قبل ما نبدوا"
+    },
+    {
+      "at": 8,
+      "ar": "الكلمات: الشغل"
+    },
+    {
+      "at": 26,
+      "ar": "القاعدة: المضارع التام"
+    },
+    {
+      "at": 33,
+      "ar": "حوار: مقابلة شغل"
+    },
+    {
+      "at": 47,
+      "ar": "كرر وراي"
+    },
+    {
+      "at": 57,
+      "ar": "استماع: أول مقابلة"
+    },
+    {
+      "at": 64,
+      "ar": "حوار تاني: بعد المقابلة"
+    },
+    {
+      "at": 77,
+      "ar": "تمرين: صلّح الجملة"
+    },
+    {
+      "at": 86,
+      "ar": "كرر وراي: جمل طويلة"
+    },
+    {
+      "at": 96,
+      "ar": "الكلمات في جمل"
+    },
+    {
+      "at": 104,
+      "ar": "استماع: نصيحة من مدير"
+    },
+    {
+      "at": 110,
+      "ar": "مراجعة سريعة"
+    }
+  ],
+  "lines": [
+    {
+      "sp": "M",
+      "en": "Hello, and welcome to Kalimni podcast. This is episode one, for level B1.",
+      "ar": "هلا بيك في بودكاست كَلِّمْني. هاي الحلقة الأولى، لمستوى B1",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Today we talk about work, and about your first job interview.",
+      "ar": "اليوم نحكوا على الشغل، وعلى أول مقابلة شغل في حياتك",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "The English is a little faster now, but it is still clear. Short sentences, natural pace.",
+      "ar": "الإنجليزي توا أسرع شوية، بس مازال واضح. جمل قصيرة، وبسرعة طبيعية",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "And when I say, your turn, you repeat after me.",
+      "ar": "وكي نقول: دورك، تعاود ورايا",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "First, three questions. Have you ever had a job interview?",
+      "ar": "أول حاجة، ثلاثة أسئلة. عمرك سويت مقابلة شغل؟",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "What was the hardest question they asked you?",
+      "ar": "أصعب سؤال سألوك عليه شنو كان؟",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "And how did you answer it?",
+      "ar": "وكيفاش جاوبت عليه؟",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Keep your answers in your head. We come back to them at the end.",
+      "ar": "خلي أجوبتك في بالك. نرجعولها في الآخر",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Now, eight words you need in any interview. Word one: experience.",
+      "ar": "توا، ثمانية كلمات تحتاجهم في أي مقابلة. الكلمة الأولى: experience، يعني الخبرة",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Experience. I have three years of experience in sales.",
+      "ar": "experience. عندي ثلاث سنين خبرة في البيع",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word two: skill.",
+      "ar": "الكلمة الثانية: skill، يعني المهارة",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Skill. Driving is a useful skill.",
+      "ar": "skill. السواقة مهارة مفيدة",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word three: apply.",
+      "ar": "الكلمة الثالثة: apply، يعني تقدّم على الشغل",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Apply. I applied for a job at the bank last week.",
+      "ar": "apply. قدّمت على شغل في المصرف الأسبوع اللي فات",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word four: hire.",
+      "ar": "الكلمة الرابعة: hire، يعني يوظّفوك",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Hire. They hired two people, and one of them was me.",
+      "ar": "hire. وظّفوا زوز ناس، وواحد منهم أنا",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word five: salary.",
+      "ar": "الكلمة الخامسة: salary، يعني المرتّب",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Salary. The salary is good, but the hours are long.",
+      "ar": "salary. المرتّب باهي، بس الساعات طويلة",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word six: shift.",
+      "ar": "الكلمة السادسة: shift، يعني الوردية",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Shift. I work the night shift twice a week.",
+      "ar": "shift. نخدم وردية الليل مرتين في الأسبوع",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word seven: colleague.",
+      "ar": "الكلمة السابعة: colleague، يعني زميلك في الشغل",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Colleague. My colleagues are friendly, and they help me a lot.",
+      "ar": "colleague. زملائي سمحين، ويعاونوني هلبا",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word eight: interview.",
+      "ar": "الكلمة الثامنة: interview، يعني المقابلة",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Interview. The interview lasted forty minutes.",
+      "ar": "interview. المقابلة قعدت أربعين دقيقة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Say them with me: experience, skill, apply, hire.",
+      "ar": "قولهم معايا: experience, skill, apply, hire",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Salary, shift, colleague, interview.",
+      "ar": "salary, shift, colleague, interview",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Now the rule. The present perfect. We use it for your life until now.",
+      "ar": "توا القاعدة. المضارع التام. نستعملوه على حياتك حتى توا",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Have you ever worked in a shop?",
+      "ar": "Have you ever worked in a shop؟ يعني: عمرك خدمت في دكان؟",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I have worked in two shops. I have never worked in a bank.",
+      "ar": "I have worked in two shops، خدمت في زوز دكاكين. و I have never worked in a bank، وعمري ما خدمت في مصرف",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Notice: have worked, have never worked. The verb takes its third form.",
+      "ar": "لاحظ: have worked، و have never worked. الفعل ياخذ صيغته الثالثة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "And the short answers: yes, I have. No, I haven't.",
+      "ar": "والجواب القصير: yes, I have، و no, I haven't",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Have you ever managed a team? Yes, I have. I managed four people for a year.",
+      "ar": "Have you ever managed a team؟ Yes, I have. درت على فريق فيه أربعة ناس لمدة سنة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Have you ever been late for work? No, I haven't. Never.",
+      "ar": "Have you ever been late for work؟ No, I haven't. ولا مرة",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Now the dialogue. A small company, and a man in a blue shirt.",
+      "ar": "توا الحوار. شركة صغيرة، وراجل لابس قميص أزرق",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Good morning. Please, sit down.",
+      "ar": "صباح الخير. اتفضل، اقعد",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Good morning. Thank you for seeing me.",
+      "ar": "صباح الخير. شكراً على المقابلة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "So, tell me a little about yourself.",
+      "ar": "قولّي شوية على روحك",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I am twenty-six. I studied accounting, and I have worked in a shop for three years.",
+      "ar": "عمري ستة وعشرين. درست محاسبة، وخدمت في دكان ثلاث سنين",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Why do you want to leave your job?",
+      "ar": "علاش تحب تخلّي شغلك؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I want to learn more. In the shop I do the same thing every day.",
+      "ar": "نحب نتعلّم أكثر. في الدكان نعمل نفس الحاجة كل يوم",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Have you ever worked with a computer?",
+      "ar": "عمرك خدمت بالحاسوب؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Yes, I have. I use Excel every day, and I learn fast.",
+      "ar": "إي، خدمت. نستعمل الإكسل كل يوم، ونتعلّم بسرعة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "What is your weakest skill?",
+      "ar": "شنو أضعف مهارة عندك؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "My English is not perfect, but I practise every evening.",
+      "ar": "الإنجليزي متاعي مش مثالي، بس نتمرّن كل عشية",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Good. And what salary do you expect?",
+      "ar": "باهي. وقداش المرتّب اللي تتوقّع فيه؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I would like to know the range first.",
+      "ar": "نحب نعرف قداش في الأول",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Fair enough. We will call you on Thursday.",
+      "ar": "كلام معقول. نتصلوا بيك الخميس",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Repeat after me. Tell me about yourself.",
+      "ar": "دورك. عاود ورايا. Tell me about yourself",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Tell me about yourself.",
+      "ar": "Tell me about yourself",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "I have worked in a shop for three years.",
+      "ar": "عاود: I have worked in a shop for three years",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "I have worked in a shop for three years.",
+      "ar": "I have worked in a shop for three years",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Have you ever managed a team?",
+      "ar": "عاود: Have you ever managed a team",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Have you ever managed a team?",
+      "ar": "Have you ever managed a team",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "I learn fast, and I am ready to start.",
+      "ar": "عاود: I learn fast, and I am ready to start",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "I learn fast, and I am ready to start.",
+      "ar": "I learn fast, and I am ready to start",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Thank you for your time.",
+      "ar": "عاود: Thank you for your time",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Thank you for your time.",
+      "ar": "Thank you for your time",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Now listen. A short story. My first interview.",
+      "ar": "توا اسمع. حكاية قصيرة. أول مقابلة في حياتي",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "My first interview was in 2019. I was twenty-two, and I was very nervous.",
+      "ar": "أول مقابلة في حياتي كانت في 2019. كان عمري زوز وعشرين، وكنت متوتر هلبا",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I arrived forty minutes early. I sat in the car and repeated my answers.",
+      "ar": "وصلت قبل بأربعين دقيقة. قعدت في العربية ونعاود في أجوبتي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "They asked me one question I did not expect: what do you do when you fail?",
+      "ar": "سألوني سؤال ما كنتش متوقعه: شنو تعمل كي تفشل؟",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I said: I write down what went wrong, and I try again the next day.",
+      "ar": "قلت: نكتب شنو مشى غلط، ونعاود نجرّب غدوة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "They hired me. Not because of my English, but because of that answer.",
+      "ar": "وظّفوني. مش على خاطر الإنجليزي متاعي، على خاطر ذاك الجواب",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Two years later, I was training new colleagues.",
+      "ar": "بعد سنتين، كنت ندرّب في زمايل جداد",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Now a second, shorter dialogue. After the interview, a phone call.",
+      "ar": "توا حوار ثاني، أقصر. بعد المقابلة، مكالمة تلفون",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Hello, is this Ahmed? This is Nadia from the company.",
+      "ar": "ألو، معاك أحمد؟ أنا نادية من الشركة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Yes, speaking. Good afternoon.",
+      "ar": "إي، أنا. مسا الخير",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "We enjoyed meeting you. We would like to offer you the job.",
+      "ar": "فرحنا بلقاءك. نحبوا نعرضوا عليك الشغل",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "That is great news. Thank you.",
+      "ar": "هذا خبر باهي. شكراً",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Can you start on Sunday?",
+      "ar": "تقدر تبدا نهار الأحد؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I can start on Monday, if that is possible.",
+      "ar": "نقدر نبدا الاثنين، إذا ممكن",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Monday is fine. We will send the contract today.",
+      "ar": "الاثنين باهي. نبعثوا العقد اليوم",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Thank you. I will read it and sign it tomorrow.",
+      "ar": "شكراً. نقريه ونوقّعه غدوة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "One more thing. Do you have any questions for us?",
+      "ar": "حاجة أخيرة. عندك أي سؤال لينا؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Yes. What time does the team usually start?",
+      "ar": "إي. الفريق عادة يبدا وقتاش؟",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "At nine. And the office closes at five.",
+      "ar": "التسعة. والمكتب يسكّر الخمسة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Perfect. See you on Monday.",
+      "ar": "تمام. نتلاقاو الاثنين",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Now a short exercise. I say a wrong sentence, and you say it right.",
+      "ar": "توا تمرين قصير. نقول جملة غلط، وانت تقولها صحيحة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: I have work here for two years.",
+      "ar": "غلط: I have work here for two years",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: I have worked here for two years.",
+      "ar": "صحيح: I have worked here for two years",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: Have you ever went to an interview?",
+      "ar": "غلط: Have you ever went to an interview",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: Have you ever been to an interview?",
+      "ar": "صحيح: Have you ever been to an interview",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: She have applied for the job.",
+      "ar": "غلط: She have applied for the job",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: She has applied for the job.",
+      "ar": "صحيح: She has applied for the job",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: I am working here since 2021.",
+      "ar": "غلط: I am working here since 2021",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: I have worked here since 2021.",
+      "ar": "صحيح: I have worked here since 2021",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Longer sentences now. Repeat after me.",
+      "ar": "دورك. جمل أطول توا. عاود ورايا",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I have worked in a shop for three years, and I learn fast.",
+      "ar": "I have worked in a shop for three years, and I learn fast",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود",
+      "gap": 1000
+    },
+    {
+      "sp": "D",
+      "en": "I have worked in a shop for three years, and I learn fast.",
+      "ar": "I have worked in a shop for three years, and I learn fast",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Have you ever managed a team of four people?",
+      "ar": "عاود: Have you ever managed a team of four people",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Have you ever managed a team of four people?",
+      "ar": "Have you ever managed a team of four people",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "I applied for the job last week, and they called me on Thursday.",
+      "ar": "عاود: I applied for the job last week, and they called me on Thursday",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I applied for the job last week, and they called me on Thursday.",
+      "ar": "I applied for the job last week, and they called me on Thursday",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Thank you for your time, and I hope to hear from you soon.",
+      "ar": "عاود: Thank you for your time, and I hope to hear from you soon",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Thank you for your time, and I hope to hear from you soon.",
+      "ar": "Thank you for your time, and I hope to hear from you soon",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "And now the eight words again, one sentence each.",
+      "ar": "وتوا الثمانية كلمات مرة ثانية، جملة لكل كلمة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "My experience is three years in sales.",
+      "ar": "My experience is three years in sales",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "My best skill is driving.",
+      "ar": "My best skill is driving",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I applied for two jobs this month.",
+      "ar": "I applied for two jobs this month",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "They hired me on Thursday.",
+      "ar": "They hired me on Thursday",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The salary is good, but the shift is long.",
+      "ar": "The salary is good, but the shift is long",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "My colleague helps me every day.",
+      "ar": "My colleague helps me every day",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The interview was short and friendly.",
+      "ar": "The interview was short and friendly",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "One last listening. Advice from a manager.",
+      "ar": "استماع أخير. نصيحة من مدير",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I interview people every week. Most of them are nervous, and that is normal.",
+      "ar": "أنا نسوّي مقابلات كل أسبوع. أغلبهم متوترين، وهذا شي طبيعي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I do not look for perfect English. I look for a person who listens.",
+      "ar": "ما نلوّجش على إنجليزي مثالي. نلوّج على واحد يسمع",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If you do not understand a question, say so. Ask me to repeat it.",
+      "ar": "إذا ما فهمتش سؤال، قولها. اطلب مني نعاود",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "And at the end, ask one question about the job. One is enough.",
+      "ar": "وفي الآخر، اسأل سؤال واحد على الشغل. واحد يكفي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The person who asks a question is the person I remember.",
+      "ar": "اللي يسأل هو اللي نتفكّره",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Quick review. Three sentences to keep.",
+      "ar": "مراجعة سريعة. ثلاث جمل تحفظهم",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I have worked here for three years.",
+      "ar": "I have worked here for three years",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Have you ever managed a team?",
+      "ar": "Have you ever managed a team",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "I learn fast, and I am ready to start.",
+      "ar": "I learn fast, and I am ready to start",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "That is the end of episode one, level B1.",
+      "ar": "هاي نهاية الحلقة الأولى، مستوى B1",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Next time: money, and how to talk about it without stress.",
+      "ar": "المرة الجاية: الفلوس، وكيفاش نحكوا عليها بلا توتر",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Practise one sentence today. See you next time.",
+      "ar": "تمرّن على جملة وحدة اليوم. نتلاقوا المرة الجاية",
+      "gap": 1100
+    }
+  ]
+}

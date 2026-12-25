@@ -1,0 +1,764 @@
+{
+  "id": "b2-01",
+  "level": "B2",
+  "topic": "الشقة والإيجار",
+  "title": "A Problem with the Flat",
+  "titleAr": "مشكلة في الشقة",
+  "lessons": [
+    "الشرط الثالث"
+  ],
+  "what": "تسمع 8 كلمات عن الإيجار، وتتعلم الشرط الثالث: If I had known, I would have…، وتسمع مكالمة مع صاحب الشقة، وتكرر وراي كل جملة.",
+  "voices": {
+    "M": "en-US-JennyNeural",
+    "D": "en-US-GuyNeural"
+  },
+  "rate": "+0%",
+  "image": "podcast/b2-01.jpg",
+  "motif": "home",
+  "sections": [
+    {
+      "at": 0,
+      "ar": "البداية"
+    },
+    {
+      "at": 4,
+      "ar": "ثلاثة أسئلة"
+    },
+    {
+      "at": 8,
+      "ar": "الكلمات: الشقة"
+    },
+    {
+      "at": 26,
+      "ar": "القاعدة: الشرط الثالث"
+    },
+    {
+      "at": 33,
+      "ar": "حوار: مشكلة في الشقة"
+    },
+    {
+      "at": 45,
+      "ar": "كرر وراي"
+    },
+    {
+      "at": 55,
+      "ar": "استماع: أول شقة"
+    },
+    {
+      "at": 62,
+      "ar": "حوار تاني: قبل ما توقّع"
+    },
+    {
+      "at": 74,
+      "ar": "تمرين: صلّح الجملة"
+    },
+    {
+      "at": 83,
+      "ar": "كرر وراي: جمل طويلة"
+    },
+    {
+      "at": 93,
+      "ar": "الكلمات في جمل"
+    },
+    {
+      "at": 102,
+      "ar": "استماع: نصيحة قبل ما توقّع"
+    },
+    {
+      "at": 108,
+      "ar": "مراجعة سريعة"
+    }
+  ],
+  "lines": [
+    {
+      "sp": "M",
+      "en": "Welcome back to Kalimni podcast. This is episode one, for level B2.",
+      "ar": "هلا بيك في بودكاست كَلِّمْني. هاي الحلقة الأولى، لمستوى B2",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Today: a flat, a contract, and one problem that every tenant knows.",
+      "ar": "اليوم: شقة، وعقد، ومشكلة يعرفها كل واحد ساكن بالإيجار",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "We speak at a normal pace. If a sentence is fast, listen twice.",
+      "ar": "نحكوا بسرعة طبيعية. إذا جملة كانت سريعة، اسمعها مرتين",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "And the grammar today is the third conditional: if I had known, I would have done it differently.",
+      "ar": "والقاعدة اليوم هي الشرط الثالث: if I had known, I would have done it differently، يعني لو كنت عرفت، كنت عملت غير هاك",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Three questions first. Have you ever rented a flat?",
+      "ar": "ثلاثة أسئلة قبل ما نبدوا. عمرك سكنت في شقة بالإيجار؟",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Did you read the whole contract before you signed it?",
+      "ar": "قريت العقد كامل قبل ما توقّع؟",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "And what went wrong in your first flat?",
+      "ar": "و شنو مشى غلط في أول شقة سكنتها؟",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Think about it. We come back at the end.",
+      "ar": "فكّر فيها. نرجعولها في الآخر",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Eight words. Word one: landlord.",
+      "ar": "ثمانية كلمات. الكلمة الأولى: landlord، يعني صاحب الشقة",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Landlord. The landlord lives on the ground floor.",
+      "ar": "landlord. صاحب الشقة ساكن في الطابق الأرضي",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word two: deposit.",
+      "ar": "الكلمة الثانية: deposit، يعني التأمين",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Deposit. I paid one month as a deposit.",
+      "ar": "deposit. خلّصت شهر واحد تأمين",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word three: lease.",
+      "ar": "الكلمة الثالثة: lease، يعني عقد الإيجار",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Lease. The lease is for one year, and it renews in June.",
+      "ar": "lease. العقد سنة، ويتجدّد في جوان",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word four: furnished.",
+      "ar": "الكلمة الرابعة: furnished، يعني مفروشة",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Furnished. The flat is furnished, but the bed is old.",
+      "ar": "furnished. الشقة مفروشة، بس السرير قديم",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word five: utilities.",
+      "ar": "الكلمة الخامسة: utilities، يعني الماء والضو",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Utilities. Water and electricity are not included. You pay the utilities.",
+      "ar": "utilities. الما والضو مش داخلين. تخلّصهم انت",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word six: repair.",
+      "ar": "الكلمة السادسة: repair، يعني التصليح",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Repair. The repair took two weeks, and nobody told me.",
+      "ar": "repair. التصليح خذا أسبوعين، وحتى واحد ما قالّي",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word seven: noisy.",
+      "ar": "الكلمة السابعة: noisy، يعني فيه حسه هلبا",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Noisy. The street is noisy until midnight.",
+      "ar": "noisy. الزنقة فيها حس حتى نص الليل",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word eight: notice.",
+      "ar": "الكلمة الثامنة: notice، يعني إشعار قبل ما تخرج",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Notice. The contract says one month notice before you leave.",
+      "ar": "notice. العقد يقول لازم شهر إشعار قبل ما تخرج",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Say them with me: landlord, deposit, lease, furnished.",
+      "ar": "قولهم معايا: landlord, deposit, lease, furnished",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Utilities, repair, noisy, notice.",
+      "ar": "utilities, repair, noisy, notice",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Now the third conditional. We use it for the past that we cannot change.",
+      "ar": "توا الشرط الثالث. نستعملوه على ماضي ما نقدرش نبدّلوه",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "If I had read the lease, I would have seen that rule.",
+      "ar": "If I had read the lease, I would have seen that rule، يعني لو قريت العقد، كنت شفت القاعدة هاكي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Two parts: if plus had plus the third form, then would have plus the third form.",
+      "ar": "جزئين: if مع had مع الفعل الثالث، وبعدها would have مع الفعل الثالث",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "If she had called me, I would have come.",
+      "ar": "If she had called me, I would have come، لو كانت عيّطت علي، كنت جيت",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If we had known about the noise, we would not have taken the flat.",
+      "ar": "If we had known about the noise, we would not have taken the flat، لو كنّا عرفنا على الحس، ما كنّاش خودنا الشقة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Listen to the negative: would not have. In speech it becomes wouldn't have.",
+      "ar": "اسمع النفي: would not have. في الكلام تصير wouldn't have",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "One more. If I had asked for a receipt, I would have my money back now.",
+      "ar": "ووحدة أخرى. If I had asked for a receipt, I would have my money back now، لو كنت طلبت وصل، فلوسي كانوا رجعوا توا",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Now the dialogue. A phone call, on a cold morning.",
+      "ar": "توا الحوار. مكالمة تلفون، في صباح بارد",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Hello? Mr. Ali? This is Salma, from the flat on the third floor.",
+      "ar": "ألو؟ سي علي؟ معاك سلمى، من الشقة اللي في الطابق الثالث",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Good morning, Salma. Is everything alright?",
+      "ar": "صباح الخير سلمى. كل شي باهي؟",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Not really. The water heater stopped working on Friday.",
+      "ar": "مش بالزبط. السخّان وقف نهار الجمعة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I am sorry. I will send someone on Monday.",
+      "ar": "سامحني. نبعث واحد الاثنين",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Monday is three days away. We have no hot water.",
+      "ar": "الاثنين باقي عليه ثلاثة أيام. ما عندناش ما سخون",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I understand. But the plumber is busy this week.",
+      "ar": "فهمتك. بس السبّاك مشغول هذا الأسبوع",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If you had told me that on Friday, I would have called someone myself.",
+      "ar": "If you had told me that on Friday, I would have called someone myself. لو قلّيت لي نهار الجمعة، كنت عيّطت على واحد بروحي",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "You are right. I should have called you.",
+      "ar": "عندك حق. كان لازم نعيّط ليك",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "And the repair last month was not done properly.",
+      "ar": "والتصليح الشهر اللي فات ما تمّش بالوجه",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I know. I will come with the plumber on Sunday and check it myself.",
+      "ar": "نعرف. نجي مع السبّاك نهار الأحد ونشوفه بروحي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Thank you. And please send me a message, not a call. I am at work.",
+      "ar": "شكراً. وابعث لي رسالة، مش مكالمة. أنا في الخدمة",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Repeat after me.",
+      "ar": "دورك. عاود ورايا",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "If I had read the lease, I would have seen that rule.",
+      "ar": "If I had read the lease, I would have seen that rule",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود",
+      "gap": 1000
+    },
+    {
+      "sp": "D",
+      "en": "If I had read the lease, I would have seen that rule.",
+      "ar": "If I had read the lease, I would have seen that rule",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "If she had called me, I would have come.",
+      "ar": "عاود: If she had called me, I would have come",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "If she had called me, I would have come.",
+      "ar": "If she had called me, I would have come",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "We would not have taken the flat.",
+      "ar": "عاود: We would not have taken the flat",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "We would not have taken the flat.",
+      "ar": "We would not have taken the flat",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "I should have called you.",
+      "ar": "عاود: I should have called you",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I should have called you.",
+      "ar": "I should have called you",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Now listen. A short story. My first flat in Tripoli.",
+      "ar": "توا اسمع. حكاية قصيرة. أول شقة في طرابلس",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I rented my first flat when I was twenty-four. It was small, cheap, and very noisy.",
+      "ar": "كريت أول شقة وعمري أربعة وعشرين. كانت صغيرة، رخيصة، وفيها حس هلبا",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The landlord promised to fix the window. He never did.",
+      "ar": "صاحب الشقة وعدني يصلّح الشرجم. عمرو ما عملها",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "In winter the wind came in, and the electricity went off twice a week.",
+      "ar": "في الشتا الريح تدخل، والضو يقطع مرتين في الأسبوع",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If I had read the contract, I would have seen that the utilities were mine.",
+      "ar": "لو قريت العقد، كنت شفت إن الما والضو عليّا أنا",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I stayed one year, and I learned two things.",
+      "ar": "قعدت سنة، وتعلّمت حاجتين",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Take photos on the first day, and write every promise in the contract.",
+      "ar": "صوّر الشقة أول يوم، واكتب كل وعد في العقد",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "A second dialogue. Before signing, at the landlord's office.",
+      "ar": "حوار ثاني. قبل ما توقّع، في مكتب صاحب الشقة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I read the contract. There is one line I do not understand.",
+      "ar": "قريت العقد. فيه سطر واحد ما فهمتوش",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Which line?",
+      "ar": "أي سطر؟",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "This one: the tenant repairs anything under two hundred.",
+      "ar": "هذا: المستأجر يصلّح أي حاجة أقل من ميتين",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "That is normal. Small things, like a tap.",
+      "ar": "هذا عادي. حوايج صغيرة، كي الحنفية",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If I had known that, I would have asked for a lower rent.",
+      "ar": "If I had known that, I would have asked for a lower rent. لو كنت عرفت هذا، كنت طلبت كراء أقل",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "We can change it. Two hundred becomes one hundred.",
+      "ar": "نقدروا نبدّلوها. الميتين تولّي مية",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Thank you. And the deposit: when do I get it back?",
+      "ar": "شكراً. والتأمين: وقتاش يرجعلّي؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "One month after you leave, if nothing is broken.",
+      "ar": "شهر بعد ما تخرج، إذا ما تكسّرش شي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Please write that in the contract, with the date.",
+      "ar": "اكتب هذا في العقد، مع التاريخ",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Agreed. Anything else?",
+      "ar": "متفقين. حاجة أخرى؟",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "No. Now I am ready to sign.",
+      "ar": "لا. توا جاهز نوقّع",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "A short exercise. I say a wrong sentence, and you say it right.",
+      "ar": "تمرين قصير. نقول جملة غلط، وانت تقولها صحيحة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: If I knew, I would have called.",
+      "ar": "غلط: If I knew, I would have called",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: If I had known, I would have called.",
+      "ar": "صحيح: If I had known, I would have called",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: If she had called, I would come.",
+      "ar": "غلط: If she had called, I would come",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: If she had called, I would have come.",
+      "ar": "صحيح: If she had called, I would have come",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: I should called you.",
+      "ar": "غلط: I should called you",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: I should have called you.",
+      "ar": "صحيح: I should have called you",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Wrong: We would not took the flat.",
+      "ar": "غلط: We would not took the flat",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Right: We would not have taken the flat.",
+      "ar": "صحيح: We would not have taken the flat",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Longer sentences. Repeat after me.",
+      "ar": "دورك. جمل أطول. عاود ورايا",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "If I had read the contract, I would have seen that the utilities were mine.",
+      "ar": "If I had read the contract, I would have seen that the utilities were mine",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود",
+      "gap": 1000
+    },
+    {
+      "sp": "D",
+      "en": "If I had read the contract, I would have seen that the utilities were mine.",
+      "ar": "If I had read the contract, I would have seen that the utilities were mine",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "If you had told me on Friday, I would have called someone myself.",
+      "ar": "عاود: If you had told me on Friday, I would have called someone myself",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "If you had told me on Friday, I would have called someone myself.",
+      "ar": "If you had told me on Friday, I would have called someone myself",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "I should have asked for a receipt.",
+      "ar": "عاود: I should have asked for a receipt",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I should have asked for a receipt.",
+      "ar": "I should have asked for a receipt",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "We would not have taken the flat if we had known about the noise.",
+      "ar": "عاود: We would not have taken the flat if we had known about the noise",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "We would not have taken the flat if we had known about the noise.",
+      "ar": "We would not have taken the flat if we had known about the noise",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "The eight words again, one sentence each.",
+      "ar": "الثمانية كلمات مرة ثانية، جملة لكل كلمة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "The landlord lives in the same building.",
+      "ar": "The landlord lives in the same building",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I paid two months as a deposit.",
+      "ar": "I paid two months as a deposit",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The lease ends in June.",
+      "ar": "The lease ends in June",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "The flat is furnished, but the kitchen is old.",
+      "ar": "The flat is furnished, but the kitchen is old",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The utilities are not included in the rent.",
+      "ar": "The utilities are not included in the rent",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "The repair cost three hundred dinars.",
+      "ar": "The repair cost three hundred dinars",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The street is noisy at night.",
+      "ar": "The street is noisy at night",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I gave one month notice before I left.",
+      "ar": "I gave one month notice before I left",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "One last listening. Advice from a friend who rents flats.",
+      "ar": "استماع أخير. نصيحة من صاحبك اللي يكري شقق",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Never sign on the first day. Take the contract home and read it twice.",
+      "ar": "عمرك ما توقّع أول يوم. خود العقد للدار واقريه مرتين",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Take photos of every wall, every window, and the meter.",
+      "ar": "صوّر كل حيط، كل شرجم، والعداد",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Write down every promise. A promise in the air is not a contract.",
+      "ar": "اكتب كل وعد. الوعد في الهوا ماشي عقد",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "And if something is broken, ask for it in writing before you pay.",
+      "ar": "وإذا حاجة خربانة، اطلبها مكتوبة قبل ما تخلّص",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If I had done that in my first flat, I would have saved a lot of money.",
+      "ar": "If I had done that in my first flat, I would have saved a lot of money. لو كنت عملت هذا في أول شقة، كنت وفّرت فلوس هلبا",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Quick review. Three sentences to keep.",
+      "ar": "مراجعة سريعة. ثلاث جمل تحفظهم",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "If I had known, I would have asked.",
+      "ar": "If I had known, I would have asked",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "I should have called you earlier.",
+      "ar": "I should have called you earlier",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "We would not have taken the flat.",
+      "ar": "We would not have taken the flat",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "That is the end of episode one, level B2.",
+      "ar": "هاي نهاية الحلقة الأولى، مستوى B2",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Next time: a job offer, and how to say no politely.",
+      "ar": "المرة الجاية: عرض شغل، وكيفاش تقول لا بأدب",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Practise one sentence today. See you next time.",
+      "ar": "تمرّن على جملة وحدة اليوم. نتلاقوا المرة الجاية",
+      "gap": 1100
+    }
+  ]
+}

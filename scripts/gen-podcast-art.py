@@ -100,6 +100,43 @@ def trip_motif(img, x0, y0, color=(255, 255, 255, 42)):
     img.alpha_composite(layer)
 
 
+def work_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """A briefcase: an interview, a job."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    w, h = 330, 210
+    top = y0 - h
+    d.rounded_rectangle([x0, top, x0 + w, y0], radius=26, fill=color)
+    hw = 110
+    hx = x0 + (w - hw) // 2
+    d.rounded_rectangle([hx, top - 52, hx + hw, top + 26], radius=18, fill=color)
+    d.rectangle([x0 + 30, top + h // 2 - 7, x0 + w - 30, top + h // 2 + 7], fill=(255, 255, 255, 70))
+    img.alpha_composite(layer)
+
+
+def home_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """A house: renting, a flat."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    w = 340
+    body_h = 190
+    d.polygon([(x0 - 30, y0 - body_h), (x0 + w // 2, y0 - body_h - 165), (x0 + w + 30, y0 - body_h)], fill=color)
+    d.rectangle([x0, y0 - body_h, x0 + w, y0], fill=color)
+    d.rectangle([x0 + w // 2 - 45, y0 - 120, x0 + w // 2 + 45, y0], fill=(255, 255, 255, 66))
+    img.alpha_composite(layer)
+
+
+def deal_motif(img, x0, y0, color=(255, 255, 255, 42)):
+    """Two overlapping circles: two sides, one agreement."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    r = 165
+    cy = y0 - r
+    d.ellipse([x0, cy - r, x0 + 2 * r, cy + r], outline=color, width=16)
+    d.ellipse([x0 + int(r * 0.95), cy - r, x0 + int(r * 0.95) + 2 * r, cy + r], outline=color, width=16)
+    img.alpha_composite(layer)
+
+
 def wrap(d, text, font, max_w):
     words = text.split()
     out, line = [], ""
@@ -135,6 +172,12 @@ def cover(ep, out):
         bubbles_motif(img, int(SIZE * 0.08), int(SIZE * 0.94))
     elif motif == "trip":
         trip_motif(img, int(SIZE * 0.03), int(SIZE * 0.98))
+    elif motif == "work":
+        work_motif(img, int(SIZE * 0.07), int(SIZE * 0.93))
+    elif motif == "home":
+        home_motif(img, int(SIZE * 0.08), int(SIZE * 0.96))
+    elif motif == "deal":
+        deal_motif(img, int(SIZE * 0.06), int(SIZE * 0.94))
 
     mascot = clean_alpha(Image.open(MASCOT))
     mh = int(SIZE * 0.66)

@@ -1,0 +1,758 @@
+{
+  "id": "c1-01",
+  "level": "C1",
+  "topic": "التفاوض والإقناع",
+  "title": "Negotiating Calmly",
+  "titleAr": "التفاوض بهدوء",
+  "lessons": [
+    "التخفيف والتحوط"
+  ],
+  "what": "تسمع 8 كلمات عن التفاوض، وتتعلم لغة التحوط: I would rather، it might be worth، admittedly، وnot only، وتسمع تفاوض كامل على المرتّب.",
+  "voices": {
+    "M": "en-US-JennyNeural",
+    "D": "en-US-GuyNeural"
+  },
+  "rate": "+0%",
+  "image": "podcast/c1-01.jpg",
+  "motif": "deal",
+  "sections": [
+    {
+      "at": 0,
+      "ar": "البداية"
+    },
+    {
+      "at": 4,
+      "ar": "ثلاثة أسئلة"
+    },
+    {
+      "at": 8,
+      "ar": "الكلمات: التفاوض"
+    },
+    {
+      "at": 24,
+      "ar": "القاعدة: التخفيف والتحوط"
+    },
+    {
+      "at": 31,
+      "ar": "حوار: التفاوض على المرتّب"
+    },
+    {
+      "at": 45,
+      "ar": "كرر وراي"
+    },
+    {
+      "at": 55,
+      "ar": "استماع: أول تفاوض"
+    },
+    {
+      "at": 62,
+      "ar": "حوار تاني: التفاوض على سعر"
+    },
+    {
+      "at": 73,
+      "ar": "تمرين: خفّف الجملة"
+    },
+    {
+      "at": 82,
+      "ar": "كرر وراي: جمل طويلة"
+    },
+    {
+      "at": 92,
+      "ar": "الكلمات في جمل"
+    },
+    {
+      "at": 101,
+      "ar": "استماع: خطأ في تفاوض"
+    },
+    {
+      "at": 107,
+      "ar": "مراجعة سريعة"
+    }
+  ],
+  "lines": [
+    {
+      "sp": "M",
+      "en": "Welcome to Kalimni podcast, level C1. Episode one.",
+      "ar": "مرحبا بيك في بودكاست كَلِّمْني، مستوى C1. الحلقة الأولى",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Today we negotiate. A salary, a price, a deadline. And we do it without raising our voice.",
+      "ar": "اليوم نتفاوضوا. على مرتّب، على سعر، على وقت. ونعملوها بلا ما نعليو صوتنا",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "The language today is careful language. Words that leave room, and words that close a door politely.",
+      "ar": "لغة اليوم لغة محسوبة. كلمات تخلّي مجال، وكلمات تسكّر الباب بأدب",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "And the grammar is hedging: the small phrases that make a strong sentence sound reasonable.",
+      "ar": "والقاعدة هي التخفيف والتحوط: العبارات الصغيرة اللي تخلّي الجملة القوية تبان معقولة",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Three questions before we start. When did you last negotiate something?",
+      "ar": "ثلاثة أسئلة قبل ما نبدوا. آخر مرة تفاوضت على حاجة، وقتاش كانت؟",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Did you get what you asked for?",
+      "ar": "خودت اللي طلبته؟",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "And what would you have said differently?",
+      "ar": "و شنو كنت تقول بشكل ثاني؟",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Keep that in mind. We come back to it.",
+      "ar": "خليها في بالك. نرجعولها",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Eight words. Word one: leverage.",
+      "ar": "ثمانية كلمات. الكلمة الأولى: leverage، يعني الورقة اللي عندك",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Leverage. My only leverage was a second offer.",
+      "ar": "leverage. الورقة الوحيدة اللي عندي كانت عرض ثاني",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Word two: bottom line.",
+      "ar": "الكلمة الثانية: bottom line، يعني آخر رقم تقبله",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Bottom line. My bottom line is a thousand, and not a dinar less.",
+      "ar": "bottom line. آخر رقم عندي ألف، وماشي دينار أقل",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Word three: counter-offer.",
+      "ar": "الكلمة الثالثة: counter-offer، يعني عرض مقابل",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Counter-offer. They offered eight hundred, and I made a counter-offer.",
+      "ar": "counter-offer. عرضوا ثمانمية، وأنا عملت عرض مقابل",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Word four: concession.",
+      "ar": "الكلمة الرابعة: concession، يعني تنازل",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Concession. I made one concession: I accepted fewer holidays.",
+      "ar": "concession. عملت تنازل واحد: قبلت أيام عطلة أقل",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Word five: compromise.",
+      "ar": "الكلمة الخامسة: compromise، يعني حل وسط",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Compromise. A good compromise leaves both sides slightly unhappy.",
+      "ar": "compromise. الحل الوسط الباهي يخلّي الزوز غير راضيين شوية",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Word six: deadline.",
+      "ar": "الكلمة السادسة: deadline، يعني آخر وقت",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Deadline. The deadline is Friday, and they know it.",
+      "ar": "deadline. آخر وقت هو الجمعة، وهوما يعرفوها",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word seven: mutual.",
+      "ar": "الكلمة السابعة: mutual، يعني من الجهتين",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Mutual. We need a mutual agreement, not a favour.",
+      "ar": "mutual. نحتاجوا اتفاق من الجهتين، ماشي معروف",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "Word eight: walk away.",
+      "ar": "الكلمة الثامنة: walk away، يعني تخلّي الطاولة وتمشي",
+      "gap": 1100
+    },
+    {
+      "sp": "M",
+      "en": "Walk away. Be ready to walk away, and say it quietly.",
+      "ar": "walk away. كون مستعد تخلّي الطاولة وتمشي، وقولها بهدوء",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Now the grammar of a careful negotiator. Four small tools.",
+      "ar": "توا قواعد المفاوض الحذر. أربع أدوات صغيرة",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "One: I would rather. I would rather wait than accept a bad offer.",
+      "ar": "واحد: I would rather. I would rather wait than accept a bad offer، نفضّل نستنى على ما نقبل عرض خايب",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Two: it might be worth. It might be worth asking for one more week.",
+      "ar": "زوز: it might be worth. It might be worth asking for one more week، يمكن يستاهل تطلب أسبوع زيادة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Three: as far as I can tell. As far as I can tell, the budget is still open.",
+      "ar": "ثلاثة: as far as I can tell. As far as I can tell, the budget is still open، على حد علمي، الميزانية مازالت مفتوحة",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Four: admittedly. Admittedly, we are asking for a lot.",
+      "ar": "أربعة: admittedly. Admittedly, we are asking for a lot، نسلموا إننا نطلبوا هلبا",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "And one more, for a strong sentence: not only. Not only did they refuse, they also stopped answering.",
+      "ar": "وواحدة زيادة، لجملة قوية: not only. Not only did they refuse, they also stopped answering، ماشي بس رفضوا، حتى وقفوا يجاوبوا",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Notice the order: not only did they refuse. The verb comes before the subject.",
+      "ar": "لاحظ الترتيب: not only did they refuse. الفعل يجي قبل الفاعل",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Now the dialogue. A small office, two cups of tea, and a contract on the table.",
+      "ar": "توا الحوار. مكتب صغير، زوز كيسان شاي، وعقد على الطاولة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Thank you for coming. We would like to offer you the position.",
+      "ar": "شكراً على جيتك. نحبوا نعرضوا عليك الوظيفة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Thank you. I am glad to hear it.",
+      "ar": "شكراً. فرحان نسمعها",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "The offer is eight hundred, starting next month.",
+      "ar": "العرض ثمانمية، تبدا الشهر الجاي",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I appreciate the offer. To be honest, it is below what I expected.",
+      "ar": "نقدّر العرض. بصراحة، أقل من اللي كنت متوقّع",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "What figure did you have in mind?",
+      "ar": "شنو الرقم اللي في بالك؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Based on my experience, I was hoping for a thousand.",
+      "ar": "على حساب خبرتي، كنت نتمنى ألف",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "A thousand is difficult. The budget is tight this year.",
+      "ar": "الألف صعيبة. الميزانية مضغوطة هذي السنة",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I understand. It might be worth looking at the total package, not only the salary.",
+      "ar": "فهمتك. يمكن يستاهل نشوفوا الحزمة كاملة، ماشي المرتّب بس",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "What did you have in mind?",
+      "ar": "شنو في بالك بالتحديد؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I would rather take nine hundred with two days of remote work than a thousand with none.",
+      "ar": "نفضّل ناخذ تسعمية مع زوز أيام خدمة من الدار، على ألف بلا حتى يوم",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "That is a fair compromise. Let me check with my manager.",
+      "ar": "هذا حل وسط معقول. خلّيني نشوف مع المدير متاعي",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Of course. And if it helps, I can start on the first of the month.",
+      "ar": "طبعاً. وإذا يعاون، نقدر نبدا أول الشهر",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Admittedly, that would help us a lot. I will call you tomorrow.",
+      "ar": "نسلّم، هذا يعاونا هلبا. نعيّط ليك غدوة",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Repeat after me.",
+      "ar": "دورك. عاود ورايا",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "To be honest, it is below what I expected.",
+      "ar": "To be honest, it is below what I expected",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Again, a little softer.",
+      "ar": "عاود، بهدوء أكثر",
+      "gap": 1100
+    },
+    {
+      "sp": "D",
+      "en": "To be honest, it is below what I expected.",
+      "ar": "To be honest, it is below what I expected",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "It might be worth looking at the total package.",
+      "ar": "عاود: It might be worth looking at the total package",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "It might be worth looking at the total package.",
+      "ar": "It might be worth looking at the total package",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "I would rather wait than accept a bad offer.",
+      "ar": "عاود: I would rather wait than accept a bad offer",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I would rather wait than accept a bad offer.",
+      "ar": "I would rather wait than accept a bad offer",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Not only did they refuse, they also stopped answering.",
+      "ar": "عاود: Not only did they refuse, they also stopped answering",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Not only did they refuse, they also stopped answering.",
+      "ar": "Not only did they refuse, they also stopped answering",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Now listen. A short story. The first time I negotiated.",
+      "ar": "توا اسمع. حكاية قصيرة. أول مرة تفاوضت",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "The first time I negotiated a salary, I said yes in eleven seconds.",
+      "ar": "أول مرة تفاوضت على مرتّب، قلت إي في حداشر ثانية",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I was afraid the offer would disappear. It would not have.",
+      "ar": "كنت خايف العرض يطير. ما كانش يطير",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Two years later, a colleague told me his number. It was higher than mine.",
+      "ar": "بعد سنتين، زميل قالّي رقمه. كان أعلى من متاعي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "He had done one thing differently: he had asked, quietly, and then waited.",
+      "ar": "هو عمل حاجة وحدة مختلفة: سأل، بهدوء، وبعدها استنى",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Silence is not rudeness. In a negotiation, silence is a question.",
+      "ar": "السكوت ماشي قلة أدب. في التفاوض، السكوت سؤال",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "So ask for what you are worth, and then let the room answer.",
+      "ar": "إذن اطلب اللي تستاهله، وبعدها خلّي اللي في القاعة يجاوبوا",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "A second dialogue. Not a salary this time. A price, for a used car.",
+      "ar": "حوار ثاني. هذي المرة ماشي مرتّب. سعر، على عربية مستعملة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "The advert says twelve thousand. Is that fixed?",
+      "ar": "الإعلان يقول اثناشر ألف. هذا رقم ثابت؟",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "It is a starting point.",
+      "ar": "هذا نقطة بداية",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "To be fair, the car has done a hundred and eighty thousand kilometres.",
+      "ar": "نكون منصف، العربية ماشية مية وثمانين ألف كيلومتر",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "True. But the engine was rebuilt last year.",
+      "ar": "صحيح. بس الموتور تجدّد العام اللي فات",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I would rather pay eleven, and take it today.",
+      "ar": "نفضّل نخلّص حداشر، وناخذها اليوم",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Eleven is too low. Eleven five, and I pay the transfer.",
+      "ar": "الحداشر قليل هلبا. حداشر وخمسماية، وأنا نخلّص النقل",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Admittedly, that is close. Can you include the new tyres?",
+      "ar": "نسلّم، هذا قريب. تقدر تدخّل الكوشوك الجديد؟",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "The tyres are already on the car.",
+      "ar": "الكوشوك راهو مركّب في العربية",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Then eleven five, with the tyres, and we sign today.",
+      "ar": "إذن حداشر وخمسماية، مع الكوشوك، ونوقّعوا اليوم",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Agreed. It is a fair deal for both of us.",
+      "ar": "متفقين. صفقة عادلة للزوز",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Now an exercise. I say a hard sentence, and you say it softly.",
+      "ar": "توا تمرين. نقول جملة قاسية، وانت تقولها بهدوء",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Hard: Your offer is too low.",
+      "ar": "قاسية: Your offer is too low",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Soft: To be honest, the offer is a little below what I expected.",
+      "ar": "هادية: To be honest, the offer is a little below what I expected",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "Hard: That is wrong.",
+      "ar": "قاسية: That is wrong",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Soft: As far as I can tell, that figure is not correct.",
+      "ar": "هادية: As far as I can tell, that figure is not correct",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "Hard: I will not accept this.",
+      "ar": "قاسية: I will not accept this",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Soft: I would rather wait than accept this as it stands.",
+      "ar": "هادية: I would rather wait than accept this as it stands",
+      "gap": 1500
+    },
+    {
+      "sp": "D",
+      "en": "Hard: You must decide today.",
+      "ar": "قاسية: You must decide today",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Soft: It might be worth deciding today, if that is possible for you.",
+      "ar": "هادية: It might be worth deciding today, if that is possible for you",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Longer sentences. Repeat after me.",
+      "ar": "دورك. جمل أطول. عاود ورايا",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "As far as I can tell, the budget is still open, so let us look at the total package.",
+      "ar": "As far as I can tell, the budget is still open, so let us look at the total package",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود",
+      "gap": 1000
+    },
+    {
+      "sp": "D",
+      "en": "As far as I can tell, the budget is still open, so let us look at the total package.",
+      "ar": "As far as I can tell, the budget is still open, so let us look at the total package",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Admittedly, we are asking for a lot, but the numbers are fair.",
+      "ar": "عاود: Admittedly, we are asking for a lot, but the numbers are fair",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Admittedly, we are asking for a lot, but the numbers are fair.",
+      "ar": "Admittedly, we are asking for a lot, but the numbers are fair",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Not only did they refuse, they also stopped answering my emails.",
+      "ar": "عاود: Not only did they refuse, they also stopped answering my emails",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Not only did they refuse, they also stopped answering my emails.",
+      "ar": "Not only did they refuse, they also stopped answering my emails",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "Rarely have I seen such a calm negotiation.",
+      "ar": "عاود: Rarely have I seen such a calm negotiation",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Rarely have I seen such a calm negotiation.",
+      "ar": "Rarely have I seen such a calm negotiation",
+      "gap": 1500
+    },
+    {
+      "sp": "M",
+      "en": "The eight words again, one sentence each.",
+      "ar": "الثمانية كلمات مرة ثانية، جملة لكل كلمة",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "My leverage was a second offer.",
+      "ar": "My leverage was a second offer",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "My bottom line is a thousand.",
+      "ar": "My bottom line is a thousand",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "They made a counter-offer the next day.",
+      "ar": "They made a counter-offer the next day",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "I made one concession on holidays.",
+      "ar": "I made one concession on holidays",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "We found a compromise after two meetings.",
+      "ar": "We found a compromise after two meetings",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "The deadline is Friday, and they know it.",
+      "ar": "The deadline is Friday, and they know it",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "We need a mutual agreement, not a favour.",
+      "ar": "We need a mutual agreement, not a favour",
+      "gap": 1300
+    },
+    {
+      "sp": "M",
+      "en": "Be ready to walk away, and say it quietly.",
+      "ar": "Be ready to walk away, and say it quietly",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "One last listening. A negotiation that went wrong.",
+      "ar": "استماع أخير. تفاوض مشى غلط",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "I once negotiated a contract in one hour, and I was proud of myself.",
+      "ar": "مرة تفاوضت على عقد في ساعة، وكنت فرحان بروحي",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "I had talked more than I had listened, and I had named my price first.",
+      "ar": "كنت حكيت أكثر ما سمعت، وقلت سعري الأول",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "If I had waited one day, I would have learned that another company was offering more.",
+      "ar": "If I had waited one day, I would have learned that another company was offering more. لو كنت استنيت يوم، كنت عرفت إن شركة ثانية تعرض أكثر",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "The lesson is simple, and it is old: the first number is not the last number.",
+      "ar": "الدرس بسيط، وقديم: أول رقم ماشي آخر رقم",
+      "gap": 1300
+    },
+    {
+      "sp": "D",
+      "en": "Ask, listen, and let the other side speak twice before you answer.",
+      "ar": "اسأل، واسمع، وخلّي الطرف الثاني يحكي مرتين قبل ما تجاوب",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "Quick review. Three sentences to keep.",
+      "ar": "مراجعة سريعة. ثلاث جمل تحفظهم",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "It might be worth asking for one more week.",
+      "ar": "It might be worth asking for one more week",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "I would rather wait than accept a bad offer.",
+      "ar": "I would rather wait than accept a bad offer",
+      "gap": 1400
+    },
+    {
+      "sp": "D",
+      "en": "Admittedly, we are asking for a lot.",
+      "ar": "Admittedly, we are asking for a lot",
+      "gap": 1400
+    },
+    {
+      "sp": "M",
+      "en": "That is the end of episode one, level C1.",
+      "ar": "هاي نهاية الحلقة الأولى، مستوى C1",
+      "gap": 1200
+    },
+    {
+      "sp": "D",
+      "en": "Next time: how to disagree with someone senior, and keep the relationship.",
+      "ar": "المرة الجاية: كيفاش تختلف مع واحد أكبر منك، وتحافظ على العلاقة",
+      "gap": 1200
+    },
+    {
+      "sp": "M",
+      "en": "Practise one sentence today. See you next time.",
+      "ar": "تمرّن على جملة وحدة اليوم. نتلاقوا المرة الجاية",
+      "gap": 1100
+    }
+  ]
+}

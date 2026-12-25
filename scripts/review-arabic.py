@@ -50,6 +50,36 @@ def api_key() -> str:
     raise SystemExit("no Gemini key: set GEMINI_API_KEY or GEMINI_KEY_FILE")
 
 
+def parse_flags(text: str) -> list:
+    """The model sometimes returns almost-JSON. Take the objects it meant."""
+    import re as _re
+    text = text.strip()
+    if text.startswith("```"):
+        text = _re.sub(r"^```[a-zA-Z]*\s*|```$", "", text).strip()
+    try:
+        return json.loads(text)
+    except Exception:
+        pass
+    out = []
+    for m in _re.finditer(r"\{[^{}]*\}", text):
+        chunk = m.group(0)
+        try:
+            out.append(json.loads(chunk))
+            continue
+        except Exception:
+            pass
+        rec = {}
+        for key in ("i", "problem", "fix"):
+            mm = _re.search(r'"' + key + r'"\s*:\s*("(?:[^"\\]|\\.)*"|\d+)', chunk)
+            if mm:
+                v = mm.group(1)
+                rec[key] = json.loads(v) if v.startswith('"') else int(v)
+        if "i" in rec:
+            out.append(rec)
+    return out
+
+
+
 def main() -> None:
     args = sys.argv[1:]
     src = args[0]
@@ -68,7 +98,7 @@ def main() -> None:
     with urllib.request.urlopen(req, timeout=180) as r:
         out = json.load(r)
     text = out["candidates"][0]["content"]["parts"][0]["text"]
-    flags = json.loads(text)
+    flags = parse_flags(text)
     print(f"{model}: {len(flags)} line(s) flagged of {len(pairs)}")
     for f in flags:
         i = f["i"]

@@ -1422,14 +1422,14 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Nice to meet you.",
       "them": "Nice to meet you too.",
       "arYou": "فرصة سعيدة.",
-      "arThem": "وانت زادة."
+      "arThem": "حتى أنت."
      },
      {
       "where": "مع صاحب صاحبك",
       "you": "This is Ali. Nice to meet you, Ali.",
       "them": "Nice to meet you too.",
       "arYou": "هذا علي. فرصة سعيدة يا علي.",
-      "arThem": "وانت زادة."
+      "arThem": "حتى أنت."
      },
      {
       "where": "في مقابلة شغل",
@@ -1446,7 +1446,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "Nice to meet you too.",
-      "ar": "وانت زادة، فرصة سعيدة."
+      "ar": "حتى أنت، فرصة سعيدة."
      }
     ]
    },
@@ -1716,7 +1716,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I like this city. It's quiet.",
       "them": "Me too.",
       "arYou": "نحب هذي المدينة. هادية.",
-      "arThem": "وأنا زادة."
+      "arThem": "حتى أنا."
      },
      {
       "where": "مع أصحابك",
@@ -2365,7 +2365,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm sorry I'm late. The traffic was bad.",
       "them": "No problem. Come in.",
       "arYou": "سمحني على التأخير. الزحمة كانت صعيبة.",
-      "arThem": "مافيس مشكلة. ادخل."
+      "arThem": "مافيش مشكلة. ادخل."
      },
      {
       "where": "في المطعم",
@@ -2548,8 +2548,8 @@ export const templateLevels: TemplateLevel[] = [
     ],
     "swaps": [
      {
-      "en": "How do you say 'مفتاح' in English?",
-      "ar": "كيف تتقال «مفتاح» بالإنجليزي؟"
+      "en": "How do you say my name in English?",
+      "ar": "كيف يتقال اسمي بالإنجليزي؟"
      },
      {
       "en": "How do you say this word in English?",
@@ -2623,8 +2623,7 @@ export const templateLevels: TemplateLevel[] = [
      "name": "نبي بأدب: I'd like",
      "body": "«I'd like» = نبي، بس مؤدبة. بعدها تحط الاسم: I'd like a coffee. ولو تبي فعل، تقول I want to + فعل.",
      "lessons": [
-      "a1-11",
-      "a1-12"
+      "a1-11"
      ]
     },
     {
@@ -2648,7 +2647,6 @@ export const templateLevels: TemplateLevel[] = [
      "name": "الوقت: at + الساعة",
      "body": "قبل الساعة نستخدم at: at seven، at six thirty. وقبل اليوم نستخدم on: on Sunday. ولا تحتاج حرف مع tomorrow وtoday.",
      "lessons": [
-      "a1-23",
       "a1-24",
       "a1-26"
      ]
@@ -2756,7 +2754,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I usually get up at seven.",
       "them": "Me too.",
       "arYou": "عادة نفيق الساعة سبعة.",
-      "arThem": "وأنا زادة."
+      "arThem": "حتى أنا."
      },
      {
       "where": "مع صاحبك",
@@ -3262,7 +3260,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Can I pay by phone?",
       "them": "Yes, no problem.",
       "arYou": "نقدر نخلّص بالتلفون؟",
-      "arThem": "إيه، مافيس مشكلة."
+      "arThem": "إيه، مافيش مشكلة."
      }
     ],
     "swaps": [
@@ -3484,7 +3482,7 @@ export const templateLevels: TemplateLevel[] = [
    {
     "id": "a2-21",
     "title": "الغرفة فيها حسه",
-    "frame": "The ___ is too ___.",
+    "frame": "The room is too ___.",
     "sentence": "The room is too noisy.",
     "ar": "الغرفة فيها حس هلبا.",
     "why": "«too» = زيادة على اللازم. تحط الحاجة في الفراغ الأول والصفة في الثاني: room/noisy، food/cold، price/high.",
@@ -3658,7 +3656,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I think it's a good idea.",
       "them": "Me too.",
       "arYou": "في رأيي فكرة مليحة.",
-      "arThem": "وأنا زادة."
+      "arThem": "حتى أنا."
      },
      {
       "where": "مع أصحابك",
@@ -3699,7 +3697,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "For me, this one is better.",
       "them": "It's also cheaper.",
       "arYou": "بالنسبة ليّا، هذا أحسن.",
-      "arThem": "ورخيص زادة."
+      "arThem": "وهو أرخص."
      },
      {
       "where": "في الشغل",
@@ -3910,7 +3908,6 @@ export const templateLevels: TemplateLevel[] = [
      "body": "«I'm going to» للخطة اللي قرّرت فيها، و«I'll» للقرار في اللحظة ولا الوعد. الفعل بعدهم في أصله.",
      "lessons": [
       "a2-06",
-      "a2-29",
       "a2-30"
      ]
     },
@@ -3936,8 +3933,7 @@ export const templateLevels: TemplateLevel[] = [
      "name": "المقارنة: -er + than",
      "body": "الصفة القصيرة تاخد «er» وبعدها «than»: cheaper than، bigger than. والصفة الطويلة تاخد «more»: more expensive than.",
      "lessons": [
-      "a2-27",
-      "a2-21"
+      "a2-27"
      ]
     },
     {
@@ -3958,7 +3954,7 @@ export const templateLevels: TemplateLevel[] = [
    {
     "id": "b1-01",
     "title": "قدّاش صارلي",
-    "frame": "I've been ___ for ___.",
+    "frame": "I've been working here for ___.",
     "sentence": "I've been working here for three years.",
     "ar": "صرلي ثلاث سنين نخدم هنا.",
     "why": "تحكي على حاجة بدات في الماضي ومازالت مستمرة. «I've been» + فعل بـ-ing + «for» مدة ولا «since» وقت.",
@@ -4139,7 +4135,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd rather we talked about it later.",
       "them": "OK, no problem.",
       "arYou": "نفضّل نحكيو عليها بعدين.",
-      "arThem": "أوكي، مافيس مشكلة."
+      "arThem": "أوكي، مافيش مشكلة."
      },
      {
       "where": "في المكتب",
@@ -4501,7 +4497,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm afraid I can't make it on Friday.",
       "them": "No problem, another time.",
       "arYou": "للأسف ما ننجّمش نجي الجمعة.",
-      "arThem": "مافيس مشكلة، مرة ثانية."
+      "arThem": "مافيش مشكلة، مرة ثانية."
      },
      {
       "where": "مع صاحبك",
@@ -4966,7 +4962,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I wish I could stay one more week.",
       "them": "Me too.",
       "arYou": "يا ريت ننجّم نقعد أسبوع زيادة.",
-      "arThem": "أنا زادة."
+      "arThem": "حتى أنا."
      }
     ],
     "swaps": [
@@ -4993,7 +4989,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm looking forward to the holiday.",
       "them": "Me too, two more days.",
       "arYou": "متشوّق للعطلة.",
-      "arThem": "أنا زادة، يومين باقي."
+      "arThem": "حتى أنا، يومين باقي."
      },
      {
       "where": "مع صاحبك",
@@ -5024,7 +5020,7 @@ export const templateLevels: TemplateLevel[] = [
    {
     "id": "b1-27",
     "title": "كي وصلت",
-    "frame": "By the time I ___, it had already ___.",
+    "frame": "By the time I arrived, it had already ___.",
     "sentence": "By the time I arrived, it had already finished.",
     "ar": "كي وصلت، كان خلّص من قبل.",
     "why": "«By the time» = كي/قبل ما. الحدث الأول في الماضي التام «had finished»، والثاني في الماضي البسيط «arrived».",
@@ -5075,7 +5071,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd rather not talk about it.",
       "them": "That's fine.",
       "arYou": "نفضّل ما نحكيش عليه.",
-      "arThem": "مافيس مشكلة."
+      "arThem": "مافيش مشكلة."
      },
      {
       "where": "في الشغل",
@@ -5226,8 +5222,7 @@ export const templateLevels: TemplateLevel[] = [
      "name": "الشرط غير الحقيقي: If I had… I'd…",
      "body": "«If I had more time, I'd travel more». الحاجة اللي ماشي موجودة تجي في الماضي (had)، والجواب يجي بـwould (I'd). ما تقولش «If I have» كي تحكي على أمنية.",
      "lessons": [
-      "b1-24",
-      "b1-25"
+      "b1-24"
      ]
     },
     {
@@ -5443,7 +5438,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd have to think about it before I buy.",
       "them": "No problem.",
       "arYou": "لازم نفكّر قبل ما نشري.",
-      "arThem": "مافيس مشكلة."
+      "arThem": "مافيش مشكلة."
      },
      {
       "where": "في التلفون",
@@ -5764,7 +5759,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "It turned out that he had already paid.",
       "them": "Good, no problem then.",
       "arYou": "طلع إنه كان خلّص من قبل.",
-      "arThem": "مليح، إذاً مافيس مشكلة."
+      "arThem": "مليح، إذاً مافيش مشكلة."
      },
      {
       "where": "مع صاحبك",
@@ -5795,7 +5790,7 @@ export const templateLevels: TemplateLevel[] = [
    {
     "id": "b2-14",
     "title": "كنت على وشك",
-    "frame": "I was about to ___ when ___.",
+    "frame": "I was about to ___ when he called.",
     "sentence": "I was about to leave when he called.",
     "ar": "كنت على وشك نخرج كي عيّط.",
     "why": "«was about to» = كنت على وشك. الحدث الثاني يجي في الماضي البسيط ويقطع الأول.",
@@ -5887,7 +5882,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "If I'd known, I would have come earlier.",
       "them": "No worries, you're here now.",
       "arYou": "لو كنت عرفت، كنت جيت بكري.",
-      "arThem": "مافيس مشكلة، وصلت تو."
+      "arThem": "مافيش مشكلة، وصلت تو."
      },
      {
       "where": "في الشغل",
@@ -5928,7 +5923,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I should have checked first.",
       "them": "It's fine, we can fix it.",
       "arYou": "كان لازم نتأكد قبل.",
-      "arThem": "مافيس، ننجّموا نصلّحوه."
+      "arThem": "مافيش، ننجّموا نصلّحوه."
      },
      {
       "where": "في الدكان",
@@ -5942,7 +5937,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I should have told you earlier.",
       "them": "It's OK, I understand.",
       "arYou": "كان لازم نخبّرك بكري.",
-      "arThem": "مافيس، فاهمك."
+      "arThem": "مافيش، فاهمك."
      }
     ],
     "swaps": [
@@ -6507,8 +6502,7 @@ export const templateLevels: TemplateLevel[] = [
      "name": "الشرط الثالث: If I'd known, I would have…",
      "body": "على حاجة فاتت وما تتغيّرش: «If I'd known» (had + التصريف الثالث) في الشرط، و«would have + التصريف الثالث» في الجواب. و«I should have checked» = كان لازم نتأكد (ندم).",
      "lessons": [
-      "b2-16",
-      "b2-17"
+      "b2-16"
      ]
     },
     {
@@ -6581,7 +6575,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "It's not that I don't want to, it's just that I'm busy.",
       "them": "I understand, no pressure.",
       "arYou": "ماشي إني ما نبيش، بس أنا مشغول.",
-      "arThem": "فاهمك، مافيس ضغط."
+      "arThem": "فاهمك، مافيش ضغط."
      },
      {
       "where": "في الشغل",
@@ -6737,14 +6731,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "على حد علمي",
     "frame": "As far as I can tell, ___.",
     "sentence": "As far as I can tell, nothing is missing.",
-    "ar": "على حد علمي، مافيس حاجة ناقصة.",
+    "ar": "على حد علمي، مافيش حاجة ناقصة.",
     "why": "«As far as I can tell» = على حد علمي/على ما يبان لي. تحمي بيه نفسك من الجزم بحاجة ما تأكدتش منها.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "As far as I can tell, nothing is missing.",
       "them": "Let's double-check anyway.",
-      "arYou": "على حد علمي، مافيس حاجة ناقصة.",
+      "arYou": "على حد علمي، مافيش حاجة ناقصة.",
       "arThem": "نتأكدوا على كل حال."
      },
      {
@@ -7391,7 +7385,7 @@ export const templateLevels: TemplateLevel[] = [
    {
     "id": "c1-21",
     "title": "مسألة توقيت",
-    "frame": "It's more a question of ___ than ___.",
+    "frame": "It's more a question of timing than ___.",
     "sentence": "It's more a question of timing than money.",
     "ar": "المسألة مسألة توقيت أكثر من فلوس.",
     "why": "«more a question of X than Y» = مسألة X أكثر من Y. تفصل بين سببين وتحدّد الأهم.",
@@ -7431,49 +7425,49 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "c1-22",
-    "title": "مافيس فايدة",
+    "title": "مافيش فايدة",
     "frame": "There's no point in ___ing about it.",
     "sentence": "There's no point in arguing about it.",
-    "ar": "مافيس فايدة نتجادلوا عليها.",
-    "why": "«There's no point in» + فعل بـ-ing = مافيس فايدة. تقفل نقاش ما يوصلش لحل.",
+    "ar": "مافيش فايدة نتجادلوا عليها.",
+    "why": "«There's no point in» + فعل بـ-ing = مافيش فايدة. تقفل نقاش ما يوصلش لحل.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "There's no point in arguing about it.",
       "them": "Agreed, let's move on.",
-      "arYou": "مافيس فايدة نتجادلوا عليها.",
+      "arYou": "مافيش فايدة نتجادلوا عليها.",
       "arThem": "متفقين، خلّينا نكمّلوا."
      },
      {
       "where": "مع صاحبك",
       "you": "There's no point in worrying about it now.",
       "them": "You're right.",
-      "arYou": "مافيس فايدة نقلقوا عليها تو.",
+      "arYou": "مافيش فايدة نقلقوا عليها تو.",
       "arThem": "معاك حق."
      },
      {
       "where": "في الشغل",
       "you": "There's no point in blaming each other.",
       "them": "Let's fix the process.",
-      "arYou": "مافيس فايدة نلوموا بعضنا.",
+      "arYou": "مافيش فايدة نلوموا بعضنا.",
       "arThem": "نصلّحوا الطريقة."
      }
     ],
     "swaps": [
      {
       "en": "There's no point in worrying about it now.",
-      "ar": "مافيس فايدة نقلقوا عليها تو."
+      "ar": "مافيش فايدة نقلقوا عليها تو."
      },
      {
       "en": "There's no point in blaming each other.",
-      "ar": "مافيس فايدة نلوموا بعضنا."
+      "ar": "مافيش فايدة نلوموا بعضنا."
      }
     ]
    },
    {
     "id": "c1-23",
     "title": "نفضّل نستنى",
-    "frame": "I'd sooner ___ than ___.",
+    "frame": "I'd sooner wait than ___.",
     "sentence": "I'd sooner wait than risk it.",
     "ar": "نفضّل نستنى على ما نخاطر.",
     "why": "«I'd sooner X than Y» = نفضّل X على Y. مقارنة بين خيارين، الفعل في المصدر بلا to.",
@@ -7702,7 +7696,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Let's cross that bridge when we come to it.",
       "them": "You're right, no need to worry now.",
       "arYou": "كي نوصلوا للجسر، نعدّيوه.",
-      "arThem": "معاك حق، مافيس داعي نقلقوا تو."
+      "arThem": "معاك حق، مافيش داعي نقلقوا تو."
      }
     ],
     "swaps": [
@@ -7711,7 +7705,7 @@ export const templateLevels: TemplateLevel[] = [
       "ar": "كي نوصلوا للجسر نعدّيوه، العقد مازال ما تمضاش."
      },
      {
-      "en": "Let's cross that bridge when we come to it.",
+      "en": "We'll cross that bridge when we come to it.",
       "ar": "كي نوصلوا للجسر، نعدّيوه."
      }
     ]
@@ -7776,7 +7770,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "مع صاحبك",
       "you": "Let's leave it at that, no need to argue.",
       "them": "Fine by me.",
-      "arYou": "خلّينا نخلّيوها هكي، مافيس داعي نتجادلوا.",
+      "arYou": "خلّينا نخلّيوها هكي، مافيش داعي نتجادلوا.",
       "arThem": "يمشي معايا."
      },
      {
@@ -7790,7 +7784,7 @@ export const templateLevels: TemplateLevel[] = [
     "swaps": [
      {
       "en": "Let's leave it at that, no need to argue.",
-      "ar": "خلّينا نخلّيوها هكي، مافيس داعي نتجادلوا."
+      "ar": "خلّينا نخلّيوها هكي، مافيش داعي نتجادلوا."
      },
      {
       "en": "Let's leave it at that and talk next week.",
@@ -7848,7 +7842,6 @@ export const templateLevels: TemplateLevel[] = [
      "name": "التفاوض المتقدّم: deal-breaker / assurances / under no obligation",
      "body": "«That's a deal-breaker» = خط أحمر، «I'd want assurances that…» = نبي ضمانات، «We're under no obligation to…» = ماشي مجبورين. هذي لغة تثبّت بيها موقعك.",
      "lessons": [
-      "c1-14",
       "c1-15",
       "c1-16",
       "c1-17"

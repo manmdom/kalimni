@@ -187,7 +187,7 @@
      "you": "I'd have to think about it before I buy.",
      "them": "No problem.",
      "arYou": "لازم نفكّر قبل ما نشري.",
-     "arThem": "مافيس مشكلة."
+     "arThem": "مافيش مشكلة."
     },
     {
      "where": "في التلفون",
@@ -508,7 +508,7 @@
      "you": "It turned out that he had already paid.",
      "them": "Good, no problem then.",
      "arYou": "طلع إنه كان خلّص من قبل.",
-     "arThem": "مليح، إذاً مافيس مشكلة."
+     "arThem": "مليح، إذاً مافيش مشكلة."
     },
     {
      "where": "مع صاحبك",
@@ -539,7 +539,7 @@
   {
    "id": "b2-14",
    "title": "كنت على وشك",
-   "frame": "I was about to ___ when ___.",
+   "frame": "I was about to ___ when he called.",
    "sentence": "I was about to leave when he called.",
    "ar": "كنت على وشك نخرج كي عيّط.",
    "why": "«was about to» = كنت على وشك. الحدث الثاني يجي في الماضي البسيط ويقطع الأول.",
@@ -631,7 +631,7 @@
      "you": "If I'd known, I would have come earlier.",
      "them": "No worries, you're here now.",
      "arYou": "لو كنت عرفت، كنت جيت بكري.",
-     "arThem": "مافيس مشكلة، وصلت تو."
+     "arThem": "مافيش مشكلة، وصلت تو."
     },
     {
      "where": "في الشغل",
@@ -672,7 +672,7 @@
      "you": "I should have checked first.",
      "them": "It's fine, we can fix it.",
      "arYou": "كان لازم نتأكد قبل.",
-     "arThem": "مافيس، ننجّموا نصلّحوه."
+     "arThem": "مافيش، ننجّموا نصلّحوه."
     },
     {
      "where": "في الدكان",
@@ -686,7 +686,7 @@
      "you": "I should have told you earlier.",
      "them": "It's OK, I understand.",
      "arYou": "كان لازم نخبّرك بكري.",
-     "arThem": "مافيس، فاهمك."
+     "arThem": "مافيش، فاهمك."
     }
    ],
    "swaps": [
@@ -1251,8 +1251,7 @@
     "name": "الشرط الثالث: If I'd known, I would have…",
     "body": "على حاجة فاتت وما تتغيّرش: «If I'd known» (had + التصريف الثالث) في الشرط، و«would have + التصريف الثالث» في الجواب. و«I should have checked» = كان لازم نتأكد (ندم).",
     "lessons": [
-     "b2-16",
-     "b2-17"
+     "b2-16"
     ]
    },
    {

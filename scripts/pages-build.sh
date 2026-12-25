@@ -12,10 +12,10 @@ node scripts/check-audio.mjs
 # css, the manifest, and the few absolute links the app builds by hand.
 grep -rl '/kalimni/' out --include='*.html' --include='*.css' --include='*.js' --include='*.json' --include='*.webmanifest' --include='*.txt' 2>/dev/null | while read -r f; do
   sed -i "s#/kalimni/#/#g" "$f"
-done
+done || true
 grep -rl '"/kalimni"' out --include='*.html' --include='*.js' --include='*.json' --include='*.webmanifest' 2>/dev/null | while read -r f; do
   sed -i 's#"/kalimni"#"/"#g' "$f"
-done
+done || true
 # the clips and pdfs are served from the root of the deployment, not from the repo
 rm -rf out/audio
 cp -r audio out/audio
@@ -24,5 +24,5 @@ const fs=require('fs');
 const m='out/manifest.webmanifest';
 if(fs.existsSync(m)){const j=JSON.parse(fs.readFileSync(m,'utf8'));j.id='/';j.start_url='/';j.scope='/';fs.writeFileSync(m,JSON.stringify(j,null,2));}
 "
-LEFT=$(grep -rl '/kalimni/' out --include='*.html' --include='*.css' --include='*.webmanifest' 2>/dev/null | wc -l)
+LEFT=$(grep -rl '/kalimni/' out --include='*.html' --include='*.css' --include='*.webmanifest' 2>/dev/null | wc -l || true)
 echo "pages build ready: $(find out -type f | wc -l) files, $LEFT files still mention /kalimni/"

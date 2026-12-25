@@ -1,0 +1,1311 @@
+{
+ "id": "C1",
+ "name": "متقدّم",
+ "goal": "30 جملة تخلّيك تحكي بمستوى راقي: تناقش، تفاوض، تعطي رأي دقيق، وتستعمل تعبيرات الإنجليزي الطبيعية.",
+ "lessons": [
+  {
+   "id": "c1-01",
+   "title": "ماشي إني ما نبيش",
+   "frame": "It's not that I don't want to, it's just that ___.",
+   "sentence": "It's not that I don't want to, it's just that I'm busy.",
+   "ar": "ماشي إني ما نبيش، بس أنا مشغول.",
+   "why": "تنفي سوء الفهم قبل ما تفسّر. بنية «It's not that…, it's just that…» تنقذ الموقف من الحساسية.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "It's not that I don't want to, it's just that I'm busy.",
+     "them": "I understand, no pressure.",
+     "arYou": "ماشي إني ما نبيش، بس أنا مشغول.",
+     "arThem": "فاهمك، مافيس ضغط."
+    },
+    {
+     "where": "في الشغل",
+     "you": "It's not that I don't want to help, it's just that I don't have the time.",
+     "them": "Fair enough.",
+     "arYou": "ماشي إني ما نبیش نعاون، بس ما عنديش وقت.",
+     "arThem": "معقول."
+    },
+    {
+     "where": "في العايلة",
+     "you": "It's not that I don't care, it's just that I need space.",
+     "them": "We'll give you time.",
+     "arYou": "ماشي إني ما يهمّنيش، بس نحتاج مساحة.",
+     "arThem": "نعطيوك وقت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It's not that I don't want to help, it's just that I don't have the time.",
+     "ar": "ماشي إني ما نبیش نعاون، بس ما عنديش وقت."
+    },
+    {
+     "en": "It's not that I don't care, it's just that I need space.",
+     "ar": "ماشي إني ما يهمّنيش، بس نحتاج مساحة."
+    }
+   ]
+  },
+  {
+   "id": "c1-02",
+   "title": "أنا نرى إن",
+   "frame": "I'd argue that ___.",
+   "sentence": "I'd argue that the second option is safer.",
+   "ar": "أنا نرى إن الخيار الثاني أأمن.",
+   "why": "«I'd argue that» = أنا نرى/نحاجج إن. تقدّم رأي قوي بلا ما تقول «أنا صح» — تخلّي الباب للنقاش.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "I'd argue that the second option is safer.",
+     "them": "Why do you say that?",
+     "arYou": "أنا نرى إن الخيار الثاني أأمن.",
+     "arThem": "علاش تقول هذا؟"
+    },
+    {
+     "where": "في مقابلة",
+     "you": "I'd argue that experience matters more than speed.",
+     "them": "Interesting point.",
+     "arYou": "أنا نرى إن الخبرة تهمّ أكثر من السرعة.",
+     "arThem": "نقطة مهمة."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'd argue that it's not worth the risk.",
+     "them": "Maybe you're right.",
+     "arYou": "أنا نرى إنها ما تستاهلش المخاطرة.",
+     "arThem": "يمكن معاك حق."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd argue that experience matters more than speed.",
+     "ar": "أنا نرى إن الخبرة تهمّ أكثر من السرعة."
+    },
+    {
+     "en": "I'd argue that it's not worth the risk.",
+     "ar": "أنا نرى إنها ما تستاهلش المخاطرة."
+    }
+   ]
+  },
+  {
+   "id": "c1-03",
+   "title": "فيه حجّة لـ",
+   "frame": "There's a case for ___.",
+   "sentence": "There's a case for waiting a few months.",
+   "ar": "فيه حجّة للانتظار شهور.",
+   "why": "«There's a case for» = فيه مبرّر/حجّة. تقدّم فكرة بلا ما تتبنّاها كلياً — مفيدة في النقاش.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "There's a case for waiting a few months.",
+     "them": "What would we gain?",
+     "arYou": "فيه حجّة للانتظار شهور.",
+     "arThem": "شنو نكسّبوا؟"
+    },
+    {
+     "where": "في الشركة",
+     "you": "There's a case for hiring someone local.",
+     "them": "Let's look at the cost.",
+     "arYou": "فيه حجّة لتوظيف حد محلي.",
+     "arThem": "نشوفوا التكلفة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "There's a case for keeping the old system.",
+     "them": "It's slower, though.",
+     "arYou": "فيه حجّة نخليو النظام القديم.",
+     "arThem": "بس أبطأ."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "There's a case for hiring someone local.",
+     "ar": "فيه حجّة لتوظيف حد محلي."
+    },
+    {
+     "en": "There's a case for keeping the old system.",
+     "ar": "فيه حجّة نخليو النظام القديم."
+    }
+   ]
+  },
+  {
+   "id": "c1-04",
+   "title": "بس مع هذا",
+   "frame": "That said, ___.",
+   "sentence": "That said, we still need a decision.",
+   "ar": "بس مع هذا، مازلنا نحتاجوا قرار.",
+   "why": "«That said» = بس مع هذا/مع كل هذا. تقبل كلام الطرف الثاني وبعدها ترجع لنقطتك.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "That said, we still need a decision.",
+     "them": "Agreed, let's vote.",
+     "arYou": "بس مع هذا، مازلنا نحتاجوا قرار.",
+     "arThem": "متفقين، خلّينا ننتخبوا."
+    },
+    {
+     "where": "في الشغل",
+     "you": "That said, the deadline hasn't changed.",
+     "them": "We'll work faster.",
+     "arYou": "بس مع هذا، الموعد ما تبدّلش.",
+     "arThem": "نخدموا أسرع."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "That said, I'd still do it.",
+     "them": "Then do it.",
+     "arYou": "بس مع هذا، مازلت نديرها.",
+     "arThem": "إذاً ديرها."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That said, the deadline hasn't changed.",
+     "ar": "بس مع هذا، الموعد ما تبدّلش."
+    },
+    {
+     "en": "That said, I'd still do it.",
+     "ar": "بس مع هذا، مازلت نديرها."
+    }
+   ]
+  },
+  {
+   "id": "c1-05",
+   "title": "على حد علمي",
+   "frame": "As far as I can tell, ___.",
+   "sentence": "As far as I can tell, nothing is missing.",
+   "ar": "على حد علمي، مافيس حاجة ناقصة.",
+   "why": "«As far as I can tell» = على حد علمي/على ما يبان لي. تحمي بيه نفسك من الجزم بحاجة ما تأكدتش منها.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "As far as I can tell, nothing is missing.",
+     "them": "Let's double-check anyway.",
+     "arYou": "على حد علمي، مافيس حاجة ناقصة.",
+     "arThem": "نتأكدوا على كل حال."
+    },
+    {
+     "where": "في التلفون",
+     "you": "As far as I can tell, the payment went through.",
+     "them": "I'll confirm on my side.",
+     "arYou": "على حد علمي، الدفع مشى.",
+     "arThem": "نتأكد من جهتي."
+    },
+    {
+     "where": "في الاجتماع",
+     "you": "As far as I can tell, we're on schedule.",
+     "them": "Good to hear.",
+     "arYou": "على حد علمي، إحنا في الوقت.",
+     "arThem": "مليح نسمع هذا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "As far as I can tell, the payment went through.",
+     "ar": "على حد علمي، الدفع مشى."
+    },
+    {
+     "en": "As far as I can tell, we're on schedule.",
+     "ar": "على حد علمي، إحنا في الوقت."
+    }
+   ]
+  },
+  {
+   "id": "c1-06",
+   "title": "ما نوافقش لهذي الدرجة",
+   "frame": "I wouldn't go that far.",
+   "sentence": "I wouldn't go that far.",
+   "ar": "ما نوافقش لهذي الدرجة.",
+   "why": "«I wouldn't go that far» = ما نوصّلش الموضوع لهذي الدرجة. اعتراض هادي على مبالغة.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "I wouldn't go that far.",
+     "them": "Then where would you draw the line?",
+     "arYou": "ما نوافقش لهذي الدرجة.",
+     "arThem": "وين تحطّ الحد؟"
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I wouldn't go that far, it's not that bad.",
+     "them": "Maybe you're right.",
+     "arYou": "ما نوافقش لهذي الدرجة، ماشي لهذي السوء.",
+     "arThem": "يمكن معاك حق."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I wouldn't go that far with the changes.",
+     "them": "Let's keep it smaller, then.",
+     "arYou": "ما نوافقش لهذي الدرجة في التبديلات.",
+     "arThem": "إذاً خلّيوها أصغر."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I wouldn't go that far, it's not that bad.",
+     "ar": "ما نوافقش لهذي الدرجة، ماشي لهذي السوء."
+    },
+    {
+     "en": "I wouldn't go that far with the changes.",
+     "ar": "ما نوافقش لهذي الدرجة في التبديلات."
+    }
+   ]
+  },
+  {
+   "id": "c1-07",
+   "title": "اللي تقصده",
+   "frame": "What you're saying is that ___.",
+   "sentence": "What you're saying is that we should wait.",
+   "ar": "اللي تقصده إننا لازم نستنّوا.",
+   "why": "تعيد صياغة كلام الطرف الثاني للتأكّد من الفهم. تحلّ سوء التفاهم قبل ما يكبّر.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "What you're saying is that we should wait.",
+     "them": "Exactly, that's my point.",
+     "arYou": "اللي تقصده إننا لازم نستنّوا.",
+     "arThem": "بالضبط، هذا قصدي."
+    },
+    {
+     "where": "في التلفون",
+     "you": "What you're saying is that the order was cancelled.",
+     "them": "Yes, unfortunately.",
+     "arYou": "اللي تقصده إن الطلبية تلغت.",
+     "arThem": "إيه، للأسف."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "What you're saying is that I was wrong.",
+     "them": "Not wrong, just early.",
+     "arYou": "اللي تقصده إني غلطت.",
+     "arThem": "ماشي غلطت، بس استعجلت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "What you're saying is that the order was cancelled.",
+     "ar": "اللي تقصده إن الطلبية تلغت."
+    },
+    {
+     "en": "What you're saying is that I was wrong.",
+     "ar": "اللي تقصده إني غلطت."
+    }
+   ]
+  },
+  {
+   "id": "c1-08",
+   "title": "كيفاش نشوفها",
+   "frame": "The way I see it, ___.",
+   "sentence": "The way I see it, we have two choices.",
+   "ar": "كيفاش نشوفها، عندنا خيارين.",
+   "why": "«The way I see it» = كيفاش نشوفها/من وجهة نظري. تفتح بيها تحليلك بلا ما تفرضه.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "The way I see it, we have two choices.",
+     "them": "Let's hear both.",
+     "arYou": "كيفاش نشوفها، عندنا خيارين.",
+     "arThem": "خلّينا نسمعوا الجهتين."
+    },
+    {
+     "where": "في الشغل",
+     "you": "The way I see it, the problem is communication.",
+     "them": "I agree with that.",
+     "arYou": "كيفاش نشوفها، المشكلة في التواصل.",
+     "arThem": "موافق على هذا."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "The way I see it, you should tell him.",
+     "them": "Maybe I should.",
+     "arYou": "كيفاش نشوفها، لازم تخبّره.",
+     "arThem": "يمكن لازم نخبّره."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "The way I see it, the problem is communication.",
+     "ar": "كيفاش نشوفها، المشكلة في التواصل."
+    },
+    {
+     "en": "The way I see it, you should tell him.",
+     "ar": "كيفاش نشوفها، لازم تخبّره."
+    }
+   ]
+  },
+  {
+   "id": "c1-09",
+   "title": "هذا يفتح سؤال",
+   "frame": "That raises the question of ___.",
+   "sentence": "That raises the question of who pays.",
+   "ar": "هذا يفتح سؤال: شكون يخلّص؟",
+   "why": "«That raises the question of» = هذا يفتح سؤال على. تنقل النقاش لنقطة أعمق بأدب.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "That raises the question of who pays.",
+     "them": "Good question, actually.",
+     "arYou": "هذا يفتح سؤال: شكون يخلّص؟",
+     "arThem": "سؤال مليح فعلاً."
+    },
+    {
+     "where": "في الشركة",
+     "you": "That raises the question of timing.",
+     "them": "Let's settle it now.",
+     "arYou": "هذا يفتح سؤال التوقيت.",
+     "arThem": "خلّينا نحلّوه تو."
+    },
+    {
+     "where": "في الشغل",
+     "you": "That raises the question of whether we need both.",
+     "them": "We probably don't.",
+     "arYou": "هذا يفتح سؤال: نستحقّوا الجهتين؟",
+     "arThem": "غالباً لا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That raises the question of timing.",
+     "ar": "هذا يفتح سؤال التوقيت."
+    },
+    {
+     "en": "That raises the question of whether we need both.",
+     "ar": "هذا يفتح سؤال: نستحقّوا الجهتين؟"
+    }
+   ]
+  },
+  {
+   "id": "c1-10",
+   "title": "الحكاية كلها",
+   "frame": "It boils down to ___.",
+   "sentence": "It boils down to money.",
+   "ar": "الحكاية كلها في الفلوس.",
+   "why": "«It boils down to» = في الآخر يرجع لـ. تلخّص موضوع معقّد في نقطة وحدة.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "It boils down to money.",
+     "them": "Sadly, yes.",
+     "arYou": "الحكاية كلها في الفلوس.",
+     "arThem": "للأسف، إيه."
+    },
+    {
+     "where": "في الشغل",
+     "you": "It boils down to trust.",
+     "them": "That's true.",
+     "arYou": "الحكاية كلها في الثقة.",
+     "arThem": "صحيح."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It boils down to one question: do you want it?",
+     "them": "I do.",
+     "arYou": "الحكاية كلها في سؤال واحد: تبيها؟",
+     "arThem": "نبيها."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It boils down to trust.",
+     "ar": "الحكاية كلها في الثقة."
+    },
+    {
+     "en": "It boils down to one question.",
+     "ar": "الحكاية كلها في سؤال واحد."
+    }
+   ]
+  },
+  {
+   "id": "c1-11",
+   "title": "ما ننساوش",
+   "frame": "Let's not lose sight of ___.",
+   "sentence": "Let's not lose sight of the main goal.",
+   "ar": "ما ننساوش الهدف الرئيسي.",
+   "why": "«lose sight of» = ننسى/نضيّع من نظرنا. ترجّع النقاش للهدف كي يتشتّت.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "Let's not lose sight of the main goal.",
+     "them": "You're right, we're drifting.",
+     "arYou": "ما ننساوش الهدف الرئيسي.",
+     "arThem": "معاك حق، تفرّقنا."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Let's not lose sight of the deadline.",
+     "them": "Three days left.",
+     "arYou": "ما ننساوش الموعد.",
+     "arThem": "باقي ثلاثة أيام."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "Let's not lose sight of why we started.",
+     "them": "Good reminder.",
+     "arYou": "ما ننساوش علاش بدينا.",
+     "arThem": "تذكير مليح."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Let's not lose sight of the deadline.",
+     "ar": "ما ننساوش الموعد."
+    },
+    {
+     "en": "Let's not lose sight of why we started.",
+     "ar": "ما ننساوش علاش بدينا."
+    }
+   ]
+  },
+  {
+   "id": "c1-12",
+   "title": "بعد ما وزنّا",
+   "frame": "All things considered, ___.",
+   "sentence": "All things considered, it's a good deal.",
+   "ar": "بعد ما وزنّا كل شي، صفقة مليحة.",
+   "why": "«All things considered» = بعد ما نحسبوا كل شي. تعطي حكم نهائي بعد موازنة.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "All things considered, it's a good deal.",
+     "them": "Then let's sign.",
+     "arYou": "بعد ما وزنّا كل شي، صفقة مليحة.",
+     "arThem": "إذاً نمضیوا."
+    },
+    {
+     "where": "في الشغل",
+     "you": "All things considered, I'd stay.",
+     "them": "Even with the low pay?",
+     "arYou": "بعد ما وزنّا كل شي، نقعد.",
+     "arThem": "حتى بالخلاص القليل؟"
+    },
+    {
+     "where": "في السفر",
+     "you": "All things considered, the train is better.",
+     "them": "Let's take the train, then.",
+     "arYou": "بعد ما وزنّا كل شي، القطار أحسن.",
+     "arThem": "إذاً ناخدوا القطار."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "All things considered, I'd stay.",
+     "ar": "بعد ما وزنّا كل شي، نقعد."
+    },
+    {
+     "en": "All things considered, the train is better.",
+     "ar": "بعد ما وزنّا كل شي، القطار أحسن."
+    }
+   ]
+  },
+  {
+   "id": "c1-13",
+   "title": "ميول لـ",
+   "frame": "I'd be inclined to ___.",
+   "sentence": "I'd be inclined to accept.",
+   "ar": "ميولي نميل نقبل.",
+   "why": "«I'd be inclined to» = ميولي/أرجّح إني. رأي ناعم بلا التزام قاطع.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "I'd be inclined to accept.",
+     "them": "Any concerns?",
+     "arYou": "ميولي نميل نقبل.",
+     "arThem": "فيه تحفّظات؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'd be inclined to wait another month.",
+     "them": "That could cost us.",
+     "arYou": "ميولي نميل نستنى شهر زيادة.",
+     "arThem": "هذا ينجّم يكلّفنا."
+    },
+    {
+     "where": "في الشركة",
+     "you": "I'd be inclined to say no.",
+     "them": "Let's discuss it more.",
+     "arYou": "ميولي نميل نقول لا.",
+     "arThem": "خلّينا نحكيو أكثر."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd be inclined to wait another month.",
+     "ar": "ميولي نميل نستنى شهر زيادة."
+    },
+    {
+     "en": "I'd be inclined to say no.",
+     "ar": "ميولي نميل نقول لا."
+    }
+   ]
+  },
+  {
+   "id": "c1-14",
+   "title": "في مصلحتك",
+   "frame": "It would be in your interest to ___.",
+   "sentence": "It would be in your interest to sign today.",
+   "ar": "في مصلحتك تمضي اليوم.",
+   "why": "«in your interest» = في مصلحتك. تحرّك الطرف الثاني بمصلحته، ماشي بالضغط.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "It would be in your interest to sign today.",
+     "them": "Why today?",
+     "arYou": "في مصلحتك تمضي اليوم.",
+     "arThem": "علاش اليوم؟"
+    },
+    {
+     "where": "في الشركة",
+     "you": "It would be in your interest to read the contract.",
+     "them": "I'll read it tonight.",
+     "arYou": "في مصلحتك تقرا العقد.",
+     "arThem": "نقراه الليلة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "It would be in your interest to tell them first.",
+     "them": "I'll call them now.",
+     "arYou": "في مصلحتك تخبّرهم أنت الأول.",
+     "arThem": "نعيّطلهم تو."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It would be in your interest to read the contract.",
+     "ar": "في مصلحتك تقرا العقد."
+    },
+    {
+     "en": "It would be in your interest to tell them first.",
+     "ar": "في مصلحتك تخبّرهم أنت الأول."
+    }
+   ]
+  },
+  {
+   "id": "c1-15",
+   "title": "ماشي مجبورين",
+   "frame": "We're under no obligation to ___.",
+   "sentence": "We're under no obligation to accept.",
+   "ar": "ماشي مجبورين نقبلوا.",
+   "why": "«under no obligation» = ماشي ملزوم/مجبور. تثبّت موقعك القانوني بلا ما تكون عدواني.",
+   "situations": [
+    {
+     "where": "في الشركة",
+     "you": "We're under no obligation to accept.",
+     "them": "Let's talk about the terms.",
+     "arYou": "ماشي مجبورين نقبلوا.",
+     "arThem": "خلّينا نحكيو على الشروط."
+    },
+    {
+     "where": "في التلفون",
+     "you": "We're under no obligation to pay now.",
+     "them": "I'll check with my manager.",
+     "arYou": "ماشي مجبورين نخلّصوا تو.",
+     "arThem": "نتأكد من المدير."
+    },
+    {
+     "where": "في الشغل",
+     "you": "We're under no obligation to explain our reasons.",
+     "them": "Understood.",
+     "arYou": "ماشي مجبورين نفسّروا أسبابنا.",
+     "arThem": "مفهوم."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "We're under no obligation to pay now.",
+     "ar": "ماشي مجبورين نخلّصوا تو."
+    },
+    {
+     "en": "We're under no obligation to explain our reasons.",
+     "ar": "ماشي مجبورين نفسّروا أسبابنا."
+    }
+   ]
+  },
+  {
+   "id": "c1-16",
+   "title": "نبي ضمانات",
+   "frame": "I'd want assurances that ___.",
+   "sentence": "I'd want assurances that the price won't change.",
+   "ar": "نبي ضمانات إن السعر ما يتبدّلش.",
+   "why": "«assurances» = ضمانات/تأكيدات. تحمي بيه الاتفاق من التبديل بعدين.",
+   "situations": [
+    {
+     "where": "في الشركة",
+     "you": "I'd want assurances that the price won't change.",
+     "them": "We can fix it in the contract.",
+     "arYou": "نبي ضمانات إن السعر ما يتبدّلش.",
+     "arThem": "ننجّموا نثبّتوه في العقد."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'd want assurances that the team stays the same.",
+     "them": "That's fair.",
+     "arYou": "نبي ضمانات إن الفريق ما يتبدّلش.",
+     "arThem": "هذا عدل."
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'd want assurances that the work is guaranteed.",
+     "them": "Two years, in writing.",
+     "arYou": "نبي ضمانات إن الخدمة مضمونة.",
+     "arThem": "سنتين، مكتوب."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd want assurances that the team stays the same.",
+     "ar": "نبي ضمانات إن الفريق ما يتبدّلش."
+    },
+    {
+     "en": "I'd want assurances that the work is guaranteed.",
+     "ar": "نبي ضمانات إن الخدمة مضمونة."
+    }
+   ]
+  },
+  {
+   "id": "c1-17",
+   "title": "هذا خط أحمر",
+   "frame": "That's a deal-breaker for us.",
+   "sentence": "That's a deal-breaker for us.",
+   "ar": "هذا خط أحمر بالنسبالنا.",
+   "why": "«deal-breaker» = حاجة توقف الصفقة. تقولها كي الشرط ما ينجّمش يتعدّى.",
+   "situations": [
+    {
+     "where": "في الشركة",
+     "you": "That's a deal-breaker for us.",
+     "them": "Then we'll change that clause.",
+     "arYou": "هذا خط أحمر بالنسبالنا.",
+     "arThem": "إذاً نبدّلوا هذا البند."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Exclusive rights are a deal-breaker for us.",
+     "them": "Let's find another way.",
+     "arYou": "الحقوق الحصرية خط أحمر بالنسبالنا.",
+     "arThem": "نلقاو طريقة ثانية."
+    },
+    {
+     "where": "في التلفون",
+     "you": "Paying in advance is a deal-breaker for us.",
+     "them": "We can do fifty percent.",
+     "arYou": "الخلاص مقدّم خط أحمر بالنسبالنا.",
+     "arThem": "ننجّموا خمسين بالمائة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Exclusive rights are a deal-breaker for us.",
+     "ar": "الحقوق الحصرية خط أحمر بالنسبالنا."
+    },
+    {
+     "en": "Paying in advance is a deal-breaker for us.",
+     "ar": "الخلاص مقدّم خط أحمر بالنسبالنا."
+    }
+   ]
+  },
+  {
+   "id": "c1-18",
+   "title": "نكمّلوها بعدين",
+   "frame": "Let's take it offline.",
+   "sentence": "Let's take it offline.",
+   "ar": "خلّينا نكمّلوها بعدين على جنب.",
+   "why": "«take it offline» = ننقلوا الموضوع برّه الاجتماع/في مكان ثاني. تستعملها كي النقاش يولّي طويل.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "Let's take it offline.",
+     "them": "Good idea, we're short on time.",
+     "arYou": "خلّينا نكمّلوها بعدين على جنب.",
+     "arThem": "فكرة مليحة، الوقت ضيّق."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Let's take it offline and come back with numbers.",
+     "them": "I'll prepare them.",
+     "arYou": "خلّينا نكمّلوها بعدين ونجيبوا أرقام.",
+     "arThem": "نجهّزهم."
+    },
+    {
+     "where": "في الشركة",
+     "you": "Let's take it offline with the lawyers.",
+     "them": "Agreed.",
+     "arYou": "خلّينا نكمّلوها بعدين مع المحامين.",
+     "arThem": "متفقين."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Let's take it offline and come back with numbers.",
+     "ar": "خلّينا نكمّلوها بعدين ونجيبوا أرقام."
+    },
+    {
+     "en": "Let's take it offline with the lawyers.",
+     "ar": "خلّينا نكمّلوها بعدين مع المحامين."
+    }
+   ]
+  },
+  {
+   "id": "c1-19",
+   "title": "ما ننجّمش نمنع حسي",
+   "frame": "I can't help feeling that ___.",
+   "sentence": "I can't help feeling that something is wrong.",
+   "ar": "ما ننجّمش نمنع إحساسي إن فيه حاجة غالطة.",
+   "why": "«I can't help feeling» = ما ننجّمش نمنع إحساسي. تعبّر على حدس بلا ما تجزم.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I can't help feeling that something is wrong.",
+     "them": "Let's check the numbers again.",
+     "arYou": "ما ننجّمش نمنع إحساسي إن فيه حاجة غالطة.",
+     "arThem": "نتأكدوا من الأرقام مرة ثانية."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I can't help feeling that he's hiding something.",
+     "them": "You might be right.",
+     "arYou": "ما ننجّمش نمنع إحساسي إنه مخبّي حاجة.",
+     "arThem": "يمكن معاك حق."
+    },
+    {
+     "where": "في الاجتماع",
+     "you": "I can't help feeling we're missing the point.",
+     "them": "Go on.",
+     "arYou": "ما ننجّمش نمنع إحساسي إننا فايتين النقطة.",
+     "arThem": "كمّل."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I can't help feeling that he's hiding something.",
+     "ar": "ما ننجّمش نمنع إحساسي إنه مخبّي حاجة."
+    },
+    {
+     "en": "I can't help feeling we're missing the point.",
+     "ar": "ما ننجّمش نمنع إحساسي إننا فايتين النقطة."
+    }
+   ]
+  },
+  {
+   "id": "c1-20",
+   "title": "ماشي من عوايدي",
+   "frame": "It's not something I'd normally do.",
+   "sentence": "It's not something I'd normally do, but I'll make an exception.",
+   "ar": "ماشي من عوايدي، بس ندير استثناء.",
+   "why": "تستعملها كي تخرج على قاعدتك — تعطي الاستثناء قيمة وتخلّي الطرف الثاني يحسّ بيها.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "It's not something I'd normally do, but I'll make an exception.",
+     "them": "I appreciate that.",
+     "arYou": "ماشي من عوايدي، بس ندير استثناء.",
+     "arThem": "نقدّر هذا."
+    },
+    {
+     "where": "في التلفون",
+     "you": "It's not something I'd normally do, but I'll send it today.",
+     "them": "Thank you, that helps a lot.",
+     "arYou": "ماشي من عوايدي، بس نبعثها اليوم.",
+     "arThem": "شكراً، هذا يعاون هلبا."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It's not something I'd normally do, but I'll lend you the car.",
+     "them": "You're a real friend.",
+     "arYou": "ماشي من عوايدي، بس نسلفك الكرهبة.",
+     "arThem": "إنت صاحب بجد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It's not something I'd normally do, but I'll send it today.",
+     "ar": "ماشي من عوايدي، بس نبعثها اليوم."
+    },
+    {
+     "en": "It's not something I'd normally do, but I'll lend you the car.",
+     "ar": "ماشي من عوايدي، بس نسلفك الكرهبة."
+    }
+   ]
+  },
+  {
+   "id": "c1-21",
+   "title": "مسألة توقيت",
+   "frame": "It's more a question of ___ than ___.",
+   "sentence": "It's more a question of timing than money.",
+   "ar": "المسألة مسألة توقيت أكثر من فلوس.",
+   "why": "«more a question of X than Y» = مسألة X أكثر من Y. تفصل بين سببين وتحدّد الأهم.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "It's more a question of timing than money.",
+     "them": "When would work?",
+     "arYou": "المسألة مسألة توقيت أكثر من فلوس.",
+     "arThem": "وقتاش يمشي؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "It's more a question of trust than skills.",
+     "them": "That changes things.",
+     "arYou": "المسألة مسألة ثقة أكثر من مهارات.",
+     "arThem": "هذا يبدّل الحكاية."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It's more a question of principle than price.",
+     "them": "I see what you mean.",
+     "arYou": "المسألة مسألة مبدأ أكثر من سعر.",
+     "arThem": "فهمت قصدك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It's more a question of trust than skills.",
+     "ar": "المسألة مسألة ثقة أكثر من مهارات."
+    },
+    {
+     "en": "It's more a question of principle than price.",
+     "ar": "المسألة مسألة مبدأ أكثر من سعر."
+    }
+   ]
+  },
+  {
+   "id": "c1-22",
+   "title": "مافيس فايدة",
+   "frame": "There's no point in ___ing about it.",
+   "sentence": "There's no point in arguing about it.",
+   "ar": "مافيس فايدة نتجادلوا عليها.",
+   "why": "«There's no point in» + فعل بـ-ing = مافيس فايدة. تقفل نقاش ما يوصلش لحل.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "There's no point in arguing about it.",
+     "them": "Agreed, let's move on.",
+     "arYou": "مافيس فايدة نتجادلوا عليها.",
+     "arThem": "متفقين، خلّينا نكمّلوا."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "There's no point in worrying about it now.",
+     "them": "You're right.",
+     "arYou": "مافيس فايدة نقلقوا عليها تو.",
+     "arThem": "معاك حق."
+    },
+    {
+     "where": "في الشغل",
+     "you": "There's no point in blaming each other.",
+     "them": "Let's fix the process.",
+     "arYou": "مافيس فايدة نلوموا بعضنا.",
+     "arThem": "نصلّحوا الطريقة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "There's no point in worrying about it now.",
+     "ar": "مافيس فايدة نقلقوا عليها تو."
+    },
+    {
+     "en": "There's no point in blaming each other.",
+     "ar": "مافيس فايدة نلوموا بعضنا."
+    }
+   ]
+  },
+  {
+   "id": "c1-23",
+   "title": "نفضّل نستنى",
+   "frame": "I'd sooner ___ than ___.",
+   "sentence": "I'd sooner wait than risk it.",
+   "ar": "نفضّل نستنى على ما نخاطر.",
+   "why": "«I'd sooner X than Y» = نفضّل X على Y. مقارنة بين خيارين، الفعل في المصدر بلا to.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'd sooner wait than risk it.",
+     "them": "Patience is the safer choice.",
+     "arYou": "نفضّل نستنى على ما نخاطر.",
+     "arThem": "الصبر اختيار أأمن."
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'd sooner pay more than change supplier.",
+     "them": "Loyalty, then.",
+     "arYou": "نفضّل نخلّص أكثر على ما نبدّل المورّد.",
+     "arThem": "إذاً وفاء."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'd sooner walk than take that bus.",
+     "them": "It's not that far.",
+     "arYou": "نفضّل نمشي على ما ناخد هذا الباص.",
+     "arThem": "ماشي بعيد لهذي الدرجة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd sooner pay more than change supplier.",
+     "ar": "نفضّل نخلّص أكثر على ما نبدّل المورّد."
+    },
+    {
+     "en": "I'd sooner walk than take that bus.",
+     "ar": "نفضّل نمشي على ما ناخد هذا الباص."
+    }
+   ]
+  },
+  {
+   "id": "c1-24",
+   "title": "القول ساهل",
+   "frame": "It's easier said than done.",
+   "sentence": "It's easier said than done.",
+   "ar": "القول ساهل والعمل صعيب.",
+   "why": "مثل شائع. تقولها كي حد يعطي نصيحة ساهلة في الكلام وصعيبة في التنفيذ.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "It's easier said than done.",
+     "them": "True, but we have to try.",
+     "arYou": "القول ساهل والعمل صعيب.",
+     "arThem": "صحيح، بس لازم نجرّبوا."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It's easier said than done, believe me.",
+     "them": "I know, I know.",
+     "arYou": "القول ساهل والعمل صعيب، ثق فيّ.",
+     "arThem": "عارف، عارف."
+    },
+    {
+     "where": "في الاجتماع",
+     "you": "It's easier said than done with this budget.",
+     "them": "Then let's plan carefully.",
+     "arYou": "القول ساهل والعمل صعيب بهذي الميزانية.",
+     "arThem": "إذاً نخطّطوا بعناية."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It's easier said than done, believe me.",
+     "ar": "القول ساهل والعمل صعيب، ثق فيّ."
+    },
+    {
+     "en": "It's easier said than done with this budget.",
+     "ar": "القول ساهل والعمل صعيب بهذي الميزانية."
+    }
+   ]
+  },
+  {
+   "id": "c1-25",
+   "title": "هذا برّه الموضوع",
+   "frame": "That's beside the point.",
+   "sentence": "That's beside the point.",
+   "ar": "هذا برّه الموضوع.",
+   "why": "«beside the point» = ماشي في صلب الموضوع. ترجّع النقاش بلا ما تهين اللي قالها.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "That's beside the point.",
+     "them": "You're right, let's stay focused.",
+     "arYou": "هذا برّه الموضوع.",
+     "arThem": "معاك حق، خلّينا نركّزوا."
+    },
+    {
+     "where": "في الشغل",
+     "you": "That's beside the point, the question is cost.",
+     "them": "Fair enough.",
+     "arYou": "هذا برّه الموضوع، السؤال هو التكلفة.",
+     "arThem": "معقول."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "That's beside the point, honestly.",
+     "them": "OK, I hear you.",
+     "arYou": "هذا برّه الموضوع، بصراحة.",
+     "arThem": "أوكي، سمعتك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That's beside the point, the question is cost.",
+     "ar": "هذا برّه الموضوع، السؤال هو التكلفة."
+    },
+    {
+     "en": "That's beside the point, honestly.",
+     "ar": "هذا برّه الموضوع، بصراحة."
+    }
+   ]
+  },
+  {
+   "id": "c1-26",
+   "title": "تنيّهت",
+   "frame": "You've lost me.",
+   "sentence": "You've lost me.",
+   "ar": "تنيّهتني، ما لحقتش معاك.",
+   "why": "«You've lost me» = ضيّعتني/ما فهمتش. تقولها للحد اللي حكى بسرعة ولا معقّد بلا إحراج.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "You've lost me.",
+     "them": "Sorry, let me start again.",
+     "arYou": "تنيّهتني، ما لحقتش معاك.",
+     "arThem": "سمحنا، خلّيني نبدا من جديد."
+    },
+    {
+     "where": "في الشغل",
+     "you": "You've lost me at the second point.",
+     "them": "I'll explain it more simply.",
+     "arYou": "تنيّهتني في النقطة الثانية.",
+     "arThem": "نفسّرها أبسط."
+    },
+    {
+     "where": "في التلفون",
+     "you": "You've lost me, can you repeat the number?",
+     "them": "Of course.",
+     "arYou": "تنيّهتني، تعيد الرقم؟",
+     "arThem": "أكيد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "You've lost me at the second point.",
+     "ar": "تنيّهتني في النقطة الثانية."
+    },
+    {
+     "en": "You've lost me, can you repeat the number?",
+     "ar": "تنيّهتني، تعيد الرقم؟"
+    }
+   ]
+  },
+  {
+   "id": "c1-27",
+   "title": "ناخد كلمتك",
+   "frame": "I'll take your word for it.",
+   "sentence": "I'll take your word for it.",
+   "ar": "ناخد كلمتك ونثق فيها.",
+   "why": "«take your word for it» = نصدّقك بلا ما نتأكد. ثقة، بس فيها شوية تحفّظ.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'll take your word for it.",
+     "them": "You won't regret it.",
+     "arYou": "ناخد كلمتك ونثق فيها.",
+     "arThem": "ما تندمش."
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'll take your word for it, but send it in writing.",
+     "them": "I'll email you now.",
+     "arYou": "ناخد كلمتك، بس ابعتها مكتوبة.",
+     "arThem": "نبعثلك إيميل تو."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'll take your word for it, you know the place better.",
+     "them": "Trust me on this one.",
+     "arYou": "ناخد كلمتك، إنت تعرف المكان أكثر.",
+     "arThem": "ثق فيّ في هذي."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'll take your word for it, but send it in writing.",
+     "ar": "ناخد كلمتك، بس ابعتها مكتوبة."
+    },
+    {
+     "en": "I'll take your word for it, you know the place better.",
+     "ar": "ناخد كلمتك، إنت تعرف المكان أكثر."
+    }
+   ]
+  },
+  {
+   "id": "c1-28",
+   "title": "كي نوصلوا",
+   "frame": "Let's cross that bridge when we come to it.",
+   "sentence": "Let's cross that bridge when we come to it.",
+   "ar": "كي نوصلوا للجسر، نعدّيوه.",
+   "why": "مثل إنجليزي: «نحلّوا المشكلة كي تصير». تأجّل القلق على حاجة مازالت بعيدة.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "Let's cross that bridge when we come to it.",
+     "them": "Fair enough.",
+     "arYou": "كي نوصلوا للجسر، نعدّيوه.",
+     "arThem": "معقول."
+    },
+    {
+     "where": "في الشركة",
+     "you": "Let's cross that bridge when we come to it, the contract isn't signed yet.",
+     "them": "Agreed.",
+     "arYou": "كي نوصلوا للجسر نعدّيوه، العقد مازال ما تمضاش.",
+     "arThem": "متفقين."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "Let's cross that bridge when we come to it.",
+     "them": "You're right, no need to worry now.",
+     "arYou": "كي نوصلوا للجسر، نعدّيوه.",
+     "arThem": "معاك حق، مافيس داعي نقلقوا تو."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Let's cross that bridge when we come to it, the contract isn't signed yet.",
+     "ar": "كي نوصلوا للجسر نعدّيوه، العقد مازال ما تمضاش."
+    },
+    {
+     "en": "Let's cross that bridge when we come to it.",
+     "ar": "كي نوصلوا للجسر، نعدّيوه."
+    }
+   ]
+  },
+  {
+   "id": "c1-29",
+   "title": "ما يحتاجش قول",
+   "frame": "It goes without saying that ___.",
+   "sentence": "It goes without saying that it stays between us.",
+   "ar": "ما يحتاجش نقول إنها تبقى بيناتنا.",
+   "why": "«It goes without saying» = ما يحتاجش نقول. تأكّد على حاجة واضحة بلا ما تكون ثقيل.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "It goes without saying that it stays between us.",
+     "them": "Of course.",
+     "arYou": "ما يحتاجش نقول إنها تبقى بيناتنا.",
+     "arThem": "أكيد."
+    },
+    {
+     "where": "في الشركة",
+     "you": "It goes without saying that quality comes first.",
+     "them": "We agree completely.",
+     "arYou": "ما يحتاجش نقول إن الجودة الأول.",
+     "arThem": "متفقين تماماً."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It goes without saying that you're welcome anytime.",
+     "them": "Thanks, that means a lot.",
+     "arYou": "ما يحتاجش نقول إنك مرحّب بيك في أي وقت.",
+     "arThem": "شكراً، هذا يعنيلي هلبا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It goes without saying that quality comes first.",
+     "ar": "ما يحتاجش نقول إن الجودة الأول."
+    },
+    {
+     "en": "It goes without saying that you're welcome anytime.",
+     "ar": "ما يحتاجش نقول إنك مرحّب بيك في أي وقت."
+    }
+   ]
+  },
+  {
+   "id": "c1-30",
+   "title": "نخلّيوها هكي",
+   "frame": "Let's leave it at that.",
+   "sentence": "Let's leave it at that.",
+   "ar": "خلّينا نخلّيوها هكي.",
+   "why": "«leave it at that» = نوقفوا هنا ونخلّيوها كيما هي. تقفل موضوع بلا ما تكمّل الجدل.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "Let's leave it at that.",
+     "them": "Agreed, we've covered enough.",
+     "arYou": "خلّينا نخلّيوها هكي.",
+     "arThem": "متفقين، غطّينا كفاية."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "Let's leave it at that, no need to argue.",
+     "them": "Fine by me.",
+     "arYou": "خلّينا نخلّيوها هكي، مافيس داعي نتجادلوا.",
+     "arThem": "يمشي معايا."
+    },
+    {
+     "where": "في التلفون",
+     "you": "Let's leave it at that and talk next week.",
+     "them": "Sounds good.",
+     "arYou": "خلّينا نخلّيوها هكي ونحكيو الأسبوع الجاي.",
+     "arThem": "مليح."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Let's leave it at that, no need to argue.",
+     "ar": "خلّينا نخلّيوها هكي، مافيس داعي نتجادلوا."
+    },
+    {
+     "en": "Let's leave it at that and talk next week.",
+     "ar": "خلّينا نخلّيوها هكي ونحكيو الأسبوع الجاي."
+    }
+   ]
+  }
+ ],
+ "note": {
+  "title": "شنو بنى القوالب الثلاثين هذي",
+  "intro": "في C1 القوالب ماشي بس جمل — هذي أدوات نقاش. هذي الأنظمة اللي جوّاها، وكلها تشتغل في الكلام اليومي ماشي في الكتب بس.",
+  "rules": [
+   {
+    "name": "التخفيف والتحفّظ: I'd argue / There's a case for / I'd be inclined to",
+    "body": "ثلاث درجات من قوة الرأي. «There's a case for» أضعف («فيه حجّة»)، «I'd be inclined to» في الوسط («ميولي»)، «I'd argue that» أقوى («أنا نرى»). اختار على حسب قوة موقفك.",
+    "lessons": [
+     "c1-02",
+     "c1-03",
+     "c1-13"
+    ]
+   },
+   {
+    "name": "النفي المضاعف للمعنى: It's not that…, it's just that…",
+    "body": "تنفي سوء الفهم قبل ما تفسّر: «It's not that I don't want to, it's just that I'm busy». النفي الأول ينفي التفسير الغلط، والثاني يعطي السبب الحقيقي.",
+    "lessons": [
+     "c1-01"
+    ]
+   },
+   {
+    "name": "الاعتراض الهادي: That said / That's beside the point / I wouldn't go that far",
+    "body": "ثلاث طرق تعترض بلا خصام. «That said» تقبل وبعدها ترجع لنقطتك، «beside the point» تقول ماشي في صلب الموضوع، «I wouldn't go that far» ترفض المبالغة.",
+    "lessons": [
+     "c1-04",
+     "c1-06",
+     "c1-25"
+    ]
+   },
+   {
+    "name": "التأكّد من الفهم: What you're saying is that / You've lost me",
+    "body": "«What you're saying is that…» تعيد صياغة كلام الطرف الثاني، و«You've lost me» تقول ما لحقتش. الثنتين يوقّفوا سوء التفاهم قبل ما يكبّر.",
+    "lessons": [
+     "c1-07",
+     "c1-26"
+    ]
+   },
+   {
+    "name": "الحماية في الكلام: As far as I can tell / I can't help feeling",
+    "body": "«As far as I can tell» = على حد علمي (تحمي من الجزم)، «I can't help feeling» = ما ننجّمش نمنع إحساسي (حدس بلا جزم).",
+    "lessons": [
+     "c1-05",
+     "c1-19"
+    ]
+   },
+   {
+    "name": "التفاوض المتقدّم: deal-breaker / assurances / under no obligation",
+    "body": "«That's a deal-breaker» = خط أحمر، «I'd want assurances that…» = نبي ضمانات، «We're under no obligation to…» = ماشي مجبورين. هذي لغة تثبّت بيها موقعك.",
+    "lessons": [
+     "c1-14",
+     "c1-15",
+     "c1-16",
+     "c1-17"
+    ]
+   },
+   {
+    "name": "التفضيل المقارن: I'd sooner X than Y",
+    "body": "«I'd sooner wait than risk it» = نفضّل نستنى على ما نخاطر. الفعلين في المصدر بلا to بعد sooner وthan.",
+    "lessons": [
+     "c1-23"
+    ]
+   },
+   {
+    "name": "تعبيرات ثابتة ما تتبدّلش",
+    "body": "«It's easier said than done»، «Let's cross that bridge when we come to it»، «It goes without saying»، «Let's leave it at that». هذي وحدات كاملة — تحفظها كي هي وتستعملها في مكانها.",
+    "lessons": [
+     "c1-24",
+     "c1-28",
+     "c1-29",
+     "c1-30"
+    ]
+   }
+  ]
+ }
+}

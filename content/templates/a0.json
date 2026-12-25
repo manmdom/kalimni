@@ -1,0 +1,1345 @@
+{
+ "id": "A0",
+ "name": "الصفر",
+ "goal": "30 جملة قصيرة تخليك تفهم وتتفاهم من أول يوم: تحيّي، تشكر، تعرّف بنفسك، وتطلب اللي تحتاجه.",
+ "lessons": [
+  {
+   "id": "a0-01",
+   "title": "تحيّة",
+   "frame": "Hello!",
+   "sentence": "Hello!",
+   "ar": "أهلاً!",
+   "why": "أول كلمة تقولها كي تدخل على واحد ولا على دكان. كلمة وحدة، تنطقها وانت مبتسم، وتفتح بيها كل كلام.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "Hello!",
+     "them": "Hello! How can I help you?",
+     "arYou": "أهلاً!",
+     "arThem": "أهلاً! كيف نعاونك؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "Hello, I'm here for the meeting.",
+     "them": "Welcome, come in.",
+     "arYou": "أهلاً، أنا هنا للاجتماع.",
+     "arThem": "مرحبا، ادخل."
+    },
+    {
+     "where": "في التلفون",
+     "you": "Hello? This is Salem.",
+     "them": "Hi Salem.",
+     "arYou": "ألو؟ معاك سالم.",
+     "arThem": "أهلاً سالم."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Hello, Salem!",
+     "ar": "أهلاً يا سالم!"
+    },
+    {
+     "en": "Hello there!",
+     "ar": "أهلاً بيك!"
+    }
+   ]
+  },
+  {
+   "id": "a0-02",
+   "title": "صباح الخير",
+   "frame": "Good morning.",
+   "sentence": "Good morning.",
+   "ar": "صباح الخير.",
+   "why": "تحيّة الصبح. تقولها من الفجر لحد الظهر، وفيها احترام أكثر من «hello».",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "Good morning.",
+     "them": "Good morning. How are you?",
+     "arYou": "صباح الخير.",
+     "arThem": "صباح الخير. كيف حالك؟"
+    },
+    {
+     "where": "في الفندق",
+     "you": "Good morning. I'd like breakfast.",
+     "them": "Of course, sir.",
+     "arYou": "صباح الخير. نبي فطور.",
+     "arThem": "أكيد يا سيدي."
+    },
+    {
+     "where": "في الشارع",
+     "you": "Good morning, Mr Ali.",
+     "them": "Good morning, Salem.",
+     "arYou": "صباح الخير يا مستر علي.",
+     "arThem": "صباح الخير يا سالم."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Good morning, Mr Ali.",
+     "ar": "صباح الخير يا مستر علي."
+    },
+    {
+     "en": "Good morning, everyone.",
+     "ar": "صباح الخير للجميع."
+    }
+   ]
+  },
+  {
+   "id": "a0-03",
+   "title": "شكراً",
+   "frame": "Thank you.",
+   "sentence": "Thank you.",
+   "ar": "شكراً.",
+   "why": "أكثر كلمة تحتاجها في أي مكان: كي يعاونك واحد، كي يجيبلك حاجة، كي يفتحلك الباب. تقولها وتخلي الناس تحب تخدمك.",
+   "situations": [
+    {
+     "where": "في القهوة",
+     "you": "Thank you.",
+     "them": "You're welcome.",
+     "arYou": "شكراً.",
+     "arThem": "العفو."
+    },
+    {
+     "where": "في التاكسي",
+     "you": "Thank you. Keep the change.",
+     "them": "Thank you, sir.",
+     "arYou": "شكراً. خلّي الباقي.",
+     "arThem": "شكراً يا سيدي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Thank you for your help.",
+     "them": "Any time.",
+     "arYou": "شكراً على مساعدتك.",
+     "arThem": "في أي وقت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Thank you very much.",
+     "ar": "شكراً هلبا."
+    },
+    {
+     "en": "Thank you for your help.",
+     "ar": "شكراً على مساعدتك."
+    }
+   ]
+  },
+  {
+   "id": "a0-04",
+   "title": "لو سمحت",
+   "frame": "Please.",
+   "sentence": "Water, please.",
+   "ar": "ما، لو سمحت.",
+   "why": "كلمة صغيرة تخلي الطلب مؤدب. تحطها في آخر أي طلب: water please، coffee please. بلاها الطلب يبان أمر.",
+   "situations": [
+    {
+     "where": "في المطعم",
+     "you": "Water, please.",
+     "them": "Still or sparkling?",
+     "arYou": "ما، لو سمحت.",
+     "arThem": "عادي ولا غازي؟"
+    },
+    {
+     "where": "في الدكان",
+     "you": "This one, please.",
+     "them": "Here you are.",
+     "arYou": "هذا، لو سمحت.",
+     "arThem": "اتفضل."
+    },
+    {
+     "where": "في المكتب",
+     "you": "A pen, please.",
+     "them": "Sure.",
+     "arYou": "قلم، لو سمحت.",
+     "arThem": "أكيد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Coffee, please.",
+     "ar": "قهوة، لو سمحت."
+    },
+    {
+     "en": "A pen, please.",
+     "ar": "قلم، لو سمحت."
+    }
+   ]
+  },
+  {
+   "id": "a0-05",
+   "title": "إيه لو سمحت",
+   "frame": "Yes, please.",
+   "sentence": "Yes, please.",
+   "ar": "إيه، لو سمحت.",
+   "why": "كي يعرضوا عليك حاجة وتحبها. «yes» وحدها ناشفة شوية، و«yes, please» تخلّي الرد مؤدب.",
+   "situations": [
+    {
+     "where": "في القهوة",
+     "you": "Yes, please.",
+     "them": "Coming right up.",
+     "arYou": "إيه، لو سمحت.",
+     "arThem": "توا نجيبها."
+    },
+    {
+     "where": "في الدكان",
+     "you": "Yes, please. How much?",
+     "them": "Ten dinars.",
+     "arYou": "إيه، لو سمحت. قدّاش؟",
+     "arThem": "عشرة دينار."
+    },
+    {
+     "where": "في الفندق",
+     "you": "Yes, please. A room for one night.",
+     "them": "Passport, please.",
+     "arYou": "إيه، لو سمحت. غرفة لليلة.",
+     "arThem": "الجواز، لو سمحت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Yes, please. Thank you.",
+     "ar": "إيه، لو سمحت. شكراً."
+    },
+    {
+     "en": "Yes, please. How much?",
+     "ar": "إيه، لو سمحت. قدّاش؟"
+    }
+   ]
+  },
+  {
+   "id": "a0-06",
+   "title": "لا شكراً",
+   "frame": "No, thank you.",
+   "sentence": "No, thank you.",
+   "ar": "لا، شكراً.",
+   "why": "ترفض بلا ما تجرّح. «no» وحدها تبان قاسية، و«no, thank you» ترفض وتشكر في نفس الوقت.",
+   "situations": [
+    {
+     "where": "في القهوة",
+     "you": "No, thank you.",
+     "them": "No problem.",
+     "arYou": "لا، شكراً.",
+     "arThem": "مافيس مشكلة."
+    },
+    {
+     "where": "في الدكان",
+     "you": "No, thank you. That's all.",
+     "them": "OK.",
+     "arYou": "لا، شكراً. هذا كل شي.",
+     "arThem": "أوكي."
+    },
+    {
+     "where": "في المكتب",
+     "you": "No, thank you. I'm fine.",
+     "them": "Alright.",
+     "arYou": "لا، شكراً. أنا مليح.",
+     "arThem": "طيب."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "No, thank you. I'm fine.",
+     "ar": "لا، شكراً. أنا مليح."
+    },
+    {
+     "en": "No, thanks.",
+     "ar": "لا، شكراً."
+    }
+   ]
+  },
+  {
+   "id": "a0-07",
+   "title": "سمحني",
+   "frame": "Sorry.",
+   "sentence": "Sorry.",
+   "ar": "سمحني.",
+   "why": "كي تغلط ولا تصطدم بواحد ولا تتأخر. كلمة وحدة تصلّح الموقف وتخلي الناس تسامح بسرعة.",
+   "situations": [
+    {
+     "where": "في الشارع",
+     "you": "Sorry!",
+     "them": "No problem.",
+     "arYou": "سمحني!",
+     "arThem": "مافيس مشكلة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Sorry, I'm late.",
+     "them": "It's OK. Sit down.",
+     "arYou": "سمحني، تأخرت.",
+     "arThem": "عادي. اقعد."
+    },
+    {
+     "where": "في القهوة",
+     "you": "Sorry, this is cold.",
+     "them": "I'll bring a new one.",
+     "arYou": "سمحني، هذا بارد.",
+     "arThem": "نجيبلك واحد جديد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Sorry, I'm late.",
+     "ar": "سمحني، تأخرت."
+    },
+    {
+     "en": "I'm sorry.",
+     "ar": "أنا آسف."
+    }
+   ]
+  },
+  {
+   "id": "a0-08",
+   "title": "لو سمحت (تنبيه)",
+   "frame": "Excuse me.",
+   "sentence": "Excuse me.",
+   "ar": "لو سمحت.",
+   "why": "قبل ما تسأل واحد ما تعرفوش ولا تدخل بين ناس. تقولها وتستنى لحظة، وبعدها تسأل براحتك.",
+   "situations": [
+    {
+     "where": "في الشارع",
+     "you": "Excuse me, where is the bank?",
+     "them": "Next to the cafe.",
+     "arYou": "لو سمحت، وين المصرف؟",
+     "arThem": "حذا القهوة."
+    },
+    {
+     "where": "في المطعم",
+     "you": "Excuse me, can I have the bill?",
+     "them": "Right away.",
+     "arYou": "لو سمحت، تسمحلي بالفاتورة؟",
+     "arThem": "توا نجيبها."
+    },
+    {
+     "where": "في الطابور",
+     "you": "Excuse me, this is my place.",
+     "them": "Oh, sorry.",
+     "arYou": "لو سمحت، هذا مكاني.",
+     "arThem": "آه، سمحني."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Excuse me, sir.",
+     "ar": "لو سمحت يا سيدي."
+    },
+    {
+     "en": "Excuse me, where is the bank?",
+     "ar": "لو سمحت، وين المصرف؟"
+    }
+   ]
+  },
+  {
+   "id": "a0-09",
+   "title": "اسمي",
+   "frame": "My name is ___.",
+   "sentence": "My name is Salem.",
+   "ar": "اسمي سالم.",
+   "why": "تعطي اسمك بجملة كاملة. تحط اسمك في الفراغ، وتقدر تقولها في الشغل، في الفندق، وفي أي ورقة.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "My name is Salem.",
+     "them": "One moment, please.",
+     "arYou": "اسمي سالم.",
+     "arThem": "لحظة، لو سمحت."
+    },
+    {
+     "where": "في الجامعة",
+     "you": "My name is Salem, and I'm new here.",
+     "them": "Welcome.",
+     "arYou": "اسمي سالم، وأنا جديد هنا.",
+     "arThem": "أهلاً بيك."
+    },
+    {
+     "where": "في التلفون",
+     "you": "My name is Salem. I have an appointment.",
+     "them": "Yes, Salem. Come in.",
+     "arYou": "اسمي سالم. عندي موعد.",
+     "arThem": "إيه، سالم. ادخل."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "My name is Mona.",
+     "ar": "اسمي منى."
+    },
+    {
+     "en": "My name is Adam.",
+     "ar": "اسمي آدم."
+    }
+   ]
+  },
+  {
+   "id": "a0-10",
+   "title": "شنو اسمك",
+   "frame": "What's your name?",
+   "sentence": "What's your name?",
+   "ar": "شنو اسمك؟",
+   "why": "السؤال اللي يرد على «اسمي». تسأل واحد جديد وتعرف اسمه، وبها يبدا الكلام.",
+   "situations": [
+    {
+     "where": "في القهوة",
+     "you": "What's your name?",
+     "them": "I'm Ali.",
+     "arYou": "شنو اسمك؟",
+     "arThem": "أنا علي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "What's your name? I'm Salem.",
+     "them": "Mona. Nice to meet you.",
+     "arYou": "شنو اسمك؟ أنا سالم.",
+     "arThem": "منى. فرصة سعيدة."
+    },
+    {
+     "where": "في المطار",
+     "you": "What's your name, please?",
+     "them": "Ahmed Ali.",
+     "arYou": "شنو اسمك، لو سمحت؟",
+     "arThem": "أحمد علي."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "What's your name, please?",
+     "ar": "شنو اسمك، لو سمحت؟"
+    },
+    {
+     "en": "And what's your name?",
+     "ar": "وانت شنو اسمك؟"
+    }
+   ]
+  },
+  {
+   "id": "a0-11",
+   "title": "ما نحكيش إنجليزي",
+   "frame": "I don't speak English.",
+   "sentence": "I don't speak English.",
+   "ar": "ما نحكيش إنجليزي.",
+   "why": "تقولها بصراحة كي ما تفهمش ولا ما تعرفش ترد. الناس تتفهّم وتجرّب معاك بطريقة ثانية — بالإشارة ولا بكلمة كلمة.",
+   "situations": [
+    {
+     "where": "في المطار",
+     "you": "Sorry, I don't speak English.",
+     "them": "No problem. I can help.",
+     "arYou": "سمحني، ما نحكيش إنجليزي.",
+     "arThem": "مافيس مشكلة. نعاونك."
+    },
+    {
+     "where": "في الدكان",
+     "you": "I don't speak English. I want this.",
+     "them": "OK, this one.",
+     "arYou": "ما نحكيش إنجليزي. نبي هذا.",
+     "arThem": "أوكي، هذا."
+    },
+    {
+     "where": "في الفندق",
+     "you": "I don't speak English well.",
+     "them": "It's OK, take your time.",
+     "arYou": "ما نحكيش إنجليزي مليح.",
+     "arThem": "عادي، خود وقتك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I don't speak English well.",
+     "ar": "ما نحكيش إنجليزي مليح."
+    },
+    {
+     "en": "Sorry, I don't speak English.",
+     "ar": "سمحني، ما نحكيش إنجليزي."
+    }
+   ]
+  },
+  {
+   "id": "a0-12",
+   "title": "تحكي عربي؟",
+   "frame": "Do you speak Arabic?",
+   "sentence": "Do you speak Arabic?",
+   "ar": "تحكي عربي؟",
+   "why": "سؤال ينجّيك في مواقف هلبا. إذا لقيت واحد يحكي عربي، الكلام يولّي أسهل بمرة.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "Do you speak Arabic?",
+     "them": "A little.",
+     "arYou": "تحكي عربي؟",
+     "arThem": "شوية."
+    },
+    {
+     "where": "في المستشفى",
+     "you": "Do you speak Arabic? I need help.",
+     "them": "Yes, I do.",
+     "arYou": "تحكي عربي؟ نبي مساعدة.",
+     "arThem": "إيه، نحكي."
+    },
+    {
+     "where": "في الشارع",
+     "you": "Do you speak Arabic? I'm lost.",
+     "them": "Sorry, no.",
+     "arYou": "تحكي عربي؟ أنا تايه.",
+     "arThem": "سمحني، لا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Do you speak Arabic, please?",
+     "ar": "تحكي عربي، لو سمحت؟"
+    },
+    {
+     "en": "Does anyone speak Arabic?",
+     "ar": "فيه حد يحكي عربي؟"
+    }
+   ]
+  },
+  {
+   "id": "a0-13",
+   "title": "نحتاج دكتور",
+   "frame": "I need a doctor.",
+   "sentence": "I need a doctor.",
+   "ar": "نحتاج دكتور.",
+   "why": "جملة طوارئ. «I need» = نحتاج، وبعدها تحط اللي تحتاجه: doctor، water، taxi، help.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "I need a doctor.",
+     "them": "I'll call one now.",
+     "arYou": "نحتاج دكتور.",
+     "arThem": "توا نكلّم واحد."
+    },
+    {
+     "where": "في الشارع",
+     "you": "I need a doctor. My friend is sick.",
+     "them": "The hospital is near.",
+     "arYou": "نحتاج دكتور. صاحبي عيّان.",
+     "arThem": "المستشفى قريب."
+    },
+    {
+     "where": "في الصيدلية",
+     "you": "I need a doctor, not medicine.",
+     "them": "Go to the clinic.",
+     "arYou": "نحتاج دكتور، ماشي دوا.",
+     "arThem": "امشي للعيادة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I need a taxi.",
+     "ar": "نحتاج تكسي."
+    },
+    {
+     "en": "I need water.",
+     "ar": "نحتاج ما."
+    }
+   ]
+  },
+  {
+   "id": "a0-14",
+   "title": "أنا تايه",
+   "frame": "I'm lost.",
+   "sentence": "I'm lost.",
+   "ar": "أنا تايه.",
+   "why": "جملة قصيرة تخلّي أي واحد يعاونك. تقولها وتوريه العنوان ولا المكان اللي تدوّر عليه.",
+   "situations": [
+    {
+     "where": "في المدينة",
+     "you": "I'm lost. Can you help me?",
+     "them": "Where do you want to go?",
+     "arYou": "أنا تايه. تعاونّي؟",
+     "arThem": "وين تحب تمشي؟"
+    },
+    {
+     "where": "في المول",
+     "you": "I'm lost. Where is the exit?",
+     "them": "Over there.",
+     "arYou": "أنا تايه. وين المخرج؟",
+     "arThem": "هناك."
+    },
+    {
+     "where": "في المحطة",
+     "you": "I'm lost. Is this the bus station?",
+     "them": "No, it's the next one.",
+     "arYou": "أنا تايه. هذي محطة الحافلات؟",
+     "arThem": "لا، اللي بعدها."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm lost. Can you help me?",
+     "ar": "أنا تايه. تعاونّي؟"
+    },
+    {
+     "en": "Sorry, I'm lost.",
+     "ar": "سمحني، أنا تايه."
+    }
+   ]
+  },
+  {
+   "id": "a0-15",
+   "title": "أنا جيعان",
+   "frame": "I'm hungry.",
+   "sentence": "I'm hungry.",
+   "ar": "أنا جيعان.",
+   "why": "تقول حالتك بجملة قصيرة. نفس القالب يخدم مع: thirsty (عطشان)، tired (عيّان)، cold (بردان).",
+   "situations": [
+    {
+     "where": "في البيت",
+     "you": "I'm hungry. Let's eat.",
+     "them": "Good idea.",
+     "arYou": "أنا جيعان. يلا ناكلوا.",
+     "arThem": "فكرة مليحة."
+    },
+    {
+     "where": "في السوق",
+     "you": "I'm hungry. Is there a restaurant here?",
+     "them": "Yes, upstairs.",
+     "arYou": "أنا جيعان. فيه مطعم هنا؟",
+     "arThem": "إيه، فوق."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'm hungry. I'll take a break.",
+     "them": "OK, see you in ten.",
+     "arYou": "أنا جيعان. ناخد بريك.",
+     "arThem": "أوكي، نشوفك بعد عشر."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm thirsty.",
+     "ar": "أنا عطشان."
+    },
+    {
+     "en": "I'm hungry and tired.",
+     "ar": "أنا جيعان وعيّان."
+    }
+   ]
+  },
+  {
+   "id": "a0-16",
+   "title": "أنا عيّان",
+   "frame": "I'm tired.",
+   "sentence": "I'm tired.",
+   "ar": "أنا عيّان.",
+   "why": "تقول إنك تعبت. تخدم كي تبي تريّح، ولا كي ترفض شغل زايد بلطف.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'm tired. Can we finish tomorrow?",
+     "them": "Sure, no problem.",
+     "arYou": "أنا عيّان. نكمّلوا بكرة؟",
+     "arThem": "أكيد، مافيس مشكلة."
+    },
+    {
+     "where": "في السفر",
+     "you": "I'm tired. I want to sleep.",
+     "them": "Your room is ready.",
+     "arYou": "أنا عيّان. نبي نرقد.",
+     "arThem": "غرفتك جاهزة."
+    },
+    {
+     "where": "في القهوة",
+     "you": "I'm tired, but I'm OK.",
+     "them": "Take it easy.",
+     "arYou": "أنا عيّان، بس مليح.",
+     "arThem": "خود راحتك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm very tired.",
+     "ar": "أنا عيّان هلبا."
+    },
+    {
+     "en": "I'm tired. I want to sleep.",
+     "ar": "أنا عيّان. نبي نرقد."
+    }
+   ]
+  },
+  {
+   "id": "a0-17",
+   "title": "وقّف هنا",
+   "frame": "Stop here, please.",
+   "sentence": "Stop here, please.",
+   "ar": "وقّف هنا، لو سمحت.",
+   "why": "أول جملة تحتاجها في التاكسي ولا الحافلة. كلمة وحدة «stop» وبعدها «here».",
+   "situations": [
+    {
+     "where": "في التاكسي",
+     "you": "Stop here, please.",
+     "them": "Here?",
+     "arYou": "وقّف هنا، لو سمحت.",
+     "arThem": "هنا؟"
+    },
+    {
+     "where": "في الحافلة",
+     "you": "Stop here, please. I want to get off.",
+     "them": "OK.",
+     "arYou": "وقّف هنا، لو سمحت. نبي ننزل.",
+     "arThem": "أوكي."
+    },
+    {
+     "where": "في الشارع",
+     "you": "Stop here, please. This is my hotel.",
+     "them": "That's ten dinars.",
+     "arYou": "وقّف هنا، لو سمحت. هذا فندقي.",
+     "arThem": "عشرة دينار."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Stop here, please. Thank you.",
+     "ar": "وقّف هنا، لو سمحت. شكراً."
+    },
+    {
+     "en": "Please stop here.",
+     "ar": "لو سمحت وقّف هنا."
+    }
+   ]
+  },
+  {
+   "id": "a0-18",
+   "title": "استنى شوية",
+   "frame": "Wait a moment.",
+   "sentence": "Wait a moment.",
+   "ar": "استنى شوية.",
+   "why": "كي تحتاج وقت: تدوّر على فلوسك، تقرا ورقة، ولا تكلّم واحد. «a moment» = شوية.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "Wait a moment, please.",
+     "them": "Take your time.",
+     "arYou": "استنى شوية، لو سمحت.",
+     "arThem": "خود وقتك."
+    },
+    {
+     "where": "في التلفون",
+     "you": "Wait a moment. I'll check.",
+     "them": "OK.",
+     "arYou": "استنى شوية. نتأكد.",
+     "arThem": "أوكي."
+    },
+    {
+     "where": "في المكتب",
+     "you": "Wait a moment. I'm coming.",
+     "them": "No problem.",
+     "arYou": "استنى شوية. جاي.",
+     "arThem": "مافيس مشكلة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Wait a moment, please.",
+     "ar": "استنى شوية، لو سمحت."
+    },
+    {
+     "en": "Just a moment.",
+     "ar": "لحظة بس."
+    }
+   ]
+  },
+  {
+   "id": "a0-19",
+   "title": "يلا نمشيوا",
+   "frame": "Let's go.",
+   "sentence": "Let's go.",
+   "ar": "يلا نمشيوا.",
+   "why": "تقولها كي تبي تتحرك مع اللي معاك. كلمتين وتخلي المجموعة كلها تمشي.",
+   "situations": [
+    {
+     "where": "في الشارع",
+     "you": "Let's go. The taxi is here.",
+     "them": "Coming!",
+     "arYou": "يلا نمشيوا. التاكسي وصل.",
+     "arThem": "جاي!"
+    },
+    {
+     "where": "في البيت",
+     "you": "Let's go now, it's late.",
+     "them": "OK, OK.",
+     "arYou": "يلا نمشيوا توا، الوقت فات.",
+     "arThem": "أوكي، أوكي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Let's go to the meeting.",
+     "them": "After you.",
+     "arYou": "يلا نمشيوا للاجتماع.",
+     "arThem": "بعدك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Let's go now.",
+     "ar": "يلا نمشيوا توا."
+    },
+    {
+     "en": "OK, let's go.",
+     "ar": "أوكي، يلا نمشيوا."
+    }
+   ]
+  },
+  {
+   "id": "a0-20",
+   "title": "تعال معايا",
+   "frame": "Come with me.",
+   "sentence": "Come with me.",
+   "ar": "تعال معايا.",
+   "why": "تطلب من واحد يمشي معاك: للسواق، لصاحبك، ولا لواحد يعاونك يوصل.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "Come with me, please.",
+     "them": "OK.",
+     "arYou": "تعال معايا، لو سمحت.",
+     "arThem": "أوكي."
+    },
+    {
+     "where": "في الشارع",
+     "you": "Come with me. The hospital is this way.",
+     "them": "Thank you.",
+     "arYou": "تعال معايا. المستشفى من هنا.",
+     "arThem": "شكراً."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Come with me to the office.",
+     "them": "One minute.",
+     "arYou": "تعال معايا للمكتب.",
+     "arThem": "دقيقة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Come with me, please.",
+     "ar": "تعال معايا، لو سمحت."
+    },
+    {
+     "en": "Please come with me.",
+     "ar": "لو سمحت تعال معايا."
+    }
+   ]
+  },
+  {
+   "id": "a0-21",
+   "title": "هذا لو سمحت",
+   "frame": "This one, please.",
+   "sentence": "This one, please.",
+   "ar": "هذا، لو سمحت.",
+   "why": "كي تختار حاجة قدامك. تشير عليها وتقول «this one». أسهل طريقة تطلب بلا ما تعرف اسم الحاجة.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "This one, please.",
+     "them": "Good choice.",
+     "arYou": "هذا، لو سمحت.",
+     "arThem": "اختيار مليح."
+    },
+    {
+     "where": "في القهوة",
+     "you": "This one, please. How much?",
+     "them": "Five dinars.",
+     "arYou": "هذا، لو سمحت. قدّاش؟",
+     "arThem": "خمسة دينار."
+    },
+    {
+     "where": "في دكان الملابس",
+     "you": "This one, please. Size large.",
+     "them": "One moment.",
+     "arYou": "هذا، لو سمحت. مقاس كبير.",
+     "arThem": "لحظة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That one, please.",
+     "ar": "ذاك، لو سمحت."
+    },
+    {
+     "en": "This one, please. Thank you.",
+     "ar": "هذا، لو سمحت. شكراً."
+    }
+   ]
+  },
+  {
+   "id": "a0-22",
+   "title": "قدّاش؟",
+   "frame": "How much?",
+   "sentence": "How much?",
+   "ar": "قدّاش؟",
+   "why": "أقصر سؤال في السوق. تقوله وانت تشير على الحاجة، والجواب يجيك بالسعر.",
+   "situations": [
+    {
+     "where": "في السوق",
+     "you": "How much?",
+     "them": "Fifteen dinars.",
+     "arYou": "قدّاش؟",
+     "arThem": "خمستاش دينار."
+    },
+    {
+     "where": "في التاكسي",
+     "you": "How much to the airport?",
+     "them": "Forty.",
+     "arYou": "قدّاش للمطار؟",
+     "arThem": "أربعين."
+    },
+    {
+     "where": "في القهوة",
+     "you": "How much for two coffees?",
+     "them": "Ten dinars.",
+     "arYou": "قدّاش لقهوتين؟",
+     "arThem": "عشرة دينار."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "How much for two?",
+     "ar": "قدّاش للثنتين؟"
+    },
+    {
+     "en": "How much to the airport?",
+     "ar": "قدّاش للمطار؟"
+    }
+   ]
+  },
+  {
+   "id": "a0-23",
+   "title": "واحد، اثنين، ثلاثة",
+   "frame": "One, two, three.",
+   "sentence": "One, two, three.",
+   "ar": "واحد، اثنين، ثلاثة.",
+   "why": "الأرقام أول حاجة تحتاجها في السوق والتاكسي. تقولها بالترتيب لحد ما تحفظهم، وبعدها تسمعهم في السعر.",
+   "situations": [
+    {
+     "where": "في السوق",
+     "you": "One, two, three. Three, please.",
+     "them": "Three kilos.",
+     "arYou": "واحد، اثنين، ثلاثة. ثلاثة، لو سمحت.",
+     "arThem": "ثلاثة كيلو."
+    },
+    {
+     "where": "في القهوة",
+     "you": "Two coffees, please.",
+     "them": "Two. OK.",
+     "arYou": "قهوتين، لو سمحت.",
+     "arThem": "ثنتين. أوكي."
+    },
+    {
+     "where": "في الفندق",
+     "you": "Two nights, please.",
+     "them": "Room 204.",
+     "arYou": "ليلتين، لو سمحت.",
+     "arThem": "غرفة 204."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Two, please.",
+     "ar": "ثنتين، لو سمحت."
+    },
+    {
+     "en": "One coffee, please.",
+     "ar": "قهوة وحدة، لو سمحت."
+    }
+   ]
+  },
+  {
+   "id": "a0-24",
+   "title": "أنا مليح",
+   "frame": "I'm OK.",
+   "sentence": "I'm OK.",
+   "ar": "أنا مليح.",
+   "why": "تقولها كي يسألوك على حالك، ولا كي ترفض مساعدة بلطف. كلمتين تسكّر بيها الكلام.",
+   "situations": [
+    {
+     "where": "في الشارع",
+     "you": "I'm OK, thank you.",
+     "them": "Are you sure?",
+     "arYou": "أنا مليح، شكراً.",
+     "arThem": "متأكد؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'm OK. I can finish it.",
+     "them": "Good.",
+     "arYou": "أنا مليح. نقدر نكمّلها.",
+     "arThem": "مليح."
+    },
+    {
+     "where": "بعد سقوط",
+     "you": "I'm OK. Don't worry.",
+     "them": "Take care.",
+     "arYou": "أنا مليح. ما تخافش عليّا.",
+     "arThem": "ربنا معاك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm OK, thank you.",
+     "ar": "أنا مليح، شكراً."
+    },
+    {
+     "en": "I'm OK. Don't worry.",
+     "ar": "أنا مليح. ما تخافش."
+    }
+   ]
+  },
+  {
+   "id": "a0-25",
+   "title": "باي",
+   "frame": "Goodbye.",
+   "sentence": "Goodbye.",
+   "ar": "باي.",
+   "why": "آخر كلمة كي تخرج. تقولها وانت تبتسم، وتخلّي اللقاء ينتهي مليح.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "Goodbye!",
+     "them": "Goodbye, sir.",
+     "arYou": "باي!",
+     "arThem": "باي يا سيدي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Goodbye. Have a nice day.",
+     "them": "You too.",
+     "arYou": "باي. نهارك سعيد.",
+     "arThem": "وانت زادة."
+    },
+    {
+     "where": "في المطار",
+     "you": "Goodbye. Thank you for everything.",
+     "them": "Safe trip.",
+     "arYou": "باي. شكراً على كل شي.",
+     "arThem": "رحلة سالمة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Goodbye, thank you.",
+     "ar": "باي، شكراً."
+    },
+    {
+     "en": "Goodbye. Have a nice day.",
+     "ar": "باي. نهارك سعيد."
+    }
+   ]
+  },
+  {
+   "id": "a0-26",
+   "title": "تصبح على خير",
+   "frame": "Good night.",
+   "sentence": "Good night.",
+   "ar": "تصبح على خير.",
+   "why": "تحيّة الليل قبل ما تنام ولا قبل ما تمشي في آخر الليل. مختلفة على «good evening» اللي هي مساء الخير.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "Good night.",
+     "them": "Good night, sir.",
+     "arYou": "تصبح على خير.",
+     "arThem": "وانت من أهله يا سيدي."
+    },
+    {
+     "where": "في البيت",
+     "you": "Good night. See you tomorrow.",
+     "them": "Sleep well.",
+     "arYou": "تصبح على خير. نشوفك بكرة.",
+     "arThem": "نوم هنّي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Good night, everyone.",
+     "them": "Good night.",
+     "arYou": "تصبحوا على خير.",
+     "arThem": "وانت من أهل الخير."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Good night. See you tomorrow.",
+     "ar": "تصبح على خير. نشوفك بكرة."
+    },
+    {
+     "en": "Good night, sir.",
+     "ar": "تصبح على خير يا سيدي."
+    }
+   ]
+  },
+  {
+   "id": "a0-27",
+   "title": "مرحبا بيك",
+   "frame": "Welcome.",
+   "sentence": "Welcome.",
+   "ar": "مرحبا بيك.",
+   "why": "تقولها كي يجيك واحد: ضيف، عميل، ولا صاحب جديد. كلمة وحدة تخلّي اللي قدامك مرتاح.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "Welcome!",
+     "them": "Thank you.",
+     "arYou": "مرحبا بيك!",
+     "arThem": "شكراً."
+    },
+    {
+     "where": "في البيت",
+     "you": "Welcome. Come in.",
+     "them": "Thank you for having me.",
+     "arYou": "مرحبا. ادخل.",
+     "arThem": "شكراً على الاستضافة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Welcome to the team.",
+     "them": "Happy to be here.",
+     "arYou": "مرحبا بيك في الفريق.",
+     "arThem": "سعيد إني هنا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Welcome, come in.",
+     "ar": "مرحبا، ادخل."
+    },
+    {
+     "en": "Welcome to the team.",
+     "ar": "مرحبا بيك في الفريق."
+    }
+   ]
+  },
+  {
+   "id": "a0-28",
+   "title": "مافيس مشكلة",
+   "frame": "No problem.",
+   "sentence": "No problem.",
+   "ar": "مافيس مشكلة.",
+   "why": "رد على «شكراً» ولا على اعتذار. تقولها وتخلي اللي قدامك يعرف إنه ما زعلتش.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "No problem.",
+     "them": "Thanks, you're kind.",
+     "arYou": "مافيس مشكلة.",
+     "arThem": "شكراً، انت طيب."
+    },
+    {
+     "where": "بعد اعتذار",
+     "you": "No problem at all.",
+     "them": "Thank you.",
+     "arYou": "مافيس مشكلة أبداً.",
+     "arThem": "شكراً."
+    },
+    {
+     "where": "في القهوة",
+     "you": "No problem. Take your time.",
+     "them": "You're very kind.",
+     "arYou": "مافيس مشكلة. خود وقتك.",
+     "arThem": "انت طيب هلبا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "No problem at all.",
+     "ar": "مافيس مشكلة أبداً."
+    },
+    {
+     "en": "No problem, thank you.",
+     "ar": "مافيس مشكلة، شكراً."
+    }
+   ]
+  },
+  {
+   "id": "a0-29",
+   "title": "ما نعرفش",
+   "frame": "I don't know.",
+   "sentence": "I don't know.",
+   "ar": "ما نعرفش.",
+   "why": "جملة صادقة كي ما عندكش جواب. أحسن من إنك تخمّن ولا تسكت.",
+   "situations": [
+    {
+     "where": "في الشارع",
+     "you": "I don't know. Sorry.",
+     "them": "That's OK.",
+     "arYou": "ما نعرفش. سمحني.",
+     "arThem": "عادي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I don't know, but I can check.",
+     "them": "Please do.",
+     "arYou": "ما نعرفش، بس نقدر نتأكد.",
+     "arThem": "اتفضل."
+    },
+    {
+     "where": "في الدرس",
+     "you": "I don't know this word.",
+     "them": "It means 'water'.",
+     "arYou": "ما نعرفش هذي الكلمة.",
+     "arThem": "معناها «ما»."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I don't know this word.",
+     "ar": "ما نعرفش هذي الكلمة."
+    },
+    {
+     "en": "Sorry, I don't know.",
+     "ar": "سمحني، ما نعرفش."
+    }
+   ]
+  },
+  {
+   "id": "a0-30",
+   "title": "بشوية",
+   "frame": "Slowly, please.",
+   "sentence": "Slowly, please.",
+   "ar": "بشوية، لو سمحت.",
+   "why": "كي يحكيو بسرعة وما تلحقش. كلمة وحدة تخلّي اللي قدامك يهدّي ويسهّل عليك.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "Slowly, please.",
+     "them": "OK. I said: the bus is late.",
+     "arYou": "بشوية، لو سمحت.",
+     "arThem": "أوكي. قلت: الحافلة متأخرة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Slowly, please. I'm learning English.",
+     "them": "Of course.",
+     "arYou": "بشوية، لو سمحت. قاعد نتعلّم إنجليزي.",
+     "arThem": "أكيد."
+    },
+    {
+     "where": "في الدكان",
+     "you": "Slowly, please. How much?",
+     "them": "Twenty. Two-zero.",
+     "arYou": "بشوية، لو سمحت. قدّاش؟",
+     "arThem": "عشرين. اثنين-صفر."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Slowly, please. I'm learning.",
+     "ar": "بشوية، لو سمحت. قاعد نتعلّم."
+    },
+    {
+     "en": "Can you speak slowly, please?",
+     "ar": "تحكي بشوية، لو سمحت؟"
+    }
+   ]
+  }
+ ],
+ "note": {
+  "title": "شنو بنى القوالب الثلاثين هذي",
+  "intro": "مستوى الصفر ما فيهوش قواعد معقّدة: كلمات وجمل قصيرة تخدم في الحياة. هذي القواعد اللي كانت جوّاهم بلا ما تحس.",
+  "rules": [
+   {
+    "name": "كلمة وحدة تكفي",
+    "body": "بزاف من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، ماشي بجمل طويلة.",
+    "lessons": [
+     "a0-01",
+     "a0-07",
+     "a0-27"
+    ]
+   },
+   {
+    "name": "أنا + حالي: I'm",
+    "body": "«I'm» = أنا + الفعل يكون. تقولها مع الحالة: I'm hungry، I'm tired، I'm lost، I'm OK.",
+    "lessons": [
+     "a0-14",
+     "a0-15",
+     "a0-16",
+     "a0-24"
+    ]
+   },
+   {
+    "name": "نحتاج / نبي: I need / I want",
+    "body": "بعد «I need» ولا «I want» تحط الحاجة اللي تبيها: a doctor، water، a taxi. ما تحتاجش كلمة زايدة.",
+    "lessons": [
+     "a0-13",
+     "a0-17"
+    ]
+   },
+   {
+    "name": "الطلب: حاجة + please",
+    "body": "أسهل طلب: تحط الحاجة وبعدها «please». Water, please. This one, please. مؤدب وقصير.",
+    "lessons": [
+     "a0-04",
+     "a0-21",
+     "a0-22"
+    ]
+   },
+   {
+    "name": "لا: don't قبل الفعل",
+    "body": "باش تنفي، تحط «don't» قبل الفعل: I don't speak، I don't know. ما تقولش «I no speak».",
+    "lessons": [
+     "a0-11",
+     "a0-29"
+    ]
+   },
+   {
+    "name": "السؤال: Do you...? / How much?",
+    "body": "السؤال يبدا بكلمة: Do you speak...? و How much? و Where is...? ترفع صوتك شوية في الآخر.",
+    "lessons": [
+     "a0-12",
+     "a0-22",
+     "a0-10"
+    ]
+   }
+  ]
+ },
+ "intro": {
+  "badge": "قبل ما تبدا · اقراها مرة",
+  "title": "الحرف مش هو الصوت",
+  "lead": "الإنجليزي فيه 26 حرف، بس فيه 44 صوت. الحرف تكتبه بعينك، والصوت تسمعه بوزنك. عشان هكي الكلمة ما تتقراش حرف بحرف — تتقرا بالصوت.",
+  "numbers": [
+   {
+    "n": "26",
+    "label": "حرف",
+    "note": "اللي تكتبه"
+   },
+   {
+    "n": "44",
+    "label": "صوت",
+    "note": "اللي تسمعه"
+   }
+  ],
+  "guide": "وعشان هكي دليل النطق في كل درس مكتوب بالصوت مش بالحرف: إز، هز، وايف، هَڤ، گات. كي تقرا «وايف» وتسمعها، تعرف تنطقها — حتى لو الحروف ما ساعدوكش.",
+  "drillTitle": "ست كلمات، ستة أصوات",
+  "drillIntro": "كل كلمة هنا تتقرا بصوتها، مش بحروفها. اضغط على أي كلمة تسمعها:",
+  "drill": [
+   {
+    "word": "sat",
+    "ar": "سات"
+   },
+   {
+    "word": "ant",
+    "ar": "آنت"
+   },
+   {
+    "word": "tap",
+    "ar": "تاپ"
+   },
+   {
+    "word": "pan",
+    "ar": "پان"
+   },
+   {
+    "word": "sit",
+    "ar": "سِت"
+   },
+   {
+    "word": "nap",
+    "ar": "ناپ"
+   }
+  ],
+  "rule": "اقرا الأصوات الأول، والمعنى بييجي بعدين.",
+  "cta": "فهمت، ابدا من الدرس الأول",
+  "reopen": "شنو الحرف وشنو الصوت؟"
+ }
+}

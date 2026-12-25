@@ -1,0 +1,1304 @@
+{
+ "id": "B1",
+ "name": "متوسط",
+ "goal": "30 جملة تخليك تحكي بثقة: تفسّر، تعطي رأيك بسبب، تتعامل في التلفون والشغل، وتحكي على تجاربك ومشاكلك.",
+ "lessons": [
+  {
+   "id": "b1-01",
+   "title": "قدّاش صارلي",
+   "frame": "I've been ___ for ___.",
+   "sentence": "I've been working here for three years.",
+   "ar": "صرلي ثلاث سنين نخدم هنا.",
+   "why": "تحكي على حاجة بدات في الماضي ومازالت مستمرة. «I've been» + فعل بـ-ing + «for» مدة ولا «since» وقت.",
+   "situations": [
+    {
+     "where": "في مقابلة",
+     "you": "I've been working here for three years.",
+     "them": "That's good experience.",
+     "arYou": "صرلي ثلاث سنين نخدم هنا.",
+     "arThem": "خبرة مليحة."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I've been learning English for six months.",
+     "them": "Your English is getting better.",
+     "arYou": "صرلي ست شهور نتعلّم إنجليزي.",
+     "arThem": "إنجليزيتك تتحسّن."
+    },
+    {
+     "where": "في الفندق",
+     "you": "I've been waiting for twenty minutes.",
+     "them": "Sorry for the delay.",
+     "arYou": "صرلي عشرين دقيقة نستنى.",
+     "arThem": "سمحنا على التأخير."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I've been learning English for six months.",
+     "ar": "صرلي ست شهور نتعلّم إنجليزي."
+    },
+    {
+     "en": "I've been living here since 2020.",
+     "ar": "صرلي نسكن هنا من 2020."
+    }
+   ]
+  },
+  {
+   "id": "b1-02",
+   "title": "متعوّد",
+   "frame": "I'm used to ___.",
+   "sentence": "I'm used to getting up early.",
+   "ar": "متعوّد نفيق بكري.",
+   "why": "«I'm used to» = متعوّد على. بعدها الفعل بـ-ing ولا اسم: getting up، the heat، working nights.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'm used to getting up early.",
+     "them": "I'm not, at all.",
+     "arYou": "متعوّد نفيق بكري.",
+     "arThem": "أنا لا، أبداً."
+    },
+    {
+     "where": "في السفر",
+     "you": "I'm used to the heat.",
+     "them": "It's very hot here.",
+     "arYou": "متعوّد على الحر.",
+     "arThem": "الحر هنا قوي."
+    },
+    {
+     "where": "في العمل الليلي",
+     "you": "I'm not used to working at night.",
+     "them": "It takes time.",
+     "arYou": "ماشي متعوّد نخدم في الليل.",
+     "arThem": "ياخد وقت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm used to the heat.",
+     "ar": "متعوّد على الحر."
+    },
+    {
+     "en": "I'm not used to working at night.",
+     "ar": "ماشي متعوّد نخدم في الليل."
+    }
+   ]
+  },
+  {
+   "id": "b1-03",
+   "title": "على حسب",
+   "frame": "It depends on ___.",
+   "sentence": "It depends on the price.",
+   "ar": "على حسب السعر.",
+   "why": "«It depends on» = على حسب. ما تعطيش جواب نهائي قبل ما تعرف حاجة. تحط في الفراغ السبب: the price، the weather، the time.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "It depends on the price.",
+     "them": "It's very cheap.",
+     "arYou": "على حسب السعر.",
+     "arThem": "رخيص هلبا."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It depends on the weather.",
+     "them": "Let's decide tomorrow.",
+     "arYou": "على حسب الجو.",
+     "arThem": "نقرّروا بكرة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "It depends on the manager.",
+     "them": "Ask him today.",
+     "arYou": "على حسب المدير.",
+     "arThem": "اسألو اليوم."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It depends on the weather.",
+     "ar": "على حسب الجو."
+    },
+    {
+     "en": "It depends on the time.",
+     "ar": "على حسب الوقت."
+    }
+   ]
+  },
+  {
+   "id": "b1-04",
+   "title": "المشكلة إن",
+   "frame": "The problem is that ___.",
+   "sentence": "The problem is that it's too far.",
+   "ar": "المشكلة إنه بعيد هلبا.",
+   "why": "تبدا تفسّر مشكلة بجملة كاملة بعد «that». هكي تقول المشكلة والسبب في نفس الجملة.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "The problem is that it's too far.",
+     "them": "Can we find another place?",
+     "arYou": "المشكلة إنه بعيد هلبا.",
+     "arThem": "نلقاو مكان ثاني؟"
+    },
+    {
+     "where": "في السفر",
+     "you": "The problem is that the flight is full.",
+     "them": "Any other flights?",
+     "arYou": "المشكلة إن الطيارة كاملة.",
+     "arThem": "فيه رحلات ثانية؟"
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "The problem is that I don't have time.",
+     "them": "I understand.",
+     "arYou": "المشكلة إني ما عنديش وقت.",
+     "arThem": "فاهمك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "The problem is that I don't have time.",
+     "ar": "المشكلة إني ما عنديش وقت."
+    },
+    {
+     "en": "The problem is that it's very expensive.",
+     "ar": "المشكلة إنه غالي هلبا."
+    }
+   ]
+  },
+  {
+   "id": "b1-05",
+   "title": "نفضّل لو",
+   "frame": "I'd rather we ___ tomorrow.",
+   "sentence": "I'd rather we met tomorrow.",
+   "ar": "نفضّل نتلاقاو بكرة.",
+   "why": "«I'd rather we» + فعل في الماضي = تفضيل مؤدب للي نديروه مع بعض. ما تقولش «I'd rather we meet» في هذا المستوى الرسمي.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'd rather we met tomorrow.",
+     "them": "That works for me.",
+     "arYou": "نفضّل نتلاقاو بكرة.",
+     "arThem": "يناسبني."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'd rather we talked about it later.",
+     "them": "OK, no problem.",
+     "arYou": "نفضّل نحكيو عليها بعدين.",
+     "arThem": "أوكي، مافيس مشكلة."
+    },
+    {
+     "where": "في المكتب",
+     "you": "I'd rather we started early.",
+     "them": "Eight o'clock?",
+     "arYou": "نفضّل نبداو بكري.",
+     "arThem": "ثمانية؟"
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd rather we talked about it later.",
+     "ar": "نفضّل نحكيو عليها بعدين."
+    },
+    {
+     "en": "I'd rather we started early.",
+     "ar": "نفضّل نبداو بكري."
+    }
+   ]
+  },
+  {
+   "id": "b1-06",
+   "title": "قاعد نفكّر",
+   "frame": "I'm thinking about ___.",
+   "sentence": "I'm thinking about changing my job.",
+   "ar": "قاعد نفكّر نبدّل شغلي.",
+   "why": "«I'm thinking about» + فعل بـ-ing = قاعد نفكّر ندير. حاجة مازالت ماشي قرار نهائي.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "I'm thinking about changing my job.",
+     "them": "Really? Why?",
+     "arYou": "قاعد نفكّر نبدّل شغلي.",
+     "arThem": "بجد؟ علاش؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'm thinking about taking a course.",
+     "them": "That's a good idea.",
+     "arYou": "قاعد نفكّر ناخد كورس.",
+     "arThem": "فكرة مليحة."
+    },
+    {
+     "where": "في السفر",
+     "you": "I'm thinking about moving to another city.",
+     "them": "Which city?",
+     "arYou": "قاعد نفكّر ننقل لمدينة ثانية.",
+     "arThem": "أي مدينة؟"
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm thinking about taking a course.",
+     "ar": "قاعد نفكّر ناخد كورس."
+    },
+    {
+     "en": "I'm thinking about moving to another city.",
+     "ar": "قاعد نفكّر ننقل لمدينة ثانية."
+    }
+   ]
+  },
+  {
+   "id": "b1-07",
+   "title": "موافق بس",
+   "frame": "I agree with you, but ___.",
+   "sentence": "I agree with you, but it's expensive.",
+   "ar": "موافق معاك، بس غالي.",
+   "why": "تعطي موافقة وتزيد تحفّظك في نفس الجملة. تحط في الفراغ الاعتراض: it's expensive، we need time، it's risky.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I agree with you, but it's expensive.",
+     "them": "We can find a cheaper option.",
+     "arYou": "موافق معاك، بس غالي.",
+     "arThem": "نلقاو خيار أرخص."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I agree with you, but we need more time.",
+     "them": "You're right.",
+     "arYou": "موافق معاك، بس نحتاجوا وقت أكثر.",
+     "arThem": "معاك حق."
+    },
+    {
+     "where": "في الاجتماع",
+     "you": "I agree with you, but it's risky.",
+     "them": "Let's think about it.",
+     "arYou": "موافق معاك، بس فيه مخاطرة.",
+     "arThem": "نتفكّروا فيها."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I agree with you, but we need more time.",
+     "ar": "موافق معاك، بس نحتاجوا وقت أكثر."
+    },
+    {
+     "en": "I agree with you, but it's risky.",
+     "ar": "موافق معاك، بس فيه مخاطرة."
+    }
+   ]
+  },
+  {
+   "id": "b1-08",
+   "title": "علاش قرّرت",
+   "frame": "That's why I decided to ___.",
+   "sentence": "That's why I decided to stay.",
+   "ar": "لهذا قرّرت نقعد.",
+   "why": "تربط السبب بالقرار. «That's why» = لهذا، و«decided to» + فعل = قرّرت ندير.",
+   "situations": [
+    {
+     "where": "في مقابلة",
+     "you": "That's why I decided to stay.",
+     "them": "I understand your choice.",
+     "arYou": "لهذا قرّرت نقعد.",
+     "arThem": "فاهم اختيارك."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "That's why I decided to move.",
+     "them": "It makes sense.",
+     "arYou": "لهذا قرّرت ننقل.",
+     "arThem": "منطقي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "That's why I decided to ask you.",
+     "them": "I'm glad you did.",
+     "arYou": "لهذا قرّرت نسألك.",
+     "arThem": "مليح إنك سألت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That's why I decided to move.",
+     "ar": "لهذا قرّرت ننقل."
+    },
+    {
+     "en": "That's why I decided to ask you.",
+     "ar": "لهذا قرّرت نسألك."
+    }
+   ]
+  },
+  {
+   "id": "b1-09",
+   "title": "يستاهل",
+   "frame": "It's worth ___.",
+   "sentence": "It's worth trying.",
+   "ar": "يستاهل التجربة.",
+   "why": "«It's worth» + فعل بـ-ing = يستاهل/يستحق. تقول رأيك في حاجة إنها تستاهل الوقت ولا الفلوس.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "It's worth trying.",
+     "them": "Maybe you're right.",
+     "arYou": "يستاهل التجربة.",
+     "arThem": "يمكن معاك حق."
+    },
+    {
+     "where": "في السفر",
+     "you": "It's worth visiting the old city.",
+     "them": "I'll go tomorrow.",
+     "arYou": "يستاهل تزور المدينة القديمة.",
+     "arThem": "نمشي بكرة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "It's worth asking for a discount.",
+     "them": "Let's try.",
+     "arYou": "يستاهل تطلب تخفيض.",
+     "arThem": "نجرّبوا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It's worth visiting the old city.",
+     "ar": "يستاهل تزور المدينة القديمة."
+    },
+    {
+     "en": "It's worth asking.",
+     "ar": "يستاهل السؤال."
+    }
+   ]
+  },
+  {
+   "id": "b1-10",
+   "title": "ماشي متأكد",
+   "frame": "I'm not sure about ___.",
+   "sentence": "I'm not sure about that.",
+   "ar": "ماشي متأكد من هذا.",
+   "why": "ترفض ولا تشك بلا ما تكون قاطع. تحط في الفراغ الموضوع: that، the price، the time.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "I'm not sure about that.",
+     "them": "Why not?",
+     "arYou": "ماشي متأكد من هذا.",
+     "arThem": "علاش لا؟"
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'm not sure about the time.",
+     "them": "Let's check.",
+     "arYou": "ماشي متأكد من الوقت.",
+     "arThem": "نتأكدوا."
+    },
+    {
+     "where": "في الدكان",
+     "you": "I'm not sure about the size.",
+     "them": "Try this one.",
+     "arYou": "ماشي متأكد من المقاس.",
+     "arThem": "جرّب هذا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm not sure about the time.",
+     "ar": "ماشي متأكد من الوقت."
+    },
+    {
+     "en": "I'm not sure about the price.",
+     "ar": "ماشي متأكد من السعر."
+    }
+   ]
+  },
+  {
+   "id": "b1-11",
+   "title": "من تجربتي",
+   "frame": "In my experience, ___.",
+   "sentence": "In my experience, it's better to ask first.",
+   "ar": "من تجربتي، الأحسن تسأل قبل.",
+   "why": "تبدا كلامك بمصدر خبرتك، وبعدها تعطي النصيحة. تزيد ثقة في كلامك بلا ما تقول «أنا أعرف».",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "In my experience, it's better to ask first.",
+     "them": "Good point.",
+     "arYou": "من تجربتي، الأحسن تسأل قبل.",
+     "arThem": "نقطة مليحة."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "In my experience, cheap things break fast.",
+     "them": "That's true.",
+     "arYou": "من تجربتي، الحاجة الرخيصة تتكسّر بسرعة.",
+     "arThem": "صحيح."
+    },
+    {
+     "where": "في السفر",
+     "you": "In my experience, it's cheaper online.",
+     "them": "I'll check online.",
+     "arYou": "من تجربتي، أرخص أونلاين.",
+     "arThem": "نتأكد أونلاين."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "In my experience, it's cheaper online.",
+     "ar": "من تجربتي، أرخص أونلاين."
+    },
+    {
+     "en": "In my experience, mornings are better.",
+     "ar": "من تجربتي، الصباح أحسن."
+    }
+   ]
+  },
+  {
+   "id": "b1-12",
+   "title": "نقدّم شكوى",
+   "frame": "I'd like to make a complaint about ___.",
+   "sentence": "I'd like to make a complaint about the room.",
+   "ar": "نحب نقدّم شكوى على الغرفة.",
+   "why": "جملة رسمية مؤدبة تفتح بيها شكوى. «I'd like to» أهدى من «I want to».",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "I'd like to make a complaint about the room.",
+     "them": "What's the problem?",
+     "arYou": "نحب نقدّم شكوى على الغرفة.",
+     "arThem": "شنو المشكلة؟"
+    },
+    {
+     "where": "في المطعم",
+     "you": "I'd like to make a complaint about the service.",
+     "them": "I'm sorry to hear that.",
+     "arYou": "نحب نقدّم شكوى على الخدمة.",
+     "arThem": "سمحنا على هذا."
+    },
+    {
+     "where": "في الشركة",
+     "you": "I'd like to make a complaint about the order.",
+     "them": "Let me check it.",
+     "arYou": "نحب نقدّم شكوى على الطلبية.",
+     "arThem": "خلّيني نتأكد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd like to make a complaint about the service.",
+     "ar": "نحب نقدّم شكوى على الخدمة."
+    },
+    {
+     "en": "I'd like to make a complaint about the food.",
+     "ar": "نحب نقدّم شكوى على الماكلة."
+    }
+   ]
+  },
+  {
+   "id": "b1-13",
+   "title": "حوّلني على",
+   "frame": "Could you put me through to ___?",
+   "sentence": "Could you put me through to Mr. Ali?",
+   "ar": "تنجّم تحوّلني على السيد علي؟",
+   "why": "في التلفون بس. «put me through to» = حوّل المكالمة على شخص. تحط الاسم في الفراغ.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "Could you put me through to Mr. Ali?",
+     "them": "One moment, please.",
+     "arYou": "تنجّم تحوّلني على السيد علي؟",
+     "arThem": "لحظة، سمحنا."
+    },
+    {
+     "where": "في شركة",
+     "you": "Could you put me through to the manager?",
+     "them": "He's not available.",
+     "arYou": "تنجّم تحوّلني على المدير؟",
+     "arThem": "ماشي موجود."
+    },
+    {
+     "where": "في البنك",
+     "you": "Could you put me through to accounts?",
+     "them": "Hold on, please.",
+     "arYou": "تنجّم تحوّلني على قسم الحسابات؟",
+     "arThem": "استنى، سمحنا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Could you put me through to the manager?",
+     "ar": "تنجّم تحوّلني على المدير؟"
+    },
+    {
+     "en": "Could you put me through to accounts?",
+     "ar": "تنجّم تحوّلني على قسم الحسابات؟"
+    }
+   ]
+  },
+  {
+   "id": "b1-14",
+   "title": "ما ننجّمش",
+   "frame": "I'm afraid I can't make it.",
+   "sentence": "I'm afraid I can't make it on Friday.",
+   "ar": "للأسف ما ننجّمش نجي الجمعة.",
+   "why": "«I'm afraid» هنا ماشي خوف، معناها «للأسف». «can't make it» = ما ننجّمش نجي/نوصل.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "I'm afraid I can't make it on Friday.",
+     "them": "No problem, another time.",
+     "arYou": "للأسف ما ننجّمش نجي الجمعة.",
+     "arThem": "مافيس مشكلة، مرة ثانية."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'm afraid I can't make it tonight.",
+     "them": "Are you sure?",
+     "arYou": "للأسف ما ننجّمش نجي الليلة.",
+     "arThem": "متأكد؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'm afraid I can't make it to the meeting.",
+     "them": "Send your notes, then.",
+     "arYou": "للأسف ما ننجّمش نوصل للاجتماع.",
+     "arThem": "ابعث ملاحظاتك إذاً."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm afraid I can't make it tonight.",
+     "ar": "للأسف ما ننجّمش نجي الليلة."
+    },
+    {
+     "en": "I'm afraid I can't make it tomorrow.",
+     "ar": "للأسف ما ننجّمش نجي بكرة."
+    }
+   ]
+  },
+  {
+   "id": "b1-15",
+   "title": "تعيدها",
+   "frame": "Would you mind repeating that?",
+   "sentence": "Would you mind repeating that?",
+   "ar": "تعيدها لي مرة ثانية؟",
+   "why": "جملة مؤدبة تطلب بيها الإعادة. ما تحتاجش تزيد «please» بس تزيدها مليحة.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "Would you mind repeating that?",
+     "them": "Of course. The number is 45.",
+     "arYou": "تعيدها لي مرة ثانية؟",
+     "arThem": "أكيد. الرقم 45."
+    },
+    {
+     "where": "في المكتب",
+     "you": "Would you mind repeating that more slowly?",
+     "them": "Sure, no problem.",
+     "arYou": "تعيدها بشوية شوية؟",
+     "arThem": "أكيد."
+    },
+    {
+     "where": "في الدكان",
+     "you": "Would you mind repeating the price?",
+     "them": "It's thirty dinars.",
+     "arYou": "تعيد السعر؟",
+     "arThem": "ثلاثين دينار."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Would you mind repeating that more slowly?",
+     "ar": "تعيدها بشوية شوية؟"
+    },
+    {
+     "en": "Would you mind repeating the price?",
+     "ar": "تعيد السعر؟"
+    }
+   ]
+  },
+  {
+   "id": "b1-16",
+   "title": "نتأكد ونرجعلك",
+   "frame": "Let me check and get back to you.",
+   "sentence": "Let me check and get back to you.",
+   "ar": "خلّيني نتأكد ونرجعلك.",
+   "why": "جملة توقف بيها الضغط: ما تعطيش جواب تو، وتوعد ترجع بالجواب. «get back to you» = نرجعلك بالمعلومة.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "Let me check and get back to you.",
+     "them": "When will you call?",
+     "arYou": "خلّيني نتأكد ونرجعلك.",
+     "arThem": "وقتاش تعيّط؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "Let me check with my manager and get back to you.",
+     "them": "OK, I'll wait.",
+     "arYou": "خلّيني نتأكد من المدير ونرجعلك.",
+     "arThem": "أوكي، نستنى."
+    },
+    {
+     "where": "في البنك",
+     "you": "Let me check the account and get back to you.",
+     "them": "Thank you.",
+     "arYou": "خلّيني نتأكد من الحساب ونرجعلك.",
+     "arThem": "شكراً."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Let me check with my manager and get back to you.",
+     "ar": "خلّيني نتأكد من المدير ونرجعلك."
+    },
+    {
+     "en": "Let me check the dates and get back to you.",
+     "ar": "خلّيني نتأكد من التواريخ ونرجعلك."
+    }
+   ]
+  },
+  {
+   "id": "b1-17",
+   "title": "نخبّرك",
+   "frame": "I'll let you know by ___.",
+   "sentence": "I'll let you know by tomorrow.",
+   "ar": "نخبّرك بكرة.",
+   "why": "«by» هنا = قبل/في موعد أقصى. تلتزم بوقت واضح. تحط في الفراغ: tomorrow، Friday، tonight.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'll let you know by tomorrow.",
+     "them": "Perfect, thanks.",
+     "arYou": "نخبّرك بكرة.",
+     "arThem": "ممتاز، شكراً."
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'll let you know by Friday.",
+     "them": "I'll wait for your call.",
+     "arYou": "نخبّرك الجمعة.",
+     "arThem": "نستنى عيّاطك."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'll let you know by tonight.",
+     "them": "Don't forget.",
+     "arYou": "نخبّرك الليلة.",
+     "arThem": "ما تنساش."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'll let you know by Friday.",
+     "ar": "نخبّرك الجمعة."
+    },
+    {
+     "en": "I'll let you know by tonight.",
+     "ar": "نخبّرك الليلة."
+    }
+   ]
+  },
+  {
+   "id": "b1-18",
+   "title": "تكسّر",
+   "frame": "It broke after ___.",
+   "sentence": "It broke after two days.",
+   "ar": "تكسّر بعد يومين.",
+   "why": "«broke» ماضي «break». تحكي على عيب في حاجة شريتها، وتحدّد المدة في الفراغ.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "It broke after two days.",
+     "them": "Do you have the receipt?",
+     "arYou": "تكسّر بعد يومين.",
+     "arThem": "عندك الفاتورة؟"
+    },
+    {
+     "where": "في التلفون",
+     "you": "It broke after one week.",
+     "them": "We can replace it.",
+     "arYou": "تكسّر بعد أسبوع.",
+     "arThem": "ننجّموا نبدّلوه."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It broke after the first use.",
+     "them": "Take it back.",
+     "arYou": "تكسّر من أول استعمال.",
+     "arThem": "رجّعه."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It broke after one week.",
+     "ar": "تكسّر بعد أسبوع."
+    },
+    {
+     "en": "It broke after the first use.",
+     "ar": "تكسّر من أول استعمال."
+    }
+   ]
+  },
+  {
+   "id": "b1-19",
+   "title": "قاعد نحاول",
+   "frame": "I've been trying to ___ all day.",
+   "sentence": "I've been trying to reach you all day.",
+   "ar": "قاعد نحاول نوصللك من الصبح.",
+   "why": "تعبّر بيها على محاولة مستمرة من غير نتيجة. «reach you» = نوصلك (بالتلفون).",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "I've been trying to reach you all day.",
+     "them": "Sorry, my phone was off.",
+     "arYou": "قاعد نحاول نوصللك من الصبح.",
+     "arThem": "سمحنا، تلفوني كان مقفول."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I've been trying to call the office all morning.",
+     "them": "The line was busy.",
+     "arYou": "قاعد نحاول نعيّط على المكتب من الصبح.",
+     "arThem": "الخط كان مشغول."
+    },
+    {
+     "where": "في الشركة",
+     "you": "I've been trying to get an answer all week.",
+     "them": "We'll look into it.",
+     "arYou": "قاعد نحاول ناخد جواب طول الأسبوع.",
+     "arThem": "نتابعوا الموضوع."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I've been trying to call the office all morning.",
+     "ar": "قاعد نحاول نعيّط على المكتب من الصبح."
+    },
+    {
+     "en": "I've been trying to find a flat all month.",
+     "ar": "قاعد نحاول نلقى شقة طول الشهر."
+    }
+   ]
+  },
+  {
+   "id": "b1-20",
+   "title": "فيه غلط",
+   "frame": "There must be a mistake.",
+   "sentence": "There must be a mistake in the bill.",
+   "ar": "فيه غلط في الحساب.",
+   "why": "«must be» = لازم يكون. تقولها بثقة من غير ما تتّهم حد. تحط في الفراغ مكان الغلط.",
+   "situations": [
+    {
+     "where": "في المطعم",
+     "you": "There must be a mistake in the bill.",
+     "them": "Let me check it.",
+     "arYou": "فيه غلط في الحساب.",
+     "arThem": "خلّيني نتأكد."
+    },
+    {
+     "where": "في الفندق",
+     "you": "There must be a mistake with the booking.",
+     "them": "Let me check your name.",
+     "arYou": "فيه غلط في الحجز.",
+     "arThem": "خلّيني نتأكد من اسمك."
+    },
+    {
+     "where": "في البنك",
+     "you": "There must be a mistake with the transfer.",
+     "them": "I'll look at it now.",
+     "arYou": "فيه غلط في التحويل.",
+     "arThem": "نتفرّج عليه تو."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "There must be a mistake with the booking.",
+     "ar": "فيه غلط في الحجز."
+    },
+    {
+     "en": "There must be a mistake in the order.",
+     "ar": "فيه غلط في الطلبية."
+    }
+   ]
+  },
+  {
+   "id": "b1-21",
+   "title": "نرجّع فلوسي",
+   "frame": "Is it possible to get a refund?",
+   "sentence": "Is it possible to get a refund?",
+   "ar": "ممكن ناخد فلوسي راجعة؟",
+   "why": "«refund» = ترجيع الفلوس. جملة مؤدبة ورسمية تطلب بيها استرجاع، ما تحتاجش تكون غضبان.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "Is it possible to get a refund?",
+     "them": "Do you have the receipt?",
+     "arYou": "ممكن ناخد فلوسي راجعة؟",
+     "arThem": "عندك الفاتورة؟"
+    },
+    {
+     "where": "في الفندق",
+     "you": "Is it possible to get a refund for tonight?",
+     "them": "I'll ask the manager.",
+     "arYou": "ممكن نرجّع فلوس الليلة؟",
+     "arThem": "نسأل المدير."
+    },
+    {
+     "where": "في التلفون",
+     "you": "Is it possible to get a refund on the ticket?",
+     "them": "There's a small fee.",
+     "arYou": "ممكن نرجّع فلوس التذكرة؟",
+     "arThem": "فيه عمولة صغيرة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Is it possible to get a refund for tonight?",
+     "ar": "ممكن نرجّع فلوس الليلة؟"
+    },
+    {
+     "en": "Is it possible to get a refund on the ticket?",
+     "ar": "ممكن نرجّع فلوس التذكرة؟"
+    }
+   ]
+  },
+  {
+   "id": "b1-22",
+   "title": "نحلّوا الموضوع",
+   "frame": "We need to sort this out.",
+   "sentence": "We need to sort this out today.",
+   "ar": "لازم نحلّوا هذا الموضوع اليوم.",
+   "why": "«sort out» = نحل/نرتّب. جملة تدفع الموضوع قدّام بلا ما تكون عدواني.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "We need to sort this out today.",
+     "them": "I agree. Let's meet at four.",
+     "arYou": "لازم نحلّوا هذا الموضوع اليوم.",
+     "arThem": "موافق. نتلاقاو في أربعة."
+    },
+    {
+     "where": "في الشركة",
+     "you": "We need to sort this out before Friday.",
+     "them": "I'll prepare the papers.",
+     "arYou": "لازم نحلّوا هذا قبل الجمعة.",
+     "arThem": "نجهّز الأوراق."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "We need to sort this out between us.",
+     "them": "You're right.",
+     "arYou": "لازم نحلّوا هذا بيناتنا.",
+     "arThem": "معاك حق."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "We need to sort this out before Friday.",
+     "ar": "لازم نحلّوا هذا قبل الجمعة."
+    },
+    {
+     "en": "We need to sort this out between us.",
+     "ar": "لازم نحلّوا هذا بيناتنا."
+    }
+   ]
+  },
+  {
+   "id": "b1-23",
+   "title": "ماشي هذا اللي طلبته",
+   "frame": "That's not what I asked for.",
+   "sentence": "That's not what I asked for.",
+   "ar": "ماشي هذا اللي طلبته.",
+   "why": "تصحيح واضح بلا إهانة. «what I asked for» = اللي طلبته، وتنفي الجملة بـ«That's not».",
+   "situations": [
+    {
+     "where": "في المطعم",
+     "you": "That's not what I asked for.",
+     "them": "Sorry, I'll change it.",
+     "arYou": "ماشي هذا اللي طلبته.",
+     "arThem": "سمحنا، نبدّله."
+    },
+    {
+     "where": "في الدكان",
+     "you": "That's not what I asked for, I asked for the small one.",
+     "them": "My mistake.",
+     "arYou": "ماشي هذا اللي طلبته، أنا طلبت الصغير.",
+     "arThem": "غلطتي."
+    },
+    {
+     "where": "في الشغل",
+     "you": "That's not what I asked for in the email.",
+     "them": "I'll redo it.",
+     "arYou": "ماشي هذا اللي طلبته في الإيميل.",
+     "arThem": "نعاود نعملو."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That's not what I asked for, I asked for the small one.",
+     "ar": "ماشي هذا اللي طلبته، أنا طلبت الصغير."
+    },
+    {
+     "en": "That's not what I asked for in the email.",
+     "ar": "ماشي هذا اللي طلبته في الإيميل."
+    }
+   ]
+  },
+  {
+   "id": "b1-24",
+   "title": "لو كان",
+   "frame": "If I had more time, I'd ___ more.",
+   "sentence": "If I had more time, I'd travel more.",
+   "ar": "لو عندي وقت أكثر، كنت نسافر أكثر.",
+   "why": "شرط غير حقيقي: الماضي «had» بعد «If»، و«I'd» (= would) في الجواب. تحكي على حاجة ماشي موجودة تو.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "If I had more time, I'd travel more.",
+     "them": "You work too much.",
+     "arYou": "لو عندي وقت أكثر، كنت نسافر أكثر.",
+     "arThem": "تخدم هلبا."
+    },
+    {
+     "where": "في الشغل",
+     "you": "If I had more money, I'd open my own shop.",
+     "them": "One day, maybe.",
+     "arYou": "لو عندي فلوس أكثر، كنت نفتح دكاني.",
+     "arThem": "يوم من الأيام، يمكن."
+    },
+    {
+     "where": "في السفر",
+     "you": "If I had a car, I'd drive there.",
+     "them": "It's a long way.",
+     "arYou": "لو عندي كرهبة، كنت نسوق لها.",
+     "arThem": "الطريق بعيد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "If I had more money, I'd open my own shop.",
+     "ar": "لو عندي فلوس أكثر، كنت نفتح دكاني."
+    },
+    {
+     "en": "If I had a car, I'd drive there.",
+     "ar": "لو عندي كرهبة، كنت نسوق لها."
+    }
+   ]
+  },
+  {
+   "id": "b1-25",
+   "title": "يا ريت",
+   "frame": "I wish I could ___.",
+   "sentence": "I wish I could speak better.",
+   "ar": "يا ريت ننجّم نحكي أحسن.",
+   "why": "«I wish I could» = يا ريت ننجّم. تعبّر على أمنية على حاجة ما تقدرش عليها تو.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "I wish I could speak better.",
+     "them": "You're improving fast.",
+     "arYou": "يا ريت ننجّم نحكي أحسن.",
+     "arThem": "تتحسّن بسرعة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I wish I could come with you.",
+     "them": "Next time, for sure.",
+     "arYou": "يا ريت ننجّم نجي معاك.",
+     "arThem": "المرة الجاية، أكيد."
+    },
+    {
+     "where": "في السفر",
+     "you": "I wish I could stay one more week.",
+     "them": "Me too.",
+     "arYou": "يا ريت ننجّم نقعد أسبوع زيادة.",
+     "arThem": "أنا زادة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I wish I could come with you.",
+     "ar": "يا ريت ننجّم نجي معاك."
+    },
+    {
+     "en": "I wish I could help you.",
+     "ar": "يا ريت ننجّم نعاونك."
+    }
+   ]
+  },
+  {
+   "id": "b1-26",
+   "title": "متشوّق",
+   "frame": "I'm looking forward to ___.",
+   "sentence": "I'm looking forward to the holiday.",
+   "ar": "متشوّق للعطلة.",
+   "why": "«looking forward to» = متشوّق لـ. بعدها اسم ولا فعل بـ-ing: the holiday، meeting you.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'm looking forward to the holiday.",
+     "them": "Me too, two more days.",
+     "arYou": "متشوّق للعطلة.",
+     "arThem": "أنا زادة، يومين باقي."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'm looking forward to meeting your family.",
+     "them": "They'll be happy.",
+     "arYou": "متشوّق نتلاقى مع عايلتك.",
+     "arThem": "يفرحوا."
+    },
+    {
+     "where": "في الشركة",
+     "you": "I'm looking forward to working with you.",
+     "them": "Same here.",
+     "arYou": "متشوّق نخدم معاك.",
+     "arThem": "وأنا كذلك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm looking forward to meeting your family.",
+     "ar": "متشوّق نتلاقى مع عايلتك."
+    },
+    {
+     "en": "I'm looking forward to the weekend.",
+     "ar": "متشوّق لنهاية الأسبوع."
+    }
+   ]
+  },
+  {
+   "id": "b1-27",
+   "title": "كي وصلت",
+   "frame": "By the time I ___, it had already ___.",
+   "sentence": "By the time I arrived, it had already finished.",
+   "ar": "كي وصلت، كان خلّص من قبل.",
+   "why": "«By the time» = كي/قبل ما. الحدث الأول في الماضي التام «had finished»، والثاني في الماضي البسيط «arrived».",
+   "situations": [
+    {
+     "where": "في السينما",
+     "you": "By the time I arrived, it had already finished.",
+     "them": "That's a pity.",
+     "arYou": "كي وصلت، كان خلّص من قبل.",
+     "arThem": "خسارة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "By the time I got there, the meeting had started.",
+     "them": "You missed nothing.",
+     "arYou": "كي وصلت، كان الاجتماع بدا.",
+     "arThem": "ما فوّتّش حاجة."
+    },
+    {
+     "where": "في المطار",
+     "you": "By the time I arrived, the flight had left.",
+     "them": "We'll book another one.",
+     "arYou": "كي وصلت، كان الطيارة طلعت.",
+     "arThem": "نحجزوا وحدة ثانية."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "By the time I got there, the meeting had started.",
+     "ar": "كي وصلت، كان الاجتماع بدا."
+    },
+    {
+     "en": "By the time I arrived, the flight had left.",
+     "ar": "كي وصلت، كان الطيارة طلعت."
+    }
+   ]
+  },
+  {
+   "id": "b1-28",
+   "title": "ما نحبّش نحكي",
+   "frame": "I'd rather not talk about it.",
+   "sentence": "I'd rather not talk about it.",
+   "ar": "نفضّل ما نحكيش عليه.",
+   "why": "ترفض موضوع بلا ما تكون قاطع ولا جارح. «I'd rather not» = نفضّل ما...ش.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "I'd rather not talk about it.",
+     "them": "That's fine.",
+     "arYou": "نفضّل ما نحكيش عليه.",
+     "arThem": "مافيس مشكلة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'd rather not talk about it now.",
+     "them": "Whenever you're ready.",
+     "arYou": "نفضّل ما نحكيش عليه تو.",
+     "arThem": "كي تكون جاهز."
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'd rather not talk about it on the phone.",
+     "them": "OK, we'll talk later.",
+     "arYou": "نفضّل ما نحكيش عليه في التلفون.",
+     "arThem": "أوكي، نحكيو بعدين."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd rather not talk about it now.",
+     "ar": "نفضّل ما نحكيش عليه تو."
+    },
+    {
+     "en": "I'd rather not talk about it on the phone.",
+     "ar": "نفضّل ما نحكيش عليه في التلفون."
+    }
+   ]
+  },
+  {
+   "id": "b1-29",
+   "title": "كان يستاهل",
+   "frame": "It was worth it.",
+   "sentence": "It was worth it.",
+   "ar": "كان يستاهل.",
+   "why": "تقيّم حاجة صعفت فيها وقت ولا فلوس وطلعت تستاهل. ماضي «It's worth it».",
+   "situations": [
+    {
+     "where": "في السفر",
+     "you": "It was worth it.",
+     "them": "The photos look amazing.",
+     "arYou": "كان يستاهل.",
+     "arThem": "التصاور تبان رهيبة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "It was worth the extra hours.",
+     "them": "The client is happy.",
+     "arYou": "كان يستاهل الساعات الزيادة.",
+     "arThem": "العميل فرحان."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It was expensive, but it was worth it.",
+     "them": "I'm glad you enjoyed it.",
+     "arYou": "كان غالي، بس كان يستاهل.",
+     "arThem": "مليح إنه عجبك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It was worth the extra hours.",
+     "ar": "كان يستاهل الساعات الزيادة."
+    },
+    {
+     "en": "It was expensive, but it was worth it.",
+     "ar": "كان غالي، بس كان يستاهل."
+    }
+   ]
+  },
+  {
+   "id": "b1-30",
+   "title": "بالضبط",
+   "frame": "That's exactly what I mean.",
+   "sentence": "That's exactly what I mean.",
+   "ar": "بالضبط هذا اللي نقصد.",
+   "why": "تأكّد إن اللي قاله الطرف الثاني هو بالضبط قصدك. جملة تختم بيها الحوار وتخلّي التفاهم واضح.",
+   "situations": [
+    {
+     "where": "في الاجتماع",
+     "you": "That's exactly what I mean.",
+     "them": "Then we agree.",
+     "arYou": "بالضبط هذا اللي نقصد.",
+     "arThem": "إذاً متفقين."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "That's exactly what I mean, it's too late.",
+     "them": "Now I understand.",
+     "arYou": "بالضبط هذا اللي نقصد، الوقت فات.",
+     "arThem": "تو فهمت."
+    },
+    {
+     "where": "في الشغل",
+     "you": "That's exactly what I mean by a clear plan.",
+     "them": "Let's write it down.",
+     "arYou": "بالضبط هذا اللي نقصد بخطة واضحة.",
+     "arThem": "نكتبوها."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "That's exactly what I mean, it's too late.",
+     "ar": "بالضبط هذا اللي نقصد، الوقت فات."
+    },
+    {
+     "en": "That's exactly what I mean by a clear plan.",
+     "ar": "بالضبط هذا اللي نقصد بخطة واضحة."
+    }
+   ]
+  }
+ ],
+ "note": {
+  "title": "شنو بنى القوالب الثلاثين هذي",
+  "intro": "في B1 ما زدتش قواعد جديدة بالحفظ — زدت 30 جملة تخليك تفسّر وتعطي رأي وتتعامل. هذي القواعد اللي كانت جوّاهم. اقراها مرة، وارجع للدروس اللي تبيها.",
+  "rules": [
+   {
+    "name": "I've been + فعل بـ-ing (حاجة بدات ومازالت)",
+    "body": "«I've been working here for three years» = صرلي ثلاث سنين نخدم هنا. نستعملوا for مع المدة (for three years)، وsince مع الوقت اللي بدات فيه (since 2020).",
+    "lessons": [
+     "b1-01",
+     "b1-19"
+    ]
+   },
+   {
+    "name": "بعد to / about / used to يجي الفعل بـ-ing",
+    "body": "«I'm used to getting up early»، «I'm thinking about changing my job». بعد used to وthinking about الفعل ياخد -ing، ماشي المصدر.",
+    "lessons": [
+     "b1-02",
+     "b1-06"
+    ]
+   },
+   {
+    "name": "الجملة بعد that",
+    "body": "«The problem is that it's too far». كي تفسّر مشكلة، تحط جملة كاملة بعد that: فيها فاعل وفعل. نفس الشي في «That's why I decided to stay».",
+    "lessons": [
+     "b1-04",
+     "b1-08"
+    ]
+   },
+   {
+    "name": "التفضيل المؤدب: I'd rather",
+    "body": "«I'd rather we met tomorrow» = نفضّل نتلاقاو بكرة. بعد I'd rather we الفعل يجي في الماضي (met، started) حتى لو الكلام على المستقبل. و«I'd rather not» = نفضّل ما...ش.",
+    "lessons": [
+     "b1-05",
+     "b1-28"
+    ]
+   },
+   {
+    "name": "الشرط غير الحقيقي: If I had… I'd…",
+    "body": "«If I had more time, I'd travel more». الحاجة اللي ماشي موجودة تجي في الماضي (had)، والجواب يجي بـwould (I'd). ما تقولش «If I have» كي تحكي على أمنية.",
+    "lessons": [
+     "b1-24",
+     "b1-25"
+    ]
+   },
+   {
+    "name": "looking forward to + -ing",
+    "body": "«I'm looking forward to meeting your family». بعد looking forward to الفعل بـ-ing، ماشي المصدر. ومع الاسم عادي: looking forward to the holiday.",
+    "lessons": [
+     "b1-26"
+    ]
+   },
+   {
+    "name": "الماضي التام: had + التصريف الثالث",
+    "body": "«By the time I arrived, it had already finished». الحاجة اللي خلّصت قبل وصلتك تاخد had + التصريف الثالث (had finished، had left)، واللي وصلت تاخد الماضي العادي (arrived).",
+    "lessons": [
+     "b1-27"
+    ]
+   },
+   {
+    "name": "by = قبل موعد أقصى",
+    "body": "«I'll let you know by tomorrow» = نخبّرك بكرة كأقصى حد. by تختلف على in: in three days = بعد ثلاثة أيام.",
+    "lessons": [
+     "b1-17"
+    ]
+   }
+  ]
+ }
+}

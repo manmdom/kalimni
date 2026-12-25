@@ -1,0 +1,1294 @@
+{
+ "id": "A2",
+ "name": "أساسي",
+ "goal": "30 جملة توسّع كلامك: تحكي على يومك وشغلك، على اللي صار أمس، على خططك، وتطلب وتشتكي وتقول رأيك.",
+ "lessons": [
+  {
+   "id": "a2-01",
+   "title": "وين تسكن",
+   "frame": "I live in ___.",
+   "sentence": "I live in Tripoli.",
+   "ar": "نسكن في طرابلس.",
+   "why": "أول معلومة عنك بعد الاسم. تحط المدينة ولا المنطقة في الفراغ، وتزيد «with my family» إذا تحب.",
+   "situations": [
+    {
+     "where": "مع جيران جدد",
+     "you": "I live in Tripoli, near the market.",
+     "them": "Nice area.",
+     "arYou": "نسكن في طرابلس، قريب من السوق.",
+     "arThem": "منطقة حلوة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I live in Benghazi, but I work here.",
+     "them": "That's a long way.",
+     "arYou": "نسكن في بنغازي، بس نخدم هنا.",
+     "arThem": "بعيد هلبا."
+    },
+    {
+     "where": "في الفندق",
+     "you": "I live in Misrata with my family.",
+     "them": "Thank you, I'll write that.",
+     "arYou": "نسكن في مصراتة مع عائلتي.",
+     "arThem": "شكراً، نكتبها."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I live in Benghazi.",
+     "ar": "نسكن في بنغازي."
+    },
+    {
+     "en": "I live near the airport.",
+     "ar": "نسكن قريب من المطار."
+    }
+   ]
+  },
+  {
+   "id": "a2-02",
+   "title": "شنو شغلك بالضبط",
+   "frame": "I work as a ___.",
+   "sentence": "I work as a nurse.",
+   "ar": "نخدم كممرّض.",
+   "why": "«I work as a» تعني «نخدم كـ». تحط المهنة في الفراغ: nurse، teacher، driver، engineer. أدق من «I work in a hospital».",
+   "situations": [
+    {
+     "where": "في مقابلة",
+     "you": "I work as a nurse in a public hospital.",
+     "them": "How long have you worked there?",
+     "arYou": "نخدم كممرّض في مستشفى حكومي.",
+     "arThem": "قدّاش صارلك تخدم هناك؟"
+    },
+    {
+     "where": "مع صاحب جديد",
+     "you": "I work as a driver.",
+     "them": "That's a hard job.",
+     "arYou": "نخدم كسواق.",
+     "arThem": "شغل صعيب."
+    },
+    {
+     "where": "في السفر",
+     "you": "I work as an engineer.",
+     "them": "Interesting.",
+     "arYou": "نخدم كمهندس.",
+     "arThem": "مثير للاهتمام."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I work as a teacher.",
+     "ar": "نخدم كأستاذ."
+    },
+    {
+     "en": "I work as a driver.",
+     "ar": "نخدم كسواق."
+    }
+   ]
+  },
+  {
+   "id": "a2-03",
+   "title": "يومي",
+   "frame": "I usually ___ at seven.",
+   "sentence": "I usually get up at seven.",
+   "ar": "عادة نفيق الساعة سبعة.",
+   "why": "«usually» = عادة، وتحط الفعل في الفراغ: get up، have breakfast، leave home. تحكي روتينك بجملة وحدة.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I usually get up at seven.",
+     "them": "Me too.",
+     "arYou": "عادة نفيق الساعة سبعة.",
+     "arThem": "وأنا زادة."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I usually have breakfast at home.",
+     "them": "I don't have time for breakfast.",
+     "arYou": "عادة نفطّر في البيت.",
+     "arThem": "أنا ما عنديش وقت للفطور."
+    },
+    {
+     "where": "في الجامعة",
+     "you": "I usually study at night.",
+     "them": "Good idea.",
+     "arYou": "عادة نقرا في الليل.",
+     "arThem": "فكرة مليحة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I usually have breakfast at home.",
+     "ar": "عادة نفطّر في البيت."
+    },
+    {
+     "en": "I usually leave home at eight.",
+     "ar": "عادة نخرج من البيت الساعة ثمانية."
+    }
+   ]
+  },
+  {
+   "id": "a2-04",
+   "title": "شنو تجيد",
+   "frame": "I'm good at ___.",
+   "sentence": "I'm good at cooking.",
+   "ar": "نعرف نطيّب مليح.",
+   "why": "«I'm good at» = نجيد/نعرف ندير. بعدها الفعل بـ-ing ولا اسم: cooking، driving، English. وفي المقابل «I'm not good at».",
+   "situations": [
+    {
+     "where": "في القهوة",
+     "you": "I'm good at cooking.",
+     "them": "You should cook for us!",
+     "arYou": "نعرف نطيّب مليح.",
+     "arThem": "لازم تطيّب لينا!"
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'm good at fixing phones.",
+     "them": "Can you look at mine?",
+     "arYou": "نعرف نصلّح التلفونات.",
+     "arThem": "تقدر تشوف تاعي؟"
+    },
+    {
+     "where": "في الدرس",
+     "you": "I'm good at speaking, but I'm not good at writing.",
+     "them": "That's normal.",
+     "arYou": "مليح في الكلام، بس ماشي مليح في الكتابة.",
+     "arThem": "هذا عادي."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm good at driving.",
+     "ar": "نعرف نسوق مليح."
+    },
+    {
+     "en": "I'm not good at writing.",
+     "ar": "ماشي مليح في الكتابة."
+    }
+   ]
+  },
+  {
+   "id": "a2-05",
+   "title": "شنو تحب تتعلم",
+   "frame": "I want to ___.",
+   "sentence": "I want to learn to swim.",
+   "ar": "نبي نتعلّم نعوم.",
+   "why": "«I want to» + فعل = نبي ندير حاجة. بعدها تحط الفعل اللي تحب تتعلمه ولا تديره، بلا ما تبدّل صيغته.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "I want to learn to swim.",
+     "them": "I can teach you.",
+     "arYou": "نبي نتعلّم نعوم.",
+     "arThem": "نقدر نعلّمك."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I want to change my job.",
+     "them": "What would you like to do?",
+     "arYou": "نبي نبدّل شغلي.",
+     "arThem": "شنو تحب تدير؟"
+    },
+    {
+     "where": "في الجامعة",
+     "you": "I want to study medicine.",
+     "them": "That's a long road.",
+     "arYou": "نبي نقرا طب.",
+     "arThem": "طريق طويل."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I want to change my job.",
+     "ar": "نبي نبدّل شغلي."
+    },
+    {
+     "en": "I want to learn English.",
+     "ar": "نبي نتعلّم إنجليزي."
+    }
+   ]
+  },
+  {
+   "id": "a2-06",
+   "title": "خططك",
+   "frame": "I'm going to ___.",
+   "sentence": "I'm going to visit my family.",
+   "ar": "ناوي نزور عائلتي.",
+   "why": "«I'm going to» = ناوي/غادي. للخطط اللي قرّرت فيها. تحط الفعل في الفراغ: visit، travel، start.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I'm going to visit my family next week.",
+     "them": "Have a good trip.",
+     "arYou": "ناوي نزور عائلتي الأسبوع الجاي.",
+     "arThem": "رحلة سعيدة."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I'm going to start a new job in May.",
+     "them": "Congratulations!",
+     "arYou": "ناوي نبدا شغل جديد في مايو.",
+     "arThem": "مبروك!"
+    },
+    {
+     "where": "في الفندق",
+     "you": "I'm going to stay for three nights.",
+     "them": "Perfect.",
+     "arYou": "ناوي نقعد ثلاث ليالي.",
+     "arThem": "ممتاز."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm going to travel next month.",
+     "ar": "ناوي نسافر الشهر الجاي."
+    },
+    {
+     "en": "I'm going to start a new job.",
+     "ar": "ناوي نبدا شغل جديد."
+    }
+   ]
+  },
+  {
+   "id": "a2-07",
+   "title": "أمس",
+   "frame": "Yesterday I went to ___.",
+   "sentence": "Yesterday I went to the market.",
+   "ar": "أمس مشيت للسوق.",
+   "why": "أول جملة في الماضي: «yesterday» + فعل في الماضي (went). تحط المكان في الفراغ وتحكي وين مشيت.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "Yesterday I went to the market.",
+     "them": "Did you buy anything?",
+     "arYou": "أمس مشيت للسوق.",
+     "arThem": "شريت حاجة؟"
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "Yesterday I went to the doctor.",
+     "them": "Are you OK?",
+     "arYou": "أمس مشيت للدكتور.",
+     "arThem": "انت مليح؟"
+    },
+    {
+     "where": "في البيت",
+     "you": "Yesterday I went to bed early.",
+     "them": "Good for you.",
+     "arYou": "أمس رقدت بكري.",
+     "arThem": "مليح ليك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Yesterday I went to the doctor.",
+     "ar": "أمس مشيت للدكتور."
+    },
+    {
+     "en": "Yesterday I went to my friend's house.",
+     "ar": "أمس مشيت لبيت صاحبي."
+    }
+   ]
+  },
+  {
+   "id": "a2-08",
+   "title": "ما رقدتش مليح",
+   "frame": "I didn't ___ last night.",
+   "sentence": "I didn't sleep well last night.",
+   "ar": "ما رقدتش مليح البارح.",
+   "why": "النفي في الماضي: «didn't» + الفعل في أصله (sleep، eat، work). تحط الفعل في الفراغ وتحكي شنو ما دِرتوش.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I didn't sleep well last night.",
+     "them": "You look tired.",
+     "arYou": "ما رقدتش مليح البارح.",
+     "arThem": "تبان عيّان."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "I didn't eat breakfast today.",
+     "them": "You should eat something.",
+     "arYou": "ما فطرتش اليوم.",
+     "arThem": "لازم تاكل حاجة."
+    },
+    {
+     "where": "في البيت",
+     "you": "I didn't finish my work.",
+     "them": "Do it tomorrow.",
+     "arYou": "ما كمّلتش شغلي.",
+     "arThem": "ديره بكرة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I didn't eat breakfast.",
+     "ar": "ما فطرتش."
+    },
+    {
+     "en": "I didn't finish my work.",
+     "ar": "ما كمّلتش شغلي."
+    }
+   ]
+  },
+  {
+   "id": "a2-09",
+   "title": "عمرك سافرت؟",
+   "frame": "Have you ever been to ___?",
+   "sentence": "Have you ever been to Egypt?",
+   "ar": "عمرك مشيت لمصر؟",
+   "why": "تسأل على تجربة في الحياة. «Have you ever» + been to + بلد/مدينة. الجواب: «Yes, I have» ولا «No, I haven't».",
+   "situations": [
+    {
+     "where": "مع صاحب جديد",
+     "you": "Have you ever been to Egypt?",
+     "them": "Yes, twice.",
+     "arYou": "عمرك مشيت لمصر؟",
+     "arThem": "إيه، مرتين."
+    },
+    {
+     "where": "في الشغل",
+     "you": "Have you ever been to Turkey?",
+     "them": "No, but I'd love to.",
+     "arYou": "عمرك مشيت لتركيا؟",
+     "arThem": "لا، بس نتمنى."
+    },
+    {
+     "where": "في السفر",
+     "you": "Have you ever been to this hotel?",
+     "them": "No, it's my first time.",
+     "arYou": "عمرك مشيت لهذا الفندق؟",
+     "arThem": "لا، أول مرة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Have you ever been to Turkey?",
+     "ar": "عمرك مشيت لتركيا؟"
+    },
+    {
+     "en": "Have you ever been to London?",
+     "ar": "عمرك مشيت للندن؟"
+    }
+   ]
+  },
+  {
+   "id": "a2-10",
+   "title": "توي كمّلت",
+   "frame": "I've just ___.",
+   "sentence": "I've just finished work.",
+   "ar": "توي كمّلت الشغل.",
+   "why": "«I've just» = توي/درت حاجة توا. تحط الفعل في التصريف الثالث: finished، eaten، arrived. تقول بيها اللي صار قبل لحظة.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "I've just finished work. I'm coming.",
+     "them": "OK, we're waiting.",
+     "arYou": "توي كمّلت الشغل. جاي.",
+     "arThem": "أوكي، قاعدين نستنوا."
+    },
+    {
+     "where": "في البيت",
+     "you": "I've just eaten, thank you.",
+     "them": "Are you sure?",
+     "arYou": "توي كلت، شكراً.",
+     "arThem": "متأكد؟"
+    },
+    {
+     "where": "في المطار",
+     "you": "I've just arrived.",
+     "them": "Welcome to Libya.",
+     "arYou": "توي وصلت.",
+     "arThem": "مرحبا بيك في ليبيا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I've just arrived.",
+     "ar": "توي وصلت."
+    },
+    {
+     "en": "I've just eaten.",
+     "ar": "توي كلت."
+    }
+   ]
+  },
+  {
+   "id": "a2-11",
+   "title": "وصف الماضي",
+   "frame": "It was very ___ last week.",
+   "sentence": "It was very hot last week.",
+   "ar": "كان حر هلبا الأسبوع اللي فات.",
+   "why": "«It was» = كان. تحط الصفة في الفراغ: hot، cold، busy، nice. تحكي على الجو، على يوم، على حاجة صارت.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "It was very hot last week.",
+     "them": "Yes, I couldn't sleep.",
+     "arYou": "كان حر هلبا الأسبوع اللي فات.",
+     "arThem": "إيه، ما قدرتش نرقد."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "It was a very good film.",
+     "them": "I want to see it.",
+     "arYou": "كان فيلم مليح هلبا.",
+     "arThem": "نبي نشوفه."
+    },
+    {
+     "where": "في السفر",
+     "you": "It was very busy in the airport.",
+     "them": "It's always like that.",
+     "arYou": "كان زحمة هلبا في المطار.",
+     "arThem": "ديما هكي."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It was very cold last night.",
+     "ar": "كان برد هلبا البارح."
+    },
+    {
+     "en": "It was a very good film.",
+     "ar": "كان فيلم مليح هلبا."
+    }
+   ]
+  },
+  {
+   "id": "a2-12",
+   "title": "كنت نلعب",
+   "frame": "I used to ___.",
+   "sentence": "I used to play football.",
+   "ar": "كنت نلعب كورة (زمان).",
+   "why": "«I used to» = كنت ندير حاجة في الماضي وما بقيتش نديرها. تحط الفعل في أصله: play، live، work.",
+   "situations": [
+    {
+     "where": "مع صاحبك",
+     "you": "I used to play football every Friday.",
+     "them": "Why did you stop?",
+     "arYou": "كنت نلعب كورة كل جمعة.",
+     "arThem": "علاش وقفت؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "I used to work in a bank.",
+     "them": "And now?",
+     "arYou": "كنت نخدم في مصرف.",
+     "arThem": "وتوا؟"
+    },
+    {
+     "where": "في السفر",
+     "you": "I used to live in Benghazi.",
+     "them": "I didn't know that.",
+     "arYou": "كنت نسكن في بنغازي.",
+     "arThem": "ما كنتش نعرف."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I used to live in Benghazi.",
+     "ar": "كنت نسكن في بنغازي."
+    },
+    {
+     "en": "I used to work in a bank.",
+     "ar": "كنت نخدم في مصرف."
+    }
+   ]
+  },
+  {
+   "id": "a2-13",
+   "title": "تعاونّي في هذا؟",
+   "frame": "Could you help me with ___?",
+   "sentence": "Could you help me with this?",
+   "ar": "تقدر تعاونّي في هذا؟",
+   "why": "«Could you» ألطف من «Can you». تحط في الفراغ الحاجة اللي تحتاج مساعدة فيها: this، my bag، the form.",
+   "situations": [
+    {
+     "where": "في المكتب",
+     "you": "Could you help me with this form?",
+     "them": "Of course.",
+     "arYou": "تعاونّي في هذا الفورم؟",
+     "arThem": "أكيد."
+    },
+    {
+     "where": "في المطار",
+     "you": "Could you help me with my bag?",
+     "them": "Sure, it's heavy.",
+     "arYou": "تعاونّي في شنطتي؟",
+     "arThem": "أكيد، ثقيلة."
+    },
+    {
+     "where": "في الدكان",
+     "you": "Could you help me with the size?",
+     "them": "What size do you need?",
+     "arYou": "تعاونّي في المقاس؟",
+     "arThem": "شنو المقاس اللي تحتاجه؟"
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Could you help me with my bag?",
+     "ar": "تعاونّي في شنطتي؟"
+    },
+    {
+     "en": "Could you help me with this form?",
+     "ar": "تعاونّي في هذا الفورم؟"
+    }
+   ]
+  },
+  {
+   "id": "a2-14",
+   "title": "نبي نحجز",
+   "frame": "I'd like to book ___.",
+   "sentence": "I'd like to book a room.",
+   "ar": "نبي نحجز غرفة.",
+   "why": "«I'd like to» + فعل = نبي ندير حاجة بأدب. تحط في الفراغ اللي تحب تحجزه: a room، a table، a ticket.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "I'd like to book a room for two nights.",
+     "them": "Single or double?",
+     "arYou": "نبي نحجز غرفة لليلتين.",
+     "arThem": "فردية ولا مزدوجة؟"
+    },
+    {
+     "where": "في المطعم",
+     "you": "I'd like to book a table for four.",
+     "them": "At what time?",
+     "arYou": "نبي نحجز طاولة لأربعة.",
+     "arThem": "الساعة كم؟"
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'd like to book a taxi for seven.",
+     "them": "OK, for seven.",
+     "arYou": "نبي نحجز تكسي للساعة سبعة.",
+     "arThem": "أوكي، سبعة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd like to book a table.",
+     "ar": "نبي نحجز طاولة."
+    },
+    {
+     "en": "I'd like to book a ticket.",
+     "ar": "نبي نحجز تذكرة."
+    }
+   ]
+  },
+  {
+   "id": "a2-15",
+   "title": "بالكارت؟",
+   "frame": "Can I pay by ___?",
+   "sentence": "Can I pay by card?",
+   "ar": "نقدر نخلّص بالكارت؟",
+   "why": "قبل ما تخلّص، تسأل على طريقة الدفع. تحط في الفراغ: card، cash، phone. جوابها ينجّيك من موقف محرج.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "Can I pay by card?",
+     "them": "Yes, of course.",
+     "arYou": "نقدر نخلّص بالكارت؟",
+     "arThem": "إيه، أكيد."
+    },
+    {
+     "where": "في المطعم",
+     "you": "Can I pay by card, please?",
+     "them": "Sorry, cash only.",
+     "arYou": "نقدر نخلّص بالكارت، لو سمحت؟",
+     "arThem": "سمحنا، كاش بس."
+    },
+    {
+     "where": "في التاكسي",
+     "you": "Can I pay by phone?",
+     "them": "Yes, no problem.",
+     "arYou": "نقدر نخلّص بالتلفون؟",
+     "arThem": "إيه، مافيس مشكلة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Can I pay by phone?",
+     "ar": "نقدر نخلّص بالتلفون؟"
+    },
+    {
+     "en": "Can I pay in cash?",
+     "ar": "نقدر نخلّص كاش؟"
+    }
+   ]
+  },
+  {
+   "id": "a2-16",
+   "title": "بشوية أكثر",
+   "frame": "Could you speak more slowly?",
+   "sentence": "Could you speak more slowly?",
+   "ar": "تقدر تحكي بشوية أكثر؟",
+   "why": "جملة تحتاجها كل يوم في التعلم. «more slowly» = بشوية أكثر. مؤدبة وتخلي اللي قدامك يهدّي بلا حرج.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "Could you speak more slowly, please?",
+     "them": "Sorry. Is this better?",
+     "arYou": "تحكي بشوية أكثر، لو سمحت؟",
+     "arThem": "سمحني. هكي أحسن؟"
+    },
+    {
+     "where": "في الشغل",
+     "you": "Could you speak more slowly? I'm still learning.",
+     "them": "Of course.",
+     "arYou": "تحكي بشوية أكثر؟ مازال نتعلّم.",
+     "arThem": "أكيد."
+    },
+    {
+     "where": "في السوق",
+     "you": "Could you say the price more slowly?",
+     "them": "Twenty-five.",
+     "arYou": "تقول السعر بشوية أكثر؟",
+     "arThem": "خمسة وعشرين."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Could you speak more slowly, please?",
+     "ar": "تحكي بشوية أكثر، لو سمحت؟"
+    },
+    {
+     "en": "Could you say that more slowly?",
+     "ar": "تقولها بشوية أكثر؟"
+    }
+   ]
+  },
+  {
+   "id": "a2-17",
+   "title": "شنو معناها",
+   "frame": "What does ___ mean?",
+   "sentence": "What does this word mean?",
+   "ar": "شنو معنى هذي الكلمة؟",
+   "why": "السؤال اللي يخلّي كل واحد أستاذك. تحط الكلمة ولا العبارة في الفراغ، والجواب يجيك بالمعنى.",
+   "situations": [
+    {
+     "where": "في الدرس",
+     "you": "What does this word mean?",
+     "them": "It means 'receipt'.",
+     "arYou": "شنو معنى هذي الكلمة؟",
+     "arThem": "معناها «وصل»."
+    },
+    {
+     "where": "في الشغل",
+     "you": "What does 'deadline' mean?",
+     "them": "The last day to finish.",
+     "arYou": "شنو معنى «deadline»؟",
+     "arThem": "آخر يوم تكمّل فيه."
+    },
+    {
+     "where": "في السوق",
+     "you": "What does this sign mean?",
+     "them": "No parking.",
+     "arYou": "شنو معنى هذي اللافتة؟",
+     "arThem": "ممنوع الوقوف."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "What does 'deadline' mean?",
+     "ar": "شنو معنى «deadline»؟"
+    },
+    {
+     "en": "What does this sign mean?",
+     "ar": "شنو معنى هذي اللافتة؟"
+    }
+   ]
+  },
+  {
+   "id": "a2-18",
+   "title": "نكلّم على الشغل",
+   "frame": "I'm calling about ___.",
+   "sentence": "I'm calling about the job.",
+   "ar": "نكلّم على الشغل.",
+   "why": "أول جملة في أي مكالمة رسمية: تقول علاش تكلّمت. تحط الموضوع في الفراغ: the job، the order، my booking.",
+   "situations": [
+    {
+     "where": "في التلفون",
+     "you": "Hello, I'm calling about the job.",
+     "them": "Which position?",
+     "arYou": "أهلاً، نكلّم على الشغل.",
+     "arThem": "أي وظيفة؟"
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'm calling about my booking.",
+     "them": "Can I have your name?",
+     "arYou": "نكلّم على حجزي.",
+     "arThem": "الاسم، لو سمحت؟"
+    },
+    {
+     "where": "في التلفون",
+     "you": "I'm calling about the bill.",
+     "them": "One moment, please.",
+     "arYou": "نكلّم على الفاتورة.",
+     "arThem": "لحظة، لو سمحت."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm calling about my booking.",
+     "ar": "نكلّم على حجزي."
+    },
+    {
+     "en": "I'm calling about the order.",
+     "ar": "نكلّم على الطلبية."
+    }
+   ]
+  },
+  {
+   "id": "a2-19",
+   "title": "تلفوني خربان",
+   "frame": "My ___ isn't working.",
+   "sentence": "My phone isn't working.",
+   "ar": "تلفوني ما يخدمش.",
+   "why": "تشكي من حاجة خربانة. تحط الحاجة في الفراغ: phone، car، computer. «isn't working» = ما يخدمش.",
+   "situations": [
+    {
+     "where": "في دكان التلفونات",
+     "you": "My phone isn't working.",
+     "them": "What's the problem?",
+     "arYou": "تلفوني ما يخدمش.",
+     "arThem": "شنو المشكلة؟"
+    },
+    {
+     "where": "في الفندق",
+     "you": "My air conditioner isn't working.",
+     "them": "I'll send someone.",
+     "arYou": "المكيّف ما يخدمش.",
+     "arThem": "نبعثلك واحد."
+    },
+    {
+     "where": "في الشغل",
+     "you": "My computer isn't working today.",
+     "them": "Try restarting it.",
+     "arYou": "الكمبيوتر ما يخدمش اليوم.",
+     "arThem": "جرّب تشغّلو من جديد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "My car isn't working.",
+     "ar": "عربيتي ما تخدمش."
+    },
+    {
+     "en": "My computer isn't working.",
+     "ar": "الكمبيوتر ما يخدمش."
+    }
+   ]
+  },
+  {
+   "id": "a2-20",
+   "title": "ضاعت شنطتي",
+   "frame": "I've lost my ___.",
+   "sentence": "I've lost my bag.",
+   "ar": "ضاعت شنطتي.",
+   "why": "«I've lost» = ضاع مني. تحط الحاجة في الفراغ: bag، key، passport. جملة تحتاجها في المطار والفندق.",
+   "situations": [
+    {
+     "where": "في المطار",
+     "you": "I've lost my bag.",
+     "them": "What colour is it?",
+     "arYou": "ضاعت شنطتي.",
+     "arThem": "شنو لونها؟"
+    },
+    {
+     "where": "في الفندق",
+     "you": "I've lost my key.",
+     "them": "We'll make a new one.",
+     "arYou": "ضاع مفتاحي.",
+     "arThem": "نديرولك واحد جديد."
+    },
+    {
+     "where": "في الشارع",
+     "you": "I've lost my phone. Can you call it?",
+     "them": "What's the number?",
+     "arYou": "ضاع تلفوني. تقدر تكلّمه؟",
+     "arThem": "شنو الرقم؟"
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I've lost my key.",
+     "ar": "ضاع مفتاحي."
+    },
+    {
+     "en": "I've lost my passport.",
+     "ar": "ضاع جوازي."
+    }
+   ]
+  },
+  {
+   "id": "a2-21",
+   "title": "الغرفة فيها حسه",
+   "frame": "The ___ is too ___.",
+   "sentence": "The room is too noisy.",
+   "ar": "الغرفة فيها حس هلبا.",
+   "why": "«too» = زيادة على اللازم. تحط الحاجة في الفراغ الأول والصفة في الثاني: room/noisy، food/cold، price/high.",
+   "situations": [
+    {
+     "where": "في الفندق",
+     "you": "The room is too noisy.",
+     "them": "I can move you to another room.",
+     "arYou": "الغرفة فيها حس هلبا.",
+     "arThem": "ننقلك لغرفة ثانية."
+    },
+    {
+     "where": "في المطعم",
+     "you": "The food is too cold.",
+     "them": "I'm sorry. I'll change it.",
+     "arYou": "الماكلة باردة هلبا.",
+     "arThem": "سمحنا. نبدّلها."
+    },
+    {
+     "where": "في الدكان",
+     "you": "The price is too high.",
+     "them": "I can give you a discount.",
+     "arYou": "السعر عالي هلبا.",
+     "arThem": "نقدر ننقصلك."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "The food is too cold.",
+     "ar": "الماكلة باردة هلبا."
+    },
+    {
+     "en": "The price is too high.",
+     "ar": "السعر عالي هلبا."
+    }
+   ]
+  },
+  {
+   "id": "a2-22",
+   "title": "نبدّل التذكرة",
+   "frame": "Can I change my ___?",
+   "sentence": "Can I change my ticket?",
+   "ar": "نقدر نبدّل تذكرتي؟",
+   "why": "تطلب تعديل في حاجة محجوزة. تحط في الفراغ: ticket، booking، room، appointment.",
+   "situations": [
+    {
+     "where": "في المطار",
+     "you": "Can I change my ticket to tomorrow?",
+     "them": "There's a fee.",
+     "arYou": "نقدر نبدّل تذكرتي لبكرة؟",
+     "arThem": "فيه رسم."
+    },
+    {
+     "where": "في الفندق",
+     "you": "Can I change my booking?",
+     "them": "For which dates?",
+     "arYou": "نقدر نبدّل حجزي؟",
+     "arThem": "لأي تاريخ؟"
+    },
+    {
+     "where": "في العيادة",
+     "you": "Can I change my appointment?",
+     "them": "We have Thursday.",
+     "arYou": "نقدر نبدّل موعدي؟",
+     "arThem": "عندنا الخميس."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "Can I change my booking?",
+     "ar": "نقدر نبدّل حجزي؟"
+    },
+    {
+     "en": "Can I change my appointment?",
+     "ar": "نقدر نبدّل موعدي؟"
+    }
+   ]
+  },
+  {
+   "id": "a2-23",
+   "title": "عندي حساسية",
+   "frame": "I'm allergic to ___.",
+   "sentence": "I'm allergic to this.",
+   "ar": "عندي حساسية من هذا.",
+   "why": "جملة مهمة في المطعم والصيدلية. تحط في الفراغ الحاجة: this، milk، nuts، penicillin.",
+   "situations": [
+    {
+     "where": "في المطعم",
+     "you": "I'm allergic to nuts.",
+     "them": "I'll tell the kitchen.",
+     "arYou": "عندي حساسية من المكسرات.",
+     "arThem": "نقول للمطبخ."
+    },
+    {
+     "where": "في الصيدلية",
+     "you": "I'm allergic to this medicine.",
+     "them": "Let's try another one.",
+     "arYou": "عندي حساسية من هذا الدوا.",
+     "arThem": "نجرّبوا واحد ثاني."
+    },
+    {
+     "where": "في المستشفى",
+     "you": "I'm allergic to penicillin.",
+     "them": "Thank you for telling me.",
+     "arYou": "عندي حساسية من البنسلين.",
+     "arThem": "شكراً على المعلومة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm allergic to milk.",
+     "ar": "عندي حساسية من الحليب."
+    },
+    {
+     "en": "I'm allergic to nuts.",
+     "ar": "عندي حساسية من المكسرات."
+    }
+   ]
+  },
+  {
+   "id": "a2-24",
+   "title": "نحتاج دكتور اليوم",
+   "frame": "I need to see a doctor ___.",
+   "sentence": "I need to see a doctor today.",
+   "ar": "نحتاج نشوف دكتور اليوم.",
+   "why": "«I need to» + فعل = لازم ندير. تحط الوقت في الفراغ: today، now، this week. أسرع من «I need a doctor» كي تبي موعد.",
+   "situations": [
+    {
+     "where": "في العيادة",
+     "you": "I need to see a doctor today.",
+     "them": "We have a free slot at four.",
+     "arYou": "نحتاج نشوف دكتور اليوم.",
+     "arThem": "عندنا موعد فاضي الساعة أربعة."
+    },
+    {
+     "where": "في التلفون",
+     "you": "I need to see a doctor as soon as possible.",
+     "them": "Come now.",
+     "arYou": "نحتاج نشوف دكتور في أسرع وقت.",
+     "arThem": "تعال توا."
+    },
+    {
+     "where": "في المستشفى",
+     "you": "I need to see a doctor this week.",
+     "them": "Book online.",
+     "arYou": "نحتاج نشوف دكتور هذا الأسبوع.",
+     "arThem": "احجز أونلاين."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I need to see a doctor now.",
+     "ar": "نحتاج نشوف دكتور توا."
+    },
+    {
+     "en": "I need to see a doctor this week.",
+     "ar": "نحتاج نشوف دكتور هذا الأسبوع."
+    }
+   ]
+  },
+  {
+   "id": "a2-25",
+   "title": "في رأيي",
+   "frame": "I think it's ___.",
+   "sentence": "I think it's a good idea.",
+   "ar": "في رأيي فكرة مليحة.",
+   "why": "تبدا تقول رأيك. «I think» = نعتقد/في رأيي، وبعدها تحط حكمك: a good idea، too expensive، better.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "I think it's a good idea.",
+     "them": "Me too.",
+     "arYou": "في رأيي فكرة مليحة.",
+     "arThem": "وأنا زادة."
+    },
+    {
+     "where": "مع أصحابك",
+     "you": "I think it's too expensive.",
+     "them": "Maybe you're right.",
+     "arYou": "في رأيي غالية هلبا.",
+     "arThem": "يمكن معاك حق."
+    },
+    {
+     "where": "في البيت",
+     "you": "I think it's better to wait.",
+     "them": "OK, let's wait.",
+     "arYou": "في رأيي الأحسن نستنوا.",
+     "arThem": "أوكي، نستنوا."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I think it's too expensive.",
+     "ar": "في رأيي غالية هلبا."
+    },
+    {
+     "en": "I think it's better to wait.",
+     "ar": "في رأيي الأحسن نستنوا."
+    }
+   ]
+  },
+  {
+   "id": "a2-26",
+   "title": "بالنسبة ليّا",
+   "frame": "For me, ___ is better.",
+   "sentence": "For me, this one is better.",
+   "ar": "بالنسبة ليّا، هذا أحسن.",
+   "why": "طريقة ثانية تقول رأيك بلا ما تفرضه على غيرك. تحط الحاجة في الفراغ الأول: this one، the first one، the blue one.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "For me, this one is better.",
+     "them": "It's also cheaper.",
+     "arYou": "بالنسبة ليّا، هذا أحسن.",
+     "arThem": "ورخيص زادة."
+    },
+    {
+     "where": "في الشغل",
+     "you": "For me, the first plan is better.",
+     "them": "Let's discuss it.",
+     "arYou": "بالنسبة ليّا، الخطة الأولى أحسن.",
+     "arThem": "نتناقشوا فيها."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "For me, the blue one is better.",
+     "them": "I like the red one.",
+     "arYou": "بالنسبة ليّا، الأزرق أحسن.",
+     "arThem": "أنا نحب الأحمر."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "For me, the first one is better.",
+     "ar": "بالنسبة ليّا، الأول أحسن."
+    },
+    {
+     "en": "For me, the blue one is better.",
+     "ar": "بالنسبة ليّا، الأزرق أحسن."
+    }
+   ]
+  },
+  {
+   "id": "a2-27",
+   "title": "أرخص من",
+   "frame": "It's ___ than the other one.",
+   "sentence": "It's cheaper than the other one.",
+   "ar": "أرخص من الثاني.",
+   "why": "المقارنة: تضيف «er» للصفة القصيرة وبعدها «than»: cheaper than، bigger than، faster than.",
+   "situations": [
+    {
+     "where": "في الدكان",
+     "you": "It's cheaper than the other one.",
+     "them": "But it's smaller.",
+     "arYou": "أرخص من الثاني.",
+     "arThem": "بس أصغر."
+    },
+    {
+     "where": "في السفر",
+     "you": "The bus is slower than the plane.",
+     "them": "But it's cheaper.",
+     "arYou": "الحافلة أبطأ من الطيارة.",
+     "arThem": "بس أرخص."
+    },
+    {
+     "where": "في الشغل",
+     "you": "This computer is faster than mine.",
+     "them": "It's new.",
+     "arYou": "هذا الكمبيوتر أسرع من تاعي.",
+     "arThem": "جديد."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "It's bigger than the other one.",
+     "ar": "أكبر من الثاني."
+    },
+    {
+     "en": "This one is faster than mine.",
+     "ar": "هذا أسرع من تاعي."
+    }
+   ]
+  },
+  {
+   "id": "a2-28",
+   "title": "نفضّل",
+   "frame": "I'd rather ___.",
+   "sentence": "I'd rather stay at home.",
+   "ar": "نفضّل نقعد في البيت.",
+   "why": "«I'd rather» = نفضّل. بعدها الفعل في أصله بلا «to»: stay، go، wait. تختار بلا ما تفرض على غيرك.",
+   "situations": [
+    {
+     "where": "مع أصحابك",
+     "you": "I'd rather stay at home tonight.",
+     "them": "OK, next time.",
+     "arYou": "نفضّل نقعد في البيت الليلة.",
+     "arThem": "أوكي، المرة الجاية."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'd rather do it tomorrow.",
+     "them": "That's fine.",
+     "arYou": "نفضّل نديرها بكرة.",
+     "arThem": "مليح."
+    },
+    {
+     "where": "في السفر",
+     "you": "I'd rather take the train.",
+     "them": "It's more comfortable.",
+     "arYou": "نفضّل ناخد القطار.",
+     "arThem": "أكثر راحة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'd rather go tomorrow.",
+     "ar": "نفضّل نمشي بكرة."
+    },
+    {
+     "en": "I'd rather take the train.",
+     "ar": "نفضّل ناخد القطار."
+    }
+   ]
+  },
+  {
+   "id": "a2-29",
+   "title": "إذا كان عندي وقت",
+   "frame": "If I have time, I'll ___.",
+   "sentence": "If I have time, I'll call you.",
+   "ar": "إذا كان عندي وقت، نكلّمك.",
+   "why": "الشرط البسيط: «If» + حاضر، وبعدها «will» + فعل. تحط في الفراغ اللي غادي تديره: call you، come، finish it.",
+   "situations": [
+    {
+     "where": "في الشغل",
+     "you": "If I have time, I'll call you.",
+     "them": "OK, I'll wait.",
+     "arYou": "إذا كان عندي وقت، نكلّمك.",
+     "arThem": "أوكي، نستنى."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "If I finish early, I'll come.",
+     "them": "See you then.",
+     "arYou": "إذا كمّلت بكري، نجي.",
+     "arThem": "نشوفك وقتها."
+    },
+    {
+     "where": "في البيت",
+     "you": "If it rains, I'll stay home.",
+     "them": "Good plan.",
+     "arYou": "إذا طاح المطر، نقعد في البيت.",
+     "arThem": "خطة مليحة."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "If I finish early, I'll come.",
+     "ar": "إذا كمّلت بكري، نجي."
+    },
+    {
+     "en": "If it rains, I'll stay home.",
+     "ar": "إذا طاح المطر، نقعد في البيت."
+    }
+   ]
+  },
+  {
+   "id": "a2-30",
+   "title": "أنا متأكد",
+   "frame": "I'm sure it will be ___.",
+   "sentence": "I'm sure it will be fine.",
+   "ar": "أنا متأكد إنه غادي يكون مليح.",
+   "why": "تطمّن واحد ولا تطمّن روحك. تحط في الفراغ: fine، OK، better tomorrow. «will be» = غادي يكون.",
+   "situations": [
+    {
+     "where": "في المستشفى",
+     "you": "I'm sure it will be fine.",
+     "them": "Thank you.",
+     "arYou": "أنا متأكد إنه غادي يكون مليح.",
+     "arThem": "شكراً."
+    },
+    {
+     "where": "في الشغل",
+     "you": "I'm sure it will be ready tomorrow.",
+     "them": "I hope so.",
+     "arYou": "أنا متأكد إنه غادي يكون جاهز بكرة.",
+     "arThem": "نتمنى."
+    },
+    {
+     "where": "مع صاحبك",
+     "you": "Don't worry. I'm sure it will be OK.",
+     "them": "You're right.",
+     "arYou": "ما تخافش. أنا متأكد إنه غادي يكون مليح.",
+     "arThem": "معاك حق."
+    }
+   ],
+   "swaps": [
+    {
+     "en": "I'm sure it will be OK.",
+     "ar": "أنا متأكد إنه غادي يكون مليح."
+    },
+    {
+     "en": "I'm sure it will be ready tomorrow.",
+     "ar": "أنا متأكد إنه غادي يكون جاهز بكرة."
+    }
+   ]
+  }
+ ],
+ "note": {
+  "title": "شنو بنى القوالب الثلاثين هذي",
+  "intro": "في A2 بديت تحكي على الماضي والخطط والرأي. هذي القواعد اللي كانت جوّا القوالب.",
+  "rules": [
+   {
+    "name": "الماضي: went / was / didn't",
+    "body": "أفعال شائعة تتبدّل في الماضي: go→went، have→had، see→saw. وفعل «يكون» يولّي was/were. والنفي: didn't + الفعل في أصله.",
+    "lessons": [
+     "a2-07",
+     "a2-08",
+     "a2-11"
+    ]
+   },
+   {
+    "name": "الخطة: going to / will",
+    "body": "«I'm going to» للخطة اللي قرّرت فيها، و«I'll» للقرار في اللحظة ولا الوعد. الفعل بعدهم في أصله.",
+    "lessons": [
+     "a2-06",
+     "a2-29",
+     "a2-30"
+    ]
+   },
+   {
+    "name": "التجربة: have you ever / I've just",
+    "body": "«have + التصريف الثالث» للتجربة في الحياة: Have you ever been...? I've just finished. ما تحددش الوقت بالضبط.",
+    "lessons": [
+     "a2-09",
+     "a2-10",
+     "a2-20"
+    ]
+   },
+   {
+    "name": "الأدب: Could you / I'd like to",
+    "body": "«Could you» ألطف من «Can you»، و«I'd like to» ألطف من «I want to». نفس المعنى بدرجة احترام أعلى.",
+    "lessons": [
+     "a2-13",
+     "a2-14",
+     "a2-16"
+    ]
+   },
+   {
+    "name": "المقارنة: -er + than",
+    "body": "الصفة القصيرة تاخد «er» وبعدها «than»: cheaper than، bigger than. والصفة الطويلة تاخد «more»: more expensive than.",
+    "lessons": [
+     "a2-27",
+     "a2-21"
+    ]
+   },
+   {
+    "name": "الشرط: If + حاضر، will + فعل",
+    "body": "«If I have time, I'll call you»: الشرط في الأول بحاضر، والنتيجة بـwill. ما تقولش «If I will have».",
+    "lessons": [
+     "a2-29"
+    ]
+   }
+  ]
+ }
+}

@@ -694,7 +694,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   if(step===data.steps.length&&prod.length) return <div className="lesson-modal"><ProductionStep title={title} lessonId={data.id||title} items={prod} fill={fill} speak={speak} onDone={()=>setStep(step+1)}/></div>;
   if(step===data.steps.length+1&&speakItems.length) return <div className="lesson-modal"><SpeakStep lessonId={data.id||title} lvl={lvlId} items={speakItems} speak={speak} onDone={()=>setStep(step+1)}/></div>;
   if(step===data.steps.length+2&&openItems.length&&['B1','B2','C1','C2'].includes(lvlId)) return <div className="lesson-modal"><OpenAnswerStep lessonId={data.id||title} title={title} data={data} items={openItems} speak={speak} onDone={onFinish}/></div>;
-  if(step>data.steps.length) return <div className="lesson-modal"><h2>خلصت الدرس 👏</h2><p className="muted">كل خطوات الدرس كملت.</p><button className="primary-btn full" onClick={onFinish}>كمّل <ArrowLeft size={16}/></button></div>;
+  if(step>data.steps.length) return <div className="lesson-modal"><h2>خلصت الدرس 👏</h2><p className="muted">كل خطوات الدرس كملت.</p><LessonPodcast lesson={title}/><button className="primary-btn full" onClick={onFinish}>كمّل <ArrowLeft size={16}/></button></div>;
   const st=data.steps[step];
   if(!st) return <div className="lesson-modal"><p className="eyebrow">{title}</p><h2>الدرس قيد الإعداد</h2><button className="primary-btn full" onClick={onFinish}>رجوع <ArrowLeft size={16}/></button></div>;
   const last=step===data.steps.length-1;
@@ -706,6 +706,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   return <div className="lesson-modal ls">
     <div className="lesson-modal-top"><span className="tag">درس تفاعلي · {lvl}</span><span className="lesson-top-end">{data.id&&<a className={'pdf-chip'+(offlinePdfIds.includes('pdf:'+data.id)?' saved':'')} href={IS_APP?(IS_APP?BASE+'/pdfviewer/index.html?f=':BASE+'/pdfviewer/?f=')+encodeURIComponent(mediaUrl('pdf',data.id+'.pdf'))+'&t='+encodeURIComponent(title):BASE+'/pdf/'+data.id+'.pdf'} {...(IS_APP?{}:{download:true})}>{offlinePdfIds.includes('pdf:'+data.id)?'PDF ✓':'PDF'}</a>}{IS_APP&&offlinePdfIds.includes('pdf:'+data.id)&&<button className="pdf-del" title="احذف تحميل الـPDF" onClick={async()=>{try{await removeOffline('pdf:'+data.id)}catch{}finally{refreshOffline()}}}>×</button>}<span dir="ltr">{arNum(step+1)} / {arNum(data.steps.length)}</span></span></div>
     <div className="lesson-progress"><i style={{width:((step+1)/data.steps.length*100)+'%'}}/></div>
+    <LessonPodcast lesson={title}/>
     <div className="ls-banner">
       <div className="ls-banner-txt"><h2>{st.title}</h2><p>{data.goal}</p></div>
       <span className="ls-banner-art" aria-hidden="true"><BookOpen size={38}/></span>
@@ -850,6 +851,33 @@ const POD_LEVELS=['A0','A1','A2','B1','B2','C1'];
 const podFor=(lesson:string)=>podcastEpisodes.find(e=>e.lessons.includes(lesson));
 const bidiAr=(s:string)=>s.split(/([A-Za-z][A-Za-z\u2019'.,!?\-]*(?:\s+[A-Za-z][A-Za-z\u2019'.,!?\-]*)*)/g).map((p,i)=>/[A-Za-z]/.test(p)?<bdi key={i} dir="ltr">{p}</bdi>:p);
 const podClock=(s:number)=>{const m=Math.floor(s/60),r=Math.floor(s%60);return m+':'+(r<10?'0':'')+r};
+function LessonPodcast({lesson}:{lesson:string}){
+  const ep=podFor(lesson);
+  const [open,setOpen]=useState(false);
+  const [playing,setPlaying]=useState(false);
+  const [t,setT]=useState(0);
+  const [dur,setDur]=useState(0);
+  const ref=useRef<HTMLAudioElement|null>(null);
+  useEffect(()=>{setPlaying(false);setT(0);setDur(0)},[lesson]);
+  if(!ep)return <div className="lp-none">بودكاست هدا الدرس ما زال ما جاهزش — نكتبوه مع الحلقة الجاية.</div>;
+  const toggle=()=>{const el=ref.current;if(!el)return;if(el.paused){el.play().catch(()=>{})}else{el.pause()}};
+  const seek=(s0:number)=>{const el=ref.current;if(!el)return;el.currentTime=s0;if(el.paused)el.play().catch(()=>{})};
+  return <div className="lp">
+    <audio ref={ref} src={BASE+'/'+ep.audio} preload="none" onTimeUpdate={(e)=>setT(e.currentTarget.currentTime)} onLoadedMetadata={(e)=>setDur(e.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
+    <div className="lp-row">
+      <img className="lp-cover" src={BASE+'/'+ep.image} alt="" width={38} height={38}/>
+      <button className="lp-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل بودكاست الدرس'}>{playing?<Volume2 size={16}/>:<Play size={14} fill="currentColor"/>}</button>
+      <button className="lp-info" onClick={()=>setOpen(!open)} aria-expanded={open}>
+        <b>بودكاست الدرس</b>
+        <small dir="ltr">{ep.title}</small>
+        <span className="lp-meta">{arNum(Math.round(ep.dur/60))} دقايق · {ep.level}</span>
+      </button>
+      <small className="lp-time" dir="ltr">{podClock(t)} / {podClock(dur||ep.dur)}</small>
+    </div>
+    {open&&<div className="lp-lines">{ep.cues.map((c,i)=><button key={i} className={'lp-line'+(t>=c.s&&t<=c.e+0.5?' on':'')} onClick={()=>seek(c.s)}><span className="lp-en" dir="ltr">{c.en}</span><span className="lp-ar">{bidiAr(c.ar)}</span></button>)}</div>}
+  </div>;
+}
+
 function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
   const [lvl,setLvl]=useState<string>(level&&POD_LEVELS.includes(level)?level:'A1');
   useEffect(()=>{if(level&&POD_LEVELS.includes(level))setLvl(level)},[level]);
@@ -869,7 +897,7 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
   const seek=(s:number)=>{const a=audio.current;if(!a)return;a.currentTime=s;if(a.paused)a.play().catch(()=>{})};
   const active=ep?[...ep.cues].reverse().find(c=>t>=c.s-0.15&&t<=c.e+0.5):undefined;
   return <div className="k-pods">
-    <Heading title="مكتبة البودكاست" subtitle="حلقات صوتية من إنتاج كَلِّمْني — كلام بطيء وواضح بكلمات مستواك بالضبط، ومعاها النص بالعربي."/>
+    <Heading title="مكتبة البودكاست" subtitle="حلقات صوتية من إنتاج كَلِّمْني — كلام واضح بسرعة طبيعية، بكلمات مستواك بالضبط، ومعاها النص بالعربي."/>
     <div className="pod-levels">{POD_LEVELS.map(l=><button key={l} className={'chip '+(lvl===l?'active':'')} onClick={()=>{setLvl(l);setOpen('')}}>{l} <b>{arNum(countAt(l))}</b></button>)}</div>
     {level&&lvl===level&&<p className="pod-mine">محتوى لمستواك · {level}</p>}
     {!eps.length?<p className="pod-note">ما زال ما عندناش بودكاست لهذا المستوى — قاعدين نجهّزوا حلقته.</p>:<>

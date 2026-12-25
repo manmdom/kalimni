@@ -155,6 +155,8 @@
 .app.dark .k-nav{background:var(--surface);border-color:var(--line)}
 
 /* ---- تركيب كَلِّمْني: الماسكوت شفاف على التدرّج (بلا دايرة بيضاء ولا هالة) ---- */
-.k-hero .k-stage{width:104px;height:134px;border-radius:0;background:transparent;box-shadow:none;overflow:visible;align-self:flex-end}
+.k-hero{gap:12px}
+/* صندوق الماسكوت يحجز أوسع حركة (الفرح: اليدين مفتوحين ≈ 0.87 من الطول) — النص يقف على حدّه وما يدخلش تحت الغزال في أي حالة. الطول ما تبدّلش، فالغزال بنفس الحجم في الخمس حالات. */
+.k-hero .k-stage{width:122px;height:134px;border-radius:0;background:transparent;box-shadow:none;overflow:visible;align-self:flex-end}
 .k-hero .k-stage img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 20px rgba(20,10,80,.35))}
-@media (max-width:400px){.k-hero .k-stage{width:96px;height:124px}}
+@media (max-width:400px){.k-hero .k-stage{width:112px;height:124px}}

@@ -470,7 +470,7 @@ return <>
   <div className="k-hero-copy">
     <div className="k-hero-date">{today}</div>
     <h1>أهلاً بيك، {name}!</h1>
-    <p className="k-hero-sub">مرحباً بك مجدداً — مستعد تواصل رحلتك في تعلّم الإنجليزية؟</p>
+    <p className="k-hero-sub">مستعد تكمّل رحلتك في تعلّم الإنجليزية؟</p>
     <span className="k-pill"><Target size={12}/> هدف اليوم · {arNum(goalMin)} دقيقة</span>
     <div className="k-bar"><i style={{width:Math.min(100,Math.round((dailyMin/(goalMin||1))*100))+'%'}}/></div>
     <div className="k-hero-foot"><span>{dailyMin>=goalMin?'كملت هدف اليوم':'تقدمك نحو هدف اليوم'}</span><b>{arNum(Math.min(100,Math.round((dailyMin/(goalMin||1))*100)))}%</b></div>

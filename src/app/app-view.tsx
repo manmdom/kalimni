@@ -450,7 +450,7 @@ if(tab==='achievements')return <>
     const pending=!!(st&&st.allLessons&&!st.eligible&&!earned);
     return <button key={lv.id} className={'k-lvl-badge '+(earned?'earned':'')}
       onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}>
-      <span>{earned?<Trophy size={18}/>:<Star size={18}/>}</span><b>{lv.id}</b>
+      <span className="k-lvl-art"><img src={BASE+'/badges/'+lv.id.toLowerCase()+'.webp'} alt="" width={34} height={64} loading="lazy"/></span><b>{lv.id}</b>
       <small>{earned?'شهادة':(pending?'باقي الواجبات':'مازال')}</small>
     </button>;
   })}

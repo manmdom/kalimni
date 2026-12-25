@@ -1895,3 +1895,7 @@ body.nav-lock{overflow:hidden}
 .jm-vhead .jm-vclip{flex:0 0 auto;width:54px;height:72px}
 .jm-checking-row{display:flex;align-items:center;gap:10px}
 .jm-checking-row .jm-vclip{flex:0 0 auto;width:44px;height:58px}
+
+/* شريحة 17: صور الكبش شفافة أصلاً — نشيل اللوحة الفاتحة اللي كانت مرسومة وراها في الأفاتار */
+.avatar,.top-avatar,.avatar-big{background:transparent}
+.dark .avatar,.dark .top-avatar,.dark .avatar-big{background:transparent}

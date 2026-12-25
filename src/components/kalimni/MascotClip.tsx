@@ -1,8 +1,13 @@
 'use client';
 // مقاطع الماسكوت الخمسة (webm بشفافية، بلا صوت).
 // قاعدة واحدة: مقطع واحد يلعب في نفس الوقت — التنفّس (blink) هو الحالة الافتراضية،
-// وأي ردّة فعل تلعب مرة وحدة وترجع للتنفّس. لو المتصفح ما دعمش الشفافية،
-// ولا المستخدم طالب تقليل الحركة، نرجع للصورة الثابتة القديمة بنفس المكان.
+// وأي ردّة فعل تلعب مرة وحدة وترجع للتنفّس.
+//
+// الخلفية: الصورة الثابتة (شفافة) تبقى تحت المقطع دايماً. المقطع ما يبانش إلا
+// بعد ما نتأكدوا إنّ الشفافية تتركّب فعلاً في المتصفح هذا، وإنّه بدا يلعب.
+// لو المتصفح ما يدعمش alpha (بعض WebView على أندرويد يعرض الخلفية الفاتحة
+// كمستطيل أبيض)، ولا منع التشغيل التلقائي، تبقى الصورة الثابتة — ما تظهرش
+// أبداً خلفية بيضاء ورا الغزال.
 import {useEffect,useRef,useState} from 'react';
 import {BASE} from '../../app/base';
 
@@ -20,18 +25,38 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
 }){
   const [active,setActive] = useState<ClipName>(state);
   const [started,setStarted] = useState<Record<string,boolean>>({});
-  const [off,setOff] = useState(false);
+  const [playing,setPlaying] = useState<ClipName|null>(null);
+  const [videoOk,setVideoOk] = useState(true);
   const refs = useRef<Record<string,HTMLVideoElement|null>>({});
-  const probed = useRef(false);
-
-  useEffect(()=>{
-    try{ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) setOff(true) }catch{}
-  },[]);
+  const alpha = useRef<boolean|null>(null);
 
   useEffect(()=>{ setActive(state) },[state,restart]);
 
+  // الشفافية: نقرأ إطار من المقطع ونشوفوا أصغر alpha في إطار الصورة.
+  // مقطع شفاف = فيه بكسلات alpha ≈ 0 على الحدود. متصفح ما يركّبش alpha =
+  // كل البكسلات 255 (الخلفية الفاتحة تولّي مستطيل أبيض) → نرجع للصورة.
+  const probe = (v: HTMLVideoElement) => {
+    if(alpha.current === false) return;
+    try{
+      const w = 32, h = 56;
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      const ctx = c.getContext('2d');
+      if(!ctx) return;
+      ctx.drawImage(v, 0, 0, w, h);
+      const d = ctx.getImageData(0, 0, w, h).data;
+      // نسبة البكسلات الشفافة في الإطار: مقطع شفاف فيه مساحة كبيرة alpha=0،
+      // ومتصفح ما يركّبش alpha يعطي كل البكسلات 255.
+      let clear = 0;
+      const total = w * h;
+      for(let i = 3; i < d.length; i += 4){ if(d[i] < 40) clear++; }
+      const ratio = clear / total;
+      if(ratio < 0.05){ alpha.current = false; setVideoOk(false); setPlaying(null); }
+      else alpha.current = true;
+    }catch{ /* canvas مقروء؟ لو لا، نبقى على الصورة */ alpha.current = false; setVideoOk(false); setPlaying(null); }
+  };
+
   useEffect(()=>{
-    if(off) return;
+    if(!videoOk) return;
     const v = refs.current[active];
     if(!v) return;
     setStarted(s => s[active] ? s : {...s,[active]:true});
@@ -47,33 +72,20 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
     if(v.readyState >= 2) go();
     else v.addEventListener('loadeddata', go, {once:true});
     return () => { try{v.removeEventListener('loadeddata', go)}catch{} };
-  },[active,restart,off]);
-
-  // الشفافية: أول إطار من التنفّس نتأكد إنّه شفاف فعلاً، وإلا نرجع للصورة
-  const probe = (v: HTMLVideoElement) => {
-    if(probed.current) return;
-    probed.current = true;
-    try{
-      const c = document.createElement('canvas'); c.width = 8; c.height = 8;
-      const ctx = c.getContext('2d');
-      if(!ctx) return;
-      ctx.drawImage(v, 0, 0, 8, 8);
-      const d = ctx.getImageData(0, 0, 1, 1).data;
-      if(d[3] > 200) setOff(true);
-    }catch{}
-  };
-
-  if(off) return <img className={'mc-still ' + className} src={still} alt="" aria-hidden="true"/>;
+  },[active,restart,videoOk]);
 
   return <span className={'mc ' + className} aria-hidden="true">
-    {NAMES.map(n => (
+    {/* الصورة الثابتة تحت دايماً: هي اللي تبان لو المقطع ما اشتغلش */}
+    <img className="mc-still" src={still} alt="" />
+    {videoOk && NAMES.map(n => (
       <video key={n} ref={el=>{refs.current[n] = el}}
-        className={'mc-vid mc-' + n + (n === active ? ' on' : '')}
+        className={'mc-vid mc-' + n + (playing === n ? ' on' : '')}
         src={started[n] ? srcOf(n) : undefined}
         muted playsInline preload="auto" loop={n === 'blink'}
-        onLoadedData={e=>{ if(n === 'blink') probe(e.currentTarget as HTMLVideoElement) }}
-        onEnded={()=>{ if(n !== 'blink') setActive('blink') }}
-        onError={()=>setOff(true)} />
+        onLoadedData={e=>{ probe(e.currentTarget as HTMLVideoElement); if(alpha.current !== false) setPlaying(n) }}
+        onPlaying={()=>{ if(alpha.current !== false) setPlaying(n) }}
+        onEnded={()=>{ if(n !== 'blink'){ setPlaying(null); setActive('blink') } }}
+        onError={()=>{ if(n === active){ setVideoOk(false); setPlaying(null) } }} />
     ))}
   </span>;
 }

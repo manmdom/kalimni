@@ -11,6 +11,7 @@ import type {Take} from '../../app/assess';
 import {startNativeSpeech,stopNativeSpeech} from '../../app/native-speech';
 import {hasPlatformAsr,modelCached,downloadModel,transcribe,transcribeDetailed,MODEL_BYTES} from '../../app/offline-asr';
 import type {AsrEngine} from '../../app/offline-asr';
+import {MascotClip} from './MascotClip';
 import {templateLevels} from '../../app/templates';
 import type {TemplateLesson} from '../../app/templates';
 
@@ -249,9 +250,10 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
     </div>
     {err&&<p className="jm-err">{err}</p>}
     {url&&<div className="jm-play"><span>تسجيلك:</span><audio src={url} controls preload="metadata"/></div>}
-    {state==='checking'&&<p className="jm-checking">قاعدين نسمعوا ونقارنوا…</p>}
+    {state==='checking'&&<div className="jm-checking-row"><MascotClip state="think" className="jm-vclip"/><p className="jm-checking">قاعدين نسمعوا ونقارنوا…</p></div>}
     {state==='ready'&&take&&<div className={'jm-verdict '+take.level}>
-      <b className="jm-vlabel">{take.label}</b>
+      <div className="jm-vhead"><MascotClip state={take.level==='clear'||take.level==='almost'?'happy':take.level==='again'?'sad':'think'} className="jm-vclip"/>
+      <b className="jm-vlabel">{take.label}</b></div>
       {take.level==='unknown'&&<p className="jm-vnote">ما نعطيوش حكم خاطر ما سمعناش الكلمات{fail?(' — السبب: '+(fail.reason==='wasm'?'المحرّك الأوفلاين ما اشتغلش في المتصفح هذا':fail.reason==='decode'?'التسجيل ما انقراش':'التعرّف ما تنزّلش')):''}. اسمع الأصل واسمع تسجيلك وقارن بروحك، ولا نزّل التعرّف وجرّب مرة ثانية.</p>}
       {take.method==='speech'
         ?<span className="jm-vacc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>

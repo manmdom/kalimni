@@ -1866,3 +1866,31 @@ body.nav-lock{overflow:hidden}
 .jm-intro-words button svg{opacity:.6;margin-top:2px;color:var(--primary)}
 .jm-intro-rule{margin:0;font-size:14px;font-weight:600;color:#b4750f;line-height:1.8}
 .dark .jm-intro-rule{color:#f0b429}
+
+/* ---- pass 16: مقاطع الماسكوت الخمسة (webm بشفافية) -------------------------
+   تنفّس = الحالة الافتراضية، تحية أول زيارة، فرح بعد إجابة صح، زعل بعد غلط،
+   تفكير وقت الحكم. مقطع واحد يلعب في نفس الوقت (في المكوّن نفسه).
+   الحجم واحد في كل الحالات: كل مقطع مصوّر بحجم مختلف في الإطار، فالتكبير
+   في CSS يوحّد طول الجسم على نفس طول مقطع التحية. */
+.mc{position:relative;display:block;line-height:0}
+.mc-vid{position:absolute;inset:0;margin:auto;height:148%;width:auto;max-width:none;
+  transform:translateY(var(--ty,0)) scale(var(--s,1));transform-origin:50% 50%;
+  opacity:0;transition:opacity .12s linear;pointer-events:none}
+.mc-vid.on{opacity:1}
+.mc-vid.mc-blink{--s:.73}
+.mc-vid.mc-wave{--s:1}
+.mc-vid.mc-happy{--s:1.28;--ty:-3.5%}
+.mc-vid.mc-sad{--s:1.52;--ty:-11.6%}
+.mc-vid.mc-think{--s:1.53;--ty:-18.7%}
+.mc-still{display:block;width:100%;height:100%;object-fit:contain}
+/* الهيرو: نفس مكان الصورة وبنفس الصندوق */
+.k-hero .k-stage{position:relative}
+.k-hero .k-stage .mc{width:100%;height:100%}
+.k-hero .k-stage .mc-still{filter:drop-shadow(0 12px 20px rgba(20,10,80,.35))}
+/* شاشة التحميل */
+.hm-loading-mascot{height:120px;width:92px}
+/* تقييم «قولها» في مسار الجمل */
+.jm-vhead{display:flex;align-items:center;gap:10px;margin-bottom:2px}
+.jm-vhead .jm-vclip{flex:0 0 auto;width:54px;height:72px}
+.jm-checking-row{display:flex;align-items:center;gap:10px}
+.jm-checking-row .jm-vclip{flex:0 0 auto;width:44px;height:58px}

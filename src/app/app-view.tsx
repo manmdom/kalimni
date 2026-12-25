@@ -34,6 +34,8 @@ import {LearnScreen} from '../components/kalimni/LearnScreen';
 
 import {OfflineBanner} from '../components/kalimni/OfflineBanner';
 import {announceOffline, guardDownload, isOffline, storedFile} from '../lib/kalimni/offline';
+import {MascotClip} from '../components/kalimni/MascotClip';
+import type {ClipName} from '../components/kalimni/MascotClip';
 import {emitMascot,getMascotMoment,MOMENT_MS} from '../components/kalimni/mascotBus';
 import type {MascotMoment} from '../components/kalimni/mascotBus';
 
@@ -1195,17 +1197,31 @@ function OpenAnswerStep({lessonId,title,data,items,speak,onDone}:{lessonId:strin
 }
 
 function MascotHero({state,className}:{state?:string;className?:string}){
-  // حركة التحية: animated WebP بشفافية (VP9 alpha ما ينعرضش شفاف في كروم أندرويد).
-  // لو الملف ما تحمّلش، أو المستخدم طالب تقليل الحركة، نرجع للصورة الثابتة بنفس الوضع.
-  const [waveFailed,setWaveFailed]=useState(false);
-  if(!waveFailed){
-    return <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcSet={BASE+'/mascot/hero-ram-wave.webp'}/>
-      <img className={className} src={BASE+'/mascot/hero-wave.webp'} alt="" width={440} height={782}
-        loading="eager" decoding="async" aria-hidden="true" onError={()=>setWaveFailed(true)}/>
-    </picture>;
-  }
-  return <img className={className} src={BASE+'/mascot/hero-ram-wave.webp'} alt="" width={582} height={854} loading="eager" decoding="async" aria-hidden="true"/>;
+  // خمس حالات: تنفّس (الافتراضي)، تحية أول زيارة، فرح، زعل، تفكير.
+  // كلها مقاطع webm بشفافية، وواحد بس يلعب في نفس الوقت ويرجع للتنفّس.
+  const [clip,setClip]=useState<ClipName>('blink');
+  const [nonce,setNonce]=useState(0);
+  useEffect(()=>{
+    try{
+      if(!sessionStorage.getItem('kalimni:greeted')){sessionStorage.setItem('kalimni:greeted','1');setClip('wave');setNonce(1)}
+    }catch{}
+  },[]);
+  useEffect(()=>{
+    if(!state)return;
+    const c:ClipName=state==='happy'||state==='cheer'||state==='celebrate'?'happy':state==='sad'||state==='oops'?'sad':state==='think'?'think':state==='wave'||state==='greet'?'wave':'blink';
+    setClip(c);setNonce(n=>n+1);
+  },[state]);
+  useEffect(()=>{
+    const on=(e:any)=>{
+      const s=e&&e.detail&&e.detail.state;if(!s)return;
+      const m:any={cheer:'happy',celebrate:'happy',oops:'sad',think:'think',greet:'wave'};
+      const c=m[s];if(!c)return;
+      setClip(c);setNonce(n=>n+1);
+    };
+    window.addEventListener('kalimni:mascot',on);
+    return ()=>window.removeEventListener('kalimni:mascot',on);
+  },[]);
+  return <MascotClip state={clip} restart={nonce} className={className||''}/>;
 }
 // Nothing external is requested until the learner presses play: the app must open offline.
 let kalimniActiveVideo:any=null; // one player at a time: starting a video pauses the rest

@@ -27,13 +27,19 @@ ACCEPT = re.compile(
     r"does not say|different from|mistranslat|incorrect)", re.I)
 REJECT = re.compile(r"(style|natural|prefer|better|flow|more common|sounds)", re.I)
 
-DUALS = [("لليلتين", "لزوز ليالي"), ("لشخصين", "لزوز ناس"), ("أخوين", "زوج خوت"),
-         ("أختين", "زوج خوات"), ("غرفتين", "زوج غرف"), ("شيئين", "زوج حوايج"),
-         ("وقارورتين", "وزوج قوارير"), ("قارورتين", "زوج قوارير"), ("يومين", "زوج أيام"),
-         ("بحرفين", "بزوج حروف"), ("شريحتين", "زوج شرايح"), ("دقيقتين", "زوج دقايق"),
-         ("كاسين", "زوج كيسان"), ("شقتين", "زوج شقق"), ("بيضتين", "زوج بيضات"),
-         ("ساعتين", "زوج سوايع"), ("كتابين", "زوج كتب"), ("ولدين", "زوج ولد"),
-         ("بنتين", "زوج بنات"), ("طفلين", "زوج دراري")]
+# Mohammed's dual rule: time and fixed expressions keep the dual; things and people take
+# زوز + plural. خيارين and جوابين keep the dual, زوج بنطلون stays, and زوج is never "two"
+# (it reads as husband). Time duals are deliberately absent from this table.
+DUALS = [("لشخصين", "لزوز ناس"), ("أخوين", "زوز خوت"),
+         ("أختين", "زوز خوات"), ("غرفتين", "زوز غرف"), ("شيئين", "زوز حوايج"),
+         ("وقارورتين", "وزوز قوارير"), ("قارورتين", "زوز قوارير"),
+         ("بحرفين", "بزوز حروف"), ("شريحتين", "زوز شرايح"),
+         ("كاسين", "زوز كيسان"), ("شقتين", "زوز شقق"), ("بيضتين", "زوز بيضات"),
+         ("كتابين", "زوز كتب"), ("ولدين", "زوز ولد"),
+         ("بنتين", "زوز بنات"), ("طفلين", "زوز دراري")]
+
+# duals that stay as they are, whatever the table says
+PROTECT = ("خيارين", "جوابين")
 
 
 # words that are simply not Libyan, whatever the model says about them
@@ -115,6 +121,8 @@ def main():
                         stats[a] = stats.get(a, 0) + 1
                         s = s2
             for a, b in DUALS:
+                if a in PROTECT:
+                    continue
                 if a in s:
                     s2 = re.sub(r"(?<![\u0621-\u064A])" + a + r"(?![\u0621-\u064A])", b, s)
                     if s2 != s:

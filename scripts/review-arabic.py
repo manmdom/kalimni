@@ -22,8 +22,13 @@ listening podcast for A1 learners. For each numbered pair below, check two thing
    Arabic, not Egyptian, not Tunisian, and not a word-for-word rendering of the English?
 
 
-Libyan for 'two' is زوز, never زوج (زوج is husband). Write زوز خوت، زوز غرف، زوز ضيوف.
-Time duals stay as they are: سنتين، يومين، أسبوعين، ليلتين، ساعتين، دقيقتين.
+Libyan dual rule — Mohammed's own rules, follow them exactly:
+- Time and fixed expressions keep the dual as written: سنتين، يومين، أسبوعين، ليلتين، ساعتين، دقيقتين.
+- «خيارين» and «جوابين» keep the dual too.
+- «زوج بنطلون» stays as it is (a pair of trousers).
+- «زوج» meaning husband always stays. Never write زوج for "two".
+- Every other dual about people or things becomes زوز + plural: زوز خوت، زوز ضيوف، زوز غرف، زوز كتب.
+- A dual that is already correct under these rules is not a defect: do not flag it.
 Examples of what Mohammed has rejected: "Ready?" translated as «واجد» (wrong: «جاهز»),
 "place" as «بلاصة» (wrong: «مكان»).
 

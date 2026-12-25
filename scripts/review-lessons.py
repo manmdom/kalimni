@@ -31,7 +31,7 @@ translates.
 Flag an item ONLY if it has one of these defects:
 1. A meaning error: the Arabic says something different from the English.
 2. Modern Standard Arabic where Libyans would say it differently in speech, especially the MSA
-   dual (أخوين، أختين، كتابين) where Libyans say زوج خوت / زوج خوات / زوج كتب.
+   dual (أخوين، أختين، كتابين) where Libyans say زوز خوت / زوز خوات / زوز كتب.
 3. A Tunisian or Egyptian word: برشا (Tunisian for very), بلاصة (place), ياخي, شنوة, خالص, كده,
    عايز. Libyans say هلبا, مكان, ولا, شنو, etc.
 4. A spelling mistake or a broken sentence.
@@ -42,8 +42,13 @@ the existing word is normal Libyan usage (عربية for car, تلفون for pho
 for good are all fine and must stay). Keep the fix as close to the original as possible: change
 only the defective part and leave the rest of the sentence exactly as it is.
 
-Libyan for 'two' is زوز, never زوج (زوج is husband). Write زوز خوت، زوز غرف، زوز ضيوف.
-Time duals stay as they are: سنتين، يومين، أسبوعين، ليلتين، ساعتين، دقيقتين.
+Libyan dual rule — Mohammed's own rules, follow them exactly:
+- Time and fixed expressions keep the dual as written: سنتين، يومين، أسبوعين، ليلتين، ساعتين، دقيقتين.
+- «خيارين» and «جوابين» keep the dual too.
+- «زوج بنطلون» stays as it is (a pair of trousers).
+- «زوج» meaning husband always stays. Never write زوج for "two".
+- Every other dual about people or things becomes زوز + plural: زوز خوت، زوز ضيوف، زوز غرف، زوز كتب.
+- A dual that is already correct under these rules is not a defect: do not flag it.
 If you are not sure, do not flag it.
 
 Return ONLY JSON: [{"id": "<id>", "problem": "<short reason>", "fix": "<corrected Arabic>"}]

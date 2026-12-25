@@ -242,7 +242,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "No, thank you.",
       "them": "No problem.",
       "arYou": "لا، شكراً.",
-      "arThem": "مافيس مشكلة."
+      "arThem": "مافيش مشكلة."
      },
      {
       "where": "في الدكان",
@@ -283,7 +283,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Sorry!",
       "them": "No problem.",
       "arYou": "سمحني!",
-      "arThem": "مافيس مشكلة."
+      "arThem": "مافيش مشكلة."
      },
      {
       "where": "في الشغل",
@@ -447,7 +447,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Sorry, I don't speak English.",
       "them": "No problem. I can help.",
       "arYou": "سمحني، ما نحكيش إنجليزي.",
-      "arThem": "مافيس مشكلة. نعاونك."
+      "arThem": "مافيش مشكلة. نعاونك."
      },
      {
       "where": "في الدكان",
@@ -652,7 +652,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm tired. Can we finish tomorrow?",
       "them": "Sure, no problem.",
       "arYou": "أنا عيّان. نكمّلوا بكرة؟",
-      "arThem": "أكيد، مافيس مشكلة."
+      "arThem": "أكيد، مافيش مشكلة."
      },
      {
       "where": "في السفر",
@@ -748,7 +748,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Wait a moment. I'm coming.",
       "them": "No problem.",
       "arYou": "استنى شوية. جاي.",
-      "arThem": "مافيس مشكلة."
+      "arThem": "مافيش مشكلة."
      }
     ],
     "swaps": [
@@ -1133,42 +1133,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "a0-28",
-    "title": "مافيس مشكلة",
+    "title": "مافيش مشكلة",
     "frame": "No problem.",
     "sentence": "No problem.",
-    "ar": "مافيس مشكلة.",
+    "ar": "مافيش مشكلة.",
     "why": "رد على «شكراً» ولا على اعتذار. تقولها وتخلي اللي قدامك يعرف إنه ما زعلتش.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "No problem.",
       "them": "Thanks, you're kind.",
-      "arYou": "مافيس مشكلة.",
+      "arYou": "مافيش مشكلة.",
       "arThem": "شكراً، انت طيب."
      },
      {
       "where": "بعد اعتذار",
       "you": "No problem at all.",
       "them": "Thank you.",
-      "arYou": "مافيس مشكلة أبداً.",
+      "arYou": "مافيش مشكلة أبداً.",
       "arThem": "شكراً."
      },
      {
       "where": "في القهوة",
       "you": "No problem. Take your time.",
       "them": "You're very kind.",
-      "arYou": "مافيس مشكلة. خود وقتك.",
+      "arYou": "مافيش مشكلة. خود وقتك.",
       "arThem": "انت طيب هلبا."
      }
     ],
     "swaps": [
      {
       "en": "No problem at all.",
-      "ar": "مافيس مشكلة أبداً."
+      "ar": "مافيش مشكلة أبداً."
      },
      {
       "en": "No problem, thank you.",
-      "ar": "مافيس مشكلة، شكراً."
+      "ar": "مافيش مشكلة، شكراً."
      }
     ]
    },
@@ -1279,11 +1279,10 @@ export const templateLevels: TemplateLevel[] = [
      ]
     },
     {
-     "name": "نحتاج / نبي: I need / I want",
-     "body": "بعد «I need» ولا «I want» تحط الحاجة اللي تبيها: a doctor، water، a taxi. ما تحتاجش كلمة زايدة.",
+     "name": "نحتاج: I need + الحاجة",
+     "body": "بعد «I need» تحط الحاجة اللي تبيها: a doctor، water، a taxi. ما تحتاجش كلمة زايدة.",
      "lessons": [
-      "a0-13",
-      "a0-17"
+      "a0-13"
      ]
     },
     {
@@ -1292,7 +1291,7 @@ export const templateLevels: TemplateLevel[] = [
      "lessons": [
       "a0-04",
       "a0-21",
-      "a0-22"
+      "a0-17"
      ]
     },
     {

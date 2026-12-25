@@ -38,6 +38,7 @@ def motif_for(title: str) -> str:
 
 
 def build(level_doc, idx, lesson, ep_no, eid):
+    LVL = eid.split("-")[0].upper()
     lines, sections = [], []
 
     def S(t):
@@ -54,8 +55,8 @@ def build(level_doc, idx, lesson, ep_no, eid):
     listening = lesson.get("listening") or {}
 
     S("البداية")
-    L("M", f"Hello, and welcome to Kalimni podcast. This is level A0, episode {ep_no}.",
-      f"هلا بيك في بودكاست كَلِّمْني. هذا مستوى A0، الحلقة رقم {ep_no}.", 600)
+    L("M", f"Hello, and welcome to Kalimni podcast. This is level {LVL}, episode {ep_no}.",
+      f"هلا بيك في بودكاست كَلِّمْني. هذا مستوى {LVL}، الحلقة رقم {ep_no}.", 600)
     L("D", "Today we take one lesson, and we listen to it slowly, then faster.",
       f"اليوم ناخذوا درس واحد: {title}. نسمعوه على راحتنا، بعدين بسرعة طبيعية.", 500)
     L("M", "Every word comes from your lesson. Nothing new, nothing extra.",
@@ -141,14 +142,14 @@ def build(level_doc, idx, lesson, ep_no, eid):
     keep = ([p["en"] for p in patterns[:2]] + [w["example"] for w in words[:1] if w.get("example")])[:3]
     for k in keep:
         L("D", k, k, 800)
-    L("M", f"That is the end of episode {ep_no}, level A0.",
-      f"هاي نهاية الحلقة رقم {ep_no}، مستوى A0.", 600)
+    L("M", f"That is the end of episode {ep_no}, level {LVL}.",
+      f"هاي نهاية الحلقة رقم {ep_no}، مستوى {LVL}.", 600)
     L("D", "Practise one sentence today, and see you next time.",
       "تمرّن على جملة وحدة اليوم، ونتلاقوا المرة الجاية.", 500)
 
     return {
         "id": eid,
-        "level": "A0",
+        "level": LVL,
         "topic": topic,
         "title": title,
         "titleAr": title,

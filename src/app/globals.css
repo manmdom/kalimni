@@ -1883,6 +1883,7 @@ body.nav-lock{overflow:hidden}
 .mc-vid.mc-sad{--s:1.52;--ty:-11.6%}
 .mc-vid.mc-think{--s:1.53;--ty:-18.7%}
 .mc-still{position:absolute;inset:0;margin:auto;height:100%;width:auto;max-width:none;object-fit:contain;display:block;pointer-events:none}
+.mc-still.off{opacity:0;transition:opacity .12s linear}
 /* الهيرو: نفس مكان الصورة وبنفس الصندوق */
 .k-hero .k-stage{position:relative}
 .k-hero .k-stage .mc{width:100%;height:100%}

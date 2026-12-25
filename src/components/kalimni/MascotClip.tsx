@@ -76,7 +76,7 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
 
   return <span className={'mc ' + className} aria-hidden="true">
     {/* الصورة الثابتة تحت دايماً: هي اللي تبان لو المقطع ما اشتغلش */}
-    <img className="mc-still" src={still} alt="" />
+    <img className={'mc-still' + (playing ? ' off' : '')} src={still} alt="" />
     {videoOk && NAMES.map(n => (
       <video key={n} ref={el=>{refs.current[n] = el}}
         className={'mc-vid mc-' + n + (playing === n ? ' on' : '')}

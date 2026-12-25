@@ -48,6 +48,20 @@ jobs:
       - name: Web bundle and media zips
         run: node scripts/build-app.mjs
 
+      # The production site is deployed from the `pages-build` branch (built output only — its
+      # source is not in this repo). To ship an app that matches what is live, the deployed bundle
+      # itself replaces out-app here. Media stays in the two zips; the service worker is dropped
+      # because everything is already on disk inside the app.
+      - name: Bundle the deployed site
+        run: |
+          git fetch --depth 1 origin pages-build
+          git worktree add --detach /tmp/live origin/pages-build
+          rm -rf out-app && mkdir -p out-app
+          cp -a /tmp/live/. out-app/
+          rm -rf out-app/.git out-app/audio out-app/pdf out-app/sw.js
+          test -f out-app/index.html
+          du -sh out-app
+
       # Capacitor generates android/capacitor-cordova-android-plugins (Gradle reads
       # cordova.variables.gradle from it); the web bundle itself is injected into the APK
       # after Gradle by scripts/ci-sign-apk.sh, so assets/public is emptied again here.

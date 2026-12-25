@@ -24,8 +24,11 @@ const walk = (dir, rel = '') => {
 };
 walk(out);
 files.sort();
+// episode audio is fetched on demand (see isOnDemand): precaching 22 MB of mp3 on install
+// saturates a slow connection and the first play then never buffers
+const shellFiles = files.filter(f => !(f.startsWith('podcast/') && f.endsWith('.mp3')));
 
-const urls = files.map(f => (f === 'index.html' ? BASE : BASE + f));
+const urls = shellFiles.map(f => (f === 'index.html' ? BASE : BASE + f));
 
 // Offline starter pack: the first lesson of every level (its PDF plus a handful of
 // audio clips) is precached so the app is usable offline from the first visit.
@@ -93,7 +96,7 @@ self.addEventListener('activate', event => {
   })());
 });
 
-const isOnDemand = url => url.pathname.includes('/audio/') || url.pathname.includes('/pdf/');
+const isOnDemand = url => url.pathname.includes('/audio/') || url.pathname.includes('/pdf/') || url.pathname.includes('/podcast/');
 const isAsset = url =>
   url.pathname.includes('/_next/static/') || url.pathname.includes('/icons/') || url.pathname.includes('/splash/') || url.pathname.includes('/fonts/');
 

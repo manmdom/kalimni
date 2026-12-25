@@ -264,3 +264,8 @@
 .k-pods .pod-dl small{font-weight:500;color:var(--muted);font-size:10px}
 .k-pods .pod-tx-toggle{margin-top:0}
 .lp-dl{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--primary);background:var(--surface);border:1px solid var(--line);flex:0 0 auto}
+
+/* مشغّل البودكاست: حالة تحميل واضحة، وبديل لو الصوت ما اشتغلش */
+.k-pods .pod-spin{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;display:block;animation:pod-spin .8s linear infinite}
+@keyframes pod-spin{to{transform:rotate(360deg)}}
+.k-pods .pod-fallback{display:block;margin:8px 0 0;font-size:11px;color:#b4543a;background:#fdf1ee;border:1px solid #f6d6cd;border-radius:10px;padding:8px 10px;text-align:center}

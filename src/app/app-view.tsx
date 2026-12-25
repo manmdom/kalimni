@@ -887,6 +887,8 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
   const [showTx,setShowTx]=useState(true);
   const audio=useRef<HTMLAudioElement|null>(null);
   const [playing,setPlaying]=useState(false);
+  const [buffering,setBuffering]=useState(false);
+  const [audioErr,setAudioErr]=useState('');
   const [t,setT]=useState(0);
   const [dur,setDur]=useState(0);
   const eps=podcastEpisodes.filter(e=>e.level===lvl);
@@ -894,7 +896,14 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
   const epId=ep?ep.id:'';
   useEffect(()=>{setT(0);setDur(0);setPlaying(false)},[epId]);
   const countAt=(l:string)=>podcastEpisodes.filter(e=>e.level===l).length;
-  const toggle=()=>{const a=audio.current;if(!a)return;if(a.paused){a.play().catch(()=>{})}else{a.pause()}};
+  const toggle=async()=>{const a=audio.current;if(!a)return;
+    if(!a.paused){a.pause();return}
+    try{ a.muted=false; if(a.volume===0)a.volume=1; setAudioErr(''); setBuffering(true);
+      if(a.readyState<2){try{a.load()}catch(e){}}
+      await a.play();
+    }catch(e){ setAudioErr('الصوت ما بداش — اضغط هنا تسمعه في المشغّل') }
+    finally{ setBuffering(false) }
+  };
   const seek=(s:number)=>{const a=audio.current;if(!a)return;a.currentTime=s;if(a.paused)a.play().catch(()=>{})};
   const active=ep?[...ep.cues].reverse().find(c=>t>=c.s-0.15&&t<=c.e+0.5):undefined;
   return <div className="k-pods">
@@ -911,13 +920,14 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
         {on&&<div className="pod-body">
           <p className="pod-what">{e.what}</p>
           <div className="pod-player">
-            <audio ref={audio} src={BASE+'/'+e.audio} preload="metadata" onTimeUpdate={ev=>setT(ev.currentTarget.currentTime)} onLoadedMetadata={ev=>setDur(ev.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
-            <button className="pod-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل'}>{playing?<Volume2 size={20}/>:<Play size={20} fill="currentColor"/>}</button>
+            <audio key={e.id} ref={audio} src={BASE+'/'+e.audio} preload="auto" onTimeUpdate={ev=>setT(ev.currentTarget.currentTime)} onLoadedMetadata={ev=>setDur(ev.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPlaying={()=>{setPlaying(true);setBuffering(false)}} onWaiting={()=>setBuffering(true)} onCanPlay={()=>setBuffering(false)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>{setBuffering(false);setAudioErr('الصوت ما تحمّلش — اضغط هنا تسمعه في المشغّل')}}/>
+            <button className="pod-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل'}>{buffering?<span className="pod-spin" aria-hidden="true"/>:playing?<Volume2 size={20}/>:<Play size={20} fill="currentColor"/>}</button>
             <div className="pod-bar" onClick={ev=>{const r=ev.currentTarget.getBoundingClientRect();const x=Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width));seek(x*(dur||e.dur))}} role="slider" aria-label="موضع التشغيل" aria-valuenow={Math.round(t)} aria-valuemin={0} aria-valuemax={Math.round(dur||e.dur)} tabIndex={0}>
               <i style={{width:((dur?t/dur:t/e.dur)*100).toFixed(1)+'%'}}/>
             </div>
             <small className="pod-time" dir="ltr">{podClock(t)} / {podClock(dur||e.dur)}</small>
           </div>
+          {audioErr&&<a className="pod-fallback" href={BASE+'/'+e.audio} target="_blank" rel="noreferrer">{audioErr}</a>}
           <div className="pod-tools">
             <a className="pod-dl" href={BASE+'/'+e.audio} download={'kalimni-'+e.id+'.mp3'}><Download size={14}/> نزّل الحلقة <small>{arNum(e.mb)} ميغا</small></a>
             <button className="pod-tx-toggle" onClick={()=>setShowTx(!showTx)}>{showTx?'خبّي النص':'وريّني النص'}</button>

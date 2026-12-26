@@ -1,0 +1,678 @@
+{
+  "id": "c1-17",
+  "level": "C1",
+  "topic": "الفقر والفرص",
+  "title": "العدالة الاجتماعية",
+  "titleAr": "العدالة الاجتماعية",
+  "lessons": [
+    "العدالة الاجتماعية"
+  ],
+  "what": "حلقة درس «العدالة الاجتماعية»: الفقر والفرص. تسمع كلمات الدرس، وقاعدته، وحواره، وتكرر وراك جملة جملة.",
+  "voices": {
+    "M": "en-US-JennyNeural",
+    "D": "en-US-GuyNeural"
+  },
+  "rate": "+0%",
+  "image": "podcast/c1-17.jpg",
+  "motif": "dots",
+  "sections": [
+    {
+      "at": 0,
+      "ar": "البداية"
+    },
+    {
+      "at": 4,
+      "ar": "ثلاثة أسئلة"
+    },
+    {
+      "at": 8,
+      "ar": "الكلمات"
+    },
+    {
+      "at": 25,
+      "ar": "كرر الكلمات"
+    },
+    {
+      "at": 50,
+      "ar": "القاعدة"
+    },
+    {
+      "at": 55,
+      "ar": "حوار"
+    },
+    {
+      "at": 60,
+      "ar": "عاود الحوار"
+    },
+    {
+      "at": 63,
+      "ar": "كرر وراي"
+    },
+    {
+      "at": 76,
+      "ar": "جولة تانية"
+    },
+    {
+      "at": 92,
+      "ar": "استماع"
+    },
+    {
+      "at": 96,
+      "ar": "مراجعة"
+    }
+  ],
+  "lines": [
+    {
+      "sp": "M",
+      "en": "Hello, and welcome to Kalimni podcast. This is level C1, episode 17.",
+      "ar": "هلا بيك في بودكاست كَلِّمْني. هذا مستوى C1، الحلقة رقم 17.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Today we take one lesson, and we listen to it slowly, then faster.",
+      "ar": "اليوم ناخذوا درس واحد: العدالة الاجتماعية. نسمعوه على راحتنا، بعدين بسرعة طبيعية.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "Every word comes from your lesson. Nothing new, nothing extra.",
+      "ar": "كل كلمة من درسك. مافيش حاجة جديدة، ومافيش زيادة.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "Listen, repeat after me, and answer. Ready?",
+      "ar": "اسمع، عاود ورايا، وجاوب. جاهز؟",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "First, three small questions. Just think about them.",
+      "ar": "أول حاجة، ثلاثة أسئلة صغار. فكّر فيهم بس.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Do you know the words of this lesson?",
+      "ar": "تعرف كلمات هذا الدرس؟ العدالة الاجتماعية؟",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "And can you say one sentence with them?",
+      "ar": "وتقدر تقول جملة وحدة بيهم؟",
+      "gap": 1450
+    },
+    {
+      "sp": "M",
+      "en": "We come back to these questions at the end.",
+      "ar": "نرجعولهم في الآخر.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Now the words of the lesson. 8 words, one by one.",
+      "ar": "توا كلمات الدرس. 8 كلمات، وحدة وحدة.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Word one: inequality.",
+      "ar": "الكلمة الأولى: inequality، يعني عدم مساواة.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "Inequality affects health.",
+      "ar": "عدم المساواة يأثر على الصحة.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word two: deprivation.",
+      "ar": "الكلمة الثانية: deprivation، يعني حرمان.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "The area suffers from deprivation.",
+      "ar": "المنطقة تعاني من حرمان.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word three: marginalised.",
+      "ar": "الكلمة الثالثة: marginalised، يعني مهمّش.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "Marginalised groups need support.",
+      "ar": "المجموعات المهمشة تحتاج دعم.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word four: inclusive.",
+      "ar": "الكلمة الرابعة: inclusive، يعني شامل للكل.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "We need inclusive policies.",
+      "ar": "نحتاجوا سياسات شاملة.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word five: welfare.",
+      "ar": "الكلمة الخامسة: welfare، يعني رعاية اجتماعية.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "The welfare system is under strain.",
+      "ar": "نظام الرعاية تحت ضغط.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word six: structural.",
+      "ar": "الكلمة السادسة: structural، يعني بنيوي.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "These are structural problems.",
+      "ar": "هذي مشاكل بنيوية.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word seven: redistribute.",
+      "ar": "الكلمة السابعة: redistribute، يعني يعيد التوزيع.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "Taxes redistribute wealth.",
+      "ar": "الضرايب تعيد توزيع الثروة.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Word eight: safety net.",
+      "ar": "الكلمة الثامنة: safety net، يعني شبكة أمان.",
+      "gap": 1150
+    },
+    {
+      "sp": "M",
+      "en": "Families need a safety net.",
+      "ar": "العائلات تحتاج شبكة أمان.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Now say them with me. I say the word, you say it after me.",
+      "ar": "توا قولهم معايا. نقول الكلمة، وانت تقولها ورايا.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "inequality",
+      "ar": "inequality",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "inequality",
+      "ar": "inequality",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "deprivation",
+      "ar": "deprivation",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "deprivation",
+      "ar": "deprivation",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "marginalised",
+      "ar": "marginalised",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "marginalised",
+      "ar": "marginalised",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "inclusive",
+      "ar": "inclusive",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "inclusive",
+      "ar": "inclusive",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "welfare",
+      "ar": "welfare",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "welfare",
+      "ar": "welfare",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "structural",
+      "ar": "structural",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "structural",
+      "ar": "structural",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "redistribute",
+      "ar": "redistribute",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "redistribute",
+      "ar": "redistribute",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "safety net",
+      "ar": "safety net",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "safety net",
+      "ar": "safety net",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Now the pattern of the day. Two sentences you will use a lot.",
+      "ar": "توا قاعدة اليوم. جملتين بتستعملهم هلبا.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "الفقر يحركه البطالة والتعليم الضعيف.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "You use it when you want to say something simple.",
+      "ar": "تستعملها كي تحب تقول حاجة بسيطة: تحلل أسباب مشكلة.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Structural problems need structural solutions.",
+      "ar": "المشاكل البنيوية تحتاج حلول بنيوية.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "You use it when you want to say something simple.",
+      "ar": "تستعملها كي تحب تقول حاجة بسيطة: تعطي حكم تحليلي.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Now a short dialogue. Two people, and a simple situation.",
+      "ar": "توا حوار قصير. زوز ناس، وموقف بسيط. حل مشكلة اجتماعية.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Why has inequality widened?",
+      "ar": "علاش عدم المساواة اتسع؟",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "الفقر يحركه البطالة والتعليم الضعيف.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Would subsidies help?",
+      "ar": "الدعم باش يعاون؟",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Targeted subsidies help, but structural problems need structural solutions.",
+      "ar": "الدعم الموجه يعاون، بس المشاكل البنيوية تحتاج حلول بنيوية.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Let us say two lines of the dialogue together.",
+      "ar": "نقولوا سطرين من الحوار مع بعض.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Why has inequality widened?",
+      "ar": "علاش عدم المساواة اتسع؟",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "الفقر يحركه البطالة والتعليم الضعيف.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Your turn. Repeat after me. Say it out loud.",
+      "ar": "دورك. عاود ورايا. قولها بصوت عالي.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "Poverty is driven by unemployment and poor education.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1050
+    },
+    {
+      "sp": "D",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "Poverty is driven by unemployment and poor education.",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "Structural problems need structural solutions.",
+      "ar": "Structural problems need structural solutions.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1050
+    },
+    {
+      "sp": "D",
+      "en": "Structural problems need structural solutions.",
+      "ar": "Structural problems need structural solutions.",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "Inequality affects health.",
+      "ar": "Inequality affects health.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1050
+    },
+    {
+      "sp": "D",
+      "en": "Inequality affects health.",
+      "ar": "Inequality affects health.",
+      "gap": 1550
+    },
+    {
+      "sp": "D",
+      "en": "The area suffers from deprivation.",
+      "ar": "The area suffers from deprivation.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Again.",
+      "ar": "عاود.",
+      "gap": 1050
+    },
+    {
+      "sp": "D",
+      "en": "The area suffers from deprivation.",
+      "ar": "The area suffers from deprivation.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "One more round. Same words, same dialogue, a little faster.",
+      "ar": "جولة تانية. نفس الكلمات، نفس الحوار، أسرع شوية.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "inequality",
+      "ar": "inequality",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "deprivation",
+      "ar": "deprivation",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "marginalised",
+      "ar": "marginalised",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "inclusive",
+      "ar": "inclusive",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "welfare",
+      "ar": "welfare",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "structural",
+      "ar": "structural",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "redistribute",
+      "ar": "redistribute",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "safety net",
+      "ar": "safety net",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "الفقر يحركه البطالة والتعليم الضعيف.",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "Structural problems need structural solutions.",
+      "ar": "المشاكل البنيوية تحتاج حلول بنيوية.",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "Why has inequality widened?",
+      "ar": "علاش عدم المساواة اتسع؟",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "الفقر يحركه البطالة والتعليم الضعيف.",
+      "gap": 1350
+    },
+    {
+      "sp": "D",
+      "en": "Would subsidies help?",
+      "ar": "الدعم باش يعاون؟",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Targeted subsidies help, but structural problems need structural solutions.",
+      "ar": "الدعم الموجه يعاون، بس المشاكل البنيوية تحتاج حلول بنيوية.",
+      "gap": 1350
+    },
+    {
+      "sp": "M",
+      "en": "Good. Say the hardest one again, slowly.",
+      "ar": "باهي. عاود أصعب وحدة، على راحتك.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Now listen. One sentence, at a normal speed.",
+      "ar": "توا اسمع. جملة وحدة، بسرعة طبيعية.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Inequality has widened, and short-term aid alone won't solve structural problems.",
+      "ar": "عدم المساواة اتسع، والمساعدة القصيرة وحدها ما باش تحل المشاكل البنيوية.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "One more time.",
+      "ar": "مرة ثانية.",
+      "gap": 1150
+    },
+    {
+      "sp": "D",
+      "en": "Inequality has widened, and short-term aid alone won't solve structural problems.",
+      "ar": "عدم المساواة اتسع، والمساعدة القصيرة وحدها ما باش تحل المشاكل البنيوية.",
+      "gap": 1550
+    },
+    {
+      "sp": "M",
+      "en": "Quick review. Three sentences to keep from this episode.",
+      "ar": "مراجعة سريعة. ثلاث جمل تحفظهم من هذه الحلقة.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Poverty is driven by unemployment and poor education.",
+      "ar": "Poverty is driven by unemployment and poor education.",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "Structural problems need structural solutions.",
+      "ar": "Structural problems need structural solutions.",
+      "gap": 1450
+    },
+    {
+      "sp": "D",
+      "en": "Inequality affects health.",
+      "ar": "Inequality affects health.",
+      "gap": 1450
+    },
+    {
+      "sp": "M",
+      "en": "That is the end of episode 17, level C1.",
+      "ar": "هاي نهاية الحلقة رقم 17، مستوى C1.",
+      "gap": 1250
+    },
+    {
+      "sp": "D",
+      "en": "Practise one sentence today, and see you next time.",
+      "ar": "تمرّن على جملة وحدة اليوم، ونتلاقوا المرة الجاية.",
+      "gap": 1150
+    }
+  ]
+}

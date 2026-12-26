@@ -9,7 +9,7 @@ html.keep-splash .launch{animation:none}
 @keyframes launchAutoRemove{to{display:none}}
 .launch-inner{text-align:center;color:#fff;width:100%;padding:0 22px}
 .launch-word{font-family:'IBM Plex Sans Arabic',Arial,sans-serif;font-weight:700;font-size:clamp(34px,11.5vw,56px);letter-spacing:-1px;line-height:1.25}
-.launch-tag{margin-top:9px;font:600 10px Inter,Arial,sans-serif;letter-spacing:3.4px;color:#ffffffb8}
+.launch-tag{margin-top:9px;font:600 11px Inter,Arial,sans-serif;letter-spacing:3.4px;color:#737373b8}
 .launch-bar{width:96px;height:3px;border-radius:3px;background:#ffffff33;margin:26px auto 0;overflow:hidden}
 .launch-bar i{display:block;height:100%;border-radius:3px;background:#fff;animation:launchBar 1.15s ease-in-out infinite}
 @keyframes launchBar{0%{width:26%}50%{width:86%}100%{width:26%}}

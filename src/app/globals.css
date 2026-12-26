@@ -1899,3 +1899,7 @@ body.nav-lock{overflow:hidden}
 /* شريحة 17: صور الكبش شفافة أصلاً — نشيل اللوحة الفاتحة اللي كانت مرسومة وراها في الأفاتار */
 .avatar,.top-avatar,.avatar-big{background:transparent}
 .dark .avatar,.dark .top-avatar,.dark .avatar-big{background:transparent}
+
+/* the content chunks failed to load even after retries: say so and offer a retry */
+.data-error{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;background:#fff4e5;border:1px solid #f0c48a;color:#7a4a12;border-radius:14px;padding:12px 14px;margin-bottom:14px;font-size:13px}
+.data-error .primary-btn{padding:8px 14px;font-size:13px;white-space:nowrap}

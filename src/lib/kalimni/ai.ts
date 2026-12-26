@@ -1,4 +1,4 @@
-// Gemini access for the learning tools (Tiny Lesson, Word Cam, Slang Hang).
+// The learning tools' AI calls (Tiny Lesson, Word Cam, Slang Hang).
 //
 // The app is a static export (GitHub Pages + a Capacitor WebView), so it has no
 // server to keep a key on. Every call goes to our own Cloudflare Worker, which

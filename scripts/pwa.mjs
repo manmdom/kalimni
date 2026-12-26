@@ -206,7 +206,10 @@ fs.writeFileSync(path.join(out, 'sw.js'), sw);
 // A new deploy has to reach the learner on the first or second visit: the worker itself and the
 // HTML must never be served from a stale browser/CDN cache. Everything under /_next/static is
 // content-hashed, so it can be cached forever.
-fs.writeFileSync(path.join(out, '_headers'), [
+// A Cloudflare Pages direct-upload deployment does not process this file (checked: /sw.js keeps
+// Pages' default cache-control) and serves it at /_headers instead, so the root build skips it and
+// only the GitHub Pages build writes it.
+if (process.env.KALIMNI_ROOT !== '1') fs.writeFileSync(path.join(out, '_headers'), [
   '/sw.js',
   '  Cache-Control: no-cache, no-store, must-revalidate',
   '  Service-Worker-Allowed: ' + BASE,
@@ -222,19 +225,6 @@ fs.writeFileSync(path.join(out, '_headers'), [
   '',
   '/_next/static/*',
   '  Cache-Control: public, max-age=31536000, immutable',
-  '',
-  // Belt and braces for the icon content type. A direct-upload deployment does not process this
-  // file (checked: /sw.js keeps Pages' default cache-control), so the real fix was re-encoding the
-  // three icons to new asset hashes; this rule costs nothing and applies if that ever changes.
-  '/icons/*.png',
-  '  Content-Type: image/png',
-  '',
-  // _headers itself is readable at /_headers: it is only cache rules, but keep it out of indexes
-  // and caches rather than advertising the deployment internals.
-  '/_headers',
-  '  Content-Type: text/plain; charset=utf-8',
-  '  X-Robots-Tag: noindex, nofollow',
-  '  Cache-Control: no-store',
   ''
 ].join('\n'));
 console.log('sw.js written: ' + files.length + ' precached files, version ' + version);

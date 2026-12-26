@@ -876,12 +876,14 @@ function LessonPodcast({lesson}:{lesson:string}){
   useEffect(()=>{setDl(ep&&podcastSaved(ep.id)?'done':'idle');setLocal(ep?podcastLocalSrc(ep.id):'')},[lesson]);
   const grab=async()=>{if(!ep)return;setDl('busy');try{const row=await downloadEpisode(ep.id,ep.audio);setLocal(fileSrc(row.uri));setDl('done')}catch(e){setDl('err')}};
   if(!ep)return <div className="lp-none">بودكاست هدا الدرس ما زال ما جاهزش — نكتبوه مع الحلقة الجاية.</div>;
+  // أغلفة البودكاست (/podcast/<id>.jpg) ما موجودة في الريبو، فالمشغّل يعرض صورة الدرس بدلها
+  const coverSrc=lessonIdByTitle[lesson]?BASE+'/lessons/'+lessonIdByTitle[lesson]+'.webp':mediaHref(ep.image);
   const toggle=()=>{const el=ref.current;if(!el)return;if(el.paused){el.play().catch(()=>{})}else{el.pause()}};
   const seek=(s0:number)=>{const el=ref.current;if(!el)return;el.currentTime=s0;if(el.paused)el.play().catch(()=>{})};
   return <div className="lp">
     <audio ref={ref} src={local||mediaHref(ep.audio)} preload="none" onTimeUpdate={(e)=>setT(e.currentTarget.currentTime)} onLoadedMetadata={(e)=>setDur(e.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
     <div className="lp-row">
-      <img className="lp-cover" src={mediaHref(ep.image)} alt="" width={38} height={38} onError={(e)=>{const im=e.currentTarget;if(im.dataset.fb)return;im.dataset.fb='1';const id=lessonIdByTitle[lesson];if(id)im.src=BASE+'/lessons/'+id+'.webp';}}/>
+      <img className="lp-cover" src={coverSrc} alt="" width={38} height={38}/>
       <button className="lp-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل بودكاست الدرس'}>{playing?<Volume2 size={16}/>:<Play size={14} fill="currentColor"/>}</button>
       <button className="lp-info" onClick={()=>setOpen(!open)} aria-expanded={open}>
         <b>بودكاست الدرس</b>

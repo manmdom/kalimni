@@ -1,0 +1,11 @@
+# كَلِّمْني — worker سمع الكلام (Workers AI / Whisper).
+#   npx wrangler deploy --config worker/wrangler-asr.toml
+name = "kalimni-asr"
+main = "kalimni-asr.js"
+compatibility_date = "2026-12-20"
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGIN = "https://kalimni.pages.dev,https://www.kalimni.pages.dev,http://localhost:3000,http://localhost:4000"

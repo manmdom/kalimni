@@ -13,6 +13,8 @@ import {checkSlot,checkOpenAnswer} from './grammar';
 import {assessSpeech,assessSignal,arSpell} from './assess';
 import type {Take} from './assess';
 import {startNativeSpeech,stopNativeSpeech} from './native-speech';
+import {transcribeCloud,cloudFailText} from './web-asr';
+import {PronunciationReport} from '../components/kalimni/PronunciationReport';
 import type {LessonContent} from './lessons';
 import {getDailyMissions,claimMission,getDueSrsItems,getSrsMasteredCount,getWordOfDay,recordMissionProgress,addToReviewQueue,rateSrsItem,addMistake as addMistakeRaw,useKalimniStoreVersion,migrateMissionBonusToLegacyXp} from '../lib/kalimni/store';
 import {getXp as getStoredXp,readLegacy} from '../lib/kalimni/legacy';
@@ -1185,8 +1187,17 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         if(nativeRec.current){try{await stopNativeSpeech()}catch{};nativeRec.current=false}
         const w=sleepMs(700);await w;
         let res:Take|null=null;
-        if(heard.current.trim().length>1)res=assessSpeech(target,heard.current,durMs);
-        if(!res)res=await assessSignal(blob,target);
+        if(heard.current.trim().length>1){res=assessSpeech(target,heard.current,durMs);res.source='browser'}
+        let cloudWhy:string|null=null;
+        // متصفح بلا SpeechRecognition (هواوي مثلًا): نرفعوا التسجيل لسيرفر كَلِّمْني ونسمعوه هناك
+        if(!res){
+          const c=await transcribeCloud(blob);
+          if(c.ok){
+            const t=assessSpeech(target,c.text,durMs,c.words.map(w=>({word:w.word,conf:-1,start:w.start,end:w.end})));
+            t.source='cloud';res=t;
+          }else cloudWhy=cloudFailText(c.reason);
+        }
+        if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود جرّب كي يتحسّن النت.'):undefined);
         setTake(res);
         setTries(t=>t+1);
         if(res.level==='again'){
@@ -1246,6 +1257,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         <b className="verdict-label">{take.label}</b>
         {take.method==='speech'?<span className="verdict-acc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>:<span className="verdict-acc">تقييم تقريبي</span>}
         <p className="verdict-note">{take.note}</p>
+        {take.report&&<PronunciationReport report={take.report} speak={speak}/>}
         {take.missed.length>0&&<div className="verdict-missed">
           <b className="missed-title">هذي نقاط ضعفك في الجملة — قولها معايا:</b>
           {take.missed.slice(0,8).map((w:any,k:number)=>{let rep=0;try{rep=(JSON.parse(localStorage.getItem('kalimni:v1:weak-words')||'{}')[w]||0)}catch{};return <button className="missed-word" key={k} onClick={()=>speak(w)}>
@@ -1255,7 +1267,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
           </button>})}
         </div>}
         {take.level==='again'&&tries>0&&<small className="verdict-try">محاولة {arNum(tries)} — قولها معايا: اسمع الأصلي وقولها كلمة كلمة.</small>}
-        <small className="verdict-src">{take.method==='speech'?'التقييم من تعرّف المتصفح على كلامك، مقارن بكلمات الجملة.':'التقييم من المدة والصوت برك.'}</small>
+        <small className="verdict-src">{take.source==='cloud'?'التقييم من سمع الكلام على سيرفر كَلِّمْني (Whisper)، مقارن بكلمات الجملة — الصوت ما يتخزّنش.':take.method==='speech'?'التقييم من تعرّف المتصفح على كلامك، مقارن بكلمات الجملة.':'التقييم من المدة والصوت برك.'}</small>
       </div>}
       {state==='ready'&&take&&take.level!=='again'&&<div className="lesson-actions"><button className="primary-btn full" onClick={nextFromVerdict}>التالي <ArrowLeft size={16}/></button></div>}
       {state==='ready'&&take&&take.level==='again'&&tries<3&&<div className="lesson-actions"><button className="primary-btn full" onClick={()=>{setTake(null);setState('ask')}}>جرّب مرة ثانية <Mic size={16}/></button></div>}

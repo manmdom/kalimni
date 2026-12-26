@@ -10,6 +10,8 @@ import {assessSpeech,assessSignal,arSpell} from '../../app/assess';
 import type {Take} from '../../app/assess';
 import {startNativeSpeech,stopNativeSpeech} from '../../app/native-speech';
 import {hasPlatformAsr,modelCached,downloadModel,transcribe,transcribeDetailed,MODEL_BYTES} from '../../app/offline-asr';
+import {transcribeCloud,cloudFailText} from '../../app/web-asr';
+import {PronunciationReport} from './PronunciationReport';
 import type {AsrEngine} from '../../app/offline-asr';
 import {MascotClip} from './MascotClip';
 import {templateLevels} from '../../app/templates';
@@ -159,9 +161,19 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
         if(nativeRec.current){try{await stopNativeSpeech()}catch{};nativeRec.current=false}
         await sleep(650);
         let res:Take|null=null;
-        if(heard.current.trim().length>1)res=assessSpeech(target,heard.current,durMs);
+        if(heard.current.trim().length>1){res=assessSpeech(target,heard.current,durMs);res.source='browser'}
+        let cloudWhy:string|null=null;
         if(!res){
-          // المسار الثاني: تعرّف أوفلاين (vosk) — يخدم بلا خدمات Google وبلا نت بعد التحميل
+          // المسار الثاني: سمع الكلام على سيرفر كَلِّمْني (Cloudflare Whisper) — يخدم على أي
+          // متصفح فيه نت، بلا ما نزّلو ٤١ ميغا. ويب فقط (web-asr يردّ 'off' في التطبيق).
+          const c=await transcribeCloud(blob);
+          if(c.ok){
+            const t=assessSpeech(target,c.text,durMs,c.words.map(w=>({word:w.word,conf:-1,start:w.start,end:w.end})));
+            t.source='cloud';res=t;
+          }else cloudWhy=cloudFailText(c.reason);
+        }
+        if(!res){
+          // المسار الثالث: تعرّف أوفلاين (vosk) — يخدم بلا خدمات Google وبلا نت بعد التحميل
           const cached=await modelCached();
           if(cached){
             setState('checking');
@@ -178,7 +190,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
             setEngine('none');
           }
         }
-        if(!res)res=await assessSignal(blob,target);
+        if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود كي يتحسّن النت.'):undefined);
         setTake(res);setTries(t=>t+1);setState('ready');
         if(res.level!=='clear'&&res.level!=='unknown'){
           const w=(res.weak||[]).filter(x=>!x.heard||(x.known&&x.conf<0.8)).map(x=>x.word);
@@ -259,6 +271,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
         ?<span className="jm-vacc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>
         :<span className="jm-vacc">تقييم تقريبي</span>}
       <p className="jm-vnote">{take.note}</p>
+      {take.report&&<PronunciationReport report={take.report} speak={speak}/>}
       {take.weak&&take.weak.length>0
         ?<div className="jm-weak">
           <b>كيفاش سمعنا كل كلمة — من الأضعف. اضغط عليها تسمعها:</b>
@@ -276,7 +289,9 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
             <span className="jm-mw-ar">{arSpell(w)||'—'}</span>
           </button>)}
         </div>}
-      <small className="jm-vsrc">{take.method==='speech'
+      <small className="jm-vsrc">{take.source==='cloud'
+        ? 'الفحص من سمع الكلام على سيرفر كَلِّمْني (Whisper): تسجيلك اتحوّل نص وانقارن كلمة بكلمة بالجملة. الصوت ما يتخزّنش بعد الفحص.'
+        : take.method==='speech'
         ? 'الفحص من تعرّف الكلام على تسجيلك: يقارن كلمة بكلمة ويقول واذا فهمناها — وضوح للمستمع، ماشي حكم على دقة نطق الحروف. الشريط هو ثقة التعرّف في الكلمة، ماشي درجة نطقك.'
         : 'المتصفح هذا ما فيهش التعرّف على الكلام، فما نعطيوش حكم.'}</small>
     </div>}

@@ -322,7 +322,7 @@
 .dark .vosk-bar{background:#2a2440}
 
 /* a11y: touch targets reach 44px without changing how anything looks */
-.k-tool,.k-lvl-open,.scenario-foot button,footer .footer-legal,.pod-bar{position:relative}
-.k-tool::after,.k-lvl-open::after,.scenario-foot button::after,footer .footer-legal::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;min-width:44px;transform:translateY(-50%)}
+.k-tool,.k-lvl-open,footer .footer-legal,.pod-bar{position:relative}
+.k-tool::after,.k-lvl-open::after,footer .footer-legal::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;min-width:44px;transform:translateY(-50%)}
 .pod-bar::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
 .k-nav button{min-height:44px}

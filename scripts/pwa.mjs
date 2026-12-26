@@ -222,6 +222,19 @@ fs.writeFileSync(path.join(out, '_headers'), [
   '',
   '/_next/static/*',
   '  Cache-Control: public, max-age=31536000, immutable',
+  '',
+  // Three icons were first uploaded with a wrong content type and Pages keys that metadata by
+  // asset hash, so re-uploading identical bytes never fixes it. Pin the type here instead: with
+  // nosniff the tab refuses the icon and the manifest entry is dropped otherwise.
+  '/icons/*.png',
+  '  Content-Type: image/png',
+  '',
+  // _headers itself is readable at /_headers: it is only cache rules, but keep it out of indexes
+  // and caches rather than advertising the deployment internals.
+  '/_headers',
+  '  Content-Type: text/plain; charset=utf-8',
+  '  X-Robots-Tag: noindex, nofollow',
+  '  Cache-Control: no-store',
   ''
 ].join('\n'));
 console.log('sw.js written: ' + files.length + ' precached files, version ' + version);

@@ -95,7 +95,7 @@ export function LearnScreen({levels,level,done,hw,openLevels,setOpenLevels,setMo
       const pct=Math.round(completed/total*100);
       const allDone=completed===total,levelComplete=allDone&&lv.lessons.every((x:any)=>hwOK(x.title));
       const list=desc?[...lv.lessons].reverse():lv.lessons;
-      // الدرس الجاي في المسار: أول درس لسه ما اتكملش — يتعلّم عليه بشكل مميّز
+      // الدرس الجاي في المسار: أول درس مازال ما اتكملش — يتعلّم عليه بشكل مميّز
       const firstOpen=lv.lessons.findIndex((x:any)=>!done.includes(x.title));
       return <section className="ls-level" key={lv.id} id={'lvl-'+lv.id}>
         <div className="ls-hero">

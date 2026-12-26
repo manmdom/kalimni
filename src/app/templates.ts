@@ -2518,32 +2518,32 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "a1-29",
-    "title": "كيف تتقال بالإنجليزي",
+    "title": "كيف تنقال بالإنجليزي",
     "frame": "How do you say ___ in English?",
     "sentence": "How do you say this in English?",
-    "ar": "كيف تتقال هذي بالإنجليزي؟",
+    "ar": "كيف تنقال هذي بالإنجليزي؟",
     "why": "أسرع طريقة تتعلم كلمة جديدة. تشير على الحاجة ولا تحط الكلمة بلغتك في الفراغ. أي واحد حولك يقدر يعلّمك كلمة في ثانية.",
     "situations": [
      {
       "where": "في الدكان",
       "you": "How do you say this in English?",
       "them": "We call it a charger.",
-      "arYou": "كيف تتقال هذي بالإنجليزي؟",
+      "arYou": "كيف تنقال هذي بالإنجليزي؟",
       "arThem": "نقولولها شاحن."
      },
      {
       "where": "مع صاحبك",
       "you": "How do you say 'مفتاح' in English?",
       "them": "Key. K-E-Y.",
-      "arYou": "كيف تتقال «مفتاح» بالإنجليزي؟",
+      "arYou": "كيف تنقال «مفتاح» بالإنجليزي؟",
       "arThem": "Key. كي-إي-واي."
      },
      {
       "where": "في الشغل",
       "you": "How do you say this word in English?",
       "them": "It's 'schedule'.",
-      "arYou": "كيف تتقال هذي الكلمة بالإنجليزي؟",
-      "arThem": "تتقال «schedule»."
+      "arYou": "كيف تنقال هذي الكلمة بالإنجليزي؟",
+      "arThem": "تنقال «schedule»."
      }
     ],
     "swaps": [
@@ -2553,7 +2553,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "How do you say this word in English?",
-      "ar": "كيف تتقال هذي الكلمة بالإنجليزي؟"
+      "ar": "كيف تنقال هذي الكلمة بالإنجليزي؟"
      }
     ]
    },
@@ -4141,7 +4141,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في المكتب",
       "you": "I'd rather we started early.",
       "them": "Eight o'clock?",
-      "arYou": "نفضّل نبداو بكري.",
+      "arYou": "نفضّل نبدوا بكري.",
       "arThem": "ثمانية؟"
      }
     ],
@@ -4152,7 +4152,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "I'd rather we started early.",
-      "ar": "نفضّل نبداو بكري."
+      "ar": "نفضّل نبدوا بكري."
      }
     ]
    },
@@ -4486,42 +4486,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "b1-14",
-    "title": "ما ننجّمش",
+    "title": "ما نقدرش",
     "frame": "I'm afraid I can't make it.",
     "sentence": "I'm afraid I can't make it on Friday.",
-    "ar": "للأسف ما ننجّمش نجي الجمعة.",
-    "why": "«I'm afraid» هنا ماشي خوف، معناها «للأسف». «can't make it» = ما ننجّمش نجي/نوصل.",
+    "ar": "للأسف ما نقدرش نجي الجمعة.",
+    "why": "«I'm afraid» هنا ماشي خوف، معناها «للأسف». «can't make it» = ما نقدرش نجي/نوصل.",
     "situations": [
      {
       "where": "في التلفون",
       "you": "I'm afraid I can't make it on Friday.",
       "them": "No problem, another time.",
-      "arYou": "للأسف ما ننجّمش نجي الجمعة.",
+      "arYou": "للأسف ما نقدرش نجي الجمعة.",
       "arThem": "مافيش مشكلة، مرة ثانية."
      },
      {
       "where": "مع صاحبك",
       "you": "I'm afraid I can't make it tonight.",
       "them": "Are you sure?",
-      "arYou": "للأسف ما ننجّمش نجي الليلة.",
+      "arYou": "للأسف ما نقدرش نجي الليلة.",
       "arThem": "متأكد؟"
      },
      {
       "where": "في الشغل",
       "you": "I'm afraid I can't make it to the meeting.",
       "them": "Send your notes, then.",
-      "arYou": "للأسف ما ننجّمش نوصل للاجتماع.",
+      "arYou": "للأسف ما نقدرش نوصل للاجتماع.",
       "arThem": "ابعث ملاحظاتك إذاً."
      }
     ],
     "swaps": [
      {
       "en": "I'm afraid I can't make it tonight.",
-      "ar": "للأسف ما ننجّمش نجي الليلة."
+      "ar": "للأسف ما نقدرش نجي الليلة."
      },
      {
       "en": "I'm afraid I can't make it tomorrow.",
-      "ar": "للأسف ما ننجّمش نجي بكرة."
+      "ar": "للأسف ما نقدرش نجي بكرة."
      }
     ]
    },
@@ -4668,7 +4668,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "It broke after one week.",
       "them": "We can replace it.",
       "arYou": "تكسّر بعد أسبوع.",
-      "arThem": "ننجّموا نبدّلوه."
+      "arThem": "نقدروا نبدّلوه."
      },
      {
       "where": "مع صاحبك",
@@ -4940,39 +4940,39 @@ export const templateLevels: TemplateLevel[] = [
     "title": "يا ريت",
     "frame": "I wish I could ___.",
     "sentence": "I wish I could speak better.",
-    "ar": "يا ريت ننجّم نحكي أحسن.",
-    "why": "«I wish I could» = يا ريت ننجّم. تعبّر على أمنية على حاجة ما تقدرش عليها تو.",
+    "ar": "يا ريت نقدر نحكي أحسن.",
+    "why": "«I wish I could» = يا ريت نقدر. تعبّر على أمنية على حاجة ما تقدرش عليها تو.",
     "situations": [
      {
       "where": "مع صاحبك",
       "you": "I wish I could speak better.",
       "them": "You're improving fast.",
-      "arYou": "يا ريت ننجّم نحكي أحسن.",
+      "arYou": "يا ريت نقدر نحكي أحسن.",
       "arThem": "تتحسّن بسرعة."
      },
      {
       "where": "في الشغل",
       "you": "I wish I could come with you.",
       "them": "Next time, for sure.",
-      "arYou": "يا ريت ننجّم نجي معاك.",
+      "arYou": "يا ريت نقدر نجي معاك.",
       "arThem": "المرة الجاية، أكيد."
      },
      {
       "where": "في السفر",
       "you": "I wish I could stay one more week.",
       "them": "Me too.",
-      "arYou": "يا ريت ننجّم نقعد أسبوع زيادة.",
+      "arYou": "يا ريت نقدر نقعد أسبوع زيادة.",
       "arThem": "حتى أنا."
      }
     ],
     "swaps": [
      {
       "en": "I wish I could come with you.",
-      "ar": "يا ريت ننجّم نجي معاك."
+      "ar": "يا ريت نقدر نجي معاك."
      },
      {
       "en": "I wish I could help you.",
-      "ar": "يا ريت ننجّم نعاونك."
+      "ar": "يا ريت نقدر نعاونك."
      }
     ]
    },
@@ -5273,7 +5273,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الشغل",
       "you": "As far as I'm concerned, we can start on Monday.",
       "them": "Good, I'll tell the team.",
-      "arYou": "بالنسبة لي، ننجّموا نبداو الاثنين.",
+      "arYou": "بالنسبة لي، نقدروا نبدوا الاتنين.",
       "arThem": "مليح، نخبّر الفريق."
      },
      {
@@ -5287,7 +5287,7 @@ export const templateLevels: TemplateLevel[] = [
     "swaps": [
      {
       "en": "As far as I'm concerned, we can start on Monday.",
-      "ar": "بالنسبة لي، ننجّموا نبداو الاثنين."
+      "ar": "بالنسبة لي، نقدروا نبدوا الاتنين."
      },
      {
       "en": "As far as I'm concerned, it's your decision.",
@@ -5889,7 +5889,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "If I'd known, I would have booked the tickets.",
       "them": "We can still try.",
       "arYou": "لو كنت عرفت، كنت حجزت التذاكر.",
-      "arThem": "مازلنا ننجّموا نجرّبوا."
+      "arThem": "مازلنا نقدروا نجرّبوا."
      },
      {
       "where": "في السفر",
@@ -5923,7 +5923,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I should have checked first.",
       "them": "It's fine, we can fix it.",
       "arYou": "كان لازم نتأكد قبل.",
-      "arThem": "مافيش، ننجّموا نصلّحوه."
+      "arThem": "مافيش، نقدروا نصلّحوه."
      },
      {
       "where": "في الدكان",
@@ -6005,14 +6005,14 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Would you be willing to wait one more week?",
       "them": "I can do that.",
       "arYou": "مستعد تستنى أسبوع زيادة؟",
-      "arThem": "ننجّم نديرها."
+      "arThem": "نقدر نديرها."
      },
      {
       "where": "في التلفون",
       "you": "Would you be willing to lower the price?",
       "them": "I can take ten percent off.",
       "arYou": "مستعد تنقّص السعر؟",
-      "arThem": "ننجّم ننقّص عشرة بالمائة."
+      "arThem": "نقدر ننقّص عشرة بالمائة."
      },
      {
       "where": "في الشركة",
@@ -6053,7 +6053,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That works for me as long as we keep the same team.",
       "them": "We can arrange that.",
       "arYou": "يمشي معايا بشرط نخليو نفس الفريق.",
-      "arThem": "ننجّموا نرتّبوا هذا."
+      "arThem": "نقدروا نرتّبوا هذا."
      },
      {
       "where": "مع صاحبك",
@@ -6094,7 +6094,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Let's meet halfway on the delivery date.",
       "them": "I'll see what I can do.",
       "arYou": "خلّينا نلتقاو في النص في موعد التسليم.",
-      "arThem": "نشوف شنو ننجّم ندير."
+      "arThem": "نشوف شنو نقدر ندير."
      },
      {
       "where": "مع صاحبك",
@@ -6135,7 +6135,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm not in a position to give a discount.",
       "them": "Can I speak to your manager?",
       "arYou": "ماشي في يدي نعطي تخفيض.",
-      "arThem": "ننجّم نحكي مع المدير؟"
+      "arThem": "نقدر نحكي مع المدير؟"
      },
      {
       "where": "في الشركة",
@@ -6161,14 +6161,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "اتفقنا",
     "frame": "We've agreed to ___.",
     "sentence": "We've agreed to start next week.",
-    "ar": "اتفقنا نبداو الأسبوع الجاي.",
+    "ar": "اتفقنا نبدوا الأسبوع الجاي.",
     "why": "«We've agreed to» = اتفقنا على. تثبّت الاتفاق بصيغة رسمية بعد ما تكلّمتوا.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "We've agreed to start next week.",
       "them": "I'll update the plan.",
-      "arYou": "اتفقنا نبداو الأسبوع الجاي.",
+      "arYou": "اتفقنا نبدوا الأسبوع الجاي.",
       "arThem": "نحدّث الخطة."
      },
      {
@@ -6216,7 +6216,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الشركة",
       "you": "Let's put that in writing before we start.",
       "them": "Good idea.",
-      "arYou": "خلّينا نكتبوه قبل ما نبداو.",
+      "arYou": "خلّينا نكتبوه قبل ما نبدوا.",
       "arThem": "فكرة مليحة."
      },
      {
@@ -6230,7 +6230,7 @@ export const templateLevels: TemplateLevel[] = [
     "swaps": [
      {
       "en": "Let's put that in writing before we start.",
-      "ar": "خلّينا نكتبوه قبل ما نبداو."
+      "ar": "خلّينا نكتبوه قبل ما نبدوا."
      },
      {
       "en": "Let's put that in writing and sign it.",
@@ -7190,7 +7190,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd want assurances that the price won't change.",
       "them": "We can fix it in the contract.",
       "arYou": "نبي ضمانات إن السعر ما يتبدّلش.",
-      "arThem": "ننجّموا نثبّتوه في العقد."
+      "arThem": "نقدروا نثبّتوه في العقد."
      },
      {
       "where": "في الشغل",
@@ -7245,7 +7245,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Paying in advance is a deal-breaker for us.",
       "them": "We can do fifty percent.",
       "arYou": "الخلاص مقدّم خط أحمر بالنسبالنا.",
-      "arThem": "ننجّموا خمسين بالمائة."
+      "arThem": "نقدروا خمسين بالمائة."
      }
     ],
     "swaps": [
@@ -7302,42 +7302,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "c1-19",
-    "title": "ما ننجّمش نمنع حسي",
+    "title": "ما نقدرش نمنع حسي",
     "frame": "I can't help feeling that ___.",
     "sentence": "I can't help feeling that something is wrong.",
-    "ar": "ما ننجّمش نمنع إحساسي إن فيه حاجة غالطة.",
-    "why": "«I can't help feeling» = ما ننجّمش نمنع إحساسي. تعبّر على حدس بلا ما تجزم.",
+    "ar": "ما نقدرش نمنع إحساسي إن فيه حاجة غالطة.",
+    "why": "«I can't help feeling» = ما نقدرش نمنع إحساسي. تعبّر على حدس بلا ما تجزم.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "I can't help feeling that something is wrong.",
       "them": "Let's check the numbers again.",
-      "arYou": "ما ننجّمش نمنع إحساسي إن فيه حاجة غالطة.",
+      "arYou": "ما نقدرش نمنع إحساسي إن فيه حاجة غالطة.",
       "arThem": "نتأكدوا من الأرقام مرة ثانية."
      },
      {
       "where": "مع صاحبك",
       "you": "I can't help feeling that he's hiding something.",
       "them": "You might be right.",
-      "arYou": "ما ننجّمش نمنع إحساسي إنه مخبّي حاجة.",
+      "arYou": "ما نقدرش نمنع إحساسي إنه مخبّي حاجة.",
       "arThem": "يمكن معاك حق."
      },
      {
       "where": "في الاجتماع",
       "you": "I can't help feeling we're missing the point.",
       "them": "Go on.",
-      "arYou": "ما ننجّمش نمنع إحساسي إننا فايتين النقطة.",
+      "arYou": "ما نقدرش نمنع إحساسي إننا فايتين النقطة.",
       "arThem": "كمّل."
      }
     ],
     "swaps": [
      {
       "en": "I can't help feeling that he's hiding something.",
-      "ar": "ما ننجّمش نمنع إحساسي إنه مخبّي حاجة."
+      "ar": "ما نقدرش نمنع إحساسي إنه مخبّي حاجة."
      },
      {
       "en": "I can't help feeling we're missing the point.",
-      "ar": "ما ننجّمش نمنع إحساسي إننا فايتين النقطة."
+      "ar": "ما نقدرش نمنع إحساسي إننا فايتين النقطة."
      }
     ]
    },
@@ -7832,7 +7832,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "الحماية في الكلام: As far as I can tell / I can't help feeling",
-     "body": "«As far as I can tell» = على حد علمي (تحمي من الجزم)، «I can't help feeling» = ما ننجّمش نمنع إحساسي (حدس بلا جزم).",
+     "body": "«As far as I can tell» = على حد علمي (تحمي من الجزم)، «I can't help feeling» = ما نقدرش نمنع إحساسي (حدس بلا جزم).",
      "lessons": [
       "c1-05",
       "c1-19"

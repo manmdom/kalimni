@@ -284,7 +284,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
           <h2 className="ai-result-title">
             {open.title}
             <span className="tag">{open.level}</span>
-            {finished.has(open.id) && <span className="sit-done-chip"><Check size={13} /> خلصته</span>}
+            {finished.has(open.id) && <span className="sit-done-chip"><Check size={13} /> كمّلته</span>}
           </h2>
 
           <h3 className="ai-section">كلمات تحتاجها</h3>
@@ -342,7 +342,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
             onClick={() => markDone(open.id)}
           >
             {finished.has(open.id) ? <Check size={16} /> : <Trophy size={16} />}
-            {finished.has(open.id) ? 'خلصته — شيل العلامة' : 'علّمه كمخلص (+' + SITUATION_XP + ' XP)'}
+            {finished.has(open.id) ? 'كمّلته — شيل العلامة' : 'علّمه كمخلص (+' + SITUATION_XP + ' XP)'}
           </button>
 
           <a
@@ -814,7 +814,7 @@ function SlangHangTool({ speak, onOpenLesson, level }: Pick<Props, 'speak' | 'on
 
       {node.end ? (
         <div className="ai-conv-end">
-          <p><b>خلصت المحادثة</b> — {node.path}</p>
+          <p><b>كمّلت المحادثة</b> — {node.path}</p>
           <div className="ai-keyrow">
             <button className="primary-btn" onClick={() => begin(scenario)}>
               <RotateCcw size={14} /> جرّب مسار ثاني

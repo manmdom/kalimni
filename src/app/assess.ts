@@ -40,7 +40,7 @@ function alignPairs(a: string[], b: string[]): [number, number][] {
 }
 const lcs = (a: string[], b: string[]) => alignPairs(a, b).map(([i]) => i);
 
-// ترتيب كلمات الجملة من الأضعف: الثقة اللي رجّعها التعرّف على كل كلمة، والكلمات اللي ما انسمعتش خالص.
+// ترتيب كلمات الجملة من الأضعف: الثقة اللي رجّعها التعرّف على كل كلمة، والكلمات اللي ما انسمعتش بالمرة.
 // هذا قياس وضوح للمستمع (فهمنا الكلمة ولا لا)، ماشي قياس دقة نطق الحروف.
 export function weakWords(target: string, transcript: string, timings?: Heard[]): WeakWord[] {
   const tw = norm(target), hw = norm(transcript);

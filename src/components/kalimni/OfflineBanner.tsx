@@ -12,7 +12,7 @@ export function OfflineBanner() {
   useEffect(() => {
     const onOffline = (event: Event) => {
       const detail = (event as CustomEvent<{ text?: string }>).detail;
-      setText(detail?.text || 'النت مقطوع — أول ما يرجع يتفتح طول.');
+      setText(detail?.text || 'النت مقطوع — أول ما يرجع ينفتح طول.');
     };
     const onOnline = () => setText('');
     window.addEventListener('kalimni:offline', onOffline);

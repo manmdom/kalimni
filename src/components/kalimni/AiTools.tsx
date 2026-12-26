@@ -232,7 +232,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
                 {li === myIndex && <span className="sit-you">أنت هنا</span>}
                 {locked && (
                   <span className="sit-lock-note">
-                    <Lock size={12} /> يتفتح في {lvId}
+                    <Lock size={12} /> ينفتح في {lvId}
                   </span>
                 )}
               </div>
@@ -251,7 +251,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
                       }
                       onClick={() => {
                         if (isLocked) {
-                          onToast('موقف «' + s.title + '» يتفتح لما توصل ' + s.level + ' — كمّل دروس مستواك وارجع له.');
+                          onToast('موقف «' + s.title + '» ينفتح لما توصل ' + s.level + ' — كمّل دروس مستواك وارجع له.');
                           return;
                         }
                         setOpenId(s.id);

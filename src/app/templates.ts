@@ -1028,7 +1028,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Goodbye. Have a nice day.",
       "them": "You too.",
       "arYou": "باي. نهارك سعيد.",
-      "arThem": "وانت زادة."
+      "arThem": "حتى أنت."
      },
      {
       "where": "في المطار",

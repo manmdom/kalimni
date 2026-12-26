@@ -8,7 +8,9 @@ import { fontFaceCss } from './fonts';
 
 const SITE_TITLE = 'كَلِّمْني | تعلّم الإنجليزية';
 const SITE_DESC = 'تعلّم الإنجليزية خطوة بخطوة، باللهجة الليبية.';
-const SITE_URL = 'https://manmdom.github.io';
+// The site moved to Cloudflare Pages on 23 Dec 2026. Canonical, og:url and og:image are
+// built from this, so it has to be the host learners actually open.
+const SITE_URL = (process.env.NEXT_PUBLIC_KALIMNI_SITE_URL || 'https://kalimni.pages.dev').replace(/\/$/, '');
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -1899,3 +1899,18 @@ body.nav-lock{overflow:hidden}
 /* شريحة 17: صور الكبش شفافة أصلاً — نشيل اللوحة الفاتحة اللي كانت مرسومة وراها في الأفاتار */
 .avatar,.top-avatar,.avatar-big{background:transparent}
 .dark .avatar,.dark .top-avatar,.dark .avatar-big{background:transparent}
+
+/* the content chunks failed to load even after retries: say so and offer a retry */
+.data-error{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;background:#fff4e5;border:1px solid #f0c48a;color:#7a4a12;border-radius:14px;padding:12px 14px;margin-bottom:14px;font-size:13px}
+.data-error .primary-btn{padding:8px 14px;font-size:13px;white-space:nowrap}
+
+/* static intro in the exported HTML (see page.tsx): readable text for search engines and link
+   previews, gone as soon as the app mounts. ?intro=1 keeps it up for review. */
+.seo-intro{max-width:720px;margin:0 auto;padding:44px 20px;text-align:center;color:#182033;background:#f7f8fc;min-height:100vh}
+.seo-intro h1{font-size:26px;line-height:1.5;margin:0 0 12px;color:#5145d8}
+.seo-intro p{font-size:15px;line-height:2;margin:0 0 18px;color:#4a4560}
+.seo-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;list-style:none;padding:0;margin:0 0 18px}
+.seo-facts li{background:#fff;border:1px solid #e9ebf2;border-radius:14px;padding:12px 8px;display:flex;flex-direction:column;gap:2px}
+.seo-facts b{font-size:20px;color:#5145d8}
+.seo-facts span{font-size:12px;color:#6b6685}
+.seo-keywords{font-size:12px;color:#6b6685;line-height:1.9}

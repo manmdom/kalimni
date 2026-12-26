@@ -193,23 +193,26 @@ function notify(): void {
   listeners.forEach((listener) => listener());
 }
 
+// One listener for the life of the module: it used to be added by the first subscriber and
+// never removed, so every later mount stacked another handler on window.
+function installStorageListener(): void {
+  if (storageListenerInstalled || typeof window === "undefined") return;
+  storageListenerInstalled = true;
+  window.addEventListener("storage", (event) => {
+    if (
+      event.key === "kalimni" ||
+      event.key === KEYS.missions ||
+      event.key === KEYS.srs ||
+      event.key === KEYS.mistakes
+    ) {
+      notify();
+    }
+  });
+}
+
 function subscribe(listener: () => void): () => void {
   listeners.add(listener);
-
-  if (!storageListenerInstalled && typeof window !== "undefined") {
-    storageListenerInstalled = true;
-    window.addEventListener("storage", (event) => {
-      if (
-        event.key === "kalimni" ||
-        event.key === KEYS.missions ||
-        event.key === KEYS.srs ||
-        event.key === KEYS.mistakes
-      ) {
-        notify();
-      }
-    });
-  }
-
+  installStorageListener();
   return () => listeners.delete(listener);
 }
 

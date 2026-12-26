@@ -25,7 +25,15 @@ const CERT_OUTCOMES:Record<string,string[]>={
   B2:['Uses perfect tenses and the third conditional accurately.','Writes in the passive and reports speech at length.','Emphasizes, hedges and joins ideas in formal writing.','Handles mixed conditionals and advanced phrasal verbs.'],
   C1:['Uses inversion and cleft sentences for emphasis.','Writes with parallelism, contrast and nominalization.','Manages hedging, formality and academic linking.','Uses idioms and three-part phrasal verbs precisely.'],
 };
-const VERIFY_BASE='https://manmdom.github.io/kalimni/verify/';
+// The QR has to open the host the learner is really on. On the web that is this origin;
+// inside the app the WebView origin is localhost, so the public site is used there.
+function verifyBase():string{
+  try{
+    const o=location.origin;
+    if(/^https:\/\//.test(o)&&!/localhost|127\.0\.0\.1/.test(o)) return o+'/verify/';
+  }catch{}
+  return 'https://kalimni.pages.dev/verify/';
+}
 
 // A certificate is issued once and then kept: the sheet, the QR and the verify
 // page all read this same record, so the printed number and date never drift.
@@ -174,7 +182,9 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
     const hrs=hours||'—';
     const assess=assessment||'—';
     const all=readRecords();
-    const same=(r:CertRecord)=>r.level===level&&r.name===name&&r.hours===hrs&&r.assessment===assess;
+    // identity is the learner and the level only: matching on hours/assessment too minted a new
+    // number (and a new date) every time the learner finished another lesson.
+    const same=(r:CertRecord)=>r.level===level&&r.name===name;
     const mine=Object.values(all).filter(same).sort((a,b)=>b.createdAt-a.createdAt)[0];
     if(mine){setRecord(mine);return}
     let id=number,n=2;
@@ -185,7 +195,7 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
   },[level,name,number,hours,assessment,issued,cefr,course,outcomes]);
   const certId=record?record.id:number;
   const date=record?record.issued:(issued||new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}));
-  const qr=useMemo(()=>qrPath(VERIFY_BASE+'#'+b64url(JSON.stringify({n:name,l:level,c:cefr,d:date,i:certId}))),[name,level,cefr,date,certId]);
+  const qr=useMemo(()=>qrPath(verifyBase()+'#'+b64url(JSON.stringify({n:name,l:level,c:cefr,d:date,i:certId}))),[name,level,cefr,date,certId]);
   const svg=useMemo(()=>certificateSvg({name,level,levelName,desc,number:certId,signature,course,cefr,hours:hours||'—',assessment:assessment||'—',issued:date,outcomes,qr,studentSignature:studentSignature||null,studentName:name}),[name,level,levelName,desc,certId,signature,course,cefr,hours,assessment,date,qr,studentSignature,outcomes]);
   const save=async()=>{
     if(busy) return;

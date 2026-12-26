@@ -11,6 +11,17 @@ const BASE = process.env.KALIMNI_ROOT === '1' ? '/' : '/kalimni/';
 
 if (!fs.existsSync(out)) { console.error('out/ missing - run next build first'); process.exit(1); }
 
+// robots.txt and sitemap.xml are written here, not kept as static files with a host baked in:
+// the site moved from manmdom.github.io to kalimni.pages.dev and the old copies still pointed
+// at the dead host (canonical, og:image and the sitemap all 404'd there).
+const SITE_URL = (process.env.NEXT_PUBLIC_KALIMNI_SITE_URL || 'https://kalimni.pages.dev').replace(/\/$/, '');
+fs.writeFileSync(path.join(out, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + SITE_URL + BASE + 'sitemap.xml\n');
+fs.writeFileSync(path.join(out, 'sitemap.xml'),
+  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  '  <url>\n    <loc>' + SITE_URL + BASE + '</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n' +
+  '</urlset>\n');
+console.log('robots + sitemap for', SITE_URL + BASE);
+
 // audio is cached on demand; the iOS launch images are never used on Android, so neither is precached
 const skipDirs = new Set(['audio', 'splash', 'pdf']);
 const skipFiles = new Set(['sw.js', 'index.txt']);

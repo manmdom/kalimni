@@ -150,7 +150,9 @@ const fail = (code, message, origin, status = 400) => json({ ok: false, error: {
 const clip = (s, n) => String(s == null ? '' : s).slice(0, n);
 
 function allowedOrigin(env, request) {
-  const raw = (env.ALLOWED_ORIGIN || '*').trim();
+  // Default to the real hosts instead of '*': the endpoint URL ships in the public bundle, so a
+  // wildcard let any page on the web spend the shared free quota.
+  const raw = (env.ALLOWED_ORIGIN || 'https://kalimni.pages.dev,https://www.kalimni.pages.dev,http://localhost:3000,http://localhost:4000').trim();
   if (raw === '*') return '*';
   const origin = request.headers.get('origin') || '';
   const list = raw.split(',').map((s) => s.trim()).filter(Boolean);

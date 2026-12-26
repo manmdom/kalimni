@@ -76,11 +76,22 @@ export async function refreshOffline(): Promise<number> {
     const names: string[] = ((res && res.files) || [])
       .map((f: any) => (typeof f === 'string' ? f : f && f.name))
       .filter((n: any) => typeof n === 'string' && /\.(pdf|mp4)$/i.test(n));
-    offlineFiles = names.length;
     // drop list rows whose file is gone (uninstalled/replaced storage), keep the rest
     const onDisk = new Set(names);
     const kept = st.items.filter((it) => onDisk.has((it.uri.split('/offline/')[1] || '')));
     if (kept.length !== st.items.length) writeOffline({ ...st, items: kept });
+    // and clear files no row points at: builds before this one left them behind, and they
+    // kept counting against the cap
+    const keepNames = new Set(kept.map((it) => it.uri.split('/offline/')[1] || ''));
+    // only when there are more files than the cap: that way a file a download is writing right
+    // now (no row yet) is never mistaken for an orphan
+    if (names.length > OFFLINE.stored) {
+      for (const name of names) {
+        if (keepNames.has(name)) continue;
+        try { await fs.deleteFile({ path: 'offline/' + name, directory: 'DATA' }); } catch {}
+      }
+    }
+    offlineFiles = kept.length;
   } catch {
     offlineFiles = st.items.length;
   }
@@ -128,6 +139,22 @@ export const httpMessage = (status: number): string =>
   : status >= 500 ? 'السيرفر مشغول توا (' + status + ') — جرّب بعد شوي'
   : 'خطأ في التحميل (' + status + ')';
 
+// A row dropped from the list has to take its file with it: the count the learner sees comes
+// from the files on disk (readdir), so an orphan file kept the slot taken forever.
+async function deleteOfflineFile(item: OfflineItem): Promise<void> {
+  const fs = plugin('Filesystem');
+  if (!fs || !isNative()) return;
+  const rel = item.uri.split('/offline/')[1];
+  if (rel) { try { await fs.deleteFile({ path: 'offline/' + rel, directory: 'DATA' }); } catch {} }
+}
+
+/** Keep at most OFFLINE.stored rows, deleting the files of the ones that fall off. */
+async function trimToCap(items: OfflineItem[]): Promise<OfflineItem[]> {
+  const kept = items.slice(0, OFFLINE.stored);
+  for (const dropped of items.slice(OFFLINE.stored)) await deleteOfflineFile(dropped);
+  return kept;
+}
+
 export async function savePdfOffline(url: string, id: string, title: string): Promise<OfflineItem> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(httpMessage(res.status));
@@ -137,7 +164,7 @@ export async function savePdfOffline(url: string, id: string, title: string): Pr
   const item: OfflineItem = { id: 'pdf:' + id, kind: 'pdf', title, uri, at: Date.now() };
   const items = st.items.filter((x) => x.id !== item.id);
   items.unshift(item);
-  writeOffline({ items: items.slice(0, OFFLINE.stored), day: today(), count: st.count + 1 });
+  writeOffline({ items: await trimToCap(items), day: today(), count: st.count + 1 });
   await refreshOffline();
   return item;
 }
@@ -153,7 +180,7 @@ export async function saveVideoOffline(url: string, id: string, title: string): 
     const item: OfflineItem = { id: 'video:' + id, kind: 'video', title, uri, at: Date.now() };
     const items = st.items.filter((x) => x.id !== item.id);
     items.unshift(item);
-    writeOffline({ items: items.slice(0, OFFLINE.stored), day: today(), count: st.count + 1 });
+    writeOffline({ items: await trimToCap(items), day: today(), count: st.count + 1 });
     await refreshOffline();
     return item;
   }

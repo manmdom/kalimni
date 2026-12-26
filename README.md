@@ -28,10 +28,13 @@ Open http://localhost:3000. `npm run build` runs the production TypeScript/build
 
 `npm run build` writes the static export to `out/`.
 
-GitHub Pages serves the **`gh-pages` branch**, not `main`. `bash scripts/publish.sh` builds and
-force-pushes the export (plus `audio/` and a `.nojekyll`) to that branch; Pages rebuilds it in
-about a minute. So the published site only ever contains the built output — `src/`, `scripts/`,
-`content/` and the diagnostics never appear under the public URL.
+The live site is **https://kalimni.pages.dev**, served by Cloudflare Pages from the built output
+(it moved off GitHub Pages on 23 Dec 2026). The branch Cloudflare builds is **`source`**; `main`
+is older and does not carry the account, podcast or Jommal screens. Build the root-hosted export
+with `KALIMNI_ROOT=1` (base path `''`); the GitHub Pages base path `/kalimni` is still supported
+for old links. `scripts/pwa.mjs` writes `sw.js`, `robots.txt` and `sitemap.xml` for whichever host
+you build, so the canonical URL and the sitemap follow `NEXT_PUBLIC_KALIMNI_SITE_URL`
+(default `https://kalimni.pages.dev`).
 
 The bundle that goes inside the Android app is built separately with `node scripts/build-app.mjs`
 (basePath `""`, no service worker, media shipped as two zips).

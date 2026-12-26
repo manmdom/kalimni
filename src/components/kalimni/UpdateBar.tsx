@@ -5,7 +5,7 @@
 // is swallowed and the bar simply never appears.
 import { useEffect, useState } from 'react';
 
-const REMOTE = 'https://manmdom.github.io/kalimni/version.json';
+const REMOTE = 'https://kalimni.pages.dev/version.json'; // the site lives on Pages; the old gh-pages copy is a redirect stub and 404s
 const DISMISS_KEY = 'kalimni:update-dismissed';
 const OWN = Number(process.env.NEXT_PUBLIC_KALIMNI_VERSION_CODE || 0);
 const IS_APP = process.env.NEXT_PUBLIC_KALIMNI_APP === '1';

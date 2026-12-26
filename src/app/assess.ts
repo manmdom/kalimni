@@ -18,6 +18,7 @@ export type Take = {
   pace: 'slow' | 'fast' | 'ok';
   note: string;
   weak?: WeakWord[];     // كلمات الجملة مرتّبة من الأضعف، من ثقة التعرّف ووقتها
+  acoustic?: number;     // التشابه الصوتي مع الأصل (0..100) — MFCC+DTW
   heard?: string;        // النص اللي سمعناه فعليًا من تسجيل المتعلم
   report?: Report;       // درجة النطق كلمة بكلمة
 };
@@ -48,7 +49,7 @@ const lcs = (a: string[], b: string[]) => alignPairs(a, b).map(([i]) => i);
 // التشابه الحرفي بين كلمة الجملة والكلمة اللي انسمعت: 1 = نفس الكلمة، 0 = ما فيهاش حرف مشترك.
 export type WordStatus = 'ok' | 'near' | 'wrong' | 'missing';
 export type WordScore = { word: string; heard: string; sim: number; status: WordStatus };
-export type Report = { score: number; words: WordScore[]; heardText: string; spoken: number; total: number };
+export type Report = { score: number; words: WordScore[]; heardText: string; spoken: number; total: number; acoustic?: number };
 
 const lev = (a: string, b: string): number => {
   if (a === b) return 0;
@@ -137,7 +138,7 @@ export function assessSpeech(target: string, transcript: string, durationMs: num
   // الحكم على «فهمنا كلماتك» ماشي على «نطقك صحيح»: التعرّف يقيس الوضوح للمستمع، ماشي دقة الصوت.
   const label = level === 'clear' ? 'فهمنا كلماتك' : level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
   let note = '';
-  if (level === 'clear') note = 'سمعنا ' + Math.round(accuracy * 100) + '% من كلمات الجملة — أي واحد يفهمك كي تقولها هكي.';
+  if (level === 'clear') note = 'سمعنا ' + Math.round(accuracy * 100) + '% من كلمات الجملة — أي واحد يفهمك لما تقولها هكي.';
   else if (missed.length) note = 'الكلمات هذي ما فهمناهاش: ' + missed.slice(0, 6).join(' · ');
   else note = 'السرعة مش مناسبة — قولها بسرعة طبيعية.';
   if (paceApplies && pace === 'slow' && level !== 'clear') note = note + ' (بطيء شوية)';
@@ -153,6 +154,26 @@ export function assessSpeech(target: string, transcript: string, durationMs: num
     method: 'speech', source: 'browser', level, label, accuracy, missed, pace, note, weak,
     heard: hw.join(' '), report,
   };
+}
+
+// نخلطوا النص (شنو قال) مع الصوت (كيفاش قال): النص وحدو يطبّع النطق الغالط،
+// فالتشابه مع التسجيل الأصلي هو اللي يخفّض الدرجة كي الصوت ما يطابقش.
+export function applyAcoustic(t: Take, acoustic: number): Take {
+  const textScore = t.report ? t.report.score : Math.round(t.accuracy * 100);
+  let score = Math.round(0.5 * textScore + 0.5 * acoustic);
+  if (acoustic < 75) score = Math.min(score, 85);
+  if (acoustic < 60) score = Math.min(score, 65);
+  if (acoustic < 45) score = Math.min(score, 50);
+  t.acoustic = acoustic;
+  if (t.report) { t.report.score = score; t.report.acoustic = acoustic; }
+  if (score < 60 && t.level === 'clear') t.level = 'almost';
+  if (score < 40) t.level = 'again';
+  t.label = t.level === 'clear' ? 'فهمنا كلماتك' : t.level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
+  if (acoustic < 50) {
+    const tip = 'الصوت ما طابقش الأصل — اسمع الأصل وعاود كلمة كلمة.';
+    t.note = t.note ? t.note + ' ' + tip : tip;
+  }
+  return t;
 }
 
 // كي ما يكونش فمّا تعرّف على الكلام: نقيسو المدة والصوت برك، ونقولوا صراحة إن التقييم تقريبي

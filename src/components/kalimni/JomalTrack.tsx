@@ -6,7 +6,9 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft,Check,ChevronLeft,Mic,RotateCcw,Square,Volume2,Languages,Sparkles} from 'lucide-react';
 import {mediaUrl} from '../../app/appkit';
 import {audioSlug} from '../../lib/kalimni/audio';
-import {assessSpeech,assessSignal,arSpell} from '../../app/assess';
+import {assessSpeech,assessSignal,arSpell,applyAcoustic} from '../../app/assess';
+import {audioUrl} from '../../lib/kalimni/audio';
+import {acousticFor} from '../../app/acoustic';
 import type {Take} from '../../app/assess';
 import {startNativeSpeech,stopNativeSpeech} from '../../app/native-speech';
 import {hasPlatformAsr,modelCached,downloadModel,transcribe,transcribeDetailed,MODEL_BYTES} from '../../app/offline-asr';
@@ -190,7 +192,12 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
             setEngine('none');
           }
         }
-        if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود كي يتحسّن النت.'):undefined);
+        if(res&&res.method==='speech'){
+          // المقارنة الصوتية مع الأصل: النص وحدو ما يكشف النطق الغالط
+          const ac=await acousticFor(blob,audioUrl(target));
+          if(ac)applyAcoustic(res,ac.score);
+        }
+        if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود لما يتحسّن النت.'):undefined);
         setTake(res);setTries(t=>t+1);setState('ready');
         if(res.level!=='clear'&&res.level!=='unknown'){
           const w=(res.weak||[]).filter(x=>!x.heard||(x.known&&x.conf<0.8)).map(x=>x.word);

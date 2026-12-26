@@ -11,7 +11,9 @@ import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,Le
 import type {VideoItem} from './videos';
 import {podcastEpisodes} from './podcasts';
 import {checkSlot,checkOpenAnswer} from './grammar';
-import {assessSpeech,assessSignal,arSpell} from './assess';
+import {assessSpeech,assessSignal,arSpell,applyAcoustic} from './assess';
+import {acousticFor} from './acoustic';
+import {audioUrl} from '../lib/kalimni/audio';
 import type {Take} from './assess';
 import {startNativeSpeech,stopNativeSpeech} from './native-speech';
 import {transcribeCloud,cloudFailText} from './web-asr';
@@ -1208,7 +1210,11 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
             t.source='cloud';res=t;
           }else cloudWhy=cloudFailText(c.reason);
         }
-        if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود جرّب كي يتحسّن النت.'):undefined);
+        if(res&&res.method==='speech'){
+          const ac=await acousticFor(blob,audioUrl(target));
+          if(ac)applyAcoustic(res,ac.score);
+        }
+        if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود جرّب لما يتحسّن النت.'):undefined);
         setTake(res);
         setTries(t=>t+1);
         if(res.level==='again'){

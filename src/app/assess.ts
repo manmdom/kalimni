@@ -9,6 +9,8 @@ export type WeakWord = { word: string; conf: number; heard: boolean; known: bool
 
 export type Take = {
   method: 'speech' | 'signal';
+  // من وين جاء النص: متصفح، تلفون، سيرفر (Worker)، ولا التعرّف الأوفلاين
+  source?: 'browser' | 'native' | 'cloud' | 'offline' | 'signal';
   level: Verdict;
   label: string;
   accuracy: number;      // 0..1 نسبة الكلمات اللي طابقت
@@ -16,6 +18,8 @@ export type Take = {
   pace: 'slow' | 'fast' | 'ok';
   note: string;
   weak?: WeakWord[];     // كلمات الجملة مرتّبة من الأضعف، من ثقة التعرّف ووقتها
+  heard?: string;        // النص اللي سمعناه فعليًا من تسجيل المتعلم
+  report?: Report;       // درجة النطق كلمة بكلمة
 };
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
@@ -39,6 +43,58 @@ function alignPairs(a: string[], b: string[]): [number, number][] {
   return pairs;
 }
 const lcs = (a: string[], b: string[]) => alignPairs(a, b).map(([i]) => i);
+
+// ---- درجة النطق كلمة بكلمة ------------------------------------------------
+// التشابه الحرفي بين كلمة الجملة والكلمة اللي انسمعت: 1 = نفس الكلمة، 0 = ما فيهاش حرف مشترك.
+export type WordStatus = 'ok' | 'near' | 'wrong' | 'missing';
+export type WordScore = { word: string; heard: string; sim: number; status: WordStatus };
+export type Report = { score: number; words: WordScore[]; heardText: string; spoken: number; total: number };
+
+const lev = (a: string, b: string): number => {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  let prev = new Array(b.length + 1);
+  let cur = new Array(b.length + 1);
+  for (let j = 0; j <= b.length; j++) prev[j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    cur[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+    }
+    const t = prev; prev = cur; cur = t;
+  }
+  return prev[b.length];
+};
+
+export const similarity = (a: string, b: string): number => {
+  if (!a && !b) return 1;
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  return Math.max(0, 1 - lev(a, b) / Math.max(a.length, b.length));
+};
+
+// نقارنوا كل كلمة في الجملة بالكلمة اللي طابقتها في التسجيل، ونحكموا على كل وحدة:
+// سمعناها واضح (ok) · قريبة (near) · نطقها غالط (wrong) · ما سمعناهاش (missing).
+export function pronunciationReport(target: string, transcript: string): Report {
+  const tw = norm(target), hw = norm(transcript);
+  const byTarget = new Map<number, number>();
+  for (const [i, j] of alignPairs(tw, hw)) byTarget.set(i, j);
+  let sum = 0, spoken = 0;
+  const words: WordScore[] = tw.map((w, i) => {
+    const j = byTarget.get(i);
+    if (j === undefined) return { word: w, heard: '', sim: 0, status: 'missing' as WordStatus };
+    const heard = hw[j];
+    const sim = similarity(w, heard);
+    sum += sim;
+    spoken++;
+    const status: WordStatus = sim >= 0.85 ? 'ok' : sim >= 0.6 ? 'near' : 'wrong';
+    return { word: w, heard, sim, status };
+  });
+  const score = tw.length ? Math.round((sum / tw.length) * 100) : 0;
+  return { score, words, heardText: hw.join(' '), spoken, total: tw.length };
+}
 
 // ترتيب كلمات الجملة من الأضعف: الثقة اللي رجّعها التعرّف على كل كلمة، والكلمات اللي ما انسمعتش بالمرة.
 // هذا قياس وضوح للمستمع (فهمنا الكلمة ولا لا)، ماشي قياس دقة نطق الحروف.
@@ -73,7 +129,11 @@ export function assessSpeech(target: string, transcript: string, durationMs: num
   const wps = durationMs > 0 ? tw.length / (durationMs / 1000) : 0;
   const pace: Take['pace'] = wps > 0 && wps < 1.2 ? 'slow' : wps > 4.5 ? 'fast' : 'ok';
   const paceApplies = tw.length >= 4;
-  const level: Verdict = accuracy >= 0.85 && (!paceApplies || pace === 'ok') ? 'clear' : accuracy >= 0.6 ? 'almost' : 'again';
+  // درجة التشابه الحرفي هي الأساس: كلمة غالطة وحدة تخفّض الدرجة، ما نقولوش «واضح» على كلمة ما نطقهاش
+  const report = pronunciationReport(target, transcript);
+  const badWords = report.words.filter((w) => w.status === 'wrong' || w.status === 'missing').length;
+  const level: Verdict = report.score >= 85 && accuracy >= 0.85 && badWords === 0 && (!paceApplies || pace === 'ok') ? 'clear'
+    : report.score >= 55 || accuracy >= 0.6 ? 'almost' : 'again';
   // الحكم على «فهمنا كلماتك» ماشي على «نطقك صحيح»: التعرّف يقيس الوضوح للمستمع، ماشي دقة الصوت.
   const label = level === 'clear' ? 'فهمنا كلماتك' : level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
   let note = '';
@@ -89,11 +149,14 @@ export function assessSpeech(target: string, transcript: string, durationMs: num
     const hard = weak.filter((w) => w.heard && w.conf >= 0.45).map((w) => w.word);
     if (hard.length) note = note + ' سمعنا بالصعوبة: ' + hard.slice(0, 4).join(' · ');
   }
-  return { method: 'speech', level, label, accuracy, missed, pace, note, weak };
+  return {
+    method: 'speech', source: 'browser', level, label, accuracy, missed, pace, note, weak,
+    heard: hw.join(' '), report,
+  };
 }
 
 // كي ما يكونش فمّا تعرّف على الكلام: نقيسو المدة والصوت برك، ونقولوا صراحة إن التقييم تقريبي
-export async function assessSignal(blob: Blob, target: string): Promise<Take> {
+export async function assessSignal(blob: Blob, target: string, noteOverride?: string): Promise<Take> {
   const words = norm(target).length;
   let dur = 0, rms = 0;
   try {
@@ -108,13 +171,13 @@ export async function assessSignal(blob: Blob, target: string): Promise<Take> {
   } catch {}
   const wps = dur > 0 ? words / dur : 0;
   if (rms < 0.005) {
-    return { method: 'signal', level: 'again', label: 'ما سمعناش صوت', accuracy: 0, missed: [], pace: 'ok',
+    return { method: 'signal', source: 'signal', level: 'again', label: 'ما سمعناش صوت', accuracy: 0, missed: [], pace: 'ok',
       note: 'التسجيل فاضي — تأكد المايك قريب منك وجرّب مرة ثانية.' };
   }
   // المدة والصوت ما يكفيوش باش نحكموا على النطق: نقولوها صراحة بدل ما نخمّنو.
   return {
-    method: 'signal', level: 'unknown', label: 'ما قدرناش نسمعوا كلماتك', accuracy: 0, missed: [], pace: 'ok',
-    note: 'المتصفح هذا ما فيهش تعرّف على الكلام، فما سمعناش الكلمات. سجّلنا صوتك (' + dur.toFixed(1) + ' ثانية) وتقدر تسمعه وتقارنه بالأصل — بس ما نقولوش «واضحة» ولا «نعاودو» على حاجة ما فهمناهاش.',
+    method: 'signal', source: 'signal', level: 'unknown', label: 'ما قدرناش نسمعوا كلماتك', accuracy: 0, missed: [], pace: 'ok',
+    note: noteOverride || ('المتصفح هذا ما فيهش تعرّف على الكلام، فما سمعناش الكلمات. سجّلنا صوتك (' + dur.toFixed(1) + ' ثانية) وتقدر تسمعه وتقارنه بالأصل — بس ما نقولوش «واضحة» ولا «نعاودو» على حاجة ما فهمناهاش.'),
   };
 }
 

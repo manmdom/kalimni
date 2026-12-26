@@ -2,9 +2,9 @@
 // التدقيق الأدق: Vosk الأوفلاين (نفس الموديل اللي في public/asr) كرأي ثاني جنب Whisper.
 // علاش: Whisper يطبّع النطق الغالط (ladder → letter)، وVosk أقسى ويرجّع اللي سمعه فعلًا.
 // الموديل ٤١ ميغا: ما ينزّلش لوحدو — زر مرة وحدة، وبعدها يبقى مخزّن ويشتغل في كل تسجيل.
-import {modelCached, downloadModel, transcribeDetailed, MODEL_BYTES} from './offline-asr';
+import {modelCached, downloadModel, transcribeDetailed, MODEL_BYTES, MODEL_MB} from './offline-asr';
 
-export {MODEL_BYTES};
+export {MODEL_BYTES, MODEL_MB};
 
 export async function voskReady(): Promise<boolean> {
   try { return await modelCached(); } catch { return false; }

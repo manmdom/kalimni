@@ -12,7 +12,7 @@ import {audioUrl} from '../../lib/kalimni/audio';
 import {acousticFor} from '../../app/acoustic';
 import type {Take} from '../../app/assess';
 import {startNativeSpeech,stopNativeSpeech} from '../../app/native-speech';
-import {hasPlatformAsr,modelCached,downloadModel,transcribe,transcribeDetailed,MODEL_BYTES} from '../../app/offline-asr';
+import {hasPlatformAsr,modelCached,downloadModel,transcribe,transcribeDetailed,MODEL_MB} from '../../app/offline-asr';
 import {transcribeCloud,cloudFailText,cloudAvailable} from '../../app/web-asr';
 import {PronunciationReport} from './PronunciationReport';
 import type {AsrEngine} from '../../app/offline-asr';
@@ -270,11 +270,11 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
     {ar&&<p className="jm-say-ar">{ar}</p>}
     {engine==='none'&&!cloudAvailable()&&<div className="jm-asr">
       <b>متصفحك ما فيهش تعرّف على الكلام — ننزّلوا واحد يبقى في جهازك</b>
-      <p>تنزيل مرة وحدة ({Math.round(MODEL_BYTES/1048576)} ميغا)، ويبقى مخزّن في التلفون. بعدها الصوت يتفرّغ جوّا جهازك بلا نت وبلا خدمات Google، وما يطلعش لأي مكان.</p>
+      <p>تنزيل مرة وحدة ({MODEL_MB} ميغا)، ويبقى مخزّن في التلفون. بعدها الصوت يتفرّغ جوّا جهازك بلا نت وبلا خدمات Google، وما يطلعش لأي مكان.</p>
       {dl===null
-        ?<button type="button" className="jm-dl" onClick={()=>{autoAfterDl.current=true;doDownload()}}>نزّل التعرّف ({Math.round(MODEL_BYTES/1048576)} ميغا) وابدأ التسجيل</button>
+        ?<button type="button" className="jm-dl" onClick={()=>{autoAfterDl.current=true;doDownload()}}>نزّل التعرّف ({MODEL_MB} ميغا) وابدأ التسجيل</button>
         :<div className="jm-dl-bar"><i style={{width:dl+'%'}}/><span>{arNum(dl)}%</span></div>}
-      {fail&&fail.reason==='download'&&<p className="jm-err">التنزيل ما كمّلش. جرّب مرة ثانية كي يكون النت مليح.</p>}
+      {fail&&fail.reason==='download'&&<p className="jm-err">التنزيل ما كمّلش. جرّب مرة ثانية لما يكون النت مليح.</p>}
     </div>}
     {engine!=='none'&&fail&&(fail.reason==='wasm'||fail.reason==='decode')&&<div className="jm-asr">
       <b>التعرّف الأوفلاين ما قدرش يبدا في المتصفح هذا</b>
@@ -285,7 +285,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
       <button type="button" className="jm-listen" onClick={()=>speak(target)}><Volume2 size={16}/> اسمع الأصل</button>
       {state!=='rec'
         ?<button type="button" className="jm-rec" onClick={()=>{if(engine==='none'){autoAfterDl.current=true;doDownload()}else startRec()}}>
-          <Mic size={16}/> {engine==='none'&&!cloudAvailable()?('نزّل التعرّف ('+Math.round(MODEL_BYTES/1048576)+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك')}</button>
+          <Mic size={16}/> {engine==='none'&&!cloudAvailable()?('نزّل التعرّف ('+MODEL_MB+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك')}</button>
         :<button type="button" className="jm-rec on" onClick={stopRec}><Square size={14}/> وقّف التسجيل</button>}
     </div>
     {err&&<p className="jm-err">{err}</p>}
@@ -304,7 +304,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
         <b>تبي تدقيق أدق؟</b>
         <p>محرّك يسمع تسجيلك في جهازك ويقارنو حرف بحرف — يمسك الأزواج المتقاربة (letter / ladder) اللي Whisper يطبّعها.</p>
         {voskDl===null
-          ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({Math.round(MODEL_BYTES/1048576)} ميغا، مرة وحدة)</button>
+          ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({MODEL_MB} ميغا، مرة وحدة)</button>
           :<div className="vosk-bar"><i style={{width:voskDl+'%'}}/><span>{arNum(voskDl)}%</span></div>}
       </div>}
       {take.weak&&take.weak.length>0
@@ -415,7 +415,7 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
     </div>}
 
     {step===3&&<SayStep target={lesson.sentence} ar={lesson.ar} speak={speak} lessonId={lesson.id} slot="base"
-      heading="قول الجملة بصوتك — كي توقف، نشوفوا واذا فهمنا كلماتك."
+      heading="قول الجملة بصوتك — لما توقف، نشوفوا وإذا فهمنا كلماتك."
       onWeak={onWeak} onPass={()=>setStep(4)}/>}
 
     {step===4&&<div className="jm-pane">

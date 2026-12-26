@@ -12,7 +12,7 @@ import type {VideoItem} from './videos';
 import {podcastEpisodes} from './podcasts';
 import {checkSlot,checkOpenAnswer} from './grammar';
 import {assessSpeech,assessSignal,arSpell,applyAcoustic,applyVosk} from './assess';
-import {voskText as runVosk,voskReady,voskDownload,MODEL_BYTES} from './vosk-check';
+import {voskText as runVosk,voskReady,voskDownload,MODEL_MB} from './vosk-check';
 import {acousticFor} from './acoustic';
 import {audioUrl} from '../lib/kalimni/audio';
 import type {Take} from './assess';
@@ -1296,7 +1296,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
           <b>تبي تدقيق أدق؟</b>
           <p>محرّك يسمع تسجيلك في جهازك ويقارنو حرف بحرف — يمسك الأزواج المتقاربة (letter / ladder) اللي Whisper يطبّعها.</p>
           {voskDl===null
-            ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({Math.round(MODEL_BYTES/1048576)} ميغا، مرة وحدة)</button>
+            ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({MODEL_MB} ميغا، مرة وحدة)</button>
             :<div className="vosk-bar"><i style={{width:voskDl+'%'}}/><span>{arNum(voskDl)}%</span></div>}
         </div>}
         {take.missed.length>0&&<div className="verdict-missed">

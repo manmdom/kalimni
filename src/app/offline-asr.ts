@@ -6,7 +6,9 @@ import {BASE} from './base';
 
 const CACHE = 'kalimni-asr'; // يبقى بين التحديثات: الـservice worker ما يمسحوش (شوف scripts/pwa.mjs)
 const PARTS = ['/asr/model.part0', '/asr/model.part1', '/asr/model.part2', '/asr/model.part3'];
-export const MODEL_BYTES = 41205781;
+export const MODEL_BYTES = 41205594; // مجموع الأجزاء الأربعة بالبايت بالضبط (11,000,000 ×3 + 8,205,594)
+// الحجم اللي يبان للمتعلم: ميغا عشرية (/1e6) ماشي ميبايت، وإلا 41.2 تطلع «٣٩».
+export const MODEL_MB = Math.round(MODEL_BYTES / 1e6);
 
 export type AsrEngine = 'platform' | 'offline' | 'none' | 'checking';
 

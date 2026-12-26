@@ -244,6 +244,19 @@ const importProgress=async(e:any)=>{
 };
 // Streak rules live in ../lib/kalimni/engagement so the site and the app cannot drift.
 const markActive=()=>{reportActivity();const t=dayKey();if(lastDay===t)return;const r=nextStreak(lastDay,streak);setStreak(r.streak);setLastDay(t);if(r.continued&&streak>0)setToast('كمّلت سلسلتك: '+arNum(r.streak)+' '+daysLabel(r.streak)+' متتالية 🔥')};
+// بوّابة المستوى: نفس القاعدة اللي تتسكّر بيها الدروس بالضبط — مستوى سابق مكمّل (دروس + واجب)،
+// ولا مستوى مفتوح بيد المتعلم، ولا مستوى مراجعة تحت مستواك الحالي. مكتبة الفيديو والبودكاست
+// تتبع نفس البوّابة، فما ينفتح محتوى مستوى قبل دروسه.
+const levelOpen=(lid:string):boolean=>{
+  const li=levels.findIndex(x=>x.id===lid);
+  if(li<0)return false;
+  if(openLevels.includes(lid))return true;
+  const startIndex=level?levels.findIndex(x=>x.id===level):0;
+  if(li<startIndex)return true;
+  const hwOK=(t:string)=>!!(hw[t]&&(hw[t].passed||hw[t].remPassed));
+  return levels.slice(startIndex,li).every(prev=>prev.lessons.every(x=>done.includes(x.title)&&hwOK(x.title)));
+};
+const LOCKED_LEVEL_MSG='المستوى هذا مسكّر توه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح';
 const levelStatus=(lid:string)=>{const lv=levels.find(l=>l.id===lid);if(!lv)return null;const titles=lv.lessons.map(x=>x.title);const lessonsDone=titles.filter(t=>done.includes(t)).length;const allLessons=lessonsDone===titles.length;const hwPassed=titles.filter(t=>hw&&hw[t]&&hw[t].passed).length;const allHomework=titles.every(t=>hw&&hw[t]&&hw[t].passed);return {lv,titles,lessonsDone,total:titles.length,allLessons,hwPassed,allHomework,eligible:allLessons&&allHomework};};
 const finish=(id:string)=>{const isNew=!done.includes(id);if(isNew)mascotMood('happy');const newDone=isNew?[...done,id]:done;if(isNew){setDone(newDone);setDailyMin(Math.min(goalMin,dailyMin+8));setDailyDay(dayKey(0))}setAwarded(isNew);setLastLesson(id);markActive();const lv=levels.find(l=>l.lessons.some(x=>x.title===id));const lvTitles=lv?lv.lessons.map(x=>x.title):[];const lvLessonsAll=!!lv&&lvTitles.every(x=>newDone.includes(x));const lvHwAll=!!lv&&lvTitles.every(x=>hw&&hw[x]&&hw[x].passed);const lvFinished=!!lv&&isNew&&lvLessonsAll&&lvHwAll&&!levelDone.includes(lv.id);if(isNew){setXp(v=>v+25);recordMissionProgress('complete-lesson');bumpWeek('l',1);bumpWeek('m',8);try{const c=lessonContent[id];if(c){(c.words||[]).forEach((w:any)=>addToReviewQueue({kind:'word',id:w.en,front:w.en,back:w.ar} as any));(c.patterns||[]).forEach((p:any)=>addToReviewQueue({kind:'pattern',id:p.en,front:p.en,back:p.ar,example:p.use} as any));(lessonProduction[id]||[]).filter((x:any)=>x.type==='translate').forEach((x:any)=>addToReviewQueue({kind:'speak',id:x.answer,front:x.answer,back:x.cue} as any))}}catch{}}if(lvFinished){setLevelDone([...levelDone,lv.id]);setXp(v=>v+125);setModal('cert:'+lv.id+':fresh')}else{if(lv&&lvLessonsAll&&!lvHwAll&&!levelDone.includes(lv.id)){setToast('باقي واجبات المستوى عشان تنفتح الشهادة')}setModal('done')}};
 const flat=levels.flatMap(lv=>lv.lessons.map(l=>({...l,lv:lv.id})));
@@ -415,8 +428,8 @@ if(tab==='vocabulary'){
   </>;
 }
 if(tab==='listening')return <ListeningSection speak={speak} addXP={(id:number)=>{const k=String(id);if(listenDone.includes(k))return;setListenDone([...listenDone,k]);setXp(v=>v+5);markActive();recordMissionProgress('listening-exercises');bumpWeek('m',2)}}/>;
-if(tab==='videos')return <VideosSection level={level}/>;
-if(tab==='podcasts')return <PodcastsSection level={level} focus={podFocus}/>;
+if(tab==='videos')return <VideosSection level={level} levelOpen={levelOpen} onLocked={()=>setToast(LOCKED_LEVEL_MSG)}/>;
+if(tab==='podcasts')return <PodcastsSection level={level} focus={podFocus} levelOpen={levelOpen} onLocked={()=>setToast(LOCKED_LEVEL_MSG)}/>;
 if(tab==='dialogues')return <><Heading title="مواقف من الحياة" subtitle={arNum(dialogueScenarios.length)+" حوارات من مواقف يومية في ليبيا والسفر والدراسة والخدمة، من الصفر للمستوى المتقدم."}/><div className="scenario-grid">{dialogueScenarios.map(([title,lvl,desc],i)=><button className="scenario" key={title} onClick={()=>setModal('dialogue:'+title)}><span className="scenario-icon">{scenarioIconNode(i)}</span><span className="tag">{lvl}</span><b>{title}</b><small>{desc}</small><span className="scenario-bar"><i style={{width:'0%'}}/></span><span className="scenario-foot"><span className="scenario-lvl">Lvl {lvl}</span><span className="scenario-play">ابدأ <Play size={11} fill="currentColor"/></span></span></button>)}</div></>;
 if(tab==='aitools')return <AiTools speak={speak} onToast={setToast} onXp={(n:number)=>setXp(v=>v+n)} level={level} sitDone={sitDone} sitXp={sitXp} onToggleSituation={(id:string)=>{const has=sitDone.includes(id);if(has){setSitDone(sitDone.filter(x=>x!==id));setToast('شلنا العلامة — تقدر ترجع تعلّمه كمخلص وقت ما تحب.');return}setSitDone([...sitDone,id]);if(!sitXp.includes(id)){setSitXp([...sitXp,id]);setXp(v=>v+15);setToast('تعلّم كمخلص ✓ و15 XP')}else setToast('تعلّم كمخلص ✓')}} onOpenLesson={(t:string)=>{const lv=levels.find(l=>l.lessons.some(x=>x.title===t));if(!lv){setToast('الدرس «'+t+'» مش في النسخة اللي عندك.');return}setModal('lesson:'+t)}}/>;
 if(tab==='achievements')return <>
@@ -787,7 +800,7 @@ function DialogueModal({title,arLines:arLinesProp,speak,onClose}:{title:string;a
   }
   return <div><span className="tag">موقف واقعي · {scenario[1]}</span><h2 className="dialogue-title">{title}</h2><p className="muted">{scenario[2]}. اسمع الحوار وجرّب تقوله بصوت عالي.</p><div className="dialogue-lines">{lines.map(([who,en,ar],i)=><div className={'dialogue-line '+(who==='You'?'mine':'')} key={i}><div className="line-speaker">{who==='You'?'أنت':'المتحدث'}</div><div className="line-en" dir="ltr">{en}<SayBtn text={en} size={15} label={'اسمع نطق: '+en}/></div><div className="line-ar">{ar}</div></div>)}</div><div className="dialogue-actions"><button onClick={()=>speakSeq(lines.map(x=>x[1]))}><Play size={15} fill="currentColor"/> اسمع الحوار</button><button onClick={startRole}><Mic size={15}/> جرّب الدور</button></div></div>}
 const seriesFor=(lv:string|null)=>{switch(lv){case 'A0':return 'LLE1-0';case 'A1':return 'LLE1';case 'A2':return 'LLE2';case 'B1':return 'EIM';case 'B2':return 'NW';case 'C1':return 'TED-C1';case 'C2':return 'TED-C2';default:return 'LLE1'}};
-function VideosSection({level}:{level:string|null}){
+function VideosSection({level,levelOpen,onLocked}:{level:string|null;levelOpen:(l:string)=>boolean;onLocked:()=>void}){
   const [sid,setSid]=useState(seriesFor(level));
   useEffect(()=>{setSid(seriesFor(level))},[level]);
   const [series,setSeries]=useState<any[]|null>(null);
@@ -813,9 +826,9 @@ function VideosSection({level}:{level:string|null}){
   const visible=videoSeries.filter((sv:any)=>seriesLevels(sv).includes(lvl));
   const active=visible.find((x:any)=>x.id===sid)||visible[0];
   return <div className="k-videos"><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English — صوت واضح ومتدرّج، ومحتواها متاح للاستخدام العام."/>
-  <div className="video-series video-levels">{LV.map(l=><button key={l} className={'chip '+(lvl===l?'active':'')} onClick={()=>{setLvl(l);setPlay({i:-1,t:0})}}>{l} <b>{arNum(countAt(l))}</b></button>)}</div>
+  <div className="video-series video-levels">{LV.map(l=>{const ok=levelOpen(l);return <button key={l} className={'chip '+(lvl===l?'active':'')+(ok?'':' chip-locked')} aria-disabled={!ok} onClick={()=>{if(!ok){onLocked();return}setLvl(l);setPlay({i:-1,t:0})}}>{ok?null:<Lock size={11} className="lock"/>} {l} <b>{arNum(countAt(l))}</b></button>})}</div>
   {lvl===level&&<p className="video-mine">محتوى لمستواك · {lvl}</p>}
-  {!active?<p className="video-note">ما زال ما عندناش فيديوهات لهذا المستوى — قاعدين نجهّزوا محتواه.</p>:<>
+  {!levelOpen(lvl)?<p className="video-note">مكتبة المستوى {lvl} تتفتح مع دروسه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح.</p>:!active?<p className="video-note">ما زال ما عندناش فيديوهات لهذا المستوى — قاعدين نجهّزوا محتواه.</p>:<>
   <div className="video-series">{visible.map(sv=><button key={sv.id} className={'chip '+(sv.id===sid?'active':'')} onClick={()=>{setSid(sv.id);setPlay({i:-1,t:0})}}>{sv.name} <b>{sv.level}</b></button>)}</div>
   <p className="video-series-note">{active.note}</p>
   <div className="video-list">{active.items.map((it:any,i:number)=>{
@@ -897,7 +910,7 @@ function LessonPodcast({lesson}:{lesson:string}){
   </div>;
 }
 
-function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
+function PodcastsSection({level,focus,levelOpen,onLocked}:{level:string|null;focus?:string;levelOpen:(l:string)=>boolean;onLocked:()=>void}){
   const [lvl,setLvl]=useState<string>(level&&POD_LEVELS.includes(level)?level:'A1');
   useEffect(()=>{if(level&&POD_LEVELS.includes(level))setLvl(level)},[level]);
   const [open,setOpen]=useState('');
@@ -931,9 +944,9 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
   const active=ep?[...ep.cues].reverse().find(c=>t>=c.s-0.15&&t<=c.e+0.5):undefined;
   return <div className="k-pods">
     <Heading title="مكتبة البودكاست" subtitle="حلقات صوتية من إنتاج كَلِّمْني — كلام واضح بسرعة طبيعية، بكلمات مستواك بالضبط، ومعاها النص بالعربي."/>
-    <div className="pod-levels">{POD_LEVELS.map(l=><button key={l} className={'chip '+(lvl===l?'active':'')} onClick={()=>{setLvl(l);setOpen('')}}>{l} <b>{arNum(countAt(l))}</b></button>)}</div>
+    <div className="pod-levels">{POD_LEVELS.map(l=>{const ok=levelOpen(l);return <button key={l} className={'chip '+(lvl===l?'active':'')+(ok?'':' chip-locked')} aria-disabled={!ok} onClick={()=>{if(!ok){onLocked();return}setLvl(l);setOpen('')}}>{ok?null:<Lock size={11} className="lock"/>} {l} <b>{arNum(countAt(l))}</b></button>})}</div>
     {level&&lvl===level&&<p className="pod-mine">محتوى لمستواك · {level}</p>}
-    {!eps.length?<p className="pod-note">ما زال ما عندناش بودكاست لهذا المستوى — قاعدين نجهّزوا حلقته.</p>:<>
+    {!levelOpen(lvl)?<p className="pod-note">بودكاست المستوى {lvl} يتفتح مع دروسه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح.</p>:!eps.length?<p className="pod-note">ما زال ما عندناش بودكاست لهذا المستوى — قاعدين نجهّزوا حلقته.</p>:<>
       <div className="pod-list">{eps.map(e=>{const on=!!(ep&&e.id===ep.id);return <div className={'pod-card'+(on?' open':'')} key={e.id}>
         <button className="pod-head" onClick={()=>setOpen(on?'':e.id)} aria-expanded={on}>
           <img className="pod-cover" src={mediaHref(e.image)} alt="" width={72} height={72}/>

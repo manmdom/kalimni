@@ -357,6 +357,7 @@ if(tab==='learn')return <>
             aria-disabled={!unlocked}
             onClick={()=>{if(!unlocked){setToast('المستوى هذا مسكّر توه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح');return}setModal('lesson:'+l.title)}}>
             <span className="k-lrow-idx">{done.includes(l.title)?<Check size={15}/>:String(idx+1).padStart(2,'0')}</span>
+            <span className="k-lrow-thumb"><img src={BASE+'/lessons/'+(lessonIdByTitle[l.title]||'')+'.webp'} alt="" width={1200} height={675} loading="lazy" decoding="async"/></span>
             <span className="k-lrow-txt"><b>{l.title}</b><small>{l.topic}</small></span>
             <span className="k-lrow-meta">{arNum(l.minutes)} د</span>
             {!unlocked?<Lock size={14} className="lock"/>:<ChevronLeft size={15}/>}
@@ -716,6 +717,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   return <div className="lesson-modal ls">
     <div className="lesson-modal-top"><span className="tag">درس تفاعلي · {lvl}</span><span className="lesson-top-end">{data.id&&<a className={'pdf-chip'+(offlinePdfIds.includes('pdf:'+data.id)?' saved':'')} href={IS_APP?(IS_APP?BASE+'/pdfviewer/index.html?f=':BASE+'/pdfviewer/?f=')+encodeURIComponent(mediaUrl('pdf',data.id+'.pdf'))+'&t='+encodeURIComponent(title):BASE+'/pdf/'+data.id+'.pdf'} {...(IS_APP?{}:{download:true})}>{offlinePdfIds.includes('pdf:'+data.id)?'PDF ✓':'PDF'}</a>}{IS_APP&&offlinePdfIds.includes('pdf:'+data.id)&&<button className="pdf-del" title="احذف تحميل الـPDF" onClick={async()=>{try{await removeOffline('pdf:'+data.id)}catch{}finally{refreshOffline()}}}>×</button>}<span dir="ltr">{arNum(step+1)} / {arNum(data.steps.length)}</span></span></div>
     <div className="lesson-progress"><i style={{width:((step+1)/data.steps.length*100)+'%'}}/></div>
+    {step===0&&lessonIdByTitle[title]?<figure className="ls-cover"><img src={BASE+'/lessons/'+lessonIdByTitle[title]+'.webp'} alt={'صورة الدرس: '+title} width={1200} height={675} loading="eager" decoding="async"/></figure>:null}
     <LessonPodcast lesson={title}/>
     <div className="ls-banner">
       <div className="ls-banner-txt"><h2>{st.title}</h2><p>{data.goal}</p></div>
@@ -874,12 +876,14 @@ function LessonPodcast({lesson}:{lesson:string}){
   useEffect(()=>{setDl(ep&&podcastSaved(ep.id)?'done':'idle');setLocal(ep?podcastLocalSrc(ep.id):'')},[lesson]);
   const grab=async()=>{if(!ep)return;setDl('busy');try{const row=await downloadEpisode(ep.id,ep.audio);setLocal(fileSrc(row.uri));setDl('done')}catch(e){setDl('err')}};
   if(!ep)return <div className="lp-none">بودكاست هدا الدرس ما زال ما جاهزش — نكتبوه مع الحلقة الجاية.</div>;
+  // أغلفة البودكاست (/podcast/<id>.jpg) ما موجودة في الريبو، فالمشغّل يعرض صورة الدرس بدلها
+  const coverSrc=lessonIdByTitle[lesson]?BASE+'/lessons/'+lessonIdByTitle[lesson]+'.webp':mediaHref(ep.image);
   const toggle=()=>{const el=ref.current;if(!el)return;if(el.paused){el.play().catch(()=>{})}else{el.pause()}};
   const seek=(s0:number)=>{const el=ref.current;if(!el)return;el.currentTime=s0;if(el.paused)el.play().catch(()=>{})};
   return <div className="lp">
     <audio ref={ref} src={local||mediaHref(ep.audio)} preload="none" onTimeUpdate={(e)=>setT(e.currentTarget.currentTime)} onLoadedMetadata={(e)=>setDur(e.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
     <div className="lp-row">
-      <img className="lp-cover" src={mediaHref(ep.image)} alt="" width={38} height={38}/>
+      <img className="lp-cover" src={coverSrc} alt="" width={38} height={38}/>
       <button className="lp-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل بودكاست الدرس'}>{playing?<Volume2 size={16}/>:<Play size={14} fill="currentColor"/>}</button>
       <button className="lp-info" onClick={()=>setOpen(!open)} aria-expanded={open}>
         <b>بودكاست الدرس</b>

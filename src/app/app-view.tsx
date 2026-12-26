@@ -811,6 +811,7 @@ function VideosSection({level,levelOpen,onLocked}:{level:string|null;levelOpen:(
   const [capMode,setCapMode]=useState<'off'|'ar'|'en'>(()=>{try{const v=localStorage.getItem('kalimni:captions');return v==='ar'||v==='en'?v:'off'}catch{return 'off'}});
   const pickCap=(m:'off'|'ar'|'en')=>{setCapMode(m);try{localStorage.setItem('kalimni:captions',m)}catch{}};
   const [lvl,setLvl]=useState<string>(level||'A1');
+  const [lockedPick,setLockedPick]=useState('');
   useEffect(()=>{if(level)setLvl(level)},[level]);
   const cycleCap=()=>pickCap(capMode==='off'?'ar':capMode==='ar'?'en':'off');
   const [play,setPlay]=useState<{i:number;t:number}>({i:-1,t:0});
@@ -826,9 +827,9 @@ function VideosSection({level,levelOpen,onLocked}:{level:string|null;levelOpen:(
   const visible=videoSeries.filter((sv:any)=>seriesLevels(sv).includes(lvl));
   const active=visible.find((x:any)=>x.id===sid)||visible[0];
   return <div className="k-videos"><Heading title="مكتبة الفيديو" subtitle="فيديوهات تعليمية من Voice of America Learning English — صوت واضح ومتدرّج، ومحتواها متاح للاستخدام العام."/>
-  <div className="video-series video-levels">{LV.map(l=>{const ok=levelOpen(l);return <button key={l} className={'chip '+(lvl===l?'active':'')+(ok?'':' chip-locked')} aria-disabled={!ok} onClick={()=>{if(!ok){onLocked();return}setLvl(l);setPlay({i:-1,t:0})}}>{ok?null:<Lock size={11} className="lock"/>} {l} <b>{arNum(countAt(l))}</b></button>})}</div>
+  <div className="video-series video-levels">{LV.map(l=>{const ok=levelOpen(l);return <button key={l} className={'chip '+(lvl===l?'active':'')+(ok?'':' chip-locked')} aria-disabled={!ok} onClick={()=>{if(!ok){onLocked();setLockedPick(l);return}setLockedPick('');setLvl(l);setPlay({i:-1,t:0})}}>{ok?null:<Lock size={11} className="lock"/>} {l} <b>{arNum(countAt(l))}</b></button>})}</div>
   {lvl===level&&<p className="video-mine">محتوى لمستواك · {lvl}</p>}
-  {!levelOpen(lvl)?<p className="video-note">مكتبة المستوى {lvl} تتفتح مع دروسه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح.</p>:!active?<p className="video-note">ما زال ما عندناش فيديوهات لهذا المستوى — قاعدين نجهّزوا محتواه.</p>:<>
+  {(lockedPick||!levelOpen(lvl))?<p className="video-note">مكتبة المستوى {lockedPick||lvl} تتفتح مع دروسه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح.</p>:!active?<p className="video-note">ما زال ما عندناش فيديوهات لهذا المستوى — قاعدين نجهّزوا محتواه.</p>:<>
   <div className="video-series">{visible.map(sv=><button key={sv.id} className={'chip '+(sv.id===sid?'active':'')} onClick={()=>{setSid(sv.id);setPlay({i:-1,t:0})}}>{sv.name} <b>{sv.level}</b></button>)}</div>
   <p className="video-series-note">{active.note}</p>
   <div className="video-list">{active.items.map((it:any,i:number)=>{
@@ -912,6 +913,7 @@ function LessonPodcast({lesson}:{lesson:string}){
 
 function PodcastsSection({level,focus,levelOpen,onLocked}:{level:string|null;focus?:string;levelOpen:(l:string)=>boolean;onLocked:()=>void}){
   const [lvl,setLvl]=useState<string>(level&&POD_LEVELS.includes(level)?level:'A1');
+  const [lockedPick,setLockedPick]=useState('');
   useEffect(()=>{if(level&&POD_LEVELS.includes(level))setLvl(level)},[level]);
   const [open,setOpen]=useState('');
   useEffect(()=>{if(focus)setOpen(focus)},[focus]);
@@ -944,9 +946,9 @@ function PodcastsSection({level,focus,levelOpen,onLocked}:{level:string|null;foc
   const active=ep?[...ep.cues].reverse().find(c=>t>=c.s-0.15&&t<=c.e+0.5):undefined;
   return <div className="k-pods">
     <Heading title="مكتبة البودكاست" subtitle="حلقات صوتية من إنتاج كَلِّمْني — كلام واضح بسرعة طبيعية، بكلمات مستواك بالضبط، ومعاها النص بالعربي."/>
-    <div className="pod-levels">{POD_LEVELS.map(l=>{const ok=levelOpen(l);return <button key={l} className={'chip '+(lvl===l?'active':'')+(ok?'':' chip-locked')} aria-disabled={!ok} onClick={()=>{if(!ok){onLocked();return}setLvl(l);setOpen('')}}>{ok?null:<Lock size={11} className="lock"/>} {l} <b>{arNum(countAt(l))}</b></button>})}</div>
+    <div className="pod-levels">{POD_LEVELS.map(l=>{const ok=levelOpen(l);return <button key={l} className={'chip '+(lvl===l?'active':'')+(ok?'':' chip-locked')} aria-disabled={!ok} onClick={()=>{if(!ok){onLocked();setLockedPick(l);return}setLockedPick('');setLvl(l);setOpen('')}}>{ok?null:<Lock size={11} className="lock"/>} {l} <b>{arNum(countAt(l))}</b></button>})}</div>
     {level&&lvl===level&&<p className="pod-mine">محتوى لمستواك · {level}</p>}
-    {!levelOpen(lvl)?<p className="pod-note">بودكاست المستوى {lvl} يتفتح مع دروسه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح.</p>:!eps.length?<p className="pod-note">ما زال ما عندناش بودكاست لهذا المستوى — قاعدين نجهّزوا حلقته.</p>:<>
+    {(lockedPick||!levelOpen(lvl))?<p className="pod-note">بودكاست المستوى {lockedPick||lvl} يتفتح مع دروسه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح.</p>:!eps.length?<p className="pod-note">ما زال ما عندناش بودكاست لهذا المستوى — قاعدين نجهّزوا حلقته.</p>:<>
       <div className="pod-list">{eps.map(e=>{const on=!!(ep&&e.id===ep.id);return <div className={'pod-card'+(on?' open':'')} key={e.id}>
         <button className="pod-head" onClick={()=>setOpen(on?'':e.id)} aria-expanded={on}>
           <img className="pod-cover" src={mediaHref(e.image)} alt="" width={72} height={72}/>

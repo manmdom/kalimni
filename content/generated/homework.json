@@ -4560,14 +4560,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "My birthday is on 12 ___",
+   "sentence": "It's ___ past seven",
    "options": [
-    "is",
-    "September",
-    "12"
+    "It's",
+    "quarter",
+    "past"
    ],
-   "answer": "September",
-   "why": "الجملة كاملة: «My birthday is on 12 September» — عيد ميلادي في 12 سبتمبر. التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
+   "answer": "quarter",
+   "why": "الجملة كاملة: «It's quarter past seven» — الساعة سبعة والربع. o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty."
   },
   {
    "type": "choice",
@@ -4595,25 +4595,25 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "It's ___ past seven",
+   "sentence": "My birthday is on 12 ___",
    "options": [
-    "past",
-    "quarter",
-    "seven"
+    "birthday",
+    "September",
+    "is"
    ],
-   "answer": "quarter",
-   "why": "الجملة كاملة: «It's quarter past seven» — الساعة سبعة والربع. o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty."
+   "answer": "September",
+   "why": "الجملة كاملة: «My birthday is on 12 September» — عيد ميلادي في 12 سبتمبر. التاريخ يُكتب: 20 December 2026، ويُقرأ the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
   },
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "الساعة سبعة بالضبط.",
+   "sentence": "الساعة سبع وربع.",
    "options": [
     "It's quarter past seven.",
-    "It's seven o'clock.",
+    "It's a quarter past seven.",
     "The meeting is on the fifth of May."
    ],
-   "answer": "It's seven o'clock.",
+   "answer": "It's a quarter past seven.",
    "why": "o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تُقرأ أسهل: seven thirty."
   }
  ],
@@ -8144,13 +8144,13 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "نبي طاولة لزوز ناس، لو سمحت.",
+   "sentence": "نبي طاولة حدّ الشباك، لو سمحت.",
    "options": [
     "I've worked here for three years, so I know the system.",
-    "I'd like a table for two, please.",
+    "I'd like a table by the window, please.",
     "Do a quick revision before the test."
    ],
-   "answer": "I'd like a table for two, please.",
+   "answer": "I'd like a table by the window, please.",
    "why": "الطلب المؤدب: Could you...? وI'd like... . المقارنة: cheaper than / better than."
   },
   {
@@ -8301,13 +8301,14 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "ill",
-    "since",
+    "for",
     "been",
-    "She's",
-    "Monday"
+    "ill",
+    "three",
+    "days",
+    "She's"
    ],
-   "answer": "She's been ill since Monday",
+   "answer": "She's been ill for three days",
    "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
   },
   {
@@ -8350,14 +8351,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "___ known each other for ten years",
+   "sentence": "I ___ here two years ago",
    "options": [
-    "each",
-    "other",
-    "We've"
+    "here",
+    "years",
+    "moved"
    ],
-   "answer": "We've",
-   "why": "الجملة كاملة: «We've known each other for ten years» — نعرفوا بعضنا عشر سنين. for + طول المدة: three years, two months, a week. المدة مستمرة لحد توا مع المضارع التام."
+   "answer": "moved",
+   "why": "الجملة كاملة: «I moved here two years ago» — انتقلت هنا قبل سنتين. ago مع الماضي البسيط، ومعناها «قبل»: two years ago. ما تجيش مع المضارع التام."
   },
   {
    "type": "choice",
@@ -8466,27 +8467,31 @@
   {
    "type": "choice",
    "prompt": "شن معنى هذه الجملة؟",
-   "sentence": "I'll help you with those bags.",
+   "sentence": "We're meeting the client at ten.",
    "options": [
-    "أجّلوا الاجتماع للأحد.",
-    "نعاونك في هذي الشنط.",
-    "نتلاقوا مع العميل الساعة عشرة."
+    "نحضر التدريب الخميس.",
+    "نتلاقوا مع العميل الساعة عشرة.",
+    "طالع القاهرة الاثنين."
    ],
-   "answer": "نعاونك في هذي الشنط.",
-   "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
+   "answer": "نتلاقوا مع العميل الساعة عشرة.",
+   "why": "الحاضر المستمر للترتيب المؤكد اللي فيه وقت ومكان متفقين، أقوى من going to."
   },
   {
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "worry,",
-    "there",
-    "I'll",
-    "Don't",
-    "be"
+    "to",
+    "sky!",
+    "It's",
+    "tonight",
+    "at",
+    "that",
+    "going",
+    "Look",
+    "rain"
    ],
-   "answer": "Don't worry, I'll be there",
-   "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
+   "answer": "Look at that sky! It's going to rain tonight",
+   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
   },
   {
    "type": "fill",
@@ -8503,52 +8508,51 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "باش ننتقلوا لشقة جديدة.",
+   "sentence": "باش تبدا شغلها الجديد الأسبوع الجاي.",
    "options": [
-    "I'm flying to Cairo on Monday.",
-    "We're going to move to a new flat.",
-    "She's starting her new job next week."
+    "Don't worry, I'll be there.",
+    "She's starting her new job next week.",
+    "Look at that sky! It's going to rain tonight."
    ],
-   "answer": "We're going to move to a new flat.",
-   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
+   "answer": "She's starting her new job next week.",
+   "why": "الحاضر المستمر للترتيب المؤكد اللي فيه وقت ومكان متفقين، أقوى من going to."
   },
   {
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "on",
-    "Cairo",
-    "Monday",
-    "I'm",
-    "flying",
-    "to"
+    "I'll",
+    "there",
+    "worry,",
+    "Don't",
+    "be"
    ],
-   "answer": "I'm flying to Cairo on Monday",
-   "why": "الحاضر المستمر للترتيب المؤكد اللي فيه وقت ومكان متفقين، أقوى من going to."
+   "answer": "Don't worry, I'll be there",
+   "why": "will للقرار في نفس اللحظة، والعرض، والوعد. ما فيه خطة قبل."
   },
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "Look at those ___ It's going to rain",
+   "sentence": "I'm ___ to Cairo on Monday",
    "options": [
     "to",
-    "It's",
-    "clouds"
+    "Monday",
+    "flying"
    ],
-   "answer": "clouds",
-   "why": "الجملة كاملة: «Look at those clouds. It's going to rain» — شوف هذي السحاب. باش تمطر. going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
+   "answer": "flying",
+   "why": "الجملة كاملة: «I'm flying to Cairo on Monday» — طالع القاهرة الاثنين. الحاضر المستمر للترتيب المؤكد اللي فيه وقت ومكان متفقين، أقوى من going to."
   },
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "باش تبدا شغلها الجديد الأسبوع الجاي.",
+   "sentence": "باش ننتقلوا لشقة جديدة الشهر الجاي.",
    "options": [
-    "We'll possibly travel in June.",
-    "She's starting her new job next week.",
-    "I'll help you with those bags."
+    "Please notify me if the time changes.",
+    "We're going to move to a new flat next month.",
+    "It's a definite plan, not an idea."
    ],
-   "answer": "She's starting her new job next week.",
-   "why": "الحاضر المستمر للترتيب المؤكد اللي فيه وقت ومكان متفقين، أقوى من going to."
+   "answer": "We're going to move to a new flat next month.",
+   "why": "going to للنية والخطة قبل الكلام، وكذلك للتنبؤ بدليل واضح قدامك."
   }
  ],
  "الشرط الأول والثاني": [
@@ -8584,14 +8588,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "___ call you if I'm late",
+   "sentence": "If I ___ you, I'd take the job",
    "options": [
-    "if",
-    "late",
-    "I'll"
+    "I",
+    "I'd",
+    "were"
    ],
-   "answer": "I'll",
-   "why": "الجملة كاملة: «I'll call you if I'm late» — نكلمك لو تأخرت. الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
+   "answer": "were",
+   "why": "الجملة كاملة: «If I were you, I'd take the job» — لو كنت مكانك، ناخذ الوظيفة. الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
   },
   {
    "type": "choice",
@@ -8860,14 +8864,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "He isn't as tall as his ___",
+   "sentence": "This flat ___ as big as the other one",
    "options": [
-    "isn't",
-    "his",
-    "brother"
+    "flat",
+    "as",
+    "isn't"
    ],
-   "answer": "brother",
-   "why": "الجملة كاملة: «He isn't as tall as his brother» — هو مش طويل قد أخوه. as + صفة + as للتساوي، والنفي not as ... as يعني «مش قد»."
+   "answer": "isn't",
+   "why": "الجملة كاملة: «This flat isn't as big as the other one» — هذي الشقة مش كبيرة قد الثانية. as + صفة + as للتساوي، والنفي not as ... as يعني «مش قد»."
   },
   {
    "type": "choice",
@@ -8953,23 +8957,23 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "You ___ have to come early",
+   "sentence": "You don't have to bring ___",
    "options": [
-    "have",
-    "come",
-    "don't"
+    "don't",
+    "to",
+    "anything"
    ],
-   "answer": "don't",
-   "why": "الجملة كاملة: «You don't have to come early» — ما لازمش تجي بكري (اختياري). don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
+   "answer": "anything",
+   "why": "الجملة كاملة: «You don't have to bring anything» — ما لازمش تجيب حاجة. don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
   },
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "ممنوع توقف هنا.",
    "options": [
-    "We're allowed to use the library.",
+    "The manager is firm about deadlines.",
     "You mustn't park here.",
-    "We have to wear a uniform at work."
+    "Ask your supervisor first."
    ],
    "answer": "You mustn't park here.",
    "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
@@ -8978,26 +8982,27 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "doesn't",
+    "aren't",
     "to",
-    "have",
-    "pay",
-    "She"
+    "allowed",
+    "inside",
+    "You",
+    "smoke"
    ],
-   "answer": "She doesn't have to pay",
-   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
+   "answer": "You aren't allowed to smoke inside",
+   "why": "be allowed to = مسموح. be supposed to = المفروض، توقّع أو قاعدة غير مكتوبة."
   },
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "You aren't ___ to smoke inside",
+   "sentence": "Are we ___ to bring our laptops",
    "options": [
-    "aren't",
     "to",
-    "allowed"
+    "our",
+    "supposed"
    ],
-   "answer": "allowed",
-   "why": "الجملة كاملة: «You aren't allowed to smoke inside» — ممنوع تدخن في الداخل. be allowed to = مسموح. be supposed to = المفروض، توقّع أو قاعدة غير مكتوبة."
+   "answer": "supposed",
+   "why": "الجملة كاملة: «Are we supposed to bring our laptops» — لازم نجيبوا لابتوباتنا. be allowed to = مسموح. be supposed to = المفروض، توقّع أو قاعدة غير مكتوبة."
   },
   {
    "type": "choice",
@@ -9005,7 +9010,7 @@
    "sentence": "مسموح لنا نستخدموا المكتبة.",
    "options": [
     "We have to wear a uniform at work.",
-    "You don't have to come early.",
+    "You don't have to bring anything.",
     "We're allowed to use the library."
    ],
    "answer": "We're allowed to use the library.",

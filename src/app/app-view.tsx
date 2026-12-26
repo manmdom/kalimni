@@ -698,7 +698,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   if(step===data.steps.length&&prod.length) return <div className="lesson-modal"><ProductionStep title={title} lessonId={data.id||title} items={prod} fill={fill} speak={speak} onDone={()=>setStep(step+1)}/></div>;
   if(step===data.steps.length+1&&speakItems.length) return <div className="lesson-modal"><SpeakStep lessonId={data.id||title} lvl={lvlId} items={speakItems} speak={speak} onDone={()=>setStep(step+1)}/></div>;
   if(step===data.steps.length+2&&openItems.length&&['B1','B2','C1','C2'].includes(lvlId)) return <div className="lesson-modal"><OpenAnswerStep lessonId={data.id||title} title={title} data={data} items={openItems} speak={speak} onDone={onFinish}/></div>;
-  if(step>data.steps.length) return <div className="lesson-modal"><h2>خلصت الدرس 👏</h2><p className="muted">كل خطوات الدرس كملت.</p><LessonPodcast lesson={title}/><button className="primary-btn full" onClick={onFinish}>كمّل <ArrowLeft size={16}/></button></div>;
+  if(step>data.steps.length) return <div className="lesson-modal"><h2>كمّلت الدرس 👏</h2><p className="muted">كل خطوات الدرس كملت.</p><LessonPodcast lesson={title}/><button className="primary-btn full" onClick={onFinish}>كمّل <ArrowLeft size={16}/></button></div>;
   const st=data.steps[step];
   if(!st) return <div className="lesson-modal"><p className="eyebrow">{title}</p><h2>الدرس قيد الإعداد</h2><button className="primary-btn full" onClick={onFinish}>رجوع <ArrowLeft size={16}/></button></div>;
   const last=step===data.steps.length-1;
@@ -1068,7 +1068,7 @@ function ProductionStep({title,lessonId,items,fill,speak,onDone}:{title:string;l
       localStorage.setItem(key,JSON.stringify(all));
     }catch{}
   };
-  if(!item||state==='done')return <div className="prod"><h2>{round==='remedial'?'خلصت جولة العلاج ✍️':'كملت الكتابة ✍️'}</h2><p className="prod-acc">دقة المحاولة الأولى: {arNum(Object.values(first).filter(v=>v==='correct').length)} من {arNum(Object.keys(first).length)}</p><button className="primary-btn full" onClick={()=>{save();onDone()}}>كمّل الدرس <ArrowLeft size={16}/></button></div>;
+  if(!item||state==='done')return <div className="prod"><h2>{round==='remedial'?'كمّلت جولة العلاج ✍️':'كملت الكتابة ✍️'}</h2><p className="prod-acc">دقة المحاولة الأولى: {arNum(Object.values(first).filter(v=>v==='correct').length)} من {arNum(Object.keys(first).length)}</p><button className="primary-btn full" onClick={()=>{save();onDone()}}>كمّل الدرس <ArrowLeft size={16}/></button></div>;
   const check=()=>{
     const given=item.type==='spell'?spellOnly(val):normAns(val);
     const answers=[item.answer,...(item.accepted||[])].map(x=>item.type==='spell'?spellOnly(x):normAns(x));

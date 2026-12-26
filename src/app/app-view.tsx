@@ -881,7 +881,7 @@ function LessonPodcast({lesson}:{lesson:string}){
   return <div className="lp">
     <audio ref={ref} src={local||mediaHref(ep.audio)} preload="none" onTimeUpdate={(e)=>setT(e.currentTarget.currentTime)} onLoadedMetadata={(e)=>setDur(e.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
     <div className="lp-row">
-      <img className="lp-cover" src={mediaHref(ep.image)} alt="" width={38} height={38}/>
+      <img className="lp-cover" src={mediaHref(ep.image)} alt="" width={38} height={38} onError={(e)=>{const im=e.currentTarget;if(im.dataset.fb)return;im.dataset.fb='1';const id=lessonIdByTitle[lesson];if(id)im.src=BASE+'/lessons/'+id+'.webp';}}/>
       <button className="lp-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل بودكاست الدرس'}>{playing?<Volume2 size={16}/>:<Play size={14} fill="currentColor"/>}</button>
       <button className="lp-info" onClick={()=>setOpen(!open)} aria-expanded={open}>
         <b>بودكاست الدرس</b>

@@ -11,7 +11,8 @@ import {levels,placementQuestions,dialogueScenarios,dialogueAr,listeningItems,Le
 import type {VideoItem} from './videos';
 import {podcastEpisodes} from './podcasts';
 import {checkSlot,checkOpenAnswer} from './grammar';
-import {assessSpeech,assessSignal,arSpell,applyAcoustic} from './assess';
+import {assessSpeech,assessSignal,arSpell,applyAcoustic,applyVosk} from './assess';
+import {voskText as runVosk,voskReady,voskDownload,MODEL_BYTES} from './vosk-check';
 import {acousticFor} from './acoustic';
 import {audioUrl} from '../lib/kalimni/audio';
 import type {Take} from './assess';
@@ -1176,6 +1177,10 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
   const [err,setErr]=useState('');
   const [take,setTake]=useState<Take|null>(null);
   const [tries,setTries]=useState(0);
+  const [voskCached,setVoskCached]=useState(false);
+  const [voskDl,setVoskDl]=useState<number|null>(null);
+  const takeBlob=useRef<Blob|null>(null);
+  useEffect(()=>{let on=true;voskReady().then(ok=>{if(on)setVoskCached(ok)});return()=>{on=false}},[]);
   const recog=useRef<any>(null);const heard=useRef<string>('');const startedAt=useRef<number>(0);const nativeRec=useRef<boolean>(false);
   const rec=useRef<any>(null);const chunks=useRef<Blob[]>([]);const item=items[i];
   useEffect(()=>{let on=true;if(!item)return;recLoad('rec:'+lessonId+':'+i).then(b=>{if(on&&b){setUrl(URL.createObjectURL(b));setState('ready')}});return()=>{on=false}}, [lessonId,i]);
@@ -1192,6 +1197,7 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       mr.onstop=async()=>{
         st.getTracks().forEach((t:any)=>t.stop());
         const blob=new Blob(chunks.current,{type:chunks.current[0]?.type||'audio/webm'});
+        takeBlob.current=blob;
         const durMs=Date.now()-startedAt.current;
         await recSave('rec:'+lessonId+':'+i,blob);
         setUrl(URL.createObjectURL(blob));
@@ -1213,6 +1219,8 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         if(res&&res.method==='speech'){
           const ac=await acousticFor(blob,audioUrl(target));
           if(ac)applyAcoustic(res,ac.score);
+          const vt=await runVosk(blob);
+          if(vt)applyVosk(res,target,vt);
         }
         if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود جرّب لما يتحسّن النت.'):undefined);
         setTake(res);
@@ -1239,6 +1247,15 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       else {const started=await startNativeSpeech((t:string)=>{heard.current=t});if(started)nativeRec.current=true}
 
     }catch(e:any){setErr('ما قدرناش نوصلوا للمايك. سمح للموقع بالميكروفون من إعدادات المتصفح، ولا جرّب من التطبيق.');setState('ask')}
+  };
+  const doVosk=async()=>{
+    setVoskDl(0);
+    const ok=await voskDownload(setVoskDl);
+    setVoskDl(null);
+    if(!ok)return;
+    setVoskCached(true);
+    const b=takeBlob.current;
+    if(b&&take){const vt=await runVosk(b);if(vt){applyVosk(take,target,vt);setTake({...take})}}
   };
   const stopRec=()=>{try{rec.current&&rec.current.state!=='inactive'&&rec.current.stop()}catch{}};
   const rate=(q:number)=>{
@@ -1274,7 +1291,14 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
         <b className="verdict-label">{take.label}</b>
         {take.method==='speech'?<span className="verdict-acc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>:<span className="verdict-acc">تقييم تقريبي</span>}
         <p className="verdict-note">{take.note}</p>
-        {take.report&&<PronunciationReport report={take.report} speak={speak}/>}
+        {take.report&&<PronunciationReport report={take.report} speak={speak} vosk={take.vosk}/>}
+        {!voskCached&&<div className="vosk-cta">
+          <b>تبي تدقيق أدق؟</b>
+          <p>محرّك يسمع تسجيلك في جهازك ويقارنو حرف بحرف — يمسك الأزواج المتقاربة (letter / ladder) اللي Whisper يطبّعها.</p>
+          {voskDl===null
+            ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({Math.round(MODEL_BYTES/1048576)} ميغا، مرة وحدة)</button>
+            :<div className="vosk-bar"><i style={{width:voskDl+'%'}}/><span>{arNum(voskDl)}%</span></div>}
+        </div>}
         {take.missed.length>0&&<div className="verdict-missed">
           <b className="missed-title">هذي نقاط ضعفك في الجملة — قولها معايا:</b>
           {take.missed.slice(0,8).map((w:any,k:number)=>{let rep=0;try{rep=(JSON.parse(localStorage.getItem('kalimni:v1:weak-words')||'{}')[w]||0)}catch{};return <button className="missed-word" key={k} onClick={()=>speak(w)}>

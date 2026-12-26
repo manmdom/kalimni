@@ -19,6 +19,7 @@ export type Take = {
   note: string;
   weak?: WeakWord[];     // كلمات الجملة مرتّبة من الأضعف، من ثقة التعرّف ووقتها
   acoustic?: number;     // التشابه الصوتي مع الأصل (0..100) — MFCC+DTW
+  vosk?: string;         // اللي سمعه محرّك Vosk الأوفلاين (التدقيق الأدق)
   heard?: string;        // النص اللي سمعناه فعليًا من تسجيل المتعلم
   report?: Report;       // درجة النطق كلمة بكلمة
 };
@@ -173,6 +174,37 @@ export function applyAcoustic(t: Take, acoustic: number): Take {
     const tip = 'الصوت ما طابقش الأصل — اسمع الأصل وعاود كلمة كلمة.';
     t.note = t.note ? t.note + ' ' + tip : tip;
   }
+  return t;
+}
+
+// رأي ثاني من Vosk: أقسى من Whisper على الأزواج المتقاربة (ladder/letter).
+// كلمة مختلفة بوضوح = خصم قوي؛ مطابقة = تعزيز بسيط بلا ما يعدّي سقف التشابه الصوتي.
+export function applyVosk(t: Take, target: string, voskText: string): Take {
+  const heard = String(voskText || '').trim();
+  if (!heard) return t;
+  const vr = pronunciationReport(target, heard);
+  const tw = norm(target).length;
+  const bad = vr.words.filter((w) => w.status === 'wrong' || w.status === 'missing');
+  t.vosk = heard;
+  if (bad.length) {
+    if (t.report) {
+      for (const b of bad) {
+        const w = t.report.words.find((x) => x.word === b.word);
+        if (w) { w.status = 'wrong'; w.heard = b.heard || w.heard; w.sim = Math.min(w.sim, b.sim); }
+      }
+      // كلمة وحدة غالطة = الدرجة تحت ٦٠ مهما كان Whisper طبّع
+      const cap = tw <= 1 ? 45 : bad.length >= 2 ? 50 : 58;
+      t.report.score = Math.min(t.report.score, cap);
+    }
+    t.note = (t.note ? t.note + ' ' : '') + 'التدقيق الأدق سمع «' + heard + '» — المفروض «' + target + '».';
+  } else if (t.report) {
+    const bump = Math.min(100, t.report.score + 4);
+    const ceiling = t.acoustic != null ? Math.max(t.report.score, Math.min(bump, t.acoustic + 8)) : bump;
+    t.report.score = Math.max(t.report.score, Math.min(bump, ceiling));
+  }
+  const score = t.report ? t.report.score : Math.round(t.accuracy * 100);
+  t.level = score >= 85 ? 'clear' : score >= 55 ? 'almost' : 'again';
+  t.label = t.level === 'clear' ? 'فهمنا كلماتك' : t.level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
   return t;
 }
 

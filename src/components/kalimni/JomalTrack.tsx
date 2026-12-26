@@ -6,13 +6,14 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft,Check,ChevronLeft,Mic,RotateCcw,Square,Volume2,Languages,Sparkles} from 'lucide-react';
 import {mediaUrl} from '../../app/appkit';
 import {audioSlug} from '../../lib/kalimni/audio';
-import {assessSpeech,assessSignal,arSpell,applyAcoustic} from '../../app/assess';
+import {assessSpeech,assessSignal,arSpell,applyAcoustic,applyVosk} from '../../app/assess';
+import {voskText as runVosk,voskReady,voskDownload} from '../../app/vosk-check';
 import {audioUrl} from '../../lib/kalimni/audio';
 import {acousticFor} from '../../app/acoustic';
 import type {Take} from '../../app/assess';
 import {startNativeSpeech,stopNativeSpeech} from '../../app/native-speech';
 import {hasPlatformAsr,modelCached,downloadModel,transcribe,transcribeDetailed,MODEL_BYTES} from '../../app/offline-asr';
-import {transcribeCloud,cloudFailText} from '../../app/web-asr';
+import {transcribeCloud,cloudFailText,cloudAvailable} from '../../app/web-asr';
 import {PronunciationReport} from './PronunciationReport';
 import type {AsrEngine} from '../../app/offline-asr';
 import {MascotClip} from './MascotClip';
@@ -88,6 +89,9 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
   const [url,setUrl]=useState('');
   const [err,setErr]=useState('');
   const [engine,setEngine]=useState<AsrEngine>('checking');
+  const [voskCached,setVoskCached]=useState(false);
+  const [voskDl,setVoskDl]=useState<number|null>(null);
+  const takeBlob=useRef<Blob|null>(null);
   const [dl,setDl]=useState<number|null>(null);
   // ليش المحرّك الأوفلاين ما خدمش (كي يخدم، يبقى null)
   const [fail,setFail]=useState<{reason:string;detail:string}|null>(null);
@@ -98,6 +102,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
     recLoad('jomal:'+lessonId+':'+slot).then(b=>{if(on&&b)setUrl(URL.createObjectURL(b))});
     if(hasPlatformAsr())setEngine('platform');
     else modelCached().then(ok=>{if(on)setEngine(ok?'offline':'none')});
+    voskReady().then(ok=>{if(on)setVoskCached(ok)});
     return()=>{on=false}},[lessonId,slot,target]);
   // فحص آلي للمحرّك بلا مايك: ياخد تسجيل حقيقي للجملة (الملف الصوتي)، ويزيد عليه ضجيج إذا حبّيت،
   // ويمشّيه في نفس المسار اللي يمشي فيه تسجيل المتعلم. ما يأثّر على شي إذا ما انطلبش.
@@ -155,6 +160,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
       mr.onstop=async()=>{
         st.getTracks().forEach((t:any)=>t.stop());
         const blob=new Blob(chunks.current,{type:chunks.current[0]?.type||'audio/webm'});
+        takeBlob.current=blob;
         const durMs=Date.now()-startedAt.current;
         await recSave('jomal:'+lessonId+':'+slot,blob);
         setUrl(URL.createObjectURL(blob));
@@ -196,6 +202,9 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
           // المقارنة الصوتية مع الأصل: النص وحدو ما يكشف النطق الغالط
           const ac=await acousticFor(blob,audioUrl(target));
           if(ac)applyAcoustic(res,ac.score);
+          // التدقيق الأدق (Vosk) كي يكون الموديل محمّل: أقسى على الأزواج المتقاربة
+          const vt=await runVosk(blob);
+          if(vt)applyVosk(res,target,vt);
         }
         if(!res)res=await assessSignal(blob,target,cloudWhy?('ما قدرناش نسمعوا كلامك — '+cloudWhy+' قارن تسجيلك بالأصل، ولا عاود لما يتحسّن النت.'):undefined);
         setTake(res);setTries(t=>t+1);setState('ready');
@@ -233,6 +242,18 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
     }
     return {take:best,fail};
   };
+  const doVosk=async()=>{
+    setVoskDl(0);
+    const ok=await voskDownload(setVoskDl);
+    setVoskDl(null);
+    if(!ok)return;
+    setVoskCached(true);setEngine('offline');
+    const b=takeBlob.current;
+    if(b&&take){
+      const vt=await runVosk(b);
+      if(vt){applyVosk(take,target,vt);setTake({...take})}
+    }
+  };
   const doDownload=async()=>{
     setErr('');setFail(null);setDl(0);
     const ok=await downloadModel(setDl);
@@ -247,7 +268,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
     <p className="jm-say-target" dir="ltr">{target}</p>
     <p className="jm-say-spell" dir="rtl">{spell(target)}</p>
     {ar&&<p className="jm-say-ar">{ar}</p>}
-    {engine==='none'&&<div className="jm-asr">
+    {engine==='none'&&!cloudAvailable()&&<div className="jm-asr">
       <b>متصفحك ما فيهش تعرّف على الكلام — ننزّلوا واحد يبقى في جهازك</b>
       <p>تنزيل مرة وحدة ({Math.round(MODEL_BYTES/1048576)} ميغا)، ويبقى مخزّن في التلفون. بعدها الصوت يتفرّغ جوّا جهازك بلا نت وبلا خدمات Google، وما يطلعش لأي مكان.</p>
       {dl===null
@@ -264,7 +285,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
       <button type="button" className="jm-listen" onClick={()=>speak(target)}><Volume2 size={16}/> اسمع الأصل</button>
       {state!=='rec'
         ?<button type="button" className="jm-rec" onClick={()=>{if(engine==='none'){autoAfterDl.current=true;doDownload()}else startRec()}}>
-          <Mic size={16}/> {engine==='none'?('نزّل التعرّف ('+Math.round(MODEL_BYTES/1048576)+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك')}</button>
+          <Mic size={16}/> {engine==='none'&&!cloudAvailable()?('نزّل التعرّف ('+Math.round(MODEL_BYTES/1048576)+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك')}</button>
         :<button type="button" className="jm-rec on" onClick={stopRec}><Square size={14}/> وقّف التسجيل</button>}
     </div>
     {err&&<p className="jm-err">{err}</p>}
@@ -278,7 +299,14 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
         ?<span className="jm-vacc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>
         :<span className="jm-vacc">تقييم تقريبي</span>}
       <p className="jm-vnote">{take.note}</p>
-      {take.report&&<PronunciationReport report={take.report} speak={speak}/>}
+      {take.report&&<PronunciationReport report={take.report} speak={speak} vosk={take.vosk}/>}
+      {!voskCached&&<div className="vosk-cta">
+        <b>تبي تدقيق أدق؟</b>
+        <p>محرّك يسمع تسجيلك في جهازك ويقارنو حرف بحرف — يمسك الأزواج المتقاربة (letter / ladder) اللي Whisper يطبّعها.</p>
+        {voskDl===null
+          ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({Math.round(MODEL_BYTES/1048576)} ميغا، مرة وحدة)</button>
+          :<div className="vosk-bar"><i style={{width:voskDl+'%'}}/><span>{arNum(voskDl)}%</span></div>}
+      </div>}
       {take.weak&&take.weak.length>0
         ?<div className="jm-weak">
           <b>كيفاش سمعنا كل كلمة — من الأضعف. اضغط عليها تسمعها:</b>

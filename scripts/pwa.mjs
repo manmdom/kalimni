@@ -223,9 +223,9 @@ fs.writeFileSync(path.join(out, '_headers'), [
   '/_next/static/*',
   '  Cache-Control: public, max-age=31536000, immutable',
   '',
-  // Three icons were first uploaded with a wrong content type and Pages keys that metadata by
-  // asset hash, so re-uploading identical bytes never fixes it. Pin the type here instead: with
-  // nosniff the tab refuses the icon and the manifest entry is dropped otherwise.
+  // Belt and braces for the icon content type. A direct-upload deployment does not process this
+  // file (checked: /sw.js keeps Pages' default cache-control), so the real fix was re-encoding the
+  // three icons to new asset hashes; this rule costs nothing and applies if that ever changes.
   '/icons/*.png',
   '  Content-Type: image/png',
   '',

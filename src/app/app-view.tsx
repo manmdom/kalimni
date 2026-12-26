@@ -1,8 +1,9 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import {startSync,mergeProgress} from './sync';
-import {BASE,IS_APP} from './base';
+import {BASE,IS_APP,mediaHref} from './base';
 import {isNative,fileSrc,offlineLeft,offlineUsed,offlineFind,readOffline,savePdfOffline,saveVideoOffline,removeOffline,OFFLINE,installLinkHandler,mediaUrl,mediaReady,mediaPrep,notifyUiReady,ensureAudio,refreshOffline,subscribeOffline,nativeLoadProfile,nativeSaveProfile} from './appkit';
+import {downloadEpisode,removeEpisode,podcastLocalSrc,podcastSaved} from './podcast-offline';
 import { setStatus, setPlayer, getEntry } from '../lib/kalimni/audioStatus';
 import { SayBtn } from '../components/kalimni/SayBtn';
 import { Calendar, RefreshCw, Layers, CheckCircle2, Home, BookOpen, Headphones, MessageCircle, Library, User, Flame, Zap, ArrowLeft, Play, Check, Volume2, Sun, Moon, Target, Clock, ChevronLeft, Lock, Star, Menu, X, RotateCcw, Mic, Languages, Trophy, FileText, Sparkles, Mail, Camera, Maximize, Download, Minimize, Pause, Square } from 'lucide-react';
@@ -865,13 +866,17 @@ function LessonPodcast({lesson}:{lesson:string}){
   const [dur,setDur]=useState(0);
   const ref=useRef<HTMLAudioElement|null>(null);
   useEffect(()=>{setPlaying(false);setT(0);setDur(0)},[lesson]);
+  const [dl,setDl]=useState<'idle'|'busy'|'done'|'err'>(ep&&podcastSaved(ep.id)?'done':'idle');
+  const [local,setLocal]=useState(ep?podcastLocalSrc(ep.id):'');
+  useEffect(()=>{setDl(ep&&podcastSaved(ep.id)?'done':'idle');setLocal(ep?podcastLocalSrc(ep.id):'')},[lesson]);
+  const grab=async()=>{if(!ep)return;setDl('busy');try{const row=await downloadEpisode(ep.id,ep.audio);setLocal(fileSrc(row.uri));setDl('done')}catch(e){setDl('err')}};
   if(!ep)return <div className="lp-none">بودكاست هدا الدرس ما زال ما جاهزش — نكتبوه مع الحلقة الجاية.</div>;
   const toggle=()=>{const el=ref.current;if(!el)return;if(el.paused){el.play().catch(()=>{})}else{el.pause()}};
   const seek=(s0:number)=>{const el=ref.current;if(!el)return;el.currentTime=s0;if(el.paused)el.play().catch(()=>{})};
   return <div className="lp">
-    <audio ref={ref} src={BASE+'/'+ep.audio} preload="none" onTimeUpdate={(e)=>setT(e.currentTarget.currentTime)} onLoadedMetadata={(e)=>setDur(e.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
+    <audio ref={ref} src={local||mediaHref(ep.audio)} preload="none" onTimeUpdate={(e)=>setT(e.currentTarget.currentTime)} onLoadedMetadata={(e)=>setDur(e.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}/>
     <div className="lp-row">
-      <img className="lp-cover" src={BASE+'/'+ep.image} alt="" width={38} height={38}/>
+      <img className="lp-cover" src={mediaHref(ep.image)} alt="" width={38} height={38}/>
       <button className="lp-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل بودكاست الدرس'}>{playing?<Volume2 size={16}/>:<Play size={14} fill="currentColor"/>}</button>
       <button className="lp-info" onClick={()=>setOpen(!open)} aria-expanded={open}>
         <b>بودكاست الدرس</b>
@@ -879,7 +884,7 @@ function LessonPodcast({lesson}:{lesson:string}){
         <span className="lp-meta">{arNum(Math.round(ep.dur/60))} دقايق · {ep.level}</span>
       </button>
       <small className="lp-time" dir="ltr">{podClock(t)} / {podClock(dur||ep.dur)}</small>
-      <a className="lp-dl" href={BASE+'/'+ep.audio} download={'kalimni-'+ep.id+'.mp3'} aria-label="نزّل الحلقة" title={'نزّل الحلقة ('+arNum(ep.mb)+' ميغا)'}><Download size={15}/></a>
+      {IS_APP?<button className="lp-dl" onClick={grab} disabled={dl==='busy'} aria-label="نزّل الحلقة" title={dl==='done'?'محمّلة — تشتغل بلا نت':(dl==='busy'?'قاعدين ننزّلوا…':'نزّل الحلقة ('+arNum(ep.mb)+' ميغا)')}>{dl==='done'?<Check size={15}/>:<Download size={15}/>}</button>:<a className="lp-dl" href={mediaHref(ep.audio)} download={'kalimni-'+ep.id+'.mp3'} aria-label="نزّل الحلقة" title={'نزّل الحلقة ('+arNum(ep.mb)+' ميغا)'}><Download size={15}/></a>}
     </div>
     {open&&<div className="lp-lines">{ep.cues.map((c,i)=><button key={i} className={'lp-line'+(t>=c.s&&t<=c.e+0.5?' on':'')} onClick={()=>seek(c.s)}><span className="lp-en" dir="ltr">{c.en}</span><span className="lp-ar">{bidiAr(c.ar)}</span></button>)}</div>}
   </div>;
@@ -900,7 +905,12 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
   const eps=podcastEpisodes.filter(e=>e.level===lvl);
   const ep=eps.find(e=>e.id===open)||eps[0]||null;
   const epId=ep?ep.id:'';
-  useEffect(()=>{setT(0);setDur(0);setPlaying(false)},[epId]);
+  const [localSrc,setLocalSrc]=useState('');
+  const [dlState,setDlState]=useState<'idle'|'busy'|'done'|'err'>('idle');
+  useEffect(()=>{setT(0);setDur(0);setPlaying(false);setLocalSrc(ep?podcastLocalSrc(ep.id):'');setDlState(ep&&podcastSaved(ep.id)?'done':'idle')},[epId]);
+  useEffect(()=>{const a=audio.current;if(a&&localSrc){try{a.load()}catch{}}},[localSrc]);
+  const grab=async()=>{const cur=ep;if(!cur)return;setDlState('busy');try{const row=await downloadEpisode(cur.id,cur.audio);setLocalSrc(fileSrc(row.uri));setDlState('done')}catch(e){setDlState('err')}};
+  const drop=async()=>{const cur=ep;if(!cur)return;try{await removeEpisode(cur.id)}catch{}setLocalSrc('');setDlState('idle')};
   const countAt=(l:string)=>podcastEpisodes.filter(e=>e.level===l).length;
   const toggle=async()=>{const a=audio.current;if(!a)return;
     if(!a.paused){a.pause();return}
@@ -919,23 +929,24 @@ function PodcastsSection({level,focus}:{level:string|null;focus?:string}){
     {!eps.length?<p className="pod-note">ما زال ما عندناش بودكاست لهذا المستوى — قاعدين نجهّزوا حلقته.</p>:<>
       <div className="pod-list">{eps.map(e=>{const on=!!(ep&&e.id===ep.id);return <div className={'pod-card'+(on?' open':'')} key={e.id}>
         <button className="pod-head" onClick={()=>setOpen(on?'':e.id)} aria-expanded={on}>
-          <img className="pod-cover" src={BASE+'/'+e.image} alt="" width={72} height={72}/>
+          <img className="pod-cover" src={mediaHref(e.image)} alt="" width={72} height={72}/>
           <span className="pod-title"><span className="tag">{e.level}</span><b dir={/[\u0600-\u06FF]/.test(e.title)?'rtl':'ltr'}>{e.title}</b><small>{e.titleAr} · {arNum(Math.round(e.dur/60))} دقيقة</small></span>
           <span className="pod-toggle">{on?'−':'+'}</span>
         </button>
         {on&&<div className="pod-body">
           <p className="pod-what">{e.what}</p>
           <div className="pod-player">
-            <audio key={e.id} ref={audio} src={BASE+'/'+e.audio} preload="auto" onTimeUpdate={ev=>setT(ev.currentTarget.currentTime)} onLoadedMetadata={ev=>setDur(ev.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPlaying={()=>{setPlaying(true);setBuffering(false)}} onWaiting={()=>setBuffering(true)} onCanPlay={()=>setBuffering(false)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>{setBuffering(false);setAudioErr('الصوت ما تحمّلش — اضغط هنا تسمعه في المشغّل')}}/>
+            <audio key={e.id} ref={audio} src={localSrc||mediaHref(e.audio)} preload="auto" onTimeUpdate={ev=>setT(ev.currentTarget.currentTime)} onLoadedMetadata={ev=>setDur(ev.currentTarget.duration)} onPlay={()=>setPlaying(true)} onPlaying={()=>{setPlaying(true);setBuffering(false)}} onWaiting={()=>setBuffering(true)} onCanPlay={()=>setBuffering(false)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)} onError={()=>{setBuffering(false);setAudioErr('الصوت ما تحمّلش — اضغط هنا تسمعه في المشغّل')}}/>
             <button className="pod-play" onClick={toggle} aria-label={playing?'وقفة':'شغّل'}>{buffering?<span className="pod-spin" aria-hidden="true"/>:playing?<Volume2 size={20}/>:<Play size={20} fill="currentColor"/>}</button>
             <div className="pod-bar" onClick={ev=>{const r=ev.currentTarget.getBoundingClientRect();const x=Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width));seek(x*(dur||e.dur))}} role="slider" aria-label="موضع التشغيل" aria-valuenow={Math.round(t)} aria-valuemin={0} aria-valuemax={Math.round(dur||e.dur)} tabIndex={0}>
               <i style={{width:((dur?t/dur:t/e.dur)*100).toFixed(1)+'%'}}/>
             </div>
             <small className="pod-time" dir="ltr">{podClock(t)} / {podClock(dur||e.dur)}</small>
           </div>
-          {audioErr&&<a className="pod-fallback" href={BASE+'/'+e.audio} target="_blank" rel="noreferrer">{audioErr}</a>}
+          {audioErr&&<a className="pod-fallback" href={mediaHref(e.audio)} target="_blank" rel="noreferrer">{audioErr}</a>}
           <div className="pod-tools">
-            <a className="pod-dl" href={BASE+'/'+e.audio} download={'kalimni-'+e.id+'.mp3'}><Download size={14}/> نزّل الحلقة <small>{arNum(e.mb)} ميغا</small></a>
+            {IS_APP?<button className="pod-dl" onClick={grab} disabled={dlState==='busy'}>{dlState==='done'?<><Check size={14}/> محمّلة — تشتغل بلا نت</>:<><Download size={14}/> {dlState==='busy'?'قاعدين ننزّلوا…':dlState==='err'?'ما نزّلتش — جرّب من جديد':'نزّل الحلقة'} <small>{arNum(e.mb)} ميغا</small></>}</button>:<a className="pod-dl" href={mediaHref(e.audio)} download={'kalimni-'+e.id+'.mp3'}><Download size={14}/> نزّل الحلقة <small>{arNum(e.mb)} ميغا</small></a>}
+            {IS_APP&&dlState==='done'&&<button className="text-button" onClick={drop}>امسح التحميل</button>}
             <button className="pod-tx-toggle" onClick={()=>setShowTx(!showTx)}>{showTx?'خبّي النص':'وريّني النص'}</button>
           </div>
           {showTx&&<div className="pod-lines">{e.cues.map((c,i)=>{const sec=e.sections.find(s=>Math.abs(s.s-c.s)<0.25);const act=!!(active&&active.s===c.s);return <div key={i}>

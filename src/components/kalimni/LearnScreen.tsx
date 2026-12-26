@@ -4,7 +4,6 @@
 import {useState} from 'react';
 import {BookOpen, Lock, Play, Clock, Star, FileText, Download, ChevronDown, Check, Lightbulb, Trophy, MessageCircle, Dumbbell, SpellCheck, Mic, GitBranch, Repeat, Quote, Link2, FlipHorizontal, Filter, Type, Split, Puzzle, HelpCircle, History, CalendarPlus, CalendarClock, BarChart3, Package, Tag, CircleDot, Compass, MapPin, Users, UserRound, Hash, Palette, Globe, UtensilsCrossed, ShoppingBag, Home, HeartPulse, Brain, CloudSun, Leaf, Plane, PawPrint, Smile, Hand, Phone, Briefcase, Clapperboard, Cpu, Scale, Presentation, PenLine, GraduationCap, Building2, HandHelping, Timer, CheckCheck} from 'lucide-react';
 import {BASE} from '../../app/base';
-import {lessonIdByTitle} from '../../lib/kalimni/content';
 
 const arNum=(n:number|string)=>String(n).replace(/[٠١٢٣٤٥٦٧٨٩]/g,c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c)));
 // أيقونة كل درس من محتواه: كلمات الدرس وعنوانه هي اللي تختار الأيقونة، مش ترتيب ثابت.
@@ -132,7 +131,7 @@ export function LearnScreen({levels,level,done,hw,openLevels,setOpenLevels,setMo
             const I=lessonIcon(l);
             return <li className={'ls-row'+(isDone?' done':'')+(unlocked?'':' locked')+(isCur?' cur':'')} key={l.title}>
               <span className="ls-num">{String(idx+1).padStart(2,'0')}</span>
-              <span className="ls-ico ls-thumb">{lessonIdByTitle[l.title]?<img src={BASE+'/lessons/'+lessonIdByTitle[l.title]+'.webp'} alt="" width={1200} height={675} loading="lazy" decoding="async"/>:<I size={20}/>}</span>
+              <span className="ls-ico"><I size={20}/></span>
               <span className="ls-txt">
                 <b>{l.title}{isDone?<Check size={12} className="ls-check"/>:null}</b>
                 <small dir="ltr">{l.topic}</small>

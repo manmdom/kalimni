@@ -357,6 +357,7 @@ if(tab==='learn')return <>
             aria-disabled={!unlocked}
             onClick={()=>{if(!unlocked){setToast('المستوى هذا مسكّر توه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح');return}setModal('lesson:'+l.title)}}>
             <span className="k-lrow-idx">{done.includes(l.title)?<Check size={15}/>:String(idx+1).padStart(2,'0')}</span>
+            <span className="k-lrow-thumb"><img src={BASE+'/lessons/'+(lessonIdByTitle[l.title]||'')+'.webp'} alt="" width={1200} height={675} loading="lazy" decoding="async"/></span>
             <span className="k-lrow-txt"><b>{l.title}</b><small>{l.topic}</small></span>
             <span className="k-lrow-meta">{arNum(l.minutes)} د</span>
             {!unlocked?<Lock size={14} className="lock"/>:<ChevronLeft size={15}/>}

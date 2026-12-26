@@ -50,18 +50,18 @@
 .k-lrow-txt{flex:1 1 auto;min-width:0}
 .k-lrow-txt b{display:block;font-size:12px;font-weight:600}
 .k-lrow-txt small{display:block;font-size:11px;color:var(--muted)}
-.k-lrow-meta{font:600 11px Inter;color:#70757f;flex:0 0 auto}
+.k-lrow-meta{font:600 11px Inter;color:#676a74;flex:0 0 auto}
 .k-lrow-tools{display:flex;gap:5px;flex:0 0 auto}
 .k-tool{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--surface);
-  border-radius:9px;padding:5px 7px;font-size:11px;color:#687389;text-decoration:none;font-family:inherit;cursor:pointer}
+  border-radius:9px;padding:5px 7px;font-size:11px;color:#606a7e;text-decoration:none;font-family:inherit;cursor:pointer}
 .k-tool.done{border-color:#bfe9db;color:#17906f;background:#f2fdf9}
 .k-unlock{display:flex;align-items:center;gap:7px;background:#f8f8fc;border-radius:11px;padding:9px 11px;
-  font-size:11px;color:#6c7587;margin-top:8px}
+  font-size:11px;color:#636a7c;margin-top:8px}
 
 /* ---------- المفردات ---------- */
 .k-chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
 .k-chips button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;
-  font-family:inherit;font-size:11px;color:#6c7588;cursor:pointer;transition:all .2s cubic-bezier(.2,.7,.3,1)}
+  font-family:inherit;font-size:11px;color:#636a7c;cursor:pointer;transition:all .2s cubic-bezier(.2,.7,.3,1)}
 .k-chips button b{margin-inline-start:4px;font:700 11px Inter}
 .k-chips button.active{background:var(--soft);border-color:#e2dfff;color:var(--primary);font-weight:600}
 .k-flash{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;
@@ -69,11 +69,11 @@
   box-shadow:0 10px 30px rgba(30,40,80,.055);cursor:pointer;transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s}
 @media (hover:hover){.k-flash:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(30,40,80,.10)}}
 .k-flash-top{position:absolute;inset-inline:20px;top:16px;display:flex;justify-content:space-between;
-  font-size:11px;color:#70757f}
+  font-size:11px;color:#676a74}
 .k-flash-word{font:700 36px Inter,sans-serif;color:#242b41;direction:ltr;margin:8px 0 6px}
 .k-flash-ex{font:500 13px Inter;color:#59637a;direction:ltr;margin:6px 0 2px}
-.k-flash-ar{font-size:11.5px;color:#6f7584;margin:0}
-.k-flash-hint{font-size:11px;color:#70757d;margin-top:14px}
+.k-flash-ar{font-size:11.5px;color:#656b78;margin:0}
+.k-flash-hint{font-size:11px;color:#676a72;margin-top:14px}
 .k-audio{margin-top:14px;border:1px solid #e6e4fb;background:#f8f7ff;color:#5a51d2;border-radius:10px;
   padding:8px 13px;font-family:inherit;font-size:11px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .k-review-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
@@ -89,7 +89,7 @@
 /* ---------- الفيديوهات ---------- */
 .k-videos .video-series{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
 .k-videos .video-series .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;
-  padding:6px 12px;font-family:inherit;font-size:11px;color:#6c7588;cursor:pointer}
+  padding:6px 12px;font-family:inherit;font-size:11px;color:#636a7c;cursor:pointer}
 .k-videos .video-series .chip.active{background:var(--soft);border-color:#e2dfff;color:var(--primary);font-weight:600}
 .k-videos .video-series-note{font-size:11px;color:var(--muted);margin:0 0 14px;line-height:1.7}
 .k-videos .video-list{display:grid;gap:12px}
@@ -270,7 +270,7 @@
 /* مشغّل البودكاست: حالة تحميل واضحة، وبديل لو الصوت ما اشتغلش */
 .k-pods .pod-spin{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;display:block;animation:pod-spin .8s linear infinite}
 @keyframes pod-spin{to{transform:rotate(360deg)}}
-.k-pods .pod-fallback{display:block;margin:8px 0 0;font-size:11px;color:#b4543a;background:#fdf1ee;border:1px solid #f6d6cd;border-radius:10px;padding:8px 10px;text-align:center}
+.k-pods .pod-fallback{display:block;margin:8px 0 0;font-size:11px;color:#ab5037;background:#fdf1ee;border:1px solid #f6d6cd;border-radius:10px;padding:8px 10px;text-align:center}
 
 /* ===== درجة النطق كلمة بكلمة ===== */
 .pron{margin:12px 0 4px;text-align:start}

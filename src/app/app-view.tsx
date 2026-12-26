@@ -716,6 +716,7 @@ function LessonModal({title,content,fill,onFinish,speak}:{title:string;content?:
   return <div className="lesson-modal ls">
     <div className="lesson-modal-top"><span className="tag">درس تفاعلي · {lvl}</span><span className="lesson-top-end">{data.id&&<a className={'pdf-chip'+(offlinePdfIds.includes('pdf:'+data.id)?' saved':'')} href={IS_APP?(IS_APP?BASE+'/pdfviewer/index.html?f=':BASE+'/pdfviewer/?f=')+encodeURIComponent(mediaUrl('pdf',data.id+'.pdf'))+'&t='+encodeURIComponent(title):BASE+'/pdf/'+data.id+'.pdf'} {...(IS_APP?{}:{download:true})}>{offlinePdfIds.includes('pdf:'+data.id)?'PDF ✓':'PDF'}</a>}{IS_APP&&offlinePdfIds.includes('pdf:'+data.id)&&<button className="pdf-del" title="احذف تحميل الـPDF" onClick={async()=>{try{await removeOffline('pdf:'+data.id)}catch{}finally{refreshOffline()}}}>×</button>}<span dir="ltr">{arNum(step+1)} / {arNum(data.steps.length)}</span></span></div>
     <div className="lesson-progress"><i style={{width:((step+1)/data.steps.length*100)+'%'}}/></div>
+    {step===0&&lessonIdByTitle[title]?<figure className="ls-cover"><img src={BASE+'/lessons/'+lessonIdByTitle[title]+'.webp'} alt={'صورة الدرس: '+title} width={1200} height={675} loading="eager" decoding="async"/></figure>:null}
     <LessonPodcast lesson={title}/>
     <div className="ls-banner">
       <div className="ls-banner-txt"><h2>{st.title}</h2><p>{data.goal}</p></div>

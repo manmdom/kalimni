@@ -13,3 +13,11 @@
 
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
+
+/icons/*.png
+  Content-Type: image/png
+
+/_headers
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store

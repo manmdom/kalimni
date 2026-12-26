@@ -56,7 +56,7 @@ async function readAudio(request) {
     if (!b64) return { error: ['bad-audio', 'ما وصلناش صوت في الطلب.'] };
     // 4MB من الصوت ≈ 5.4MB base64
     if (b64.length > MAX_BYTES * 1.4) return { error: ['too-big', 'التسجيل طويل. سجّل جملة قصيرة.'] };
-    return { base64: b64 };
+    return { base64: b64, bytes: () => { const bin = atob(b64); const out = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; } };
   }
   if (!type.startsWith('audio/') && !type.startsWith('video/') && !type.includes('octet-stream')) {
     return { error: ['bad-type', 'الطلب لازم يكون صوت.'] };
@@ -64,7 +64,8 @@ async function readAudio(request) {
   const buf = await request.arrayBuffer();
   if (!buf || !buf.byteLength) return { error: ['bad-audio', 'التسجيل فاضي.'] };
   if (buf.byteLength > MAX_BYTES) return { error: ['too-big', 'التسجيل طويل. سجّل جملة قصيرة.'] };
-  return { base64: toBase64(new Uint8Array(buf)) };
+  const bytes = new Uint8Array(buf);
+  return { base64: toBase64(bytes), bytes: () => bytes };
 }
 
 function tidyWords(raw) {
@@ -79,19 +80,27 @@ function tidyWords(raw) {
     .slice(0, 400);
 }
 
-async function runModel(env, model, base64) {
-  const input = {
-    audio: base64,
-    task: 'transcribe',
-    language: 'en',
-    // الجمل قصيرة: نقصّوا الهلوسة على السكوت والملفات الفاضية
-    vad_filter: true,
-    condition_on_previous_text: false,
-  };
+// turbo ياخذ الصوت base64، والنسخة العادية تاخذ مصفوفة بايتات — كل واحد شكل إدخال مختلف.
+const isTurbo = (model) => /turbo/i.test(model);
+
+async function runModel(env, model, audio) {
+  const input = isTurbo(model)
+    ? {
+        audio: audio.base64,
+        task: 'transcribe',
+        language: 'en',
+        // الجمل قصيرة: نقصّوا الهلوسة على السكوت والملفات الفاضية
+        vad_filter: true,
+        condition_on_previous_text: false,
+      }
+    : { audio: Array.from(audio.bytes()), task: 'transcribe', language: 'en' };
   const out = await env.AI.run(model, input);
   if (!out || typeof out !== 'object') return { error: ['empty', 'ما رجعش نص.'] };
   const text = String(out.text || '').trim();
-  return { text, words: tidyWords(out.words || (out.transcription_info && out.transcription_info.words)), model };
+  // turbo يرجع الكلمات جوّا segments[].words، والعادي يرجعها في words فوق.
+  const segWords = Array.isArray(out.segments) ? out.segments.flatMap((s) => (s && Array.isArray(s.words) ? s.words : [])) : [];
+  const words = out.words && out.words.length ? out.words : segWords.length ? segWords : (out.transcription_info && out.transcription_info.words);
+  return { text, words: tidyWords(words), model };
 }
 
 export default {
@@ -110,7 +119,7 @@ export default {
     let lastError = null;
     for (const model of models) {
       try {
-        const out = await runModel(env, model, audio.base64);
+        const out = await runModel(env, model, audio);
         if (out.error) { lastError = out.error; continue; }
         return json({ ok: true, data: { text: out.text, words: out.words, model: out.model } }, 200, origin);
       } catch (e) {

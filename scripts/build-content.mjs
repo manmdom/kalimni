@@ -209,7 +209,13 @@ function homeworkFor(l, li, lv) {
   const usable = (e) => !hasToken(e.en) && !hasToken(e.ar) && !NOTE_AR.test(e.ar) && !/[—–\/]/.test(e.en) && sentenceLike(e.en);
 
   const own = l.steps.flatMap((st) => st.examples.map((e) => ({ en: e.en, ar: e.ar, note: st.note })));
-  const extra = (l.words || []).map((w) => ({ en: w.example, ar: w.exAr, note: `«${w.en}» = ${w.ar}` }));
+  // A homework question may only use a sentence the learner actually meets in the lesson: its
+  // examples, its dialogue or its listening text. A word's own example sentence (w.example) is
+  // rendered nowhere in the app — the lesson shows the word and its meaning only — so a question
+  // built on it asked about a sentence the learner never saw (audit, 27 Dec 2026).
+  const extra = ((l.dialogue || {}).lines || [])
+    .map((ln) => ({ en: ln[0], ar: ln[1], note: (l.dialogue && l.dialogue.desc) || l.goal }))
+    .concat(l.listening && l.listening.en ? [{ en: l.listening.en, ar: l.listening.ar, note: 'من نص السماع في الدرس.' }] : []);
   const ownPool = own.filter(usable);
   const extraPool = extra.filter(usable);
   const allPool = ownPool.concat(extraPool);
@@ -298,17 +304,34 @@ function homeworkFor(l, li, lv) {
 
   const items = [];
   const add = (item) => { if (item) items.push(item); };
+  // Ordering and gapping need a short sentence: a two-sentence listening line or a long dialogue
+  // turn makes an unreadable pile of words at A0/A1.
+  const orderable = (e) => wc(e.en) >= 3 && wc(e.en) <= 10;
+  const gapable = (e) => wc(e.en) >= 4 && wc(e.en) <= 10;
   add(meaningItem(take(() => true, 'q1'), 'q1'));
-  add(orderItem(take((e) => wc(e.en) >= 3, 'q2'), 'q2'));
-  add(fillItem(take((e) => wc(e.en) >= 4, 'q3'), 'q3'));
+  add(orderItem(take(orderable, 'q2'), 'q2'));
+  add(fillItem(take(gapable, 'q3'), 'q3'));
   add(sayItem(take(() => true, 'q4'), 'q4'));
-  add(orderItem(take((e) => wc(e.en) >= 3, 'q5'), 'q5'));
-  add(fillItem(take((e) => wc(e.en) >= 4, 'q6'), 'q6'));
+  add(orderItem(take(orderable, 'q5'), 'q5'));
+  add(fillItem(take(gapable, 'q6'), 'q6'));
   add(sayItem(take(() => true, 'q7'), 'q7'));
   let k = 0;
   while (items.length < 5 && k < 12) {
     k += 1;
     add(items.length % 2 === 0 ? meaningItem(take(() => true, 'top' + k), 'top' + k) : sayItem(take(() => true, 'top' + k), 'top' + k));
+  }
+  // A lesson whose examples are single letters or word pairs (the A0 phonics lessons) has no
+  // sentence to order or gap, so it can end up under the five items the pass mark needs. Its own
+  // word list is on screen in the lesson, so word-meaning items keep the homework answerable and
+  // passable without reaching outside the lesson.
+  const wordPool = (l.words || []).filter((w) => w.en && w.ar);
+  let wi = 0;
+  while (items.length < 5 && wi < wordPool.length) {
+    const w = wordPool[wi++];
+    const others = wordPool.filter((x) => key(x.ar) !== key(w.ar)).map((x) => x.ar);
+    const options = shuffle([w.ar, ...shuffle(others, saltOf('w' + wi)).slice(0, 2)], saltOf('wo' + wi));
+    if (options.length < 3) continue;
+    add({ type: 'choice', prompt: 'شن معنى هذه الكلمة؟', sentence: w.en, options, answer: w.ar, why: `كلمة من درس «${l.title}»: «${w.en}» = ${w.ar}.` });
   }
   return items;
 }

@@ -4491,14 +4491,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "It's ___ past seven",
+   "sentence": "My birthday is on 12 ___",
    "options": [
-    "It's",
-    "quarter",
-    "past"
+    "is",
+    "September",
+    "12"
    ],
-   "answer": "quarter",
-   "why": "الجملة كاملة: «It's quarter past seven» — الساعة سبعة والربع. o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تتقرا أسهل: seven thirty."
+   "answer": "September",
+   "why": "الجملة كاملة: «My birthday is on 12 September» — عيد ميلادي في 12 سبتمبر. التاريخ يتكتب: 20 December 2026، ويتقرا the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
   },
   {
    "type": "choice",
@@ -4526,25 +4526,25 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "My birthday is on 12 ___",
+   "sentence": "It's a ___ past seven",
    "options": [
-    "birthday",
-    "September",
-    "is"
+    "a",
+    "quarter",
+    "past"
    ],
-   "answer": "September",
-   "why": "الجملة كاملة: «My birthday is on 12 September» — عيد ميلادي في 12 سبتمبر. التاريخ يتكتب: 20 December 2026، ويتقرا the twentieth of December. الأيام والشهور بحرف كبير، ونستخدم on مع التاريخ."
+   "answer": "quarter",
+   "why": "الجملة كاملة: «It's a quarter past seven» — الساعة سبع وربع. o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تتقرا أسهل: seven thirty."
   },
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "الساعة سبع وربع.",
+   "sentence": "الساعة سبعة بالضبط.",
    "options": [
-    "It's quarter past seven.",
-    "It's a quarter past seven.",
+    "It's half past seven.",
+    "It's seven o'clock.",
     "My birthday is on 12 September."
    ],
-   "answer": "It's a quarter past seven.",
+   "answer": "It's seven o'clock.",
    "why": "o'clock للساعة بالضبط، half past للنص، quarter past للربع بعد الساعة، quarter to للربع إلا الساعة. كلها مع الساعة الرقمية تتقرا أسهل: seven thirty."
   }
  ],
@@ -8232,14 +8232,13 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "for",
-    "been",
     "ill",
-    "three",
-    "days",
-    "She's"
+    "since",
+    "been",
+    "She's",
+    "Monday"
    ],
-   "answer": "She's been ill for three days",
+   "answer": "She's been ill since Monday",
    "why": "since + نقطة بداية في الزمن: 2021, Monday, I was a child. مع المضارع التام."
   },
   {
@@ -8282,14 +8281,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "I ___ here two years ago",
+   "sentence": "___ known each other for ten years",
    "options": [
-    "here",
-    "years",
-    "moved"
+    "each",
+    "other",
+    "We've"
    ],
-   "answer": "moved",
-   "why": "الجملة كاملة: «I moved here two years ago» — انتقلت هنا قبل سنتين. ago مع الماضي البسيط، ومعناها «قبل»: two years ago. ما تجيش مع المضارع التام."
+   "answer": "We've",
+   "why": "الجملة كاملة: «We've known each other for ten years» — نعرفوا بعضنا عشر سنين. for + طول المدة: three years, two months, a week. المدة مستمرة لحد توا مع المضارع التام."
   },
   {
    "type": "choice",
@@ -8492,7 +8491,7 @@
    "prompt": "شن معنى هذه الجملة؟",
    "sentence": "If you study, you'll pass.",
    "options": [
-    "لو كنت مكانك، ناخذ الوظيفة.",
+    "لو حصلت فرصة، نكلمك.",
     "كنت نسافر ونتعلم إسباني.",
     "لو تقرا، تنجح."
    ],
@@ -8519,14 +8518,14 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "If I ___ you, I'd take the job",
+   "sentence": "If I get a ___ I'll call you",
    "options": [
     "I",
-    "I'd",
-    "were"
+    "a",
+    "chance"
    ],
-   "answer": "were",
-   "why": "الجملة كاملة: «If I were you, I'd take the job» — لو كنت مكانك، ناخذ الوظيفة. الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
+   "answer": "chance",
+   "why": "الجملة كاملة: «If I get a chance, I'll call you» — لو حصلت فرصة، نكلمك. الشرط الأول: if + حاضر بسيط، والنتيجة will. احتمال حقيقي في المستقبل."
   },
   {
    "type": "choice",
@@ -8902,9 +8901,9 @@
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "ممنوع توقف هنا.",
    "options": [
-    "She doesn't have to pay.",
+    "No, you don't have to, but you can if you want.",
     "You mustn't park here.",
-    "You must show your ID at the gate, but you don't have to pay again."
+    "We have to wear a uniform at work."
    ],
    "answer": "You mustn't park here.",
    "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
@@ -8913,27 +8912,26 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "aren't",
+    "doesn't",
     "to",
-    "allowed",
-    "inside",
-    "You",
-    "smoke"
+    "have",
+    "pay",
+    "She"
    ],
-   "answer": "You aren't allowed to smoke inside",
-   "why": "be allowed to = مسموح. be supposed to = المفروض، توقّع أو قاعدة غير مكتوبة."
+   "answer": "She doesn't have to pay",
+   "why": "don't have to = مش ضروري. mustn't = ممنوع. الفرق كبير: الأول اختيار، الثاني منع."
   },
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "Are we ___ to bring our laptops",
+   "sentence": "You aren't ___ to smoke inside",
    "options": [
+    "aren't",
     "to",
-    "our",
-    "supposed"
+    "allowed"
    ],
-   "answer": "supposed",
-   "why": "الجملة كاملة: «Are we supposed to bring our laptops» — لازم نجيبوا لابتوباتنا. be allowed to = مسموح. be supposed to = المفروض، توقّع أو قاعدة غير مكتوبة."
+   "answer": "allowed",
+   "why": "الجملة كاملة: «You aren't allowed to smoke inside» — ممنوع تدخن في الداخل. be allowed to = مسموح. be supposed to = المفروض، توقّع أو قاعدة غير مكتوبة."
   },
   {
    "type": "choice",
@@ -9020,21 +9018,21 @@
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "She must have ___ the meeting",
+   "sentence": "You must be ___ after the trip",
    "options": [
-    "the",
-    "forgotten",
-    "meeting"
+    "after",
+    "hungry",
+    "must"
    ],
-   "answer": "forgotten",
-   "why": "الجملة كاملة: «She must have forgotten the meeting» — لازم تكون نسات الاجتماع. must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
+   "answer": "hungry",
+   "why": "الجملة كاملة: «You must be hungry after the trip» — لازم تكون جيعان بعد الرحلة. must للاستنتاج القوي من دليل واضح، ومعناها «لازم» بمعنى الاستنتاج مش الأمر."
   },
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
    "sentence": "ما يمكنش يكون في الشغل. هو في إجازة.",
    "options": [
-    "She must have forgotten the meeting.",
+    "You must be hungry after the trip.",
     "He can't be at work. He's on holiday.",
     "She might be in a meeting."
    ],
@@ -9418,13 +9416,13 @@
   {
    "type": "choice",
    "prompt": "شن معنى هذه الجملة؟",
-   "sentence": "English is spoken in many countries.",
+   "sentence": "The report should be sent today.",
    "options": [
     "الرسائل تكتبها المساعدة وتبعثها المدير.",
-    "الإنجليزية تتحكى في بلدان هلبا.",
+    "التقرير لازم يتبعت اليوم.",
     "التقرير كتبته سارة."
    ],
-   "answer": "الإنجليزية تتحكى في بلدان هلبا.",
+   "answer": "التقرير لازم يتبعت اليوم.",
    "why": "مع الأفعال الناقصة: will be + تصريف ثالث، must be + تصريف ثالث. الفاعل ما يهمش."
   },
   {
@@ -9608,59 +9606,24 @@
    "type": "order",
    "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
    "options": [
-    "expensive",
-    "for",
-    "too",
-    "us",
-    "It's"
-   ],
-   "answer": "It's too expensive for us",
-   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
-  },
-  {
-   "type": "fill",
-   "prompt": "كمّل الفراغ بالكلمة الصح.",
-   "sentence": "It was such a ___ film",
-   "options": [
-    "was",
     "boring",
-    "film"
+    "such",
+    "a",
+    "film",
+    "was",
+    "It"
    ],
-   "answer": "boring",
-   "why": "الجملة كاملة: «It was such a boring film» — كان فيلم ممل هلبا. so + صفة. such + (a/an) + صفة + اسم. الاثنين للشدة، بس التركيب يختلف."
-  },
-  {
-   "type": "choice",
-   "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "هذي القهوة حارة هلبا على الشرب.",
-   "options": [
-    "It was such a boring film.",
-    "The room is big enough for four people.",
-    "This coffee is too hot to drink."
-   ],
-   "answer": "This coffee is too hot to drink.",
-   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
-  },
-  {
-   "type": "order",
-   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
-   "options": [
-    "too",
-    "quickly",
-    "speaks",
-    "He"
-   ],
-   "answer": "He speaks too quickly",
-   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+   "answer": "It was such a boring film",
+   "why": "so + صفة. such + (a/an) + صفة + اسم. الاثنين للشدة، بس التركيب يختلف."
   },
   {
    "type": "fill",
    "prompt": "كمّل الفراغ بالكلمة الصح.",
    "sentence": "___ such nice people",
    "options": [
-    "people",
+    "nice",
     "They're",
-    "nice"
+    "such"
    ],
    "answer": "They're",
    "why": "الجملة كاملة: «They're such nice people» — هما ناس طيبين هلبا. so + صفة. such + (a/an) + صفة + اسم. الاثنين للشدة، بس التركيب يختلف."
@@ -9668,14 +9631,53 @@
   {
    "type": "choice",
    "prompt": "كيف تقول هذا بالإنجليزي؟",
-   "sentence": "الغرفة كبيرة كفاية لأربعة.",
+   "sentence": "غالية هلبا علينا.",
+   "options": [
+    "It was such a boring film.",
+    "The room is big enough for four people.",
+    "It's too expensive for us."
+   ],
+   "answer": "It's too expensive for us.",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+  },
+  {
+   "type": "order",
+   "prompt": "رتّب الكلمات لتكوين جملة صحيحة.",
+   "options": [
+    "coffee",
+    "too",
+    "drink",
+    "to",
+    "This",
+    "hot",
+    "is"
+   ],
+   "answer": "This coffee is too hot to drink",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
+  },
+  {
+   "type": "fill",
+   "prompt": "كمّل الفراغ بالكلمة الصح.",
+   "sentence": "The room is big ___ for four people",
+   "options": [
+    "is",
+    "enough",
+    "for"
+   ],
+   "answer": "enough",
+   "why": "الجملة كاملة: «The room is big enough for four people» — الغرفة كبيرة كفاية لأربعة. enough تجي بعد الصفة وقبل الاسم: big enough، enough time."
+  },
+  {
+   "type": "choice",
+   "prompt": "كيف تقول هذا بالإنجليزي؟",
+   "sentence": "يتكلم بسرعة هلبا.",
    "options": [
     "It's such a good price that I'd take it.",
     "This coffee is too hot to drink.",
-    "The room is big enough for four people."
+    "He speaks too quickly."
    ],
-   "answer": "The room is big enough for four people.",
-   "why": "enough تجي بعد الصفة وقبل الاسم: big enough، enough time."
+   "answer": "He speaks too quickly.",
+   "why": "too = أكثر من اللازم، ومعناها سلبي. too + صفة (+ to + مصدر)."
   }
  ],
  "أدوات التعريف": [

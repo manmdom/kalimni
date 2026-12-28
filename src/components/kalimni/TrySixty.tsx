@@ -200,7 +200,7 @@ export function TrySixty({speak, onClose, onStart}: {speak: (t: string) => void;
   };
 
   const share = async () => {
-    if (!card) return;
+    if (!card) { setShared('البطاقة مازالت تتحضّر — ثانية وحدة وعاود دوس «شارك».'); return; }
     const nav: any = navigator;
     const file = new File([card.blob], 'kalimni-60s.png', {type: 'image/png'});
     if (nav.canShare && nav.canShare({files: [file]})) {
@@ -286,8 +286,8 @@ export function TrySixty({speak, onClose, onStart}: {speak: (t: string) => void;
               <button className="kt-primary" onClick={() => goStep(2)}>
                 يلا نقولها <ArrowLeft size={17} />
               </button>
-              <button className="kt-skip" onClick={() => goStep(3)}>
-                تخطّى — ورى النتيجة
+              <button className="kt-skip" onClick={() => goStep(2)}>
+                تخطّى — كمّل بلا تسجيل
               </button>
             </div>
           </section>
@@ -386,7 +386,9 @@ export function TrySixty({speak, onClose, onStart}: {speak: (t: string) => void;
 
             <div className="kt-card">
               {cardBusy && <div className="kt-card-load">نحضّروا البطاقة…</div>}
-              {cardErr && <div className="kt-card-load err">{cardErr}</div>}
+              {cardErr && <div className="kt-card-load err">{cardErr}
+                <button className="kt-retry" onClick={buildCard}>عاود</button>
+              </div>}
               {card && !cardBusy && <img src={card.url} alt="بطاقة كَلِّمْني: الجملة والترجمة والـQR" />}
             </div>
 

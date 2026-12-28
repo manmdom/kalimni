@@ -45,6 +45,14 @@ def collect():
         if not name.endswith(".json"):
             continue
         lv = json.load(open(os.path.join(CONTENT, name), encoding="utf-8"))
+        # كلمات تدريب العتبة (intro.drill): المتعلم يدوس على كل كلمة ويسمعها لحالها،
+        # فكل كلمة لازم يكون لها ملفها، وإلا الزر ما يطلعش صوت.
+        intro = lv.get("intro") or {}
+        for w in (intro.get("drill") or []):
+            t = str((w or {}).get("word") or "").strip()
+            if t and "{{" not in t and t not in picked:
+                picked[t] = VOICES[0]
+                order.append(t)
         for lesson in lv["lessons"]:
             items = [lesson["sentence"]]
             for s in lesson["situations"]:

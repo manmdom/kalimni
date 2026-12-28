@@ -83,7 +83,7 @@ function wavFromFloat(samples: Float32Array, rate: number): Blob {
 function SayStep({target,ar,speak,onPass,onSkip,onWeak,lessonId,slot,heading}:{
   target:string;ar?:string;speak:(s:string)=>void;onPass:(t:Take)=>void;onSkip:()=>void;onWeak:(w:string[])=>void;lessonId:string;slot:string;heading:string;
 }){
-  const [state,setState]=useState<'ask'|'rec'|'checking'|'ready'>('ask');
+  const [state,setState]=useState<'ask'|'asking'|'rec'|'checking'|'ready'>('ask');
   const [take,setTake]=useState<Take|null>(null);
   const [tries,setTries]=useState(0);
   const [url,setUrl]=useState('');
@@ -152,6 +152,8 @@ function SayStep({target,ar,speak,onPass,onSkip,onWeak,lessonId,slot,heading}:{
   },[target]);
   const startRec=async()=>{
     setErr('');setTake(null);
+    // رد فوري: طلب إذن المايك ممكن ياخد ثواني أو يتعلّق — الزر ما يبقاش ساكت
+    setState('asking');
     try{
       const st=await navigator.mediaDevices.getUserMedia({audio:true});
       const mr=new MediaRecorder(st);
@@ -291,8 +293,8 @@ function SayStep({target,ar,speak,onPass,onSkip,onWeak,lessonId,slot,heading}:{
     <div className="jm-say-row">
       <button type="button" className="jm-listen" onClick={()=>speak(target)}><Volume2 size={16}/> اسمع الأصل</button>
       {state!=='rec'
-        ?<button type="button" className="jm-rec" onClick={()=>{if(engine==='none'){autoAfterDl.current=true;doDownload()}else startRec()}}>
-          <Mic size={16}/> {engine==='none'&&!cloudAvailable()?('نزّل التعرّف ('+MODEL_MB+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك')}</button>
+        ?<button type="button" className="jm-rec" aria-busy={state==='asking'} disabled={state==='asking'} onClick={()=>{if(engine==='none'){autoAfterDl.current=true;doDownload()}else startRec()}}>
+          <Mic size={16}/> {state==='asking'?'نستنّوا إذن المايك…':(engine==='none'&&!cloudAvailable()?('نزّل التعرّف ('+MODEL_MB+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك'))}</button>
         :<button type="button" className="jm-rec on" onClick={stopRec}><Square size={14}/> وقّف التسجيل</button>}
     </div>
     <p className="jm-say-opt">التسجيل اختياري — تقدر تسمع وتكرّر وتكمّل بلا تسجيل.</p>
@@ -454,6 +456,9 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
       {(built||full)&&<SayStep target={builtSentence} speak={speak} lessonId={lesson.id} slot="swap"
         heading="قول جملتك انت — نفس الفحص." onWeak={onWeak}
         onPass={()=>onDone()} onSkip={()=>onDone()}/>}
+      {!(built||full)&&<div className="jm-actions">
+        <button type="button" className="skip-btn full" onClick={()=>onDone()}>كمّل الدرس بلا تبديل <ArrowLeft size={16}/></button>
+      </div>}
     </div>}
 
     <div className="jm-dots">{steps.map((s,i)=><span key={s} className={i<=step?'on':''} title={s}/>)}</div>
@@ -462,6 +467,21 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
 
 // عتبة المستوى: شنو الحرف وشنو الصوت — تبان قبل الدرس الأول، ماشي درس
 function IntroCard({intro,speak,onStart}:{intro:any;speak:(s:string)=>void;onStart:()=>void}){
+  // كل كلمة في تدريب العتبة لها ملف صوتي خاص. قبل كذا كان الزر يبان كأنه ما يديرش حاجة
+  // لما الملف ناقص؛ توا فيه حالة تحميل، ورسالة واضحة لو الصوت ما اشتغلش.
+  const [wordState,setWordState]=useState<{w:string;st:'loading'|'error'}|null>(null);
+  const playWord=(word:string)=>{
+    const w=String(word||'').trim();
+    if(!w)return;
+    setWordState({w,st:'loading'});
+    try{
+      const a=new Audio(mediaUrl('audio',audioSlug(w)+'.mp3'));
+      a.onplaying=()=>setWordState(null);
+      a.onerror=()=>setWordState({w,st:'error'});
+      const pr:any=a.play();
+      if(pr&&typeof pr.catch==='function')pr.catch(()=>setWordState({w,st:'error'}));
+    }catch{setWordState({w,st:'error'})}
+  };
   return <div className="jm-intro">
     <span className="jm-intro-badge">{intro.badge}</span>
     <h2>{intro.title}</h2>
@@ -476,10 +496,15 @@ function IntroCard({intro,speak,onStart}:{intro:any;speak:(s:string)=>void;onSta
       <b>{intro.drillTitle}</b>
       <p>{intro.drillIntro}</p>
       <div className="jm-intro-words">
-        {intro.drill.map((w:any,i:number)=><button type="button" key={i} onClick={()=>speak(w.word)}>
-          <span dir="ltr">{w.word}</span><small>{w.ar}</small><Volume2 size={13}/>
+        {intro.drill.map((w:any,i:number)=><button type="button" key={i}
+          className={wordState&&wordState.w===w.word?'is-'+wordState.st:''}
+          aria-busy={!!(wordState&&wordState.w===w.word&&wordState.st==='loading')}
+          onClick={()=>playWord(w.word)}>
+          <span dir="ltr">{w.word}</span><small>{w.ar}</small>
+          {wordState&&wordState.w===w.word&&wordState.st==='loading'?<span aria-hidden="true">…</span>:<Volume2 size={13}/>}
         </button>)}
       </div>
+      {wordState&&wordState.st==='error'&&<p className="jm-err" role="alert">صوت «{wordState.w}» ما اشتغلش. دوس مرة ثانية — ولو بقى، عاود تحميل الصفحة.</p>}
     </div>
     <p className="jm-intro-rule">{intro.rule}</p>
     <button type="button" className="primary-btn full" onClick={onStart}>{intro.cta} <ArrowLeft size={16}/></button>
@@ -512,7 +537,14 @@ export function JomalTrack({speak,onAward}:{speak:(s:string)=>void;onAward?:()=>
   const [showNote,setShowNote]=useState(false);
   const [introSeen,setIntroSeen]=useState<string[]>([]);
   const [showIntro,setShowIntro]=useState(false);
-  useEffect(()=>{setDone(load<string[]>(KEY_DONE,[]));setWeak(load<Record<string,number>>(KEY_WEAK,{}));setIntroSeen(load<string[]>(KEY_INTRO,[]))},[]);
+  useEffect(()=>{
+    const reload=()=>{setDone(load<string[]>(KEY_DONE,[]));setWeak(load<Record<string,number>>(KEY_WEAK,{}));setIntroSeen(load<string[]>(KEY_INTRO,[]))};
+    reload();
+    // المزامنة تكتب تقدّم مسار الجمل في localStorage بعد الدمج: نعاود نقراه بلا إعادة تحميل
+    window.addEventListener('kalimni:jomal',reload);
+    window.addEventListener('storage',reload);
+    return ()=>{window.removeEventListener('kalimni:jomal',reload);window.removeEventListener('storage',reload)};
+  },[]);
   useEffect(()=>{setShowIntro(!!level.intro&&!introSeen.includes(level.id))},[levelId,introSeen]);
   const dismissIntro=()=>{setShowIntro(false);setIntroSeen(prev=>{const n=prev.includes(level.id)?prev:[...prev,level.id];save(KEY_INTRO,n);return n})};
   const markDone=(id:string)=>{

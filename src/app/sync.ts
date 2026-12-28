@@ -16,10 +16,43 @@ const swapKeys = (o: any, map: Record<string, string>, re: RegExp) => {
 };
 const MAP_FIELDS = ['hw', 'reviewDue'];
 
+// «مسار الجمل» بيحفظ تقدّمه في مفاتيح localStorage خاصة بيه (ماشي في حالة التطبيق)،
+// فالمزامنة كانت بتفوتها. نقراه ونكتبوه هنا، وندمجوه بالاتحاد/الأكبر مثل باقي التقدّم.
+const JOMAL_DONE = 'kalimni:v1:jomal-done';
+const JOMAL_WEAK = 'kalimni:v1:jomal-weak';
+const JOMAL_INTRO = 'kalimni:v1:jomal-intro';
+const jlist = (v: any) => Array.isArray(v) ? Array.from(new Set(v.filter((x: any) => typeof x === 'string'))) : [];
+export function readJomal() {
+  try {
+    return {
+      done: jlist(JSON.parse(localStorage.getItem(JOMAL_DONE) || '[]')),
+      weak: (JSON.parse(localStorage.getItem(JOMAL_WEAK) || '{}') || {}),
+      intro: jlist(JSON.parse(localStorage.getItem(JOMAL_INTRO) || '[]')),
+    };
+  } catch { return { done: [], weak: {}, intro: [] }; }
+}
+export function writeJomal(j: any) {
+  try {
+    localStorage.setItem(JOMAL_DONE, JSON.stringify(jlist(j && j.done)));
+    localStorage.setItem(JOMAL_WEAK, JSON.stringify((j && j.weak) || {}));
+    localStorage.setItem(JOMAL_INTRO, JSON.stringify(jlist(j && j.intro)));
+    // الشاشة المفتوحة تعاود تقرا من التخزين فورًا، بلا ما تحتاج إعادة تحميل
+    try { window.dispatchEvent(new Event('kalimni:jomal')); } catch {}
+  } catch {}
+}
+const mergeJomal = (a: any, b: any) => {
+  const A = a || {}, B = b || {};
+  const weak: Record<string, number> = { ...(A.weak || {}) };
+  for (const k of Object.keys(B.weak || {})) weak[k] = Math.max(num(weak[k]), num(B.weak[k]));
+  return { done: uni(A.done, B.done), intro: uni(A.intro, B.intro), weak };
+};
+
 export function pickProgress(s: any) {
   const o: any = {};
   for (const k of SYNC_FIELDS) if (s && s[k] !== undefined) o[k] = s[k];
   for (const k of MAP_FIELDS) if (o[k]) o[k] = swapKeys(o[k], KEY_OUT, OUT_RE);
+  const jm = readJomal();
+  o.jomal = { done: jm.done, intro: jm.intro, weak: swapKeys(jm.weak, KEY_OUT, OUT_RE) };
   return o;
 }
 
@@ -27,6 +60,7 @@ export function pickProgress(s: any) {
 export function readProgress(doc: any) {
   const o: any = { ...(doc || {}) };
   for (const k of MAP_FIELDS) if (o[k]) o[k] = swapKeys(o[k], KEY_IN, IN_RE);
+  if (o.jomal) o.jomal = { ...o.jomal, weak: swapKeys(o.jomal.weak, KEY_IN, IN_RE) };
   return o;
 }
 
@@ -66,6 +100,7 @@ export function mergeProgress(local: any, remote: any) {
   out.dailyDay = l.dailyDay || r.dailyDay || '';
   out.goalMin = l.goalMin || r.goalMin || 20;
   out.introDone = !!(l.introDone || r.introDone);
+  out.jomal = mergeJomal(l.jomal, r.jomal);
   return out;
 }
 
@@ -97,7 +132,7 @@ export async function startSync(fb: any, uid: string, getLocal: () => any, apply
     if (snap && snap.exists) {
       const remote = readProgress(snap.data() || {});
       const merged = mergeProgress(getLocal(), remote);
-      if (sig(merged) !== sig(getLocal())) { applying = true; applyRemote(merged); setTimeout(() => { applying = false; }, 400); }
+      if (sig(merged) !== sig(getLocal())) { applying = true; writeJomal(merged.jomal); applyRemote(merged); setTimeout(() => { applying = false; }, 400); }
       if (sig(merged) !== sig(remote)) await write(merged);
       else status('ok', Date.now());
     } else {
@@ -126,6 +161,7 @@ export async function startSync(fb: any, uid: string, getLocal: () => any, apply
     const merged = mergeProgress(local, remote);
     if (sig(merged) !== sig(local)) {
       applying = true;
+      writeJomal(merged.jomal);
       applyRemote(merged);
       setTimeout(() => { applying = false; }, 400);
     }

@@ -1433,7 +1433,7 @@ function YouTubePlayer({id,capMode,onCap,onTime,children}:{id:string;capMode?:'o
   const tick=useRef<any>(null);
   const onTimeRef=useRef(onTime);onTimeRef.current=onTime;
   useEffect(()=>{
-    // وقت المشغّل من رسائل infoDelivery تاع IFrame API (أدق من الاستقصاء)
+    // وقت المشغّل من رسائل infoDelivery متاع IFrame API (أدق من الاستقصاء)
     const onMsg=(e:MessageEvent)=>{
       const f=host.current&&host.current.querySelector('iframe');
       if(!f||e.source!==f.contentWindow)return;

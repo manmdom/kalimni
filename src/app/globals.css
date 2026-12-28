@@ -1940,3 +1940,8 @@ body.nav-lock{overflow:hidden}
   .modal-backdrop{overflow-y:auto;-webkit-overflow-scrolling:touch}
   .modal{max-height:calc(100dvh - 24px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 }
+
+/* بوابة الاسم: الزر يبان «مطفي» بوضوح قبل ما يتكتب الاسم، وأساسي قوي بعدها */
+.name-gate-card .primary-btn{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(81,69,216,.28)}
+.name-gate-card .primary-btn[disabled]{opacity:1;background:#e7e4f8;color:#8d88b8;box-shadow:none;cursor:not-allowed}
+.name-gate-card .primary-btn:not([disabled]){opacity:1}

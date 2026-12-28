@@ -457,7 +457,7 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
         heading="قول جملتك انت — نفس الفحص." onWeak={onWeak}
         onPass={()=>onDone()} onSkip={()=>onDone()}/>}
       {!(built||full)&&<div className="jm-actions">
-        <button type="button" className="skip-btn full" onClick={()=>onDone()}>كمّل الدرس بلا تبديل <ArrowLeft size={16}/></button>
+        <button type="button" className="primary-btn full" onClick={()=>onDone()}>كمّل الدرس بلا تبديل <ArrowLeft size={16}/></button>
       </div>}
     </div>}
 

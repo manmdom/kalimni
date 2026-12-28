@@ -2191,7 +2191,7 @@ export const templateLevels: TemplateLevel[] = [
    {
     "id": "a1-21",
     "title": "في التاكسي",
-    "frame": "Take me to ___ , please.",
+    "frame": "Take me to ___, please.",
     "sentence": "Take me to this address, please.",
     "ar": "ودّيني لهذا العنوان، لو سمحت.",
     "why": "أول جملة تقولها للسواق. تشير على العنوان ولا تحط اسم المكان في الفراغ: the airport، this hotel، the market.",
@@ -2324,7 +2324,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Let's meet at seven.",
       "them": "Seven is fine.",
       "arYou": "نتلاقاو الساعة سبعة.",
-      "arThem": "سبعة مليحة."
+      "arThem": "سبعة تمام."
      },
      {
       "where": "مع صاحبك",
@@ -2494,7 +2494,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في التلفون",
       "you": "Can you say that again, more slowly?",
       "them": "I said: the bus leaves at six.",
-      "arYou": "تعاودها، بشوية بطء؟",
+      "arYou": "تعاودها، بشوية؟",
       "arThem": "قلت: الحافلة تنطلق الساعة ستة."
      },
      {
@@ -2508,7 +2508,7 @@ export const templateLevels: TemplateLevel[] = [
     "swaps": [
      {
       "en": "Can you say that again, more slowly?",
-      "ar": "تعاودها بشوية بطء؟"
+      "ar": "تعاودها بشوية؟"
      },
      {
       "en": "Sorry, can you say the price again?",
@@ -2533,9 +2533,9 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "where": "مع صاحبك",
-      "you": "How do you say 'مفتاح' in English?",
+      "you": "How do you say it in English?",
       "them": "Key. K-E-Y.",
-      "arYou": "كيف تنقال «مفتاح» بالإنجليزي؟",
+      "arYou": "كيف تنقال بالإنجليزي؟",
       "arThem": "Key. كي-إي-واي."
      },
      {
@@ -2621,7 +2621,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "نبي بأدب: I'd like",
-     "body": "«I'd like» = نبي، بس مؤدبة. بعدها تحط الاسم: I'd like a coffee. ولو تبي فعل، تقول I want to + فعل.",
+     "body": "«I'd like» = نبي، بس مؤدبة. بعدها تحط الاسم: I'd like a coffee. ",
      "lessons": [
       "a1-11"
      ]

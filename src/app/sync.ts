@@ -55,7 +55,11 @@ export function mergeProgress(local: any, remote: any) {
   out.hw = { ...(r.hw || {}), ...(l.hw || {}) };
   out.reviewDue = { ...(r.reviewDue || {}), ...(l.reviewDue || {}) };
   out.weekLog = { ...(r.weekLog || {}), ...(l.weekLog || {}) };
-  out.name = l.name && l.name !== 'صديقي' ? l.name : (r.name || l.name || 'صديقي');
+  // the name on the account wins: a device that just asked "what should we call you?"
+  // must not overwrite the name the learner already has on the other device.
+  const rName = r.name && r.name !== 'صديقي' ? r.name : '';
+  const lName = l.name && l.name !== 'صديقي' ? l.name : '';
+  out.name = rName || lName || l.name || r.name || 'صديقي';
   out.avatar = l.avatar || r.avatar || '';
   out.certName = l.certName || r.certName || '';
   out.lastDay = l.lastDay || r.lastDay || '';

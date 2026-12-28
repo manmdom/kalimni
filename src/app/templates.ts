@@ -4005,7 +4005,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm used to getting up early.",
       "them": "I'm not, at all.",
       "arYou": "متعوّد نفيق بكري.",
-      "arThem": "أنا لا، أبداً."
+      "arThem": "أنا لا، بالمرة."
      },
      {
       "where": "في السفر",
@@ -4169,7 +4169,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm thinking about changing my job.",
       "them": "Really? Why?",
       "arYou": "قاعد نفكّر نبدّل شغلي.",
-      "arThem": "بجد؟ علاش؟"
+      "arThem": "صح؟ علاش؟"
      },
      {
       "where": "في الشغل",
@@ -4448,39 +4448,39 @@ export const templateLevels: TemplateLevel[] = [
     "title": "حوّلني على",
     "frame": "Could you put me through to ___?",
     "sentence": "Could you put me through to Mr. Ali?",
-    "ar": "تنجّم تحوّلني على السيد علي؟",
+    "ar": "تقدر تحوّلني على السيد علي؟",
     "why": "في التلفون بس. «put me through to» = حوّل المكالمة على شخص. تحط الاسم في الفراغ.",
     "situations": [
      {
       "where": "في التلفون",
       "you": "Could you put me through to Mr. Ali?",
       "them": "One moment, please.",
-      "arYou": "تنجّم تحوّلني على السيد علي؟",
+      "arYou": "تقدر تحوّلني على السيد علي؟",
       "arThem": "لحظة، سمحنا."
      },
      {
       "where": "في شركة",
       "you": "Could you put me through to the manager?",
       "them": "He's not available.",
-      "arYou": "تنجّم تحوّلني على المدير؟",
+      "arYou": "تقدر تحوّلني على المدير؟",
       "arThem": "ماشي موجود."
      },
      {
       "where": "في البنك",
       "you": "Could you put me through to accounts?",
       "them": "Hold on, please.",
-      "arYou": "تنجّم تحوّلني على قسم الحسابات؟",
+      "arYou": "تقدر تحوّلني على قسم الحسابات؟",
       "arThem": "استنى، سمحنا."
      }
     ],
     "swaps": [
      {
       "en": "Could you put me through to the manager?",
-      "ar": "تنجّم تحوّلني على المدير؟"
+      "ar": "تقدر تحوّلني على المدير؟"
      },
      {
       "en": "Could you put me through to accounts?",
-      "ar": "تنجّم تحوّلني على قسم الحسابات؟"
+      "ar": "تقدر تحوّلني على قسم الحسابات؟"
      }
     ]
    },
@@ -4880,7 +4880,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That's not what I asked for in the email.",
       "them": "I'll redo it.",
       "arYou": "ماشي هذا اللي طلبته في الإيميل.",
-      "arThem": "نعاود نعملو."
+      "arThem": "نعاود نديرو."
      }
     ],
     "swaps": [
@@ -4920,7 +4920,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في السفر",
       "you": "If I had a car, I'd drive there.",
       "them": "It's a long way.",
-      "arYou": "لو عندي كرهبة، كنت نسوق لها.",
+      "arYou": "لو عندي عربية، كنت نسوقها.",
       "arThem": "الطريق بعيد."
      }
     ],
@@ -4931,7 +4931,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "If I had a car, I'd drive there.",
-      "ar": "لو عندي كرهبة، كنت نسوق لها."
+      "ar": "لو عندي عربية، كنت نسوقها."
      }
     ]
    },
@@ -5003,7 +5003,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm looking forward to working with you.",
       "them": "Same here.",
       "arYou": "متشوّق نخدم معاك.",
-      "arThem": "وأنا كذلك."
+      "arThem": "وأنا حتى."
      }
     ],
     "swaps": [
@@ -5022,14 +5022,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "كي وصلت",
     "frame": "By the time I arrived, it had already ___.",
     "sentence": "By the time I arrived, it had already finished.",
-    "ar": "كي وصلت، كان خلّص من قبل.",
+    "ar": "كي وصلت، كان كمّل من قبل.",
     "why": "«By the time» = كي/قبل ما. الحدث الأول في الماضي التام «had finished»، والثاني في الماضي البسيط «arrived».",
     "situations": [
      {
       "where": "في السينما",
       "you": "By the time I arrived, it had already finished.",
       "them": "That's a pity.",
-      "arYou": "كي وصلت، كان خلّص من قبل.",
+      "arYou": "كي وصلت، كان كمّل من قبل.",
       "arThem": "خسارة."
      },
      {
@@ -5153,7 +5153,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That's exactly what I mean.",
       "them": "Then we agree.",
       "arYou": "بالضبط هذا اللي نقصد.",
-      "arThem": "إذاً متفقين."
+      "arThem": "يعني متفقين."
      },
      {
       "where": "مع صاحبك",
@@ -5234,7 +5234,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "الماضي التام: had + التصريف الثالث",
-     "body": "«By the time I arrived, it had already finished». الحاجة اللي خلّصت قبل وصلتك تاخد had + التصريف الثالث (had finished، had left)، واللي وصلت تاخد الماضي العادي (arrived).",
+     "body": "«By the time I arrived, it had already finished». الحاجة اللي كمّلت قبل وصلتك تاخد had + التصريف الثالث (had finished، had left)، واللي وصلت تاخد الماضي العادي (arrived).",
      "lessons": [
       "b1-27"
      ]
@@ -5382,14 +5382,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "فيه احتمال",
     "frame": "There's a good chance that ___.",
     "sentence": "There's a good chance that we'll finish early.",
-    "ar": "فيه احتمال كبير إننا نخلّصوا بكري.",
+    "ar": "فيه احتمال كبير إننا نكمّلوا بكري.",
     "why": "«There's a good chance that» = فيه احتمال كبير إن. تحط بعدها جملة كاملة على حاجة متوقّعة.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "There's a good chance that we'll finish early.",
       "them": "That would be great.",
-      "arYou": "فيه احتمال كبير إننا نخلّصوا بكري.",
+      "arYou": "فيه احتمال كبير إننا نكمّلوا بكري.",
       "arThem": "يكون مليح."
      },
      {
@@ -5587,14 +5587,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "هدفنا نخلّصوا",
     "frame": "We're aiming to finish by ___.",
     "sentence": "We're aiming to finish by Thursday.",
-    "ar": "هدفنا نخلّصوا قبل الخميس.",
+    "ar": "هدفنا نكمّلوا قبل الخميس.",
     "why": "«aiming to» = هدفنا/قاصدين. تعلن موعد مخطّط بلا ما توعد وعد قاطع.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "We're aiming to finish by Thursday.",
       "them": "That's tight but possible.",
-      "arYou": "هدفنا نخلّصوا قبل الخميس.",
+      "arYou": "هدفنا نكمّلوا قبل الخميس.",
       "arThem": "وقت ضيّق بس ممكن."
      },
      {
@@ -5847,7 +5847,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في التلفون",
       "you": "She told me she had finished the report.",
       "them": "Great, we can review it.",
-      "arYou": "قالتلي إنها خلّصت التقرير.",
+      "arYou": "قالتلي إنها كمّلت التقرير.",
       "arThem": "ممتاز، نراجعوه."
      },
      {
@@ -5855,13 +5855,13 @@ export const templateLevels: TemplateLevel[] = [
       "you": "He told me he had never been there.",
       "them": "Really? I thought he lived there.",
       "arYou": "قاللي إنه عمرو ما مشى لها.",
-      "arThem": "بجد؟ حسبت إنه ساكن فيها."
+      "arThem": "صح؟ حسبت إنه ساكن فيها."
      }
     ],
     "swaps": [
      {
       "en": "She told me she had finished the report.",
-      "ar": "قالتلي إنها خلّصت التقرير."
+      "ar": "قالتلي إنها كمّلت التقرير."
      },
      {
       "en": "He told me he had never been there.",
@@ -5930,7 +5930,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I should have asked about the price first.",
       "them": "You can still return it.",
       "arYou": "كان لازم نسأل على السعر قبل.",
-      "arThem": "مازلت تنجّم ترجّعه."
+      "arThem": "مازلت تقدر ترجّعه."
      },
      {
       "where": "مع صاحبك",
@@ -6060,7 +6060,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That works for me as long as it's not too late.",
       "them": "We'll finish by nine.",
       "arYou": "يمشي معايا بشرط ما يكونش وقت متأخر.",
-      "arThem": "نخلّصوا قبل التسعة."
+      "arThem": "نكمّلوا قبل التسعة."
      }
     ],
     "swaps": [
@@ -6128,7 +6128,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm not in a position to promise that.",
       "them": "Who can decide?",
       "arYou": "ماشي في يدي نوعد بهذا.",
-      "arThem": "شكون ينجّم يقرّر؟"
+      "arThem": "شكون يقدر يقرّر؟"
      },
      {
       "where": "في التلفون",
@@ -6142,7 +6142,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm not in a position to sign this today.",
       "them": "When can you?",
       "arYou": "ماشي في يدي نمضي هذا اليوم.",
-      "arThem": "وقتاش تنجّم؟"
+      "arThem": "وقتاش تقدر؟"
      }
     ],
     "swaps": [
@@ -6285,7 +6285,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "It depends on how you look at it.",
     "sentence": "It depends on how you look at it.",
     "ar": "على حسب من أي زاوية تشوفها.",
-    "why": "تقول إن نفس الحاجة تنجّم تكون مليحة أو خايبة حسب النظر. تعقّد الجواب بلا ما تختار.",
+    "why": "تقول إن نفس الحاجة تقدر تكون مليحة ولا خايبة حسب النظر. تعقّد الجواب بلا ما تختار.",
     "situations": [
      {
       "where": "في الاجتماع",
@@ -6325,14 +6325,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "الأهم",
     "frame": "What matters most is ___.",
     "sentence": "What matters most is that we finish on time.",
-    "ar": "اللي يهم أكثر إننا نخلّصوا في الوقت.",
+    "ar": "اللي يهم أكثر إننا نكمّلوا في الوقت.",
     "why": "«What matters most is» = اللي يهم أكثر. ترتّب الأولويات وتوجّه النقاش.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "What matters most is that we finish on time.",
       "them": "Agreed, let's focus.",
-      "arYou": "اللي يهم أكثر إننا نخلّصوا في الوقت.",
+      "arYou": "اللي يهم أكثر إننا نكمّلوا في الوقت.",
       "arThem": "متفقين، خلّينا نركّزوا."
      },
      {
@@ -7074,7 +7074,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd be inclined to wait another month.",
       "them": "That could cost us.",
       "arYou": "ميولي نميل نستنى شهر زيادة.",
-      "arThem": "هذا ينجّم يكلّفنا."
+      "arThem": "هذا يقدر يكلّفنا."
      },
      {
       "where": "في الشركة",
@@ -7224,7 +7224,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "That's a deal-breaker for us.",
     "sentence": "That's a deal-breaker for us.",
     "ar": "هذا خط أحمر بالنسبالنا.",
-    "why": "«deal-breaker» = حاجة توقف الصفقة. تقولها كي الشرط ما ينجّمش يتعدّى.",
+    "why": "«deal-breaker» = حاجة توقف الصفقة. تقولها كي الشرط ما يقدرش يتعدّى.",
     "situations": [
      {
       "where": "في الشركة",
@@ -7367,8 +7367,8 @@ export const templateLevels: TemplateLevel[] = [
       "where": "مع صاحبك",
       "you": "It's not something I'd normally do, but I'll lend you the car.",
       "them": "You're a real friend.",
-      "arYou": "ماشي من عوايدي، بس نسلفك الكرهبة.",
-      "arThem": "إنت صاحب بجد."
+      "arYou": "ماشي من عوايدي، بس نسلفك العربية.",
+      "arThem": "إنت صاحب صح."
      }
     ],
     "swaps": [
@@ -7378,7 +7378,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "It's not something I'd normally do, but I'll lend you the car.",
-      "ar": "ماشي من عوايدي، بس نسلفك الكرهبة."
+      "ar": "ماشي من عوايدي، بس نسلفك العربية."
      }
     ]
    },

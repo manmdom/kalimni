@@ -80,8 +80,8 @@ function wavFromFloat(samples: Float32Array, rate: number): Blob {
 }
 
 // «قولها»: تسجيل + حكم أوتوماتيك. ما نطلبش من المتعلم يقيّم روحو.
-function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
-  target:string;ar?:string;speak:(s:string)=>void;onPass:(t:Take)=>void;onWeak:(w:string[])=>void;lessonId:string;slot:string;heading:string;
+function SayStep({target,ar,speak,onPass,onSkip,onWeak,lessonId,slot,heading}:{
+  target:string;ar?:string;speak:(s:string)=>void;onPass:(t:Take)=>void;onSkip:()=>void;onWeak:(w:string[])=>void;lessonId:string;slot:string;heading:string;
 }){
   const [state,setState]=useState<'ask'|'rec'|'checking'|'ready'>('ask');
   const [take,setTake]=useState<Take|null>(null);
@@ -218,8 +218,15 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
       const SR=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition;
       if(SR){try{const r=new SR();r.lang='en-US';r.continuous=true;r.interimResults=true;r.onresult=(e:any)=>{let t='';for(let k=0;k<e.results.length;k++)t+=e.results[k][0].transcript+' ';heard.current=t};r.onerror=()=>{};r.start();recog.current=r}catch{}}
       else{const started=await startNativeSpeech((t:string)=>{heard.current=t});if(started)nativeRec.current=true}
-    }catch{
-      setErr('ما قدرناش نوصلوا للمايك. اقبل صلاحية الميكروفون من المتصفح، ولا جرّب من التطبيق.');
+    }catch(e:any){
+      // التسجيل اختياري: مهما كان سبب الفشل (مايك مرفوض، ماكو مايك، متصفح ما يدعمش)،
+      // المتعلم لازم يقدر يكمّل. نقولوا ليه السبب، وزر «تخطّي» تحت دايم موجود.
+      const nm=String((e&&e.name)||'');
+      setErr(nm==='NotAllowedError'||nm==='SecurityError'
+        ? 'ما عندناش صلاحية المايك. التسجيل اختياري — تقدر تكمّل بلا تسجيل، ولا تسمح بالمايك من إعدادات المتصفح وتجرّب مرة ثانية.'
+        : nm==='NotFoundError'||nm==='DevicesNotFoundError'||nm==='OverconstrainedError'
+        ? 'ما لقيناش مايك في هذا الجهاز. التسجيل اختياري — تقدر تسمع وتكرّر وتكمّل بلا تسجيل.'
+        : 'ما قدرناش نوصلوا للمايك في المتصفح هذا. التسجيل اختياري — تقدر تسمع وتكرّر وتكمّل بلا تسجيل.');
       setState('ask');
     }
   };
@@ -288,6 +295,10 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
           <Mic size={16}/> {engine==='none'&&!cloudAvailable()?('نزّل التعرّف ('+MODEL_MB+' ميغا) وابدأ'):(url?'سجّل مرة ثانية':'سجّل صوتك')}</button>
         :<button type="button" className="jm-rec on" onClick={stopRec}><Square size={14}/> وقّف التسجيل</button>}
     </div>
+    <p className="jm-say-opt">التسجيل اختياري — تقدر تسمع وتكرّر وتكمّل بلا تسجيل.</p>
+    {state!=='rec'&&state!=='checking'&&<div className="jm-actions">
+      <button type="button" className="skip-btn full" onClick={onSkip}>تخطّي الخطوة <ArrowLeft size={16}/></button>
+    </div>}
     {err&&<p className="jm-err">{err}</p>}
     {url&&<div className="jm-play"><span>تسجيلك:</span><audio src={url} controls preload="metadata"/></div>}
     {state==='checking'&&<div className="jm-checking-row"><MascotClip state="think" className="jm-vclip"/><p className="jm-checking">قاعدين نسمعوا ونقارنوا…</p></div>}
@@ -416,7 +427,7 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
 
     {step===3&&<SayStep target={lesson.sentence} ar={lesson.ar} speak={speak} lessonId={lesson.id} slot="base"
       heading="قول الجملة بصوتك — لما توقف، نشوفوا وإذا فهمنا كلماتك."
-      onWeak={onWeak} onPass={()=>setStep(4)}/>}
+      onWeak={onWeak} onPass={()=>setStep(4)} onSkip={()=>setStep(4)}/>}
 
     {step===4&&<div className="jm-pane">
       <p className="jm-why">آخر خطوة: بدّل كلمة وحدة وخليها جملتك انت. هكي الجملة تولّي تخدم في مواضع ثانية.</p>
@@ -442,7 +453,7 @@ function LessonView({lesson,index,total,speak,onClose,onDone,onWeak}:{
       </>}
       {(built||full)&&<SayStep target={builtSentence} speak={speak} lessonId={lesson.id} slot="swap"
         heading="قول جملتك انت — نفس الفحص." onWeak={onWeak}
-        onPass={()=>onDone()}/>}
+        onPass={()=>onDone()} onSkip={()=>onDone()}/>}
     </div>}
 
     <div className="jm-dots">{steps.map((s,i)=><span key={s} className={i<=step?'on':''} title={s}/>)}</div>

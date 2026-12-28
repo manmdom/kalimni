@@ -10,7 +10,7 @@ const TYPES = { '.html': 'text/html;charset=utf-8', '.js': 'text/javascript', '.
 
 let portSeed = 3200 + Math.floor(Math.random() * 400);
 
-export async function start({ root = 'out', outDir = 'tests/artifacts', headless = true } = {}) {
+export async function start({ root = 'out', outDir = 'tests/artifacts', headless = true, chromeArgs = [] } = {}) {
   fs.mkdirSync(outDir, { recursive: true });
   const port = portSeed++;
   const server = http.createServer((req, res) => {
@@ -28,7 +28,7 @@ export async function start({ root = 'out', outDir = 'tests/artifacts', headless
 
   const profile = `/tmp/kalimni-test-${port}`;
   fs.rmSync(profile, { recursive: true, force: true });
-  const chrome = spawn('google-chrome', ['--headless=new', `--remote-debugging-port=${port + 100}`, `--user-data-dir=${profile}`, '--no-sandbox', '--disable-gpu', '--no-first-run', '--disable-dev-shm-usage', '--window-size=390,844', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+  const chrome = spawn('google-chrome', ['--headless=new', `--remote-debugging-port=${port + 100}`, `--user-data-dir=${profile}`, '--no-sandbox', '--disable-gpu', '--no-first-run', '--disable-dev-shm-usage', '--window-size=390,844', ...chromeArgs, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
   let stderr = '';
   chrome.stderr.on('data', (d) => { stderr += d; });
 

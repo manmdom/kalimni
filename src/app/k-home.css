@@ -162,3 +162,21 @@
 .k-hero .k-stage{width:122px;height:134px;border-radius:0;background:transparent;box-shadow:none;overflow:visible;align-self:flex-end}
 .k-hero .k-stage img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 20px rgba(20,10,80,.35))}
 @media (max-width:400px){.k-hero .k-stage{width:112px;height:124px}}
+
+/* ---------- جرّب ٦٠ ثانية (…/#/try) ---------- */
+/* المدخل الأول للزائر الجديد: تحت الهيرو مباشرة، فوق الطيّة على 390px.
+   الوزن صفر: ما فيه صورة ولا سكربت — المكوّن نفسه يتحمّل وقت ما ينفتح. */
+.k-try{width:100%;display:flex;align-items:center;gap:10px;margin:14px 0 0;padding:13px 14px;
+  border:0;border-radius:18px;text-align:right;font-family:inherit;color:#fff;position:relative;overflow:hidden;
+  background:linear-gradient(115deg,#4b3fd6 0%,#5b4ee0 55%,#7a71f2 100%);
+  box-shadow:0 14px 30px rgba(81,69,216,.26);cursor:pointer;
+  animation:k-rise .3s var(--k-ease,cubic-bezier(.2,.7,.3,1)) both}
+.k-try::before{content:'';position:absolute;inset-inline-end:-30px;top:-46px;width:126px;height:126px;border-radius:50%;
+  background:rgba(255,255,255,.10);pointer-events:none}
+.k-try-copy{flex:1 1 auto;min-width:0;position:relative;z-index:1}
+.k-try-badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:3px 9px;font-size:10.5px;font-weight:600;margin-bottom:6px;white-space:nowrap}
+.k-try-copy b{display:block;font-size:15px;line-height:1.45}
+.k-try-copy small{display:block;font-size:11.5px;color:#e8e5ff;margin-top:3px;line-height:1.7}
+.k-try-go{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:#fff;color:#4b3fd6;
+  display:grid;place-items:center;position:relative;z-index:1}

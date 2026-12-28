@@ -4005,7 +4005,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm used to getting up early.",
       "them": "I'm not, at all.",
       "arYou": "متعوّد نفيق بكري.",
-      "arThem": "أنا لا، أبداً."
+      "arThem": "أنا لا، بالمرة."
      },
      {
       "where": "في السفر",
@@ -4169,7 +4169,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm thinking about changing my job.",
       "them": "Really? Why?",
       "arYou": "قاعد نفكّر نبدّل شغلي.",
-      "arThem": "بجد؟ علاش؟"
+      "arThem": "صح؟ علاش؟"
      },
      {
       "where": "في الشغل",
@@ -4448,39 +4448,39 @@ export const templateLevels: TemplateLevel[] = [
     "title": "حوّلني على",
     "frame": "Could you put me through to ___?",
     "sentence": "Could you put me through to Mr. Ali?",
-    "ar": "تنجّم تحوّلني على السيد علي؟",
+    "ar": "تقدر تحوّلني على السيد علي؟",
     "why": "في التلفون بس. «put me through to» = حوّل المكالمة على شخص. تحط الاسم في الفراغ.",
     "situations": [
      {
       "where": "في التلفون",
       "you": "Could you put me through to Mr. Ali?",
       "them": "One moment, please.",
-      "arYou": "تنجّم تحوّلني على السيد علي؟",
+      "arYou": "تقدر تحوّلني على السيد علي؟",
       "arThem": "لحظة، سمحنا."
      },
      {
       "where": "في شركة",
       "you": "Could you put me through to the manager?",
       "them": "He's not available.",
-      "arYou": "تنجّم تحوّلني على المدير؟",
+      "arYou": "تقدر تحوّلني على المدير؟",
       "arThem": "ماشي موجود."
      },
      {
       "where": "في البنك",
       "you": "Could you put me through to accounts?",
       "them": "Hold on, please.",
-      "arYou": "تنجّم تحوّلني على قسم الحسابات؟",
+      "arYou": "تقدر تحوّلني على قسم الحسابات؟",
       "arThem": "استنى، سمحنا."
      }
     ],
     "swaps": [
      {
       "en": "Could you put me through to the manager?",
-      "ar": "تنجّم تحوّلني على المدير؟"
+      "ar": "تقدر تحوّلني على المدير؟"
      },
      {
       "en": "Could you put me through to accounts?",
-      "ar": "تنجّم تحوّلني على قسم الحسابات؟"
+      "ar": "تقدر تحوّلني على قسم الحسابات؟"
      }
     ]
    },
@@ -4880,7 +4880,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That's not what I asked for in the email.",
       "them": "I'll redo it.",
       "arYou": "ماشي هذا اللي طلبته في الإيميل.",
-      "arThem": "نعاود نعملو."
+      "arThem": "نعاود نديرو."
      }
     ],
     "swaps": [
@@ -4920,7 +4920,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في السفر",
       "you": "If I had a car, I'd drive there.",
       "them": "It's a long way.",
-      "arYou": "لو عندي كرهبة، كنت نسوق لها.",
+      "arYou": "لو عندي عربية، كنت نسوقها.",
       "arThem": "الطريق بعيد."
      }
     ],
@@ -4931,7 +4931,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "If I had a car, I'd drive there.",
-      "ar": "لو عندي كرهبة، كنت نسوق لها."
+      "ar": "لو عندي عربية، كنت نسوقها."
      }
     ]
    },
@@ -5003,7 +5003,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm looking forward to working with you.",
       "them": "Same here.",
       "arYou": "متشوّق نخدم معاك.",
-      "arThem": "وأنا كذلك."
+      "arThem": "وأنا حتى."
      }
     ],
     "swaps": [
@@ -5022,14 +5022,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "كي وصلت",
     "frame": "By the time I arrived, it had already ___.",
     "sentence": "By the time I arrived, it had already finished.",
-    "ar": "كي وصلت، كان خلّص من قبل.",
+    "ar": "كي وصلت، كان كمّل من قبل.",
     "why": "«By the time» = كي/قبل ما. الحدث الأول في الماضي التام «had finished»، والثاني في الماضي البسيط «arrived».",
     "situations": [
      {
       "where": "في السينما",
       "you": "By the time I arrived, it had already finished.",
       "them": "That's a pity.",
-      "arYou": "كي وصلت، كان خلّص من قبل.",
+      "arYou": "كي وصلت، كان كمّل من قبل.",
       "arThem": "خسارة."
      },
      {
@@ -5153,7 +5153,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That's exactly what I mean.",
       "them": "Then we agree.",
       "arYou": "بالضبط هذا اللي نقصد.",
-      "arThem": "إذاً متفقين."
+      "arThem": "يعني متفقين."
      },
      {
       "where": "مع صاحبك",
@@ -5234,7 +5234,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "الماضي التام: had + التصريف الثالث",
-     "body": "«By the time I arrived, it had already finished». الحاجة اللي خلّصت قبل وصلتك تاخد had + التصريف الثالث (had finished، had left)، واللي وصلت تاخد الماضي العادي (arrived).",
+     "body": "«By the time I arrived, it had already finished». الحاجة اللي كمّلت قبل وصلتك تاخد had + التصريف الثالث (had finished، had left)، واللي وصلت تاخد الماضي العادي (arrived).",
      "lessons": [
       "b1-27"
      ]

@@ -1261,7 +1261,7 @@ export const templateLevels: TemplateLevel[] = [
    "rules": [
     {
      "name": "كلمة وحدة تكفي",
-     "body": "بزاف من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، ماشي بجمل طويلة.",
+     "body": "هلبا من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، ماشي بجمل طويلة.",
      "lessons": [
       "a0-01",
       "a0-07",

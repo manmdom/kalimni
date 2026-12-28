@@ -188,7 +188,7 @@ function SayStep({target,ar,speak,onPass,onWeak,lessonId,slot,heading}:{
             const r=await recognize(blob,durMs);
             if(r.take)res=r.take;
             if(r.fail){
-              // نقولوها صراحة: شنو فشل، ماشي «ما قدرناش» وخلاص
+              // نقولوها صراحة: شنو فشل، ماشي «ما قدرناش» وبس
               setFail(r.fail);
               if(r.fail.reason==='model-missing')setEngine('none');
             }else setFail(null);

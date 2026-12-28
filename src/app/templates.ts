@@ -5584,7 +5584,7 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "b2-09",
-    "title": "هدفنا نخلّصوا",
+    "title": "هدفنا نكمّلوا",
     "frame": "We're aiming to finish by ___.",
     "sentence": "We're aiming to finish by Thursday.",
     "ar": "هدفنا نكمّلوا قبل الخميس.",
@@ -5710,7 +5710,7 @@ export const templateLevels: TemplateLevel[] = [
     "title": "مرفق مع",
     "frame": "Please find ___ attached.",
     "sentence": "Please find the report attached.",
-    "ar": "الملف مرفق مع الرسالة.",
+    "ar": "تجد التقرير مرفق.",
     "why": "جملة رسمية في الإيميلات. «Please find … attached» = تجد الملف مرفق.",
     "situations": [
      {
@@ -6456,7 +6456,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Either way, we need to decide today.",
       "them": "Let's vote, then.",
       "arYou": "في الحالتين، لازم نقرّروا اليوم.",
-      "arThem": "إذاً ننتخبوا."
+      "arThem": "إذاً نصوّتوا."
      },
      {
       "where": "في الشغل",
@@ -6470,7 +6470,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Either way, we need to book soon.",
       "them": "You're right, prices are going up.",
       "arYou": "في الحالتين، لازم نحجزوا قريب.",
-      "arThem": "معاك حق، الأسعار تطلع."
+      "arThem": "معاك حق، الأسعار تزيد."
      }
     ],
     "swaps": [

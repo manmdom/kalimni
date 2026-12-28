@@ -6581,7 +6581,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الشغل",
       "you": "It's not that I don't want to help, it's just that I don't have the time.",
       "them": "Fair enough.",
-      "arYou": "ماشي إني ما نبیش نعاون، بس ما عنديش وقت.",
+      "arYou": "ماشي إني ما نبيش نعاون، بس ما عنديش وقت.",
       "arThem": "معقول."
      },
      {
@@ -6595,7 +6595,7 @@ export const templateLevels: TemplateLevel[] = [
     "swaps": [
      {
       "en": "It's not that I don't want to help, it's just that I don't have the time.",
-      "ar": "ماشي إني ما نبیش نعاون، بس ما عنديش وقت."
+      "ar": "ماشي إني ما نبيش نعاون، بس ما عنديش وقت."
      },
      {
       "en": "It's not that I don't care, it's just that I need space.",
@@ -6609,7 +6609,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "I'd argue that ___.",
     "sentence": "I'd argue that the second option is safer.",
     "ar": "أنا نرى إن الخيار الثاني أأمن.",
-    "why": "«I'd argue that» = أنا نرى/نحاجج إن. تقدّم رأي قوي بلا ما تقول «أنا صح» — تخلّي الباب للنقاش.",
+    "why": "«I'd argue that» = أنا نرى إن. تقدّم رأي قوي بلا ما تقول «أنا صح» — تخلّي الباب للنقاش.",
     "situations": [
      {
       "where": "في الاجتماع",
@@ -6698,7 +6698,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "That said, we still need a decision.",
       "them": "Agreed, let's vote.",
       "arYou": "بس مع هذا، مازلنا نحتاجوا قرار.",
-      "arThem": "متفقين، خلّينا ننتخبوا."
+      "arThem": "متفقين، خلّينا نصوّتوا."
      },
      {
       "where": "في الشغل",
@@ -6786,7 +6786,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "مع صاحبك",
       "you": "I wouldn't go that far, it's not that bad.",
       "them": "Maybe you're right.",
-      "arYou": "ما نوافقش لهذي الدرجة، ماشي لهذي السوء.",
+      "arYou": "ما نوافقش لهذي الدرجة، الموضوع أهون من هكي.",
       "arThem": "يمكن معاك حق."
      },
      {
@@ -6800,7 +6800,7 @@ export const templateLevels: TemplateLevel[] = [
     "swaps": [
      {
       "en": "I wouldn't go that far, it's not that bad.",
-      "ar": "ما نوافقش لهذي الدرجة، ماشي لهذي السوء."
+      "ar": "ما نوافقش لهذي الدرجة، الموضوع أهون من هكي."
      },
      {
       "en": "I wouldn't go that far with the changes.",
@@ -7026,7 +7026,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "All things considered, it's a good deal.",
       "them": "Then let's sign.",
       "arYou": "بعد ما وزنّا كل شي، صفقة مليحة.",
-      "arThem": "إذاً نمضیوا."
+      "arThem": "إذاً نمضيوا."
      },
      {
       "where": "في الشغل",
@@ -7056,11 +7056,11 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "c1-13",
-    "title": "ميول لـ",
+    "title": "نرجّح",
     "frame": "I'd be inclined to ___.",
     "sentence": "I'd be inclined to accept.",
-    "ar": "ميولي نميل نقبل.",
-    "why": "«I'd be inclined to» = ميولي/أرجّح إني. رأي ناعم بلا التزام قاطع.",
+    "ar": "أنا نرجّح نقبل.",
+    "why": "«I'd be inclined to» = نرجّح/أميل إني. رأي ناعم بلا التزام قاطع.",
     "situations": [
      {
       "where": "في الاجتماع",
@@ -7073,25 +7073,25 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الشغل",
       "you": "I'd be inclined to wait another month.",
       "them": "That could cost us.",
-      "arYou": "ميولي نميل نستنى شهر زيادة.",
+      "arYou": "أنا نرجّح نستنى شهر زيادة.",
       "arThem": "هذا يقدر يكلّفنا."
      },
      {
       "where": "في الشركة",
       "you": "I'd be inclined to say no.",
       "them": "Let's discuss it more.",
-      "arYou": "ميولي نميل نقول لا.",
+      "arYou": "أنا نرجّح نقول لا.",
       "arThem": "خلّينا نحكيو أكثر."
      }
     ],
     "swaps": [
      {
       "en": "I'd be inclined to wait another month.",
-      "ar": "ميولي نميل نستنى شهر زيادة."
+      "ar": "أنا نرجّح نستنى شهر زيادة."
      },
      {
       "en": "I'd be inclined to say no.",
-      "ar": "ميولي نميل نقول لا."
+      "ar": "أنا نرجّح نقول لا."
      }
     ]
    },
@@ -7264,14 +7264,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "نكمّلوها بعدين",
     "frame": "Let's take it offline.",
     "sentence": "Let's take it offline.",
-    "ar": "خلّينا نكمّلوها بعدين على جنب.",
+    "ar": "خلّينا نكمّلوها بعدين برّه الاجتماع.",
     "why": "«take it offline» = ننقلوا الموضوع برّه الاجتماع/في مكان ثاني. تستعملها كي النقاش يولّي طويل.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "Let's take it offline.",
       "them": "Good idea, we're short on time.",
-      "arYou": "خلّينا نكمّلوها بعدين على جنب.",
+      "arYou": "خلّينا نكمّلوها بعدين برّه الاجتماع.",
       "arThem": "فكرة مليحة، الوقت ضيّق."
      },
      {
@@ -7326,7 +7326,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الاجتماع",
       "you": "I can't help feeling we're missing the point.",
       "them": "Go on.",
-      "arYou": "ما نقدرش نمنع إحساسي إننا فايتين النقطة.",
+      "arYou": "ما نقدرش نمنع إحساسي إننا فايتين على النقطة.",
       "arThem": "كمّل."
      }
     ],
@@ -7337,7 +7337,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "I can't help feeling we're missing the point.",
-      "ar": "ما نقدرش نمنع إحساسي إننا فايتين النقطة."
+      "ar": "ما نقدرش نمنع إحساسي إننا فايتين على النقطة."
      }
     ]
    },
@@ -7589,42 +7589,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "c1-26",
-    "title": "تنيّهت",
+    "title": "ضيّعتني",
     "frame": "You've lost me.",
     "sentence": "You've lost me.",
-    "ar": "تنيّهتني، ما لحقتش معاك.",
-    "why": "«You've lost me» = ضيّعتني/ما فهمتش. تقولها للحد اللي حكى بسرعة ولا معقّد بلا إحراج.",
+    "ar": "ضيّعتني، ما لحقتش معاك.",
+    "why": "«You've lost me» = ضيّعتني/ما لحقتش معاك. تقولها للحد اللي حكى بسرعة ولا معقّد بلا إحراج.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "You've lost me.",
       "them": "Sorry, let me start again.",
-      "arYou": "تنيّهتني، ما لحقتش معاك.",
+      "arYou": "ضيّعتني، ما لحقتش معاك.",
       "arThem": "سمحنا، خلّيني نبدا من جديد."
      },
      {
       "where": "في الشغل",
       "you": "You've lost me at the second point.",
       "them": "I'll explain it more simply.",
-      "arYou": "تنيّهتني في النقطة الثانية.",
+      "arYou": "ضيّعتني في النقطة الثانية.",
       "arThem": "نفسّرها أبسط."
      },
      {
       "where": "في التلفون",
       "you": "You've lost me, can you repeat the number?",
       "them": "Of course.",
-      "arYou": "تنيّهتني، تعيد الرقم؟",
+      "arYou": "ضيّعتني، تعيد الرقم؟",
       "arThem": "أكيد."
      }
     ],
     "swaps": [
      {
       "en": "You've lost me at the second point.",
-      "ar": "تنيّهتني في النقطة الثانية."
+      "ar": "ضيّعتني في النقطة الثانية."
      },
      {
       "en": "You've lost me, can you repeat the number?",
-      "ar": "تنيّهتني، تعيد الرقم؟"
+      "ar": "ضيّعتني، تعيد الرقم؟"
      }
     ]
    },
@@ -7799,7 +7799,7 @@ export const templateLevels: TemplateLevel[] = [
    "rules": [
     {
      "name": "التخفيف والتحفّظ: I'd argue / There's a case for / I'd be inclined to",
-     "body": "ثلاث درجات من قوة الرأي. «There's a case for» أضعف («فيه حجّة»)، «I'd be inclined to» في الوسط («ميولي»)، «I'd argue that» أقوى («أنا نرى»). اختار على حسب قوة موقفك.",
+     "body": "ثلاث درجات من قوة الرأي. «There's a case for» أضعف («فيه حجّة»)، «I'd be inclined to» في الوسط («نرجّح»)، «I'd argue that» أقوى («أنا نرى»). اختار على حسب قوة موقفك.",
      "lessons": [
       "c1-02",
       "c1-03",

@@ -516,12 +516,23 @@ export function JomalTrack({speak,onAward}:{speak:(s:string)=>void;onAward?:()=>
   const pct=Math.round(done.length/level.lessons.length*100);
   const current=level.lessons.find(l=>l.id===open);
 
+  const railRef=useRef<HTMLDivElement|null>(null);
+  const centerActive=()=>{
+    const rail=railRef.current; if(!rail)return;
+    const el=rail.querySelector('.jm-lvl.on') as HTMLElement|null; if(!el)return;
+    const rr=rail.getBoundingClientRect(), er=el.getBoundingClientRect();
+    const delta=(er.left-rr.left)-(rr.width-er.width)/2;
+    rail.scrollLeft+=delta;
+  };
+  useEffect(()=>{centerActive()},[level.id]);
+
+
   if(showNote)return <NoteView level={level} speak={speak} onLesson={(id)=>{setShowNote(false);if(id)setOpen(id)}}/>;
   if(current)return <LessonView lesson={current} index={level.lessons.indexOf(current)} total={level.lessons.length}
     speak={speak} onClose={()=>setOpen('')} onWeak={addWeak}
     onDone={()=>{markDone(current.id);setOpen('')}}/>;
 
-  const chips=templateLevels.length>1?<div className="jm-levels">
+  const chips=templateLevels.length>1?<div className="jm-levels" ref={(el)=>{railRef.current=el;if(el)requestAnimationFrame(centerActive)}}>
     {templateLevels.map(l=>{
       const d=l.lessons.filter(x=>done.includes(x.id)).length;
       return <button type="button" key={l.id} className={'jm-lvl'+(l.id===level.id?' on':'')} onClick={()=>setLevelId(l.id)}>

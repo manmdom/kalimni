@@ -2727,7 +2727,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I work as an engineer.",
       "them": "Interesting.",
       "arYou": "نخدم كمهندس.",
-      "arThem": "مثير للاهتمام."
+      "arThem": "حاجة مليحة."
      }
     ],
     "swaps": [
@@ -2870,7 +2870,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "I'm going to ___.",
     "sentence": "I'm going to visit my family.",
     "ar": "ناوي نزور عائلتي.",
-    "why": "«I'm going to» = ناوي/غادي. للخطط اللي قرّرت فيها. تحط الفعل في الفراغ: visit، travel، start.",
+    "why": "«I'm going to» = ناوي/باش. للخطط اللي قرّرت فيها. تحط الفعل في الفراغ: visit، travel، start.",
     "situations": [
      {
       "where": "في الشغل",
@@ -3212,7 +3212,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd like to book a table for four.",
       "them": "At what time?",
       "arYou": "نبي نحجز طاولة لأربعة.",
-      "arThem": "الساعة كم؟"
+      "arThem": "الساعة قدّاش؟"
      },
      {
       "where": "في التلفون",
@@ -3485,7 +3485,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "The room is too ___.",
     "sentence": "The room is too noisy.",
     "ar": "الغرفة فيها حس هلبا.",
-    "why": "«too» = زيادة على اللازم. تحط الحاجة في الفراغ الأول والصفة في الثاني: room/noisy، food/cold، price/high.",
+    "why": "«too» = زيادة على اللازم. تحط الصفة في الفراغ: noisy، cold، high.",
     "situations": [
      {
       "where": "في الفندق",
@@ -3793,7 +3793,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd rather take the train.",
       "them": "It's more comfortable.",
       "arYou": "نفضّل ناخد القطار.",
-      "arThem": "أكثر راحة."
+      "arThem": "أريح."
      }
     ],
     "swaps": [
@@ -3813,7 +3813,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "If I have time, I'll ___.",
     "sentence": "If I have time, I'll call you.",
     "ar": "إذا كان عندي وقت، نكلّمك.",
-    "why": "الشرط البسيط: «If» + حاضر، وبعدها «will» + فعل. تحط في الفراغ اللي غادي تديره: call you، come، finish it.",
+    "why": "الشرط البسيط: «If» + حاضر، وبعدها «will» + فعل. تحط في الفراغ اللي باش تديره: call you، come، finish it.",
     "situations": [
      {
       "where": "في الشغل",
@@ -3853,39 +3853,39 @@ export const templateLevels: TemplateLevel[] = [
     "title": "أنا متأكد",
     "frame": "I'm sure it will be ___.",
     "sentence": "I'm sure it will be fine.",
-    "ar": "أنا متأكد إنه غادي يكون مليح.",
-    "why": "تطمّن واحد ولا تطمّن روحك. تحط في الفراغ: fine، OK، better tomorrow. «will be» = غادي يكون.",
+    "ar": "أنا متأكد إنه باش يكون مليح.",
+    "why": "تطمّن واحد ولا تطمّن روحك. تحط في الفراغ: fine، OK، better tomorrow. «will be» = باش يكون.",
     "situations": [
      {
       "where": "في المستشفى",
       "you": "I'm sure it will be fine.",
       "them": "Thank you.",
-      "arYou": "أنا متأكد إنه غادي يكون مليح.",
+      "arYou": "أنا متأكد إنه باش يكون مليح.",
       "arThem": "شكراً."
      },
      {
       "where": "في الشغل",
       "you": "I'm sure it will be ready tomorrow.",
       "them": "I hope so.",
-      "arYou": "أنا متأكد إنه غادي يكون جاهز بكرة.",
+      "arYou": "أنا متأكد إنه باش يكون جاهز بكرة.",
       "arThem": "نتمنى."
      },
      {
       "where": "مع صاحبك",
       "you": "Don't worry. I'm sure it will be OK.",
       "them": "You're right.",
-      "arYou": "ما تخافش. أنا متأكد إنه غادي يكون مليح.",
+      "arYou": "ما تخافش. أنا متأكد إنه باش يكون مليح.",
       "arThem": "معاك حق."
      }
     ],
     "swaps": [
      {
       "en": "I'm sure it will be OK.",
-      "ar": "أنا متأكد إنه غادي يكون مليح."
+      "ar": "أنا متأكد إنه باش يكون مليح."
      },
      {
       "en": "I'm sure it will be ready tomorrow.",
-      "ar": "أنا متأكد إنه غادي يكون جاهز بكرة."
+      "ar": "أنا متأكد إنه باش يكون جاهز بكرة."
      }
     ]
    }

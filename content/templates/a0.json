@@ -169,42 +169,42 @@
   },
   {
    "id": "a0-05",
-   "title": "إيه لو سمحت",
+   "title": "اي لو سمحت",
    "frame": "Yes, please.",
    "sentence": "Yes, please.",
-   "ar": "إيه، لو سمحت.",
+   "ar": "اي، لو سمحت.",
    "why": "كي يعرضوا عليك حاجة وتحبها. «yes» وحدها ناشفة شوية، و«yes, please» تخلّي الرد مؤدب.",
    "situations": [
     {
      "where": "في القهوة",
      "you": "Yes, please.",
      "them": "Coming right up.",
-     "arYou": "إيه، لو سمحت.",
+     "arYou": "اي، لو سمحت.",
      "arThem": "توا نجيبها."
     },
     {
      "where": "في الدكان",
      "you": "Yes, please. How much?",
      "them": "Ten dinars.",
-     "arYou": "إيه، لو سمحت. قدّاش؟",
+     "arYou": "اي، لو سمحت. قدّاش؟",
      "arThem": "عشرة دينار."
     },
     {
      "where": "في الفندق",
      "you": "Yes, please. A room for one night.",
      "them": "Passport, please.",
-     "arYou": "إيه، لو سمحت. غرفة لليلة.",
+     "arYou": "اي، لو سمحت. غرفة لليلة.",
      "arThem": "الجواز، لو سمحت."
     }
    ],
    "swaps": [
     {
      "en": "Yes, please. Thank you.",
-     "ar": "إيه، لو سمحت. شكراً."
+     "ar": "اي، لو سمحت. شكراً."
     },
     {
      "en": "Yes, please. How much?",
-     "ar": "إيه، لو سمحت. قدّاش؟"
+     "ar": "اي، لو سمحت. قدّاش؟"
     }
    ]
   },
@@ -358,7 +358,7 @@
      "you": "My name is Salem. I have an appointment.",
      "them": "Yes, Salem. Come in.",
      "arYou": "اسمي سالم. عندي موعد.",
-     "arThem": "إيه، سالم. ادخل."
+     "arThem": "اي، سالم. ادخل."
     }
    ],
    "swaps": [
@@ -474,7 +474,7 @@
      "you": "Do you speak Arabic? I need help.",
      "them": "Yes, I do.",
      "arYou": "تحكي عربي؟ نبي مساعدة.",
-     "arThem": "إيه، نحكي."
+     "arThem": "اي، نحكي."
     },
     {
      "where": "في الشارع",
@@ -521,7 +521,7 @@
      "where": "في الصيدلية",
      "you": "I need a doctor, not medicine.",
      "them": "Go to the clinic.",
-     "arYou": "نحتاج دكتور، ماشي دوا.",
+     "arYou": "نحتاج دكتور، مش دوا.",
      "arThem": "امشي للعيادة."
     }
    ],
@@ -597,7 +597,7 @@
      "you": "I'm hungry. Is there a restaurant here?",
      "them": "Yes, upstairs.",
      "arYou": "أنا جيعان. فيه مطعم هنا؟",
-     "arThem": "إيه، فوق."
+     "arThem": "اي، فوق."
     },
     {
      "where": "في الشغل",
@@ -1240,7 +1240,7 @@
   "rules": [
    {
     "name": "كلمة وحدة تكفي",
-    "body": "هلبا من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، ماشي بجمل طويلة.",
+    "body": "هلبا من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، مش بجمل طويلة.",
     "lessons": [
      "a0-01",
      "a0-07",

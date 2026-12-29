@@ -70,7 +70,7 @@
      "where": "في العمل الليلي",
      "you": "I'm not used to working at night.",
      "them": "It takes time.",
-     "arYou": "ماشي متعوّد نخدم في الليل.",
+     "arYou": "مش متعوّد نخدم في الليل.",
      "arThem": "ياخد وقت."
     }
    ],
@@ -81,7 +81,7 @@
     },
     {
      "en": "I'm not used to working at night.",
-     "ar": "ماشي متعوّد نخدم في الليل."
+     "ar": "مش متعوّد نخدم في الليل."
     }
    ]
   },
@@ -214,7 +214,7 @@
    "frame": "I'm thinking about ___.",
    "sentence": "I'm thinking about changing my job.",
    "ar": "قاعد نفكّر نبدّل شغلي.",
-   "why": "«I'm thinking about» + فعل بـ-ing = قاعد نفكّر ندير. حاجة مازالت ماشي قرار نهائي.",
+   "why": "«I'm thinking about» + فعل بـ-ing = قاعد نفكّر ندير. حاجة مازالت مش قرار نهائي.",
    "situations": [
     {
      "where": "مع صاحبك",
@@ -374,42 +374,42 @@
   },
   {
    "id": "b1-10",
-   "title": "ماشي متأكد",
+   "title": "مش متأكد",
    "frame": "I'm not sure about ___.",
    "sentence": "I'm not sure about that.",
-   "ar": "ماشي متأكد من هذا.",
+   "ar": "مش متأكد من هذا.",
    "why": "ترفض ولا تشك بلا ما تكون قاطع. تحط في الفراغ الموضوع: that، the price، the time.",
    "situations": [
     {
      "where": "في الاجتماع",
      "you": "I'm not sure about that.",
      "them": "Why not?",
-     "arYou": "ماشي متأكد من هذا.",
+     "arYou": "مش متأكد من هذا.",
      "arThem": "علاش لا؟"
     },
     {
      "where": "مع صاحبك",
      "you": "I'm not sure about the time.",
      "them": "Let's check.",
-     "arYou": "ماشي متأكد من الوقت.",
+     "arYou": "مش متأكد من الوقت.",
      "arThem": "نتأكدوا."
     },
     {
      "where": "في الدكان",
      "you": "I'm not sure about the size.",
      "them": "Try this one.",
-     "arYou": "ماشي متأكد من المقاس.",
+     "arYou": "مش متأكد من المقاس.",
      "arThem": "جرّب هذا."
     }
    ],
    "swaps": [
     {
      "en": "I'm not sure about the time.",
-     "ar": "ماشي متأكد من الوقت."
+     "ar": "مش متأكد من الوقت."
     },
     {
      "en": "I'm not sure about the price.",
-     "ar": "ماشي متأكد من السعر."
+     "ar": "مش متأكد من السعر."
     }
    ]
   },
@@ -515,7 +515,7 @@
      "you": "Could you put me through to the manager?",
      "them": "He's not available.",
      "arYou": "تقدر تحوّلني على المدير؟",
-     "arThem": "ماشي موجود."
+     "arThem": "مش موجود."
     },
     {
      "where": "في البنك",
@@ -542,7 +542,7 @@
    "frame": "I'm afraid I can't make it.",
    "sentence": "I'm afraid I can't make it on Friday.",
    "ar": "للأسف ما نقدرش نجي الجمعة.",
-   "why": "«I'm afraid» هنا ماشي خوف، معناها «للأسف». «can't make it» = ما نقدرش نجي/نوصل.",
+   "why": "«I'm afraid» هنا مش خوف، معناها «للأسف». «can't make it» = ما نقدرش نجي/نوصل.",
    "situations": [
     {
      "where": "في التلفون",
@@ -907,42 +907,42 @@
   },
   {
    "id": "b1-23",
-   "title": "ماشي هذا اللي طلبته",
+   "title": "مش هذا اللي طلبته",
    "frame": "That's not what I asked for.",
    "sentence": "That's not what I asked for.",
-   "ar": "ماشي هذا اللي طلبته.",
+   "ar": "مش هذا اللي طلبته.",
    "why": "تصحيح واضح بلا إهانة. «what I asked for» = اللي طلبته، وتنفي الجملة بـ«That's not».",
    "situations": [
     {
      "where": "في المطعم",
      "you": "That's not what I asked for.",
      "them": "Sorry, I'll change it.",
-     "arYou": "ماشي هذا اللي طلبته.",
+     "arYou": "مش هذا اللي طلبته.",
      "arThem": "سمحنا، نبدّله."
     },
     {
      "where": "في الدكان",
      "you": "That's not what I asked for, I asked for the small one.",
      "them": "My mistake.",
-     "arYou": "ماشي هذا اللي طلبته، أنا طلبت الصغير.",
+     "arYou": "مش هذا اللي طلبته، أنا طلبت الصغير.",
      "arThem": "غلطتي."
     },
     {
      "where": "في الشغل",
      "you": "That's not what I asked for in the email.",
      "them": "I'll redo it.",
-     "arYou": "ماشي هذا اللي طلبته في الإيميل.",
+     "arYou": "مش هذا اللي طلبته في الإيميل.",
      "arThem": "نعاود نديرو."
     }
    ],
    "swaps": [
     {
      "en": "That's not what I asked for, I asked for the small one.",
-     "ar": "ماشي هذا اللي طلبته، أنا طلبت الصغير."
+     "ar": "مش هذا اللي طلبته، أنا طلبت الصغير."
     },
     {
      "en": "That's not what I asked for in the email.",
-     "ar": "ماشي هذا اللي طلبته في الإيميل."
+     "ar": "مش هذا اللي طلبته في الإيميل."
     }
    ]
   },
@@ -952,7 +952,7 @@
    "frame": "If I had more time, I'd ___ more.",
    "sentence": "If I had more time, I'd travel more.",
    "ar": "لو عندي وقت أكثر، كنت نسافر أكثر.",
-   "why": "شرط غير حقيقي: الماضي «had» بعد «If»، و«I'd» (= would) في الجواب. تحكي على حاجة ماشي موجودة تو.",
+   "why": "شرط غير حقيقي: الماضي «had» بعد «If»، و«I'd» (= would) في الجواب. تحكي على حاجة مش موجودة تو.",
    "situations": [
     {
      "where": "مع صاحبك",
@@ -1248,7 +1248,7 @@
    },
    {
     "name": "بعد to / about / used to يجي الفعل بـ-ing",
-    "body": "«I'm used to getting up early»، «I'm thinking about changing my job». بعد used to وthinking about الفعل ياخد -ing، ماشي المصدر.",
+    "body": "«I'm used to getting up early»، «I'm thinking about changing my job». بعد used to وthinking about الفعل ياخد -ing، مش المصدر.",
     "lessons": [
      "b1-02",
      "b1-06"
@@ -1272,14 +1272,14 @@
    },
    {
     "name": "الشرط غير الحقيقي: If I had… I'd…",
-    "body": "«If I had more time, I'd travel more». الحاجة اللي ماشي موجودة تجي في الماضي (had)، والجواب يجي بـwould (I'd). ما تقولش «If I have» كي تحكي على أمنية.",
+    "body": "«If I had more time, I'd travel more». الحاجة اللي مش موجودة تجي في الماضي (had)، والجواب يجي بـwould (I'd). ما تقولش «If I have» كي تحكي على أمنية.",
     "lessons": [
      "b1-24"
     ]
    },
    {
     "name": "looking forward to + -ing",
-    "body": "«I'm looking forward to meeting your family». بعد looking forward to الفعل بـ-ing، ماشي المصدر. ومع الاسم عادي: looking forward to the holiday.",
+    "body": "«I'm looking forward to meeting your family». بعد looking forward to الفعل بـ-ing، مش المصدر. ومع الاسم عادي: looking forward to the holiday.",
     "lessons": [
      "b1-26"
     ]

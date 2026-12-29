@@ -190,42 +190,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "a0-05",
-    "title": "إيه لو سمحت",
+    "title": "اي لو سمحت",
     "frame": "Yes, please.",
     "sentence": "Yes, please.",
-    "ar": "إيه، لو سمحت.",
+    "ar": "اي، لو سمحت.",
     "why": "كي يعرضوا عليك حاجة وتحبها. «yes» وحدها ناشفة شوية، و«yes, please» تخلّي الرد مؤدب.",
     "situations": [
      {
       "where": "في القهوة",
       "you": "Yes, please.",
       "them": "Coming right up.",
-      "arYou": "إيه، لو سمحت.",
+      "arYou": "اي، لو سمحت.",
       "arThem": "توا نجيبها."
      },
      {
       "where": "في الدكان",
       "you": "Yes, please. How much?",
       "them": "Ten dinars.",
-      "arYou": "إيه، لو سمحت. قدّاش؟",
+      "arYou": "اي، لو سمحت. قدّاش؟",
       "arThem": "عشرة دينار."
      },
      {
       "where": "في الفندق",
       "you": "Yes, please. A room for one night.",
       "them": "Passport, please.",
-      "arYou": "إيه، لو سمحت. غرفة لليلة.",
+      "arYou": "اي، لو سمحت. غرفة لليلة.",
       "arThem": "الجواز، لو سمحت."
      }
     ],
     "swaps": [
      {
       "en": "Yes, please. Thank you.",
-      "ar": "إيه، لو سمحت. شكراً."
+      "ar": "اي، لو سمحت. شكراً."
      },
      {
       "en": "Yes, please. How much?",
-      "ar": "إيه، لو سمحت. قدّاش؟"
+      "ar": "اي، لو سمحت. قدّاش؟"
      }
     ]
    },
@@ -379,7 +379,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "My name is Salem. I have an appointment.",
       "them": "Yes, Salem. Come in.",
       "arYou": "اسمي سالم. عندي موعد.",
-      "arThem": "إيه، سالم. ادخل."
+      "arThem": "اي، سالم. ادخل."
      }
     ],
     "swaps": [
@@ -495,7 +495,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Do you speak Arabic? I need help.",
       "them": "Yes, I do.",
       "arYou": "تحكي عربي؟ نبي مساعدة.",
-      "arThem": "إيه، نحكي."
+      "arThem": "اي، نحكي."
      },
      {
       "where": "في الشارع",
@@ -542,7 +542,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الصيدلية",
       "you": "I need a doctor, not medicine.",
       "them": "Go to the clinic.",
-      "arYou": "نحتاج دكتور، ماشي دوا.",
+      "arYou": "نحتاج دكتور، مش دوا.",
       "arThem": "امشي للعيادة."
      }
     ],
@@ -618,7 +618,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'm hungry. Is there a restaurant here?",
       "them": "Yes, upstairs.",
       "arYou": "أنا جيعان. فيه مطعم هنا؟",
-      "arThem": "إيه، فوق."
+      "arThem": "اي، فوق."
      },
      {
       "where": "في الشغل",
@@ -1261,7 +1261,7 @@ export const templateLevels: TemplateLevel[] = [
    "rules": [
     {
      "name": "كلمة وحدة تكفي",
-     "body": "هلبا من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، ماشي بجمل طويلة.",
+     "body": "هلبا من الجمل جاية كلمة وحدة: Hello، Sorry، Welcome. الإنجليزي يبدا بكلمات صغيرة، مش بجمل طويلة.",
      "lessons": [
       "a0-01",
       "a0-07",
@@ -1660,14 +1660,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "عائلتك",
     "frame": "I have ___.",
     "sentence": "I have two brothers.",
-    "ar": "عندي أخوين.",
+    "ar": "عندي زوز خوت.",
     "why": "«I have» تعني «عندي». تستعملها للعائلة، وللأغراض: عندي عربية، عندي تلفون جديد، عندي وقت. جملة واحدة تفتح كلام هلبا عن حياتك.",
     "situations": [
      {
       "where": "في القهوة",
       "you": "I have two brothers and one sister.",
       "them": "A big family!",
-      "arYou": "عندي أخوين وأخت وحدة.",
+      "arYou": "عندي زوز خوت وأخت وحدة.",
       "arThem": "عائلة كبيرة!"
      },
      {
@@ -1723,7 +1723,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I like football. Do you like football?",
       "them": "Yes, I love it.",
       "arYou": "نحب الكورة. انت تحب الكورة؟",
-      "arThem": "إيه، نحبها هلبا."
+      "arThem": "اي، نحبها هلبا."
      }
     ],
     "swaps": [
@@ -1914,14 +1914,14 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Do you have water?",
       "them": "Yes, cold or room temperature?",
       "arYou": "عندكم ما؟",
-      "arThem": "إيه، بارد ولا عادي؟"
+      "arThem": "اي، بارد ولا عادي؟"
      },
      {
       "where": "في الفندق",
       "you": "Do you have a room for tonight?",
       "them": "Yes, we have one.",
       "arYou": "عندكم غرفة لليلة؟",
-      "arThem": "إيه، عندنا وحدة."
+      "arThem": "اي، عندنا وحدة."
      },
      {
       "where": "في دكان التلفونات",
@@ -2037,7 +2037,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Is there a pharmacy near here?",
       "them": "Yes, two minutes away.",
       "arYou": "فيه صيدلية قريبة من هنا؟",
-      "arThem": "إيه، على دقيقتين."
+      "arThem": "اي، على دقيقتين."
      },
      {
       "where": "في الفندق",
@@ -2808,7 +2808,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في الدرس",
       "you": "I'm good at speaking, but I'm not good at writing.",
       "them": "That's normal.",
-      "arYou": "مليح في الكلام، بس ماشي مليح في الكتابة.",
+      "arYou": "مليح في الكلام، بس مش مليح في الكتابة.",
       "arThem": "هذا عادي."
      }
     ],
@@ -2819,7 +2819,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "I'm not good at writing.",
-      "ar": "ماشي مليح في الكتابة."
+      "ar": "مش مليح في الكتابة."
      }
     ]
    },
@@ -3000,7 +3000,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Have you ever been to Egypt?",
       "them": "Yes, twice.",
       "arYou": "عمرك مشيت لمصر؟",
-      "arThem": "إيه، مرتين."
+      "arThem": "اي، مرتين."
      },
      {
       "where": "في الشغل",
@@ -3082,7 +3082,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "It was very hot last week.",
       "them": "Yes, I couldn't sleep.",
       "arYou": "كان حر هلبا الأسبوع اللي فات.",
-      "arThem": "إيه، ما قدرتش نرقد."
+      "arThem": "اي، ما قدرتش نرقد."
      },
      {
       "where": "مع صاحبك",
@@ -3246,7 +3246,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Can I pay by card?",
       "them": "Yes, of course.",
       "arYou": "نقدر نخلّص بالكارت؟",
-      "arThem": "إيه، أكيد."
+      "arThem": "اي، أكيد."
      },
      {
       "where": "في المطعم",
@@ -3260,7 +3260,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Can I pay by phone?",
       "them": "Yes, no problem.",
       "arYou": "نقدر نخلّص بالتلفون؟",
-      "arThem": "إيه، مافيش مشكلة."
+      "arThem": "اي، مافيش مشكلة."
      }
     ],
     "swaps": [
@@ -4018,7 +4018,7 @@ export const templateLevels: TemplateLevel[] = [
       "where": "في العمل الليلي",
       "you": "I'm not used to working at night.",
       "them": "It takes time.",
-      "arYou": "ماشي متعوّد نخدم في الليل.",
+      "arYou": "مش متعوّد نخدم في الليل.",
       "arThem": "ياخد وقت."
      }
     ],
@@ -4029,7 +4029,7 @@ export const templateLevels: TemplateLevel[] = [
      },
      {
       "en": "I'm not used to working at night.",
-      "ar": "ماشي متعوّد نخدم في الليل."
+      "ar": "مش متعوّد نخدم في الليل."
      }
     ]
    },
@@ -4162,7 +4162,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "I'm thinking about ___.",
     "sentence": "I'm thinking about changing my job.",
     "ar": "قاعد نفكّر نبدّل شغلي.",
-    "why": "«I'm thinking about» + فعل بـ-ing = قاعد نفكّر ندير. حاجة مازالت ماشي قرار نهائي.",
+    "why": "«I'm thinking about» + فعل بـ-ing = قاعد نفكّر ندير. حاجة مازالت مش قرار نهائي.",
     "situations": [
      {
       "where": "مع صاحبك",
@@ -4322,42 +4322,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "b1-10",
-    "title": "ماشي متأكد",
+    "title": "مش متأكد",
     "frame": "I'm not sure about ___.",
     "sentence": "I'm not sure about that.",
-    "ar": "ماشي متأكد من هذا.",
+    "ar": "مش متأكد من هذا.",
     "why": "ترفض ولا تشك بلا ما تكون قاطع. تحط في الفراغ الموضوع: that، the price، the time.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "I'm not sure about that.",
       "them": "Why not?",
-      "arYou": "ماشي متأكد من هذا.",
+      "arYou": "مش متأكد من هذا.",
       "arThem": "علاش لا؟"
      },
      {
       "where": "مع صاحبك",
       "you": "I'm not sure about the time.",
       "them": "Let's check.",
-      "arYou": "ماشي متأكد من الوقت.",
+      "arYou": "مش متأكد من الوقت.",
       "arThem": "نتأكدوا."
      },
      {
       "where": "في الدكان",
       "you": "I'm not sure about the size.",
       "them": "Try this one.",
-      "arYou": "ماشي متأكد من المقاس.",
+      "arYou": "مش متأكد من المقاس.",
       "arThem": "جرّب هذا."
      }
     ],
     "swaps": [
      {
       "en": "I'm not sure about the time.",
-      "ar": "ماشي متأكد من الوقت."
+      "ar": "مش متأكد من الوقت."
      },
      {
       "en": "I'm not sure about the price.",
-      "ar": "ماشي متأكد من السعر."
+      "ar": "مش متأكد من السعر."
      }
     ]
    },
@@ -4463,7 +4463,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "Could you put me through to the manager?",
       "them": "He's not available.",
       "arYou": "تقدر تحوّلني على المدير؟",
-      "arThem": "ماشي موجود."
+      "arThem": "مش موجود."
      },
      {
       "where": "في البنك",
@@ -4490,7 +4490,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "I'm afraid I can't make it.",
     "sentence": "I'm afraid I can't make it on Friday.",
     "ar": "للأسف ما نقدرش نجي الجمعة.",
-    "why": "«I'm afraid» هنا ماشي خوف، معناها «للأسف». «can't make it» = ما نقدرش نجي/نوصل.",
+    "why": "«I'm afraid» هنا مش خوف، معناها «للأسف». «can't make it» = ما نقدرش نجي/نوصل.",
     "situations": [
      {
       "where": "في التلفون",
@@ -4855,42 +4855,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "b1-23",
-    "title": "ماشي هذا اللي طلبته",
+    "title": "مش هذا اللي طلبته",
     "frame": "That's not what I asked for.",
     "sentence": "That's not what I asked for.",
-    "ar": "ماشي هذا اللي طلبته.",
+    "ar": "مش هذا اللي طلبته.",
     "why": "تصحيح واضح بلا إهانة. «what I asked for» = اللي طلبته، وتنفي الجملة بـ«That's not».",
     "situations": [
      {
       "where": "في المطعم",
       "you": "That's not what I asked for.",
       "them": "Sorry, I'll change it.",
-      "arYou": "ماشي هذا اللي طلبته.",
+      "arYou": "مش هذا اللي طلبته.",
       "arThem": "سمحنا، نبدّله."
      },
      {
       "where": "في الدكان",
       "you": "That's not what I asked for, I asked for the small one.",
       "them": "My mistake.",
-      "arYou": "ماشي هذا اللي طلبته، أنا طلبت الصغير.",
+      "arYou": "مش هذا اللي طلبته، أنا طلبت الصغير.",
       "arThem": "غلطتي."
      },
      {
       "where": "في الشغل",
       "you": "That's not what I asked for in the email.",
       "them": "I'll redo it.",
-      "arYou": "ماشي هذا اللي طلبته في الإيميل.",
+      "arYou": "مش هذا اللي طلبته في الإيميل.",
       "arThem": "نعاود نديرو."
      }
     ],
     "swaps": [
      {
       "en": "That's not what I asked for, I asked for the small one.",
-      "ar": "ماشي هذا اللي طلبته، أنا طلبت الصغير."
+      "ar": "مش هذا اللي طلبته، أنا طلبت الصغير."
      },
      {
       "en": "That's not what I asked for in the email.",
-      "ar": "ماشي هذا اللي طلبته في الإيميل."
+      "ar": "مش هذا اللي طلبته في الإيميل."
      }
     ]
    },
@@ -4900,7 +4900,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "If I had more time, I'd ___ more.",
     "sentence": "If I had more time, I'd travel more.",
     "ar": "لو عندي وقت أكثر، كنت نسافر أكثر.",
-    "why": "شرط غير حقيقي: الماضي «had» بعد «If»، و«I'd» (= would) في الجواب. تحكي على حاجة ماشي موجودة تو.",
+    "why": "شرط غير حقيقي: الماضي «had» بعد «If»، و«I'd» (= would) في الجواب. تحكي على حاجة مش موجودة تو.",
     "situations": [
      {
       "where": "مع صاحبك",
@@ -5196,7 +5196,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "بعد to / about / used to يجي الفعل بـ-ing",
-     "body": "«I'm used to getting up early»، «I'm thinking about changing my job». بعد used to وthinking about الفعل ياخد -ing، ماشي المصدر.",
+     "body": "«I'm used to getting up early»، «I'm thinking about changing my job». بعد used to وthinking about الفعل ياخد -ing، مش المصدر.",
      "lessons": [
       "b1-02",
       "b1-06"
@@ -5220,14 +5220,14 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "الشرط غير الحقيقي: If I had… I'd…",
-     "body": "«If I had more time, I'd travel more». الحاجة اللي ماشي موجودة تجي في الماضي (had)، والجواب يجي بـwould (I'd). ما تقولش «If I have» كي تحكي على أمنية.",
+     "body": "«If I had more time, I'd travel more». الحاجة اللي مش موجودة تجي في الماضي (had)، والجواب يجي بـwould (I'd). ما تقولش «If I have» كي تحكي على أمنية.",
      "lessons": [
       "b1-24"
      ]
     },
     {
      "name": "looking forward to + -ing",
-     "body": "«I'm looking forward to meeting your family». بعد looking forward to الفعل بـ-ing، ماشي المصدر. ومع الاسم عادي: looking forward to the holiday.",
+     "body": "«I'm looking forward to meeting your family». بعد looking forward to الفعل بـ-ing، مش المصدر. ومع الاسم عادي: looking forward to the holiday.",
      "lessons": [
       "b1-26"
      ]
@@ -5338,42 +5338,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "b2-03",
-    "title": "ماشي بالساهل",
+    "title": "مش بالساهل",
     "frame": "It's not as simple as that.",
     "sentence": "It's not as simple as that.",
-    "ar": "المسألة ماشي بالساهل هذا.",
+    "ar": "المسألة مش بالساهل هذا.",
     "why": "ترفض تبسيط كبير بلا ما تهجم. تقول إن الموضوع فيه تفاصيل ما تشوفش.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "It's not as simple as that.",
       "them": "What am I missing?",
-      "arYou": "المسألة ماشي بالساهل هذا.",
+      "arYou": "المسألة مش بالساهل هذا.",
       "arThem": "شنو اللي ما شفتهوش؟"
      },
      {
       "where": "في الاجتماع",
       "you": "It's not as simple as that, there are rules.",
       "them": "Which rules?",
-      "arYou": "المسألة ماشي بالساهل، فيه قوانين.",
+      "arYou": "المسألة مش بالساهل، فيه قوانين.",
       "arThem": "أي قوانين؟"
      },
      {
       "where": "مع صاحبك",
       "you": "It's not as simple as that, believe me.",
       "them": "OK, explain it to me.",
-      "arYou": "المسألة ماشي بالساهل هذا، ثق فيّ.",
+      "arYou": "المسألة مش بالساهل هذا، ثق فيّ.",
       "arThem": "أوكي، فسّرلي."
      }
     ],
     "swaps": [
      {
       "en": "It's not as simple as that, there are rules.",
-      "ar": "المسألة ماشي بالساهل، فيه قوانين."
+      "ar": "المسألة مش بالساهل، فيه قوانين."
      },
      {
       "en": "It's not as simple as that, believe me.",
-      "ar": "المسألة ماشي بالساهل هذا، ثق فيّ."
+      "ar": "المسألة مش بالساهل هذا، ثق فيّ."
      }
     ]
    },
@@ -5464,39 +5464,39 @@ export const templateLevels: TemplateLevel[] = [
     "title": "بصراحة",
     "frame": "To be honest, I'm not convinced.",
     "sentence": "To be honest, I'm not convinced.",
-    "ar": "بصراحة، ماشي مقتنع.",
-    "why": "«To be honest» = بصراحة (تخفّف الرفض)، و«not convinced» = ماشي مقتنع. رفض واضح بلا إحراج.",
+    "ar": "بصراحة، مش مقتنع.",
+    "why": "«To be honest» = بصراحة (تخفّف الرفض)، و«not convinced» = مش مقتنع. رفض واضح بلا إحراج.",
     "situations": [
      {
       "where": "في الاجتماع",
       "you": "To be honest, I'm not convinced.",
       "them": "What would convince you?",
-      "arYou": "بصراحة، ماشي مقتنع.",
+      "arYou": "بصراحة، مش مقتنع.",
       "arThem": "شنو يقتنعك؟"
      },
      {
       "where": "في الشغل",
       "you": "To be honest, I'm not convinced by this plan.",
       "them": "Let's hear your idea.",
-      "arYou": "بصراحة، ماشي مقتنع بهذي الخطة.",
+      "arYou": "بصراحة، مش مقتنع بهذي الخطة.",
       "arThem": "خلّينا نسمعوا فكرتك."
      },
      {
       "where": "مع صاحبك",
       "you": "To be honest, I'm not convinced it will work.",
       "them": "We'll see.",
-      "arYou": "بصراحة، ماشي مقتنع إنها تنجح.",
+      "arYou": "بصراحة، مش مقتنع إنها تنجح.",
       "arThem": "نشوفوا."
      }
     ],
     "swaps": [
      {
       "en": "To be honest, I'm not convinced by this plan.",
-      "ar": "بصراحة، ماشي مقتنع بهذي الخطة."
+      "ar": "بصراحة، مش مقتنع بهذي الخطة."
      },
      {
       "en": "To be honest, I'm not convinced it will work.",
-      "ar": "بصراحة، ماشي مقتنع إنها تنجح."
+      "ar": "بصراحة، مش مقتنع إنها تنجح."
      }
     ]
    },
@@ -5546,14 +5546,14 @@ export const templateLevels: TemplateLevel[] = [
     "title": "نقدّر لو",
     "frame": "I'd appreciate it if you could ___.",
     "sentence": "I'd appreciate it if you could send it today.",
-    "ar": "نقدّر لو تبعثها اليوم.",
+    "ar": "نقدّر لو توصلها اليوم.",
     "why": "أرسم طريقة للطلب. «I'd appreciate it if you could» = نقدّر لو تقدر... بعدها الفعل في المصدر.",
     "situations": [
      {
       "where": "في الإيميل",
       "you": "I'd appreciate it if you could send it today.",
       "them": "I'll send it right away.",
-      "arYou": "نقدّر لو تبعثها اليوم.",
+      "arYou": "نقدّر لو توصلها اليوم.",
       "arThem": "نبعثها تو."
      },
      {
@@ -5896,7 +5896,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "If I'd known it was so far, I would have taken a taxi.",
       "them": "It's not that bad.",
       "arYou": "لو كنت عرفت إنه بعيد لهذي الدرجة، كنت خدت تكسي.",
-      "arThem": "ماشي لهذي الدرجة."
+      "arThem": "مش لهذي الدرجة."
      }
     ],
     "swaps": [
@@ -6117,42 +6117,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "b2-22",
-    "title": "ماشي في يدي",
+    "title": "مش في يدي",
     "frame": "I'm not in a position to ___.",
     "sentence": "I'm not in a position to promise that.",
-    "ar": "ماشي في يدي نوعد بهذا.",
-    "why": "«not in a position to» = ماشي في موقع/يد يخلّيني نعملها. رفض رسمي مهذّب للسلطة.",
+    "ar": "مش في يدي نوعد بهذا.",
+    "why": "«not in a position to» = مش في موقع/يد يخلّيني نعملها. رفض رسمي مهذّب للسلطة.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "I'm not in a position to promise that.",
       "them": "Who can decide?",
-      "arYou": "ماشي في يدي نوعد بهذا.",
+      "arYou": "مش في يدي نوعد بهذا.",
       "arThem": "شكون يقدر يقرّر؟"
      },
      {
       "where": "في التلفون",
       "you": "I'm not in a position to give a discount.",
       "them": "Can I speak to your manager?",
-      "arYou": "ماشي في يدي نعطي تخفيض.",
+      "arYou": "مش في يدي نعطي تخفيض.",
       "arThem": "نقدر نحكي مع المدير؟"
      },
      {
       "where": "في الشركة",
       "you": "I'm not in a position to sign this today.",
       "them": "When can you?",
-      "arYou": "ماشي في يدي نمضي هذا اليوم.",
+      "arYou": "مش في يدي نمضي هذا اليوم.",
       "arThem": "وقتاش تقدر؟"
      }
     ],
     "swaps": [
      {
       "en": "I'm not in a position to give a discount.",
-      "ar": "ماشي في يدي نعطي تخفيض."
+      "ar": "مش في يدي نعطي تخفيض."
      },
      {
       "en": "I'm not in a position to sign this today.",
-      "ar": "ماشي في يدي نمضي هذا اليوم."
+      "ar": "مش في يدي نمضي هذا اليوم."
      }
     ]
    },
@@ -6491,7 +6491,7 @@ export const templateLevels: TemplateLevel[] = [
    "rules": [
     {
      "name": "الرأي المؤدب: I take your point / To be honest / As far as I'm concerned",
-     "body": "ثلاث بوابات تفتح بيها رأيك. «As far as I'm concerned» = بالنسبة لي. «I take your point, but» = فهمتك، بس. «To be honest, I'm not convinced» = بصراحة ماشي مقتنع. كلها تخلّي الرفض محترم.",
+     "body": "ثلاث بوابات تفتح بيها رأيك. «As far as I'm concerned» = بالنسبة لي. «I take your point, but» = فهمتك، بس. «To be honest, I'm not convinced» = بصراحة مش مقتنع. كلها تخلّي الرفض محترم.",
      "lessons": [
       "b2-01",
       "b2-02",
@@ -6507,7 +6507,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "would have to / would be willing to / I'm not in a position to",
-     "body": "ثلاث درجات من الرفض والتأجيل: «I'd have to think about it» (لازم نفكّر)، «Would you be willing to…?» (مستعد؟)، «I'm not in a position to…» (ماشي في يدي). اختار على حسب قوة موقفك.",
+     "body": "ثلاث درجات من الرفض والتأجيل: «I'd have to think about it» (لازم نفكّر)، «Would you be willing to…?» (مستعد؟)، «I'm not in a position to…» (مش في يدي). اختار على حسب قوة موقفك.",
      "lessons": [
       "b2-05",
       "b2-19",
@@ -6524,7 +6524,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "أول مرة: It's the first time I've ever…",
-     "body": "«It's the first time» يجيب معاه المضارع التام، ماشي الماضي: I've ever flown، ماشي I ever flew.",
+     "body": "«It's the first time» يجيب معاه المضارع التام، مش الماضي: I've ever flown، مش I ever flew.",
      "lessons": [
       "b2-18"
      ]
@@ -6564,42 +6564,42 @@ export const templateLevels: TemplateLevel[] = [
   "lessons": [
    {
     "id": "c1-01",
-    "title": "ماشي إني ما نبيش",
+    "title": "مش إني ما نبيش",
     "frame": "It's not that I don't want to, it's just that ___.",
     "sentence": "It's not that I don't want to, it's just that I'm busy.",
-    "ar": "ماشي إني ما نبيش، بس أنا مشغول.",
+    "ar": "مش إني ما نبيش، بس أنا مشغول.",
     "why": "تنفي سوء الفهم قبل ما تفسّر. بنية «It's not that…, it's just that…» تنقذ الموقف من الحساسية.",
     "situations": [
      {
       "where": "مع صاحبك",
       "you": "It's not that I don't want to, it's just that I'm busy.",
       "them": "I understand, no pressure.",
-      "arYou": "ماشي إني ما نبيش، بس أنا مشغول.",
+      "arYou": "مش إني ما نبيش، بس أنا مشغول.",
       "arThem": "فاهمك، مافيش ضغط."
      },
      {
       "where": "في الشغل",
       "you": "It's not that I don't want to help, it's just that I don't have the time.",
       "them": "Fair enough.",
-      "arYou": "ماشي إني ما نبيش نعاون، بس ما عنديش وقت.",
+      "arYou": "مش إني ما نبيش نعاون، بس ما عنديش وقت.",
       "arThem": "معقول."
      },
      {
       "where": "في العايلة",
       "you": "It's not that I don't care, it's just that I need space.",
       "them": "We'll give you time.",
-      "arYou": "ماشي إني ما يهمّنيش، بس نحتاج مساحة.",
+      "arYou": "مش إني ما يهمّنيش، بس نحتاج مساحة.",
       "arThem": "نعطيوك وقت."
      }
     ],
     "swaps": [
      {
       "en": "It's not that I don't want to help, it's just that I don't have the time.",
-      "ar": "ماشي إني ما نبيش نعاون، بس ما عنديش وقت."
+      "ar": "مش إني ما نبيش نعاون، بس ما عنديش وقت."
      },
      {
       "en": "It's not that I don't care, it's just that I need space.",
-      "ar": "ماشي إني ما يهمّنيش، بس نحتاج مساحة."
+      "ar": "مش إني ما يهمّنيش، بس نحتاج مساحة."
      }
     ]
    },
@@ -6828,14 +6828,14 @@ export const templateLevels: TemplateLevel[] = [
       "you": "What you're saying is that the order was cancelled.",
       "them": "Yes, unfortunately.",
       "arYou": "اللي تقصده إن الطلبية تلغت.",
-      "arThem": "إيه، للأسف."
+      "arThem": "اي، للأسف."
      },
      {
       "where": "مع صاحبك",
       "you": "What you're saying is that I was wrong.",
       "them": "Not wrong, just early.",
       "arYou": "اللي تقصده إني غلطت.",
-      "arThem": "ماشي غلطت، بس استعجلت."
+      "arThem": "مش غلطت، بس استعجلت."
      }
     ],
     "swaps": [
@@ -6944,7 +6944,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "It boils down to money.",
       "them": "Sadly, yes.",
       "arYou": "الحكاية كلها في الفلوس.",
-      "arThem": "للأسف، إيه."
+      "arThem": "للأسف، اي."
      },
      {
       "where": "في الشغل",
@@ -7101,7 +7101,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "It would be in your interest to ___.",
     "sentence": "It would be in your interest to sign today.",
     "ar": "في مصلحتك تمضي اليوم.",
-    "why": "«in your interest» = في مصلحتك. تحرّك الطرف الثاني بمصلحته، ماشي بالضغط.",
+    "why": "«in your interest» = في مصلحتك. تحرّك الطرف الثاني بمصلحته، مش بالضغط.",
     "situations": [
      {
       "where": "في التلفون",
@@ -7138,42 +7138,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "c1-15",
-    "title": "ماشي مجبورين",
+    "title": "مش مجبورين",
     "frame": "We're under no obligation to ___.",
     "sentence": "We're under no obligation to accept.",
-    "ar": "ماشي مجبورين نقبلوا.",
-    "why": "«under no obligation» = ماشي ملزوم/مجبور. تثبّت موقعك القانوني بلا ما تكون عدواني.",
+    "ar": "مش مجبورين نقبلوا.",
+    "why": "«under no obligation» = مش ملزوم/مجبور. تثبّت موقعك القانوني بلا ما تكون عدواني.",
     "situations": [
      {
       "where": "في الشركة",
       "you": "We're under no obligation to accept.",
       "them": "Let's talk about the terms.",
-      "arYou": "ماشي مجبورين نقبلوا.",
+      "arYou": "مش مجبورين نقبلوا.",
       "arThem": "خلّينا نحكيو على الشروط."
      },
      {
       "where": "في التلفون",
       "you": "We're under no obligation to pay now.",
       "them": "I'll check with my manager.",
-      "arYou": "ماشي مجبورين نخلّصوا تو.",
+      "arYou": "مش مجبورين نخلّصوا تو.",
       "arThem": "نتأكد من المدير."
      },
      {
       "where": "في الشغل",
       "you": "We're under no obligation to explain our reasons.",
       "them": "Understood.",
-      "arYou": "ماشي مجبورين نفسّروا أسبابنا.",
+      "arYou": "مش مجبورين نفسّروا أسبابنا.",
       "arThem": "مفهوم."
      }
     ],
     "swaps": [
      {
       "en": "We're under no obligation to pay now.",
-      "ar": "ماشي مجبورين نخلّصوا تو."
+      "ar": "مش مجبورين نخلّصوا تو."
      },
      {
       "en": "We're under no obligation to explain our reasons.",
-      "ar": "ماشي مجبورين نفسّروا أسبابنا."
+      "ar": "مش مجبورين نفسّروا أسبابنا."
      }
     ]
    },
@@ -7343,42 +7343,42 @@ export const templateLevels: TemplateLevel[] = [
    },
    {
     "id": "c1-20",
-    "title": "ماشي من عوايدي",
+    "title": "مش من عوايدي",
     "frame": "It's not something I'd normally do.",
     "sentence": "It's not something I'd normally do, but I'll make an exception.",
-    "ar": "ماشي من عوايدي، بس ندير استثناء.",
+    "ar": "مش من عوايدي، بس ندير استثناء.",
     "why": "تستعملها كي تخرج على قاعدتك — تعطي الاستثناء قيمة وتخلّي الطرف الثاني يحسّ بيها.",
     "situations": [
      {
       "where": "في الشغل",
       "you": "It's not something I'd normally do, but I'll make an exception.",
       "them": "I appreciate that.",
-      "arYou": "ماشي من عوايدي، بس ندير استثناء.",
+      "arYou": "مش من عوايدي، بس ندير استثناء.",
       "arThem": "نقدّر هذا."
      },
      {
       "where": "في التلفون",
       "you": "It's not something I'd normally do, but I'll send it today.",
       "them": "Thank you, that helps a lot.",
-      "arYou": "ماشي من عوايدي، بس نبعثها اليوم.",
+      "arYou": "مش من عوايدي، بس نبعثها اليوم.",
       "arThem": "شكراً، هذا يعاون هلبا."
      },
      {
       "where": "مع صاحبك",
       "you": "It's not something I'd normally do, but I'll lend you the car.",
       "them": "You're a real friend.",
-      "arYou": "ماشي من عوايدي، بس نسلفك العربية.",
+      "arYou": "مش من عوايدي، بس نسلفك العربية.",
       "arThem": "إنت صاحب صح."
      }
     ],
     "swaps": [
      {
       "en": "It's not something I'd normally do, but I'll send it today.",
-      "ar": "ماشي من عوايدي، بس نبعثها اليوم."
+      "ar": "مش من عوايدي، بس نبعثها اليوم."
      },
      {
       "en": "It's not something I'd normally do, but I'll lend you the car.",
-      "ar": "ماشي من عوايدي، بس نسلفك العربية."
+      "ar": "مش من عوايدي، بس نسلفك العربية."
      }
     ]
    },
@@ -7491,7 +7491,7 @@ export const templateLevels: TemplateLevel[] = [
       "you": "I'd sooner walk than take that bus.",
       "them": "It's not that far.",
       "arYou": "نفضّل نمشي على ما ناخد هذا الباص.",
-      "arThem": "ماشي بعيد لهذي الدرجة."
+      "arThem": "مش بعيد لهذي الدرجة."
      }
     ],
     "swaps": [
@@ -7552,7 +7552,7 @@ export const templateLevels: TemplateLevel[] = [
     "frame": "That's beside the point.",
     "sentence": "That's beside the point.",
     "ar": "هذا برّه الموضوع.",
-    "why": "«beside the point» = ماشي في صلب الموضوع. ترجّع النقاش بلا ما تهين اللي قالها.",
+    "why": "«beside the point» = مش في صلب الموضوع. ترجّع النقاش بلا ما تهين اللي قالها.",
     "situations": [
      {
       "where": "في الاجتماع",
@@ -7795,7 +7795,7 @@ export const templateLevels: TemplateLevel[] = [
   ],
   "note": {
    "title": "شنو بنى القوالب الثلاثين هذي",
-   "intro": "في C1 القوالب ماشي بس جمل — هذي أدوات نقاش. هذي الأنظمة اللي جوّاها، وكلها تشتغل في الكلام اليومي ماشي في الكتب بس.",
+   "intro": "في C1 القوالب مش بس جمل — هذي أدوات نقاش. هذي الأنظمة اللي جوّاها، وكلها تشتغل في الكلام اليومي مش في الكتب بس.",
    "rules": [
     {
      "name": "التخفيف والتحفّظ: I'd argue / There's a case for / I'd be inclined to",
@@ -7815,7 +7815,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "الاعتراض الهادي: That said / That's beside the point / I wouldn't go that far",
-     "body": "ثلاث طرق تعترض بلا خصام. «That said» تقبل وبعدها ترجع لنقطتك، «beside the point» تقول ماشي في صلب الموضوع، «I wouldn't go that far» ترفض المبالغة.",
+     "body": "ثلاث طرق تعترض بلا خصام. «That said» تقبل وبعدها ترجع لنقطتك، «beside the point» تقول مش في صلب الموضوع، «I wouldn't go that far» ترفض المبالغة.",
      "lessons": [
       "c1-04",
       "c1-06",
@@ -7840,7 +7840,7 @@ export const templateLevels: TemplateLevel[] = [
     },
     {
      "name": "التفاوض المتقدّم: deal-breaker / assurances / under no obligation",
-     "body": "«That's a deal-breaker» = خط أحمر، «I'd want assurances that…» = نبي ضمانات، «We're under no obligation to…» = ماشي مجبورين. هذي لغة تثبّت بيها موقعك.",
+     "body": "«That's a deal-breaker» = خط أحمر، «I'd want assurances that…» = نبي ضمانات، «We're under no obligation to…» = مش مجبورين. هذي لغة تثبّت بيها موقعك.",
      "lessons": [
       "c1-15",
       "c1-16",

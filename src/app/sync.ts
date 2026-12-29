@@ -47,10 +47,40 @@ const mergeJomal = (a: any, b: any) => {
   return { done: uni(A.done, B.done), intro: uni(A.intro, B.intro), weak };
 };
 
+// «تحدي اللسان»: أحسن وقت (الأقل) وأحسن دقة (الأعلى) لكل جملة
+const TONGUE_KEY = 'kalimni:v1:tongue';
+const tongueBook = (v: any) => {
+  const o: Record<string, { t: number; a: number }> = {};
+  if (v && typeof v === 'object') for (const k of Object.keys(v)) {
+    const r = v[k] || {};
+    o[k] = { t: num(r.t), a: num(r.a) };
+  }
+  return o;
+};
+export function readTongue() {
+  try { return tongueBook(JSON.parse(localStorage.getItem(TONGUE_KEY) || '{}')); } catch { return {}; }
+}
+export function writeTongue(b: any) {
+  try { localStorage.setItem(TONGUE_KEY, JSON.stringify(tongueBook(b))); } catch {}
+}
+const mergeTongue = (a: any, b: any) => {
+  const A = tongueBook(a), B = tongueBook(b);
+  const out: Record<string, { t: number; a: number }> = { ...A };
+  for (const k of Object.keys(B)) {
+    const x = A[k] || { t: 0, a: 0 }, y = B[k];
+    out[k] = {
+      t: x.t && y.t ? Math.min(x.t, y.t) : (x.t || y.t),
+      a: Math.max(x.a, y.a),
+    };
+  }
+  return out;
+};
+
 export function pickProgress(s: any) {
   const o: any = {};
   for (const k of SYNC_FIELDS) if (s && s[k] !== undefined) o[k] = s[k];
   for (const k of MAP_FIELDS) if (o[k]) o[k] = swapKeys(o[k], KEY_OUT, OUT_RE);
+  o.tongue = readTongue();
   const jm = readJomal();
   o.jomal = { done: jm.done, intro: jm.intro, weak: swapKeys(jm.weak, KEY_OUT, OUT_RE) };
   return o;
@@ -101,6 +131,7 @@ export function mergeProgress(local: any, remote: any) {
   out.goalMin = l.goalMin || r.goalMin || 20;
   out.introDone = !!(l.introDone || r.introDone);
   out.jomal = mergeJomal(l.jomal, r.jomal);
+  out.tongue = mergeTongue(l.tongue, r.tongue);
   return out;
 }
 

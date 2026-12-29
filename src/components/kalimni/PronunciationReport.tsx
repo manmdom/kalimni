@@ -6,13 +6,14 @@ import type {Report} from '../../app/assess';
 
 const arNum = (n: number) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
 
-export function PronunciationReport({report, speak, vosk}:{report:Report; speak:(s:string)=>void; vosk?:string}) {
+export function PronunciationReport({report, speak, vosk, latin}:{report:Report; speak:(s:string)=>void; vosk?:string; latin?:boolean}) {
+  const n=(x:number)=>latin?String(x):arNum(x);
   if (!report || !report.words.length) return null;
   const tone = report.score >= 80 ? 'good' : report.score >= 55 ? 'mid' : 'low';
   return <div className="pron">
     <div className="pron-top">
       <b className="pron-title">النطق كلمة بكلمة</b>
-      <span className={'pron-score ' + tone}>{arNum(report.score)}<i>/١٠٠</i></span>
+      <span className={'pron-score ' + tone}>{n(report.score)}<i>/{latin?'100':'١٠٠'}</i></span>
     </div>
     <div className="pron-words">
       {report.words.map((w, i) => (

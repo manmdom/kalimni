@@ -1,5 +1,5 @@
 'use client';
-// «تحدي اللسان» — تقرا جملة بصوت عالي، والموقع يقيس الوقت والدقة والكلمات الغلط.
+// «تحدي اللهجة» — تقرا جملة بصوت عالي، والموقع يقيس الوقت والدقة والكلمات الغلط.
 // الحكم من نفس محرّك الموقع (assess.ts + settle) — ما فيه حكم جديد ولا حساب مختلف.
 import {useEffect,useRef,useState} from 'react';
 import {ArrowLeft,Mic,Square,RotateCcw,Shuffle,Play,Trophy} from 'lucide-react';
@@ -11,7 +11,7 @@ import {audioUrl} from '../../lib/kalimni/audio';
 import {startNativeSpeech,stopNativeSpeech} from '../../app/native-speech';
 import {PronunciationReport} from './PronunciationReport';
 import {SayBtn} from './SayBtn';
-import {tongueItems,tongueStart,saveTongueRun,readTongue,TONGUE_MIN_ACC} from '../../app/tongue';
+import {tongueItems,tongueGroups,tongueStart,saveTongueRun,readTongue,TONGUE_MIN_ACC} from '../../app/tongue';
 import type {TongueItem,TongueBest} from '../../app/tongue';
 
 const words=(s:string)=>s.trim().split(/\s+/).filter(Boolean).length;
@@ -125,7 +125,7 @@ export function TongueChallenge(){
   const stopRec=()=>{try{rec.current&&rec.current.stop()}catch{}};
 
   if(phase==='count') return <div className="tg tg-count-wrap">
-    <p className="tg-eyebrow">تحدي اللسان</p>
+    <p className="tg-eyebrow">تحدي اللهجة</p>
     <div className="tg-count" key={count}>{count>0?count:'يلا!'}</div>
     <p className="tg-sentence" dir="ltr">{item.en}</p>
     <p className="tg-ar">{item.ar}</p>
@@ -141,9 +141,9 @@ export function TongueChallenge(){
   </div>;
 
   if(phase==='ready'){
-    if(busy||!take) return <div className="tg"><p className="tg-eyebrow">تحدي اللسان</p><p className="tg-hint">قاعدين نحسبوا النتيجة…</p></div>;
+    if(busy||!take) return <div className="tg"><p className="tg-eyebrow">تحدي اللهجة</p><p className="tg-hint">قاعدين نحسبوا النتيجة…</p></div>;
     return <div className="tg">
-      <p className="tg-eyebrow">تحدي اللسان</p>
+      <p className="tg-eyebrow">تحدي اللهجة</p>
       <p className="tg-sentence small" dir="ltr">{item.en}</p>
       <TongueResult item={item} take={take} secs={secs} best={best} isBestTime={recFlag.t} isBestAcc={recFlag.a}
         onAgain={()=>begin()} onNext={()=>pick((i+1)%tongueItems.length)} onNew={random}/>
@@ -152,7 +152,7 @@ export function TongueChallenge(){
 
   return <div className="tg">
     <div className="tg-head">
-      <div><p className="tg-eyebrow">تحدي اللسان</p><h2>اقراها بصوت عالي — نقيسوا الوقت والدقة</h2></div>
+      <div><p className="tg-eyebrow">تحدي اللهجة</p><h2>اقراها بصوت عالي — نقيسوا الوقت والدقة</h2></div>
       <button className="tg-random" onClick={random}><Shuffle size={15}/> جملة عشوائية</button>
     </div>
     {err&&<p className="sayit-err">{err}</p>}
@@ -167,13 +167,17 @@ export function TongueChallenge(){
       </div>
       <p className="tg-hint">أحسن وقت يتحسب بس لما الدقة {TONGUE_MIN_ACC}% ولا أكثر.</p>
     </div>
-    <p className="tg-list-title">اختار جملة</p>
-    <div className="tg-list">
-      {tongueItems.map((it,n)=><button key={it.id} className={'tg-item'+(n===i?' on':'')} onClick={()=>pick(n)}>
-        <span className="tg-item-en" dir="ltr">{it.en}</span>
-        <span className="tg-item-ar">{it.ar}</span>
-        <span className="tg-item-tag">{it.tag}</span>
-      </button>)}
+    <div className="tg-groups">
+      {tongueGroups.map(g=><div className="tg-group" key={g.key}>
+        <p className="tg-list-title">{g.label}<span className="tg-count-chip">{g.items.length}</span></p>
+        <div className="tg-list">
+          {g.items.map(it=>{const n=tongueItems.findIndex(x=>x.id===it.id);return <button key={it.id} className={'tg-item'+(n===i?' on':'')} onClick={()=>pick(n)}>
+            <span className="tg-item-en" dir="ltr">{it.en}</span>
+            <span className="tg-item-ar">{it.ar}</span>
+            <span className="tg-item-tag">{it.kind==='course'?(it.level||'')+' · '+it.tag:it.tag}</span>
+          </button>})}
+        </div>
+      </div>)}
     </div>
   </div>;
 }

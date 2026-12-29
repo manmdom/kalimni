@@ -47,7 +47,7 @@ const mergeJomal = (a: any, b: any) => {
   return { done: uni(A.done, B.done), intro: uni(A.intro, B.intro), weak };
 };
 
-// «تحدي اللسان»: أحسن وقت (الأقل) وأحسن دقة (الأعلى) لكل جملة
+// «تحدي اللهجة»: أحسن وقت (الأقل) وأحسن دقة (الأعلى) لكل جملة
 const TONGUE_KEY = 'kalimni:v1:tongue';
 const tongueBook = (v: any) => {
   const o: Record<string, { t: number; a: number }> = {};

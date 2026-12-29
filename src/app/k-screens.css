@@ -391,3 +391,8 @@
 .dark .tg-card,.dark .tg-item,.dark .tg-stat,.dark .tg-verdict{background:#202334;border-color:#303449;color:#eef0f8}
 .dark .tg-item.on{background:#272a3d;border-color:#3b3663}
 .dark .tg-sentence,.dark .tg-item-en,.dark .tg-stat b{color:#eef0f8}
+.tg-groups{display:grid;gap:14px;margin-top:2px}
+.tg-group{display:grid;gap:7px}
+.tg-list-title{display:flex;align-items:center;gap:7px;margin:0}
+.tg-count-chip{font:600 10px Inter,system-ui;color:#6f6a8f;background:#f1efff;border-radius:20px;padding:2px 7px}
+.dark .tg-count-chip{background:#2a2744;color:#b9b2ff}

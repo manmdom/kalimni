@@ -1,38 +1,82 @@
-// «تحدي اللسان» — جمل قصيرة تقراها بصوت عالي، والموقع يقيس الوقت والدقة.
-// نص الجمل من الكورس نفسه (templates.ts) — ما نألّفش. والتويسترز مكتوبة إنجليزي صحيح
-// ومعاها ترجمة ليبية، ومش موجودة في الكورس.
+// «تحدي اللهجة» — مقطع تقراه بصوت عالي، والموقع يقيس الوقت والدقة.
+// المقاطع: كل مقطع ٢-٣ جمل متتالية من نفس المستوى في مسار الجمل (نص الكورس نفسه، ما نألّفش)،
+// مجموعها ٣ سطور على الأقل. والتويسترز مجموعة مستقلة في الآخر.
 import {templateLevels} from './templates';
 
-export type TongueItem = { id: string; kind: 'course' | 'twister'; en: string; ar: string; tag: string };
+export type TongueItem = { id: string; kind: 'course' | 'twister'; en: string; ar: string; tag: string; level: string };
 
 const wordsOf = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
-// «Hello!» مش تحدي: ناخذوا بس جمل الكورس اللي فيها ٤ كلمات وأكثر
-const course: TongueItem[] = templateLevels.flatMap((lv) =>
-  lv.lessons
-    .filter((l) => wordsOf(l.sentence) >= 4)
-    .map((l) => ({ id: 'c-' + l.id, kind: 'course' as const, en: l.sentence, ar: l.ar, tag: lv.id + ' · ' + l.title })),
-);
+// ثلاثة سطور على شاشة 390px ≈ ٢٠ كلمة. نجمّعوا لين نوصلوها.
+const MIN_WORDS = 20;
+
+const passages: TongueItem[] = templateLevels.flatMap((lv) => {
+  const ls = lv.lessons.filter((l) => l.sentence && l.sentence.trim());
+  const out: TongueItem[] = [];
+  let i = 0;
+  while (i < ls.length) {
+    const take: typeof ls = [];
+    let w = 0;
+    while (i < ls.length && take.length < 10 && (w < MIN_WORDS || take.length < 2)) {
+      take.push(ls[i]); w += wordsOf(ls[i].sentence); i++;
+    }
+    out.push({
+      id: 'p-' + lv.id + '-' + (out.length + 1),
+      kind: 'course',
+      en: take.map((x) => x.sentence).join(' '),
+      ar: take.map((x) => x.ar).join(' '),
+      tag: take.slice(0, 2).map((x) => x.title).join(' · ') + (take.length > 2 ? ' +' + (take.length - 2) : ''),
+      level: lv.id,
+    });
+  }
+  return out;
+});
 
 export const twisters: TongueItem[] = [
-  { id: 't-01', kind: 'twister', en: 'She sells sea shells by the sea shore and the shells she sells are sea shells.', ar: 'تبيع أصداف بحرية على شط البحر، والأصداف اللي تبيعها أصداف بحرية.', tag: 'تويستر · أصوات s و sh' },
-  { id: 't-02', kind: 'twister', en: 'Peter Piper picked a peck of pickled peppers, a peck of pickled peppers Peter Piper picked.', ar: 'بيتر بايبر خذا كيل فلفل مخلّل، وكيل الفلفل المخلّل هذا خذاه بيتر بايبر.', tag: 'تويستر · صوت p' },
-  { id: 't-03', kind: 'twister', en: 'How much wood would a woodchuck chuck if a woodchuck could chuck wood?', ar: 'قدّاش من خشب يرمي حيوان الخشب لو كان يقدر يرمي خشب؟', tag: 'تويستر · w و ch' },
-  { id: 't-04', kind: 'twister', en: 'Red lorry, yellow lorry, red lorry, yellow lorry, red lorry, yellow lorry.', ar: 'شاحنة حمرا، شاحنة صفرا، شاحنة حمرا، شاحنة صفرا، شاحنة حمرا، شاحنة صفرا.', tag: 'تويستر · r و l' },
-  { id: 't-05', kind: 'twister', en: 'I scream, you scream, we all scream for ice cream on a hot day.', ar: 'أنا نصرّخ، انت تصرّخ، وكلنا نصرّخو على المثلجات في يوم حار.', tag: 'تويستر · scream / ice cream' },
-  { id: 't-06', kind: 'twister', en: 'A big black bug bit a big black bear and made the big black bear bleed.', ar: 'حشرة سودا كبيرة عضّت دب أسود كبير وخلّت الدم يسيّل منّه.', tag: 'تويستر · b و bl' },
-  { id: 't-07', kind: 'twister', en: 'Six slick slim sycamore saplings stood still in the strong storm.', ar: 'ست شتلات دلب ناعمة ورقيقة وقفت ساكنة في العاصفة القوية.', tag: 'تويستر · s clusters' },
-  { id: 't-08', kind: 'twister', en: 'The thirty-three thieves thought that they thrilled the throne throughout Thursday.', ar: 'الثلاثة والثلاثين حرامي خمّنوا إنهم هزّوا العرش طول نهار الخميس.', tag: 'تويستر · th' },
-  { id: 't-09', kind: 'twister', en: 'Fresh fried fish, fish fresh fried, fried fish fresh, fish fried fresh.', ar: 'حوت مقلي طازج، حوت طازج مقلي، حوت مقلي طازج، حوت مقلي طازج.', tag: 'تويستر · f و sh' },
-  { id: 't-10', kind: 'twister', en: 'Eleven benevolent elephants eagerly ate eight enormous elegant eggplants.', ar: 'أحد عشر فيل طيّب أكلوا بلهفة ثمانية باذنجان كبير وأنيق.', tag: 'تويستر · e و l' },
+  { id: 't-01', kind: 'twister', level: 'A1', en: 'I scream, you scream, we all scream for ice cream on a hot day.', ar: 'أنا نصرّخ، انت تصرّخ، وكلنا نصرّخو على المثلجات في يوم حار.', tag: 'scream / ice cream' },
+  { id: 't-02', kind: 'twister', level: 'A1', en: 'If a dog chews shoes, whose shoes does he choose?', ar: 'لو الكلب يقضم صباط، صباط منو يختار؟', tag: 'sh / ch' },
+  { id: 't-03', kind: 'twister', level: 'A1', en: 'Fuzzy Wuzzy was a bear, Fuzzy Wuzzy had no hair.', ar: 'فازي وازي كان دب، وفازي وازي ما كانش عندو شعر.', tag: 'z و f' },
+  { id: 't-04', kind: 'twister', level: 'A1', en: 'Black background, brown background, black background, brown background.', ar: 'خلفية كحلة، خلفية بنية، خلفية كحلة، خلفية بنية.', tag: 'bl و br' },
+  { id: 't-05', kind: 'twister', level: 'A2', en: 'She sells sea shells by the sea shore and the shells she sells are sea shells.', ar: 'تبيع أصداف بحرية على شط البحر، والأصداف اللي تبيعها أصداف بحرية.', tag: 's و sh' },
+  { id: 't-06', kind: 'twister', level: 'A2', en: 'Peter Piper picked a peck of pickled peppers, a peck of pickled peppers Peter Piper picked.', ar: 'بيتر بايبر خذا كيل فلفل مخلّل، وكيل الفلفل المخلّل هذا خذاه بيتر بايبر.', tag: 'صوت p' },
+  { id: 't-07', kind: 'twister', level: 'A2', en: 'How much wood would a woodchuck chuck if a woodchuck could chuck wood?', ar: 'قدّاش من خشب يرمي حيوان الخشب لو كان يقدر يرمي خشب؟', tag: 'w و ch' },
+  { id: 't-08', kind: 'twister', level: 'A2', en: 'Red lorry, yellow lorry, red lorry, yellow lorry, red lorry, yellow lorry.', ar: 'شاحنة حمرا، شاحنة صفرا، شاحنة حمرا، شاحنة صفرا، شاحنة حمرا، شاحنة صفرا.', tag: 'r و l' },
+  { id: 't-09', kind: 'twister', level: 'A2', en: 'A big black bug bit a big black bear and made the big black bear bleed.', ar: 'حشرة سودا كبيرة عضّت دب أسود كبير وخلّت الدم يسيّل منّه.', tag: 'b و bl' },
+  { id: 't-10', kind: 'twister', level: 'A2', en: 'Fresh fried fish, fish fresh fried, fried fish fresh, fish fried fresh.', ar: 'حوت مقلي طازج، حوت طازج مقلي، حوت مقلي طازج، حوت مقلي طازج.', tag: 'f و sh' },
+  { id: 't-11', kind: 'twister', level: 'A2', en: 'Betty Botter bought some butter, but she said the butter is bitter.', ar: 'بيتي بوتر شارت زبدة، بس قالت الزبدة مرّة.', tag: 'b و tt' },
+  { id: 't-12', kind: 'twister', level: 'A2', en: 'Swan swam over the sea, swim swan swim, swan swam back again.', ar: 'بجعة عامت فوق البحر، عامي يا بجعة عامي، والبجعة رجعت عامت من جديد.', tag: 'sw' },
+  { id: 't-13', kind: 'twister', level: 'A2', en: 'Sixty-six sick chicks sat silently in six slick silk sacks.', ar: 'ستة وستين كتكوت مريض قعدوا ساكتين في ستة أكياس حرير ناعمة.', tag: 's clusters' },
+  { id: 't-14', kind: 'twister', level: 'A2', en: 'Nine nice night nurses nursing nicely through the night.', ar: 'تسعة ممرضين طيّبين يمرّضوا بهدوء طول الليل.', tag: 'n' },
+  { id: 't-15', kind: 'twister', level: 'A2', en: 'The blue bluebird blinks brightly beside the blooming bluebells.', ar: 'العصفور الأزرق يرمش لامع جنب زهور الجرس الزرقا.', tag: 'bl و br' },
+  { id: 't-16', kind: 'twister', level: 'A2', en: 'Twelve twins twirled twelve twigs twice in the twilight.', ar: 'اثنا عشر توأم لفّوا اثنا عشر غصن مرتين في الغروب.', tag: 'tw' },
+  { id: 't-17', kind: 'twister', level: 'A2', en: 'Irish wristwatch, Swiss wristwatch, Irish wristwatch, Swiss wristwatch.', ar: 'ساعة معصم إيرلندية، ساعة معصم سويسرية، ساعة معصم إيرلندية، ساعة معصم سويسرية.', tag: 'wrist' },
+  { id: 't-18', kind: 'twister', level: 'B1', en: 'Six slick slim sycamore saplings stood still in the strong storm.', ar: 'ست شتلات دلب ناعمة ورقيقة وقفت ساكنة في العاصفة القوية.', tag: 's clusters' },
+  { id: 't-19', kind: 'twister', level: 'B1', en: 'The thirty-three thieves thought that they thrilled the throne throughout Thursday.', ar: 'الثلاثة والثلاثين حرامي خمّنوا إنهم هزّوا العرش طول نهار الخميس.', tag: 'th' },
+  { id: 't-20', kind: 'twister', level: 'B1', en: 'Eleven benevolent elephants eagerly ate eight enormous elegant eggplants.', ar: 'أحد عشر فيل طيّب أكلوا بلهفة ثمانية باذنجان كبير وأنيق.', tag: 'e و l' },
+  { id: 't-21', kind: 'twister', level: 'B1', en: 'Which witch switched the Swiss wristwatch with a quick twist of her wrist?', ar: 'أنا ساحرة بدّلت الساعة السويسرية بلفّة سريعة من معصمها؟', tag: 'which / witch' },
+  { id: 't-22', kind: 'twister', level: 'B1', en: 'A tutor who tooted the flute tried to tutor two tooters to toot.', ar: 'أستاذ كان ينفخ في الفلوت وحاول يعلّم اثنين ينفخوا في الفلوت.', tag: 't' },
+  { id: 't-23', kind: 'twister', level: 'B1', en: 'Round and round the rugged rock the ragged rascal ran.', ar: 'حول وحول الصخرة الخشنة جرى الوغد الممزّق.', tag: 'r' },
+  { id: 't-24', kind: 'twister', level: 'B1', en: 'Please pay promptly for the plump purple plums placed on the plate.', ar: 'ادفع بسرعة على البرقوق البنفسجي الممتلئ اللي في الطبق.', tag: 'p و pl' },
+  { id: 't-25', kind: 'twister', level: 'B1', en: 'Yellow butter, purple jelly, red jam, black bread: spread it thicker, say it quicker.', ar: 'زبدة صفرا، جيلي بنفسجي، مربى أحمر، خبز أسود: فرّقها أخنّ وقولها أسرع.', tag: 'b و j' },
+  { id: 't-26', kind: 'twister', level: 'B2', en: 'Lesser leather never weathered wetter weather better than the leather on the wether.', ar: 'الجلد الأرخص عمره ما تحمّل جو مبلول أكثر من جلد الخروف.', tag: 'th و w' },
+  { id: 't-27', kind: 'twister', level: 'B2', en: 'Truly rural, the rural jury truly ruled on the rural road.', ar: 'ريفية بجد: هيئة المحلفين الريفية حكمت فعلاً على الطريق الريفي.', tag: 'rural' },
+  { id: 't-28', kind: 'twister', level: 'B2', en: 'A pleasant place to place a plaice is a place where a plaice is pleased to be placed.', ar: 'المكان الحلو اللي تحط فيه سمكة موسى هو مكان السمكة ترتاح فيه.', tag: 'place / plaice' },
+  { id: 't-29', kind: 'twister', level: 'C1', en: 'The sixth sheikhs sixth sheep is sick and the sixth sheeps sixth sheikh is sick too.', ar: 'خروف الشيخ السادس مريض، وشيخ الخروف السادس مريض هو الثاني.', tag: 'th و sh' },
+  { id: 't-30', kind: 'twister', level: 'C1', en: 'She stood on the balcony inexplicably mimicking him hiccuping and amicably welcoming him in.', ar: 'وقفت في البلكونة تقلّد فيه وهو بيحزق وترحّب بيه بكل ود.', tag: 'ing endings' },
 ];
 
-export const tongueItems: TongueItem[] = [...course, ...twisters];
-// البداية على تويستر (التحدي الحقيقي)، وجمل الكورس موجودة في نفس القائمة
-export const tongueStart = Math.max(0, tongueItems.findIndex((x) => x.kind === 'twister'));
+export type TongueGroup = { key: string; label: string; items: TongueItem[] };
 
-export const tongueById = (id: string) => tongueItems.find((x) => x.id === id) || tongueItems[0];
+export const tongueGroups: TongueGroup[] = [
+  ...templateLevels
+    .map((lv) => ({ key: lv.id, label: 'مستوى ' + lv.id, items: passages.filter((p) => p.level === lv.id) }))
+    .filter((g) => g.items.length > 0),
+  { key: 'twisters', label: 'تويسترز', items: twisters },
+];
 
-// أحسن رقم لكل جملة: أحسن وقت (الأقل) وأحسن دقة (الأعلى) — نفس منطق الدمج في sync.ts
+export const tongueItems: TongueItem[] = tongueGroups.flatMap((g) => g.items);
+export const tongueStart = 0;
+
+// أحسن رقم لكل مقطع: أحسن وقت (الأقل) وأحسن دقة (الأعلى) — نفس منطق الدمج في sync.ts
 export type TongueBest = { t: number; a: number };
 export type TongueBook = Record<string, TongueBest>;
 const KEY = 'kalimni:v1:tongue';

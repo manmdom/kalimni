@@ -161,7 +161,7 @@
   </g>
 
   <!-- ================= foot ================= -->
-  <text x="600" y="816" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="0.5" fill="#8d94a1">Issued by the Kalimni platform \xb7 kalimni.github.io</text>
+  <text x="600" y="816" text-anchor="middle" font-family="CertSans" font-weight="600" font-size="11.5" letter-spacing="0.5" fill="#8d94a1">Issued by the Kalimni platform \xb7 kalimni.pages.dev</text>
   <text x="150" y="808" font-family="CertSans" font-weight="600" font-size="9.5" letter-spacing="0.7" fill="#d3dae7">No. ${s2(e.number)}</text>
   
 

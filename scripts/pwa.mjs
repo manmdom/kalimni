@@ -95,7 +95,8 @@ self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await Promise.all(SHELL.map(url => cache.add(new Request(url, { cache: 'reload' })).catch(() => {})));
-    await self.skipWaiting();
+    // 2.0.56: بلا skipWaiting هنا. الـSW الجديد يستنّى لين ما تقفل كل الصفحات القديمة،
+    // عشان ما ياخذش التحكم في نص تحميل صفحة (كان يسبّب React #418 وشاشة «ما قدرش يفتح»).
   })());
 });
 
@@ -103,7 +104,7 @@ self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(k => k.startsWith('kalimni-') && k !== CACHE && k !== MEDIA && k !== ASR).map(k => caches.delete(k)));
-    await self.clients.claim();
+    // 2.0.56: بلا clients.claim(). ما نبدّلش التحكم تحت صفحة شغّالة.
   })());
 });
 

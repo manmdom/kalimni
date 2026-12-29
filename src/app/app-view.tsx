@@ -911,7 +911,7 @@ function LessonPodcast({lesson}:{lesson:string}){
   const [local,setLocal]=useState(ep?podcastLocalSrc(ep.id):'');
   useEffect(()=>{setDl(ep&&podcastSaved(ep.id)?'done':'idle');setLocal(ep?podcastLocalSrc(ep.id):'')},[lesson]);
   const grab=async()=>{if(!ep)return;setDl('busy');try{const row=await downloadEpisode(ep.id,ep.audio);setLocal(fileSrc(row.uri));setDl('done')}catch(e){setDl('err')}};
-  if(!ep)return <div className="lp-none">بودكاست هدا الدرس ما زال ما جاهزش — نكتبوه مع الحلقة الجاية.</div>;
+  if(!ep)return null;   // درس بلا حلقة: ما يظهرش الكارت أصلاً
   // أغلفة البودكاست (/podcast/<id>.jpg) ما موجودة في الريبو، فالمشغّل يعرض صورة الدرس بدلها
   const coverSrc=lessonIdByTitle[lesson]?BASE+'/lessons/'+lessonIdByTitle[lesson]+'.webp':mediaHref(ep.image);
   const toggle=()=>{const el=ref.current;if(!el)return;if(el.paused){el.play().catch(()=>{})}else{el.pause()}};
@@ -926,10 +926,11 @@ function LessonPodcast({lesson}:{lesson:string}){
         <small dir="ltr">{ep.title}</small>
         <span className="lp-meta">{arNum(Math.round(ep.dur/60))} دقايق · {ep.level}</span>
       </button>
+      <button type="button" className={"lp-tx"+(open?" on":"")} onClick={()=>setOpen(!open)} aria-expanded={open} aria-label={open?"سكّر نص الحلقة":"افتح نص الحلقة"}>{open?<X size={14}/>:<FileText size={14}/>}<span>{open?"سكّر":"النص"}</span></button>
       <small className="lp-time" dir="ltr">{podClock(t)} / {podClock(dur||ep.dur)}</small>
       {IS_APP?<button className="lp-dl" onClick={grab} disabled={dl==='busy'} aria-label="نزّل الحلقة" title={dl==='done'?'محمّلة — تشتغل بلا نت':(dl==='busy'?'قاعدين ننزّلوا…':'نزّل الحلقة ('+arNum(ep.mb)+' ميغا)')}>{dl==='done'?<Check size={15}/>:<Download size={15}/>}</button>:<a className="lp-dl" href={mediaHref(ep.audio)} download={'kalimni-'+ep.id+'.mp3'} aria-label="نزّل الحلقة" title={'نزّل الحلقة ('+arNum(ep.mb)+' ميغا)'}><Download size={15}/></a>}
     </div>
-    {open&&<div className="lp-lines">{ep.cues.map((c,i)=><button key={i} className={'lp-line'+(t>=c.s&&t<=c.e+0.5?' on':'')} onClick={()=>seek(c.s)}><span className="lp-en" dir="ltr">{c.en}</span><span className="lp-ar">{bidiAr(c.ar)}</span></button>)}</div>}
+    {open&&<div className="lp-lines"><div className="lp-tx-head"><b>نص الحلقة — إنجليزي وترجمة</b><button type="button" className="lp-tx-close" onClick={()=>setOpen(false)} aria-label="سكّر النص"><X size={14}/></button></div>{ep.cues.map((c,i)=><button key={i} className={'lp-line'+(t>=c.s&&t<=c.e+0.5?' on':'')} onClick={()=>seek(c.s)}><span className="lp-en" dir="ltr">{c.en}</span><span className="lp-ar">{bidiAr(c.ar)}</span></button>)}</div>}
   </div>;
 }
 

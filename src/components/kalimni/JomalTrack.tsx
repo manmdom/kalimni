@@ -204,7 +204,7 @@ function SayStep({target,ar,speak,onPass,onSkip,onWeak,lessonId,slot,heading}:{
           // المقارنة الصوتية مع الأصل: النص وحدو ما يكشف النطق الغالط
           const ac=await acousticFor(blob,audioUrl(target));
           if(ac)applyAcoustic(res,ac.score);
-          // التدقيق الأدق (Vosk) كي يكون الموديل محمّل: أقسى على الأزواج المتقاربة
+          // رأي ثاني من Vosk كي يكون الموديل محمّل (ما يحكمش، يتعرض برك)
           const vt=await runVosk(blob);
           if(vt)applyVosk(res,target,vt);
         }
@@ -317,7 +317,7 @@ function SayStep({target,ar,speak,onPass,onSkip,onWeak,lessonId,slot,heading}:{
         <b>تبي تدقيق أدق؟</b>
         <p>محرّك يسمع تسجيلك في جهازك ويقارنو حرف بحرف — يمسك الأزواج المتقاربة (letter / ladder) اللي Whisper يطبّعها.</p>
         {voskDl===null
-          ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({MODEL_MB} ميغا، مرة وحدة)</button>
+          ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك Vosk ({MODEL_MB} ميغا، مرة وحدة)</button>
           :<div className="vosk-bar"><i style={{width:voskDl+'%'}}/><span>{arNum(voskDl)}%</span></div>}
       </div>}
       {take.weak&&take.weak.length>0

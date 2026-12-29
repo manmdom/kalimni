@@ -26,6 +26,6 @@ export function PronunciationReport({report, speak, vosk}:{report:Report; speak:
       ))}
     </div>
     {report.heardText && <p className="pron-heard-line">اللي سمعناه: <span dir="ltr">{report.heardText}</span></p>}
-    {vosk && <p className="pron-heard-line vosk-line">التدقيق الأدق (Vosk) سمع: <span dir="ltr">{vosk}</span></p>}
+    {vosk && <p className="pron-heard-line vosk-line">رأي ثاني (Vosk) سمع: <span dir="ltr">{vosk}</span></p>}
   </div>;
 }

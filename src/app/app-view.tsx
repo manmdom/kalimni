@@ -1339,14 +1339,14 @@ function SpeakStep({lessonId,lvl,items,speak,onDone}:{lessonId:string;lvl:string
       {state==='ready'&&!take&&<p className="sayit-checking">قاعدين نقيّموا نطقك…</p>}
       {state==='ready'&&take&&<div className={'sayit-verdict '+take.level}>
         <b className="verdict-label">{take.label}</b>
-        {take.method==='speech'?<span className="verdict-acc">{arNum(Math.round(take.accuracy*100))}% من الكلمات صح</span>:<span className="verdict-acc">تقييم تقريبي</span>}
+        {take.method==='speech'?<span className="verdict-acc">{arNum(Math.round(take.accuracy*100))}% من الكلمات واضح</span>:<span className="verdict-acc">تقييم تقريبي</span>}
         <p className="verdict-note">{take.note}</p>
         {take.report&&<PronunciationReport report={take.report} speak={speak} vosk={take.vosk}/>}
         {!voskCached&&<div className="vosk-cta">
-          <b>تبي تدقيق أدق؟</b>
+          <b>تبي رأي ثاني؟</b>
           <p>محرّك يسمع تسجيلك في جهازك ويقارنو حرف بحرف — يمسك الأزواج المتقاربة (letter / ladder) اللي Whisper يطبّعها.</p>
           {voskDl===null
-            ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك التدقيق الأدق ({MODEL_MB} ميغا، مرة وحدة)</button>
+            ?<button type="button" className="vosk-btn" onClick={doVosk}>نزّل محرّك Vosk ({MODEL_MB} ميغا، مرة وحدة)</button>
             :<div className="vosk-bar"><i style={{width:voskDl+'%'}}/><span>{arNum(voskDl)}%</span></div>}
         </div>}
         {take.missed.length>0&&<div className="verdict-missed">

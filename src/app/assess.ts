@@ -19,7 +19,8 @@ export type Take = {
   note: string;
   weak?: WeakWord[];     // كلمات الجملة مرتّبة من الأضعف، من ثقة التعرّف ووقتها
   acoustic?: number;     // التشابه الصوتي مع الأصل (0..100) — MFCC+DTW
-  vosk?: string;         // اللي سمعه محرّك Vosk الأوفلاين (التدقيق الأدق)
+  vosk?: string;         // رأي ثاني: اللي سمعه محرّك Vosk الأوفلاين
+  extraNote?: string;    // سطر إضافي (سرعة، رأي ثاني) ينضاف للملاحظة
   heard?: string;        // النص اللي سمعناه فعليًا من تسجيل المتعلم
   report?: Report;       // درجة النطق كلمة بكلمة
 };
@@ -123,88 +124,83 @@ export function weakWords(target: string, transcript: string, timings?: Heard[])
   return out.sort((a, b) => a.conf - b.conf);
 }
 
-export function assessSpeech(target: string, transcript: string, durationMs: number, timings?: Heard[]): Take {
-  const tw = norm(target), hw = norm(transcript);
-  const hit = lcs(tw, hw);
-  const accuracy = tw.length ? hit.length / tw.length : 0;
-  const missed = tw.filter((_, i) => !hit.includes(i));
-  const wps = durationMs > 0 ? tw.length / (durationMs / 1000) : 0;
-  const pace: Take['pace'] = wps > 0 && wps < 1.2 ? 'slow' : wps > 4.5 ? 'fast' : 'ok';
-  const paceApplies = tw.length >= 4;
-  // درجة التشابه الحرفي هي الأساس: كلمة غالطة وحدة تخفّض الدرجة، ما نقولوش «واضح» على كلمة ما نطقهاش
-  const report = pronunciationReport(target, transcript);
-  const badWords = report.words.filter((w) => w.status === 'wrong' || w.status === 'missing').length;
-  const level: Verdict = report.score >= 85 && accuracy >= 0.85 && badWords === 0 && (!paceApplies || pace === 'ok') ? 'clear'
-    : report.score >= 55 || accuracy >= 0.6 ? 'almost' : 'again';
-  // الحكم على «فهمنا كلماتك» ماشي على «نطقك صحيح»: التعرّف يقيس الوضوح للمستمع، ماشي دقة الصوت.
-  const label = level === 'clear' ? 'فهمنا كلماتك' : level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
-  let note = '';
-  if (level === 'clear') note = 'سمعنا ' + Math.round(accuracy * 100) + '% من كلمات الجملة — أي واحد يفهمك لما تقولها هكي.';
-  else if (missed.length) note = 'الكلمات هذي ما فهمناهاش: ' + missed.slice(0, 6).join(' · ');
-  else note = 'السرعة مش مناسبة — قولها بسرعة طبيعية.';
-  if (paceApplies && pace === 'slow' && level !== 'clear') note = note + ' (بطيء شوية)';
-  if (paceApplies && pace === 'fast' && level !== 'clear') note = note + ' (سريع شوية)';
-  const weak = weakWords(target, transcript, timings)
-    .filter((w) => !w.heard || (w.known && w.conf < 0.8))
-    .slice(0, 6);
-  if (weak.length && level !== 'clear') {
-    const hard = weak.filter((w) => w.heard && w.conf >= 0.45).map((w) => w.word);
-    if (hard.length) note = note + ' سمعنا بالصعوبة: ' + hard.slice(0, 4).join(' · ');
+// ---- مصدر واحد للحكم ------------------------------------------------------
+// نفس الأرقام هي اللي تطلّع النسبة والعنوان والملاحظة والدرجة. ما نخليوش عنوان
+// يقول «ما فهمناش» ومربع يقول «سمعنا ١٠٠٪»: كلهم من نفس الحساب.
+export function settle(t: Take, target: string): Take {
+  const r = t.report;
+  if (!r || !r.words.length) return t;
+  const ok = r.words.filter((w) => w.status === 'ok').length;
+  const near = r.words.filter((w) => w.status === 'near').length;
+  const bad = r.words.filter((w) => w.status === 'wrong' || w.status === 'missing');
+  const total = r.words.length;
+  // نسبة واحدة: الكلمة الواضحة = ١، القريبة = نص، الغالطة/المامسموعة = ٠
+  let pct = total ? Math.round((100 * (ok + 0.5 * near)) / total) : 0;
+  // الصوت ما طابقش الأصل: نخفّضوا نفس النسبة، ماشي العنوان بروحه
+  if (t.acoustic != null) {
+    if (t.acoustic < 45) pct = Math.min(pct, 40);
+    else if (t.acoustic < 60) pct = Math.min(pct, 55);
+    else if (t.acoustic < 75) pct = Math.min(pct, 80);
   }
-  return {
-    method: 'speech', source: 'browser', level, label, accuracy, missed, pace, note, weak,
-    heard: hw.join(' '), report,
-  };
-}
-
-// نخلطوا النص (شنو قال) مع الصوت (كيفاش قال): النص وحدو يطبّع النطق الغالط،
-// فالتشابه مع التسجيل الأصلي هو اللي يخفّض الدرجة كي الصوت ما يطابقش.
-export function applyAcoustic(t: Take, acoustic: number): Take {
-  const textScore = t.report ? t.report.score : Math.round(t.accuracy * 100);
-  let score = Math.round(0.5 * textScore + 0.5 * acoustic);
-  if (acoustic < 75) score = Math.min(score, 85);
-  if (acoustic < 60) score = Math.min(score, 65);
-  if (acoustic < 45) score = Math.min(score, 50);
-  t.acoustic = acoustic;
-  if (t.report) { t.report.score = score; t.report.acoustic = acoustic; }
-  if (score < 60 && t.level === 'clear') t.level = 'almost';
-  if (score < 40) t.level = 'again';
+  r.score = pct;
+  t.accuracy = pct / 100;
+  t.missed = bad.map((w) => w.word);
+  t.level = bad.length === 0 && near === 0 && pct >= 90 ? 'clear' : pct >= 55 ? 'almost' : 'again';
   t.label = t.level === 'clear' ? 'فهمنا كلماتك' : t.level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
-  if (acoustic < 50) {
-    const tip = 'الصوت ما طابقش الأصل — اسمع الأصل وعاود كلمة كلمة.';
-    t.note = t.note ? t.note + ' ' + tip : tip;
+  let note: string;
+  if (t.level === 'clear') {
+    note = 'سمعنا ' + pct + '% من كلمات الجملة — أي واحد يفهمك لما تقولها هكي.';
+  } else if (bad.length) {
+    note = 'سمعنا ' + pct + '% من الكلمات واضح. اللي ما طابقش: ' + bad.slice(0, 6).map((w) => w.word).join(' · ') + '.';
+  } else {
+    note = 'سمعنا ' + pct + '% من الكلمات واضح — الباقي قريب، راجعه بالضغط على الكلمة الصفراء.';
   }
+  if (t.acoustic != null && t.acoustic < 50) note = note + ' الصوت ما طابقش الأصل — اسمع الأصل وعاود كلمة كلمة.';
+  if (t.extraNote) note = note + ' ' + t.extraNote;
+  t.note = note;
   return t;
 }
 
-// رأي ثاني من Vosk: أقسى من Whisper على الأزواج المتقاربة (ladder/letter).
-// كلمة مختلفة بوضوح = خصم قوي؛ مطابقة = تعزيز بسيط بلا ما يعدّي سقف التشابه الصوتي.
+export function assessSpeech(target: string, transcript: string, durationMs: number, timings?: Heard[]): Take {
+  const tw = norm(target), hw = norm(transcript);
+  const wps = durationMs > 0 ? tw.length / (durationMs / 1000) : 0;
+  const pace: Take['pace'] = wps > 0 && wps < 1.2 ? 'slow' : wps > 4.5 ? 'fast' : 'ok';
+  const paceApplies = tw.length >= 4;
+  const report = pronunciationReport(target, transcript);
+  const weak = weakWords(target, transcript, timings)
+    .filter((w) => !w.heard || (w.known && w.conf < 0.8))
+    .slice(0, 6);
+  const t: Take = {
+    method: 'speech', source: 'browser', level: 'again', label: '', accuracy: 0, missed: [],
+    pace, note: '', weak, heard: hw.join(' '), report,
+  };
+  settle(t, target);
+  const extra: string[] = [];
+  if (paceApplies && pace === 'slow' && t.level !== 'clear') extra.push('(بطيء شوية)');
+  if (paceApplies && pace === 'fast' && t.level !== 'clear') extra.push('(سريع شوية)');
+  if (weak.length && t.level !== 'clear') {
+    const hard = weak.filter((w) => w.heard && w.conf >= 0.45).map((w) => w.word);
+    if (hard.length) extra.push('سمعنا بالصعوبة: ' + hard.slice(0, 4).join(' · '));
+  }
+  if (extra.length) { t.extraNote = extra.join(' '); settle(t, target); }
+  return t;
+}
+
+// نخلطوا النص (شنو قال) مع الصوت (كيفاش قال): النص وحدو يطبّع النطق الغالط،
+// فالتشابه مع التسجيل الأصلي يخفّض نفس النسبة اللي يطلع منها العنوان والملاحظة.
+export function applyAcoustic(t: Take, acoustic: number): Take {
+  t.acoustic = acoustic;
+  if (t.report) t.report.acoustic = acoustic;
+  return settle(t, t.report ? '' : '');
+}
+
+// رأي ثاني من Vosk: ما يحكمش، يتعرض برك. ولو النص بعيد هلبا عن الجملة ما يتعرضش أصلاً.
 export function applyVosk(t: Take, target: string, voskText: string): Take {
   const heard = String(voskText || '').trim();
   if (!heard) return t;
   const vr = pronunciationReport(target, heard);
-  const tw = norm(target).length;
-  const bad = vr.words.filter((w) => w.status === 'wrong' || w.status === 'missing');
+  if (vr.score < 40) return t;   // بعيد هلبا: ما نعرضوهش، وما نبنوش عليه حكم
   t.vosk = heard;
-  if (bad.length) {
-    if (t.report) {
-      for (const b of bad) {
-        const w = t.report.words.find((x) => x.word === b.word);
-        if (w) { w.status = 'wrong'; w.heard = b.heard || w.heard; w.sim = Math.min(w.sim, b.sim); }
-      }
-      // كلمة وحدة غالطة = الدرجة تحت ٦٠ مهما كان Whisper طبّع
-      const cap = tw <= 1 ? 45 : bad.length >= 2 ? 50 : 58;
-      t.report.score = Math.min(t.report.score, cap);
-    }
-    t.note = (t.note ? t.note + ' ' : '') + 'التدقيق الأدق سمع «' + heard + '» — المفروض «' + target + '».';
-  } else if (t.report) {
-    const bump = Math.min(100, t.report.score + 4);
-    const ceiling = t.acoustic != null ? Math.max(t.report.score, Math.min(bump, t.acoustic + 8)) : bump;
-    t.report.score = Math.max(t.report.score, Math.min(bump, ceiling));
-  }
-  const score = t.report ? t.report.score : Math.round(t.accuracy * 100);
-  t.level = score >= 85 ? 'clear' : score >= 55 ? 'almost' : 'again';
-  t.label = t.level === 'clear' ? 'فهمنا كلماتك' : t.level === 'almost' ? 'فهمنا أغلب كلماتك' : 'ما فهمناش كلماتك';
   return t;
 }
 

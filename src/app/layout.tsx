@@ -262,6 +262,38 @@ const bootServiceWorker = `(function(){
   }catch(e){}
 })();`;
 
+// 2.0.62: لو المتصفح فشل يحمّل chunk (نسخة قديمة من الـshell بعد نشر جديد)، نعمل reload
+// مرة وحدة بس في نفس الدقيقة — وبعدها إذا فشل تاني تطلع شاشة الخطأ العادية.
+const bootChunkGuard = `(function(){
+  try{
+    var KEY='kalimni:chunk-reload-at';
+    var RE=/ChunkLoadError|Loading chunk [^ ]+ failed|Loading CSS chunk|Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module|Cannot find module/i;
+    function text(e){
+      try{
+        var m=(e&&e.message)||(e&&e.reason&&(e.reason.message||e.reason))||(e&&e.error&&e.error.message)||'';
+        if(!m&&e&&e.target&&e.target.tagName==='SCRIPT') m='Loading chunk script failed';
+        return String(m);
+      }catch(_){ return ''; }
+    }
+    function allow(){
+      var now=Date.now(), last=0;
+      try{ last=Number(sessionStorage.getItem(KEY)||0)||0; }catch(_){}
+      if(last && now-last<60000) return false;
+      try{ sessionStorage.setItem(KEY, String(now)); }catch(_){}
+      return true;
+    }
+    function onFail(e){
+      var m=text(e);
+      if(!m||!RE.test(m)) return;
+      if(!allow()) return;
+      try{ console.log('[KALIMNI chunk] reload after: '+m.slice(0,120)); }catch(_){}
+      try{ location.reload(); }catch(_){}
+    }
+    window.addEventListener('error', onFail, true);
+    window.addEventListener('unhandledrejection', onFail, true);
+  }catch(e){}
+})();`;
+
 const bootResLog = `(function(){
   try{
     if(!/[?&]debug=1/.test(location.search)) return;
@@ -311,6 +343,7 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
         <script dangerouslySetInnerHTML={{ __html: bootKeepSplash }} />
         <script dangerouslySetInnerHTML={{ __html: bootSplash }} />
         <script dangerouslySetInnerHTML={{ __html: bootRecover }} />
+        <script dangerouslySetInnerHTML={{ __html: bootChunkGuard }} />
         <script dangerouslySetInnerHTML={{ __html: bootServiceWorker }} />
         <script dangerouslySetInnerHTML={{ __html: bootResLog }} />
       </body>

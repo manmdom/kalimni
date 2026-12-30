@@ -95,8 +95,9 @@ self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await Promise.all(SHELL.map(url => cache.add(new Request(url, { cache: 'reload' })).catch(() => {})));
-    // 2.0.56: بلا skipWaiting هنا. الـSW الجديد يستنّى لين ما تقفل كل الصفحات القديمة،
-    // عشان ما ياخذش التحكم في نص تحميل صفحة (كان يسبّب React #418 وشاشة «ما قدرش يفتح»).
+    // 2.0.62: الـSW الجديد ياخد التحكم فورًا، والكاش القديم ينتحى في activate.
+    // لو صفحة قديمة طلبت chunk قديم ما بقاش موجود، الـchunk guard في layout.tsx يعمل reload مرة وحدة.
+    await self.skipWaiting();
   })());
 });
 
@@ -104,7 +105,8 @@ self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(k => k.startsWith('kalimni-') && k !== CACHE && k !== MEDIA && k !== ASR).map(k => caches.delete(k)));
-    // 2.0.56: بلا clients.claim(). ما نبدّلش التحكم تحت صفحة شغّالة.
+    // 2.0.62: الـSW الجديد ياخد كل الصفحات المفتوحة بعد ما ينظّف الكاش القديم
+    await self.clients.claim();
   })());
 });
 
@@ -140,7 +142,8 @@ self.addEventListener('fetch', event => {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE);
       try {
-        const res = await fetch(req);
+        // 2.0.62: بلا كاش HTTP — الـshell القديم ما يخدمش إذا الشبكة موجودة
+        const res = await fetch(new Request(req, { cache: 'no-store' }));
         if (res && res.ok) {
           cache.put(SHELL_FALLBACK, res.clone());
           return res;

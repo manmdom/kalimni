@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 import { useEffect, useState } from 'react';
+import facts from '../../content/generated/facts.json';
 
 // The whole app renders on the client only. Every value it shows comes from localStorage
 // (progress, streak, name) or from the clock, so pre-rendered HTML could never match the
@@ -12,11 +13,12 @@ const App = dynamic(() => import('./app-view'), { ssr: false });
 // page and a shared link had nothing to preview. This block is plain static markup, so it
 // lands in index.html; it disappears the moment the app mounts, and ?intro=1 keeps it up for
 // review. Everything it claims is counted from the content that ships.
+const fmt = (n: number) => n.toLocaleString('en-US');
 const FACTS: [string, string][] = [
-  ['6', 'مستويات من A0 للـC1'],
-  ['183', 'درس تفاعلي'],
-  ['62', 'موقف من الحياة اليومية'],
-  ['7,833', 'مقطع صوتي مسجّل'],
+  [String(facts.levels), 'مستويات من A0 للـC1'],
+  [fmt(facts.lessons), 'درس تفاعلي'],
+  [fmt(facts.situations), 'موقف من الحياة اليومية'],
+  [fmt(facts.clips), 'مقطع صوتي مسجّل'],
 ];
 
 const KEYWORDS = [

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0",
-    "build": "next build && node scripts/pwa.mjs && node scripts/check-inline-scripts.mjs && node scripts/check-audio.mjs",
+    "build": "node scripts/gen-facts.mjs && next build && node scripts/pwa.mjs && node scripts/check-inline-scripts.mjs && node scripts/check-audio.mjs",
     "start": "next start -H 0.0.0.0",
     "check:content": "node scripts/check-content.mjs",
     "check:quiz": "node scripts/audit-quiz-grounding.mjs",

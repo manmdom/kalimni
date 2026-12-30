@@ -3,6 +3,7 @@
 // يسمع جملة حقيقية من المنهج، يقولها بصوته (اختياري)، يشوف نتيجته، ويطلع ببطاقة يشاركها.
 // ما يسجّلش، ما يخزّنش تقدّم، وما يلمسش أي مفتاح من مفاتيح المتعلم.
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
+import facts from '../../../content/generated/facts.json';
 import {ArrowLeft, Check, Download, Mic, RotateCcw, Share2, Square, Volume2, X} from 'lucide-react';
 import {BASE} from '../../app/base';
 import {templateLevels} from '../../app/templates';
@@ -364,9 +365,9 @@ export function TrySixty({speak, onClose, onStart}: {speak: (t: string) => void;
               سمعت الجملة، فهمت معناها، وعرفت القالب اللي تبدّل فيه. هذي بالضبط طريقة كَلِّمْني: كل درس جملة جاهزة تسمعها وتقولها وتستعملها.
             </p>
             <div className="kt-facts">
-              <div><b>6</b><small>مستويات</small></div>
-              <div><b>183</b><small>درس</small></div>
-              <div><b>62</b><small>موقف</small></div>
+              <div><b>{facts.levels}</b><small>مستويات</small></div>
+              <div><b>{facts.lessons}</b><small>درس</small></div>
+              <div><b>{facts.situations}</b><small>موقف</small></div>
             </div>
             <div className="kt-actions">
               <button className="kt-primary" onClick={() => goStep(4)}>

@@ -342,7 +342,13 @@
 .dark .lp-tx-close{background:#2a2744;color:#a2aac0}
 
 /* 2.0.59 — «تحدي اللسان» */
-.k-try.k-tongue{background:linear-gradient(135deg,#fff,#f6f4ff);border:1px solid #e6e2ff}
+.k-try.k-tongue{background:linear-gradient(135deg,#fff,#f6f4ff);border:1px solid #e6e2ff;color:#182033;
+  box-shadow:0 10px 24px rgba(81,69,216,.10)}
+.k-try.k-tongue::before{background:rgba(81,69,216,.06)}
+.k-try.k-tongue .k-try-badge{background:#efeaff;border-color:#ddd5ff;color:#5145d8}
+.k-try.k-tongue .k-try-copy b{color:#182033}
+.k-try.k-tongue .k-try-copy small{color:#5b6072}
+.k-try.k-tongue .k-try-go{background:#efeaff;color:#5145d8}
 .tg{display:flex;flex-direction:column;gap:12px;padding-bottom:8px}
 .tg-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .tg-eyebrow{margin:0;font:600 11px 'IBM Plex Sans Arabic',system-ui;color:#6f6a8f;letter-spacing:.2px}

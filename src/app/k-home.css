@@ -5,7 +5,9 @@
    ========================================================================== */
 
 /* ---------- شريط علوي ---------- */
-.k-top{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+/* الشريط العلوي هذا كان يتكرر تحت شريط الشِل (نفس القائمة وXP والمظهر والحساب) —
+   الشِل يكفي، فانشال. */
+.k-top{display:none}
 .k-burger{width:34px;height:34px;border:0;background:transparent;color:#4b556a;display:grid;place-items:center;border-radius:10px;cursor:pointer}
 .k-xp{margin-inline-start:auto;display:flex;align-items:center;gap:5px;background:var(--surface);border:1px solid var(--line);
   border-radius:999px;padding:5px 11px;font:600 11px Inter,'IBM Plex Sans Arabic',sans-serif;color:#ad7418}

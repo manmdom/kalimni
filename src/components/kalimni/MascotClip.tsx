@@ -27,10 +27,26 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
   const [started,setStarted] = useState<Record<string,boolean>>({});
   const [playing,setPlaying] = useState<ClipName|null>(null);
   const [videoOk,setVideoOk] = useState(true);
+  // ردّة فعل الجسم: لما يفرح الغزال يرتدّ، ولما تغلط ينزل شوية. الحركة على الحاوية
+  // (المقطع نفسه ما يتحرّكش) عشان ما تبانش حواف الفيديو.
+  const [react,setReact] = useState<''|'hop'|'dip'>('');
   const refs = useRef<Record<string,HTMLVideoElement|null>>({});
   const alpha = useRef<boolean|null>(null);
 
   useEffect(()=>{ setActive(state) },[state,restart]);
+
+  useEffect(()=>{
+    let t:any=0;
+    const onMoment=(e:any)=>{
+      const st=e&&e.detail&&e.detail.state;
+      if(st!=='cheer'&&st!=='celebrate'&&st!=='oops')return;
+      setReact(st==='oops'?'dip':'hop');
+      if(t)clearTimeout(t);
+      t=setTimeout(()=>setReact(''),640);
+    };
+    window.addEventListener('kalimni:mascot',onMoment as any);
+    return()=>{window.removeEventListener('kalimni:mascot',onMoment as any);if(t)clearTimeout(t)};
+  },[]);
 
   // الشفافية: نقرأ إطار من المقطع ونشوفوا أصغر alpha في إطار الصورة.
   // مقطع شفاف = فيه بكسلات alpha ≈ 0 على الحدود. متصفح ما يركّبش alpha =
@@ -74,7 +90,7 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
     return () => { try{v.removeEventListener('loadeddata', go)}catch{} };
   },[active,restart,videoOk]);
 
-  return <span className={'mc ' + className} aria-hidden="true">
+  return <span className={'mc ' + className + (react ? ' mc-' + react : '')} aria-hidden="true">
     {/* الصورة الثابتة تحت دايماً: هي اللي تبان لو المقطع ما اشتغلش */}
     <img className={'mc-still' + (playing ? ' off' : '')} src={still} alt="" />
     {videoOk && NAMES.map(n => (

@@ -1,4 +1,5 @@
 'use client';
+import {Num} from './motionx';
 // «تحدي اللهجة» — تقرا جملة بصوت عالي، والموقع يقيس الوقت والدقة والكلمات الغلط.
 // الحكم من نفس محرّك الموقع (assess.ts + settle) — ما فيه حكم جديد ولا حساب مختلف.
 import {useEffect,useRef,useState} from 'react';
@@ -28,8 +29,8 @@ export function TongueResult({item,take,secs,best,isBestTime,isBestAcc,onAgain,o
   return <div className="tg-result">
     <div className="tg-stats">
       <div className="tg-stat"><small>الوقت</small><b>{sec1(secs)}<i>ث</i></b></div>
-      <div className="tg-stat"><small>الدقة</small><b>{acc}<i>%</i></b></div>
-      <div className="tg-stat"><small>السرعة</small><b>{wpm}<i>كلمة/د</i></b></div>
+      <div className="tg-stat"><small>الدقة</small><b><Num value={acc}/><i>%</i></b></div>
+      <div className="tg-stat"><small>السرعة</small><b><Num value={wpm}/><i>كلمة/د</i></b></div>
     </div>
     <p className={'tg-words '+(acc>=70?'ok':'no')}>{ok} من {total} كلمة صح</p>
     {(isBestTime||isBestAcc)&&<p className="tg-best"><Trophy size={13}/> أحسن رقم جديد{isBestTime?' · أسرع وقت':''}{isBestAcc?' · أعلى دقة':''}</p>}

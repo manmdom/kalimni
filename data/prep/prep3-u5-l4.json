@@ -262,11 +262,11 @@
      {
       "n": 1,
       "answer": "One day.",
-      "why_ar": "من الاثنين الصبح (كتابة المقال) لحد ما القاري يقراه في نفس النهار: المقال يتكتب، يتبعت، يتقرا، يتصلّح، وينطبع في نفس اليوم."
+      "why_ar": "من صباح الاثنين حيث يُكتب المقال إلى أن يقرأه القارئ في اليوم نفسه: يُكتب ثم يُرسل ثم يُقرأ ثم يُحرر ثم يُطبع في اليوم نفسه."
      }
     ],
     "verify_note_ar": "الجواب مطبوع في كتاب المعلّم ص97: One day، والدليل من ترتيب الأوقات في الصور (Monday morning ثم Tuesday morning).",
-    "why_ar": "المطلوب: تقرا النص وتحسب قدّاش ياخذ المقال من الكتابة للقراية. الطريقة: نتبعو الخطوات بالوقت في النص.",
+    "why_ar": "المطلوب: تقرأ النص وتحسب كم يستغرق المقال من الكتابة إلى القراءة. والطريقة: نتبع الخطوات بالوقت في النص.",
     "instruction_ar": "اقرأ النص وانظر إلى الصور: كم يستغرق مقال من مراسل في القاهرة ليصل إلى قارئ في طرابلس؟"
    },
    {
@@ -278,16 +278,16 @@
      {
       "n": 1,
       "answer": "Passive: is written (1), is sent (2), is read (3), is edited (4), is inserted (4), is sent (5), are printed (5), are sent (6), are sold (7), is read (8).",
-      "why_ar": "المبني للمجهول: is written، is sent، is read، is edited، is inserted. الشكل: be + التصريف الثالث، لأن الفاعل موش مهم."
+      "why_ar": "المبني للمجهول: is written وis sent وis read وis edited وis inserted. والشكل: be ثم التصريف الثالث، لأن الفاعل غير مهم."
      },
      {
       "n": 2,
       "answer": "Active: takes (2), arrives (3), likes (4), open (7).",
-      "why_ar": "المبني للمعلوم: takes، arrives، likes، open، لأن الفاعل معروف ومهم (the reporter, the editor)."
+      "why_ar": "المبني للمعلوم: takes وarrives وlikes وopen، لأن الفاعل معروف ومهم (the reporter وthe editor)."
      }
     ],
     "verify_note_ar": "اللائحتين مطبوعتين في كتاب المعلّم ص97 تحت Answers (passive forms / active forms) مع رقم الصورة.",
-    "why_ar": "المطلوب: تلقى أفعال المبني للمجهول والمعلوم. القاعدة: be + التصريف الثالث = مجهول، والفاعل المعروف = معلوم.",
+    "why_ar": "المطلوب: تجد أفعال المبني للمجهول والمبني للمعلوم. والقاعدة: be ثم التصريف الثالث تعني مجهولًا، ووجود الفاعل المعروف يعني معلومًا.",
     "instruction_ar": "ادرس صندوق القواعد الوظيفية ثم اعثر على أفعال مبنية للمجهول أخرى في النص: هل توجد أفعال مبنية للمعلوم؟"
    },
    {
@@ -299,10 +299,10 @@
      {
       "n": 1,
       "answer": "See Workbook Exercises A to C on pages 55 and 56.",
-      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص55 و56. الحل كامل تحت في تبويب الواجب."
+      "why_ar": "هذا التمرين يقول أكمل في الواجب صفحتي 55 و56. والحل كامل تحت في تبويب الواجب."
      }
     ],
-    "why_ar": "التمرين يحوّل للواجب ص55 و56.",
+    "why_ar": "التمرين يحيل إلى الواجب صفحتي 55 و56.",
     "instruction_ar": "الآن حلّ التمارين A إلى C في الصفحتين 55 و56 من كتاب الواجب."
    }
   ],
@@ -317,46 +317,46 @@
      {
       "n": 1,
       "answer": "is written",
-      "why_ar": "is written: an article فاعل مفرد، فـis + التصريف الثالث written."
+      "why_ar": "is written: an article فاعل مفرد، فـis ثم التصريف الثالث written."
      },
      {
       "n": 2,
       "answer": "is sent",
-      "why_ar": "is sent: الضمير it يرجع للمقال (مفرد)، فـis + sent."
+      "why_ar": "is sent: الضمير it يعود إلى المقال وهو مفرد، فـis ثم sent."
      },
      {
       "n": 3,
       "answer": "is read",
-      "why_ar": "is read: نفس الفاعل it، وread في التصريف الثالث ما تتبدّلش."
+      "why_ar": "is read: الفاعل it نفسه، وread في التصريف الثالث لا تتغير."
      },
      {
       "n": 4,
       "answer": "is edited, inserted",
-      "why_ar": "is edited وis inserted: زوز أفعال على نفس الفاعل it، فكل واحد ياخذ is."
+      "why_ar": "is edited وis inserted: فعلان على الفاعل it نفسه، فكل واحد يأخذ is."
      },
      {
       "n": 5,
       "answer": "is sent, are printed",
-      "why_ar": "is sent (it مفرد) وare printed (newspapers جمع)، فالفعل يتبع الفاعل."
+      "why_ar": "is sent مع it المفرد، وare printed مع newspapers الجمع، فالفعل يتبع الفاعل."
      },
      {
       "n": 6,
       "answer": "are sent",
-      "why_ar": "are sent: the newspapers جمع، فـare + sent."
+      "why_ar": "are sent: the newspapers جمع، فـare ثم sent."
      },
      {
       "n": 7,
       "answer": "are sold",
-      "why_ar": "are sold: the newspapers جمع، فـare + sold."
+      "why_ar": "are sold: the newspapers جمع، فـare ثم sold."
      },
      {
       "n": 8,
       "answer": "is read",
-      "why_ar": "is read: the article مفرد، فـis + read."
+      "why_ar": "is read: the article مفرد، فـis ثم read."
      }
     ],
     "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص98، ونفسها في نص ص60–61 اللي الطالب يتأكّد منها.",
-    "why_ar": "المطلوب: تكمّل الجُمل بالمبني للمجهول. القاعدة: is/are + التصريف الثالث، والفعل يتبع الفاعل (مفرد ولا جمع).",
+    "why_ar": "المطلوب: تكمل الجمل بالمبني للمجهول. والقاعدة: is أو are ثم التصريف الثالث، والفعل يتبع الفاعل (مفردًا أو جمعًا).",
     "instruction_ar": "استعمل صيغ المبني للمجهول في المضارع لهذه الأفعال لإكمال الجمل، وبعضها يُستعمل أكثر من مرة، ثم تأكد من أجوبتك في الصفحتين 60 و61 من كتاب الحصة. (print, read (x2), edit, write, send (x3), sell, insert)"
    },
    {
@@ -369,56 +369,56 @@
      {
       "n": 1,
       "answer": "catch - caught - caught",
-      "why_ar": "catch - caught - caught: فعل شاذ، والماضي والتصريف الثالث بنفس الشكل."
+      "why_ar": "catch – caught – caught: فعل شاذ، والماضي والتصريف الثالث بالشكل نفسه."
      },
      {
       "n": 2,
       "answer": "bring - brought - brought",
-      "why_ar": "bring - brought - brought: شاذ، والزوز بنفس الشكل."
+      "why_ar": "bring – brought – brought: شاذ، والاثنان بالشكل نفسه."
      },
      {
       "n": 3,
       "answer": "sell - sold - sold",
-      "why_ar": "sell - sold - sold: شاذ، والزوز sold."
+      "why_ar": "sell – sold – sold: شاذ، والاثنان sold."
      },
      {
       "n": 4,
       "answer": "take - took - taken",
-      "why_ar": "take - took - taken: شاذ، وكل شكل مختلف."
+      "why_ar": "take – took – taken: شاذ، وكل شكل مختلف."
      },
      {
       "n": 5,
       "answer": "send - sent - sent",
-      "why_ar": "send - sent - sent: شاذ، والزوز sent."
+      "why_ar": "send – sent – sent: شاذ، والاثنان sent."
      },
      {
       "n": 6,
       "answer": "make - made - made",
-      "why_ar": "make - made - made: شاذ، والزوز made."
+      "why_ar": "make – made – made: شاذ، والاثنان made."
      },
      {
       "n": 7,
       "answer": "write - wrote - written",
-      "why_ar": "write - wrote - written: شاذ، والماضي wrote والتصريف الثالث written."
+      "why_ar": "write – wrote – written: شاذ، والماضي wrote والتصريف الثالث written."
      },
      {
       "n": 8,
       "answer": "wash - washed - washed",
-      "why_ar": "wash - washed - washed: فعل عادي، نزيدو ed في الماضي والتصريف الثالث."
+      "why_ar": "wash – washed – washed: فعل عادي، نضيف ed في الماضي والتصريف الثالث."
      },
      {
       "n": 9,
       "answer": "cook - cooked - cooked",
-      "why_ar": "cook - cooked - cooked: عادي، cooked في الزوز."
+      "why_ar": "cook – cooked – cooked: عادي، وcooked في الاثنين."
      },
      {
       "n": 10,
       "answer": "put - put - put",
-      "why_ar": "put - put - put: ما يتبدّلش أبداً، put في الثلاثة."
+      "why_ar": "put – put – put: لا يتغير أبدًا."
      }
     ],
     "verify_note_ar": "الجدول مطبوع بحلولو في كتاب المعلّم ص98.",
-    "why_ar": "المطلوب: تكمّل جدول الأفعال. الطريقة: المصدر، الماضي، التصريف الثالث، ونحفظو الشواذ.",
+    "why_ar": "المطلوب: تكمل جدول الأفعال: المصدر والماضي والتصريف الثالث، ونحفظ الشواذ.",
     "instruction_ar": "أكمل هذا الجدول. (المصدر / الماضي / التصريف الثالث)"
    },
    {
@@ -431,17 +431,17 @@
      {
       "n": 1,
       "answer": "First, the fish are caught and put into boxes.",
-      "why_ar": "the fish جمع، فـare + caught، وput في التصريف الثالث ما تتبدّلش."
+      "why_ar": "the fish جمع، فـare ثم caught، وput في التصريف الثالث لا تتغير."
      },
      {
       "n": 2,
       "answer": "Next, the boxes are brought to land.",
-      "why_ar": "bring - brought - brought، والفاعل the boxes جمع، فـare brought."
+      "why_ar": "bring – brought – brought، والفاعل the boxes جمع، فـare brought."
      },
      {
       "n": 3,
       "answer": "Then the fish are taken to a fish factory.",
-      "why_ar": "take - took - taken، والفاعل the fish جمع، فـare taken."
+      "why_ar": "take – took – taken، والفاعل the fish جمع، فـare taken."
      },
      {
       "n": 4,
@@ -451,21 +451,21 @@
      {
       "n": 5,
       "answer": "Then they are cooked.",
-      "why_ar": "الضمير they يرجع للسمك (جمع)، فـare cooked."
+      "why_ar": "الضمير they يعود إلى السمك الجمع، فـare cooked."
      },
      {
       "n": 6,
       "answer": "After that, the fish are put into cans.",
-      "why_ar": "put ما تتبدّلش، والفاعل جمع، فـare put."
+      "why_ar": "put لا تتغير، والفاعل جمع، فـare put."
      },
      {
       "n": 7,
       "answer": "Finally, the cans are sent to the supermarket.",
-      "why_ar": "the cans جمع، فـare + sent."
+      "why_ar": "the cans جمع، فـare ثم sent."
      }
     ],
     "verify_note_ar": "أجوبة محتملة مطبوعة في كتاب المعلّم ص98 (Possible answers) بنفس الترتيب والكلمات الرابطة: First, Next, Then, At the factory, Then, After that, Finally.",
-    "why_ar": "المطلوب: توصّف كيفاش يوصل الحوت من البحر للسوق. القاعدة: are + التصريف الثالث، لأن الفاعل جمع.",
+    "why_ar": "المطلوب: تصف كيف تصل السمكة من البحر إلى السوق. والقاعدة: are ثم التصريف الثالث، لأن الفاعل جمع.",
     "instruction_ar": "انظر إلى الصور وصف كيف تنتقل الأسماك من البحر إلى المتاجر، مستعملًا صيغ المبني للمجهول في المضارع. (1 catch, put 2 bring to land 3 take 4 wash 5 cook 6 put 7 send)"
    }
   ],
@@ -536,7 +536,7 @@
      "One hour"
     ],
     "answer": "One day",
-    "why_ar": "من الاثنين الصبح للثلاثاء الصبح (ص60–61).",
+    "why_ar": "من صباح الاثنين إلى صباح الثلاثاء، كما في صفحتي 60 و61.",
     "q_ar": "كم يستغرق وصول مقال من القاهرة إلى قارئ في طرابلس؟"
    },
    {
@@ -547,7 +547,7 @@
      "a question"
     ],
     "answer": "passive",
-    "why_ar": "be + التصريف الثالث، والفاعل مش مذكور.",
+    "why_ar": "be ثم التصريف الثالث، والفاعل غير مذكور.",
     "q_ar": "'An article is written in Cairo.' هذه الجملة ..."
    },
    {
@@ -569,7 +569,7 @@
      "will + infinitive"
     ],
     "answer": "be + past participle",
-    "why_ar": "صندوق القواعد ص61: is/are + التصريف الثالث.",
+    "why_ar": "صندوق القواعد صفحة 61: is أو are ثم التصريف الثالث.",
     "q_ar": "المبني للمجهول في المضارع يُكوَّن بـ ..."
    },
    {
@@ -580,7 +580,7 @@
      "catching"
     ],
     "answer": "caught",
-    "why_ar": "التصريف الثالث لـcatch هو caught (كتاب المعلّم ص98).",
+    "why_ar": "التصريف الثالث لـcatch هو caught، كما في كتاب المعلم صفحة 98.",
     "q_ar": "أكمل: First, the fish are ... and put into boxes."
    }
   ],

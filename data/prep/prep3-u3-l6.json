@@ -218,11 +218,11 @@
      {
       "n": 1,
       "answer": "First he wrote some notes. Then he put his notes in order and added some words.",
-      "why_ar": "سمير بدا بملاحظات مبعثرة، بعدين رتّبهم بالأفكار، وبعدها زاد كلمات الربط (but, because, so) باش تولّي مقالة."
+      "why_ar": "سمير بدأ بملاحظات مبعثرة ثم رتبها بحسب الأفكار ثم أضاف روابط (but وbecause وso) فصارت مقالًا."
      }
     ],
     "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص70 (A: he wrote some notes; then he put them in order and added words).",
-    "why_ar": "المطلوب: تعرف كيفاش سمير كتب المقال. الطريقة: بدا بملاحظات، رتّبهم، وزاد كلمات الربط.",
+    "why_ar": "المطلوب: تعرف كيف كتب سمير المقال. والطريقة: بدأ بملاحظات ثم رتبها ثم أضاف روابط.",
     "instruction_ar": "سمير يمارس الجودو، وطلب منه محرر مجلة مدرسته أن يكتب فقرة عنه. ادرس كيف خطّط سمير لفقره."
    },
    {
@@ -234,17 +234,17 @@
      {
       "n": 1,
       "answer": "He started doing judo two years ago.",
-      "why_ar": "«I started doing judo two years ago» موجود في المقال وموش في الملاحظات، فالجواب هو هذي المعلومة."
+      "why_ar": "«I started doing judo two years ago» موجود في المقال وليس في الملاحظات، فالجواب هذه المعلومة."
      },
      {
       "n": 2,
       "answer": "He couldn't run fast and was often ill.",
-      "why_ar": "«I couldn't run fast and I was often ill» تفصيل على كلمة unhealthy اللي في الملاحظات."
+      "why_ar": "«I couldn't run fast and I was often ill» تفصيل على كلمة unhealthy في الملاحظات."
      },
      {
       "n": 3,
       "answer": "He was lazy, but now he trains every day.",
-      "why_ar": "«I was lazy, but now I train every day» يوسّع فكرة lazy اللي في الملاحظات."
+      "why_ar": "«I was lazy, but now I train every day» يوسع فكرة lazy في الملاحظات."
      },
      {
       "n": 4,
@@ -258,7 +258,7 @@
      }
     ],
     "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص70 (Answers B: الخمس جُمل بالترتيب).",
-    "why_ar": "المطلوب: تلقى في المقال معلومات موش موجودة في الملاحظات. الطريقة: نقارنو كل جملة في المقال بالملاحظات.",
+    "why_ar": "المطلوب: تجد في المقال معلومات غير موجودة في الملاحظات. والطريقة: نقارن كل جملة في المقال بالملاحظات.",
     "instruction_ar": "اقرأ مقال سمير: ماذا كتب مما لم يكن في ملاحظاته؟"
    },
    {
@@ -270,21 +270,21 @@
      {
       "n": 1,
       "answer": "personality",
-      "why_ar": "what kind of person you are = personality: الشخصية، من الشخص وكيفاش يتصرّف."
+      "why_ar": "«what kind of person you are» تعني personality أي الشخصية، من الشخص وكيف يتصرف."
      },
      {
       "n": 2,
       "answer": "confidence",
-      "why_ar": "confidence = الثقة في النفس، وهي عكس shyness (الخجل)."
+      "why_ar": "confidence أي الثقة بالنفس، وهي عكس shyness أي الخجل."
      },
      {
       "n": 3,
       "answer": "train",
-      "why_ar": "train = يتدرّب، وهي نفس معنى practise في الرياضة."
+      "why_ar": "train أي يتدرب، وهي بمعنى practise في الرياضة."
      }
     ],
     "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص70 (Answers C: 1 personality, 2 confidence, 3 train).",
-    "why_ar": "المطلوب: تلقى معنى الكلمات من النص. الطريقة: personality، confidence، train كل وحدة عندها جملة تشرحها.",
+    "why_ar": "المطلوب: تجد معنى الكلمات من النص. والطريقة: personality وconfidence وtrain، ولكل واحدة جملة تشرحها.",
     "instruction_ar": "اعثر على كلمات تعني ما يلي: 1 نوع شخصيتك 2 عكس «الخجل» 3 يتدرّب"
    },
    {
@@ -296,10 +296,10 @@
      {
       "n": 1,
       "answer": "See Workbook Exercises A to F (pages 38-39).",
-      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص38 و39. الحل كامل تحت في تبويب الواجب."
+      "why_ar": "هذا التمرين يقول أكمل في الواجب صفحتي 38 و39. والحل كامل تحت في تبويب الواجب."
      }
     ],
-    "why_ar": "التمرين يحوّل للواجب ص38 و39.",
+    "why_ar": "التمرين يحيل إلى الواجب صفحتي 38 و39.",
     "instruction_ar": "ادرس صندوق القواعد الوظيفية ثم حلّ التمارين A إلى F في الصفحتين 38 و39 من كتاب الواجب."
    }
   ],
@@ -314,31 +314,31 @@
      {
       "n": 1,
       "answer": "Two years.",
-      "why_ar": "«I started doing judo two years ago»: المدة سنتين، والدليل two years ago."
+      "why_ar": "«I started doing judo two years ago»: المدة سنتان، والدليل two years ago."
      },
      {
       "n": 2,
       "answer": "He could not run very fast and was often ill.",
-      "why_ar": "المقال يقول «I couldn't run fast and I was often ill»: ما كانش يجري بسرعة وكان يمرض هلبا."
+      "why_ar": "المقال يقول «I couldn't run fast and I was often ill»، أي لم يكن يجري بسرعة وكان يمرض كثيرًا."
      },
      {
       "n": 3,
       "answer": "Every day.",
-      "why_ar": "«now I train every day»: كل نهار، والدليل every day."
+      "why_ar": "«now I train every day»، والدليل every day."
      },
      {
       "n": 4,
       "answer": "Example: Yes, because now he is more confident, fitter and more hard-working, and he has friends and something he wants to do.",
-      "why_ar": "سؤال رأي: المهم تقول نعم ولا لا وتعلّل، والمقال يعطي أدلة (أقوى، أنحف، أوثق في روحو)."
+      "why_ar": "سؤال رأي: المهم أن تقول نعم أو لا وتعلل، والمقال يعطي أدلة (أقوى وأنحف وأكثر ثقة)."
      },
      {
       "n": 5,
       "answer": "Libya.",
-      "why_ar": "«One day, I hope to do judo for Libya»: يحب يمثّل ليبيا، فالجواب Libya."
+      "why_ar": "«One day, I hope to do judo for Libya» أي يحب أن يمثل ليبيا، فالجواب Libya."
      }
     ],
     "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص71 (WB A Answers 1-5، والبند 4 جواب محتمل).",
-    "why_ar": "المطلوب: تجاوب على أسئلة على المقال. الطريقة: نقرا الجملة اللي تجاوب ونكتبوها قصيرة.",
+    "why_ar": "المطلوب: تجيب عن أسئلة على المقال. والطريقة: نقرأ الجملة التي تجيب ونكتبها قصيرة.",
     "instruction_ar": "ارجع إلى النص في صفحة 42 من كتاب الحصة، واكتب أجوبة قصيرة عن هذه الأسئلة."
    },
    {
@@ -351,26 +351,26 @@
      {
       "n": 1,
       "answer": "Huda used to live in Zawiya, but now she lives in Misrata.",
-      "why_ar": "used to + الفعل: كانت تسكن في الزاوية وتوا في مصراتة، والتغيير يبان في but now."
+      "why_ar": "used to ثم الفعل: كانت تسكن في الزاوية والآن في مصراتة، والتغير يظهر في but now."
      },
      {
       "n": 2,
       "answer": "She used to be shy, but now she is confident.",
-      "why_ar": "بعد used to نستعملو الفعل be: used to be shy، وفي الحاضر is confident."
+      "why_ar": "بعد used to نستعمل الفعل be كما في used to be shy، وفي الحاضر is confident."
      },
      {
       "n": 3,
       "answer": "Huda used to eat lots of ice-cream, but now she eats fruit.",
-      "why_ar": "used to eat lots of ice-cream: كانت تاكل آيس كريم هلبا، وتوا تاكل فاكهة."
+      "why_ar": "used to eat lots of ice-cream: كانت تأكل آيس كريم كثيرًا والآن تأكل فاكهة."
      },
      {
       "n": 4,
       "answer": "She used to watch TV a lot, but now she does sport.",
-      "why_ar": "used to watch TV a lot: كانت تطالع تلفزة هلبا، وتوا تدير رياضة."
+      "why_ar": "used to watch TV a lot: كانت تشاهد التلفاز كثيرًا والآن تمارس الرياضة."
      }
     ],
     "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص71 (WB B Answers 1-4).",
-    "why_ar": "المطلوب: تكتب على تغييرات في حياة هدى. القاعدة: used to + الفعل للماضي، وbut now للحاضر.",
+    "why_ar": "المطلوب: تكتب عن تغيرات في حياة هدى. والقاعدة: used to ثم الفعل للماضي، وbut now للحاضر.",
     "instruction_ar": "اكتب جملًا عن التغييرات في حياة هدى مستعملًا used to."
    },
    {
@@ -383,11 +383,11 @@
      {
       "n": 1,
       "answer": "Example: I used to hate running, but now I run every morning before school. It has made me fitter and I sleep better.",
-      "why_ar": "كتابة على روحك: تستعمل used to للحاجة القديمة وbut now للحال الجديدة، وتزيد علاش بدّلت."
+      "why_ar": "كتابة عن نفسك: تستعمل used to للحال القديمة وbut now للحال الجديدة وتضيف سبب التبديل."
      }
     ],
     "verify_note_ar": "تمرين كتابة شخصي؛ المفتاح ص71 يقول يستعمل جواب B كنموذج.",
-    "why_ar": "المطلوب: تكتب على تغيير في حياتك. الطريقة: used to + but now، وسبب التغيير.",
+    "why_ar": "المطلوب: تكتب عن تغير في حياتك. والطريقة: used to ثم but now ثم سبب التغير.",
     "instruction_ar": "اكتب عن تغيير واحد في حياتك."
    },
    {
@@ -400,11 +400,11 @@
      {
       "n": 1,
       "answer": "I started doing judo two years ago and it has changed my personality and my life.",
-      "why_ar": "الجملة المفتاحية هي أول جملة: «I started doing judo two years ago and it has changed my personality and my life». هي اللي تحكي على الموضوع كامل."
+      "why_ar": "الجملة المفتاحية هي أول جملة: «I started doing judo two years ago and it has changed my personality and my life»، وهي التي تتحدث عن الموضوع كله."
      }
     ],
     "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص71 (WB D Answer).",
-    "why_ar": "المطلوب: تحدد الجملة المفتاحية. الطريقة: أول جملة في الفقرة اللي تحكي على الموضوع كامل.",
+    "why_ar": "المطلوب: تحدد الجملة المفتاحية. والطريقة: أول جملة في الفقرة التي تتحدث عن الموضوع كله.",
     "instruction_ar": "ادرس نصيحة الكتابة في صفحة 38 ثم حدّد الجملة الموضوعية في مقال صفحة 42 من كتاب الحصة."
    },
    {
@@ -417,16 +417,16 @@
      {
       "n": 1,
       "answer": "Example (topic 1): I think that everybody should do athletics. First, sport makes your body strong and healthy. Second, you meet new friends at the sports centre. Third, you learn to work in a team and to accept losing. Finally, sport helps you to sleep well and to study better.",
-      "why_ar": "مثال على الموضوع 1: جملة مفتاحية، بعدها First وSecond للتفاصيل، وآخر جملة تختم."
+      "why_ar": "مثال على الموضوع الأول: جملة مفتاحية ثم First وSecond للتفاصيل، وآخر جملة تختم."
      },
      {
       "n": 2,
       "answer": "Example (topic 2): Doing athletics has changed me a lot. I used to be lazy and I hated running. Now I train three times a week and I am much fitter. I used to have no friends in the team, but now I have lots. I also used to be afraid of competitions, but now I enjoy them.",
-      "why_ar": "مثال على الموضوع 2: يستعمل used to للماضي وbut now للحاضر، ويوصّف التغيير بالأدلة."
+      "why_ar": "مثال على الموضوع الثاني: يستعمل used to للماضي وbut now للحاضر ويصف التغير بالأدلة."
      }
     ],
     "verify_note_ar": "تمرين كتابة حرّ؛ الأمثلة من الكاتب على خطوات التمرين (topic sentence + أربع نقاط + فقرة).",
-    "why_ar": "المطلوب: تكتب فقرة على موضوع من موضوعين. الطريقة: جملة مفتاحية، تفاصيل (First, Second)، وخاتمة.",
+    "why_ar": "المطلوب: تكتب فقرة عن أحد الموضوعين. والطريقة: جملة مفتاحية ثم تفاصيل (First وSecond) ثم خاتمة.",
     "instruction_ar": "اكتب فقرة عن أحد الموضوعين أدناه: 1 لماذا يجب أن يمارس الناس الرياضة. 2 رياضة تمارسها وكيف غيّرتك."
    },
    {
@@ -439,11 +439,11 @@
      {
       "n": 1,
       "answer": "Check: a topic sentence at the start, used to for the past, but now for the change, capital letters and full stops, and no spelling mistakes.",
-      "why_ar": "قائمة مراجعة: جملة مفتاحية في الأول، used to للماضي، but now للتغيير، وترقيم وإملاء صحيح."
+      "why_ar": "قائمة مراجعة: جملة مفتاحية في الأول، وused to للماضي، وbut now للتغير، وترقيم وإملاء صحيح."
      }
     ],
     "verify_note_ar": "تمرين مراجعة ذاتية؛ المفتاح ص71 ما يعطيش جواب، بس يقول للتلاميذ يوقّفو لما يكملو.",
-    "why_ar": "المطلوب: تراجع فقرتك. الطريقة: جملة مفتاحية، used to، but now، وترقيم وإملاء صحيح.",
+    "why_ar": "المطلوب: تراجع فقرتك. والطريقة: جملة مفتاحية وused to وbut now وترقيم وإملاء صحيح.",
     "instruction_ar": "راجع فقرتك، وصحّح أي أخطاء، وأضف تفاصيل أكثر، ثم أعد كتابتها بخط واضح في دفترك."
    }
   ],
@@ -541,7 +541,7 @@
      "I use to shy."
     ],
     "answer": "I used to be shy.",
-    "why_ar": "used to + الفعل الأساسي (be).",
+    "why_ar": "used to ثم الفعل الأساسي (be).",
     "q_ar": "أي جملة تستعمل used to استعمالًا صحيحًا؟"
    },
    {
@@ -552,7 +552,7 @@
      "Now I have lots."
     ],
     "answer": "I started doing judo two years ago and it has changed my personality and my life.",
-    "why_ar": "أول جملة تقول على شنو الفقرة.",
+    "why_ar": "أول جملة تقول موضوع الفقرة.",
     "q_ar": "ما الجملة الموضوعية في مقال سمير؟"
    },
    {
@@ -563,7 +563,7 @@
      "reason"
     ],
     "answer": "train",
-    "why_ar": "تمرين C في ص42.",
+    "why_ar": "تمرين C في صفحة 42.",
     "q_ar": "أي كلمة تعني 'practise'؟"
    }
   ],

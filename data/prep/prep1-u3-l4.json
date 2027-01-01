@@ -111,20 +111,20 @@
      {
       "n": 1,
       "answer": "3 — «No, sorry. I only have one.»",
-      "why_ar": "علي عطاه المسطرة، وبعدين طلب منه القلم. عندوش غير قلم واحد، فما يقدرش يعطيه."
+      "why_ar": "علي أعطاه المسطرة، ثم طلب منه القلم. وعنده قلم واحد فقط، فلا يستطيع أن يعطيه."
      },
      {
       "n": 2,
       "answer": "2 — «I need it.»",
-      "why_ar": "ناصر قال لا، وخالد سأل علاش. السبب: يحتاجه."
+      "why_ar": "ناصر قال لا، وسأله خالد عن السبب، فكان السبب أنه يحتاجه."
      },
      {
       "n": 3,
       "answer": "1 — «No, sorry. It's my brother's.»",
-      "why_ar": "الكتاب جديد، بس مش حقها — حق خوها، فما تقدرش تعطيه."
+      "why_ar": "الكتاب جديد لكنه ليس لها، بل لأخيها، فلا تستطيع أن تعطيه."
      }
     ],
-    "why_ar": "نكمّلو كل حوار بالجواب المناسب (1، 2 ولا 3). علاش؟ لأن كل رفض عندو سبب: I need it (محتاجه)، It's my brother's (حق أخويا)، I only have one (عندي وحدة بس). السبب هو اللي يوصّل للرقم."
+    "why_ar": "نكمل كل حوار بالجواب المناسب (1 أو 2 أو 3). ولماذا؟ لأن لكل رفض سببًا: I need it أي «أحتاجه»، وIt's my brother's أي «إنه لأخي»، وI only have one أي «عندي واحد فقط». والسبب هو الذي يوصل إلى الرقم."
    },
    {
     "exercise": "B",
@@ -132,7 +132,7 @@
     "instruction": "Now listen and check.",
     "answers_ar": "تمرين سماع للتأكيد على حل A. الحل مكتوب فوق من الحوار المطبوع، بس التأكيد النهائي يحتاج الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
-    "why_ar": "سماع للتأكيد على الحل. علاش ما نأكدوش؟ لأن الصوت هو اللي يقول، وهو مش متوفر."
+    "why_ar": "تمرين سماع لتأكيد الحل. ولماذا لا نؤكده الآن؟ لأن الصوت هو الذي يذكر الحل، وهو غير متوفر."
    },
    {
     "exercise": "C",
@@ -140,7 +140,7 @@
     "instruction": "Practise similar conversations.",
     "answers_ar": "الصور: قلم ✓، ساعة ✗، بلوزة (sweater) ✓، بسكليت ✗. نموذج: Can I borrow your pen? — Yes, here you are. / Can I borrow your watch? — No, sorry. I need it. / Can I borrow your sweater? — Yes, here you are. / Can I borrow your bike? — No, sorry. It's my brother's.",
     "audio_needed": false,
-    "why_ar": "نفس قالب الطلب: Can I borrow your…? والجواب Yes, here you are. ولا No, sorry. + السبب. علاش السبب؟ لأن الرفض بلا سبب يزعّل، والإنجليزي دايماً يعطي سبب."
+    "why_ar": "قالب الطلب نفسه: Can I borrow your…؟ والجواب Yes, here you are أو No, sorry ثم السبب. ولماذا السبب؟ لأن الرفض بلا سبب يزعج، والإنجليزية تعطي سببًا دائمًا."
    }
   ],
   "workbook_answers": [
@@ -163,7 +163,7 @@
       "answer": "Can I borrow this CD? — No, you can't. It's my sister's."
      }
     ],
-    "why_ar": "نختارو الكلمة من الصندوق: can، can't، need. علاش can't في الثالث؟ لأن الجواب No, you can't — والرفض يتبع can't. وعلاش need في الثاني؟ لأن السبب I need it."
+    "why_ar": "نختار الكلمة من الصندوق: can وcan't وneed. ولماذا can't في الثالث؟ لأن الجواب No, you can't، والرفض يتبع can't. ولماذا need في الثاني؟ لأن السبب I need it."
    },
    {
     "exercise": "B",
@@ -172,7 +172,7 @@
     "instruction": "Write similar conversations.",
     "answers_ar": "تمرين كتابة شخصية بأربع صور: كاس ما، قلم، ممحاة (rubber)، مسطرة. نموذج: Can I have a glass of water, please? — Yes. Here you are. / Can I borrow your pen? — Sorry. I need it. / Can I borrow your rubber? — Yes, here you are. / Can I borrow your ruler? — No, sorry. I only have one.",
     "audio_needed": false,
-    "why_ar": "نكتبو حوارات على أربع صور بنفس القالب: طلب، جواب، سبب. علاش نبدّلو الحوايج؟ لأن الطلب يتكرر كل يوم: قلم، ممحاة، مسطرة، كاس ما."
+    "why_ar": "نكتب حوارات على أربع صور بالقالب نفسه: طلب ثم جواب ثم سبب. ولماذا نبدل الأشياء؟ لأن الطلب يتكرر كل يوم: قلم وممحاة ومسطرة وكأس ماء."
    }
   ],
   "images": [
@@ -223,7 +223,7 @@
      "borrowed"
     ],
     "answer": "borrow",
-    "why_ar": "بعد Can نستعملو الفعل بلا إضافة: borrow."
+    "why_ar": "بعد Can يأتي الفعل بلا إضافة، فنقول borrow."
    },
    {
     "q_en": "Can I borrow that CD? — No, you ___.",
@@ -233,7 +233,7 @@
      "aren't"
     ],
     "answer": "can't",
-    "why_ar": "الرفض: No, you can't."
+    "why_ar": "الرفض يكون بـNo, you can't."
    },
    {
     "q_en": "Sorry. I ___ it. (محتاجه)",
@@ -243,7 +243,7 @@
      "have"
     ],
     "answer": "need",
-    "why_ar": "need = يحتاج."
+    "why_ar": "need تعني «يحتاج»."
    }
   ],
   "meta": {

@@ -145,7 +145,7 @@
    },
    {
     "point": "What is it?",
-    "explain_ar": "التعريف: السؤال عن هوية الحيوان يُصاغ بـWhat is it؟ والجواب It's a + اسم الحيوان. أمثلة: «What is it? — It's a giraffe» (ما هذا؟ إنها زرافة)، و«What is it? — It's a monkey» (ما هذا؟ إنه قرد). ملاحظة: a قبل الحروف الساكنة وan قبل حروف العلة، فتقول an elephant. خطأ شائع: «It's elephant»؛ والصواب «It's an elephant»."
+    "explain_ar": "التعريف: السؤال عن هوية الحيوان يُصاغ بـWhat is it؟ والجواب It's a + اسم الحيوان. الصيغة: What is it؟ — It's a/an + اسم الحيوان. أمثلة: «What is it? — It's a giraffe» (ما هذا؟ إنها زرافة)، و«What is it? — It's an elephant» (ما هذا؟ إنه فيل). ملاحظة: a قبل الحروف الساكنة وan قبل حروف العلة. خطأ شائع: «It's elephant»؛ والصواب «It's an elephant»."
    },
    {
     "point": "مفرد وجمع أعضاء الجسم",
@@ -175,7 +175,7 @@
     "printed_page": 45,
     "instruction": "Say the words. Practise the correct pronunciation.",
     "answers_ar": "أعضاء الجسم على الرسمة: 1 head، 2 neck، 3 arm، 4 hand، 5 leg، 6 feet. والحيوانات: a) fish، b) tiger، c) monkey، d) elephant، e) snake، f) giraffe.",
-    "why_ar": "أعضاء الجسم: head، neck، arm، hand، leg، feet. علاش feet مش foots؟ لأن foot جمعها شاذة: foot ← feet، وما تاخذش s. والحيوانات: fish، tiger، monkey، elephant، snake، giraffe.",
+    "why_ar": "أعضاء الجسم: head وneck وarm وhand وleg وfeet. ولماذا feet لا foots؟ لأن جمع foot شاذ، فيصير feet ولا يأخذ s. والحيوانات: fish وtiger وmonkey وelephant وsnake وgiraffe.",
     "audio_needed": false
    },
    {
@@ -186,20 +186,20 @@
      {
       "n": 1,
       "answer": "a giraffe",
-      "why_ar": "رقبة طويلة وراس صغير وأربع سقانين طوال — الزرافة."
+      "why_ar": "رقبة طويلة ورأس صغير وأربع قوائم طويلة، فهي الزرافة."
      },
      {
       "n": 2,
       "answer": "a tiger",
-      "why_ar": "خطوط كحلا وتقدر تجري وتطلع — النمر."
+      "why_ar": "خطوط سوداء ويستطيع الجري والتسلق، فهو النمر."
      },
      {
       "n": 3,
       "answer": "a fish",
-      "why_ar": "صغيرة وبرتقالية، زوز عيون، بلا وذنين وبلا أقدام، تعوم — الحوتة."
+      "why_ar": "صغيرة وبرتقالية، ولها عينان بلا أذنين ولا أقدام، وتسبح، فهي سمكة."
      }
     ],
-    "why_ar": "نقرا الوصف ونخمّن الحيوان: رقبة طويلة ← giraffe، خطوط ← tiger، يعيش في الماء ← fish. علاش من الوصف؟ لأن الوصف يذكر صفات، والصفات هي اللي تحدد الحيوان."
+    "why_ar": "نقرأ الوصف ونحزر الحيوان: رقبة طويلة تعني giraffe، وخطوط تعني tiger، ويعيش في الماء يعني fish. ولماذا من الوصف؟ لأن الوصف يذكر صفات، والصفات هي التي تحدد الحيوان."
    }
   ],
   "workbook_answers": [
@@ -212,35 +212,35 @@
      {
       "n": 1,
       "answer": "arms → الصورة 3",
-      "why_ar": "rmas = arms (الزوز دراعين مفرودين)."
+      "why_ar": "rmas تصير arms، أي الذراعان الممدودتان في الصورة 3."
      },
      {
       "n": 2,
       "answer": "legs → الصورة 5",
-      "why_ar": "gsle = legs (الساقين)."
+      "why_ar": "gsle تصير legs، أي الساقان في الصورة 5."
      },
      {
       "n": 3,
       "answer": "feet → الصورة 4",
-      "why_ar": "eeft = feet (الأقدام)."
+      "why_ar": "eeft تصير feet، أي القدمان في الصورة 4."
      },
      {
       "n": 4,
       "answer": "hands → الصورة 6",
-      "why_ar": "ndsha = hands (الإيد المعلّقة)."
+      "why_ar": "ndsha تصير hands، أي اليدان في الصورة 6."
      },
      {
       "n": 5,
       "answer": "neck → الصورة 1",
-      "why_ar": "ckne = neck (الرقبة)."
+      "why_ar": "ckne تصير neck، أي الرقبة في الصورة 1."
      },
      {
       "n": 6,
       "answer": "head → الصورة 2",
-      "why_ar": "deah = head (الراس)."
+      "why_ar": "deah تصير head، أي الرأس في الصورة 2."
      }
     ],
-    "why_ar": "نكتبو أعضاء الجسم ونوصّلوهم بالصورة. علاش؟ لأن أسماء الجسم تتكرر في وصف الحيوانات الجاي: It has got four legs."
+    "why_ar": "نكتب أعضاء الجسم ونصلها بالصورة. ولماذا؟ لأن أسماء الجسم تتكرر في وصف الحيوانات القادم كما في «It has got four legs»."
    },
    {
     "exercise": "B",
@@ -249,7 +249,7 @@
     "instruction": "Listen to descriptions of three animals. Tick the correct pictures.",
     "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والحل يحتاج التسجيل الأصلي — ما نخمّنوش.",
     "audio_needed": true,
-    "why_ar": "سماع: نسمع وصف ثلاث حيوانات ونعلّمو. علاش ما نخمّنوش؟ لأن الوصف في الصوت مش في الصفحة."
+    "why_ar": "تمرين سماع: نسمع وصف ثلاثة حيوانات ونعلّم. ولماذا لا نخمّن؟ لأن الوصف في الصوت لا في الصفحة."
    },
    {
     "exercise": "C",
@@ -257,7 +257,7 @@
     "lesson_code": "6.1",
     "instruction": "Describe two more animals. Use the phrases in the box. (It has got … / It hasn't got … / It can … / It can't …)",
     "answers_ar": "تمرين حر. نموذج: This is a snake. It hasn't got legs or arms. It can't walk, but it can move fast. / This is an elephant. It's got big ears. It can't climb, but it can carry heavy things.",
-    "why_ar": "نوصفو حيوانين: It has got… / It hasn't got… / It can… علاش has got وhasn't got؟ لأنها تقول اللي عندو واللي ما عندوش، وcan تقول اللي يقدر يديره."
+    "why_ar": "نصف حيوانين آخرين: It has got وIt hasn't got وIt can. ولماذا has got وhasn't got؟ لأنها تقول ما عنده وما ليس عنده، وcan تقول ما يقدر عليه."
    }
   ],
   "images": [
@@ -316,7 +316,7 @@
      "footes"
     ],
     "answer": "feet",
-    "why_ar": "جمع شاذ."
+    "why_ar": "جمع شاذ لا يتبع القاعدة."
    },
    {
     "q_en": "A giraffe has got a long ___ .",
@@ -336,7 +336,7 @@
      "isn't"
     ],
     "answer": "can't",
-    "why_ar": "الحوتة ما تطيرش."
+    "why_ar": "السمكة لا تطير."
    },
    {
     "q_en": "It's got black stripes. It's a ___ .",
@@ -346,7 +346,7 @@
      "elephant"
     ],
     "answer": "tiger",
-    "why_ar": "الخطوط الكحلا للنمر."
+    "why_ar": "الخطوط السوداء للنمر."
    }
   ],
   "meta": {

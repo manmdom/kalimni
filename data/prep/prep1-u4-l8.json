@@ -148,7 +148,7 @@
     "printed_page": 36,
     "instruction": "Listen and follow the story.",
     "answers_ar": "القصة مطبوع كاملة (أربع صور + الحوار)، فما تحتاجش الصوت: الأستاذ يعطي علي جواب باش يوصّلو للمصرف، علي يعدّي على صاحبو عبدالله اللي عنده درّاجة جديدة، يتلهّى بيها وينحني يشوفها، والجواب يطيح على الأرض. بعدها يوصل للمصرف ويكتشف إن الجواب ضاع.",
-    "why_ar": "القصة مطبوعة كاملة: الأستاذ يعطي علي جواب للمصرف، وعلي يتلهّى بدراجة عبدالله وينسى، والجواب يطيح. علاش نقراها؟ لأن السؤال الجاي على نهاية القصة، والقصة هي الدليل.",
+    "why_ar": "القصة مطبوعة كاملة: المعلم يعطي علي رسالة للمصرف، فينشغل بدراجة عبدالله وينساها، فتسقط الرسالة. ولماذا نقرأها؟ لأن السؤال التالي عن نهاية القصة، والقصة هي الدليل.",
     "audio_needed": true
    },
    {
@@ -159,20 +159,20 @@
      {
       "n": "(b)",
       "answer": "At Abdullah's ✓",
-      "why_ar": "ظرف أبيض على الأرض حدا درّاجة عبدالله في الصورة الثالثة، وعلي وقتها كان منحني يشوف الدرّاجة."
+      "why_ar": "ظرف أبيض على الأرض بجانب دراجة عبدالله في الصورة الثالثة، وعلي كان منحنيًا ينظر إلى الدراجة."
      },
      {
       "n": "(a)",
       "answer": "At school ✗",
-      "why_ar": "علي خذا الجواب من المعلّم وطلع بيه من القسم."
+      "why_ar": "علي أخذ الرسالة من المعلم وخرج بها من الصف."
      },
      {
       "n": "(c)",
       "answer": "At the bank ✗",
-      "why_ar": "في المصرف يقلّب جيوبو فاضية وكتبه مفرّقة على الأرض، وما لقى الجواب."
+      "why_ar": "في المصرف يقلب جيوبه الفارغة وكتبه مبعثرة على الأرض، ولم يجد الرسالة."
      }
     ],
-    "why_ar": "الجواب (b) At Abdullah's. علاش؟ لأن الجواب طاح وين كان واقف مع عبدالله، ووصل المصرف بلا جواب. والأدلة من القصة، مو من التخمين.",
+    "why_ar": "الجواب b أي «At Abdullah's». ولماذا؟ لأن الرسالة سقطت حيث كان واقفًا مع عبدالله، ووصل المصرف بلا رسالة. والأدلة من القصة لا من التخمين.",
     "audio_needed": false
    }
   ],
@@ -184,7 +184,7 @@
     "instruction": "Write directions to a place on the map in lesson 7. Use some of the words below.",
     "answers_ar": "تمرين كتابة حرة. نموذج (للمصرف): Walk along this street. Turn left at the supermarket. Go past the café and cross over. Turn right and go straight on. The bank is on your right.",
     "audio_needed": false,
-    "why_ar": "نكتبو اتجاهات لمكان على خريطة درس 7: Walk along ← Turn left at ← Go past ← Cross ← Turn right. علاش هذا الترتيب؟ لأنه ترتيب الخطوات في الخريطة."
+    "why_ar": "نكتب اتجاهات إلى مكان على خريطة الدرس السابع: Walk along ثم Turn left at ثم Go past ثم Cross ثم Turn right. ولماذا هذا الترتيب؟ لأنه ترتيب الخطوات في الخريطة."
    },
    {
     "exercise": "B",
@@ -193,7 +193,7 @@
     "instruction": "Ask your partner to read the directions and find the place.",
     "answers_ar": "حوار حر: واحد يقرا الاتجاهات والثاني يتبعهم على الخريطة ويقول المكان. ما فيهوش كتابة.",
     "audio_needed": false,
-    "why_ar": "واحد يقرا والثاني يتّبع على الخريطة ويقول المكان. علاش؟ لأن الاتجاهات تتأكد بالتطبيق، مو بالحفظ."
+    "why_ar": "يقرأ أحدنا الاتجاهات ويتبع الآخر على الخريطة ثم يذكر المكان. ولماذا؟ لأن الاتجاهات تتأكد بالتطبيق لا بالحفظ."
    },
    {
     "exercise": "C",
@@ -204,30 +204,30 @@
      {
       "n": 1,
       "answer": "bus",
-      "why_ar": "bus وسيلة نقل، والباقي (cinema, bookshop, mall) أماكن."
+      "why_ar": "bus وسيلة نقل، والباقي (cinema وbookshop وmall) أماكن."
      },
      {
       "n": 2,
       "answer": "bank",
-      "why_ar": "bank مبنى/مكان، والباقي (window, floor, door) أجزاء في البيت."
+      "why_ar": "bank مبنى أو مكان، والباقي (window وfloor وdoor) أجزاء في البيت."
      },
      {
       "n": 3,
       "answer": "shelf",
-      "why_ar": "shelf حاجة في البيت، والباقي (left, right, straight on) اتجاهات."
+      "why_ar": "shelf شيء في البيت، والباقي (left وright وstraight on) اتجاهات."
      },
      {
       "n": 4,
       "answer": "car park",
-      "why_ar": "car park مكان، والباقي (car, bus, taxi) وسايل نقل."
+      "why_ar": "car park مكان، والباقي (car وbus وtaxi) وسائل نقل."
      },
      {
       "n": 5,
       "answer": "kitchen",
-      "why_ar": "kitchen غرفة في البيت، والباقي (hospital, mosque, post office) أماكن في المدينة."
+      "why_ar": "kitchen غرفة في البيت، والباقي (hospital وmosque وpost office) أماكن في المدينة."
      }
     ],
-    "why_ar": "نختارو الكلمة الغريبة في كل مجموعة: bus (الباقي أماكن)، bank (الباقي حوايج)، shelf، car park، kitchen. علاش ندوّرو على الغريب؟ لأن السؤال يبي نعرفو الفئة، والغريب ما ينتميش ليها."
+    "why_ar": "نختار الكلمة المختلفة في كل مجموعة: bus وbank وshelf وcar park وkitchen. ولماذا نبحث عن المختلفة؟ لأن السؤال يطلب معرفة الفئة، والمختلف لا ينتمي إليها."
    }
   ],
   "images": [
@@ -286,7 +286,7 @@
      "walk"
     ],
     "answer": "do",
-    "why_ar": "الجواب المختصر على Do you: Yes, I do."
+    "why_ar": "الجواب المختصر على Do you هو Yes, I do."
    },
    {
     "q_en": "Can you take this letter ___ the bank?",
@@ -296,7 +296,7 @@
      "on"
     ],
     "answer": "to",
-    "why_ar": "take … to = يوصّل لـ."
+    "why_ar": "take … to تعني «يوصل إلى»."
    },
    {
     "q_en": "Odd one out: cinema / bookshop / mall / ___",
@@ -306,7 +306,7 @@
      "park"
     ],
     "answer": "bus",
-    "why_ar": "bus وسيلة نقل، الباقي أماكن."
+    "why_ar": "bus وسيلة نقل، والباقي أماكن."
    },
    {
     "q_en": "It's time ___ go home.",
@@ -316,7 +316,7 @@
      "at"
     ],
     "answer": "to",
-    "why_ar": "It's time to + فعل."
+    "why_ar": "It's time to ثم الفعل."
    }
   ],
   "meta": {

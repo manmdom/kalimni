@@ -141,12 +141,12 @@
      {
       "n": 1,
       "answer": "صحيحة",
-      "why_ar": "المقهى حدا السوق الكبير في نفس الصف."
+      "why_ar": "المقهى بجانب السوق الكبير في الصف نفسه."
      },
      {
       "n": 2,
       "answer": "غلط — والصح: There's a block of flats behind the supermarket.",
-      "why_ar": "المصرف في الصف التحتاني على اليسار، واللي ورا السوق الكبير عمارة سكنية."
+      "why_ar": "المصرف في الصف السفلي على اليسار، والذي خلف السوق الكبير عمارة سكنية."
      },
      {
       "n": 3,
@@ -156,20 +156,20 @@
      {
       "n": 4,
       "answer": "صحيحة",
-      "why_ar": "العمارة ورا السوق، يعني السوق قدّامها."
+      "why_ar": "العمارة خلف السوق، أي أن السوق أمامها."
      },
      {
       "n": 5,
       "answer": "غلط — والصح: There's a bookshop opposite the bank.",
-      "why_ar": "قبالة المصرف في الخريطة المكتبة (bookshop)، ومحل الألعاب قبالة المقهى."
+      "why_ar": "قبالة المصرف في الخريطة مكتبة، ومتجر الألعاب قبالة المقهى."
      },
      {
       "n": 6,
       "answer": "غلط — والصح: There's a supermarket under the cinema.",
-      "why_ar": "تحت السينما فيه السوق الكبير، مش محل."
+      "why_ar": "تحت السينما سوق كبير لا متجر."
      }
     ],
-    "why_ar": "ثلاث جمل غلط، نلقاوهم ونصلحوهم من الصورة: block of flats ورا السوبرماركت، bookshop مقابل المصرف، supermarket تحت السينما. علاش؟ لأن الصورة هي المرجع، والجملة لازم تطابقها.",
+    "why_ar": "ثلاث جمل خاطئة نجدها ونصححها من الصورة: عمارة سكنية خلف السوق، ومكتبة تقابل المصرف، وسوق كبير تحت السينما. ولماذا؟ لأن الصورة هي المرجع، والجملة يجب أن تطابقها.",
     "verify_note_ar": "الرسمة تخطيطية بالأبيض والأسود والخطوط تربط السوق بالعمارة؛ قريناها من السكان بدقة كافية (الصفوف والمربعات واضحة)."
    },
    {
@@ -178,14 +178,14 @@
     "instruction": "Look at the picture. Try to remember where things are.",
     "answers_ar": "تمرين حفظ: الطالب يغطّي الصورة ويحاول يتذكّر أماكن المحلات. ما فيهوش كتابة.",
     "audio_needed": false,
-    "why_ar": "تمرين حفظ: نغطيو الصورة ونتذكرو أماكن المحلات. علاش؟ لأن اللي يعرف الأماكن بلا ما يشوف، يقدر يسأل ويجاوب بسرعة."
+    "why_ar": "تمرين حفظ: نغطي الصورة ونتذكر مواضع المتاجر. ولماذا؟ لأن من يعرف المواضع بلا نظر يستطيع أن يسأل ويجيب بسرعة."
    },
    {
     "exercise": "C",
     "printed_page": 31,
     "instruction": "Work in pairs. Your partner's book is closed. Ask your partner questions.",
     "answers_ar": "حوار. النموذج المطبوع: Where's the café? — It's next to the bank. — That's right. نماذج: Where's the cinema? — It's next to the toyshop. / Where's the supermarket? — It's between the café and the block of flats. / Where's the car park? — It's behind the cinema.",
-    "why_ar": "نسألو ونجاوبو: Where's the café? — It's next to the bank. علاش next to ومو near؟ لأن next to معناها ملاصق، وnear قريبة بس — والفرق يبان في الخريطة.",
+    "why_ar": "نسأل ونجيب: «Where's the café? — It's next to the bank». ولماذا next to لا near؟ لأن next to تعني ملاصقًا، وnear تعني قريبًا فقط، والفرق يظهر في الخريطة.",
     "audio_needed": false
    }
   ],
@@ -199,7 +199,7 @@
     "verify_note_ar": "ما نخمّنوش علامات ✔. الحل يحتاج التسجيل الرسمي، وهو غير موجود (لا Teacher Book ولا Transcripts ولا audio لأولى إعدادي).",
     "audio_needed": true,
     "unverified": true,
-    "why_ar": "سماع: نسمع عايشة وشنو قالت على بيتها الجديد. علاش ما نخمّنوش؟ لأن الكلام في الصوت مش في الصفحة."
+    "why_ar": "تمرين سماع: نسمع عائشة وما تقوله عن بيتها الجديد. ولماذا لا نخمّن؟ لأن الكلام في الصوت لا في الصفحة."
    },
    {
     "exercise": "B",
@@ -209,7 +209,7 @@
     "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والتكملة مبنية على علامات تمرين A — ما نكملوش بالتخمين.",
     "verify_note_ar": "الفراغات (1)–(9) كلها من محتوى التسجيل. لو توفّر الصوت نكملوها فوراً. هيكل النص: Our new house is (1) … . There's a (2) … opposite our house. Our house has (3) … bedrooms. My bedroom is (4) … and it's got a (5) … window. There's a (6) … . I've got lots of books (7) … . I sit (8) … to read. I do my homework (9) … .",
     "unverified": true,
-    "why_ar": "التكملة مبنية على علامات تمرين A. علاش ما نكملوش؟ لأن اللي ما سمعناهش ما نعرفوهش، والتخمين يغلّط الطالب."
+    "why_ar": "التكملة مبنية على علامات تمرين A. ولماذا لا نكملها؟ لأن ما لم نسمعه لا نعرفه، والتخمين يوقع الطالب في الخطأ."
    },
    {
     "exercise": "C",
@@ -218,7 +218,7 @@
     "instruction": "Write about your home. Start like this: I live in a … / There's a … / Our house has …",
     "answers_ar": "تمرين كتابة حرة. نموذج: I live in a flat in Tripoli. There's a small shop opposite our house. Our house has two bedrooms. I do my homework in the sitting room.",
     "audio_needed": false,
-    "why_ar": "نكتبو على بيتنا بنفس القوالب: I live in a… / There's a… / Our house has… علاش نفس القوالب؟ لأنها قوالب نص عايشة، والدرس يبني على اللي قبله."
+    "why_ar": "نكتب عن بيتنا بالقوالب نفسها: I live in a… وThere's a… وOur house has… ولماذا القوالب نفسها؟ لأنها قوالب نص عائشة، والدرس يبني على ما قبله."
    }
   ],
   "images": [
@@ -277,7 +277,7 @@
      "under"
     ],
     "answer": "next to",
-    "why_ar": "حدا = next to."
+    "why_ar": "بجانب تعني next to."
    },
    {
     "q_en": "The supermarket is ___ the café and the block of flats.",
@@ -287,7 +287,7 @@
      "under"
     ],
     "answer": "between",
-    "why_ar": "بين زوز = between."
+    "why_ar": "بين شيئين تعني between."
    },
    {
     "q_en": "The car park is ___ the cinema. (وراها)",
@@ -297,7 +297,7 @@
      "between"
     ],
     "answer": "behind",
-    "why_ar": "ورا = behind."
+    "why_ar": "خلف تعني behind."
    },
    {
     "q_en": "There's a toyshop ___ the bank. (قبالته)",
@@ -307,7 +307,7 @@
      "next to"
     ],
     "answer": "opposite",
-    "why_ar": "قبالة = opposite (الجهة المقابلة)."
+    "why_ar": "قبالة تعني opposite أي الجهة المقابلة."
    }
   ],
   "meta": {

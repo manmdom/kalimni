@@ -121,7 +121,7 @@
     "instruction": "Look at the pictures. How old are the children?",
     "answers_ar": "حسن 12 — نسرين 5 — علي 11 — خالد 9. (الأعمار مكتوبة في بالونات الحوار في تمرين B، فالسؤال يتحل من نفس الصفحة.)",
     "audio_needed": false,
-    "why_ar": "السؤال يبي أرقام، والأرقام مكتوبة في بالونات الحوار تحت الصور. نقرا البالونة وناخذ الرقم اللي فيها. علاش ما نخمّنوش؟ لأن الكتاب ما كتبش العمر فوق الصور، كتبه في الكلام. وزي ما في أول سطر: I'm twelve معناها عمري اثناش."
+    "why_ar": "السؤال يطلب أرقامًا، والأرقام مكتوبة داخل فقاعات الحوار تحت الصور، فيُقرأ الرقم من الفقاعة مباشرة. ولا يصح التخمين لأن الكتاب لم يكتب العمر فوق الصور بل في الكلام، كما في أول سطر: «I'm twelve» أي عمري اثنا عشر عامًا."
    },
    {
     "exercise": "B",
@@ -129,7 +129,7 @@
     "instruction": "Listen and follow.",
     "answers_ar": "أربع بالونات: (1) Hello. I'm Hasan. I'm twelve and I'm from Tripoli. (2) That's my sister. Her name is Nisrin and she's five. (3) This is our house. It's small, but we like it. (4) These are my friends. Ali is eleven and his brother Khalid is nine. Their house is big. It's opposite our house. وتحتها ثلاثة بالونات أسئلة بلا حرف تمرين مستقل (ما فيش تمرين C في الصفحة): What's your name? / How old are you? / Where do you live?",
     "audio_needed": true,
-    "why_ar": "هذا أول حوار في الكتاب، ووظيفته إنك تعرّف روحك. القاعدة: I'm + اسمك، وI'm + عمرك، وI'm from + بلدك. علاش 'm؟ لأنها اختصار am، وam تجي مع I بس. وبعدها That's my sister للتعريف بوحدة، وThese are my friends للجمع."
+    "why_ar": "هذا أول حوار في الكتاب ووظيفته التعريف بالنفس. القاعدة: «I'm» ثم الاسم، و«I'm» ثم العمر، و«I'm from» ثم البلد. والسبب في «'m» أنها اختصار «am»، و«am» تأتي مع I وحدها. ثم يأتي «That's my sister» للتعريف بشخص واحد، و«These are my friends» للجمع."
    }
   ],
   "workbook_answers": [
@@ -142,25 +142,25 @@
      {
       "n": 1,
       "answer": "My / I",
-      "why_ar": "جملة عن نفسي: My name is Hasan. I am from Tripoli."
+      "why_ar": "الجملة عن المتكلم نفسه: «My name is Hasan» و«I am from Tripoli»، فالكلمة الأولى my والثانية I."
      },
      {
       "n": 2,
       "answer": "Her / She",
-      "why_ar": "نسرين بنت، فـ Her name و She is five."
+      "why_ar": "نسرين بنت، فتأتي «Her name» و«She is five» بضمير المؤنث."
      },
      {
       "n": 3,
       "answer": "our / we",
-      "why_ar": "البيت بيتنا احنا: our house، و we like it."
+      "why_ar": "البيت بيت المتكلم ومن معه، فيُقال «our house»، ثم «we like it» بضمير الجمع."
      },
      {
       "n": 4,
       "answer": "his / Their",
-      "why_ar": "brother حق علي = his brother. و Their house = بيتهم (علي وخالد)."
+      "why_ar": "الأخ أخو علي، فتُقال «his brother»، والبيت بيت علي وخالد معًا فتأتي «Their house»."
      }
     ],
-    "why_ar": "القاعدة: كل ضمير عندو كلمة ملكية. I ← my، she ← her، we ← our، he ← his، they ← their. نقرا الجملة ونشوف على شكون تحكي: نسرين بنت ← her، وعلي وخالد ← their. علاش ما نحطوش my في كل فراغ؟ لأن my حق المتكلم بس."
+    "why_ar": "القاعدة أن لكل ضمير كلمة ملكية تخصه: I ← my، وshe ← her، وwe ← our، وhe ← his، وthey ← their. تُقرأ الجملة أولًا لمعرفة عمّن تتحدث: نسرين بنت فتُؤخذ her، وعلي وخالد جماعة فيُؤخذ their. ولا تُوضع my في كل فراغ لأن my تخص المتكلم وحده."
    },
    {
     "exercise": "B",
@@ -171,20 +171,20 @@
      {
       "n": 1,
       "answer": "What is your name? — My name is …",
-      "why_ar": "السؤال يبدا بكلمة الاستفهام what، وبعدها is وبعدها your name."
+      "why_ar": "السؤال يبدأ بأداة الاستفهام what، ثم is، ثم your name."
      },
      {
       "n": 2,
       "answer": "Where do you live? — I live in …",
-      "why_ar": "where + do + you + live. الجواب بـ I live in + اسم المدينة."
+      "why_ar": "الترتيب: where ثم do ثم you ثم live، والجواب «I live in» ثم اسم المدينة."
      },
      {
       "n": 3,
       "answer": "How old are you? — I am … years old.",
-      "why_ar": "how old + are + you. الجواب I am twelve (years old)."
+      "why_ar": "الترتيب: how old ثم are ثم you، والجواب «I am twelve» ويجوز إضافة years old."
      }
     ],
-    "why_ar": "السؤال يبدا بكلمة استفهام: What (شنو)، Where (وين)، How old (قداش عمرك). علاش is في الأول وdo في الثاني؟ لأن is تجي مع الاسم والعمر (What is your name)، وdo تجي مع الفعل (Where do you live). والجواب: My name is… / I live in… / I am twelve.",
+    "why_ar": "السؤال يبدأ بأداة استفهام: What وWhere وHow old. و«is» في السؤال الأول لأنها تأتي مع الاسم والعمر كما في «What is your name»، و«do» في الثاني لأنها تأتي مع الفعل كما في «Where do you live». والجواب: «My name is…» و«I live in…» و«I am twelve».",
     "verify_note_ar": "ترتيب الكلمات مقروء من صورة الصفحة بدقة 300dpi (1 يناير 2027)."
    }
   ],
@@ -220,7 +220,7 @@
      "Their"
     ],
     "answer": "Her",
-    "why_ar": "نسرين بنت، فـ Her."
+    "why_ar": "نسرين بنت، فيُستعمل الضمير Her."
    },
    {
     "q_en": "Ali is eleven and ___ brother is nine.",
@@ -230,7 +230,7 @@
      "our"
     ],
     "answer": "his",
-    "why_ar": "brother حق علي، وعلي ولد → his."
+    "why_ar": "الأخ أخو علي، وعلي ولد، فيُستعمل his."
    },
    {
     "q_en": "___ old are you?",
@@ -240,7 +240,7 @@
      "Where"
     ],
     "answer": "How",
-    "why_ar": "السؤال على العمر يبدا بـ How old."
+    "why_ar": "السؤال عن العمر يبدأ بـHow old."
    }
   ],
   "meta": {

@@ -128,7 +128,7 @@
     "instruction": "Read Omar's diary.",
     "answers_ar": "مذكّرة يومين: الأربعا (مدرسة → كورة → دار وتلفزة) والخميس (طبيب → دار وتلفون → دار وألعاب كمبيوتر).",
     "audio_needed": false,
-    "why_ar": "مذكرة عمر: الأربعا مدرسة وكورة وتلفزة، والخميس طبيب وتلفون وألعاب. علاش نقراها بالترتيب؟ لأن المذكرة مكتوبة بالوقت، والوقت هو اللي يحدد الجواب."
+    "why_ar": "مذكرة عمر: الأربعاء مدرسة وكرة وتلفاز، والخميس طبيب وهاتف وألعاب. ولماذا نقرأها بالترتيب؟ لأن المذكرة مكتوبة بالوقت، والوقت هو الذي يحدد الجواب."
    },
    {
     "exercise": "B",
@@ -138,12 +138,12 @@
      {
       "n": "Was Omar at school on Wednesday morning?",
       "answer": "Yes, he was.",
-      "why_ar": "المذكّرة: «In the morning, I was at school»."
+      "why_ar": "المذكرة: «In the morning, I was at school»."
      },
      {
       "n": "Was he at home in the afternoon?",
       "answer": "No, he wasn't.",
-      "why_ar": "بعد الظهر كان يلعب كورة، مش في الدار."
+      "why_ar": "بعد الظهر كان يلعب الكرة لا في البيت."
      },
      {
       "n": "Did he play football?",
@@ -156,7 +156,7 @@
       "why_ar": "«In the evening, I was at home»."
      }
     ],
-    "why_ar": "أسئلة على الأربعا: Was Omar at school? — Yes, he was. وDid he play football? — Yes, he did. علاش was مرة وdid مرة؟ لأن was للسؤال عن المكان والحالة، وdid للسؤال عن الفعل."
+    "why_ar": "أسئلة عن الأربعاء: «Was Omar at school? — Yes, he was»، و«Did he play football? — Yes, he did». ولماذا was مرة وdid مرة؟ لأن was للسؤال عن المكان والحال، وdid للسؤال عن الفعل."
    },
    {
     "exercise": "C",
@@ -176,7 +176,7 @@
      {
       "n": "Did he watch TV?",
       "answer": "No, he didn't.",
-      "why_ar": "الخميس سمع تلفون ولعب ألعاب كمبيوتر، ما شافش تلفزة."
+      "why_ar": "الخميس سمع الهاتف ولعب ألعاب الحاسوب، ولم يشاهد التلفاز."
      },
      {
       "n": "Did he play computer games?",
@@ -184,7 +184,7 @@
       "why_ar": "«I played computer games with my brother»."
      }
     ],
-    "why_ar": "نفس الأسئلة على الخميس: Was he at the doctor's? — Yes, he was. وDid he watch TV? — No, he didn't. علاش didn't؟ لأن الجواب منفي، والنفي في الماضي بـ didn't + الفعل المجرد."
+    "why_ar": "الأسئلة نفسها عن الخميس: «Was he at the doctor's? — Yes, he was»، و«Did he watch TV? — No, he didn't». ولماذا didn't؟ لأن الجواب منفي، والنفي في الماضي يكون بـdidn't ثم الفعل المجرد."
    }
   ],
   "workbook_answers": [
@@ -197,35 +197,35 @@
      {
       "n": 1,
       "answer": "Omar was at school on Wednesday morning.",
-      "why_ar": "مش في الدار — «I was at school»."
+      "why_ar": "لا في البيت، بل «I was at school»."
      },
      {
       "n": 2,
       "answer": "Ahmed and Ali played football in the afternoon.",
-      "why_ar": "كورة مش باسكت."
+      "why_ar": "كرة لا سلة."
      },
      {
       "n": 3,
       "answer": "Omar was at home in the evening.",
-      "why_ar": "«In the evening, I was at home» — مش في الجامع."
+      "why_ar": "«In the evening, I was at home» لا في المسجد."
      },
      {
       "n": 4,
       "answer": "Omar was at the doctor's on Thursday morning.",
-      "why_ar": "الخميس الصباح عند الطبيب."
+      "why_ar": "الخميس صباحًا عند الطبيب."
      },
      {
       "n": 5,
       "answer": "He talked to his friends on the telephone in the afternoon.",
-      "why_ar": "ما لعبش كورة الخميس."
+      "why_ar": "لم يلعب الكرة يوم الخميس."
      },
      {
       "n": 6,
       "answer": "He played computer games with his brother in the evening.",
-      "why_ar": "ما شافش تلفزة الخميس."
+      "why_ar": "لم يشاهد التلفاز يوم الخميس."
      }
     ],
-    "why_ar": "نصححو الجمل من المذكرة: Omar كان في المدرسة، وأحمد وعلي هوما اللي لعبو الكورة. علاش؟ لأن التصحيح يجي من المذكرة، وكل جملة غلط فيها اسم ولا وقت غلط."
+    "why_ar": "نصحح الجمل من المذكرة: عمر كان في المدرسة، وأحمد وعلي هما اللذان لعبا الكرة. ولماذا؟ لأن التصحيح يأتي من المذكرة، وكل جملة خاطئة فيها اسم أو وقت خاطئ."
    },
    {
     "exercise": "B",
@@ -236,15 +236,15 @@
      {
       "n": 1,
       "answer": "Were you at home last Friday?",
-      "why_ar": "Were + you + at home + last Friday?"
+      "why_ar": "Were ثم you ثم at home ثم last Friday."
      },
      {
       "n": 2,
       "answer": "Did you go to the mall on Thursday?",
-      "why_ar": "Did + you + go + to the mall + on Thursday?"
+      "why_ar": "Did ثم you ثم go ثم to the mall ثم on Thursday."
      }
     ],
-    "why_ar": "نرتبو الكلمات باش نصنعو سؤال: Were you at home last Friday? علاش Were أول؟ لأن سؤال be في الماضي يبدا بـ was/were وبعدها الفاعل. وDid you go…? نفس الشي مع did."
+    "why_ar": "نرتب الكلمات لنصنع سؤالًا: «Were you at home last Friday?». ولماذا Were أولًا؟ لأن سؤال be في الماضي يبدأ بـwas أو were ثم الفاعل. و«Did you go…?» بالمثل مع did."
    },
    {
     "exercise": "C",
@@ -252,7 +252,7 @@
     "lesson_code": "7.2",
     "instruction": "Write a question for your partner to answer. (Did …)",
     "answers_ar": "سؤال حر يبدا بـ Did: Did you watch TV last night? / Did you play football yesterday?",
-    "why_ar": "نسألو صاحبنا سؤال بـ Did: Did you watch TV last night? علاش Did؟ لأنها تسأل على حاجة صارت في الماضي، والفعل بعدها مجرد."
+    "why_ar": "نسأل صاحبنا سؤالًا بـDid: «Did you watch TV last night?». ولماذا Did؟ لأنها تسأل عن شيء حدث في الماضي، والفعل بعدها مجرد."
    }
   ],
   "images": [
@@ -311,7 +311,7 @@
      "Is"
     ],
     "answer": "Was",
-    "why_ar": "السؤال على الوجود بـ Was."
+    "why_ar": "السؤال عن الوجود يكون بـWas."
    },
    {
     "q_en": "Did he play football? — Yes, he ___ .",
@@ -321,7 +321,7 @@
      "does"
     ],
     "answer": "did",
-    "why_ar": "سؤال did → جواب did."
+    "why_ar": "سؤال بـdid، فالجواب بـdid."
    },
    {
     "q_en": "I was ___ the doctor's.",
@@ -331,7 +331,7 @@
      "on"
     ],
     "answer": "at",
-    "why_ar": "at the doctor's."
+    "why_ar": "at the doctor's تعني عند الطبيب."
    },
    {
     "q_en": "He ___ computer games in the evening.",
@@ -341,7 +341,7 @@
      "plays"
     ],
     "answer": "played",
-    "why_ar": "الماضي."
+    "why_ar": "الفعل في الماضي."
    }
   ],
   "meta": {

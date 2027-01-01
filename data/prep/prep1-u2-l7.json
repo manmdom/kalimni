@@ -88,7 +88,7 @@
   "grammar": [
    {
     "point": "Have you got a …? — Yes, I have. / No, I haven't.",
-    "explain_ar": "سبق في الدرس السابق (2.6) أن ظروف التكرار تسبق الفعل، وهنا نسأل عن المرض. التعريف: السؤال عن العَرَض يُصاغ بـHave you got a + المرض؟ والجواب القصير Yes, I have. أو No, I haven't. أمثلة: «Have you got a headache? — Yes, I have» (هل عندك صداع؟ نعم)، و«Has she got a temperature? — No, she hasn't» (هل عندها حرارة؟ لا). ملاحظة: الفعل المساعد في السؤال هو have، فيكون الجواب القصير بـhave لا بـdo. خطأ شائع: «Yes, I do»؛ والصواب «Yes, I have»."
+    "explain_ar": "سبق في الدرس السابق (2.6) أن ظروف التكرار تسبق الفعل، وهنا نسأل عن المرض. التعريف: السؤال عن العَرَض يُصاغ بـHave you got a + المرض؟ والجواب القصير Yes, I have. أو No, I haven't. الصيغة: Have you got a + المرض؟ — Yes, I have. / No, I haven't. أمثلة: «Have you got a headache? — Yes, I have» (هل عندك صداع؟ نعم)، و«Has she got a temperature? — No, she hasn't» (هل عندها حرارة؟ لا). ملاحظة: الفعل المساعد في السؤال هو have، فيكون الجواب القصير بـhave لا بـdo. خطأ شائع: «Yes, I do»؛ والصواب «Yes, I have»."
    },
    {
     "point": "I feel ill.",
@@ -109,7 +109,7 @@
     "instruction": "Say the words.",
     "answers_ar": "الكلمات الثلاثة: headache (صداع)، stomachache (وجيعة في الكرش)، temperature (سخانة). ومعاها الجملة: Ali's in bed today. He's ill.",
     "audio_needed": true,
-    "why_ar": "ثلاث كلمات للأعراض: headache (صداع)، stomachache (وجيعة كرش)، temperature (سخانة). علاش كلهم فيهم ache؟ لأن ache معناها وجيعة: head = راس، stomach = كرش."
+    "why_ar": "ثلاث كلمات للأعراض: headache أي صداع، وstomachache أي ألم في المعدة، وtemperature أي حرارة. ولماذا تشترك الثلاث في ache؟ لأن ache تعني ألمًا: head الرأس، وstomach المعدة."
    },
    {
     "exercise": "B",
@@ -117,7 +117,7 @@
     "instruction": "Listen and follow.",
     "answers_ar": "الحوار كامل: What's the matter, Ali? / I feel ill. / Have you got a headache? / No, I haven't. / Have you got a stomachache? / No, I haven't. / Are you hot? Have you got a temperature? / Yes, I think so. — اللي يسأل هو أم علي، وعلي جاوب: ما عندوش صداع ولا وجيعة كرش، بس عنده سخانة.",
     "audio_needed": true,
-    "why_ar": "السؤال What's the matter? (شنو بيك؟) والجواب I feel ill. وبعدها نسألو على العَرَض: Have you got a headache? — No, I haven't. وعلاش السخانة بسؤال Are you hot? لأنها حالة في الجسم مو حاجة «عندك»."
+    "why_ar": "السؤال «What's the matter?» أي «ما بك؟»، والجواب I feel ill. ثم نسأل عن العَرَض: «Have you got a headache? — No, I haven't». ولماذا نسأل عن الحرارة بـ«Are you hot?» لأنها حالة في الجسم لا شيء «تملكه»."
    },
    {
     "exercise": "C",
@@ -125,7 +125,7 @@
     "instruction": "Make more conversations.",
     "answers_ar": "تمرين كلام. نموذج: What's the matter? — I feel ill. / Have you got a headache? — Yes, I have. / Have you got a temperature? — No, I haven't. — الطالب يبدّل بين الأمراض الثلاثة وبين Yes, I have و No, I haven't.",
     "audio_needed": false,
-    "why_ar": "نبدّلو العَرَض في كل حوار: headache، stomachache، temperature، والجواب Yes, I have / No, I haven't. علاش نفس القالب؟ لأن الأسئلة كلها Have you got، فالجواب يتبع have."
+    "why_ar": "نبدل العَرَض في كل حوار: headache وstomachache وtemperature، والجواب Yes, I have أو No, I haven't. ولماذا القالب نفسه؟ لأن الأسئلة كلها بـHave you got، فالجواب يتبع have."
    }
   ],
   "workbook_answers": [
@@ -138,20 +138,20 @@
      {
       "n": 1,
       "answer": "temperature — الصورة b",
-      "why_ar": "t_mp_r_t_r_ فيها الحروف t,m,p,r,t,r والباقي حروف علة: t-e-m-p-e-r-a-t-u-r-e. والصورة b ولد حاطط ميزان حرارة في فمه ويعرق."
+      "why_ar": "الحروف هي t,m,p,r,t,r والباقي حروف علة، فتصير temperature. والصورة b ولد يضع ميزان الحرارة في فمه ويتصبب عرقًا."
      },
      {
       "n": 2,
       "answer": "headache — الصورة a",
-      "why_ar": "h__d__ch_ = h-e-a-d-a-c-h-e. والصورة a ولد حاطط إيده على راسه."
+      "why_ar": "الحروف هي h,d,c,h والباقي حروف علة، فتصير headache. والصورة a ولد يضع يده على رأسه."
      },
      {
       "n": 3,
       "answer": "stomachache — الصورة c",
-      "why_ar": "st_m_ch_che = s-t-o-m-a-c-h-a-c-h-e. والصورة c إيد على الكرش."
+      "why_ar": "الحروف هي s,t,m,c,h,c,h والباقي حروف علة، فتصير stomachache. والصورة c يد على المعدة."
      }
     ],
-    "why_ar": "نكمّل الحروف الناقصة ونوصّلو بالصورة: temperature فيها e-a-u-e، وheadache فيها e-a-a-e. علاش الصورة تعاونا؟ لأن الرسمة توري السخانة (ترمومتر) والصداع (إيد على الراس).",
+    "why_ar": "نكمل الحروف الناقصة ونصل الكلمة بالصورة: temperature فيها e-a-u-e، وheadache فيها e-a-a-e. ولماذا تساعدنا الصورة؟ لأن الرسم يعرض الحرارة (ميزان حرارة) والصداع (يد على الرأس).",
     "verify_note_ar": "الصفحة مقروءة من ص18 بدقة عالية (1 يناير 2027)."
    },
    {
@@ -193,7 +193,7 @@
       "answer": "Yes, I have."
      }
     ],
-    "why_ar": "نكمّلو الحوار بترتيب: شنو بيك ← العَرَض ← الجواب. علاش السؤال الأول What's the matter؟ لأن الحوار يبدا بالسؤال عن الحالة قبل التفاصيل.",
+    "why_ar": "نكمل الحوار بترتيب: ما بك ثم العَرَض ثم الجواب. ولماذا السؤال الأول «What's the matter?» لأن الحوار يبدأ بالسؤال عن الحال قبل التفاصيل.",
     "verify_note_ar": "الجواب الأخير معطى في الكتاب (Yes)؛ والصورة اللي فيها إيد على الكرش هي c في تمرين A ص18."
    }
   ],
@@ -237,7 +237,7 @@
      "mother"
     ],
     "answer": "matter",
-    "why_ar": "What's the matter? = مالك؟"
+    "why_ar": "«What's the matter?» تعني «ما بك؟»."
    },
    {
     "q_en": "Have you got a ___? — Yes, I have. I'm hot.",
@@ -247,7 +247,7 @@
      "stomachache"
     ],
     "answer": "temperature",
-    "why_ar": "حاسس بالحرارة = temperature."
+    "why_ar": "الإحساس بالحرارة يقابله temperature."
    },
    {
     "q_en": "Have you got a headache? — No, I ___.",
@@ -257,7 +257,7 @@
      "don't"
     ],
     "answer": "haven't",
-    "why_ar": "الجواب القصير لـ Have you got: No, I haven't."
+    "why_ar": "الجواب القصير على Have you got هو No, I haven't."
    }
   ],
   "meta": {

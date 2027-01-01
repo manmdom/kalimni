@@ -161,7 +161,7 @@
     "printed_page": 55,
     "instruction": "Read about Ali.",
     "answers_ar": "ست لوحات: كل لوحة فيها جملة بالحاضر (عادة) وجملة بالماضي (مرة وحدة). الأفعال: drink/drank، do/did، have/had، buy/bought، go/went، drive/drove.",
-    "why_ar": "ست لوحات، كل وحدة فيها حاضر (عادة) وماضي (مرة). علاش الفرق؟ لأن الحاضر يقول «كل يوم» والماضي يقول «أمس». والأفعال الشاذة: drink ← drank، buy ← bought، go ← went.",
+    "why_ar": "ست لوحات، كل واحدة فيها حاضر (عادة) وماضٍ (مرة). ولماذا الفرق؟ لأن الحاضر يقول «كل يوم» والماضي يقول «أمس». والأفعال الشاذة: drink تصير drank، وbuy تصير bought، وgo تصير went.",
     "audio_needed": false
    },
    {
@@ -172,35 +172,35 @@
      {
       "n": "drink / morning",
       "answer": "What does Ali drink in the morning? / What did he drink this morning?",
-      "why_ar": "حاضر بـ does + فعل بلا s، وماضي بـ did + فعل بلا ed."
+      "why_ar": "الحاضر بـdoes ثم فعل بلا s، والماضي بـdid ثم فعل بلا ed."
      },
      {
       "n": "do / evening",
       "answer": "What does Ali do every evening? / What did he do yesterday evening?",
-      "why_ar": "نفس النمط."
+      "why_ar": "النمط نفسه."
      },
      {
       "n": "have / lunch",
       "answer": "What does he often have for lunch? / What did he have for lunch yesterday?",
-      "why_ar": "have/had."
+      "why_ar": "have تصير had."
      },
      {
       "n": "buy / mall",
       "answer": "What does he buy in the mall? / What did he buy last week?",
-      "why_ar": "buy/bought."
+      "why_ar": "buy تصير bought."
      },
      {
       "n": "Where / go shopping",
       "answer": "Where does he sometimes go shopping? / Where did he go shopping yesterday?",
-      "why_ar": "Where للسؤال على المكان."
+      "why_ar": "Where للسؤال عن المكان."
      },
      {
       "n": "How / father go / work",
       "answer": "How does his father usually go to work? / How did his father go to work yesterday?",
-      "why_ar": "How للسؤال على الطريقة (يسوق)."
+      "why_ar": "How للسؤال عن الطريقة، وهي القيادة."
      }
     ],
-    "why_ar": "نصنعو سؤالين لكل كلمة: What does Ali drink in the morning? (عادة) وWhat did he drink this morning? (مرة). علاش does وdid؟ لأن does للحاضر وdid للماضي، والفعل بعدهم مجرد."
+    "why_ar": "نصنع سؤالين لكل كلمة: «What does Ali drink in the morning?» عن العادة، و«What did he drink this morning?» عن المرة. ولماذا does وdid؟ لأن does للحاضر وdid للماضي، والفعل بعدهما مجرد."
    }
   ],
   "workbook_answers": [
@@ -218,35 +218,35 @@
      {
       "n": 2,
       "answer": "am / is → was",
-      "why_ar": "شاذ."
+      "why_ar": "فعل شاذ."
      },
      {
       "n": 3,
       "answer": "drink → drank",
-      "why_ar": "شاذ."
+      "why_ar": "فعل شاذ."
      },
      {
       "n": 4,
       "answer": "buy → bought",
-      "why_ar": "شاذ."
+      "why_ar": "فعل شاذ."
      },
      {
       "n": 5,
       "answer": "have → had",
-      "why_ar": "شاذ."
+      "why_ar": "فعل شاذ."
      },
      {
       "n": 6,
       "answer": "drive → drove",
-      "why_ar": "شاذ."
+      "why_ar": "فعل شاذ."
      },
      {
       "n": 7,
       "answer": "do → did",
-      "why_ar": "شاذ."
+      "why_ar": "فعل شاذ."
      }
     ],
-    "why_ar": "نكتبو الفعل في الماضي: go ← went، drink ← drank، buy ← bought. علاش ما زدناش ed؟ لأنها أفعال شاذة، وكل واحدة عندها شكل خاص لازم تحفظو."
+    "why_ar": "نكتب الفعل في الماضي: go تصير went، وdrink تصير drank، وbuy تصير bought. ولماذا لم نضف ed؟ لأنها أفعال شاذة، ولكل واحدة شكل خاص لا بد من حفظه."
    },
    {
     "exercise": "B",
@@ -257,40 +257,40 @@
      {
       "n": 1,
       "answer": "It was a hot day.",
-      "why_ar": "am/is → was."
+      "why_ar": "am وis تصيران was."
      },
      {
       "n": 2,
       "answer": "Ali's father drove the boys to town.",
-      "why_ar": "drive → drove (صورة كرهبة)."
+      "why_ar": "drive تصير drove، والصورة سيارة."
      },
      {
       "n": 3,
       "answer": "The boys went shopping.",
-      "why_ar": "go → went."
+      "why_ar": "go تصير went."
      },
      {
       "n": 4,
       "answer": "Ali bought a yellow shirt.",
-      "why_ar": "buy → bought."
+      "why_ar": "buy تصير bought."
      },
      {
       "n": 5,
       "answer": "Then they had ice creams.",
-      "why_ar": "have → had."
+      "why_ar": "have تصير had."
      },
      {
       "n": 6,
       "answer": "They also drank cold orange juice.",
-      "why_ar": "drink → drank."
+      "why_ar": "drink تصير drank."
      },
      {
       "n": 7,
       "answer": "In the evening, Ali did his homework.",
-      "why_ar": "do → did."
+      "why_ar": "do تصير did."
      }
     ],
-    "why_ar": "نكمّلو الجمل بنفس الأفعال: It was a hot day، Ali bought a yellow shirt. علاش was؟ لأن be في الماضي was/were، والباقي أفعال شاذة من تمرين A."
+    "why_ar": "نكمل الجمل بالأفعال نفسها: «It was a hot day»، و«Ali bought a yellow shirt». ولماذا was؟ لأن be في الماضي was أو were، والباقي أفعال شاذة من تمرين A."
    },
    {
     "exercise": "C",
@@ -298,7 +298,7 @@
     "lesson_code": "7.3",
     "instruction": "Now use four of the verbs to write your own sentences.",
     "answers_ar": "تمرين حر. نموذج: I went to the market yesterday. / I bought some bread. / I had lunch at home. / I did my homework in the evening.",
-    "why_ar": "نكتبو أربع جمل بأفعال من القائمة: I went to the market yesterday. علاش yesterday؟ لأن الفعل في الماضي يحتاج وقت في الماضي باش المعنى يوضح."
+    "why_ar": "نكتب أربع جمل بأفعال من القائمة: «I went to the market yesterday». ولماذا yesterday؟ لأن الفعل في الماضي يحتاج وقتًا في الماضي ليوضح المعنى."
    }
   ],
   "images": [
@@ -365,7 +365,7 @@
      "buied"
     ],
     "answer": "bought",
-    "why_ar": "شاذ."
+    "why_ar": "فعل شاذ."
    },
    {
     "q_en": "What ___ Ali drink in the morning?",
@@ -375,7 +375,7 @@
      "do"
     ],
     "answer": "does",
-    "why_ar": "حاضر + هو → does."
+    "why_ar": "الحاضر مع هو يأخذ does."
    },
    {
     "q_en": "My father ___ to work yesterday.",
@@ -385,7 +385,7 @@
      "drive"
     ],
     "answer": "drove",
-    "why_ar": "yesterday → ماضي."
+    "why_ar": "yesterday تدل على الماضي."
    },
    {
     "q_en": "go → ___",
@@ -395,7 +395,7 @@
      "gone"
     ],
     "answer": "went",
-    "why_ar": "شاذ."
+    "why_ar": "فعل شاذ."
    }
   ],
   "meta": {

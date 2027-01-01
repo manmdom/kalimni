@@ -137,45 +137,45 @@
      {
       "n": 1,
       "answer": "My father is a doctor. — B",
-      "why_ar": "B راجل لابس بدلة بيضا وسامع بالسماعة (stethoscope) = طبيب."
+      "why_ar": "الصورة B: رجل ببدلة بيضاء ويسمع بالسماعة، فهو طبيب."
      },
      {
       "n": 2,
       "answer": "My mother is a teacher. — F",
-      "why_ar": "H مرا شعرها طويل لابسة قميص أزرق = الأستاذة."
+      "why_ar": "الصورة F: امرأة شعرها طويل وتلبس قميصًا أزرق، فهي معلمة."
      },
      {
       "n": 3,
       "answer": "My brother is a policeman. — G",
-      "why_ar": "G راجل بلباس أزرق وقبعة سودا عليها شارة = شرطي."
+      "why_ar": "الصورة G: رجل بزي أزرق وقبعة سوداء عليها شارة، فهو شرطي."
      },
      {
       "n": 4,
       "answer": "My grandfather is a farmer. — A",
-      "why_ar": "D راجل كبير بالقبعة الحمرا والنظارة = فلاح."
+      "why_ar": "الصورة D: رجل كبير بقبعة حمراء ونظارة، فهو مزارع."
      },
      {
       "n": 5,
       "answer": "My sister is a student. — H",
-      "why_ar": "F بنت شعرها مجعّد ماسكة أوراق/كرّاسة = طالبة."
+      "why_ar": "الصورة F فيها بنت شعرها مجعد تمسك أوراقًا، فهي طالبة."
      },
      {
       "n": 6,
       "answer": "My cousin is a fireman. — E",
-      "why_ar": "E راجل لابس خوذة المطافي = رجل مطافي."
+      "why_ar": "الصورة E: رجل يلبس خوذة الإطفاء، فهو رجل إطفاء."
      },
      {
       "n": 7,
       "answer": "My uncle is a shopkeeper. — D",
-      "why_ar": "A راجل كبير بقبعة بيضا ومريول أبيض = صاحب دكان (نفس الصورة اللي في 2.4 رقم 5)."
+      "why_ar": "الصورة A: رجل كبير بقبعة بيضاء ومريول أبيض، فهو صاحب متجر."
      },
      {
       "n": 8,
       "answer": "My aunt is a nurse. — C",
-      "why_ar": "C مرا بقبعة بيضا ومريول أزرق = ممرضة (نفس الصورة اللي في 2.4 رقم 2)."
+      "why_ar": "الصورة C: امرأة بقبعة بيضاء ومريول أزرق، فهي ممرضة."
      }
     ],
-    "why_ar": "نطابقو كل جملة بالصورة. الجملة تقول المهنة، والصورة توري أدواتها: doctor ← سماعة، teacher ← أوراق، farmer ← تراكتور. علاش نطابقو بالأدوات؟ لأن الوجوه ما تنعرفش، والأدوات هي الدليل.",
+    "why_ar": "نطابق كل جملة بالصورة. الجملة تذكر المهنة، والصورة تعرض أدواتها: doctor مع السماعة، وteacher مع الأوراق، وfarmer مع التراكتور. ولماذا نطابق بالأدوات؟ لأن الوجوه لا تُعرف، والأدوات هي الدليل.",
     "verify_note_ar": "الصور مقروءة من ص15 بدقة 500dpi ومقارنة بصور ص16 (نفس الوجوه): A = 5، B = 1، C = 2، D = 6، E = 3، F = 4، G = 8، H = 7."
    },
    {
@@ -184,7 +184,7 @@
     "instruction": "Point. Ask and answer questions in pairs.",
     "answers_ar": "تمرين كلام على نفس الصور: What does your father do? — He's a farmer. نماذج: What does your mother do? — She's a teacher. · What does your brother do? — He's a policeman. · What does your sister do? — She's a student. · What does your uncle do? — He's a shopkeeper. · What does your aunt do? — She's a nurse.",
     "audio_needed": false,
-    "why_ar": "السؤال على المهنة: What does your father do? والجواب He's a doctor. علاش does؟ لأن الفاعل هو (he) والـ s تلزم. وعلاش a قبل المهنة؟ لأن المهنة وحدة معدودة. وزي ما خذينا في 2.1: she تاخذ She's."
+    "why_ar": "السؤال عن المهنة: «What does your father do?» والجواب «He's a doctor». ولماذا does؟ لأن الفاعل هو he والـs لازمة. ولماذا a قبل المهنة؟ لأن المهنة مفرد معدود. وكما أخذنا في 2.1 فإن she تأخذ She's."
    }
   ],
   "workbook_answers": [
@@ -197,7 +197,7 @@
      {
       "n": 1,
       "answer": "chertae = teacher → الصورة 3 (أوراق)",
-      "why_ar": "الحروف مبعثرة. والكتاب موصّل رقم 1 بالصورة 3 ك مثال محلول، يعني teacher = الأوراق."
+      "why_ar": "الحروف مبعثرة، والكتاب وصل رقم 1 بالصورة 3 كمثال محلول، أي teacher مع الأوراق."
      },
      {
       "n": 2,
@@ -207,12 +207,12 @@
      {
       "n": 3,
       "answer": "endsutt = student → الصورة 2 (كتاب)",
-      "why_ar": "student: الصورة كرّاسة/كتاب."
+      "why_ar": "student: الصورة كراسة أو كتاب."
      },
      {
       "n": 4,
       "answer": "keeshporep = shopkeeper → الصورة 7 (ميزان)",
-      "why_ar": "shopkeeper: الميزان يوزن البضاعة في الدكان."
+      "why_ar": "shopkeeper: الميزان يوزن البضاعة في المتجر."
      },
      {
       "n": 5,
@@ -222,7 +222,7 @@
      {
       "n": 6,
       "answer": "ernafim = fireman → الصورة 5 (خوذة)",
-      "why_ar": "fireman: خوذة المطافي السودا."
+      "why_ar": "fireman: خوذة الإطفاء السوداء."
      },
      {
       "n": 7,
@@ -232,10 +232,10 @@
      {
       "n": 8,
       "answer": "olipcenam = policeman → الصورة 8 (هراوة)",
-      "why_ar": "policeman: الهراوة (baton)."
+      "why_ar": "policeman: الهراوة."
      }
     ],
-    "why_ar": "الحروف مبعثرة فنرتبهم: chertae = teacher، ordtoc = doctor. وبعدها نوصّلو بالصورة اللي فيها أداة المهنة. علاش نبداو بالكلمة؟ لأن الحروف هي اللي تعطينا المهنة قبل الصورة.",
+    "why_ar": "الحروف مبعثرة فنرتبها: chertae = teacher، وordtoc = doctor. ثم نصل الكلمة بالصورة التي فيها أداة المهنة. ولماذا نبدأ بالكلمة؟ لأن الحروف تعطي المهنة قبل الصورة.",
     "verify_note_ar": "الصور مقروءة من ص14 بدقة 600dpi (1 يناير 2027)، والخط الموصول في الكتاب (1 ← 3) مقروء من الصفحة."
    },
    {
@@ -247,25 +247,25 @@
      {
       "n": 1,
       "answer": "What does Ali's father do? — He's a doctor. (محلول في الكتاب)",
-      "why_ar": "الصورة جنبه سماعة = طبيب."
+      "why_ar": "الصورة بجانبه سماعة، فهو طبيب."
      },
      {
       "n": 2,
       "answer": "What does Omar's uncle do? — He's a shopkeeper.",
-      "why_ar": "الصورة ميزان = صاحب دكان."
+      "why_ar": "الصورة ميزان، فهو صاحب متجر."
      },
      {
       "n": 3,
       "answer": "He's a student. / She's a student.",
-      "why_ar": "الصورة كتاب = طالب. كوزان جاك في 2.2 فيهم Lucy (بنت)، فالجواب يصلح للزوز."
+      "why_ar": "الصورة كتاب، فهو أو هي طالب. وأبناء عم جاك في 2.2 فيهم Lucy، فالجواب يصلح للمذكر والمؤنث."
      },
      {
       "n": 4,
       "answer": "What does Aisha's aunt do? — She's a teacher.",
-      "why_ar": "الصورة أوراق = أستاذة، و Aisha بنت فـ She's."
+      "why_ar": "الصورة أوراق، فهي معلمة، وAisha بنت فتأتي She's."
      }
     ],
-    "why_ar": "أربعة أسئلة، وكل جواب يبدا بـ He's ولا She's + a + المهنة. علاش He ولا She؟ لأن السؤال يقول father/uncle (ولد) ولا aunt (بنت). والقاعدة نفسها اللي في 2.3 A."
+    "why_ar": "أربعة أسئلة، وكل جواب يبدأ بـHe's أو She's ثم a ثم المهنة. ولماذا He أو She؟ لأن السؤال يذكر father أو uncle للولد، وaunt للبنت. والقاعدة نفسها التي في 2.3 A."
    }
   ],
   "images": [
@@ -316,7 +316,7 @@
      "is"
     ],
     "answer": "does",
-    "why_ar": "مع he/she/it في السؤال نستعملو does."
+    "why_ar": "مع he/she/it في السؤال نستعمل does."
    },
    {
     "q_en": "My mother is ___ teacher.",
@@ -326,7 +326,7 @@
      "the"
     ],
     "answer": "a",
-    "why_ar": "قبل الوظيفة نستعملو a."
+    "why_ar": "قبل اسم المهنة تأتي a."
    },
    {
     "q_en": "My aunt is a nurse. ___ works in a hospital.",
@@ -336,7 +336,7 @@
      "It"
     ],
     "answer": "She",
-    "why_ar": "aunt = مرا، فـ She."
+    "why_ar": "aunt امرأة، فتأتي She."
    }
   ],
   "meta": {

@@ -129,7 +129,7 @@
    },
    {
     "point": "الطلب بأدب",
-    "explain_ar": "التعريف: الطلب المهذّب يُصاغ بـCan I have…؟ ويُجاب عليه بالقبول All right أو Yes, please. أمثلة: «Can I have it, please? — All right» (هل يمكنني الحصول عليه من فضلك؟ حسنًا)، و«Can I have the blue one, please? — Yes, please» (هل يمكنني الحصول على الأزرق من فضلك؟ نعم). ملاحظة: please تُخفّف الطلب، وall right موافقة هادئة لا رفض. خطأ شائع: «Give me it»؛ والصواب «Can I have it, please?»، لأن صيغة الأمر المباشرة تُقرأ فظّة في المتجر."
+    "explain_ar": "التعريف: الطلب المهذّب يُصاغ بـCan I have…؟ ويُجاب عليه بالقبول All right أو Yes, please. الصيغة: Can I have + الشيء + please؟ — All right. أمثلة: «Can I have it, please? — All right» (هل يمكنني الحصول عليه من فضلك؟ حسنًا)، و«Can I have the blue one, please? — Yes, please» (هل يمكنني الحصول على الأزرق من فضلك؟ نعم). ملاحظة: please تُخفّف الطلب، وall right موافقة هادئة لا رفض. خطأ شائع: «Give me it»؛ والصواب «Can I have it, please؟»."
    }
   ],
   "explain": [
@@ -156,7 +156,7 @@
     "instruction": "What can you see in the pictures?",
     "answers_ar": "ثلاث صور: (1) فاطمة وأمها قدّام فساتين في محل، (2) حسن وأبوه قدّام عربيات ولعب، (3) عائشة ونسرين قدّام صنادل في الرفّ. حوار حر قبل السماع.",
     "audio_needed": false,
-    "why_ar": "ثلاث صور في محل: فاطمة وأمها قدّام الفساتين، حسن وأبوه قدّام اللعب، عائشة ونسرين قدّام الصنادل. علاش نبداو بالصور؟ لأن الحوار الجاي على نفس الصور، ولازم نفهموهم قبل."
+    "why_ar": "ثلاث صور في متجر: فاطمة وأمها أمام الفساتين، وحسن وأبوه أمام الألعاب، وعائشة ونسرين أمام الصنادل. ولماذا نبدأ بالصور؟ لأن الحوار التالي عن الصور نفسها، ولا بد من فهمها قبل."
    },
    {
     "exercise": "B",
@@ -176,30 +176,30 @@
      {
       "n": "What does Hasan want?",
       "answer": "العربية الكبيرة الحمرا (the big, red car)",
-      "why_ar": "طلبها من أبوه."
+      "why_ar": "طلبها من أبيه."
      },
      {
       "n": "What does he get?",
       "answer": "اللعبة (this game)",
-      "why_ar": "الأب قال «What about this game?» وحسن قال «Oh, all right» — يعني خذا اللعبة بدل العربية."
+      "why_ar": "الأب قال «What about this game?» وحسن قال «Oh, all right»، أي أخذ اللعبة بدل السيارة."
      },
      {
       "n": "What does Aisha want?",
       "answer": "الصنادل البيضا (those nice, white sandals)",
-      "why_ar": "قالتها صريح."
+      "why_ar": "قالتها صريحًا."
      },
      {
       "n": "What does Nisrin want?",
       "answer": "الصنادل الحمرا (these red ones)",
-      "why_ar": "قالت البيضا صغار عليها، ونحب الحمر."
+      "why_ar": "قالت إن البيضاء صغيرة عليها وأنها تحب الحمراء."
      },
      {
       "n": "What do the girls get?",
       "answer": "ما مذكورش صراحةً في النص",
-      "why_ar": "الحوار ما يقولش شنو خذا كل واحد بالضبط. أقرب قراية: نسرين تاخد الحمرا (قالت البيضا صغار عليها) وعائشة تبقى بالبيضا — بس هذا ترجيح مش نص."
+      "why_ar": "الحوار لا يذكر صريحًا ما أخذه كل واحد. وأقرب قراءة أن نسرين تأخذ الحمراء لأنها قالت إن البيضاء صغيرة عليها، وتبقى عائشة بالبيضاء، لكن هذا ترجيح لا نص."
      }
     ],
-    "why_ar": "نجاوبو من الحوار: فاطمة تبي الفستان القصير الأحمر، حسن يبي العربية الكبيرة الحمرا، عائشة الصنادل البيضا. علاش نفس النوع؟ لأن كل طلب فيه حجم ولون: short, red — والصورة هي اللي تأكد.",
+    "why_ar": "نجيب من الحوار: فاطمة تريد الفستان القصير الأحمر، وحسن يريد السيارة الكبيرة الحمراء، وعائشة تريد الصنادل البيضاء. ولماذا هذا النوع؟ لأن كل طلب فيه حجم ولون، والصورة هي التي تؤكد.",
     "verify_note_ar": "سؤال «What do the girls get?» ما عندوش جواب صريح في النص — كتبنا «ما مذكورش صراحةً» وأقرب قراية.",
     "audio_needed": true
    },
@@ -209,7 +209,7 @@
     "instruction": "Practice similar conversations. I want … / Can I have …? / It's too big / small / expensive.",
     "answers_ar": "حوارات حرّة بنفس النمط. نماذج: I want that blue jacket. Can I have it? — It's too big for you. What about this black one? — Yes, please. / Can I have those white trainers? — They're too expensive.",
     "audio_needed": false,
-    "why_ar": "نفس الحوار: I want… / Can I have…? والرفض بسببه: It's too big / too expensive. علاش too؟ لأنها تقول إن الحاجة زايدة على اللازم، مو مجرد «كبيرة»."
+    "why_ar": "الحوار نفسه: I want… أو Can I have…؟ والرفض بسببه: It's too big أو too expensive. ولماذا too؟ لأنها تقول إن الشيء أكثر من اللازم، لا مجرد «كبير»."
    }
   ],
   "workbook_answers": [
@@ -219,7 +219,7 @@
     "lesson_code": "5.5",
     "instruction": "Two adjectives: a long, blue dress / a short, red dress. Where is the colour adjective? What comes between the adjectives?",
     "answers_ar": "صفة اللون تجي بعد صفة الحجم (long, blue). واللي يجي بيناتهم فاصلة (comma).",
-    "why_ar": "صفة اللون تجي بعد صفة الحجم: a long, blue dress. علاش؟ لأن الإنجليزي يرتب الصفات: الحجم أول وبعدها اللون، والصفة اللي بيناتهم فاصلة."
+    "why_ar": "صفة اللون تأتي بعد صفة الحجم: a long, blue dress. ولماذا؟ لأن الإنجليزية ترتب الصفات: الحجم أولًا ثم اللون، وبينهما فاصلة."
    },
    {
     "exercise": "A",
@@ -230,20 +230,20 @@
      {
       "n": 1,
       "answer": "Do you want that long, blue dress?",
-      "why_ar": "Do + you + want + that + صفة الحجم + صفة اللون + الاسم."
+      "why_ar": "الترتيب: Do ثم you ثم want ثم that ثم صفة الحجم ثم صفة اللون ثم الاسم."
      },
      {
       "n": 2,
       "answer": "What about the short, red one?",
-      "why_ar": "What about + the + short, red + one."
+      "why_ar": "الترتيب: What about ثم the ثم short, red ثم one."
      },
      {
       "n": 3,
       "answer": "Can I have the big, green car?",
-      "why_ar": "Can + I + have + the + big, green + car."
+      "why_ar": "الترتيب: Can ثم I ثم have ثم the ثم big, green ثم car."
      }
     ],
-    "why_ar": "نرتبو الكلمات باش نصنعو سؤال: Do you want that long, blue dress? علاش الترتيب؟ لأن السؤال يبدا بـ Do، وبعدها you، وبعدها الفعل، وبعدها الحاجة بصفاتها (حجم بعدها لون)."
+    "why_ar": "نرتب الكلمات لنصنع سؤالًا: «Do you want that long, blue dress?». ولماذا هذا الترتيب؟ لأن السؤال يبدأ بـDo ثم you ثم الفعل ثم الشيء بصفاته، الحجم قبل اللون."
    },
    {
     "exercise": "B",
@@ -254,20 +254,20 @@
      {
       "n": 1,
       "answer": "No, thanks. It's too big.",
-      "why_ar": "نرفضو بلطف ونعطيو السبب: too + صفة."
+      "why_ar": "نرفض بلطف ونذكر السبب: too ثم صفة."
      },
      {
       "n": 2,
       "answer": "Yes, please. / No, thanks. It's too small.",
-      "why_ar": "جواب على What about the short, red one? — نقبل ولا نرفض بسباب."
+      "why_ar": "جواب على «What about the short, red one?»، فنقبل أو نرفض بذكر سبب."
      },
      {
       "n": 3,
       "answer": "All right. / Yes, here you are. / No, it's too expensive.",
-      "why_ar": "جواب على Can I have the big, green car?"
+      "why_ar": "جواب على «Can I have the big, green car?»."
      }
     ],
-    "why_ar": "نجاوبو على الطلب: No, thanks. It's too big. علاش No, thanks؟ لأن الرفض في المحل يكون مؤدب، وعلاش too big؟ لأنها تعطي السبب."
+    "why_ar": "نجيب عن الطلب: «No, thanks. It's too big». ولماذا No, thanks؟ لأن الرفض في المتجر يكون مؤدبًا. ولماذا too big؟ لأنها تذكر السبب."
    }
   ],
   "images": [
@@ -334,7 +334,7 @@
      "those"
     ],
     "answer": "these",
-    "why_ar": "ones جمع + قريب → these."
+    "why_ar": "ones جمع وقريب، فتصير these."
    },
    {
     "q_en": "It's ___ expensive. (غالية هلبا)",
@@ -344,7 +344,7 @@
      "much"
     ],
     "answer": "too",
-    "why_ar": "too + صفة = زيادة على اللازم."
+    "why_ar": "too ثم صفة تعني أكثر من اللازم."
    },
    {
     "q_en": "a long, ___ dress",
@@ -354,7 +354,7 @@
      "the blue"
     ],
     "answer": "blue",
-    "why_ar": "اللون بلا a/the بعد الصفة الأولى."
+    "why_ar": "اللون يأتي بلا a أو the بعد الصفة الأولى."
    },
    {
     "q_en": "___ I have it, please?",
@@ -364,7 +364,7 @@
      "Am"
     ],
     "answer": "Can",
-    "why_ar": "الطلب بأدب: Can I have …?"
+    "why_ar": "الطلب بأدب يكون بـCan I have."
    }
   ],
   "meta": {

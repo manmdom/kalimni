@@ -175,7 +175,7 @@
     "printed_page": 61,
     "instruction": "Name the food.",
     "answers_ar": "الأكلات في الرسمة: fish، dates، rice، chicken، soup، sweets، cheese، orange، banana.",
-    "why_ar": "أسماء الأكل: fish، dates، rice، chicken، soup، sweets، cheese. علاش بعضها بلا a؟ لأن rice وcheese وsoup غير معدودة، ما نعدّوهاش حبة حبة.",
+    "why_ar": "أسماء الطعام: fish وdates وrice وchicken وsoup وsweets وcheese. ولماذا بعضها بلا a؟ لأن rice وcheese وsoup غير معدودة، فلا نعدها حبة حبة.",
     "audio_needed": false
    },
    {
@@ -183,7 +183,7 @@
     "printed_page": 61,
     "instruction": "Look and say.",
     "answers_ar": "1 Can I have an apple, please? — Yes, you can. · 2 Can I have some sweets, please? — No, sorry. They're finished.",
-    "why_ar": "الطلب: Can I have an apple? — Yes, you can. وCan I have some sweets? — No, sorry. They're finished. علاش an مرة وsome مرة؟ لأن apple وحدة معدودة تاخذ an، وsweets جمع تاخذ some.",
+    "why_ar": "الطلب: «Can I have an apple? — Yes, you can»، و«Can I have some sweets? — No, sorry. They're finished». ولماذا an مرة وsome مرة؟ لأن apple مفرد معدود فيأخذ an، وsweets جمع فيأخذ some.",
     "audio_needed": false
    },
    {
@@ -191,7 +191,7 @@
     "printed_page": 61,
     "instruction": "Ask and answer more questions.",
     "answers_ar": "أسئلة مفتوحة للطالب: Can I have a banana, please? / Can I have some cheese, please? والجواب Yes, you can. أو No, sorry. They're finished.",
-    "why_ar": "نسألو بنفس القالب: Can I have a banana? / Can I have some cheese? والجواب Yes, you can أو No, sorry. علاش can في الجواب؟ لأن السؤال بدا بـ Can، والجواب يتبعو.",
+    "why_ar": "نسأل بالقالب نفسه: «Can I have a banana?» أو «Can I have some cheese?»، والجواب Yes, you can أو No, sorry. ولماذا can في الجواب؟ لأن السؤال بدأ بـCan، والجواب يتبعها.",
     "audio_needed": false
    }
   ],
@@ -202,7 +202,7 @@
     "lesson_code": "8.1",
     "instruction": "Complete the words.",
     "answers_ar": "1 cheese · 2 a sweet · 3 some eggs · 4 some rice · 5 some bread · 6 two tomatoes.",
-    "why_ar": "نكمّلو الكلمات: cheese، a sweet، some eggs، some rice. علاش a مرة وsome مرة؟ لأن اللي وحدة تاخذ a، واللي جمع ولا غير معدود ياخذ some.",
+    "why_ar": "نكمل الكلمات: cheese وa sweet وsome eggs وsome rice. ولماذا a مرة وsome مرة؟ لأن المفرد يأخذ a، والجمع وغير المعدود يأخذ some.",
     "audio_needed": false
    },
    {
@@ -211,7 +211,7 @@
     "lesson_code": "8.1",
     "instruction": "Write a or some.",
     "answers_ar": "Can I have a sweet? — Yes, you can. · Can I have some rice? — No, sorry. It's finished.",
-    "why_ar": "نكتبو a ولا some: a sweet (وحدة)، some rice (غير معدود). علاش؟ لأن a للمعدود المفرد بس، وsome للباقي.",
+    "why_ar": "نكتب a أو some: a sweet للمفرد، وsome rice لغير المعدود. ولماذا؟ لأن a للمعدود المفرد فقط، وsome لبقية الحالات.",
     "audio_needed": false
    },
    {
@@ -221,7 +221,7 @@
     "instruction": "Listen and repeat.",
     "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والصوت الرسمي هو اللي يعطينا النطق الصح — ما نخمّنوش.",
     "audio_needed": true,
-    "why_ar": "سماع: النطق الصح من الصوت الرسمي. علاش ما نخمّنوش؟ لأن النطق ما يتقراش من الكتابة."
+    "why_ar": "تمرين سماع: النطق الصحيح من الصوت. ولماذا لا نخمّن؟ لأن النطق لا يُقرأ من الكتابة."
    },
    {
     "exercise": "D",
@@ -229,7 +229,7 @@
     "lesson_code": "8.1",
     "instruction": "Say the words. ch or sh?",
     "answers_ar": "كلمات ch: cheetah, chop, chicken, chocolate, cheese, chair. كلمات sh: shoes, short, shirt, shelf.",
-    "why_ar": "نفرقو ch وsh: chicken وcheese فيهم ch، وshoes وshirt فيهم sh. علاش؟ لأن الحرفين يختلفو في النطق: ch «تش» وsh «ش».",
+    "why_ar": "نفرق ch وsh: chicken وcheese فيهما ch، وshoes وshirt فيهما sh. ولماذا؟ لأن الحرفين يختلفان في النطق: ch تُنطق «تش» وsh تُنطق «ش».",
     "audio_needed": false
    }
   ],
@@ -289,7 +289,7 @@
      "some"
     ],
     "answer": "an",
-    "why_ar": "apple تبدا بحرف علّة، فنستعملو an."
+    "why_ar": "apple تبدأ بحرف علة، فنستعمل an."
    },
    {
     "q_en": "Can I have ___ rice, please?",
@@ -299,7 +299,7 @@
      "some"
     ],
     "answer": "some",
-    "why_ar": "rice كمية ما نعدّوهاش، فمعاها some."
+    "why_ar": "rice كمية لا نعدها، فمعها some."
    },
    {
     "q_en": "— Can I have some sweets? — No, sorry. They're ___.",
@@ -309,7 +309,7 @@
      "hungry"
     ],
     "answer": "finished",
-    "why_ar": "معناها خلّصو، وهذا سبب الرفض."
+    "why_ar": "المعنى أنها نفدت، وهذا سبب الرفض."
    },
    {
     "q_en": "three ___",
@@ -319,7 +319,7 @@
      "an egg"
     ],
     "answer": "eggs",
-    "why_ar": "بعد الرقم 3 الجمع بلا a ولا an."
+    "why_ar": "بعد الرقم 3 يأتي الجمع بلا a ولا an."
    }
   ],
   "meta": {

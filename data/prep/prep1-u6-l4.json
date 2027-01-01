@@ -143,7 +143,7 @@
     "printed_page": 48,
     "instruction": "Read the description and answer the questions about the picture.",
     "answers_ar": "تمرين A سماع: الأسئلة تجيك من الصوت، والوصف المطبوع يعاونك تجاوب.\nالوصف مطبوع كامل فوق الصورة، والأسئلة المرقّمة ما هيش مطبوعة في الصفحة — تتسمع من الصوت. نموذج للأسئلة اللي تتجاوب من الوصف: شنو قاعدين يعملو الجمال؟ / وين واقفين الرجال؟ / شنو لابسة البنت؟ / شكون راكب الحصان؟",
-    "why_ar": "الوصف مطبوع، والأسئلة المرقّمة تتسمع من الصوت. علاش؟ لأن الأسئلة ما هي مطبوعة في الصفحة، والوصف هو اللي يعطينا الجواب.",
+    "why_ar": "الوصف مطبوع، والأسئلة المرقمة تُسمع من الصوت. ولماذا؟ لأن الأسئلة غير مطبوعة في الصفحة، والوصف هو الذي يعطينا الجواب.",
     "audio_needed": true
    },
    {
@@ -151,7 +151,7 @@
     "printed_page": 48,
     "instruction": "Now, answer questions about the picture.",
     "answers_ar": "الأسئلة في B ما هيش مطبوعة: نمطها من صندوق Look! — سؤال عادة بـ do (What do camels do?) وسؤال صورة بـ are … doing (What are the camels doing?).\nالأسئلة نفسها ما هيش مطبوعة في الصفحة (الصفحة فيها صندوق Look! بس). النمط من الصندوق: What do camels do? — They drink water. / What are the camels doing? — Two camels are drinking water. وجواب الصورة: One camel is eating a plant. The two men are standing under a tree. The girl is wearing a green dress and her mother is wearing a blue dress. They are sitting under a tree. The girl's brother is riding the horse.",
-    "why_ar": "الأسئلة على نمط صندوق Look!: سؤال عادة بـ do (What do camels do?) وسؤال صورة بـ are… doing (What are the camels doing?). علاش الفرق؟ لأن do تسأل على العادة، وare doing تسأل على اللحظة.",
+    "why_ar": "الأسئلة على نمط صندوق Look: سؤال عن العادة بـdo كما في «What do camels do?»، وسؤال عن الصورة بـare doing كما في «What are the camels doing?». ولماذا الفرق؟ لأن do تسأل عن العادة، وare doing تسأل عن اللحظة.",
     "verify_note_ar": "الأسئلة المرقّمة لتمرين B ما هيش ظاهرة في الصفحة المطبوعة — الكاتب جاوب من نمط Look! ومن الوصف.",
     "audio_needed": false
    }
@@ -166,17 +166,17 @@
      {
       "n": 1,
       "answer": "There are three camels.",
-      "why_ar": "المثال المحلول في الكتاب — الصورة فيها تلاتة مش أربعة."
+      "why_ar": "المثال المحلول في الكتاب، والصورة فيها ثلاثة لا أربعة."
      },
      {
       "n": 2,
       "answer": "Two men are standing under a tree.",
-      "why_ar": "الرجال واقفين، مش يشربو."
+      "why_ar": "الرجال واقفون لا يشربون."
      },
      {
       "n": 3,
       "answer": "A girl and her mother are sitting under a tree.",
-      "why_ar": "قاعدين مش واقفين."
+      "why_ar": "جالسان لا واقفان."
      },
      {
       "n": 4,
@@ -186,15 +186,15 @@
      {
       "n": 5,
       "answer": "One camel is eating a plant.",
-      "why_ar": "جمل واحد ياكل، والزوز الباقيين يشربو."
+      "why_ar": "جمل واحد يأكل، والآخران يشربان."
      },
      {
       "n": 6,
       "answer": "A boy is riding the horse.",
-      "why_ar": "خو البنت راكب الحصان مش واقف حذاه."
+      "why_ar": "أخو البنت يركب الحصان لا يقف بجانبه."
      }
     ],
-    "why_ar": "نصلحو الجمل الغلط من الصورة: الجمال زوز مو ثلاثة، والبنت لابسة فستان أخضر. علاش؟ لأن الجملة لازم تطابق الصورة، والتصحيح يجي من الصورة مو من التخمين. وملاحظة: الكتاب يقول ص52 والصورة الحقيقية في ص48.",
+    "why_ar": "نصحح الجمل الخاطئة من الصورة: الجمال اثنان لا ثلاثة، والبنت تلبس فستانًا أخضر. ولماذا؟ لأن الجملة يجب أن تطابق الصورة، والتصحيح يأتي منها لا من التخمين. وملاحظة: الكتاب يذكر صفحة 52 والصورة الحقيقية في صفحة 48.",
     "verify_note_ar": "الواجب يقول «الصورة في صفحة 52 من كتاب الحصة»، والصورة نفسها موجودة في صفحة 48 (درس 6.4). نفس الوصف بالضبط، فالترقيم في الواجب مختلف.",
     "answers_ar": "تنبيه: الكتاب يقول «the picture on Course Book page 52»، والصورة الحقيقية في صفحة 48.\n"
    },
@@ -204,7 +204,7 @@
     "lesson_code": "6.4",
     "instruction": "Answer the questions. (Where are you? / What are you doing? / Who is sitting behind you?)",
     "answers_ar": "أسئلة شخصية. نماذج: I'm in the classroom. / I'm writing in my book. / Ali is sitting behind me.",
-    "why_ar": "أسئلة على روحك: Where are you? — I'm in the classroom. علاش I'm؟ لأن الجواب عن نفسك، والفعل be ياخذ am مع I."
+    "why_ar": "أسئلة عن نفسك: «Where are you? — I'm in the classroom». ولماذا I'm؟ لأن الجواب عن نفسك، والفعل be يأخذ am مع I."
    }
   ],
   "images": [
@@ -263,7 +263,7 @@
      "is"
     ],
     "answer": "are",
-    "why_ar": "الجمع + الحاضر المستمر → are."
+    "why_ar": "الجمع مع المضارع المستمر يأخذ are."
    },
    {
     "q_en": "She is ___ a green dress.",
@@ -273,7 +273,7 @@
      "wears"
     ],
     "answer": "wearing",
-    "why_ar": "بعد is نجيبو فعل+ing."
+    "why_ar": "بعد is يأتي فعل بصيغة ing."
    },
    {
     "q_en": "They are sitting ___ a tree.",
@@ -283,7 +283,7 @@
      "in"
     ],
     "answer": "under",
-    "why_ar": "تحت الشجرة = under."
+    "why_ar": "تحت الشجرة تعني under."
    },
    {
     "q_en": "What do camels ___? — They drink water.",
@@ -293,7 +293,7 @@
      "does"
     ],
     "answer": "do",
-    "why_ar": "سؤال العادة بـ do."
+    "why_ar": "سؤال العادة يبدأ بـdo."
    }
   ],
   "meta": {

@@ -143,7 +143,7 @@
     "printed_page": 66,
     "instruction": "Read the questionnaire and tick your answers.",
     "answers_ar": "الاستبيان 6 أسئلة، كل سؤال فيه 3 أجوبة a/b/c ومربّع تأشير.",
-    "why_ar": "الاستبيان: نقرا كل سؤال ونأشّر الجواب اللي يشبه لينا. علاش نأشّرو؟ لأن النتيجة تتحسب من العلامات، مو من الرأي.",
+    "why_ar": "الاستبيان: نقرأ كل سؤال ونؤشر الجواب الذي يشبهنا. ولماذا نؤشر؟ لأن النتيجة تُحسب من العلامات لا من الرأي.",
     "audio_needed": false
    },
    {
@@ -151,7 +151,7 @@
     "printed_page": 66,
     "instruction": "Ask your partner.",
     "answers_ar": "تدريب: تسأل زميلك نفس الأسئلة وتسمع جوابو.",
-    "why_ar": "نسألو الزميل نفس الأسئلة. علاش؟ لأن السؤال والجواب يثبّتو الكلمات، والاستبيان يصير حوار.",
+    "why_ar": "نسأل الزميل الأسئلة نفسها. ولماذا؟ لأن السؤال والجواب يثبتان الكلمات، فيصير الاستبيان حوارًا.",
     "audio_needed": false
    },
    {
@@ -159,7 +159,7 @@
     "printed_page": 66,
     "instruction": "Find out how healthy you are.",
     "answers_ar": "الطالب يجمع علاماتو ويشوف نتيجتو من المعلم.",
-    "why_ar": "نجمعو العلامات ونشوفو النتيجة. علاش؟ لأن كل جواب عندو علامة، والمجموع هو اللي يقول صحّي ولا لا.",
+    "why_ar": "نجمع العلامات ونرى النتيجة. ولماذا؟ لأن لكل جواب علامة، والمجموع هو الذي يقول أهو صحي أم لا.",
     "audio_needed": false
    }
   ],
@@ -170,7 +170,7 @@
     "lesson_code": "8.6",
     "instruction": "Who do you think is healthy? Who isn't? Read and decide.",
     "answers_ar": "1 ناصر: مش صحّي — ما يحبش اللحم ولا الحوت، وقليل وين ياكل فاكهة وخضرة، وياكل حلويات وآيس كريم كل يوم، ويتفرّج تلفزة هلبا. · 2 عائشة: صحّية — تحب الحوت والسلطة والفاكهة، تشرب شاي بعض المرات، مشروبها المفضّل الحليب، ما تلعبش ألعاب بس تجري 3 مرات في الأسبوع. · 3 خالد: مش صحّي — جيعان دايماً، ياكل خبز وزبدة وجبن هلبا، أكلتو المفضّلة دجاج ورز، ما ياكلش خضرة هلبا، عمرو ما يشرب ماء ولا حليب، يحب الليمونادة.",
-    "why_ar": "نقرا على ناصر وعائشة وخالد ونقولو شكون صحّي. علاش؟ لأن كل واحد عندو عادات، والعادات هي اللي تحكم — مو الشكل.",
+    "why_ar": "نقرأ عن ناصر وعائشة وخالد ونقول من الصحي. ولماذا؟ لأن لكل واحد عاداته، والعادات هي الحكم لا الشكل.",
     "audio_needed": false
    },
    {
@@ -179,7 +179,7 @@
     "lesson_code": "8.6",
     "instruction": "Give advice to the people who are not healthy.",
     "answers_ar": "نماذج: Don't eat too many sweets. · Eat more vegetables. · Go swimming two or three times a week. · Don't watch TV a lot. · Drink more water and milk.",
-    "why_ar": "نعطيو نصيحة للي مو صحّي: Don't eat too many sweets. Eat more vegetables. علاش Don't وmore؟ لأن النصيحة تبدا بـ Don't + الفعل، وmore للزيادة في الحاجة المفيدة.",
+    "why_ar": "نعطي نصيحة لمن ليس صحيًا: «Don't eat too many sweets. Eat more vegetables». ولماذا Don't وmore؟ لأن النصيحة تبدأ بـDon't ثم الفعل، وmore للزيادة في الشيء المفيد.",
     "audio_needed": false
    }
   ],
@@ -239,7 +239,7 @@
      "Not"
     ],
     "answer": "Don't",
-    "why_ar": "النصيحة السلبية تبدأ بـ Don't + فعل."
+    "why_ar": "النصيحة السلبية تبدأ بـDon't ثم الفعل."
    },
    {
     "q_en": "Eat ___ vegetables.",
@@ -249,7 +249,7 @@
      "many"
     ],
     "answer": "more",
-    "why_ar": "more = أكثر."
+    "why_ar": "more تعني «أكثر»."
    },
    {
     "q_en": "Naser eats sweets every day. Is he healthy?",
@@ -258,7 +258,7 @@
      "No"
     ],
     "answer": "No",
-    "why_ar": "حلويات كل يوم وقليل فاكهة = مش صحّي."
+    "why_ar": "حلويات كل يوم وفاكهة قليلة تعني نمطًا غير صحي."
    },
    {
     "q_en": "Aisha goes running three times a week. That's ___",

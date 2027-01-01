@@ -121,7 +121,7 @@
     "instruction": "Listen and identify the numbers you hear.",
     "answers_ar": "الأرقام المطبوعة: 173، 258، 369، 428، 7½، 9½. التمرين سماع: الطالب يسمع ويحدّد أي رقم سمع. ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
-    "why_ar": "سماع: نسمع الرقم ونختار من المطبوع (173، 258، 369، 428، 7½، 9½). علاش ما نجاوبوش؟ لأن الصوت هو اللي يقول أي رقم، وهو مش متوفر."
+    "why_ar": "تمرين سماع: نسمع الرقم ونختاره من المطبوع (173 و258 و369 و428 و7½ و9½). ولماذا لا نجيب؟ لأن الصوت هو الذي يذكر الرقم، وهو غير متوفر."
    },
    {
     "exercise": "B",
@@ -129,14 +129,14 @@
     "instruction": "Say the numbers.",
     "answers_ar": "Look!: 101 = a hundred and one، 200 = two hundred، 5½ = five and a half. ونفس الشي: 173 = a hundred and seventy-three، 258 = two hundred and fifty-eight، 369 = three hundred and sixty-nine، 428 = four hundred and twenty-eight، 7½ = seven and a half، 9½ = nine and a half.",
     "audio_needed": false,
-    "why_ar": "فوق المية نقولو: a hundred + and + الباقي، زي a hundred and seventy-three. علاش and؟ لأنها تفصل المية عن الباقي. و200 = two hundred بلا and لأن ما فيها باقي. والنص = and a half: five and a half."
+    "why_ar": "فوق المئة نقول a hundred ثم and ثم الباقي، كما في a hundred and seventy-three. ولماذا and؟ لأنها تفصل المئة عن الباقي. و200 تُقال two hundred بلا and لأن لا باقي بعدها. والنصف يُقال and a half، كما في five and a half."
    },
    {
     "exercise": "C",
     "printed_page": 22,
     "instruction": "Read the prices.",
     "answers_ar": "الأثمان من الصورة: البسكليت 80 LD، التلفزة 120 LD، الراديو 21 LD، الكمبيوتر 400 LD، السمّاعات (walkman) 30 LD، الجينز 12 LD، الكاميرا 48 LD، الموتوسيكل 400 LD، الساعة 15 LD، والسي ديات 1 LD each (الواحد بدينار).",
-    "why_ar": "نقرا الثمن من الصورة: البسكليت 80 LD. علاش من الصورة؟ لأن كل حاجة مكتوب حداها ثمنها، وما نخمّنوش رقم من راسنا."
+    "why_ar": "نقرأ الثمن من الصورة: الدراجة 80 LD. ولماذا من الصورة؟ لأن كل شيء مكتوب بجانبه ثمنه، فلا نخمّن رقمًا من عندنا."
    },
    {
     "exercise": "D",
@@ -144,7 +144,7 @@
     "instruction": "Ask and answer questions about prices in pairs.",
     "answers_ar": "نموذج من الكتاب: How much is the television? — It's 120 LD. / How much are the CDs? — They're 1 LD each. نماذج ثانية: How much is the bike? — It's 80 LD. / How much is the watch? — It's 15 LD.",
     "audio_needed": false,
-    "why_ar": "السؤال: How much is + حاجة وحدة؟ — It's… وHow much are + حوايج جمع؟ — They're… علاش الفرق؟ لأن is للمفرد وare للجمع. وما نقولوش How much is the CDs — هذا خطأ شائع."
+    "why_ar": "السؤال: How much is ثم شيء مفرد، والجواب It's. وHow much are ثم أشياء جمع، والجواب They're. ولماذا الفرق؟ لأن is للمفرد وare للجمع. ولا نقول How much is the CDs، فهذا خطأ شائع."
    }
   ],
   "workbook_answers": [
@@ -157,27 +157,27 @@
      {
       "n": 1,
       "answer": "How much is the bag? — It's 20 LD.",
-      "why_ar": "الكارتون اللي حدا الشنطة: 20 LD."
+      "why_ar": "البطاقة بجانب الحقيبة تقول 20 LD."
      },
      {
       "n": 2,
       "answer": "How much are the books? — They're 80 LD.",
-      "why_ar": "كتب (جمع) فنسألو are ونجاوبو They're. الثمن 80 LD."
+      "why_ar": "كتب جمع، فنسأل are ونجيب They're. والثمن 80 LD."
      },
      {
       "n": 3,
       "answer": "How much is the bike? — It's 80 LD.",
-      "why_ar": "البسكليت 80 LD."
+      "why_ar": "الدراجة 80 LD."
      },
      {
       "n": 4,
       "answer": "How much is the watch? — It's 45 LD.",
-      "why_ar": "الكارتون اللي حدا الساعة: 45 LD."
+      "why_ar": "البطاقة بجانب الساعة تقول 45 LD."
      },
      {
       "n": 5,
       "answer": "How much are the trousers? — They're 22 LD.",
-      "why_ar": "البنطلون (trousers) دايماً جمع، فـ are و They're. الثمن 22 LD."
+      "why_ar": "trousers جمع دائمًا، فتأتي are وThey're. والثمن 22 LD."
      },
      {
       "n": 6,
@@ -185,7 +185,7 @@
       "why_ar": "الكاميرا 33 LD."
      }
     ],
-    "why_ar": "ست أسئلة، وكل جواب يتبع السؤال: is ← It's، وare ← They're. علاش؟ لأن الجواب لازم يطابق المفرد والجمع، والثمن من الصورة اللي في الصفحة."
+    "why_ar": "ستة أسئلة، وكل جواب يتبع سؤاله: is مع It's، وare مع They're. ولماذا؟ لأن الجواب يجب أن يطابق المفرد والجمع، والثمن من الصورة في الصفحة."
    }
   ],
   "images": [
@@ -228,7 +228,7 @@
      "am"
     ],
     "answer": "are",
-    "why_ar": "CDs جمع، فنسألو بـ are."
+    "why_ar": "CDs جمع، فنسأل بـare."
    },
    {
     "q_en": "How much is the bag? — ___ 80 LD.",
@@ -238,7 +238,7 @@
      "He's"
     ],
     "answer": "It's",
-    "why_ar": "حاجة وحدة = It's."
+    "why_ar": "شيء واحد يأخذ It's."
    },
    {
     "q_en": "5½ = five and a ___.",
@@ -248,7 +248,7 @@
      "hundred"
     ],
     "answer": "half",
-    "why_ar": "النص = a half."
+    "why_ar": "النصف يُقال a half."
    }
   ],
   "meta": {

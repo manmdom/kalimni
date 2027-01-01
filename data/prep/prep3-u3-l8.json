@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.8 (Bob and Bashir — The Ice-creams). المصدر: كتاب الحصة ص44–45، كتاب الواجب ص42–43، ومفتاح كتاب المعلّم ص73–74 مع نص السماع 22. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.8 (Bob and Bashir — The Ice-creams). المصدر: كتاب الحصة ص44–45، كتاب الواجب ص42–43، ومفتاح كتاب المعلّم ص73–74 مع نص السماع 22. الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,11 +42,11 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. حكاية مسلسلة (Story time) — السماع 22."
   },
   "objectives_ar": [
-   "يقرا حكاية طويلة ويفهم أحداثها بالترتيب",
+   "يقرأ حكاية طويلة ويفهم أحداثها بالترتيب",
    "يستنتج معنى الكلمات الجديدة من السياق: court، exhausted، queue، melt، trip",
    "يكمّل ورقة معلومات على الحكاية (عنوان، شخصيات، موضوع، رأي، كلمات جديدة)",
    "يستعمل used to في حكاية على الماضي",
-   "يقرا الحكاية بصوت عالي بنبرة مناسبة للحكاية"
+   "يقرأ الحكاية بصوت عالٍ بنبرة مناسبة للحكاية"
   ],
   "vocabulary": [
    {
@@ -150,7 +150,7 @@
    {
     "en": "'Who's playing?' Bashir asked Rod. Rod replied. 'Well, Heytan Blewitt and Khaleel Ibrahim will be there.' At dinner that evening, everyone talked about the tennis competition. Bashir was very excited.",
     "ar_ly": "سأل بشير رود: «من يلعب؟» فأجاب رود: «حسنًا، سيكون هناك هيتون بلويت وخليل إبراهيم». وفي العشاء ذلك المساء تحدث الجميع عن مسابقة التنس. وكان بشير متحمسًا جدًا.",
-    "label_ar": "شكون يلعب"
+    "label_ar": "من يلعب"
    },
    {
     "en": "'I used to watch a lot of tennis. It's my favourite sport,' I said. 'Game, fourth set, Plaster!' cried the referee. The two players had been on the court for almost three hours. It was very hot, and they both looked exhausted. I felt exhausted, too. 'I'd like a break,' I thought. I decided to get an ice-cream to cool down. 'Will you get me one, too?' Bashir asked.",
@@ -248,7 +248,7 @@
       "why_ar": "أمثلة إضافية على البنود الثلاثة: سؤال وجواب كاملان بالهياكل نفسها التي في الكتاب."
      }
     ],
-    "verify_note_ar": "الخمس نقاط في المفتاح = ثلاث في ص46 (الرياضات / الجدول / المستوى) + زوز في ص47 (say numbers and years / describe changes). إحنا نتبعو الصفحة، والتكملة في البند اللي بعده.",
+    "verify_note_ar": "الخمس نقاط في المفتاح = ثلاث في ص46 (الرياضات / الجدول / المستوى) + اثنتان في ص47 (say numbers and years / describe changes). ونحن نتبع الصفحة، والتكملة في البند الذي بعده.",
     "why_ar": "البند الأول من المراجعة: تسأل وتجيب عن الرياضة بـwould like to.",
     "instruction_ar": "هذه بعض الأشياء التي تدرّبت عليها في الوحدة 3. ناقش كل بند مع زميلك، وتبادلا الأدوار في إعطاء مثال آخر."
    },
@@ -523,7 +523,7 @@
    "has_passage": true,
    "source_printed_page": "44-45",
    "note_ar": "حكاية بوب وبشير كاملة (السماع 22). الصوت: راوي شابّ يحكي بصوتو، ونبرة مختلفة لكل شخصية (رود، بشير، بول، هانز)، والنهاية بنبرة ضحك.",
-   "method_ar": "mp3 للحكاية كاملة + mp3 لكل جزء، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للحكاية كاملة + mp3 لكل جزء، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "On Wednesday afternoon, we had a surprise.",
     "'Tomorrow, we're all going to Southport,' said Rod Border. 'There's a tennis competition. It's a big event. You'll see some of the best players in the world.'",
@@ -610,8 +610,8 @@
    "unverified_items": [
     "الواجب A البند 4 (رأي في الحكاية): جواب مثال.",
     "الواجب C: الفقرة كاملة بكلمات الصندوق؛ الترتيب من مفتاح ص74.",
-    "نص السماع 22 ما تحقّقش من الصوت نفسه — الحكاية مأخوذة من ص44-45.",
-    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+    "نص السماع 22 لم يُتحقَّق من الصوت نفسه — الحكاية مأخوذة من ص44-45.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ والوحدة غير موحّدة على رقم واحد."
    ],
    "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
   },

@@ -43,7 +43,7 @@
   },
   "objectives_ar": [
    "يفهم قصتين قصيرتين ويرتّب جُملهم بالترتيب الصح",
-   "يعرف معنى الضماير (he, she, it, we, they, there) وكيفاش يربط بيها الجُمل",
+   "يعرف معنى الضماير (he, she, it, we, they, there) وكيف يربط بيها الجُمل",
    "يتعلم علامات الترقيم: الفاصلة العليا 's والـs' + علامات الكلام «»",
    "يفهم تعبيرين مجازيين: I nearly died! وa black eye",
    "يكتب قصة قصيرة في فقرة وحدة بترقيم صحيح"
@@ -175,7 +175,7 @@
    },
    {
     "en": "Story 2 (Wendy): at the museum she turned round and her dad wasn't there. She shouted, ran towards him, and banged into a big mirror. She still has a black eye.",
-    "ar_ly": "القصة الثانية (ويندي): في المتحف استدارت فلم تجد أباها. فصرخت وركضت نحوه واصطدمت بمرآة كبيرة. وما زالت عندها كدمة حول العين.",
+    "ar_ly": "القصة الثانية (ويندي): في المتحف استدارت فلم تجد أباها. فصرخت وركضت نحوه واصطدمت بمرآة كبيرة. وما زالت لديها كدمة حول العين.",
     "label_ar": "ملخّص من الكاتب"
    }
   ],
@@ -424,7 +424,7 @@
    "has_passage": true,
    "source_printed_page": "15",
    "note_ar": "الصوت مهم هنا: القصتين كاملين بترتيبهم الصح، بسرعة 0.95–1.0، ونبرة متغيّرة (الكتاب نفسه ينصح بالنبرة في القصص).",
-   "method_ar": "mp3 لكل قصة + ملف للقصتين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لكل قصة + ملف للقصتين، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Story 1 - Liz: One day last week, my mum and I were out shopping in town. We were looking for a present for my uncle, so we went to a gift shop. Mum saw a really nice mug on the shelf. 'That's nice,' she said. 'Your uncle will like that. He drinks lots of tea.' I picked it up to look at the price and spilled hot coffee all over my dress. It was the shop assistant's own mug! I was so embarrassed that I nearly died!",
     "Story 2 - Wendy: Last week, my dad took my sister and me to the museum. We were looking at an old car and I wanted to ask Dad something. I turned round, but he wasn't there. 'Dad! Dad!' I shouted. I was worried. Suddenly I saw him and ran towards him. Bang! I ran into a big mirror. I still have a black eye. I feel embarrassed every time I go out."
@@ -483,7 +483,7 @@
      "She lost her dad for a whole day."
     ],
     "answer": "She ran into a big mirror.",
-    "why_ar": "القصة الثانية: ran into a big mirror، وما زالت عندها كدمة (black eye).",
+    "why_ar": "القصة الثانية: ran into a big mirror، وما زالت لديها كدمة (black eye).",
     "q_ar": "ماذا حدث لـ Wendy في المتحف؟"
    }
   ],
@@ -492,9 +492,9 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "تمرين A في كتاب الحصة توقّع من الصور — ما فيهوش جواب ثابت.",
-    "تمرين الواجب E كتابة حرّة على روح الطالب — الجواب مثال.",
-    "تمرين الواجب F خدمة كلام جماعي — ما فيهوش جواب كتابي."
+    "تمرين A في كتاب الحصة توقّع من الصور — لا يحتوي على جواب ثابت.",
+    "تمرين الواجب E كتابة حرّة على الطالب نفسه — الجواب مثال.",
+    "تمرين الواجب F خدمة كلام جماعي — لا يحتوي على جواب كتابي."
    ],
    "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
   },

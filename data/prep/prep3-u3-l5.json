@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.5 (London 2012). المصدر: كتاب الحصة ص40–41، كتاب الواجب ص36–37، ومفتاح كتاب المعلّم ص68–69. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.5 (London 2012). المصدر: كتاب الحصة ص40–41، كتاب الواجب ص36–37، ومفتاح كتاب المعلّم ص68–69. الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,12 +42,12 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. خمسة نصوص قصيرة على الأولمبياد."
   },
   "objectives_ar": [
-   "يقرا خمسة نصوص قصيرة ويطلّع منها معلومات محدّدة بسرعة",
+   "يقرأ خمسة نصوص قصيرة ويستخرج منها معلومات محدّدة بسرعة",
    "يفهم كلمات الأولمبياد: medal، gold، silver، bronze، final، competitor، record",
    "يجاوب على أسئلة فهم بالاختيار من متعدّد",
    "يصنّف الرياضات حسب الفعل: hit / kick / throw / run / jump",
    "يكتب أسئلة على النصوص ويسأل زميلو",
-   "يقرا السنين والأرقام العشرية والأوزان بالإنجليزي (9.63 = nine point six three)"
+   "يقرأ السنين والأرقام العشرية والأوزان بالإنجليزي (9.63 = nine point six three)"
   ],
   "vocabulary": [
    {
@@ -473,8 +473,8 @@
   "reading_audio": {
    "has_passage": true,
    "source_printed_page": "40-41",
-   "note_ar": "خمسة نصوص قراءة قصيرة. الصوت: قارئ واحد بصوت واضح، ووقفة قصيرة بين كل نص واللي بعدو، والأسماء الأجنبية تتقرا كيما نطقها في أسفل ص40.",
-   "method_ar": "mp3 لكل نص + mp3 لكل النصوص كاملة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "note_ar": "خمسة نصوص قراءة قصيرة. الصوت: قارئ واحد بصوت واضح، ووقفة قصيرة بين كل نص والذي بعده، والأسماء الأجنبية تُقرأ كما نطقها في أسفل ص40.",
+   "method_ar": "mp3 لكل نص + mp3 لكل النصوص كاملة، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "The Olympic Games of 2012 took place in London, UK. Every country sent a female competitor. Women's boxing was included for the first time, so the 2012 Games became the first at which every sport had female competitors.",
     "One of the greatest successes of London 2012 was the Jamaican team. It was their most successful performance with four gold, five silver and three bronze medals. The sprinter Usain Bolt won three of the four gold medals and broke two world records. He ran 100 metres in 9.63 seconds making him the fastest man in the world.",
@@ -548,7 +548,7 @@
     "تمرين C: لائحة الرياضات جواب محتمل من المفتاح، والقسم يزيد عليها.",
     "تمرين D: الأسئلة أمثلة، والتلميذ يكتب أسئلتو.",
     "تمرين الواجب B: البند 4 شخصي (مثال).",
-    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ والوحدة غير موحّدة على رقم واحد."
    ],
    "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
   },

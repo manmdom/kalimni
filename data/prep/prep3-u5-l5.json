@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.5 (Great Inventions). المصدر: كتاب الحصة ص62، كتاب الواجب ص57، ومفتاح كتاب المعلّم ص99–100. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.5 (Great Inventions). المصدر: كتاب الحصة ص62، كتاب الواجب ص57، ومفتاح كتاب المعلّم ص99–100. الصفحات مقروءة كصور 200dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,10 +42,10 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة وصفحة وحدة في الواجب. صندوق القواعد (Tenses: Active vs passive) في نفس الصفحة 62."
   },
   "objectives_ar": [
-   "يقرا مقطعين مرجعيين على مخترعين: جون بيرد وماركوني",
+   "يقرأ مقطعين مرجعيين على مخترعين: جون بيرد وماركوني",
    "يلقط المعلومة بسرعة من النص (scan) ويجاوب على أسئلة what/who/when",
    "يفرّق بين الماضي المعلوم والماضي المجهول (was/were + التصريف الثالث)",
-   "يستعمل was able to باش يحكي على قدرة في الماضي",
+   "يستعمل was able to لكي يحكي على قدرة في الماضي",
    "يقلّب على معنى كلمة من النص بلا قاموس (first, invent, ship, distance, wires)"
   ],
   "vocabulary": [
@@ -291,7 +291,7 @@
       "why_ar": "«After the invention of the telephone»: الراديو جاء بعد الهاتف، فالجواب After."
      }
     ],
-    "verify_note_ar": "تمرين حوار زوز زوز؛ كتاب المعلّم ص100 يعطي مثال السؤال والجواب (Who invented the radio? / What was his nationality?).",
+    "verify_note_ar": "تمرين حوار ثنائي؛ كتاب المعلّم ص100 يعطي مثال السؤال والجواب (Who invented the radio? / What was his nationality?).",
     "why_ar": "المطلوب: تسأل وتجيب عن ماركوني والراديو. والطريقة: Who وWhat nationality وWhen وBefore/After.",
     "instruction_ar": "الآن اسأل وأجب عن الراديو."
    },
@@ -457,7 +457,7 @@
    "has_passage": true,
    "source_printed_page": "62",
    "note_ar": "نص القراية مقطعين مرجعيين: جون بيرد (1888–1946) وماركوني (1874–1937). الصوت: قارئ واحد، ووقفة بين المقطعين.",
-   "method_ar": "mp3 لكل مقطع + mp3 للمقطعين كاملين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لكل مقطع + mp3 للمقطعين كاملين، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "John Logie Baird, 1888-1946. In London in 1926, Baird, a Scottish inventor, was the first person to show pictures on a television screen. The pictures were not very good and they did not move. In 1927, however, he was able to send moving pictures from London to Scotland using telephone wires. The following year, he sent pictures to America using radio waves. Baird continued working and, finally, he helped to develop colour television.",
     "Guglielmo Marconi, 1874-1937. After the invention of the telephone by Alexander Bell (1847-1922), inventors worked on radio waves instead of electric signals to carry sound. Marconi, an Italian, was the first to do this. In 1896, he sent a radio message over a distance of more than 1.5 kilometres. The following year, he sent a message from land to a ship at sea, a distance of 29 kilometres. Finally, in 1902, he sent a radio message from America to England."
@@ -526,15 +526,15 @@
    "review_result": null,
    "unverified_items": [
     "تمرين C حوار مفتوح: كتاب المعلّم ص100 يعطي مثال واحد فقط (Who invented the radio? / What was his nationality?)، والأسئلة الزايدة من الكاتب.",
-    "السؤال «When did he invent the radio?» ما عندوش جواب صريح في النص؛ النص يعطي 1896 كأول رسالة راديو، ولهذا كتبنا السؤال على أول رسالة.",
-    "تواريخ الميلاد والوفاة مكتوبة كيما في الكتاب بصيغة 1888-1946.",
-    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+    "السؤال «When did he invent the radio?» ليس له جواب صريح في النص؛ والنص يعطي 1896 كأول رسالة راديو، ولهذا كتبنا السؤال عن أول رسالة.",
+    "تواريخ الميلاد والوفاة مكتوبة كما في الكتاب بصيغة 1888-1946.",
+    "السماع 33 لم يُذكر ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، و31 و32 (l7)، و34 (واجب l8). ولم نجد نص 33 في كتاب المعلّم الذي عندنا، فلم نُضف تخمينًا ولا تمرينًا من عندنا — والرقم يحتاج تأكيدًا من الكتاب الأصلي (ربما تمرين سماع ناقص، وربما الرقم لا يخصّ الوحدة)."
    ],
    "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
   },
   "author_additions_ar": [
    "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من المقطعين ومن صندوق القواعد ص62.",
-   "شرح however وwas able to من الجمل نفسها اللي في النص.",
+   "شرح however وwas able to من الجمل نفسها التي في النص.",
    "أمثلة المفردات كلها من نص ص62 ومن تمرين الواجب A."
   ]
  }

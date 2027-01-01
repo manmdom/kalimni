@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.6 (Telephones). المصدر: كتاب الحصة ص63، كتاب الواجب ص58، ومفتاح كتاب المعلّم ص101–102. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.6 (Telephones). المصدر: كتاب الحصة ص63، كتاب الواجب ص58، ومفتاح كتاب المعلّم ص101–102. الصفحات مقروءة كصور 200dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,7 +42,7 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة وصفحة وحدة في الواجب. صندوق القواعد (present passive with can) تحت في ص63."
   },
   "objectives_ar": [
-   "يقرا نصّين على التلفون الأرضي والتلفون النقال ويطلّع فايدتهم وعيوبهم",
+   "يقرأ نصّين عن التلفون الأرضي والتلفون النقال ويستخرج فائدتهما وعيوبهما",
    "يفرّق بين landline وmobile phone وsmartphone",
    "يستعمل can be used وcannot be used (المبني للمجهول مع can)",
    "يستعمل less ... than وmore ... للمقارنة",
@@ -230,7 +230,7 @@
       "why_ar": "عيوب النقال: «often less reliable» و«batteries need charging»: ينقطع أكثر ويحتاج شحنًا."
      }
     ],
-    "verify_note_ar": "الجدول مطبوع في كتاب المعلّم ص101 (Possible answers) بفايدتين وعيبين لكل نوع.",
+    "verify_note_ar": "الجدول مطبوع في كتاب المعلّم ص101 (Possible answers) بفائدتين وعيبين لكل نوع.",
     "why_ar": "المطلوب: تجد منافع كل نوع هاتف وعيوبه. والطريقة: نقرأ النص ونصنف الجملة: منفعة أو عيب.",
     "instruction_ar": "اقرأ النصوص، واعثر على مزايا وعيوب كل نوع من الهواتف."
    },
@@ -381,7 +381,7 @@
    "has_passage": true,
    "source_printed_page": "63",
    "note_ar": "نصّين قراية: التلفون الأرضي والتلفون النقال. الصوت: قارئ واحد، ووقفة قصيرة بين النصّين.",
-   "method_ar": "mp3 لكل نص + mp3 للنصّين كاملين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لكل نص + mp3 للنصّين كاملين، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "A landline phone sends and receives signals through a wire. The wire is called the landline. All landlines are connected, so you can phone people all over the world. Landline phones are less useful than mobile phones, because they can only be used in one place. However, they are often more reliable.",
     "A mobile phone does not need a landline, because it sends signals to a special mast using radio waves. The mast sends the radio waves to another phone. There are mobile phone masts in most places, so mobile phones can be used almost anywhere. Many mobile phones can also be used to take photographs, play music and access the internet. These are called smartphones."
@@ -452,7 +452,7 @@
     "السؤال 5 في تمرين الواجب B: الجملة صحيحة استنتاجاً من «All landlines are connected» والنقال يخدم بنفس الشبكة، وكتاب المعلّم ص102 يعطيها T.",
     "تمرين A في كتاب الحصة شخصي؛ المثال من الكاتب.",
     "ترجمة بعض المفردات التقنية (phone mast) من شرح كتاب المعلّم ص101.",
-    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+    "السماع 33 لم يُذكر ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، و31 و32 (l7)، و34 (واجب l8). ولم نجد نص 33 في كتاب المعلّم الذي عندنا، فلم نُضف تخمينًا ولا تمرينًا من عندنا — والرقم يحتاج تأكيدًا من الكتاب الأصلي (ربما تمرين سماع ناقص، وربما الرقم لا يخصّ الوحدة)."
    ],
    "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
   },

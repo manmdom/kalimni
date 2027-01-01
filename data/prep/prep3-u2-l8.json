@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.8 (Bob and Bashir – The Eggs) مع مراجعة الوحدة 2. المصدر: كتاب الحصة ص31–32 والمراجعة ص33، كتاب الواجب ص29–31، ومفتاح كتاب المعلّم ص55–57 مع نص السماعين 13 و14. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.8 (Bob and Bashir – The Eggs) مع مراجعة الوحدة 2. المصدر: كتاب الحصة ص31–32 والمراجعة ص33، كتاب الواجب ص29–31، ومفتاح كتاب المعلّم ص55–57 مع نص السماعين 13 و14. الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,7 +42,7 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. نص الحكاية هو السماع 13."
   },
   "objectives_ar": [
-   "يقرا حكاية بوب وبشير ويتّبع الأحداث بالترتيب",
+   "يقرأ حكاية بوب وبشير ويتّبع الأحداث بالترتيب",
    "يفهم الحكاية ويجاوب أسئلة الفهم بجُمل كاملة",
    "يملا بطاقة معلومات عن الحكاية (العنوان، الشخصيات، الموضوع، الكلمات الجديدة)",
    "يستعمل borrowed / told / offered في مكانهم",
@@ -649,7 +649,7 @@
    "has_passage": true,
    "source_printed_page": "31-32",
    "note_ar": "نص القراءة: الحكاية كاملة (بوب يحكي). الصوت: راوي شاب، سرعة 0.95، ونبرة متغيّرة في الكلام المنقول (بشير، رود بوردر، العيالة).",
-   "method_ar": "mp3 للحكاية كاملة + mp3 لكل صفحة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للحكاية كاملة + mp3 لكل صفحة، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "'Hello,' we said. There were four other boys in our tent - Paul from France, Chuck from America, Hans from Germany and Aziz from Algeria. I told them about my suitcase. They were all very kind and gave me everything that I needed.",
     "On our first morning in the camp, we woke up early. I put on French trousers, a Libyan shirt and an Algerian sweater. The trousers were too big and the sweater was too small.",

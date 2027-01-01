@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.1 (Keep fit!). المصدر: كتاب الحصة ص24، وكتاب الواجب ص17–19. الأجوبة مقارنة بمفتاح كتاب المعلّم ص40–41 (Possible answers). الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.1 (Keep fit!). المصدر: كتاب الحصة ص24، وكتاب الواجب ص17–19. الأجوبة مقارنة بمفتاح كتاب المعلّم ص40–41 (Possible answers). الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,10 +42,10 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
   },
   "objectives_ar": [
-   "يقرا نص ويطلّع الفكرة العامة متاع كل فقرة (reading for gist)",
-   "يفسّر الصور ويعطي نصيحة بالكلام للوليد اللي مش fit",
-   "يسأل ويسأل روحو أسئلة شخصية على الصحة والرياضة ويكتب ملاحظات",
-   "يستعمل should / shouldn't + الفعل باش يعطي نصيحة",
+   "يقرأ نصًا ويستخرج الفكرة العامة لكل فقرة (reading for gist)",
+   "يفسّر الصور ويعطي نصيحة كلامية للولد الذي ليس لائقًا بدنيًا (not fit)",
+   "يسأل ويسأل نفسه أسئلة شخصية عن الصحة والرياضة ويكتب ملاحظات",
+   "يستعمل should / shouldn't + الفعل لإعطاء نصيحة",
    "يستعمل عبارات التكرار: every day, once a week, twice a week, often, not very often"
   ],
   "vocabulary": [
@@ -155,7 +155,7 @@
    {
     "en": "Fitness is very important. Unfit people cannot enjoy life.",
     "ar_ly": "اللياقة مهمة جدًا. وغير اللائقين بدنيًا لا يستطيعون الاستمتاع بالحياة.",
-    "label_ar": "الفقرة الأولى — علاش اللياقة مهمة"
+    "label_ar": "الفقرة الأولى — لماذا اللياقة مهمة"
    },
    {
     "en": "They get tired very quickly, so they cannot play games. They cannot run. In fact, they cannot even walk without getting tired and out of breath.",
@@ -185,7 +185,7 @@
    {
     "en": "Some people think that taking exercise is boring, but it doesn't have to be. If you take exercise with your friends, you will have fun.",
     "ar_ly": "يظن بعض الناس أن ممارسة الرياضة مملة، لكنها ليست بالضرورة كذلك. فإذا مارست الرياضة مع أصدقائك فستستمتع.",
-    "label_ar": "الفقرة الثانية — الرياضة ما هيش مملّة"
+    "label_ar": "الفقرة الثانية — الرياضة ليست مملّة"
    }
   ],
   "course_book_answers": [
@@ -303,7 +303,7 @@
      {
       "n": 4,
       "answer": "It helps you to get fit; it helps you to enjoy life.",
-      "why_ar": "الفقرة تقول إن الرياضة تجعلك fit وتساعدك على الاستمتاع بحياتك، فالفائدة اثنتان: الصحة والمتعة."
+      "why_ar": "الفقرة تقول إن الرياضة تجعلك fit وتساعدك على الاستمتاع بحياتك، فالفائدتان: الصحة والمتعة."
      },
      {
       "n": 5,
@@ -460,7 +460,7 @@
    "has_passage": true,
    "source_printed_page": "24",
    "note_ar": "نص القراءة: Take my advice (فقرتين). الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرتين.",
-   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Take my advice ...",
     "Fitness is very important. Unfit people cannot enjoy life. They get tired very quickly, so they cannot play games. They cannot run. In fact, they cannot even walk without getting tired and out of breath. So, if you want to enjoy life, you should get fit and keep fit.",

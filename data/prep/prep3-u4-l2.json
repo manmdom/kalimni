@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 4 (Fun with English 1، وحدة مراجعة) — الدرس 4.2 (Reading). المصدر: كتاب الحصة ص51، كتاب الواجب ص45–47 (النصوص الثلاثة في ص47)، ومفتاح كتاب المعلّم ص82–83. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 4 (Fun with English 1، وحدة مراجعة) — الدرس 4.2 (Reading). المصدر: كتاب الحصة ص51، كتاب الواجب ص45–47 (النصوص الثلاثة في ص47)، ومفتاح كتاب المعلّم ص82–83. الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,7 +42,7 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. النصوص الثلاثة (Watch your weight! / Al-Mustafa Sports Centre / Healthy teeth) مطبوعة في صفحة الواجب 47."
   },
   "objectives_ar": [
-   "يقرا ثلاث نصوص قصيرة (منشور وإعلان ونصيحة صحّية) ويفهم الفكرة العامة بسرعة",
+   "يقرأ ثلاث نصوص قصيرة (منشور وإعلان ونصيحة صحّية) ويفهم الفكرة العامة بسرعة",
    "يحدّد نوع النص: منشور ولا إعلان ولا مجلة",
    "يلقط معلومة محددة من النص (رقم، وقت، نصيحة)",
    "يفهم معاني كلمات جديدة من السياق بلا قاموس",
@@ -251,7 +251,7 @@
      {
       "n": 1,
       "answer": "Example: nouns: food, buildings, sports - adjectives: feelings, places, people - adverbs: how or how often people do things.",
-      "why_ar": "المثال يبين التقسيم: أسماء (food وbuildings وsports) وصفات (feelings وplaces وpeople). ونجمع الكلمات في مجموعات لنذكرها."
+      "why_ar": "المثال يبيّن التقسيم: أسماء (food وbuildings وsports) وصفات (feelings وplaces وpeople). ونجمع الكلمات في مجموعات لنذكرها."
      }
     ],
     "verify_note_ar": "نموذج التقسيم مطبوع في ص51؛ والطالب يكتب كلماتو.",
@@ -398,7 +398,7 @@
    "has_passage": true,
    "source_printed_page": "47",
    "note_ar": "النصوص الثلاثة من صفحة الواجب 47. الصوت: قارئ واحد واضح، وقفة قصيرة بين كل نص واللي بعده، والنقاط تتقرا واحدة واحدة.",
-   "method_ar": "mp3 للنصوص الثلاثة + mp3 لكل نص على حدة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للنصوص الثلاثة + mp3 لكل نص على حدة، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Watch your weight!",
     "Find out if you weigh too much. Are you often out of breath? Do you eat more food than you need? If you answer 'Yes', you are overweight.",

@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.2 (Eat the Right Food). المصدر: كتاب الحصة ص25، وكتاب الواجب ص19–20. الأجوبة مقارنة بمفتاح كتاب المعلّم ص43–44. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.2 (Eat the Right Food). المصدر: كتاب الحصة ص25، وكتاب الواجب ص19–20. الأجوبة مقارنة بمفتاح كتاب المعلّم ص43–44. الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,9 +42,9 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
   },
   "objectives_ar": [
-   "يقرا تقرير على محاضرة متاع ممرضة ويفهم شنو ينفع وشنو ما ينفعش في الأكل",
-   "يصنّف الأكل في زوز قوائم: very good for you وnot so good for you (spider diagram)",
-   "يستعمل too much / too many / a little / a few / a lot of مع الأسماء اللي تتحسب واللي ما تتحسبش",
+   "يقرأ تقريرًا عن محاضرة لممرضة ويفهم ما ينفع وما لا ينفع في الأكل",
+   "يصنّف الأكل في قائمتين: very good for you وnot so good for you (spider diagram)",
+   "يستعمل too much / too many / a little / a few / a lot of مع الأسماء التي تُحسب واللي لا تُحسب",
    "يفرّق بين count nouns (biscuits, chips) وnon-count nouns (meat, sugar, water)"
   ],
   "vocabulary": [
@@ -180,12 +180,12 @@
    {
     "en": "We all need food and drink, but what kind and how much do we need?",
     "ar_ly": "كلنا نحتاج إلى الطعام والشراب، لكن أي نوع وكم نحتاج؟",
-    "label_ar": "السؤال اللي بدا بيه التقرير"
+    "label_ar": "السؤال الذي بدأ به التقرير"
    },
    {
     "en": "Some kinds of food are very good for us, for example, fish, fruit and vegetables. They keep us healthy and they do not make us fat.",
     "ar_ly": "بعض أنواع الطعام مفيدة جدًا لنا، مثل السمك والفاكهة والخضروات. فهي تحفظ صحتنا ولا تسمننا.",
-    "label_ar": "الأكل اللي ينفع"
+    "label_ar": "الأكل الذي ينفع"
    },
    {
     "en": "We should eat five pieces of fruit and vegetables every day, but we can eat more. We should also drink a lot of water.",
@@ -210,7 +210,7 @@
    {
     "en": "When Nurse Fawzia came to our school, I had a bag of crisps, two chocolate bars and a bottle of cola in my school bag. Today I have water and fruit in my bag.",
     "ar_ly": "حين جاءت الممرضة فوزية إلى مدرستنا كان في حقيبتي كيس رقائق بطاطا وقطعتا شوكولاتة وقارورة كولا. واليوم في حقيبتي ماء وفاكهة.",
-    "label_ar": "الخاتمة — اللي تبدّل عند ليلى"
+    "label_ar": "الخاتمة — التي تبدّلت عند ليلى"
    }
   ],
   "course_book_answers": [
@@ -401,7 +401,7 @@
    "has_passage": true,
    "source_printed_page": "25",
    "note_ar": "نص القراءة: تقرير ليلى على محاضرة الممرّضة فوزية. الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرات.",
-   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "A report of Nurse Fawzia's talk, by Layla Ahmed",
     "What did Nurse Fawzia mean? Before her talk, I did not understand, but I do now. This is what she said.",
@@ -473,7 +473,7 @@
    "review_result": null,
    "unverified_items": [
     "تمرين A في كتاب الحصة مناقشة في زوزات — الأجوبة نماذج.",
-    "تمرين الواجب C يقبل زوز أجوبة لكل سطر (too much/a little، too many/a few) حسب القاعدة."
+    "تمرين الواجب C يقبل جوابين لكل سطر (too much/a little، too many/a few) حسب القاعدة."
    ],
    "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
   },

@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.5 (Jalal's Story). المصدر: كتاب الحصة ص28، وكتاب الواجب ص23–25. الأجوبة مقارنة بمفتاح كتاب المعلّم ص50–52. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.5 (Jalal's Story). المصدر: كتاب الحصة ص28، وكتاب الواجب ص23–25. الأجوبة مقارنة بمفتاح كتاب المعلّم ص50–52. الصفحات مقروءة كصور 300dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,11 +42,11 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
   },
   "objectives_ar": [
-   "يقرا قصة قصيرة ويطلّع الفكرة العامة بسرعة (reading for gist) وبعدها يفهم التفاصيل",
+   "يقرأ قصة قصيرة ويستخرج الفكرة العامة بسرعة (reading for gist) وبعدها يفهم التفاصيل",
    "يفسّر معاني كلمات من السياق: an hour or so, unusual, surprised, fault",
    "يستعمل want + مفعول + to + فعل: He wants me to play with him",
    "يفهم علامات التصحيح (sp. gr. p. n.p. join) ويصلّح مسوّدة فقرة",
-   "يفهم تعبير «You are a pain» اللي ما معناها حرفي"
+   "يفهم تعبير «You are a pain» الذي ليس معناه حرفيًا"
   ],
   "vocabulary": [
    {
@@ -170,7 +170,7 @@
    {
     "en": "'You always say that, Ibrahim. There's nothing wrong with you,' I said angrily. 'You haven't got a pain. You are a pain. Sit down and watch that video.'",
     "ar_ly": "«أنت تقول ذلك دائمًا يا إبراهيم. لا شيء بك»، قلت له بغضب. «ليس عندك ألم. أنت نفسك الألم. اجلس وشاهد ذلك الفيديو».",
-    "label_ar": "جلال ما صدّقوش"
+    "label_ar": "جلال لم يصدّقه"
    },
    {
     "en": "Ibrahim started crying and an hour later he was still crying loudly. I gave him a bag of crisps, but he didn't stop and he didn't eat the crisps. That was very unusual.",
@@ -430,7 +430,7 @@
    "has_passage": true,
    "source_printed_page": "28",
    "note_ar": "نص القراءة: A true story by Jalal Abdullah. الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرات وبين الكلام المباشر.",
-   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "A true story, by Jalal Abdullah",
     "I sometimes have to look after my little brother for an hour or so when my parents go out. Ibrahim is ten. He always wants me to play with him, but I want him to play by himself. One day when I was playing a computer game, he said again and again, 'Jalal, I feel sick. I've got a pain in my stomach.'",

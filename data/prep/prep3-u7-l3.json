@@ -42,7 +42,7 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (84 و85) وصفحة وحدة في الواجب (81). مفتاح الأجوبة في كتاب المعلّم ص137–139."
   },
   "objectives_ar": [
-   "يقرا نصوص خمسة حيوانات ويحدّد سببين لخطرهم: فقدان الموطن والصيد",
+   "يقرأ نصوص خمسة حيوانات ويحدّد سببين لخطرهم: فقدان الموطن والصيد",
    "يتعرّف على أسماء الحيوانات وأجزائها: fur، horns، skin، coat",
    "يطابق كل حيوان بالموطن المناسب بالدليل من النصّ والصورة",
    "يوافق ويخالف بجمل صحيحة ويضيف سبب",
@@ -157,12 +157,12 @@
    {
     "en": "Five animals and two reasons why they are in danger.",
     "ar_ly": "خمسة حيوانات وسببان لخطرها. (في صفحة 84 خمسة حيوانات: فهد الثلوج، والوعل، والحوت الأزرق، والضفدع الذهبي، والنمر. ويعطينا كتاب المعلم ص137 سببين فقط للخطر كله: (1) الحيوانات تفقد مواطنها، وهذا حال الضفدع الذهبي الذي جفف الناس الماء من مكانه، (2) الناس يصطادونها ويقتلونها، وهذا حال الباقي: فهد الثلوج لفروه، والوعل لقرونه، والحوت الأزرق لزيته، والنمر لجلده.)",
-    "label_ar": "علاش هالحيوانات في خطر"
+    "label_ar": "لماذا هذه الحيوانات في خطر"
    },
    {
     "en": "Reading a text for two reasons, not for every word.",
     "ar_ly": "قراءة نص لسببين لا لكل كلمة. (يطلب التمرين سببين لا كل معلومة. لذلك نقرأ كل فقرة ونسأل أنفسنا: ما السبب هنا؟ فنجده في جملة قصيرة واحدة: «It is hunted for its fur» أو «People are draining water from the places where they live». وإذا وجدنا كلمة لا نعرفها لا نتوقف: نفهمها من السياق.)",
-    "label_ar": "كيفاش نقلّبو على السبب"
+    "label_ar": "كيف نبحث عن السبب"
    },
    {
     "en": "Animals killed for three things in one room.",
@@ -358,7 +358,7 @@
      {
       "n": 2,
       "answer": "Example: I agree. It's unfair that some people don't have enough.",
-      "why_ar": "جواب ممكن: نوافق، لأنه ليس عدلًا أن يعيش ناس بلا ما يكفيهم.",
+      "why_ar": "جواب ممكن: نوافق، لأنه ليس عدلًا أن يعيش ناس دون أن يكفيهم.",
       "answer_type": "example"
      },
      {
@@ -415,7 +415,7 @@
    "has_passage": true,
    "source_printed_page": "84",
    "note_ar": "نص القراية هو نصوص الحيوانات الخمسة في ص84.",
-   "method_ar": "mp3 لنصوص الحيوانات الخمسة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 لنصوص الحيوانات الخمسة، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Snow leopard: The fur of this beautiful animal is grey with biggish black spots and much smaller spots. Nobody knows exactly how many there are, but there are very few. It is hunted for its fur.",
     "Ibex: This mountain goat is hunted for its horns. They are 70 to 140 centimetres long. Its coat is reddish brown to greyish brown. If it is not protected, it will soon disappear.",

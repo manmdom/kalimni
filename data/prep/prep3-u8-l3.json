@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "الدرس الثالث من وحدة 8: مراجعة مهارة القراية. نقراو مقالة على محمد الطيّار، نطلّعو الجملة المفتاحية، ونعرفو معاني الكلمات من السياق.",
+ "note_ar": "الدرس الثالث من وحدة 8: مراجعة مهارة القراءة. نقرأ مقالة عن محمد الطيّار، ونستخرج الجملة المفتاحية، ونعرف معاني الكلمات من السياق.",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -42,12 +42,12 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الحصة ص98، الواجب ص90 و91، ومفتاح الأجوبة في كتاب المعلّم ص157-158."
   },
   "objectives_ar": [
-   "يقرا مقالة «A high-flying job» بسرعة ويعرف موضوع كل فقرة",
+   "يقرأ مقالة «A high-flying job» بسرعة ويعرف موضوع كل فقرة",
    "يطلّع الجملة المفتاحية في كل فقرة ويحدّدها",
    "يفهم معنى ست كلمات جديدة من السياق بلا قاموس",
    "يفرّق بين especially و extra من الدليل في الجملة",
-   "يقرا مقالة «My hobby» في الواجب ويجاوب على أسئلة قصيرة",
-   "يفهم علاش الجملة المفتاحية تساعدو يفتكر النص بعد وقت"
+   "يقرأ مقالة «My hobby» في الواجب ويجاوب على أسئلة قصيرة",
+   "يفهم لماذا الجملة المفتاحية تساعدو يفتكر النص بعد وقت"
   ],
   "vocabulary": [
    {
@@ -131,11 +131,11 @@
     "explain_ar": "التعريف: المضارع التام مع always يبيّن أن الرغبة بدأت في الماضي وما زالت. الصيغة: has/have + always + التصريف الثالث. أمثلة: «Muhammad has always wanted to be a pilot» (ظل محمد يريد أن يكون طيارًا)، و«She has always loved animals» (ظلت تحب الحيوانات). ملاحظة: لو قلنا «always wanted» بالماضي البسيط لفُهم أن الرغبة انتهت، وهذا فرق مهم. خطأ شائع: «has always want»؛ والصواب «has always wanted»."
    },
    {
-    "point": "used to + الفعل للحاجة اللي كانت تصير",
+    "point": "used to + الفعل للشيء الذي كان يحدث",
     "explain_ar": "التعريف: used to + الفعل تصف عادة كانت في الماضي وتوقفت. الصيغة: used to + الفعل الأساسي. أمثلة: «He used to sit in the garden and look up at the sky» (كان يجلس في الحديقة وينظر إلى السماء)، و«They used to play football every Friday» (كانوا يلعبون كرة القدم كل جمعة). ملاحظة: هذا سبق في 3.6، والقاعدة أن الفعل بعدها في المصدر. خطأ شائع: «used to sitting»؛ والصواب «used to sit»."
    },
    {
-    "point": "نعرفو معنى الكلمة من السياق",
+    "point": "نعرف معنى الكلمة من السياق",
     "explain_ar": "التعريف: معنى الكلمة الجديدة يُستنتج من الدليل في الجملة قبلها وبعدها. الاستعمال: تُقرأ الجملة كاملة ويُبحث عن الكلمة التي توجّه المعنى. أمثلة: «He worked hard at everything, but especially at mathematics»: كلمة but especially تدل على أن الرياضيات فوق الباقي، و«a lot of extra work» تعني عملًا زائدًا على اللازم، و«first solo flight» تعني أول طيران بمفرده. ملاحظة: الدليل قد يكون كلمة ربط أو وصفًا أو مثالًا، وهذا سبق في 5.3. خطأ شائع: ترجمة الكلمة منفردة؛ والصواب قراءة الدليل حولها."
    }
   ],
@@ -380,7 +380,7 @@
    "has_passage": true,
    "source_printed_page": "98 و90",
    "note_ar": "نص القراية هو مقالة «A high-flying job» في كتاب الحصة ص98 ومقالة «My hobby» في واجب ص90.",
-   "method_ar": "mp3 للمقالتين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للمقالتين، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "A high-flying job",
     "Muhammad has always wanted to be a pilot. When he was a little boy, he played with toy planes when other boys played with their cars and trains. He used to sit in the garden and look up at the sky, waiting for a plane to pass over his head. His father sometimes took him to the airport to see the planes.",

@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.6 (What are they going to be?). المصدر: كتاب الحصة ص75، كتاب الواجب ص70–71، ومفتاح كتاب المعلّم ص122–124. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.6 (What are they going to be?). المصدر: كتاب الحصة ص75، كتاب الواجب ص70–71، ومفتاح كتاب المعلّم ص122–124. الصفحات مقروءة كصور 200dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -39,14 +39,14 @@
     "printed_page": "70-71",
     "pdf_page": "71-72"
    },
-   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. النصّين (فيراس ومنى) في ص75، والواجب ص70–71. ما فماش سماع في هالدرس."
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. النصّين (فيراس ومنى) في ص75، والواجب ص70–71. لا يوجد سماع في هالدرس."
   },
   "objectives_ar": [
-   "يقرا نصّين قصيرين ويجاوب على أسئلة عليهم",
-   "يتوقّع موضوع النصّ من الصور والعنوان قبل ما يقرا (Reading tip)",
+   "يقرأ نصّين قصيرين ويجاوب على أسئلة عليهم",
+   "يتوقّع موضوع النصّ من الصور والعنوان قبل ما يقرأ (Reading tip)",
    "يفرّق بين معنيين للّفظة patient (اسم وصفة) من السياق",
    "يفهم take / pass / fail an examination",
-   "يستعمل be going to + المصدر باش يحكي على المستقبل",
+   "يستعمل be going to + المصدر لكي يحكي على المستقبل",
    "يستعمل الحاضر البسيط بعد when"
   ],
   "vocabulary": [
@@ -461,7 +461,7 @@
    "has_passage": true,
    "source_printed_page": "75",
    "note_ar": "النصّان المقروءان (فيراس ومنى) مطبوعين في ص75 مع صورهم.",
-   "method_ar": "mp3 للنصّين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للنصّين، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Firas is seventeen. His favourite school subjects are history, geography and art. He loves animals. Every Friday he goes to the zoo. He takes photographs of birds and animals. Sometimes he has to wait for a long time to take a good photograph, but he is very patient. His favourite animal is the peacock. Next year he is going to take his last school exam. If he passes, he is going to go to university to study animals. He wants to be a zoologist.",
     "Mona is eighteen. Her favourite school subjects are biology and chemistry. She is also very good at English and physics. She is interested in helping people. She is very kind and friendly. Sometimes she visits a hospital. Some patients have no visitors. Mona takes flowers to these patients and sits and talks with them. At school she works hard because she does not want to fail her final school exam. When she finishes school, she is going to be a doctor."

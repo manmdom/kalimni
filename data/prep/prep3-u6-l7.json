@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.7 (Career Plans). المصدر: كتاب الحصة ص76–77، كتاب الواجب ص72–74، ومفتاح كتاب المعلّم ص124–126. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.7 (Career Plans). المصدر: كتاب الحصة ص76–77، كتاب الواجب ص72–74، ومفتاح كتاب المعلّم ص124–126. الصفحات مقروءة كصور 200dpi. ملفات PDF الخاصة بالوزارة لا تُرفع على الموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
  "grade": {
   "id": "prep3",
   "title_ar": "ثالثة إعدادي",
@@ -39,10 +39,10 @@
     "printed_page": "72-74",
     "pdf_page": "73-75"
    },
-   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (76–77) وثلاث في الواجب (72–74). ما فماش سماع."
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (76–77) وثلاث في الواجب (72–74). لا يوجد سماع."
   },
   "objectives_ar": [
-   "يقرا أربعة نصوص قصيرة بسرعة ويطلّع معلومة معيّنة من كل واحد (scanning)",
+   "يقرأ أربعة نصوص قصيرة بسرعة ويطلّع معلومة معيّنة من كل واحد (scanning)",
    "يطابق كلمات جديدة بمعانيها من السياق (carpenter، college، translator، astronaut)",
    "يكتب السؤال المناسب لجواب معطى",
    "يصحّح فقرة فيها غلطات إملائية ونحوية ويحسّنها",
@@ -441,7 +441,7 @@
    "has_passage": true,
    "source_printed_page": "76-77",
    "note_ar": "النصوص الأربعة (سارة، عادل، خالد، دانيا) مطبوعين في ص76–77 مع صورهم.",
-   "method_ar": "mp3 للنصوص الأربعة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للنصوص الأربعة، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Sarah: I am fourteen years old. I think I am quite friendly and hard-working. I passed all my exams last year. At school, I am good at languages. I am very good at English. I am not very good at science. When I finish school, I am going to study English at university because I want to be a translator.",
     "Adel: I am very hard-working and patient. I have two little brothers and they never make me angry. At the weekend, I always go and help on a friend's farm because I love working with animals. I enjoy working with horses most. At school, I am good at biology. I am going to take my last school exam next year. If I get good marks, I am going to go to college to learn how to make sick animals better. I am going to be a vet.",

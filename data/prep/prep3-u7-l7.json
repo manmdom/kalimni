@@ -42,9 +42,9 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة قراية وحدة في كتاب الحصة (90) وصفحتين في الواجب (84 و85). مفتاح الأجوبة في كتاب المعلّم ص145–146."
   },
   "objectives_ar": [
-   "يقرا مقالة طويلة على موضوع بيئي ويستخرج منها الفكرة الرئيسية والتفاصيل",
-   "يدوّر على كلمة في المقالة من تعريف مكتوب (استخراج المعنى من السياق)",
-   "يستعمل مضارع مستمر مع still لوصف حاجة مازالت تتبدّل",
+   "يقرأ مقالة طويلة على موضوع بيئي ويستخرج منها الفكرة الرئيسية والتفاصيل",
+   "يبحث عن كلمة في المقالة من تعريف مكتوب (استخراج المعنى من السياق)",
+   "يستعمل مضارع مستمر مع still لوصف شيء ما زال يتبدّل",
    "يشرح أسباب الزحف الصحراوي وحلوله بكلماتو",
    "يكتب أضداد الكلمات (disagree, disappear, female, child)",
    "يشارك في مناقشة جماعية على حلول حماية الأرض"
@@ -151,7 +151,7 @@
   ],
   "grammar": [
    {
-    "point": "وصف حاجة تتبدّل توا: المضارع المستمر",
+    "point": "وصف شيء يتغيّر الآن: المضارع المستمر",
     "explain_ar": "سبق في الدرس السابق (7.6) أن تحدّثنا عن التبذير، وهنا نقرأ عن زحف الصحراء. التعريف: المضارع المستمر يصف تغيرًا يجري الآن أمام أعيننا، وstill تؤكد استمراره. الصيغة: am/is/are + الفعل + ing + still. أمثلة: «The desert is still expanding» (الصحراء ما زالت تتوسع)، و«People in Libya are beginning to realize how serious the problem is» (بدأ الناس في ليبيا يدركون خطورة المشكلة). ملاحظة: still تقع قبل الفعل أو بعد be، وتفيد أن التغير لم يتوقف. خطأ شائع: «The desert still expands» عند وصف التغير الجاري؛ والأدق «is still expanding»."
    },
    {
@@ -280,7 +280,7 @@
      {
       "n": 1,
       "answer": "desert",
-      "why_ar": "desert: أرض جافة بلا ماء ولا نبات."
+      "why_ar": "desert: أرض جافة دون ماء ولا نبات."
      },
      {
       "n": 2,
@@ -464,7 +464,7 @@
    "has_passage": true,
    "source_printed_page": "90",
    "note_ar": "نص القراية هو مقالة THE MOVING DESERT كاملة من ص90.",
-   "method_ar": "mp3 للمقالة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للمقالة، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "The moving desert is a danger from which many countries around the world suffer. The problem is caused by social, political, economic or natural factors. Deserts which 'move' or increase in size like this harm both the environment and the people who live there.",
     "Sand storms, low rainfall, keeping too many animals, over-farming and tree cutting creates dry zones. Many fertile areas have disappeared. This problem damages all aspects of life and is a challenge to many people across the world, especially in Africa. Ninety per cent of Libya is covered by desert, so the fertile areas in the north of the country – the Jebel Akhdar region near Benghazi, and the Jifara Plain on which Tripoli stands – are extremely important for agriculture and must be protected.",

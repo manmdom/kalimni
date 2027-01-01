@@ -42,7 +42,7 @@
    "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة (86) وتمرين واجب في ص82. مفتاح الأجوبة في كتاب المعلّم ص140."
   },
   "objectives_ar": [
-   "يقرا نصّ على الميّة والتلوّث في إفريقيا ويطابق كل فقرة بموضوعها",
+   "يقرأ نصّ على الميّة والتلوّث في إفريقيا ويطابق كل فقرة بموضوعها",
    "يحدّد ضرر التلوّث الثلاثة: المواطن، الأنهار، والصحّة",
    "يستخرج معاني كلمات جديدة من التعريفات: volunteer، pollute، litter، habitats",
    "يعطي حلول لتنظيف الأنهار بترتيب منطقي",
@@ -167,7 +167,7 @@
    {
     "en": "What needs to be done.",
     "ar_ly": "ما يجب عمله. (تعطي الفقرة 3 خطة: نتوقف عن رمي القمامة، ونكوّن فرق متطوعين ينظفون الضفاف، ونقود حملات تنظيف، ويمكن للناس أن يضغطوا على الحكومة لتوقف الصرف ونفايات المصانع. ولاحظ الترتيب: أولًا ما في أيدينا (القمامة)، ثم ما يحتاج سلطة (الحكومة).)",
-    "label_ar": "شنو لازم يتعمل"
+    "label_ar": "ما الذي يجب عمله"
    },
    {
     "en": "Finding word meanings from definitions.",
@@ -177,7 +177,7 @@
    {
     "en": "The solution starts with people.",
     "ar_ly": "الحل يبدأ من الناس. (تقول الفقرة 4 «you are the solution to water pollution» أي أن الحل يبدأ من الفرد: إذا توقف كل واحد عن رمي القمامة نظف النهر نفسه. و«If we want to have clean rivers and oceans, we must have clean minds» معناها أن النظافة تبدأ من العقل والسلوك قبل الماء.)",
-    "label_ar": "الحلّ يبدا منّا"
+    "label_ar": "الحلّ يبدأ منّا"
    },
    {
     "en": "Reading a long text for detail.",
@@ -226,7 +226,7 @@
      {
       "n": 1,
       "answer": "volunteer",
-      "why_ar": "volunteer: من يتطوع للعمل بلا مال، والدليل الجملة التي فيها help بلا مقابل."
+      "why_ar": "volunteer: من يتطوع للعمل دون أجر، والدليل الجملة التي فيها help بلا مقابل."
      },
      {
       "n": 2,
@@ -313,7 +313,7 @@
    "has_passage": true,
    "source_printed_page": "86",
    "note_ar": "نص القراية هو نصّ «Please keep the rivers clean» في ص86.",
-   "method_ar": "mp3 للنصّ بأربع فقرات، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "method_ar": "mp3 للنصّ بأربع فقرات، ويُشار إليه بـ audio.url في JSON. لا يُولَّد الآن.",
    "reading_text": [
     "Many countries in Africa, despite the large rivers, are unable to provide drinking water for most of their people. In addition, there are a lot fewer fish than there were before.",
     "Many rivers are polluted with sewage, rubbish and industrial waste. Millions of tons of waste go into the rivers and streams every year. This destroys the natural habitats of the wildlife and damages our beautiful rivers. It also causes huge damage to health.",

@@ -46,10 +46,10 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يقول رايو: I liked it / I didn't like it",
+   "يقول رأيه: I liked it / I didn't like it",
    "يسأل What did you think of it? ويجاوب",
    "يستعمل it بدل الاسم المكرر",
-   "يفرّق بين very (هلبا) و too (هلبا أكثر من اللازم)"
+   "يفرّق بين very (كثيرًا) و too (كثيرًا أكثر من اللازم)"
   ],
   "vocabulary": [
    {
@@ -113,7 +113,7 @@
    },
    {
     "point": "I didn't like it",
-    "explain_ar": "التعريف: نفي الرأي في الماضي يُصاغ بـdidn't ثم like والفعل الأساسي. الصيغة: I didn't like + الاسم أو it. أمثلة: «I didn't like it» (لم يعجبني)، و«I didn't like the film» (لم يعجبني الفيلم)، و«What did you think of it? — I didn't like it» (ما رأيك فيه؟ لم يعجبني). ملاحظة: like بعد didn't تبقى أساسية بلا ed، وهذا هو الخطأ الأشيع في هذا الدرس. خطأ شائع: «I didn't liked it»؛ والصواب «I didn't like it»."
+    "explain_ar": "التعريف: نفي الرأي في الماضي يُصاغ بـdidn't ثم like والفعل الأساسي. الصيغة: I didn't like + الاسم أو it. أمثلة: «I didn't like it» (لم يعجبني)، و«I didn't like the film» (لم يعجبني الفيلم)، و«What did you think of it? — I didn't like it» (ما رأيك فيه؟ لم يعجبني). ملاحظة: like بعد didn't تبقى أساسية بدون ed، وهذا هو الخطأ الأشيع في هذا الدرس. خطأ شائع: «I didn't liked it»؛ والصواب «I didn't like it»."
    }
   ],
   "explain": [
@@ -146,7 +146,7 @@
     "exercise": "B",
     "printed_page": 57,
     "instruction": "Look at the blue words. What do they mean?",
-    "answers_ar": "الكلمات الزرقاء = it. معناها «هو/هي» للحوايج والأشياء: تعوّض الاسم اللي تحكى عليه.",
+    "answers_ar": "الكلمات الزرقاء = it. معناها «هو/هي» للأشياء: تعوّض الاسم الذي يُتحدَّث عنه.",
     "why_ar": "الكلمات الزرقاء هي it، ومعناها «هو» أو «هي» للأشياء. ولماذا نحتاجها؟ لأن التكرار يطيل الكلام، وit تجعل الجملة قصيرة."
    },
    {
@@ -160,7 +160,7 @@
     "exercise": "Look!",
     "printed_page": 57,
     "instruction": "very sweet / too sweet",
-    "answers_ar": "very sweet = حلو هلبا (ومليح). too sweet = حلو هلبا أكثر من اللازم (ما ينوكلش).",
+    "answers_ar": "very sweet = حلو كثيرًا (ومليح). too sweet = حلو كثيرًا أكثر من اللازم (لا يُؤكل).",
     "why_ar": "very sweet أي «حلو جدًا» وهو مدح، وtoo sweet أي «حلو أكثر من اللازم» فلا يُستساغ. ولماذا الفرق؟ لأن too تفيد الزيادة الضارة، وvery تقوّي الصفة فقط."
    }
   ],
@@ -231,7 +231,7 @@
       "why_ar": "My sister and I أي أنا وشخص آخر، فنأخذ We."
      }
     ],
-    "why_ar": "نستبدل الأسماء المكررة بالضمائر: They وHe وIt وShe. ولماذا؟ لأن الضمير يعوض الاسم، فتبقى الجملة مفهومة بلا تكرار."
+    "why_ar": "نستبدل الأسماء المكررة بالضمائر: They وHe وIt وShe. ولماذا؟ لأن الضمير يعوض الاسم، فتبقى الجملة مفهومة بدون تكرار."
    }
   ],
   "images": [
@@ -294,8 +294,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {

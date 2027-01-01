@@ -43,7 +43,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يقرا الساعة بالإنجليزي ويقول الوقت: 7.30 = seven thirty / half past seven",
+   "يقرأ الساعة بالإنجليزي ويقول الوقت: 7.30 = seven thirty / half past seven",
    "يربط كل صورة بوقتها ويكتب جملة كاملة عن يوم عائشة",
    "يستعمل get up / go to school / have lunch / have dinner / do homework مع الوقت",
    "يوصف يومه هو بجمل بسيطة"
@@ -119,7 +119,7 @@
     "exercise": "A",
     "printed_page": 8,
     "instruction": "Read the sentences about Aisha's day. Make more sentences.",
-    "answers_ar": "1 Aisha starts school at 7.30. — 2 Aisha goes home at 1.15. — 3 (بلا جملة مطبوعة) Aisha has lunch at 1.30. — 4 Aisha listens to music at 3.15. — 5 Aisha goes shopping at 4.45. — 6 (بلا جملة) Aisha plays table tennis at 6.15. — 7 (بلا جملة) Aisha has dinner at 7.45. — 8 Aisha does her homework at 8.30.",
+    "answers_ar": "1 Aisha starts school at 7.30. — 2 Aisha goes home at 1.15. — 3 (بدون جملة مطبوعة) Aisha has lunch at 1.30. — 4 Aisha listens to music at 3.15. — 5 Aisha goes shopping at 4.45. — 6 (بدون جملة) Aisha plays table tennis at 6.15. — 7 (بدون جملة) Aisha has dinner at 7.45. — 8 Aisha does her homework at 8.30.",
     "audio_needed": false,
     "verify_note_ar": "الوقت في الصور الثلاث الناقصة مقروء من الساعة نفسها بدقة 600dpi (1 يناير 2027): 1.30 و 6.15 و 7.45 (ساعة التنس اتعاودت بزاوية أعلى وقرار محمد 1 يناير 2027: 6.15). الجملة نفسها نموذج — الطالب يكتب فعله.",
     "why_ar": "عائشة بنت، فهي she. والقاعدة: he/she/it ثم الفعل ثم s، ولهذا تأتي starts وgoes وhas وlistens وplays وdoes. ولماذا زدنا es في goes وdoes؟ لأن الفعل المنتهي بـo يأخذ es. والوقت يُكتب كما هو مرسوم."
@@ -128,9 +128,9 @@
     "exercise": "B",
     "printed_page": 8,
     "instruction": "Now talk about your day.",
-    "answers_ar": "تمرين كلام شخصي: I get up at … / I go to school at … / I have lunch at … / I do my homework at … . ما فيهوش جواب ثابت.",
+    "answers_ar": "تمرين كلام شخصي: I get up at … / I go to school at … / I have lunch at … / I do my homework at … . لا يحتوي على جواب ثابت.",
     "audio_needed": false,
-    "why_ar": "الآن الدور على الطالب: I ثم الفعل بلا s ثم at ثم الساعة. ولماذا بلا s؟ لأن I ليست he ولا she. ولماذا at؟ لأن at تأخذ الساعة المحددة، وin تأخذ الفترة كما في in the morning."
+    "why_ar": "الآن الدور على الطالب: I ثم الفعل بدون s ثم at ثم الساعة. ولماذا بدون s؟ لأن I ليست he ولا she. ولماذا at؟ لأن at تأخذ الساعة المحددة، وin تأخذ الفترة كما في in the morning."
    }
   ],
   "workbook_answers": [
@@ -199,7 +199,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. لا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -242,7 +242,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
   ]
  }

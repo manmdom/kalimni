@@ -92,7 +92,7 @@
    },
    {
     "point": "Can I have …? / Here you are.",
-    "explain_ar": "التعريف: الطلب المهذّب في المتجر يُصاغ بـCan I have…, please؟ ويُجاب عليه Here you are بمعنى «تفضّل». الصيغة: Can I have + الشيء + please؟ والجواب Here you are. أمثلة: «Can I have a chocolate bar and two apples, please? — Here you are» (هل يمكنني الحصول على لوح شوكولاتة وتفاحتين؟ تفضل)، و«How much are the buns? — They're eighty pence each» (كم سعر الكعكات؟ ثمانون بنسًا لكل واحدة). ملاحظة: please تُخفّف الطلب، وeach تعني «لكل واحد». خطأ شائع: «Give me a chocolate» بلا please في هذا الموقف؛ والصواب صيغة الطلب المهذّبة."
+    "explain_ar": "التعريف: الطلب المهذّب في المتجر يُصاغ بـCan I have…, please؟ ويُجاب عليه Here you are بمعنى «تفضّل». الصيغة: Can I have + الشيء + please؟ والجواب Here you are. أمثلة: «Can I have a chocolate bar and two apples, please? — Here you are» (هل يمكنني الحصول على لوح شوكولاتة وتفاحتين؟ تفضل)، و«How much are the buns? — They're eighty pence each» (كم سعر الكعكات؟ ثمانون بنسًا لكل واحدة). ملاحظة: please تُخفّف الطلب، وeach تعني «لكل واحد». خطأ شائع: «Give me a chocolate» بدون please في هذا الموقف؛ والصواب صيغة الطلب المهذّبة."
    }
   ],
   "explain": [
@@ -201,7 +201,7 @@
     "printed_page": 22,
     "lesson_code": "3.3",
     "instruction": "Listen and write the prices.",
-    "answers_ar": "أربع قطع ملابس (blue trousers, red trousers, green shirt, blue shirt) وفي كارتون فاضي لكل واحدة. التمرين سماع: الأثمان تتكتب من الصوت. ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "answers_ar": "أربع قطع ملابس (blue trousers, red trousers, green shirt, blue shirt) وفي كارتون فاضي لكل واحدة. التمرين سماع: الأثمان تتكتب من الصوت. لا يُحلّ بدون الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
     "why_ar": "تمرين سماع: الأثمان تُكتب من الصوت. ولماذا لا نخمّن؟ لأن الأسعار غير مكتوبة في الصفحة."
    }
@@ -242,8 +242,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -282,13 +282,13 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "workbook_answers B (Listen and write the prices) — تمرين سماع بلا مفتاح ولا صوت.",
+    "workbook_answers B (Listen and write the prices) — تمرين سماع بدون مفتاح ولا صوت.",
     "course_book_answers A (Listen and follow) — الحوار مطبوع في الكتاب، والحل محسوب من أثمانه."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — من قراءة ص23 و22 كصور (1 يناير 2027).",
    "المجموعة 3 في WB A — الحل مبني على نطق CD، وهو الأقل وضوحاً في الصفحة."
   ]

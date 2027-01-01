@@ -43,7 +43,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يفهم حوار العائلة لما الأم مريضة والأب ماشي بيها للمستشفى",
+   "يفهم حوار العائلة لما الأم مريضة والأب ليس بيها للمستشفى",
    "يستعمل I'll + فعل للوعد والمساعدة: I'll sweep the floor",
    "يوزّع شغل البيت على أفراد العائلة",
    "يستعمل Can someone …? ويردّ بـ I'll do it."
@@ -114,7 +114,7 @@
    },
    {
     "point": "الأمر في البيت",
-    "explain_ar": "التعريف: الأمر المباشر في البيت يُصاغ بالفعل الأساسي، وهو أقوى من I'll لأنه طلب لا وعد. الصيغة: الفعل الأساسي + بقية الجملة. أمثلة: «Tidy your bedroom!» (رتّب غرفة نومك)، و«Wash the dishes!» (اغسل الأطباق). ملاحظة: I'll وعد من المتكلم، والأمر طلب إلى المخاطَب، فاختيار أحدهما يغيّر من يُنفّذ الفعل. خطأ شائع: «You tidy your bedroom!» بوصفها أمرًا؛ والصواب «Tidy your bedroom!» بلا فاعل."
+    "explain_ar": "التعريف: الأمر المباشر في البيت يُصاغ بالفعل الأساسي، وهو أقوى من I'll لأنه طلب لا وعد. الصيغة: الفعل الأساسي + بقية الجملة. أمثلة: «Tidy your bedroom!» (رتّب غرفة نومك)، و«Wash the dishes!» (اغسل الأطباق). ملاحظة: I'll وعد من المتكلم، والأمر طلب إلى المخاطَب، فاختيار أحدهما يغيّر من يُنفّذ الفعل. خطأ شائع: «You tidy your bedroom!» بوصفها أمرًا؛ والصواب «Tidy your bedroom!» بدون فاعل."
    }
   ],
   "explain": [
@@ -139,7 +139,7 @@
     "exercise": "A",
     "printed_page": 68,
     "instruction": "Read and listen.",
-    "answers_ar": "الحوار: الأب ماشي بالأم للمستشفى · سلوى: I'll make lunch and clean the kitchen · عائشة: I'll sweep the floor · ناصر يبي يمشي معاهم · سلوى تقول لناصر: I'll look after you, Naser. We'll water the plants · الأب: And tidy your bedroom! ويسأل: Can someone answer the phone? — عائشة تجاوب: I'll do it.",
+    "answers_ar": "الحوار: الأب ذاهب بالأم إلى المستشفى · سلوى: I'll make lunch and clean the kitchen · عائشة: I'll sweep the floor · ناصر يريد أن يذهب معهم · سلوى تقول لناصر: I'll look after you, Naser. We'll water the plants · الأب: And tidy your bedroom! ويسأل: Can someone answer the phone? — عائشة تجيب: I'll do it.",
     "why_ar": "الحوار: سلوى تقول «I'll make lunch»، وعائشة تقول «I'll sweep the floor». ولماذا I'll؟ لأنها عرض لفعل شيء الآن: I will تصير I'll، وتُستعمل في المساعدة.",
     "audio_needed": false
    },
@@ -209,8 +209,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -259,8 +259,8 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "8.8 واجب A — tidy → tidied وmake → made انكتبو على القاعدة المعروفة، والكتاب عاطي sweep → swept كمثال بس.",
-    "8.8 — كتاب الواجب ص65 يحيل لـ«Course Book page 72»، والحوار في نسختنا ص68: فرق ترقيم بين الطبعات، ما نخمّنوش أي واحدة الصح."
+    "8.8 واجب A — tidy → tidied وmake → made كُتبت على القاعدة المعروفة، والكتاب أعطى sweep → swept كمثال فقط.",
+    "8.8 — كتاب الواجب ص65 يحيل لـ«Course Book page 72»، والحوار في نسختنا ص68: فرق ترقيم بين الطبعات، لا نخمّن أي واحدة الصح."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
@@ -268,7 +268,7 @@
    "objectives/explain — صياغة الكاتب.",
    "course_book_answers — من ص68 كصورة (1 يناير 2027).",
    "workbook_answers — ص64.",
-   "تصحيح 1 يناير 2027: صفحة الواجب الخاصة بـ8.8 هي 65 (مش 64)، و8.7 واجب B و C في ص64."
+   "تصحيح 1 يناير 2027: صفحة الواجب الخاصة بـ8.8 هي 65 (ليس 64)، و8.7 واجب B و C في ص64."
   ]
  }
 }

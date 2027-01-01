@@ -46,7 +46,7 @@
   },
   "has_reading_passage": true,
   "objectives_ar": [
-   "يقرا دعوة عيد ميلاد ويستخرج منها اليوم والساعة والمكان",
+   "يقرأ دعوة عيد ميلاد ويستخرج منها اليوم والساعة والمكان",
    "يجاوب على أسئلة What day / What time / Where من النص",
    "يستعمل to و on و at في مكانهم الصح: come to my party · at my house · on Thursday · at five o'clock",
    "يرتّب كلمات مبعثرة ويكتب سؤال صحيح، ويكتب دعوة قصيرة بنفسه"
@@ -141,7 +141,7 @@
    },
    {
     "point": "does في السؤال",
-    "explain_ar": "التعريف: في السؤال عن he أو she أو it يأتي does ثم الفعل الأساسي بلا s. الصيغة: What time does it start؟ — It starts at four. أمثلة: «What time does it start? — It starts at four» (في أي ساعة تبدأ؟ تبدأ في الرابعة)، و«What time does the party finish? — It finishes at seven» (في أي ساعة تنتهي؟ في السابعة). ملاحظة: does تحمل علامة المفرد الغائب، فيعود الفعل أساسيًا، وهذه القاعدة سبقت في 2.3. خطأ شائع: «What time does it starts?»؛ والصواب «start»."
+    "explain_ar": "التعريف: في السؤال عن he أو she أو it يأتي does ثم الفعل الأساسي بدون s. الصيغة: What time does it start؟ — It starts at four. أمثلة: «What time does it start? — It starts at four» (في أي ساعة تبدأ؟ تبدأ في الرابعة)، و«What time does the party finish? — It finishes at seven» (في أي ساعة تنتهي؟ في السابعة). ملاحظة: does تحمل علامة المفرد الغائب، فيعود الفعل أساسيًا، وهذه القاعدة سبقت في 2.3. خطأ شائع: «What time does it starts?»؛ والصواب «start»."
    },
    {
     "point": "it في الحفلة",
@@ -175,7 +175,7 @@
     "exercise": "A",
     "printed_page": 70,
     "instruction": "Look at the questions. Then read and answer.",
-    "answers_ar": "نقرا الأسئلة الأربعة قبل الدعوة، وبعدين نقرا ونطابق: كل سؤال جوابو في الدعوة.",
+    "answers_ar": "نقرأ الأسئلة الأربعة قبل الدعوة، وبعدين نقرأ ونطابق: كل سؤال جوابه في الدعوة.",
     "why_ar": "نقرأ الأسئلة الأربعة قبل الدعوة. ولماذا؟ لأن من يعرف ما يبحث عنه يجد الجواب بسرعة.",
     "audio_needed": false
    },
@@ -262,7 +262,7 @@
   "reading_audio": {
    "has_passage": true,
    "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -303,7 +303,7 @@
      "is"
     ],
     "answer": "does",
-    "why_ar": "مع it نستعمل does والفعل بلا s."
+    "why_ar": "مع it نستعمل does والفعل بدون s."
    }
   ],
   "meta": {
@@ -311,7 +311,7 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "9.2 WB C — تمرين كتابة حرّة؛ النموذج اللي كتبناه اقتراح مش جواب الكتاب."
+    "9.2 WB C — تمرين كتابة حرّة؛ النموذج الذي كتبناه اقتراح وليس جواب الكتاب."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },

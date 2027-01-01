@@ -55,7 +55,7 @@
    "يسمّي الهدايا: doll, toys, box of paints, scarf, belt, book, chess game, notebook, sandals, jumper, socks",
    "يقترح بـ How about …? ويرفض بسبب: It's too expensive. / He doesn't like painting.",
    "يفرّق بين a و a pair of: a belt / a pair of socks / a pair of sandals",
-   "يوصف شنو في واجهة المحل وين مكان كل حاجة"
+   "يوصف ما في واجهة المحل أين مكان كل شيء"
   ],
   "vocabulary": [
    {
@@ -172,7 +172,7 @@
    },
    {
     "point": "doesn't like / doesn't play with",
-    "explain_ar": "التعريف: نفي المضارع البسيط مع he وshe وit يُصاغ بـdoesn't ثم الفعل الأساسي. الصيغة: doesn't + like/play with + الاسم. أمثلة: «She doesn't like it» (هي لا تحبه)، و«He doesn't play with toys» (هو لا يلعب بالألعاب). ملاحظة: doesn't تحمل علامة الفاعل، فيعود الفعل أساسيًا بلا s. خطأ شائع: «He doesn't plays with toys»؛ والصواب «doesn't play»."
+    "explain_ar": "التعريف: نفي المضارع البسيط مع he وshe وit يُصاغ بـdoesn't ثم الفعل الأساسي. الصيغة: doesn't + like/play with + الاسم. أمثلة: «She doesn't like it» (هي لا تحبه)، و«He doesn't play with toys» (هو لا يلعب بالألعاب). ملاحظة: doesn't تحمل علامة الفاعل، فيعود الفعل أساسيًا بدون s. خطأ شائع: «He doesn't plays with toys»؛ والصواب «doesn't play»."
    }
   ],
   "explain": [
@@ -210,7 +210,7 @@
     "exercise": "B",
     "printed_page": 72,
     "instruction": "Find these things.",
-    "answers_ar": "الحوايج في الصندوق: a doll (عروسة في الخزانة الأولى) · toys (اللعب في الخزانة الأولى) · a box of paints (علبة الألوان في الخزانة الوسطى) · a scarf (الشال في الخزانة الثالثة) · a belt (الحزام في الخزانة الثالثة) · a book (كتاب/كنّاش في الخزانة الوسطى) · a chess game (الشطرنج في الخزانة الأولى) · a notebook (كنّاش في الخزانة الوسطى) · sandals (الصندل في الخزانة الثالثة).",
+    "answers_ar": "الأشياء في الصندوق: a doll (عروسة في الخزانة الأولى) · toys (اللعب في الخزانة الأولى) · a box of paints (علبة الألوان في الخزانة الوسطى) · a scarf (الشال في الخزانة الثالثة) · a belt (الحزام في الخزانة الثالثة) · a book (كتاب/كنّاش في الخزانة الوسطى) · a chess game (الشطرنج في الخزانة الأولى) · a notebook (كنّاش في الخزانة الوسطى) · sandals (الصندل في الخزانة الثالثة).",
     "why_ar": "نجد الأشياء في الخزائن: a doll في الأولى، وa box of paints في الوسطى، وa scarf في الثالثة. ولماذا من الصورة؟ لأن كل شيء في موضعه، والصورة هي الدليل.",
     "audio_needed": false
    }
@@ -289,7 +289,7 @@
   "reading_audio": {
    "has_passage": true,
    "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -330,7 +330,7 @@
      "isn't"
     ],
     "answer": "doesn't",
-    "why_ar": "مع she نستعمل doesn't والفعل بلا s."
+    "why_ar": "مع she نستعمل doesn't والفعل بدون s."
    }
   ],
   "meta": {
@@ -338,8 +338,8 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "9.4 CB C — سماع بلا صوت رسمي؛ النص مطبوع كامل فالحل من النص.",
-    "9.4 CB D — تدريب حرّ بلا جواب ثابت.",
+    "9.4 CB C — سماع بدون صوت رسمي؛ النص مطبوع كامل فالحل من النص.",
+    "9.4 CB D — تدريب حرّ بدون جواب ثابت.",
     "9.4 WB A — الصور أبيض وأسود صغيرة؛ الأسماء انقروا من الصندوق وشكل الصورة."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."

@@ -192,7 +192,7 @@
     "answers_ar": "1 sweep the floor · 2 tidy your bedroom · 3 wash the dishes · 4 answer the telephone · 5 water the plants · 6 clean the kitchen · 7 look after the baby · 8 make lunch.",
     "why_ar": "نختار الفعل الصحيح: sweep the floor وwash the dishes. ولماذا؟ لأن لكل غرض فعلًا واحدًا يأتي معه عادة.",
     "audio_needed": false,
-    "verify_note_ar": "الكتاب مطبوع فيه «telephone» بلا the في بند 4؛ كتبنا الصيغة القياسية answer the telephone."
+    "verify_note_ar": "الكتاب مطبوع فيه «telephone» بدون the في بند 4؛ كتبنا الصيغة القياسية answer the telephone."
    },
    {
     "exercise": "B",
@@ -257,8 +257,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -307,7 +307,7 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "8.7 WB C — الجدول جواب شخصي للطالب، ما انحلّش بجواب ثابت."
+    "8.7 WB C — الجدول جواب شخصي للطالب، لم يُحلّ بجواب ثابت."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },

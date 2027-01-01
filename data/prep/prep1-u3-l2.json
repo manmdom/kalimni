@@ -44,9 +44,9 @@
   "has_reading_passage": false,
   "objectives_ar": [
    "يسأل How much is/are …? ويجاوب بالثمن",
-   "يقرا الأرقام الكبيرة (101، 200، 5½)",
+   "يقرأ الأرقام الكبيرة (101، 200، 5½)",
    "يعرف إن LD = دينار ليبي",
-   "يفرّق بين is (حاجة وحدة) و are (زوز ولا أكثر)"
+   "يفرّق بين is (شيء وحدة) و are (اثنان أو أكثر)"
   ],
   "vocabulary": [
    {
@@ -119,7 +119,7 @@
     "exercise": "A",
     "printed_page": 22,
     "instruction": "Listen and identify the numbers you hear.",
-    "answers_ar": "الأرقام المطبوعة: 173، 258، 369، 428، 7½، 9½. التمرين سماع: الطالب يسمع ويحدّد أي رقم سمع. ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "answers_ar": "الأرقام المطبوعة: 173، 258، 369، 428، 7½، 9½. التمرين سماع: الطالب يسمع ويحدّد أي رقم سمع. لا يُحلّ بدون الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
     "why_ar": "تمرين سماع: نسمع الرقم ونختاره من المطبوع (173 و258 و369 و428 و7½ و9½). ولماذا لا نجيب؟ لأن الصوت هو الذي يذكر الرقم، وهو غير متوفر."
    },
@@ -129,7 +129,7 @@
     "instruction": "Say the numbers.",
     "answers_ar": "Look!: 101 = a hundred and one، 200 = two hundred، 5½ = five and a half. ونفس الشي: 173 = a hundred and seventy-three، 258 = two hundred and fifty-eight، 369 = three hundred and sixty-nine، 428 = four hundred and twenty-eight، 7½ = seven and a half، 9½ = nine and a half.",
     "audio_needed": false,
-    "why_ar": "فوق المئة نقول a hundred ثم and ثم الباقي، كما في a hundred and seventy-three. ولماذا and؟ لأنها تفصل المئة عن الباقي. و200 تُقال two hundred بلا and لأن لا باقي بعدها. والنصف يُقال and a half، كما في five and a half."
+    "why_ar": "فوق المئة نقول a hundred ثم and ثم الباقي، كما في a hundred and seventy-three. ولماذا and؟ لأنها تفصل المئة عن الباقي. و200 تُقال two hundred بدون and لأن لا باقي بعدها. والنصف يُقال and a half، كما في five and a half."
    },
    {
     "exercise": "C",
@@ -216,8 +216,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -256,13 +256,13 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "course_book_answers A (Listen and identify) — تمرين سماع بلا مفتاح ولا صوت رسمي.",
-    "workbook_answers A — الأثمان من الصورة، بس ما فيهاش مفتاح مطبوع؛ الحل محسوب من الكارتونات."
+    "course_book_answers A (Listen and identify) — تمرين سماع بدون مفتاح ولا صوت رسمي.",
+    "workbook_answers A — الأثمان من الصورة، لكن لا يوجد فيها مفتاح مطبوع؛ الحل محسوب من الكارتونات."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — من قراءة ص22 و21 كصور (1 يناير 2027)."
   ]
  }

@@ -45,7 +45,7 @@
   "objectives_ar": [
    "يسمّي أماكن في المدينة: bookshop, toyshop, cinema, bank, café, supermarket, block of flats, car park",
    "يوصف مكان محل بالنسبة لمحل ثاني: next to / opposite / between / behind / in front of",
-   "يقرا جملة ويصحّحها إذا كانت غلط حسب الصورة",
+   "يقرأ جملة ويصحّحها إذا كانت خطأ حسب الصورة",
    "يسأل Where's the …? ويجاوب It's next to …"
   ],
   "vocabulary": [
@@ -113,7 +113,7 @@
    },
    {
     "point": "next to / opposite / between / behind / in front of",
-    "explain_ar": "التعريف: هذه حروف ومجموعات تُحدّد موضع محل بالنسبة لمحل آخر. الصيغة: next to (بجانب)، opposite (في الجهة المقابلة)، between (بين اثنين)، behind (خلف)، in front of (أمام). أمثلة: «The cinema is next to the supermarket» (السينما بجانب المتجر الكبير)، و«The bank is opposite the café» (المصرف مقابل المقهى)، و«The café is between the bank and the bookshop» (المقهى بين المصرف والمكتبة). ملاحظة: in front of ثلاث كلمات وتأتي كاملة، وbetween تحتاج طرفين. خطأ شائع: «opposite of the café»؛ والصواب «opposite the café» بلا of."
+    "explain_ar": "التعريف: هذه حروف ومجموعات تُحدّد موضع محل بالنسبة لمحل آخر. الصيغة: next to (بجانب)، opposite (في الجهة المقابلة)، between (بين اثنين)، behind (خلف)، in front of (أمام). أمثلة: «The cinema is next to the supermarket» (السينما بجانب المتجر الكبير)، و«The bank is opposite the café» (المصرف مقابل المقهى)، و«The café is between the bank and the bookshop» (المقهى بين المصرف والمكتبة). ملاحظة: in front of ثلاث كلمات وتأتي كاملة، وbetween تحتاج طرفين. خطأ شائع: «opposite of the café»؛ والصواب «opposite the café» بدون of."
    },
    {
     "point": "التصحيح",
@@ -176,9 +176,9 @@
     "exercise": "B",
     "printed_page": 31,
     "instruction": "Look at the picture. Try to remember where things are.",
-    "answers_ar": "تمرين حفظ: الطالب يغطّي الصورة ويحاول يتذكّر أماكن المحلات. ما فيهوش كتابة.",
+    "answers_ar": "تمرين حفظ: الطالب يغطّي الصورة ويحاول يتذكّر أماكن المحلات. لا يحتوي على كتابة.",
     "audio_needed": false,
-    "why_ar": "تمرين حفظ: نغطي الصورة ونتذكر مواضع المتاجر. ولماذا؟ لأن من يعرف المواضع بلا نظر يستطيع أن يسأل ويجيب بسرعة."
+    "why_ar": "تمرين حفظ: نغطي الصورة ونتذكر مواضع المتاجر. ولماذا؟ لأن من يعرف المواضع بدون نظر يستطيع أن يسأل ويجيب بسرعة."
    },
    {
     "exercise": "C",
@@ -195,8 +195,8 @@
     "printed_page": 29,
     "lesson_code": "4.3",
     "instruction": "Listen to Aisha talking about her new home. Tick the things she says about it.",
-    "answers_ar": "غير متوفر — تمرين سماع وما فيهاش صوت رسمي لأولى إعدادي.",
-    "verify_note_ar": "ما نخمّنوش علامات ✔. الحل يحتاج التسجيل الرسمي، وهو غير موجود (لا Teacher Book ولا Transcripts ولا audio لأولى إعدادي).",
+    "answers_ar": "غير متوفر — تمرين سماع ولا يوجد فيها صوت رسمي لأولى إعدادي.",
+    "verify_note_ar": "لا نخمّن علامات ✔. الحل يحتاج التسجيل الرسمي، وهو غير موجود (لا Teacher Book ولا Transcripts ولا audio لأولى إعدادي).",
     "audio_needed": true,
     "unverified": true,
     "why_ar": "تمرين سماع: نسمع عائشة وما تقوله عن بيتها الجديد. ولماذا لا نخمّن؟ لأن الكلام في الصوت لا في الصفحة."
@@ -206,7 +206,7 @@
     "printed_page": 29,
     "lesson_code": "4.3",
     "instruction": "Use your answers to complete Aisha's description.",
-    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والتكملة مبنية على علامات تمرين A — ما نكملوش بالتخمين.",
+    "answers_ar": "تمرين سماع: الصوت غير متوفر معانا، والتكملة مبنية على علامات تمرين A — لا نكمل بالتخمين.",
     "verify_note_ar": "الفراغات (1)–(9) كلها من محتوى التسجيل. لو توفّر الصوت نكملوها فوراً. هيكل النص: Our new house is (1) … . There's a (2) … opposite our house. Our house has (3) … bedrooms. My bedroom is (4) … and it's got a (5) … window. There's a (6) … . I've got lots of books (7) … . I sit (8) … to read. I do my homework (9) … .",
     "unverified": true,
     "why_ar": "التكملة مبنية على علامات تمرين A. ولماذا لا نكملها؟ لأن ما لم نسمعه لا نعرفه، والتخمين يوقع الطالب في الخطأ."
@@ -265,8 +265,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -315,15 +315,15 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "workbook_answers A و B — تمرين سماع بلا صوت رسمي: ما انحلّوش، والتخمين ممنوع (قرار محمد).",
-    "ما فيهاش Transcripts ولا Teacher Book لأولى إعدادي، فحل A/B يتوقّف على توفير التسجيل."
+    "workbook_answers A و B — تمرين سماع بدون صوت رسمي: لم تُحلّ، والتخمين ممنوع (قرار محمد).",
+    "لا توجد فيها Transcripts ولا Teacher Book لأولى إعدادي، فحل A/B يتوقّف على توفير التسجيل."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
    "objectives_ar وexplain — صياغة الكاتب.",
    "course_book_answers — من قراءة ص31 كصورة (1 يناير 2027)؛ الجمل الغلط 2 و5 و6 متحققة من الرسمة.",
-   "workbook B — حطّينا هيكل النص كامل بالفراغات باش يبان شنو ناقص بالضبط."
+   "workbook B — وضعنا هيكل النص كامل بالفراغات لكي يتبيّن ما هو ناقص بالضبط."
   ]
  }
 }

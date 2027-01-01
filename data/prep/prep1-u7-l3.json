@@ -46,7 +46,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يفرّق بين العادة (حاضر) والحدث اللي فات (ماضي)",
+   "يفرّق بين العادة (الحاضر) والحدث الماضي",
    "يعرف أفعال شاذة: drink/drank، do/did، have/had، buy/bought، go/went، drive/drove",
    "يسأل What does he …? / What did he …?",
    "يكتب الفعل في الماضي ويكمّل بيه جمل"
@@ -120,7 +120,7 @@
    },
    {
     "point": "السؤال",
-    "explain_ar": "التعريف: الفرق بين سؤال الحاضر وسؤال الماضي هو الفعل المساعد وحده. الصيغة: What does he + الفعل الأساسي؟ (حاضر)، وWhat did he + الفعل الأساسي؟ (ماضي). أمثلة: «What does Ali drink in the morning?» (ماذا يشرب علي في الصباح؟)، و«What did he drink this morning?» (ماذا شرب هذا الصباح؟). ملاحظة: does للحاضر وdid للماضي، والفعل بعد كليهما أساسي بلا s وبلا ed. خطأ شائع: «What did he drank?»؛ والصواب «What did he drink؟»."
+    "explain_ar": "التعريف: الفرق بين سؤال الحاضر وسؤال الماضي هو الفعل المساعد وحده. الصيغة: What does he + الفعل الأساسي؟ (حاضر)، وWhat did he + الفعل الأساسي؟ (ماضي). أمثلة: «What does Ali drink in the morning?» (ماذا يشرب علي في الصباح؟)، و«What did he drink this morning?» (ماذا شرب هذا الصباح؟). ملاحظة: does للحاضر وdid للماضي، والفعل بعد كليهما أساسي بدون s وبلا ed. خطأ شائع: «What did he drank?»؛ والصواب «What did he drink؟»."
    }
   ],
   "explain": [
@@ -172,7 +172,7 @@
      {
       "n": "drink / morning",
       "answer": "What does Ali drink in the morning? / What did he drink this morning?",
-      "why_ar": "الحاضر بـdoes ثم فعل بلا s، والماضي بـdid ثم فعل بلا ed."
+      "why_ar": "الحاضر بـdoes ثم فعل بدون s، والماضي بـdid ثم فعل بدون ed."
      },
      {
       "n": "do / evening",
@@ -353,8 +353,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {

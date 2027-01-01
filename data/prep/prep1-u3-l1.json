@@ -44,7 +44,7 @@
   "has_reading_passage": false,
   "objectives_ar": [
    "ينطق الأرقام 10، 20، 30 … 100 صح",
-   "يقرا عملية جمع بالإنجليزي: fifteen plus seven equals twenty-two",
+   "يقرأ عملية جمع بالإنجليزي: fifteen plus seven equals twenty-two",
    "يعرف العملية الصحيحة من الغلط ويصحّحها",
    "يوصّل الرقم بالكلمة المكتوبة"
   ],
@@ -109,7 +109,7 @@
   "grammar": [
    {
     "point": "الأرقام 10 … 100",
-    "explain_ar": "سبق في الدرس السابق (2.8) أن ترتيب السؤال يبدأ بأداة الاستفهام، وهنا نبدأ وحدة الأرقام. التعريف: أسماء العشرات تُبنى على جذر ثم -ty، وبعضها يُكتب بشكل لا يُقاس عليه. الصيغة: ten وtwenty وthirty وforty وfifty وsixty وseventy وeighty وninety وa hundred. أمثلة: «There are thirty students in the class» (في الصف ثلاثون طالبًا)، و«My father is forty years old» (والدي عمره أربعون عامًا). ملاحظة: forty بلا u، وfifteen وfifty بينهما فرق في النطق والنبر. خطأ شائع: «fourty»؛ والصواب «forty»."
+    "explain_ar": "سبق في الدرس السابق (2.8) أن ترتيب السؤال يبدأ بأداة الاستفهام، وهنا نبدأ وحدة الأرقام. التعريف: أسماء العشرات تُبنى على جذر ثم -ty، وبعضها يُكتب بشكل لا يُقاس عليه. الصيغة: ten وtwenty وthirty وforty وfifty وsixty وseventy وeighty وninety وa hundred. أمثلة: «There are thirty students in the class» (في الصف ثلاثون طالبًا)، و«My father is forty years old» (والدي عمره أربعون عامًا). ملاحظة: forty بدون u، وfifteen وfifty بينهما فرق في النطق والنبر. خطأ شائع: «fourty»؛ والصواب «forty»."
    },
    {
     "point": "قراية الجمع: plus / equals",
@@ -135,7 +135,7 @@
     "instruction": "Say the numbers. Practise the correct pronunciation.",
     "answers_ar": "صورة عدّاد سرعة فيه الأرقام 0، 10، 20 … 100. الطالب ينطقهم من الصندوق: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred.",
     "audio_needed": true,
-    "why_ar": "العشرات كلها تنتهي بـty: twenty وthirty وforty وfifty. ولماذا forty بلا u؟ لأن four فيها u وforty تُحذف منها، وهذا خطأ شائع في الكتابة. و100 تُقال a hundred، ولا نقول one hundred في الكلام العادي."
+    "why_ar": "العشرات كلها تنتهي بـty: twenty وthirty وforty وfifty. ولماذا forty بدون u؟ لأن four فيها u وforty تُحذف منها، وهذا خطأ شائع في الكتابة. و100 تُقال a hundred، ولا نقول one hundred في الكلام العادي."
    },
    {
     "exercise": "B",
@@ -236,7 +236,7 @@
       "answer": "e"
      }
     ],
-    "why_ar": "نصل كل رقم بالصورة التي فيه، ونكتب الرقم في المربع تحتها. ولماذا نبدأ من الرقم؟ لأن التمرين يربط الرقم بكلمته المنطوقة، والصورة هي الدليل. والأرقام من 13 إلى 20 تتكرر بعد ذلك في الأسعار والتواريخ."
+    "why_ar": "نصل كل رقم بالصورة التي يظهر فيها، ونكتب الرقم في المربع تحتها. ولماذا نبدأ من الرقم؟ لأن التمرين يربط الرقم بكلمته المنطوقة، والصورة هي الدليل. والأرقام من 13 إلى 20 تتكرر بعد ذلك في الأسعار والتواريخ."
    },
    {
     "exercise": "B",
@@ -316,8 +316,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -338,7 +338,7 @@
      "Four"
     ],
     "answer": "Forty",
-    "why_ar": "40 = forty بلا u."
+    "why_ar": "40 = forty بدون u."
    },
    {
     "q_en": "60 + 40 = ?",
@@ -356,12 +356,12 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "workbook_answers A — عدّ النقاط ما انحلّش من السكان (غير واضح في المصدر)؛ التوصيل الكامل يحتاج عدّ من النسخة المطبوعة."
+    "workbook_answers A — عدّ النقاط لم يُحلّ من السكان (غير واضح في المصدر)؛ التوصيل الكامل يحتاج عدّ من النسخة المطبوعة."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers — الحلول من قراءة ص21 كصورة (1 يناير 2027)، والعمليات محسوبة ومتحققة."
   ]
  }

@@ -163,7 +163,7 @@
     "printed_page": 26,
     "instruction": "Tell the class about your partner.",
     "answers_ar": "نموذج: Anna likes playing table tennis, but she doesn't like playing computer games. — الطالب يحكي على صاحبه بـ likes / doesn't like.",
-    "why_ar": "نحكي عن صاحبنا: «Anna likes playing table tennis, but she doesn't like playing computer games». ولماذا likes فيها s؟ لأن Anna تعني she. ولماذا doesn't like بلا s؟ لأن الـs انتقلت إلى doesn't."
+    "why_ar": "نحكي عن صاحبنا: «Anna likes playing table tennis, but she doesn't like playing computer games». ولماذا likes فيها s؟ لأن Anna تعني she. ولماذا doesn't like بدون s؟ لأن الـs انتقلت إلى doesn't."
    }
   ],
   "workbook_answers": [
@@ -217,7 +217,7 @@
     "printed_page": 25,
     "lesson_code": "3.6",
     "instruction": "Read the sentences. Then write sentences about yourself using the same pattern.",
-    "answers_ar": "Look!: I like swimming, painting pictures and speaking English. / I don't like singing songs, making cakes or playing tennis. تمرين كتابة شخصية: الطالب يكتب شن يحب وشن ما يحبش. نموذج: I like playing football and reading. I don't like shopping or cooking.",
+    "answers_ar": "Look!: I like swimming, painting pictures and speaking English. / I don't like singing songs, making cakes or playing tennis. تمرين كتابة شخصية: الطالب يكتب ما يحب وما لا يحب. نموذج: I like playing football and reading. I don't like shopping or cooking.",
     "why_ar": "نكتب ما نحبه وما لا نحبه: «I like swimming, painting and speaking English». ولماذا and مرة وor مرة؟ لأن and في الجملة المثبتة، وor في المنفية، واستعمال and في النفي خطأ شائع."
    }
   ],
@@ -257,8 +257,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -300,7 +300,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — من قراءة ص26 و24–25 كصور (1 يناير 2027)."
   ]
  }

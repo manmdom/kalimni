@@ -46,7 +46,7 @@
    "يسمّي أماكن: at home · at school · at the doctor's · at the cafe · at the clothes shop · at the cinema",
    "يسأل Where were you yesterday? ويجاوب I was at …",
    "يوصف صورة بجمل كاملة",
-   "يقرا وصف ويكتب الكلمة اللي تناسبو"
+   "يقرأ وصفًا ويكتب الكلمة التي تناسبه"
   ],
   "vocabulary": [
    {
@@ -175,7 +175,7 @@
     "answers_ar": "نموذج: This is a photo of me on the beach with my brothers and friends. Mustafa is wearing a yellow T-shirt and blue shorts. He is playing football. Omar is running next to him. Khalid is on the beach with them. The man is swimming in the sea. Hasan is sitting on the sand and he is drinking orange juice. A girl is sitting next to him. A woman is sitting next to her and she is reading a magazine.",
     "why_ar": "نصف صورة علي بجمل كاملة: Mustafa is wearing ثم He is playing. ولماذا نبدأ بالاسم؟ لأن لكل واحد في الصورة اسمًا، والوصف يتبع الاسم.",
     "audio_needed": false,
-    "verify_note_ar": "الكتاب طلب الخمسة بالاسم بس ما حدّدش منو هو منو في الصورة. الصورة فيها ولدين + راجل عايم + بنت + ست؛ التوزيع في النموذج مقبول ومش مؤكَّد."
+    "verify_note_ar": "الكتاب طلب الخمسة بالاسم لكن ما حدّدش منو هو منو في الصورة. الصورة فيها ولدين + راجل عايم + بنت + ست؛ التوزيع في النموذج مقبول وغير مؤكَّد."
    },
    {
     "exercise": "B",
@@ -223,8 +223,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -257,7 +257,7 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "10.7 CB A وWB A — تدريب حرّ؛ الجواب نموذج مش جواب وحيد."
+    "10.7 CB A وWB A — تدريب حرّ؛ الجواب نموذج وليس جوابًا وحيدًا."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },

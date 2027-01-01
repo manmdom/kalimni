@@ -46,7 +46,7 @@
    "يتعلم يعرّف بنفسه: I'm … / I'm from …",
    "يتعلم يسأل ويجاوب: What's your name? / How old are you? / Where do you live?",
    "يفرق بين my / her / his / our / their",
-   "يقرا الحوار ويطلع منه المعلومات (عمر حسن، عمر نسرين، وين يسكنو)"
+   "يقرأ الحوار ويطلع منه المعلومات (عمر حسن، عمر نسرين، أين يسكنو)"
   ],
   "vocabulary": [
    {
@@ -99,14 +99,14 @@
    },
    {
     "point": "I'm / He's / She's + العمر",
-    "explain_ar": "التعريف: العمر في الإنجليزية يُقال بفعل be وحده، بلا فعل آخر. الصيغة: الفاعل + am/is/are + الرقم، ومع الاختصار «I'm twelve» و«He's nine» و«She's five». أمثلة: «I'm twelve» (عمري اثنا عشر عامًا)، و«His brother Khalid is nine» (أخوه خالد عمره تسع سنوات). ملاحظة: كلمة years old تُحذف في هذا الحوار، وإثباتها صحيح لكنها غير لازمة. وسبق في النقطة السابقة أن الضمير يتبع صاحبه، وهنا نرى أن is تأتي مع he وshe وam مع I. خطأ شائع: «I have twelve years» ترجمةً حرفية من العربية؛ والصواب «I'm twelve»، لأن الإنجليزية تُعبّر عن العمر بـbe لا بـhave."
+    "explain_ar": "التعريف: العمر في الإنجليزية يُقال بفعل be وحده، بدون فعل آخر. الصيغة: الفاعل + am/is/are + الرقم، ومع الاختصار «I'm twelve» و«He's nine» و«She's five». أمثلة: «I'm twelve» (عمري اثنا عشر عامًا)، و«His brother Khalid is nine» (أخوه خالد عمره تسع سنوات). ملاحظة: كلمة years old تُحذف في هذا الحوار، وإثباتها صحيح لكنها غير لازمة. وسبق في النقطة السابقة أن الضمير يتبع صاحبه، وهنا نرى أن is تأتي مع he وshe وam مع I. خطأ شائع: «I have twelve years» ترجمةً حرفية من العربية؛ والصواب «I'm twelve»، لأن الإنجليزية تُعبّر عن العمر بـbe لا بـhave."
    }
   ],
   "explain": [
    {
     "en": "Hello. I'm Hasan. I'm twelve and I'm from Tripoli.",
     "ar_ly": "مرحبًا. أنا حسن. عمري اثنا عشر عامًا وأنا من طرابلس.",
-    "label_ar": "ملخّص من الكاتب (مش نص مطبوع في الكتاب)"
+    "label_ar": "ملخّص من الكاتب (ليس نصًّا مطبوعًا في الكتاب)"
    },
    {
     "en": "The family: sister Nisrin (five), small house, friends Ali (eleven) and Khalid (nine) in a big house opposite.",
@@ -127,7 +127,7 @@
     "exercise": "B",
     "printed_page": 5,
     "instruction": "Listen and follow.",
-    "answers_ar": "أربع بالونات: (1) Hello. I'm Hasan. I'm twelve and I'm from Tripoli. (2) That's my sister. Her name is Nisrin and she's five. (3) This is our house. It's small, but we like it. (4) These are my friends. Ali is eleven and his brother Khalid is nine. Their house is big. It's opposite our house. وتحتها ثلاثة بالونات أسئلة بلا حرف تمرين مستقل (ما فيش تمرين C في الصفحة): What's your name? / How old are you? / Where do you live?",
+    "answers_ar": "أربع بالونات: (1) Hello. I'm Hasan. I'm twelve and I'm from Tripoli. (2) That's my sister. Her name is Nisrin and she's five. (3) This is our house. It's small, but we like it. (4) These are my friends. Ali is eleven and his brother Khalid is nine. Their house is big. It's opposite our house. وتحتها ثلاثة بالونات أسئلة بدون حرف تمرين مستقل (لا يوجد تمرين C في الصفحة): What's your name? / How old are you? / Where do you live?",
     "audio_needed": true,
     "why_ar": "هذا أول حوار في الكتاب ووظيفته التعريف بالنفس. القاعدة: «I'm» ثم الاسم، و«I'm» ثم العمر، و«I'm from» ثم البلد. والسبب في «'m» أنها اختصار «am»، و«am» تأتي مع I وحدها. ثم يأتي «That's my sister» للتعريف بشخص واحد، و«These are my friends» للجمع."
    }
@@ -208,7 +208,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. لا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -251,7 +251,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
   ]
  }

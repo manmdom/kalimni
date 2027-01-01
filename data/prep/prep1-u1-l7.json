@@ -44,7 +44,7 @@
   "has_reading_passage": false,
   "objectives_ar": [
    "يتعلم 10 مهارات: swim, ride a bike, make cakes, drive a car, fly, paint pictures, play tennis, sing a song, speak English, read and write English",
-   "يستعمل can للإمكانية و can't لعدم الإمكانية، بلا s وبلا to",
+   "يستعمل can للإمكانية و can't لعدم الإمكانية، بدون s وبلا to",
    "يسأل Can you…? ويجاوب Yes, I can / No, I can't",
    "يوصف مهارات شخص آخر: He can drive. She can't ride a bike."
   ],
@@ -135,7 +135,7 @@
     "instruction": "Look at the pictures and read the words.",
     "answers_ar": "1 swim — 2 ride a bike — 3 make cakes — 4 drive a car — 5 fly — 6 paint pictures — 7 play tennis — 8 sing a song — 9 speak English — 10 read and write English.",
     "audio_needed": true,
-    "why_ar": "كلمة can تعني «يقدر»، وبعدها يأتي الفعل مجردًا: can swim وcan ride وcan drive. ولماذا بلا to وبلا ing؟ لأن can فعل مساعد، والذي بعدها يأتي كما هو. ولماذا لا تأخذ can علامة s مع he؟ لأنها لا تتغير أبدًا."
+    "why_ar": "كلمة can تعني «يقدر»، وبعدها يأتي الفعل مجردًا: can swim وcan ride وcan drive. ولماذا بدون to وبلا ing؟ لأن can فعل مساعد، والذي بعدها يأتي كما هو. ولماذا لا تأخذ can علامة s مع he؟ لأنها لا تتغير أبدًا."
    },
    {
     "exercise": "B",
@@ -210,7 +210,7 @@
       "why_ar": "الصورة 6: طائر يطير."
      }
     ],
-    "why_ar": "نكتب رقم الصورة التي تعني الكلمة. ولماذا نبدأ من الصورة؟ لأن الكلمات أسفلها بلا أرقام، والصور هي المرقمة. وملاحظة: كتاب الواجب يكتب make a cake بالمفرد وكتاب الحصة يكتب make cakes بالجمع، فنكتبها كما هي في كل كتاب.",
+    "why_ar": "نكتب رقم الصورة التي تعني الكلمة. ولماذا نبدأ من الصورة؟ لأن الكلمات أسفلها بدون أرقام، والصور هي المرقمة. وملاحظة: كتاب الواجب يكتب make a cake بالمفرد وكتاب الحصة يكتب make cakes بالجمع، فنكتبها كما هي في كل كتاب.",
     "verify_note_ar": "الصور مقروءة من الصفحة بدقة 300dpi (1 يناير 2027)."
    },
    {
@@ -218,7 +218,7 @@
     "printed_page": 10,
     "lesson_code": "1.7",
     "instruction": "Listen and tick the things that Jack can do.",
-    "answers_ar": "ما ينحلش من الصفحة: التمرين كله سماع (tick على اللي يقدر يديره جاك). ما عندناش التسجيل في المصدر، فما نعطيوش تخمين — يحتاج الصوت الأصلي.",
+    "answers_ar": "لا يُحلّ من الصفحة: التمرين كله سماع (tick على ما يقدر جاك أن يفعله). لا نملك التسجيل في المصدر، فلا نعطي تخمينًا — يحتاج الصوت الأصلي.",
     "audio_needed": true,
     "verified": false,
     "why_ar": "هذا تمرين سماع: نسمع جاك ونعلّم على ما يقدر عليه. ولماذا لا نجيب؟ لأننا لم نسمع، والتخمين يُخطئ الطالب."
@@ -244,7 +244,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. لا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -284,13 +284,13 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "workbook_answers B (Listen and tick the things that Jack can do) — تمرين سماع كامل، ما عندناش التسجيل في المصدر، فالحل موقوف على الصوت.",
+    "workbook_answers B (Listen and tick the things that Jack can do) — تمرين سماع كامل، لا نملك التسجيل في المصدر، فالحل موقوف على الصوت.",
     "course_book_answers B — الجمل المسموعة نفسها ما هي مطبوعة في الصفحة، فالحل الكامل يحتاج الصوت. صندوق Look! مطبوع ومقروء."
    ],
-   "status_ar": "جاهز للمراجعة بمودل ثاني — مع تعليم إن تمرين الواجب B (السماع) ما ينحلش بلا الصوت."
+   "status_ar": "جاهز للمراجعة بمودل ثاني — مع تعليم إن تمرين الواجب B (السماع) لا يُحلّ بدون الصوت."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
   ]
  }

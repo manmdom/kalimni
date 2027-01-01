@@ -46,7 +46,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يقرا نص فيه صور ويعوّضها بأفعال الماضي",
+   "يقرأ نص فيه صور ويعوّضها بأفعال الماضي",
    "يفرّق بين noun و verb و pronoun",
    "يعيد يحكي يوم فاطمة بكلامه",
    "يعرف adjective كوصف"
@@ -134,7 +134,7 @@
     "exercise": "A",
     "printed_page": 59,
     "instruction": "Read about Fatima's day out. Talk about the missing words with a partner.",
-    "answers_ar": "الترتيب: drove (كرهبة) — went (مبنى المتحف) — walked (زوز ماشيين) — liked (وجه ضاحك) — bought (إيد وفيها خمسة = شرا) — watched (عينين) — read (كتاب) — cooked (طنجرة).",
+    "answers_ar": "الترتيب: drove (سيارة) — went (مبنى المتحف) — walked (اثنان يمشيان) — liked (وجه ضاحك) — bought (يد فيها خمسة = شراء) — watched (عينان) — read (كتاب) — cooked (طنجرة).",
     "why_ar": "نكمل الكلمات الناقصة من الصور: drove مع السيارة، وwent مع المبنى، وbought مع يد فيها خمسة. ولماذا من الصورة؟ لأن كل صورة تعرض الفعل، والكلمة هي التي تسميه."
    },
    {
@@ -151,7 +151,7 @@
     "printed_page": 55,
     "lesson_code": "7.7",
     "instruction": "nouns / pronouns / verbs",
-    "answers_ar": "noun = اسم حاجة أو شخص (Ahmed, car). pronoun = ضمير يعوّض الاسم (he, she). verb = الفعل اللي يقول شنو نديرو (go, didn't go).",
+    "answers_ar": "noun = اسم شيء أو شخص (Ahmed, car). pronoun = ضمير يعوّض الاسم (he, she). verb = الفعل الذي يقول ما نفعله (go, didn't go).",
     "why_ar": "noun اسم كما في Ahmed وcar، وpronoun ضمير يعوض الاسم كما في he وshe، وverb فعل كما في go. ولماذا نفرق بينها؟ لأن لكل منها موضعه في الجملة، ولو خلطناها اختلّت الجملة."
    },
    {
@@ -257,8 +257,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {

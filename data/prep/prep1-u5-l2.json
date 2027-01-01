@@ -43,9 +43,9 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يوصف اللي لابسه واحد: He's wearing … / She's wearing …",
+   "يصف ما يلبسه شخص: He's wearing … / She's wearing …",
    "يحوّل الجملة: His trousers are blue → He's wearing blue trousers",
-   "يقرا وصف ويحدّد الشخص من الصور",
+   "يقرأ وصف ويحدّد الشخص من الصور",
    "يعرف كلمات: blouse, sandals, shoes, socks"
   ],
   "vocabulary": [
@@ -113,7 +113,7 @@
    },
    {
     "point": "تحويل الجملة",
-    "explain_ar": "التعريف: يمكن تحويل جملة الملكية إلى وصف لبس بتبديل صاحب الشيء بالضمير واستعمال wearing. الصيغة: His/Her + الاسم + is/are + صفة ← He's/She's wearing + a/an + صفة + اسم. أمثلة: «Ali's shirt is white» تساوي «He's wearing a white shirt» (قميصه أبيض / هو يلبس قميصًا أبيض)، و«His trousers are blue» تساوي «He's wearing blue trousers» (بنطاله أزرق / هو يلبس بنطالًا أزرق). ملاحظة: نُدخل a مع المفرد، ونحذفها مع الجمع. خطأ شائع: «He's wearing a blue trousers»؛ والصواب «blue trousers» بلا a، لأن البنطال جمع في الإنجليزية."
+    "explain_ar": "التعريف: يمكن تحويل جملة الملكية إلى وصف لبس بتبديل صاحب الشيء بالضمير واستعمال wearing. الصيغة: His/Her + الاسم + is/are + صفة ← He's/She's wearing + a/an + صفة + اسم. أمثلة: «Ali's shirt is white» تساوي «He's wearing a white shirt» (قميصه أبيض / هو يلبس قميصًا أبيض)، و«His trousers are blue» تساوي «He's wearing blue trousers» (بنطاله أزرق / هو يلبس بنطالًا أزرق). ملاحظة: نُدخل a مع المفرد، ونحذفها مع الجمع. خطأ شائع: «He's wearing a blue trousers»؛ والصواب «blue trousers» بدون a، لأن البنطال جمع في الإنجليزية."
    },
    {
     "point": "a / بلا a",
@@ -161,7 +161,7 @@
     "printed_page": 38,
     "instruction": "Describe Fatima's clothes.",
     "answers_ar": "She's wearing a white blouse and black trousers. / Her blouse is white and her trousers are black. / She's wearing sandals.",
-    "why_ar": "نصف ملابس فاطمة: «She's wearing a white blouse and black trousers». ولماذا she's؟ لأن فاطمة بنت. ولماذا a blouse لكن trousers بلا a؟ لأن blouse مفرد وtrousers جمع.",
+    "why_ar": "نصف ملابس فاطمة: «She's wearing a white blouse and black trousers». ولماذا she's؟ لأن فاطمة بنت. ولماذا a blouse لكن trousers بدون a؟ لأن blouse مفرد وtrousers جمع.",
     "audio_needed": false
    },
    {
@@ -181,13 +181,13 @@
      }
     ],
     "why_ar": "نقرأ الوصف ونختار الشخص: Hasan. ولماذا؟ لأن الوصف يذكر اللون والملابس، والصورة هي الدليل. والبند الثاني غير مقروء في المصدر فلا نخمّن.",
-    "verify_note_ar": "الصورة الثانية (blue skirt) فيها زوز مرشحين Fatima و Alia؛ الفرق الوحيد الشعر/الوضعية والوصف ما يفرّقش بيناتهم — محتاجة تأكيد."
+    "verify_note_ar": "الصورة الثانية (blue skirt) فيها مرشحتان Fatima و Alia؛ الفرق الوحيد الشعر والوضعية، والوصف لا يفرّق بينهما — تحتاج تأكيدًا."
    },
    {
     "exercise": "D",
     "printed_page": 38,
     "instruction": "Describe someone in the class.",
-    "answers_ar": "تمرين حر: الطالب يوصف واحد في القسم (He's wearing a white shirt and black trousers) والباقي يخمّنو شكون.",
+    "answers_ar": "تمرين حر: الطالب يوصف واحد في القسم (He's wearing a white shirt and black trousers) والباقي يخمّنون من.",
     "audio_needed": false,
     "why_ar": "نصف شخصًا في الصف: «He's wearing a white shirt and black trousers». ولماذا المضارع المستمر؟ لأننا نصف ما يلبسه الآن لا عادة."
    }
@@ -198,8 +198,8 @@
     "printed_page": 36,
     "lesson_code": "5.2",
     "instruction": "Listen and colour the pictures.",
-    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا لأولى إعدادي، والحل يحتاج التسجيل الأصلي — ما نخمّنوش.",
-    "verify_note_ar": "ما نخمّنوش الألوان. يحتاج التسجيل الرسمي.",
+    "answers_ar": "تمرين سماع: الصوت غير متوفر معانا لأولى إعدادي، والحل يحتاج التسجيل الأصلي — لا نخمّن.",
+    "verify_note_ar": "لا نخمّن الألوان. يحتاج التسجيل الرسمي.",
     "audio_needed": true,
     "unverified": true,
     "why_ar": "تمرين سماع: نسمع ونلوّن. ولماذا لا نخمّن؟ لأن الألوان تأتي من الكلام، والصوت غير متوفر."
@@ -213,7 +213,7 @@
      {
       "n": 1,
       "answer": "He is wearing a shirt and trousers.",
-      "why_ar": "الصورتان رسم بالخط بلا ألوان، لأن التمرين A قبلهما يطلب التلوين، فنكتب القطع وحدها: قميص وبنطال."
+      "why_ar": "الصورتان رسم بالخط بدون ألوان، لأن التمرين A قبلهما يطلب التلوين، فنكتب القطع وحدها: قميص وبنطال."
      },
      {
       "n": 2,
@@ -227,7 +227,7 @@
      }
     ],
     "why_ar": "نكتب جملًا عن الصور: «He is wearing a shirt, a tie and trousers». ولماذا is wearing؟ لأن اللبس في اللحظة. ولماذا a مع كل قطعة مفردة؟ لأنها معدودة.",
-    "verify_note_ar": "الصور في ص36 خط بلا ألوان، فما نكتبوش ألوان. أي وصف لوني هنا يبقى اختيار الطالب في تمرين A."
+    "verify_note_ar": "الصور في ص36 خط بدون ألوان، فلا نكتب ألوانًا. أي وصف لوني هنا يبقى اختيار الطالب في تمرين A."
    }
   ],
   "images": [
@@ -282,8 +282,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -332,7 +332,7 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "workbook_answers A — سماع بلا صوت: ما انحلّش.",
+    "workbook_answers A — سماع بدون صوت: لم يُحلّ.",
     "course_book_answers C بند 2 — «غير واضح في المصدر»: فاطمة وعلياء الزوز جيبة زرقا في الرسمة."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."

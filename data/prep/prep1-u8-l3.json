@@ -46,7 +46,7 @@
    "يسأل بـ Are there any …? و Is there any …? ويجاوب No, there aren't. / Yes, there are.",
    "يستعمل some في الإثبات و any في السؤال والنفي",
    "يسمّي أكل الرحلة: cheese, biscuits, fruit, grapes, apples, water",
-   "يبني حوار قصير عن اللي في الشنطة واللي في المنيو"
+   "يبني حوارًا قصيرًا عمّا في الحقيبة وعمّا في قائمة الطعام"
   ],
   "vocabulary": [
    {
@@ -173,7 +173,7 @@
     "printed_page": 59,
     "lesson_code": "8.3",
     "instruction": "Listen and tick the food they want.",
-    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا — ما نخمّنوش. المنيو فيه 8 حاجات: tomato soup، chicken، fish، rice، salad، vegetables، fruit، ice-cream، والاسمين حسن وعائشة.",
+    "answers_ar": "تمرين سماع: الصوت غير متوفر معانا — لا نخمّن. المنيو فيه 8 حاجات: tomato soup، chicken، fish، rice، salad، vegetables، fruit، ice-cream، والاسمين حسن وعائشة.",
     "audio_needed": true,
     "why_ar": "تمرين سماع: نسمع حسن وعائشة وما يريدانه من القائمة. ولماذا لا نخمّن؟ لأن الطلب في الصوت لا في الصفحة."
    },
@@ -184,7 +184,7 @@
     "instruction": "Write about Aisha and Hasan.",
     "answers_ar": "1 Aisha doesn't want any soup. · 2 Is there any chocolate ice-cream? · 3 Hasan wants fish, then rice with salad and vegetables. · 4 Are there any grapes? · 5 The waiter says: No, sorry. There aren't any grapes today.",
     "why_ar": "نكتب عن عائشة وحسن: «Aisha doesn't want any soup». ولماذا any في النفي؟ لأن النفي يأخذ any لا some.",
-    "verify_note_ar": "الكتاب المطبوع في المنيو: ice-cream (بلا cake)؛ كتبنا chocolate ice-cream حسب المنيو ونصّ السماع.",
+    "verify_note_ar": "الكتاب المطبوع في المنيو: ice-cream (بدون cake)؛ كتبنا chocolate ice-cream حسب المنيو ونصّ السماع.",
     "audio_needed": false
    },
    {
@@ -249,8 +249,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -299,8 +299,8 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "8.3 WB A — سماع بلا صوت رسمي، ما انحلّش.",
-    "8.3 WB B — بند 3 (طلب حسن) يتبع قائمة السماع اللي بلا صوت؛ كتبناه كاحتمال موافق للمنيو، ما نجزمش."
+    "8.3 WB A — سماع بدون صوت رسمي، لم يُحلّ.",
+    "8.3 WB B — بند 3 (طلب حسن) يتبع قائمة السماع التي بدون صوت؛ كتبناه كاحتمال موافق لقائمة الطعام، ولا نجزم."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },

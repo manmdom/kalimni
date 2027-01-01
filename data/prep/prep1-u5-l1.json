@@ -169,7 +169,7 @@
     "instruction": "Say the words. Practise the correct pronunciation.",
     "answers_ar": "صندوق الكلمات: trousers, jacket, belt, shirt, scarf, tie, skirt, jumper, T-shirt. وتحته 8 صور بنفس الترتيب: بنطلون أحمر، جيبة زرقا، تي شيرت برتقالي، قميص أبيض، بلوزة صوف وردية مخطّطة، كرافة حمرا، حزام بني، شال أسود. الطالب ينطق ويشير.",
     "audio_needed": true,
-    "why_ar": "أسماء الملابس: trousers وjacket وbelt وshirt وscarf وtie وskirt وjumper وT-shirt. ولماذا trousers جمع دائمًا؟ لأن البنطال فيه ساقان، فالإنجليزية تعده جمعًا ويأخذ are، ولهذا نقول a shirt لكن trousers بلا a."
+    "why_ar": "أسماء الملابس: trousers وjacket وbelt وshirt وscarf وtie وskirt وjumper وT-shirt. ولماذا trousers جمع دائمًا؟ لأن البنطال فيه ساقان، فالإنجليزية تعده جمعًا ويأخذ are، ولهذا نقول a shirt لكن trousers بدون a."
    },
    {
     "exercise": "B",
@@ -185,7 +185,7 @@
     "instruction": "Listen to the conversation. Then practise it in your pairs.",
     "answers_ar": "الحوار مطبوع كامل: Have you got a tie? — Yes I have. / What's it like? — It's a red tie. / Have you got any trainers? — Yes, I've got two pairs. / What are they like? — I've got an old pair and a new pair.",
     "why_ar": "حوار عن اللباس: «Have you got a tie? — Yes, I have»، و«What's it like?» أي «كيف شكله؟»، والجواب «It's a red tie». ولماذا it's مرة وthey're مرة؟ لأن الشيء المفرد it والجمع they، كما في trainers مع they're.",
-    "verify_note_ar": "الحوار مطبوع في الكتاب، فما فيهاش تخمين.",
+    "verify_note_ar": "الحوار مطبوع في الكتاب، فلا توجد فيها تخمين.",
     "audio_needed": true
    },
    {
@@ -279,7 +279,7 @@
       "why_ar": "الـa مطبوعة قبله."
      }
     ],
-    "why_ar": "نكتب الاسم كاملًا مع a أو بلا a: a T-shirt وa skirt، أما socks وtrainers فبلا a. ولماذا؟ لأن المفرد يأخذ a والجمع لا يأخذه."
+    "why_ar": "نكتب الاسم كاملًا مع a أو بدون a: a T-shirt وa skirt، أما socks وtrainers فبلا a. ولماذا؟ لأن المفرد يأخذ a والجمع لا يأخذه."
    }
   ],
   "images": [
@@ -334,8 +334,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -384,8 +384,8 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "ما فيهاش صوت رسمي لأولى إعدادي: تمرين A (النطق) و C (الحوار) مسجّلين في الأصل، بس الحوار مطبوع فالحل كامل.",
-    "تمرين B في كتاب الواجب تلوين حر — ما فيهوش جواب واحد."
+    "لا يوجد فيها صوت رسمي لأولى إعدادي: تمرين A (النطق) و C (الحوار) مسجّلين في الأصل، لكن الحوار مطبوع فالحل كامل.",
+    "تمرين B في كتاب الواجب تلوين حر — لا يحتوي على جواب واحد."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },

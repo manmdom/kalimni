@@ -48,8 +48,8 @@
   "objectives_ar": [
    "يسأل Did you …? ويجاوب Yes, I did / No, I didn't",
    "يستعمل أفعال شاذة في الحكاية: went, caught, had, drank, cooked, did",
-   "يحكي شنو عمل البارح بالترتيب: First / Then / After that",
-   "يكوّن حوار مع زميله على نشاط البارح"
+   "يحكي ما عمله أمس بالترتيب: First / Then / After that",
+   "يكوّن حوارًا مع زميله عن نشاط الأمس"
   ],
   "vocabulary": [
    {
@@ -109,7 +109,7 @@
    },
    {
     "point": "الترتيب في الحكاية",
-    "explain_ar": "التعريف: الحكاية الماضية تُرتّب بكلمات ربط تُبيّن تعاقب الأحداث. الاستعمال: First للحدث الأول، وThen للذي يليه، وAfter that لما بعده، وIn the evening لختم اليوم. أمثلة: «First, we went to the beach. Then we caught fish. After that we cooked them» (أولًا ذهبنا إلى الشاطئ، ثم اصطدنا سمكًا، وبعد ذلك طبخناه)، و«In the evening we had dinner» (في المساء تناولنا العشاء). ملاحظة: الأفعال كلها في الماضي، والروابط لا تغيّر الزمن بل تُرتّبه. خطأ شائع: سرد الأحداث بلا روابط؛ والصواب وصلها بـFirst وThen وAfter that ليفهم القارئ الترتيب."
+    "explain_ar": "التعريف: الحكاية الماضية تُرتّب بكلمات ربط تُبيّن تعاقب الأحداث. الاستعمال: First للحدث الأول، وThen للذي يليه، وAfter that لما بعده، وIn the evening لختم اليوم. أمثلة: «First, we went to the beach. Then we caught fish. After that we cooked them» (أولًا ذهبنا إلى الشاطئ، ثم اصطدنا سمكًا، وبعد ذلك طبخناه)، و«In the evening we had dinner» (في المساء تناولنا العشاء). ملاحظة: الأفعال كلها في الماضي، والروابط لا تغيّر الزمن بل تُرتّبه. خطأ شائع: سرد الأحداث بدون روابط؛ والصواب وصلها بـFirst وThen وAfter that ليفهم القارئ الترتيب."
    },
    {
     "point": "didn't = did not",
@@ -151,7 +151,7 @@
     "exercise": "B",
     "printed_page": 56,
     "instruction": "What did your partner do yesterday? Guess. (Did you watch TV? / Did you read a book?)",
-    "answers_ar": "حوار حر بين زوز تلاميذ. نماذج: Did you watch TV? — No, I didn't. / Did you go fishing? — Yes, I did. الأفكار: go fishing, play football, play table tennis, go shopping, go to the park, go for a walk.",
+    "answers_ar": "حوار حرّ بين تلميذين. نماذج: Did you watch TV? — No, I didn't. / Did you go fishing? — Yes, I did. الأفكار: go fishing, play football, play table tennis, go shopping, go to the park, go for a walk.",
     "why_ar": "نحزر ما فعله صاحبنا: «Did you watch TV? — No, I didn't». ولماذا نحزر؟ لأن السؤال في الماضي جوابه نعم أو لا، والحزر جزء من اللعبة."
    }
   ],
@@ -169,7 +169,7 @@
     "printed_page": 53,
     "lesson_code": "7.4",
     "instruction": "Now write the conversation.",
-    "answers_ar": "نفس الحوار اللي فوق مكتوب كامل بأسطر Aisha و Amna بالترتيب.",
+    "answers_ar": "نفس الحوار التي فوق مكتوب كامل بأسطر Aisha و Amna بالترتيب.",
     "why_ar": "نكتب الحوار نفسه في أسطر. ولماذا؟ لأن الكتابة تثبت الترتيب: سؤال ثم جواب ثم سؤال ثم جواب."
    }
   ],
@@ -217,8 +217,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {

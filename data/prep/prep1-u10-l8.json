@@ -45,7 +45,7 @@
   "objectives_ar": [
    "يسمع ستّ حوارات قصيرة ويوصّل كل واحد بالمكان الصح",
    "يستعمل was/were في حوار على الأماكن",
-   "يسمّي حوايج علي المفضّلة: sport · fruit · meat · drink · activity · animal · day",
+   "يسمّي أشياء علي المفضّلة: sport · fruit · meat · drink · activity · animal · day",
    "يعرف صوت حرف a في are / cake / at، وصوت ea، وصوت er"
   ],
   "vocabulary": [
@@ -79,7 +79,7 @@
    },
    {
     "en": "favourite",
-    "ar_ly": "مفضّل",
+    "ar_ly": "المفضّل",
     "ipa": "/ˈfeɪvərɪt/",
     "example": "Ali's favourite things",
     "vocabulary_type": "lesson_vocabulary"
@@ -160,13 +160,13 @@
     "answers_ar": "1 → B at school · 2 → F at the cinema · 3 → E at the clothes shop · 4 → A at home · 5 → D at the cafe · 6 → C at the doctor's",
     "why_ar": "نطابق الحوار بالصورة: at school وat the cinema وat the clothes shop. ولماذا؟ لأن كل حوار يذكر مكانًا، والصورة هي الدليل.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع: الصوت الرسمي مش متوفر معانا. الحوارات الستّ مطبوعة كاملة في نفس الصفحة، فالتوصيل يتقرا منها بلا تخمين."
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوارات الستّ مطبوعة كاملة في نفس الصفحة، فالتوصيل يتقرا منها بدون تخمين."
    },
    {
     "exercise": "C",
     "printed_page": 84,
     "instruction": "Now practise the conversations.",
-    "answers_ar": "تدريب حرّ: نقولو الحوارات الستّة مع الزميل.",
+    "answers_ar": "تدريب حرّ: نقول الحوارات الستّة مع الزميل.",
     "why_ar": "نقرأ الحوارات الستة مع الزميل. ولماذا؟ لأن نبرة السؤال تختلف عن نبرة الجواب، والقراءة تثبتها.",
     "audio_needed": false
    }
@@ -254,8 +254,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -288,8 +288,8 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "10.8 CB B — تمرين سماع بلا صوت رسمي؛ الحل من الحوارات المطبوعة في ص84.",
-    "10.8 WB A — القراءة من الصور والتقويم المحوّط؛ ما فيهوش جواب مكتوب في الكتاب."
+    "10.8 CB B — تمرين سماع بدون صوت رسمي؛ الحل من الحوارات المطبوعة في ص84.",
+    "10.8 WB A — القراءة من الصور والتقويم المحوّط؛ لا يحتوي على جواب مكتوب في الكتاب."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
@@ -297,7 +297,7 @@
    "objectives/explain — صياغة الكاتب.",
    "course_book_answers — من ص84 كصورة (1 يناير 2027).",
    "workbook_answers — من ص80 و81.",
-   "صفحة Student A / Student B في آخر ص81 تخصّ وحدات أقدم، ما دخلناهاش في هذا الدرس."
+   "صفحة Student A / Student B في آخر ص81 تخصّ وحدات أقدم، لم ندخلها في هذا الدرس."
   ],
   "lesson_id": "prep1-u10-l8"
  }

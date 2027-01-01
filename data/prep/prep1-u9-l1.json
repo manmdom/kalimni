@@ -79,7 +79,7 @@
    },
    {
     "en": "holiday",
-    "ar_ly": "عطلة",
+    "ar_ly": "إجازة",
     "ipa": "/ˈhɒlədeɪ/",
     "example": "There's a school holiday on the first of May.",
     "vocabulary_type": "lesson_vocabulary"
@@ -211,10 +211,10 @@
     "exercise": "A",
     "printed_page": 69,
     "instruction": "Listen and identify the dates. Circle the dates on the calendar.",
-    "answers_ar": "التواريخ اللي انقالت: 6th May · the first of May · the twenty fifth of May · the thirtieth of May. فندوّرو في تقويم مايو على 1 و 6 و 25 و 30.",
+    "answers_ar": "التواريخ التي قيلت: 6th May · the first of May · the twenty fifth of May · the thirtieth of May. فندوّرو في تقويم مايو على 1 و 6 و 25 و 30.",
     "why_ar": "التواريخ التي قيلت: 6th May وthe first of May وthe twenty fifth of May وthe thirtieth of May. ولماذا نبحث في التقويم؟ لأن التقويم يبين كل رقم في خانته.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع: الصوت الرسمي مش متوفر معانا. الحل مبني على الجمل المطبوعة في نفس الصفحة، ما فيهوش تخمين."
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحل مبني على الجمل المطبوعة في نفس الصفحة، لا تخمين فيه."
    },
    {
     "exercise": "B",
@@ -236,7 +236,7 @@
     "exercise": "D",
     "printed_page": 69,
     "instruction": "What is the date today?",
-    "answers_ar": "جواب حرّ: It's the first of January. (الطالب يقول تاريخ اليوم اللي هو فيه.)",
+    "answers_ar": "جواب حرّ: It's the first of January. (الطالب يقول تاريخ اليوم الذي هو فيه.)",
     "why_ar": "تاريخ اليوم يتغير كل يوم، فالجواب من التقويم لا من الكتاب: «It's the first of January». ولماذا؟ لأن السؤال عن اليوم الذي أنت فيه.",
     "audio_needed": false
    }
@@ -314,8 +314,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -364,7 +364,7 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "9.1 CB A — سماع بلا صوت رسمي؛ الحل من الجمل المطبوعة في الصفحة نفسها.",
+    "9.1 CB A — سماع بدون صوت رسمي؛ الحل من الجمل المطبوعة في الصفحة نفسها.",
     "9.1 CB D — جواب حرّ يتغيّر حسب اليوم."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."

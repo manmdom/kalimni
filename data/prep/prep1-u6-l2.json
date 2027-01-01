@@ -117,7 +117,7 @@
    },
    {
     "point": "Can it …?",
-    "explain_ar": "التعريف: السؤال عن قدرة الحيوان يُصاغ بـCan it…؟ ويُجاب عنه بـcan أو can't. الصيغة: Can it + الفعل الأساسي؟ — Yes, it can. أو No, it can't. أمثلة: «Can it run? — Yes, it can» (هل يستطيع الجري؟ نعم)، و«Can it fly? — No, it can't» (هل يستطيع الطيران؟ لا). ملاحظة: لا نستعمل does مع can، والفعل بعدها بلا to. خطأ شائع: «Does it can run?»؛ والصواب «Can it run?»."
+    "explain_ar": "التعريف: السؤال عن قدرة الحيوان يُصاغ بـCan it…؟ ويُجاب عنه بـcan أو can't. الصيغة: Can it + الفعل الأساسي؟ — Yes, it can. أو No, it can't. أمثلة: «Can it run? — Yes, it can» (هل يستطيع الجري؟ نعم)، و«Can it fly? — No, it can't» (هل يستطيع الطيران؟ لا). ملاحظة: لا نستعمل does مع can، والفعل بعدها بدون to. خطأ شائع: «Does it can run?»؛ والصواب «Can it run?»."
    },
    {
     "point": "a / an",
@@ -282,8 +282,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -332,7 +332,7 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "6.2 CB B — الحوار مطبوع فالحل من النص، بس ما فيهاش صوت رسمي (audio_needed=true)."
+    "6.2 CB B — الحوار مطبوع فالحل من النص، لكن لا يوجد فيها صوت رسمي (audio_needed=true)."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },

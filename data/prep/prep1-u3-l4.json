@@ -43,7 +43,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يطلب حاجة بالإنجليزي: Can I borrow …?",
+   "يطلب شيء بالإنجليزي: Can I borrow …?",
    "يفهم الرفض ويعرف سببه: No, sorry. / I need it.",
    "يكمّل حوار بالكلمات المناسبة",
    "يفرّق بين Can I have (ناخذ) و Can I borrow (نستلف ونرجّع)"
@@ -130,7 +130,7 @@
     "exercise": "B",
     "printed_page": 24,
     "instruction": "Now listen and check.",
-    "answers_ar": "تمرين سماع للتأكيد على حل A. الحل مكتوب فوق من الحوار المطبوع، بس التأكيد النهائي يحتاج الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "answers_ar": "تمرين سماع للتأكيد على حل A. الحل مكتوب فوق من الحوار المطبوع، لكن التأكيد النهائي يحتاج الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
     "why_ar": "تمرين سماع لتأكيد الحل. ولماذا لا نؤكده الآن؟ لأن الصوت هو الذي يذكر الحل، وهو غير متوفر."
    },
@@ -140,7 +140,7 @@
     "instruction": "Practise similar conversations.",
     "answers_ar": "الصور: قلم ✓، ساعة ✗، بلوزة (sweater) ✓، بسكليت ✗. نموذج: Can I borrow your pen? — Yes, here you are. / Can I borrow your watch? — No, sorry. I need it. / Can I borrow your sweater? — Yes, here you are. / Can I borrow your bike? — No, sorry. It's my brother's.",
     "audio_needed": false,
-    "why_ar": "قالب الطلب نفسه: Can I borrow your…؟ والجواب Yes, here you are أو No, sorry ثم السبب. ولماذا السبب؟ لأن الرفض بلا سبب يزعج، والإنجليزية تعطي سببًا دائمًا."
+    "why_ar": "قالب الطلب نفسه: Can I borrow your…؟ والجواب Yes, here you are أو No, sorry ثم السبب. ولماذا السبب؟ لأن الرفض بدون سبب يزعج، والإنجليزية تعطي سببًا دائمًا."
    }
   ],
   "workbook_answers": [
@@ -211,8 +211,8 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
-   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. لا تُولَّد الآن."
   },
   "quiz": [
    {
@@ -223,7 +223,7 @@
      "borrowed"
     ],
     "answer": "borrow",
-    "why_ar": "بعد Can يأتي الفعل بلا إضافة، فنقول borrow."
+    "why_ar": "بعد Can يأتي الفعل بدون إضافة، فنقول borrow."
    },
    {
     "q_en": "Can I borrow that CD? — No, you ___.",
@@ -251,14 +251,14 @@
    "reviewed_by": null,
    "review_result": null,
    "unverified_items": [
-    "course_book_answers B (Now listen and check) — تمرين سماع بلا صوت رسمي."
+    "course_book_answers B (Now listen and check) — تمرين سماع بدون صوت رسمي."
    ],
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — من قراءة ص24 و22–23 كصور (1 يناير 2027).",
-   "workbook B — تمرين كتابة حرة؛ النموذج للتوضيح بس."
+   "workbook B — تمرين كتابة حرة؛ النموذج للتوضيح فقط."
   ]
  }
 }

@@ -219,7 +219,7 @@
     "printed_page": 20,
     "audio_needed": false,
     "instruction": "Ask and answer questions about the weather in England.",
-    "answers_ar": "نشاط كلام. النموذج اللي في الصفحة: What's the weather in England like in summer? والجواب: It is usually sunny and it is sometimes hot. ونفس الشكل لكل فصل: in winter > It is always cold and it usually snows. / in spring > It is often warm and it usually rains. / in autumn > It is cool and it is often windy.",
+    "answers_ar": "نشاط كلام. النموذج التي في الصفحة: What's the weather in England like in summer? والجواب: It is usually sunny and it is sometimes hot. ونفس الشكل لكل فصل: in winter > It is always cold and it usually snows. / in spring > It is often warm and it usually rains. / in autumn > It is cool and it is often windy.",
     "why_ar": "تسأل وتجيب عن الطقس: «What's the weather like in summer?» والجواب «It is usually sunny». وانتبه: الظرف يأتي بعد is وقبل الفعل العادي كما في usually rains."
    },
    {
@@ -228,7 +228,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A and B on page 14 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين A و B محلولين تحت في workbook_answers على صفحة 14.",
-    "verify_note_ar": "التمرين C في صفحة الحصة إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "التمرين C في صفحة الحصة إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمرينان A وB صفحة 14 محلولان تحت في تبويب الواجب."
    },
    {
@@ -236,7 +236,7 @@
     "printed_page": 20,
     "audio_needed": true,
     "instruction": "Listen and read. Then answer the question below. 1 What will the weather be like in London tomorrow? 2 Tom and Susan go to school in London. What do you think they will wear tomorrow morning? (Audio track 12)",
-    "answers_ar": "المقطع 12. 1 الصباح مغيّم مع شوية مطر، وبعد الظهر ينشف ويولي مشمس، والحرارة 18 درجة، والليل أبرد. 2 جواب مفتوح: كوّت ولا جاكيط ومظلّة، خاطر الصباح مطر وبرد.",
+    "answers_ar": "المقطع 12. 1 الصباح مغيّم مع قليل من المطر، وبعد الظهر ينشف ويصبح مشمس، والحرارة 18 درجة، والليل أبرد. 2 جواب مفتوح: كوّت ولا جاكيط ومظلّة، لأن الصباح مطر وبرد.",
     "why_ar": "التوقع من المقطع: الصباح مطر وبعد الظهر شمس، والحرارة 18. والسؤال الثاني مفتوح: تختار اللباس من التوقع نفسه لا من مزاجك."
    },
    {
@@ -245,7 +245,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises C and D on page 14 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين C و D محلولين تحت في workbook_answers على صفحة 14.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمرينان C وD صفحة 14 محلولان تحت في تبويب الواجب."
    }
   ],
@@ -310,7 +310,7 @@
       "why_ar": "الخريف معتدل وفيه ريح."
      }
     ],
-    "verify_note_ar": "التوزيع من وصف الفصول في كتاب الحصة ص20؛ بعض المعلمين يقبلو cold و windy مع الشتا، والكتاب ما يعطيش ترتيب صارم."
+    "verify_note_ar": "التوزيع من وصف الفصول في كتاب الحصة ص20؛ بعض المعلمين يقبلو cold و windy مع الشتا، والكتاب لا يعطي ترتيب صارم."
    },
    {
     "exercise": "C",
@@ -336,7 +336,7 @@
       "why_ar": "الصف الثالث فارغ في الكتاب، والكلمة من مفردات الدرس (windy)."
      }
     ],
-    "verify_note_ar": "الصف الأول والثاني مطبوعين في الصفحة (snow/snowy و rain). الصف الثالث فاضي في الكتاب، والكلمة wind إضافة من الكاتب مش من الكتاب."
+    "verify_note_ar": "الصف الأول والثاني مطبوعين في الصفحة (snow/snowy و rain). الصف الثالث فاضي في الكتاب، والكلمة wind إضافة من الكاتب ليس من الكتاب."
    },
    {
     "exercise": "D",
@@ -401,7 +401,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس ما فيهش نص قراءة طويل: نصوص قصيرة على الفصول ونشرة جو. الصوت اختياري، وما تولّدش توا.",
+   "note_ar": "الدرس لا يحتوي على نص قراءة طويل: نصوص قصيرة على الفصول ونشرة جو. الصوت اختياري، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -447,7 +447,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

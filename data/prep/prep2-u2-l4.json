@@ -46,8 +46,8 @@
   "has_reading_passage": false,
   "objectives_ar": [
    "يتعلم كلمات الطبيعة: sky, clouds, Sun, trees, snow, sand, grass, mountain, rainbow",
-   "يتبع تعليمات مسموعة ويرسم اللي يسمعه",
-   "يتكلم على المستقبل البعيد شوية بـ will be + -ing: The sun will be shining tomorrow",
+   "يتبع تعليمات مسموعة ويرسم التي يسمعه",
+   "يتكلم على المستقبل البعيد قليلًا بـ will be + -ing: The sun will be shining tomorrow",
    "يوصف خريطة: island, lake, river, capital city, coast"
   ],
   "vocabulary": [
@@ -161,7 +161,7 @@
    },
    {
     "point": "التعليمات في الأمر",
-    "explain_ar": "التعريف: تعليمات الرسم تُصاغ بصيغة الأمر بلا فاعل. الصيغة: الفعل الأساسي + بقية الجملة. أمثلة: «Draw the Sun in the sky» (ارسم الشمس في السماء)، و«Draw four clouds» (ارسم أربع سحب). ملاحظة: صيغة الأمر هنا للتوجيه لا للأمر الصارم، ويمكن إضافة please لتلطيفها. خطأ شائع: «You draw the Sun»؛ والصواب «Draw the Sun»."
+    "explain_ar": "التعريف: تعليمات الرسم تُصاغ بصيغة الأمر بدون فاعل. الصيغة: الفعل الأساسي + بقية الجملة. أمثلة: «Draw the Sun in the sky» (ارسم الشمس في السماء)، و«Draw four clouds» (ارسم أربع سحب). ملاحظة: صيغة الأمر هنا للتوجيه لا للأمر الصارم، ويمكن إضافة please لتلطيفها. خطأ شائع: «You draw the Sun»؛ والصواب «Draw the Sun»."
    }
   ],
   "explain": [
@@ -192,7 +192,7 @@
     "printed_page": 23,
     "audio_needed": true,
     "instruction": "Listen and number. (Audio track 16)",
-    "answers_ar": "المقطع 16. 1 sky / 2 clouds / 3 Sun / 4 trees / 5 snow / 6 sand / 7 grass / 8 mountain / 9 rainbow. (الحروف في الصورة A–I تتعبّى بالأرقام هذي.)",
+    "answers_ar": "المقطع 16. 1 sky / 2 clouds / 3 Sun / 4 trees / 5 snow / 6 sand / 7 grass / 8 mountain / 9 rainbow. (الحروف في الصورة A–I تتعبّى بالأرقام هذه.)",
     "verify_note_ar": "الأجوبة من كتاب المعلم ص43. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
     "why_ar": "كلمات الطبيعة: sky وclouds وSun. والترتيب من الصوت: تسمع الكلمة وتكتب رقمها عند الحرف الذي في الصورة."
    },
@@ -201,7 +201,7 @@
     "printed_page": 23,
     "audio_needed": false,
     "instruction": "Imagine that tomorrow, things change. Ask and answer.",
-    "answers_ar": "نشاط كلام مفتوح. النموذج: It will be snowing. / Birds will be flying in the sky. وكل طالب يخيّل حاجة ويستعمل will be + -ing.",
+    "answers_ar": "نشاط كلام مفتوح. النموذج: It will be snowing. / Birds will be flying in the sky. وكل طالب يخيّل شيء ويستعمل will be + -ing.",
     "why_ar": "القاعدة الجديدة: will be ثم الفعل بصيغة ing، ومعناها شيء سيكون جاريًا في المستقبل كما في «It will be snowing». ولماذا ing؟ لأنها حالة مستمرة لا لحظة."
    },
    {
@@ -210,7 +210,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A to F on pages 19 and 20 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمارين A إلى F محلولين تحت في workbook_answers على صفحات 19 و 20.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمارين من A إلى F صفحتي 19 و20 محلولة تحت في تبويب الواجب."
    }
   ],
@@ -235,7 +235,7 @@
      },
      {
       "n": 3,
-      "answer": "أربع سحابات: وحدة بيضا، زوز رماديات، ووحدة كحلة",
+      "answer": "أربع سحابات: وحدة بيضا، اثنان رماديات، ووحدة كحلة",
       "why_ar": "One cloud is white. Two clouds are grey. One cloud is black."
      },
      {
@@ -277,7 +277,7 @@
     "answers": [
      {
       "n": 1,
-      "answer": "ما فماش جواب ثابت",
+      "answer": "لا يوجد جواب ثابت",
       "why_ar": "التقييم على الوصف بجمل كاملة والإنصات للتعليمات."
      }
     ],
@@ -350,7 +350,7 @@
     "answers": [
      {
       "n": 1,
-      "answer": "ما فماش جواب ثابت",
+      "answer": "لا يوجد جواب ثابت",
       "why_ar": "التقييم على الوصف والإنصات."
      }
     ],
@@ -385,7 +385,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس فيه مقاطع سماع ورسم (16، 17، 18) بس مافيهش نص قراءة. الصوت اختياري، وما تولّدش توا.",
+   "note_ar": "الدرس فيه مقاطع سماع ورسم (16، 17، 18) لكن مافيهش نص قراءة. الصوت اختياري، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -428,7 +428,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

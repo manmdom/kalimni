@@ -192,8 +192,8 @@
     "printed_page": 26,
     "audio_needed": false,
     "instruction": "Talk about the pictures. Read aloud and work out what Yassir's father says.",
-    "answers_ar": "الصور اللي فيها كلام ناقص (من كتاب المعلم ص48): الصورة 4: Even the restaurants are closed. No cafés. Nothing. الصورة 5: سؤال سايمون، ومفتاح كتاب المعلم ص48 يقبل الاثنين: Isn't that difficult? ولا Don't you eat at all? (والمقطع 20 فيه الجملتين). الصورة 9: Then we usually go out and give money or presents to poor people. باقي الصور كلامها مطبوع: How do you do? / It's a festival at the end of Ramadan. / What's Ramadan? / In Ramadan, we fast during the day, from dawn to dusk. / We break our fast after sunset. / What's Eid Alfitr? / First we pray. / Eid mubarak!",
-    "verify_note_ar": "الأجوبة من مفتاح كتاب المعلم ص48 (Answers: pictures 4, 5, 9). فقاعة الصورة 5 في كتاب الحصة مطبوعة «…؟» بلا نص، والمفتاح يعطي الجملتين كبديلين.",
+    "answers_ar": "الصور التي فيها كلام ناقص (من كتاب المعلم ص48): الصورة 4: Even the restaurants are closed. No cafés. Nothing. الصورة 5: سؤال سايمون، ومفتاح كتاب المعلم ص48 يقبل الاثنين: Isn't that difficult? ولا Don't you eat at all? (والمقطع 20 فيه الجملتين). الصورة 9: Then we usually go out and give money or presents to poor people. باقي الصور كلامها مطبوع: How do you do? / It's a festival at the end of Ramadan. / What's Ramadan? / In Ramadan, we fast during the day, from dawn to dusk. / We break our fast after sunset. / What's Eid Alfitr? / First we pray. / Eid mubarak!",
+    "verify_note_ar": "الأجوبة من مفتاح كتاب المعلم ص48 (Answers: pictures 4, 5, 9). فقاعة الصورة 5 في كتاب الحصة مطبوعة «…؟» بدون نص، والمفتاح يعطي الجملتين كبديلين.",
     "why_ar": "الجمل الناقصة تُفهم من السياق: ما قبلها وما بعدها يحدد المعنى. والصوت يؤكد، وكتاب المعلم يقبل أكثر من صيغة للسؤال."
    },
    {
@@ -201,7 +201,7 @@
     "printed_page": 26,
     "audio_needed": true,
     "instruction": "Listen and look at the pictures. Work out the meaning of these words: festival, fast, dawn, dusk, break our fast, sunset, pray.",
-    "answers_ar": "festival = عيد / مناسبة تتحتفل كل سنة. fast (v) = يصوم، ما ياكلش ولا يشرب. dawn = الفجر، وقت طلوع الشمس. dusk = المغرب، وقت غياب الشمس. break our fast = نفطرو، نبداو ناكلو من جديد (وbreakfast = فطور، يعني كسر الصيام). sunset = غروب الشمس. pray = يصلّي. والمعاني تنفهم من الصور ومن الحوار قبل ما نترجمو.",
+    "answers_ar": "festival = عيد / مناسبة تتحتفل كل سنة. fast (v) = يصوم، لا يأكل ولا يشرب. dawn = الفجر، وقت طلوع الشمس. dusk = المغرب، وقت غياب الشمس. break our fast = نفطرو، نبداو ناكلو من جديد (وbreakfast = فطور، يعني كسر الصيام). sunset = غروب الشمس. pray = يصلّي. والمعاني تنفهم من الصور ومن الحوار قبل ما نترجمو.",
     "verify_note_ar": "المعاني من كتاب المعلم ص48 (الشرح تحت Answers) ونص المقطع 20. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
     "why_ar": "كلمات العيد والصيام: festival وfast وdawn وdusk. ولماذا dawn وdusk؟ لأن الصيام من الفجر إلى المغرب، وهما طرفا النهار."
    },
@@ -211,7 +211,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A to C on page 24 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على صفحة 24.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمارين من A إلى C صفحة 24 محلولة تحت في تبويب الواجب."
    }
   ],
@@ -292,7 +292,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس حوار سماع (20) وتمارين كلام وكتابة، مافيهش نص قراءة. الصوت اختياري، وما تولّدش توا.",
+   "note_ar": "الدرس حوار سماع (20) وتمارين كلام وكتابة، مافيهش نص قراءة. الصوت اختياري، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -335,7 +335,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

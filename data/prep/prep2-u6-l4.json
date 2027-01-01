@@ -46,9 +46,9 @@
   "has_reading_passage": false,
   "objectives_ar": [
    "التلميذ يعمل تعارف رسمي بالإنجليزي: How do you do? / Welcome / sir.",
-   "يخمّن معنى كلمة جديدة من السياق بلا قاموس.",
-   "يقرا نص من فقرتين ويعرف موضوع كل فقرة.",
-   "يستخرج معلومات محددة من النص: أول حاجة غريبة، أسماء الناس، صفاتهم.",
+   "يخمّن معنى كلمة جديدة من السياق بدون قاموس.",
+   "يقرأ نص من فقرتين ويعرف موضوع كل فقرة.",
+   "يستخرج معلومات محددة من النص: أول شيء غريبة، أسماء الناس، صفاتهم.",
    "يقارن بين الناس بالصفات: comparative و superlative.",
    "يكتب وصف لروحه في مشروع صغير مع القسم."
   ],
@@ -159,7 +159,7 @@
    },
    {
     "point": "مضاعفة الحرف الأخير: big تصير bigger",
-    "explain_ar": "التعريف: الصفة القصيرة المنتهية بحرف علة واحد ثم حرف ساكن واحد تُضاعف حرفها الأخير قبل er وest. الصيغة: big ← bigger ← the biggest، وhot ← hotter ← the hottest، وthin ← thinner ← the thinnest، مقابل short ← shorter بلا تضعيف. أمثلة: «My brother is bigger than me» (أخي أكبر مني)، و«July is the hottest month» (يوليو أحر شهر). ملاحظة: التضعيف يعتمد على الحروف الأخيرة لا على طول الكلمة، ولهذا short لا تُضاعف. خطأ شائع: «biger»؛ والصواب «bigger»."
+    "explain_ar": "التعريف: الصفة القصيرة المنتهية بحرف علة واحد ثم حرف ساكن واحد تُضاعف حرفها الأخير قبل er وest. الصيغة: big ← bigger ← the biggest، وhot ← hotter ← the hottest، وthin ← thinner ← the thinnest، مقابل short ← shorter بدون تضعيف. أمثلة: «My brother is bigger than me» (أخي أكبر مني)، و«July is the hottest month» (يوليو أحر شهر). ملاحظة: التضعيف يعتمد على الحروف الأخيرة لا على طول الكلمة، ولهذا short لا تُضاعف. خطأ شائع: «biger»؛ والصواب «bigger»."
    },
    {
     "point": "التعارف الرسمي (Formal introductions)",
@@ -168,7 +168,7 @@
   ],
   "explain": [
    {
-    "label_ar": "شنو موضوع الدرس؟",
+    "label_ar": "ما موضوع الدرس؟",
     "en": "Fawzi Meets Yuki",
     "ar_ly": "فوزي يلتقي يوكي — هذا الدرس فيه شيئان: محادثة التعارف في المطار (يعرّف يوكي فوزي على أبيه وأمه)، ونص عن الطريق من المطار إلى منزل عم يوكي. ومن المحادثة نتعلم كلام التعارف الرسمي، ومن النص نتعلم الصفات والمقارنة بين الناس."
    },
@@ -183,7 +183,7 @@
     "ar_ly": "في منزل عم يوكي — ذهب فوزي وأبوه بالسيارة إلى منزل عم يوكي، وكان أبوه يقود على اليسار. وفي الطريق لاحظ فوزي أشياء غريبة: ناس يلبسون لباسًا تقليديًا، ولوحات المتاجر باليابانية. ولم يفهم فوزي كلمة، لكن الرحلة كانت مشوقة. وفي المنزل تعرّف على بقية العائلة: عم يوكي رجل ضخم، خاف منه فوزي قليلًا في البداية، لكن السيد ميتسوبيشي كان طيبًا وودودًا جدًا. وأخوه جيرو عمره ستة عشر، طويل ونحيف وهادئ جدًا. وأخته ريكو على العكس: عمرها سبع سنوات وتحب الكلام كثيرًا، وتحدثت مع فوزي باليابانية لأنها لا تعرف الإنجليزية، وتضحك كثيرًا. وكان الجميع ودودين."
    },
    {
-    "label_ar": "كيفاش نقارنو؟",
+    "label_ar": "كيف نقارنو؟",
     "en": "Comparatives and superlatives",
     "ar_ly": "المقارنة والتفضيل — لنقول إن يوكي أصغر من جيرو: Yuki is younger than Giro. ولنقول إن ريكو أصغر واحد في العائلة: Reiko is the youngest person in the family. والقاعدة: للمقارنة بين اثنين er + than، وللأعلى the + est. والصفات الطويلة مثل interesting نستخدم معها more / the most."
    }
@@ -194,11 +194,11 @@
     "printed_page": 67,
     "instruction": "Listen and read. Then practise the introductions.",
     "answers_ar": [
-     "نسمعو المحادثة 37 (ثلاث أجزاء) ونقراوها، بعدها نعملوها في مجموعات.",
+     "نسمعو المحادثة 37 (ثلاث أجزاء) ونقرأها، بعدها نعملوها في مجموعات.",
      "الجزء 1: Yuki: Hello, are you Fawzi? / Fawzi: Yes. And you must be Yuki. Hello. / Yuki: How do you do? Come and meet my parents.",
      "الجزء 2: Yuki: This is my father. Dad, this is Mr Salim and this is Fawzi. / Fawzi: How do you do, sir? / Mr Ono: How do you do? You are very welcome.",
      "الجزء 3: Yuki: And this is my mother. / Fawzi: How do you do? It's nice to meet you. / Mrs Ono: How do you do? Welcome to Japan.",
-     "بعدها نعاودوها بأسماء عايلات أخرى، كل واحد ياخد دور (الأب، الأم، الولد، صاحب الولد)."
+     "بعدها نعيدها بأسماء عايلات أخرى، كل واحد يأخذ دور (الأب، الأم، الولد، صاحب الولد)."
     ],
     "audio_needed": true,
     "audio_track": "37",
@@ -210,8 +210,8 @@
     "printed_page": 67,
     "instruction": "Underline the words in the text that describe people.",
     "answers_ar": [
-     "الصفات اللي توصف الناس في النص: huge (عمّ يوكي)، kind و friendly (السيد Mitsubishi)، tall و thin و quiet (Giro)، (she is) seven، (she talks) a lot، friendly (الكل).",
-     "وفي الوصف: my father is very tall و my mother is shorter. (الطول ما تكلّمش عليه في المحادثة، الكلام عليه في النص.)"
+     "الصفات التي توصف الناس في النص: huge (عمّ يوكي)، kind و friendly (السيد Mitsubishi)، tall و thin و quiet (Giro)، (she is) seven، (she talks) a lot، friendly (الكل).",
+     "وفي الوصف: my father is very tall و my mother is shorter. (الطول لم يُتكلّم عنه في المحادثة، الكلام عليه في النص.)"
     ],
     "audio_needed": false,
     "verify_note_ar": "من كتاب المعلم ص112: «Ask students to look for adjectives in the text which specifically describe people, for example huge».",
@@ -222,8 +222,8 @@
     "printed_page": 67,
     "instruction": "Circle the words in the text that describe things.",
     "answers_ar": [
-     "الصفات اللي توصف الحوايج: strange (things)، traditional (clothes)، Japanese (signs)، interesting (journey).",
-     "زيد في الوصف: a dark suit، grey hair، a green jacket، a kimono."
+     "الصفات التي توصف الحوايج: strange (things)، traditional (clothes)، Japanese (signs)، interesting (journey).",
+     "أضف في الوصف: a dark suit، grey hair، a green jacket، a kimono."
     ],
     "audio_needed": false,
     "verify_note_ar": "من كتاب المعلم ص112: «look for adjectives used which describe objects, for example, a very interesting journey».",
@@ -291,7 +291,7 @@
       "why_ar": "«Fawzi was a little afraid of him» أي خاف منه قليلًا."
      }
     ],
-    "verify_note_ar": "الحلول من كتاب المعلم ص112. البند الثامن مقطوع في الصورة اللي عندنا، والجواب مأخوذ من مفتاح كتاب المعلم: afraid of."
+    "verify_note_ar": "الحلول من كتاب المعلم ص112. البند الثامن مقطوع في الصورة التي لدينا، والجواب مأخوذ من مفتاح كتاب المعلم: afraid of."
    },
    {
     "exercise": "B",
@@ -333,11 +333,11 @@
      },
      {
       "n": "إضافة",
-      "answer": "الحوايج الغريبة اللي لاحظها فوزي ثلاث: بوه ساق على اليسار، ناس لابسين لبسة يابانية تقليدية (كيمونو)، ولوحات الحوانت باليابانية.",
+      "answer": "الحوايج الغريبة التي لاحظها فوزي ثلاث: والده ساق على اليسار، ناس لابسين لبسة يابانية تقليدية (كيمونو)، ولوحات الحوانت باليابانية.",
       "why_ar": "من كتاب المعلم صفحة 112: استخرج الجواب، وهو ثلاثة."
      }
     ],
-    "verify_note_ar": "الحلول من كتاب المعلم ص112. صياغة السؤال 3 مقطوعة في الصورة اللي عندنا (السطر تحت 2c)، والمفتاح يعطي النطق الصحيح للاسمين، فحلّيناه على هذا الأساس."
+    "verify_note_ar": "الحلول من كتاب المعلم ص112. صياغة السؤال 3 مقطوعة في الصورة التي لدينا (السطر تحت 2c)، والمفتاح يعطي النطق الصحيح للاسمين، فحلّيناه على هذا الأساس."
    },
    {
     "exercise": "C",
@@ -409,7 +409,7 @@
       "why_ar": "الوصف الأعلى في العائلة يكون بـthe ثم est. ومن صندوق الصفات في التمرين: young تصير the youngest، وtall تصير the tallest. ومفتاح كتاب المعلم صفحة 114 يذكر the smallest، لكن small ليس في الصندوق، فالصحيح من الصندوق the youngest."
      }
     ],
-    "verify_note_ar": "الحلول من كتاب المعلم ص114 حرفياً، والفراغ الثاني «the tallest» مؤكد من المفتاح. في التمرين ست صفات والجمل أربعة، فمش كل صفة تتستعمل. المفتاح يستعمل smallest وهي مش في صندوق الصفات، فحطّينا the youngest وزدنا ملاحظة."
+    "verify_note_ar": "الحلول من كتاب المعلم ص114 حرفياً، والفراغ الثاني «the tallest» مؤكد من المفتاح. في التمرين ست صفات والجمل أربعة، فمش كل صفة تتستعمل. المفتاح يستعمل smallest وهي ليس في صندوق الصفات، فحطّينا the youngest وزدنا ملاحظة."
    },
    {
     "exercise": "E",
@@ -480,7 +480,7 @@
    {
     "id": "prep2-u6-l4-img7",
     "path": "prep2/u6/images/wb_l4e.jpg",
-    "caption_ar": "تمرين E: نكتبو وصف لروحنا باش صاحبنا يعرفنا في المطار (ص68)",
+    "caption_ar": "تمرين E: نكتبو وصف لروحنا لكي صاحبنا يعرفنا في المطار (ص68)",
     "w": 800,
     "h": 190,
     "bytes": 11595
@@ -488,7 +488,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس فيه نص قراءة (ص67) ومحادثة (37). الصوت المطلوب للمحادثة 37 بس، وهو في كتاب المعلم ص111. نص القراءة يقراه التلميذ بنفسه.",
+   "note_ar": "الدرس فيه نص قراءة (ص67) ومحادثة (37). الصوت المطلوب للمحادثة 37 فقط، وهو في كتاب المعلم ص111. نص القراءة يقرأه التلميذ بنفسه.",
    "method_ar": null
   },
   "quiz": [
@@ -531,7 +531,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "زدنا شرح النص فقرة بفقرة بالدارجة، وربطناه بالصفات اللي في التمارين، باش التلميذ يلقى الجواب بسرعة وقت المراجعة.",
+   "زدنا شرح النص فقرة بفقرة بالدارجة، وربطناه بالصفات التي في التمارين، لكي التلميذ يلقى الجواب بسرعة وقت المراجعة.",
    "زدنا قاعدة مضاعفة الحرف الساكن (big تصير bigger) خاطرها ما مذكورة في الكتاب، والتلميذ يحتاجها في تمرين المقارنة."
   ]
  }

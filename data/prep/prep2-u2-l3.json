@@ -143,7 +143,7 @@
    },
    {
     "point": "كتابة التاريخ ونطقه",
-    "explain_ar": "التعريف: التاريخ يُقرأ بصيغتين، ويُكتب بالرقم الترتيبي أو بالرقم المجرد. الصيغة: the first of July، أو July the first، وكتابةً 1st July أو 1 July. أمثلة: «on 24th December» (في الرابع والعشرين من ديسمبر)، و«the first of July» (الأول من يوليو). ملاحظة: الصيغة البريطانية تقدّم اليوم، والأمريكية تقدّم الشهر، والكتاب يتبع البريطانية. خطأ شائع: «on 24 December» بلا ترتيب في السياق المدرسي؛ والصواب «24th December» أو «the 24th of December»."
+    "explain_ar": "التعريف: التاريخ يُقرأ بصيغتين، ويُكتب بالرقم الترتيبي أو بالرقم المجرد. الصيغة: the first of July، أو July the first، وكتابةً 1st July أو 1 July. أمثلة: «on 24th December» (في الرابع والعشرين من ديسمبر)، و«the first of July» (الأول من يوليو). ملاحظة: الصيغة البريطانية تقدّم اليوم، والأمريكية تقدّم الشهر، والكتاب يتبع البريطانية. خطأ شائع: «on 24 December» بدون ترتيب في السياق المدرسي؛ والصواب «24th December» أو «the 24th of December»."
    },
    {
     "point": "in / on مع الوقت",
@@ -191,7 +191,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercise A on page 17 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين A محلول تحت في workbook_answers على صفحة 17.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمرين A صفحة 17 محلول تحت في تبويب الواجب."
    },
    {
@@ -216,7 +216,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises B to D on pages 17 and 18 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين B و C و D محلولين تحت في workbook_answers على صفحات 17 و 18.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمارين من B إلى D صفحتي 17 و18 محلولة تحت في تبويب الواجب."
    }
   ],
@@ -452,7 +452,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس فيه شعر (rhyme) على أيام الشهور. الصوت اختياري، وما تولّدش توا.",
+   "note_ar": "الدرس فيه شعر (rhyme) على أيام الشهور. الصوت اختياري، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -495,7 +495,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

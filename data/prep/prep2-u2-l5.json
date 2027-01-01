@@ -191,7 +191,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A and B on page 21 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين A و B محلولين تحت في workbook_answers على صفحة 21.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمرينان A وB صفحة 21 محلولان تحت في تبويب الواجب."
    }
   ],
@@ -281,7 +281,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس فيه مقطع سماع وتكرار (19) بس مافيهش نص قراءة. الصوت اختياري، وما تولّدش توا.",
+   "note_ar": "الدرس فيه مقطع سماع وتكرار (19) لكن مافيهش نص قراءة. الصوت اختياري، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -324,7 +324,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

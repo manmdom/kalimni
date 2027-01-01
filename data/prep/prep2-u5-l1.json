@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.1 (Other Countries). المصدر: كتاب الحصة 50–51، وكتاب الواجب 47. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.1 (Other Countries). المصدر: كتاب الحصة 50–51، وكتاب الواجب 47. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، ليس درس.",
  "grade": {
   "id": "prep2",
   "title_ar": "ثانية إعدادي",
@@ -47,9 +47,9 @@
   "objectives_ar": [
    "يسمّي بلدان وقارات بالإنجليزي: France، India، Japan، Oman، Egypt، Libya، Europe، Asia، Africa",
    "يسأل ويجاوب على السؤال Have you ever been to …? بـ Yes, I have / No, I haven't",
-   "يفرّق بين has gone to (راح وما رجعش) وhas been to (راح ورجع)",
+   "يفرّق بين has gone to (راح ولم يرجع) وhas been to (راح ورجع)",
    "يستعمل المضارع التام (present perfect) مع ever وnever للكلام على تجارب في العمر",
-   "يسمع ويفهم أربع تلاميذ يحكو على بلدانهم ويطلّع المعلومة اللي تناسب كل واحد"
+   "يسمع ويفهم أربع تلاميذ يحكو على بلدانهم ويستخرج المعلومة التي تناسب كل واحد"
   ],
   "vocabulary": [
    {
@@ -154,7 +154,7 @@
   "grammar": [
    {
     "point": "Present perfect مع ever وnever",
-    "explain_ar": "سبق في الدرس السابق (4.4) أن كتبنا قصة، وهنا نبدأ وحدة البلدان. التعريف: المضارع التام مع ever وnever يحكي عن تجربة في العمر بلا وقت محدد. الصيغة: Have you ever been to + البلد؟ — Yes, I have. أو No, I haven't. وI have never been to…. أمثلة: «Have you ever been to Japan? — No, I haven't» (هل سافرت إلى اليابان يومًا؟ لا)، و«I have never been to India» (لم أسافر إلى الهند قط). ملاحظة: بعد have يأتي التصريف الثالث been لا went، وهذا أشيع خطأ في هذا الدرس. خطأ شائع: «Have you ever went to Japan?»؛ والصواب «Have you ever been»."
+    "explain_ar": "سبق في الدرس السابق (4.4) أن كتبنا قصة، وهنا نبدأ وحدة البلدان. التعريف: المضارع التام مع ever وnever يحكي عن تجربة في العمر بدون وقت محدد. الصيغة: Have you ever been to + البلد؟ — Yes, I have. أو No, I haven't. وI have never been to…. أمثلة: «Have you ever been to Japan? — No, I haven't» (هل سافرت إلى اليابان يومًا؟ لا)، و«I have never been to India» (لم أسافر إلى الهند قط). ملاحظة: بعد have يأتي التصريف الثالث been لا went، وهذا أشيع خطأ في هذا الدرس. خطأ شائع: «Have you ever went to Japan?»؛ والصواب «Have you ever been»."
    },
    {
     "point": "has gone to وhas been to",
@@ -162,12 +162,12 @@
    },
    {
     "point": "أسماء البلدان بحرف كبير",
-    "explain_ar": "التعريف: أسماء البلدان والقارات تُكتب بحرف كبير، ومعظمها يأتي بلا the. الصيغة: France وIndia وLibya وAfrica وEurope، بلا أداة. أمثلة: «I come from Libya» (أنا من ليبيا)، و«She has been to France» (سافرت إلى فرنسا). ملاحظة: بعض الأسماء الرسمية تأخذ the مثل the United States of America وthe United Kingdom، وهي تُحفظ. خطأ شائع: «the Libya»؛ والصواب «Libya» بلا أداة."
+    "explain_ar": "التعريف: أسماء البلدان والقارات تُكتب بحرف كبير، ومعظمها يأتي بدون the. الصيغة: France وIndia وLibya وAfrica وEurope، بدون أداة. أمثلة: «I come from Libya» (أنا من ليبيا)، و«She has been to France» (سافرت إلى فرنسا). ملاحظة: بعض الأسماء الرسمية تأخذ the مثل the United States of America وthe United Kingdom، وهي تُحفظ. خطأ شائع: «the Libya»؛ والصواب «Libya» بدون أداة."
    }
   ],
   "explain": [
    {
-    "label_ar": "شنو هذا الدرس؟",
+    "label_ar": "ما هذا الدرس؟",
     "en": "Other Countries",
     "ar_ly": "بلدان أخرى — هذا أول درس في وحدة «حول العالم». والفكرة بسيطة: نتعلم الحديث عن بلدان أخرى: نسميها، ونسأل بعضنا إن كنا ذهبنا إليها، ونحكي ما تشتهر به. ونتعلم قاعدة المضارع التام التي نستخدمها في السؤال Have you ever been to …?"
    },
@@ -239,10 +239,10 @@
     "printed_page": 50,
     "instruction": "Now do Exercises A to C on page 47 of the Workbook.",
     "answers_ar": [
-     "تمرين إحالة على كتاب الواجب: ما فيهوش أسئلة في صفحة الحصة. الحل كامل في الواجب ص47 (A ؛ B ؛ C)."
+     "تمرين إحالة على كتاب الواجب: لا يحتوي على أسئلة في صفحة الحصة. الحل كامل في الواجب ص47 (A ؛ B ؛ C)."
     ],
     "audio_needed": false,
-    "verify_note_ar": "التعليمة منقولة حرفياً من ص50 (التمرين D إحالة للواجب، مش تمرين بأسئلة).",
+    "verify_note_ar": "التعليمة منقولة حرفياً من ص50 (التمرين D إحالة للواجب، ليس تمرين بأسئلة).",
     "why_ar": "إحالة: التمارين من A إلى C صفحة 47 محلولة تحت، ولا أسئلة في صفحة الحصة."
    },
    {
@@ -263,7 +263,7 @@
     "printed_page": 51,
     "instruction": "Work in groups to find out which countries other students have been to.",
     "answers_ar": [
-     "شغل مجموعات: كل واحد يسأل اللي حذاه Have you ever been to …? ويكتب اسم البلدان اللي لقاهم.",
+     "شغل مجموعات: كل واحد يسأل التي حذاه Have you ever been to …? ويكتب اسم البلدان التي لقاهم.",
      "مافيش جواب ثابت، والنتيجة تتكتب على السبورة."
     ],
     "audio_needed": false,
@@ -396,7 +396,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "ما فيش نص قراءة في هذا الدرس، بس فيه سماع (المقطع 30).",
+   "note_ar": "لا يوجد نص قراءة في هذا الدرس، لكن فيه سماع (المقطع 30).",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -439,7 +439,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "زدنا جدول صغير في الشرح: gone = راح ومازال هناك، been = راح ورجع، لأن هذا الفرق أكثـر حاجة يتلخبط فيها التلميذ.",
+   "زدنا جدول صغير في الشرح: gone = راح وما زال هناك، been = راح ورجع، لأن هذا الفرق أكثـر شيء يتلخبط فيها التلميذ.",
    "زدنا تنبيه على أسماء البلدان بحرف كبير، وهو خطأ متكرر في كتابة التلاميذ."
   ]
  }

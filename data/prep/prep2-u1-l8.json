@@ -45,7 +45,7 @@
   },
   "has_reading_passage": true,
   "objectives_ar": [
-   "يقرا قصة قصيرة ويفهم أحداثها بالترتيب",
+   "يقرأ قصة قصيرة ويفهم أحداثها بالترتيب",
    "يتعلم كلمات الطيور: binoculars, lens, white stork, feathers, wings, beak",
    "يعبّي ورقة معلومات على القصة: العنوان، الشخصيات، الموضوع، الرأي، كلمات جديدة",
    "يرتّب كلمات ويصنع جمل صح، ويراجع ضمائر الملكية"
@@ -133,7 +133,7 @@
    },
    {
     "point": "ضمائر الملكية (مراجعة)",
-    "explain_ar": "التعريف: نُعيد الضمائر الملكية التي سبقت في 1.3 لأن القصة تستعملها. الصيغة: mine، yours، hers، theirs، ours تأتي وحدها بلا اسم. أمثلة: «The pen isn't yours, it's mine» (القلم ليس لك، إنه لي)، و«These binoculars are hers» (هذا المنظار لها). ملاحظة: his لا تتغير، وhers وours وtheirs تنتهي بـs. خطأ شائع: «it's my»؛ والصواب «it's mine»."
+    "explain_ar": "التعريف: نُعيد الضمائر الملكية التي سبقت في 1.3 لأن القصة تستعملها. الصيغة: mine، yours، hers، theirs، ours تأتي وحدها بدون اسم. أمثلة: «The pen isn't yours, it's mine» (القلم ليس لك، إنه لي)، و«These binoculars are hers» (هذا المنظار لها). ملاحظة: his لا تتغير، وhers وours وtheirs تنتهي بـs. خطأ شائع: «it's my»؛ والصواب «it's mine»."
    }
   ],
   "explain": [
@@ -170,7 +170,7 @@
     "instruction": "Listen, read and answer the questions.",
     "answers_ar": "الأسئلة: 1 Who is the birdwatcher? 2 Where does she live?\nالأجوبة: 1 Muna. / 2 Libya. (مُنى هي متابعة الطيور، وتسكن في ليبيا، والرحلة كانت للكوف.)",
     "audio_needed": true,
-    "verify_note_ar": "الأسئلة مؤكدة من صورة صفحة 16: 1 Who is the birdwatcher? 2 Where does she live? والمقطع 10 هو اللي فيه القصة بالنطق. الأجوبة من كتاب المعلم ص32. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "verify_note_ar": "الأسئلة مؤكدة من صورة صفحة 16: 1 Who is the birdwatcher? 2 Where does she live? والمقطع 10 هو التي فيه القصة بالنطق. الأجوبة من كتاب المعلم ص32. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
     "why_ar": "الجواب من النص: منى هي التي تراقب الطيور، والبلد مذكور في أول النص. اقرأ السؤال، وابحث عن الكلمة المفتاحية، واقرأ جملتها."
    },
    {
@@ -179,14 +179,14 @@
     "instruction": "Now do Exercises A to E on pages 12 and 13 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: التمارين A–E محلولة تحت في workbook_answers على صفحات 12 و 13.",
     "audio_needed": false,
-    "verify_note_ar": "التمرين B في صفحة الحصة إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "التمرين B في صفحة الحصة إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: تمارين الواجب من A إلى E صفحتي 12 و13 محلولة تحت في تبويب الواجب."
    },
    {
     "exercise": "C",
     "printed_page": 16,
     "instruction": "Research and present: Find out about birds in Libya. Present your findings to your class.",
-    "answers_ar": "مشروع بحث مفتوح: الطالب يختار طير في ليبيا ويوصف شكله ولونه وحجمه ووين يعيش وشنو ياكل ووقت ما يطلع. مافيش جواب كتابي.",
+    "answers_ar": "مشروع بحث مفتوح: الطالب يختار طير في ليبيا ويوصف شكله ولونه وحجمه ووين يعيش وما ياكل ووقت ما يطلع. مافيش جواب كتابي.",
     "audio_needed": false,
     "why_ar": "مشروع بحث: تختار طيرًا في ليبيا وتصفه (الشكل واللون وأين يعيش وماذا يأكل). ولا جواب ثابت."
    }
@@ -265,7 +265,7 @@
      },
      {
       "n": 3,
-      "answer": "3 MUSEUM (تلقى فيها حوايج قديمة)",
+      "answer": "3 MUSEUM (تجد فيها أشياء قديمة)",
       "why_ar": "You can find very old things here."
      },
      {
@@ -275,12 +275,12 @@
      },
      {
       "n": 5,
-      "answer": "5 CHEETAH (حيوان سريع هلبا)",
+      "answer": "5 CHEETAH (حيوان سريع كثيرًا)",
       "why_ar": "This animal is very fast."
      },
      {
       "n": 6,
-      "answer": "6 LOVELY (زوين هلبا)",
+      "answer": "6 LOVELY (زوين كثيرًا)",
       "why_ar": "Very, very nice."
      },
      {
@@ -290,7 +290,7 @@
      },
      {
       "n": 8,
-      "answer": "الكلمة المخفية في العمود: SWEATER (حاجة تلبسها)",
+      "answer": "الكلمة المخفية في العمود: SWEATER (شيء تلبسها)",
       "why_ar": "You can wear this."
      }
     ],
@@ -316,11 +316,11 @@
      {
       "n": 3,
       "answer": "hers",
-      "why_ar": "الكتاب صار لليلى، فالتعبير hers."
+      "why_ar": "الكتاب حدث لليلى، فالتعبير hers."
      }
     ],
     "verify_note_ar": "الأجوبة من كتاب المعلم ص33.",
-    "why_ar": "ضمائر الملكية نفسها التي في درس 1.3: theirs وyours وmine وhers. وكل واحد يأخذ حقه بلا إعادة الاسم."
+    "why_ar": "ضمائر الملكية نفسها التي في درس 1.3: theirs وyours وmine وhers. وكل واحد يأخذ حقه بدون إعادة الاسم."
    },
    {
     "exercise": "E",
@@ -378,8 +378,8 @@
   ],
   "reading_audio": {
    "has_passage": true,
-   "note_ar": "الدرس فيه نص قراءة (قصة The Birdwatcher) في كتاب الحصة ص16، وفيه مقطع سماع رقم 10 في الكتاب. الصوت ما تولّدش توا.",
-   "method_ar": "mp3 للنص كامل بسرعة 0.95–1.0 + mp3 لكل فقرة، ويُشار إليه بـ audio.url في JSON. النص هو اللي في الصورة prep2-u1-l8-cb-story.jpg."
+   "note_ar": "الدرس فيه نص قراءة (قصة The Birdwatcher) في كتاب الحصة ص16، وفيه مقطع سماع رقم 10 في الكتاب. الصوت لا تُولَّد الآن.",
+   "method_ar": "mp3 للنص كامل بسرعة 0.95–1.0 + mp3 لكل فقرة، ويُشار إليه بـ audio.url في JSON. النص هو التي في الصورة prep2-u1-l8-cb-story.jpg."
   },
   "quiz": [
    {
@@ -423,7 +423,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

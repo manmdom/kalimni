@@ -45,7 +45,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يقرا نص على السنة الدراسية في إنجلترا وفي ليبيا ويفهم الفرق",
+   "يقرأ نص على السنة الدراسية في إنجلترا وفي ليبيا ويفهم الفرق",
    "يتعلم كلمات: term, semester, half-term, fortnight, skateboard, explain",
    "يفهم من السياق معنى nobody و for example",
    "يكتب فقرة صح بالحروف الكبيرة والفواصل"
@@ -95,7 +95,7 @@
    },
    {
     "en": "holiday",
-    "ar_ly": "عطلة",
+    "ar_ly": "إجازة",
     "ipa": "/ˈhɒlədeɪ/",
     "example": "I'm on holiday here.",
     "vocabulary_type": "lesson_vocabulary"
@@ -166,8 +166,8 @@
     "printed_page": 25,
     "audio_needed": false,
     "instruction": "Read and answer the questions. 1 How many half-term holidays does Simon have in a year? 2 Which holidays are at the same time every year in Libya?",
-    "answers_ar": "1 Three half-term holidays (واحد في وسط كل فصل من الفصول الثلاثة). 2 Independence Day (24 ديسمبر) — الكتاب يعطي عيد الاستقلال بس. إضافة من الكاتب (من ملاحظة كتاب المعلم ص46): الطلبة يقدر يذكرو كذلك 17 فبراير، وعيد العمال 1 مايو، ويوم التحرير 23 أكتوبر، ويوم الشهيد 16 سبتمبر.",
-    "verify_note_ar": "السؤالين مطبوعين في أسفل ص25 (كانو مقصوصين في القصّة)؛ الأجوبة من كتاب المعلم ص46.",
+    "answers_ar": "1 Three half-term holidays (واحد في وسط كل فصل من الفصول الثلاثة). 2 Independence Day (24 ديسمبر) — الكتاب يعطي عيد الاستقلال فقط. إضافة من الكاتب (من ملاحظة كتاب المعلم ص46): الطلبة يقدر يذكرو كذلك 17 فبراير، وعيد العمال 1 مايو، ويوم التحرير 23 أكتوبر، ويوم الشهيد 16 سبتمبر.",
+    "verify_note_ar": "السؤالين مطبوعين في أسفل ص25 (كانوا مقصوصين في القصّة)؛ الأجوبة من كتاب المعلم ص46.",
     "why_ar": "الجواب من النص: عدد العطل مذكور، والعيد بالاسم والتاريخ. ابحث عن الكلمة المفتاحية في السؤال واقرأ سطرها."
    },
    {
@@ -184,7 +184,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A to D on pages 21, 22 and 23 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمارين A إلى D محلولين تحت في workbook_answers على صفحات 21 و 22 و 23.",
-    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
     "why_ar": "إحالة: التمارين من A إلى D صفحات 21 إلى 23 محلولة تحت في تبويب الواجب."
    }
   ],
@@ -356,7 +356,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الدرس فيه قصة قصيرة (ص25) بس مش نص قراءة طويل في الـJSON. الصوت اختياري، وما تولّدش توا.",
+   "note_ar": "الدرس فيه قصة قصيرة (ص25) لكن ليس نص قراءة طويل في الـJSON. الصوت اختياري، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -399,7 +399,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

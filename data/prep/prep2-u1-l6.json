@@ -45,7 +45,7 @@
   },
   "has_reading_passage": false,
   "objectives_ar": [
-   "يقرا تعليمات مرتّبة ويتبع الخطوات: What you need / What you do",
+   "يقرأ تعليمات مرتّبة ويتبع الخطوات: What you need / What you do",
    "يتعلم كلمات الأدوات: cardboard, punch, ribbon, string, glue, sheet",
    "يفهم صيغة الأمر (imperative) في التعليمات",
    "يكتب عشر جمل على روتينه بظروف التكرار"
@@ -125,7 +125,7 @@
   "grammar": [
    {
     "point": "Imperative (صيغة الأمر)",
-    "explain_ar": "سبق في الدرس السابق (1.5) أن حاورنا صاحب الألبوم، وهنا نقرأ تعليمات لصنعه. التعريف: صيغة الأمر تُستعمل في التعليمات، وتُبنى بالفعل الأساسي بلا فاعل. الصيغة: الفعل الأساسي + بقية الجملة. أمثلة: «Make holes with the punch» (اعمل ثقوبًا بالخرّامة)، و«Put the paper between the two covers» (ضع الورق بين الغلافين)، و«Use glue to stick your pictures» (استخدم اللاصق لتلصق صورك). ملاحظة: صيغة الأمر تُخاطب القارئ ضمنًا، فلا تُكتب you كما سبق في 8.6. خطأ شائع: «You make holes»؛ والصواب «Make holes»."
+    "explain_ar": "سبق في الدرس السابق (1.5) أن حاورنا صاحب الألبوم، وهنا نقرأ تعليمات لصنعه. التعريف: صيغة الأمر تُستعمل في التعليمات، وتُبنى بالفعل الأساسي بدون فاعل. الصيغة: الفعل الأساسي + بقية الجملة. أمثلة: «Make holes with the punch» (اعمل ثقوبًا بالخرّامة)، و«Put the paper between the two covers» (ضع الورق بين الغلافين)، و«Use glue to stick your pictures» (استخدم اللاصق لتلصق صورك). ملاحظة: صيغة الأمر تُخاطب القارئ ضمنًا، فلا تُكتب you كما سبق في 8.6. خطأ شائع: «You make holes»؛ والصواب «Make holes»."
    },
    {
     "point": "with / through / between",
@@ -158,7 +158,7 @@
     "exercise": "A",
     "printed_page": 14,
     "instruction": "Listen and read.",
-    "answers_ar": "المواد: two pieces of cardboard or thick paper for the covers / lots of sheets of paper of the same size / a punch to make holes / some ribbon or string / some glue. والخطوات الخمس 1–5 زي ما هي في الصفحة (شوف explain).",
+    "answers_ar": "المواد: two pieces of cardboard or thick paper for the covers / lots of sheets of paper of the same size / a punch to make holes / some ribbon or string / some glue. والخطوات الخمس 1–5 مثل ما هي في الصفحة (انظر explain).",
     "audio_needed": true,
     "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
     "why_ar": "هذا نص تعليمات لا تمرين: المواد والخطوات. ولماذا الترتيب مهم؟ لأن كل خطوة تحتاج التي قبلها: تُحدث الثقب قبل أن تربط الشريط."
@@ -254,7 +254,7 @@
   ],
   "reading_audio": {
    "has_passage": false,
-   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. لا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -266,7 +266,7 @@
      "Making"
     ],
     "answer": "Make",
-    "why_ar": "التعليمات تبدأ بالفعل بلا فاعل، وهي صيغة الأمر."
+    "why_ar": "التعليمات تبدأ بالفعل بدون فاعل، وهي صيغة الأمر."
    },
    {
     "q_en": "Put the paper ___ the two covers.",
@@ -297,7 +297,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "objectives_ar وexplain — صياغة الكاتب، ليس نصًّا مطبوعًا في الكتاب.",
    "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
   ]
  }

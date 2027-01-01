@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
  "sample": false,
- "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.6 (Countries of the World). المصدر: كتاب الحصة 58، وكتاب الواجب 54–55. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.6 (Countries of the World). المصدر: كتاب الحصة 58، وكتاب الواجب 54–55. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، ليس درس.",
  "grade": {
   "id": "prep2",
   "title_ar": "ثانية إعدادي",
@@ -49,7 +49,7 @@
    "يستعمل جهات البوصلة: north, south, east, west, northeast, northwest, southeast, southwest",
    "يميّز بين كلمات المجموعات: top/centre/right/left، mountains/rivers/islands/lakes، towns/cities/villages",
    "يراجع المقارنة والتفضيل للصفات القصيرة ويكمّل الجدول",
-   "يقرا فقرة ويستنتج البلد اللي تحكي عليه"
+   "يقرأ فقرة ويستنتج البلد التي تحكي عليه"
   ],
   "vocabulary": [
    {
@@ -154,16 +154,16 @@
   "grammar": [
    {
     "point": "Stating where a place is",
-    "explain_ar": "سبق في الدرس السابق (5.5) أن تعرّفنا على إندونيسيا، وهنا نُحدّد مواقع البلدان. التعريف: موقع المكان يُقال بجهة البوصلة مع حرف الجر المناسب. الصيغة: north/south/east/west of + المكان بلا the، أو in the north of + المكان، أو in the centre وon the coast. أمثلة: «Italy is north of Libya» (إيطاليا شمال ليبيا)، و«It is in the north of the country» (تقع في شمال البلد)، و«The town is on the coast» (البلدة على الساحل). ملاحظة: north of بلا the، وin the north of بـthe، والفرق في التركيب لا في المعنى. خطأ شائع: «Italy is the north of Libya»؛ والصواب «north of Libya» بلا the."
+    "explain_ar": "سبق في الدرس السابق (5.5) أن تعرّفنا على إندونيسيا، وهنا نُحدّد مواقع البلدان. التعريف: موقع المكان يُقال بجهة البوصلة مع حرف الجر المناسب. الصيغة: north/south/east/west of + المكان بدون the، أو in the north of + المكان، أو in the centre وon the coast. أمثلة: «Italy is north of Libya» (إيطاليا شمال ليبيا)، و«It is in the north of the country» (تقع في شمال البلد)، و«The town is on the coast» (البلدة على الساحل). ملاحظة: north of بدون the، وin the north of بـthe، والفرق في التركيب لا في المعنى. خطأ شائع: «Italy is the north of Libya»؛ والصواب «north of Libya» بدون the."
    },
    {
     "point": "Comparative & superlative — الصفات القصيرة",
-    "explain_ar": "التعريف: الصفات القصيرة تتبدل بإضافة er للتفضيل النسبي وest للتفضيل المطلق، مع تعديلات إملائية. الصيغة: cold ← colder ← coldest، وhot ← hotter ← hottest (تضعيف الساكن)، وlarge ← larger ← largest (بلا تضعيف)، وdry ← drier ← driest (y تصير i). أمثلة: «Cairo is hotter than Tripoli» (القاهرة أحر من طرابلس)، و«This is the driest month» (هذا أجف شهر). ملاحظة: التضعيف يحدث إذا انتهت الصفة بحرف ساكن واحد سبقه حرف علة واحد كما في hot وbig. خطأ شائع: «hoter»؛ والصواب «hotter» بحرفين."
+    "explain_ar": "التعريف: الصفات القصيرة تتبدل بإضافة er للتفضيل النسبي وest للتفضيل المطلق، مع تعديلات إملائية. الصيغة: cold ← colder ← coldest، وhot ← hotter ← hottest (تضعيف الساكن)، وlarge ← larger ← largest (بدون تضعيف)، وdry ← drier ← driest (y تصير i). أمثلة: «Cairo is hotter than Tripoli» (القاهرة أحر من طرابلس)، و«This is the driest month» (هذا أجف شهر). ملاحظة: التضعيف يحدث إذا انتهت الصفة بحرف ساكن واحد سبقه حرف علة واحد كما في hot وbig. خطأ شائع: «hoter»؛ والصواب «hotter» بحرفين."
    }
   ],
   "explain": [
    {
-    "label_ar": "شنو هذا الدرس؟",
+    "label_ar": "ما هذا الدرس؟",
     "en": "Countries of the World",
     "ar_ly": "بلدان العالم — نتعلم وصف مواقع البلدان على الخريطة بجهات البوصلة، ونستخدم خريطة العالم في الكتاب (وليبيا ملونة فيها). ثم نقرأ فقرات ونستنتج البلد من الوصف، ونراجع المقارنة والتفضيل."
    },
@@ -198,7 +198,7 @@
      "2 left — top ؛ centre ؛ right ؛ left.",
      "3 lakes — mountains ؛ rivers ؛ islands ؛ lakes.",
      "4 villages — towns ؛ cities ؛ villages.",
-     "الكلمات اللي في المربّع: left ؛ lakes ؛ villages ؛ west — كل كلمة تنحط في مجموعة وحدة بس."
+     "الكلمات التي في المربّع: left ؛ lakes ؛ villages ؛ west — كل كلمة تنحط في مجموعة وحدة فقط."
     ],
     "audio_needed": false,
     "verify_note_ar": "الأجوبة من كتاب المعلم ص95 — مطابقة.",
@@ -224,11 +224,11 @@
     "printed_page": 58,
     "instruction": "Read paragraphs A–F. Decide together which country each paragraph is about.",
     "answers_ar": [
-     "A Australia — بلد جزيرة كبيرة هلبا",
-     "B Italy — جبال في الوسط والشمال، زوز أنهار كبار، بحيرتين",
+     "A Australia — بلد جزيرة كبيرة كثيرًا",
+     "B Italy — جبال في الوسط والشمال، اثنان أنهار كبار، بحيرتين",
      "C South Africa — جبال في الغرب، بحيرة كبيرة في الجنوب الغربي",
      "D Libya — بلد كبير أغلب أرضه صحرا، وثلاث مناطق جبلية",
-     "E China — زوز أنهار طوال يبداو في الوسط ويمشيو للساحل الشرقي",
+     "E China — اثنان أنهار طوال يبداو في الوسط ويمشيو للساحل الشرقي",
      "F Mexico — جبال في الجنوب الشرقي، ونهر يبدا في الجبال ويمشي للساحل الغربي"
     ],
     "audio_needed": false,
@@ -307,7 +307,7 @@
      },
      {
       "n": 11,
-      "answer": "✗ — الصح: They are the Yangtze and the Yellow River.",
+      "answer": "✗ — الصحيح: They are the Yangtze and the Yellow River.",
       "why_ar": "الصفحة تقول the Yangtze and the Red River وهذا خطأ، والنهر الثاني هو الأصفر."
      },
      {
@@ -317,11 +317,11 @@
      },
      {
       "n": 13,
-      "answer": "✗ — الصح: The city of Shanghai is on the Yangtze.",
+      "answer": "✗ — الصحيح: The city of Shanghai is on the Yangtze.",
       "why_ar": "الصفحة تقول إن شنغهاي على النهر الأصفر وهذا خطأ، وهي على اليانغتسي."
      }
     ],
-    "verify_note_ar": "تنبيه: المفتاح المطبوع (ص96) فيه غلطتين في 11 و13: حاطّ ✓ في محل ✗. الصح مكتوب فوق، وشرح الدرس نفسه (explain) كان يقول الصح."
+    "verify_note_ar": "تنبيه: المفتاح المطبوع (ص96) فيه غلطتين في 11 و13: حاطّ ✓ في محل ✗. الصحيح مكتوب فوق، وشرح الدرس نفسه (explain) كان يقول الصحيح."
    },
    {
     "exercise": "B",
@@ -465,7 +465,7 @@
   ],
   "reading_audio": {
    "has_passage": true,
-   "note_ar": "الدرس فيه فقرات قراءة (A–F) وجمل الخريطة. الصوت مطلوب حسب قاعدة القراءة، وما تولّدش توا.",
+   "note_ar": "الدرس فيه فقرات قراءة (A–F) وجمل الخريطة. الصوت مطلوب حسب قاعدة القراءة، ولا تُولَّد الآن.",
    "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
   },
   "quiz": [
@@ -508,7 +508,7 @@
    "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
   },
   "author_additions_ar": [
-   "زدنا شرح بالعربي لكل فقرة A–F مع الدليل من النص، باش التلميذ يفهم علاش هذا البلد مش غيره.",
+   "زدنا شرح بالعربي لكل فقرة A–F مع الدليل من النص، لكي التلميذ يفهم لماذا هذا البلد ليس غيره.",
    "زدنا قاعدة north of مقابل in the north of، لأنها تخلط على التلاميذ."
   ]
  }

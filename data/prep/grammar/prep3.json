@@ -1,0 +1,2480 @@
+{
+ "schema_version": "1.0",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "rules": [
+  {
+   "id": "present-continuous",
+   "tag": "Grammar",
+   "title_en": "Present Continuous",
+   "title_ar": "زمن المضارع المستمر",
+   "lesson_id": "prep3-u7-l7",
+   "lesson_code": "7.7",
+   "lesson_title_ar": "الزحف الصحراوي",
+   "note_ar": "القاعدة الأساسية للمضارع المستمر",
+   "use": {
+    "ar": "نستعمل المضارع المستمر للكلام عن حدث يحصل الآن، أو في هذه الفترة من الزمن ولم ينته بعد.",
+    "table": [
+     {
+      "ar": "المفرد (I)",
+      "form": "I → am + (v + ing)"
+     },
+     {
+      "ar": "المفرد (He / She / It)",
+      "form": "He / She / It → is + (v + ing)"
+     },
+     {
+      "ar": "الجمع (You / We / They)",
+      "form": "You / We / They → are + (v + ing)"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "في حالة الإثبات",
+     "title_en": "Affirmative",
+     "formula": "Subject + am / is / are + (v + ing)",
+     "items": [
+      {
+       "q": "He (eat) a burger now.",
+       "a": "He is eating a burger now."
+      },
+      {
+       "q": "They (play) football at the moment.",
+       "a": "They are playing football at the moment."
+      },
+      {
+       "q": "I (write) a letter.",
+       "a": "I am writing a letter."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "في حالة النفي",
+     "title_en": "Negative",
+     "formula": "Subject + am / is / are + not + (v + ing)",
+     "note": "am not = I'm not، وis not = isn't، وare not = aren't.",
+     "items": [
+      {
+       "q": "She (not / read) a book.",
+       "a": "She isn't reading a book."
+      },
+      {
+       "q": "We (not / swim) today.",
+       "a": "We aren't swimming today."
+      },
+      {
+       "q": "I (not / sleep).",
+       "a": "I'm not sleeping."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "في حالة السؤال",
+     "title_en": "Question",
+     "formula": "Am / Is / Are + subject + (v + ing) ...?",
+     "items": [
+      {
+       "q": "Ali (listen) to the radio?",
+       "a": "Is Ali listening to the radio?"
+      },
+      {
+       "q": "they (watch) a film?",
+       "a": "Are they watching a film?"
+      },
+      {
+       "q": "you (wait) for me?",
+       "a": "Are you waiting for me?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "كلمات تدلّ عليه: now، at the moment، Look!، Listen!، these days.",
+     "ex": "Look! It is raining."
+    },
+    {
+     "ar": "أفعال الحالة (like, want, know, need, understand) لا تأخذ ing في هذا الزمن.",
+     "ex": "I want a cup of tea. (not: I am wanting)"
+    },
+    {
+     "ar": "الفعل الذي ينتهي بحرف e نحذفه قبل ing: write > writing، make > making.",
+     "ex": "He is making a cake."
+    }
+   ],
+   "practice": [
+    {
+     "q": "The children ........ in the garden.",
+     "options": [
+      "a- is playing",
+      "b- are playing",
+      "c- play"
+     ],
+     "answer": "b- are playing"
+    },
+    {
+     "q": "What ........ you ........ now?",
+     "options": [
+      "a- do / do",
+      "b- are / doing",
+      "c- is / doing"
+     ],
+     "answer": "b- are / doing"
+    },
+    {
+     "q": "She ........ TV at the moment.",
+     "options": [
+      "a- isn't watching",
+      "b- doesn't watch",
+      "c- not watching"
+     ],
+     "answer": "a- isn't watching"
+    }
+   ]
+  },
+  {
+   "id": "ing-spelling",
+   "tag": "Grammar",
+   "title_en": "Adding -ing",
+   "title_ar": "قواعد إضافة ing للفعل",
+   "lesson_id": "prep3-u1-l3",
+   "lesson_code": "1.3",
+   "lesson_title_ar": "مقابلة مع السيد جيمز",
+   "note_ar": "نفس القواعد في كل زمن مستمر وبعد like / enjoy",
+   "use": {
+    "ar": "نضيف ing للفعل في المضارع المستمر، وفي الماضي المستمر، وبعد أفعال مثل like و love و hate و enjoy. للـ ing خمس حالات، وكل حالة لها قاعدة ثابتة."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الفعل العادي",
+     "title_en": "Most verbs",
+     "formula": "verb + ing",
+     "note": "أغلب الأفعال تأخذ ing مباشرة بلا أي تغيير.",
+     "items": [
+      {
+       "q": "play",
+       "a": "playing"
+      },
+      {
+       "q": "read",
+       "a": "reading"
+      },
+      {
+       "q": "watch",
+       "a": "watching"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الفعل الذي ينتهي بحرف e صامت",
+     "title_en": "Verbs ending in -e",
+     "formula": "verb (without e) + ing",
+     "note": "نحذف الـ e ونضيف ing.",
+     "items": [
+      {
+       "q": "write",
+       "a": "writing"
+      },
+      {
+       "q": "make",
+       "a": "making"
+      },
+      {
+       "q": "come",
+       "a": "coming"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "الفعل القصير الذي ينتهي بحرف ساكن",
+     "title_en": "Double the last letter",
+     "formula": "verb + last letter + ing",
+     "note": "لو الفعل قصير (حرف ساكن + حرف علة + حرف ساكن) نضاعف الحرف الأخير.",
+     "items": [
+      {
+       "q": "run",
+       "a": "running"
+      },
+      {
+       "q": "sit",
+       "a": "sitting"
+      },
+      {
+       "q": "swim",
+       "a": "swimming"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "الفعل الذي ينتهي بـ ie",
+     "title_en": "Verbs ending in -ie",
+     "formula": "ie > y + ing",
+     "items": [
+      {
+       "q": "lie",
+       "a": "lying"
+      },
+      {
+       "q": "die",
+       "a": "dying"
+      },
+      {
+       "q": "tie",
+       "a": "tying"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "استثناءات لازم تحفظها",
+     "title_en": "Exceptions",
+     "note": "أفعال لا تتبع القواعد أعلاه، نحفظها كما هي.",
+     "items": [
+      {
+       "q": "see",
+       "a": "seeing"
+      },
+      {
+       "q": "be",
+       "a": "being"
+      },
+      {
+       "q": "visit",
+       "a": "visiting"
+      },
+      {
+       "q": "travel",
+       "a": "travelling"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "لو الفعل ينتهي بحرفين علة (ea, ee, oo) لا نضاعف: eat > eating، feel > feeling.",
+     "ex": "He is eating an apple."
+    },
+    {
+     "ar": "الفعل الذي ينتهي بـ y نتركها ونضيف ing: study > studying، carry > carrying.",
+     "ex": "She is studying English."
+    },
+    {
+     "ar": "في الفعل المركّب نغيّر الكلمة الثانية فقط: get up > getting up.",
+     "ex": "He is getting up early."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She is ........ (sit) next to the window.",
+     "answer": "sitting"
+    },
+    {
+     "q": "They are ........ (make) a cake.",
+     "answer": "making"
+    },
+    {
+     "q": "He is ........ (lie) on the bed.",
+     "answer": "lying"
+    },
+    {
+     "q": "We are ........ (study) for the test.",
+     "answer": "studying"
+    }
+   ]
+  },
+  {
+   "id": "past-continuous",
+   "tag": "Grammar",
+   "title_en": "Past Continuous",
+   "title_ar": "زمن الماضي المستمر",
+   "lesson_id": "prep3-u8-l1",
+   "lesson_code": "8.1",
+   "lesson_title_ar": "السماع: خبر وماضي مستمر",
+   "note_ar": "مع الماضي البسيط للحكاية",
+   "use": {
+    "ar": "نستعمل الماضي المستمر للكلام عن حدث كان مستمر في وقت معيّن في الماضي، وللخلفية الذي كان فيها حدث ثانٍ قصير.",
+    "table": [
+     {
+      "ar": "اسم مفرد (I / He / She / It)",
+      "form": "was + (v + ing)"
+     },
+     {
+      "ar": "اسم جمع (You / We / They)",
+      "form": "were + (v + ing)"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "في حالة الإثبات",
+     "title_en": "Affirmative",
+     "formula": "Subject + was / were + (v + ing)",
+     "items": [
+      {
+       "q": "He (eat) a burger at 8 o'clock.",
+       "a": "He was eating a burger at 8 o'clock."
+      },
+      {
+       "q": "They (play) tennis yesterday afternoon.",
+       "a": "They were playing tennis yesterday afternoon."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "في حالة النفي",
+     "title_en": "Negative",
+     "formula": "Subject + was / were + not + (v + ing)",
+     "note": "was not = wasn't، وwere not = weren't.",
+     "items": [
+      {
+       "q": "Rana (not / clean) the house.",
+       "a": "Rana wasn't cleaning the house."
+      },
+      {
+       "q": "We (not / swim) at six.",
+       "a": "We weren't swimming at six."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "في حالة السؤال",
+     "title_en": "Question",
+     "formula": "Was / Were + subject + (v + ing) ...?",
+     "items": [
+      {
+       "q": "Ali (listen) to the radio?",
+       "a": "Was Ali listening to the radio?"
+      },
+      {
+       "q": "they (watch) a film?",
+       "a": "Were they watching a film?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "لما يأتي حدث قصير في وسط حدث طويل: الطويل بالماضي المستمر، والقصير بالماضي البسيط، ونربطها بـ when أو while.",
+     "ex": "I was walking home when I saw Ahmed."
+    },
+    {
+     "ar": "while يأتي معها الماضي المستمر في الغالب، وwhen معها الماضي البسيط.",
+     "ex": "While we were eating, the phone rang."
+    },
+    {
+     "ar": "كان + اسم مفرد = was، وكان + جمع = were. راجع الفاعل قبل الاختيار.",
+     "ex": "The boys were playing. The boy was playing."
+    }
+   ],
+   "practice": [
+    {
+     "q": "At 7 o'clock yesterday, I ........ dinner.",
+     "options": [
+      "a- cooked",
+      "b- was cooking",
+      "c- am cooking"
+     ],
+     "answer": "b- was cooking"
+    },
+    {
+     "q": "They ........ football when it started to rain.",
+     "options": [
+      "a- were playing",
+      "b- played",
+      "c- are playing"
+     ],
+     "answer": "a- were playing"
+    },
+    {
+     "q": "........ she ........ when you called?",
+     "options": [
+      "a- Was / sleeping",
+      "b- Did / sleep",
+      "c- Were / sleeping"
+     ],
+     "answer": "a- Was / sleeping"
+    }
+   ]
+  },
+  {
+   "id": "adjective-order",
+   "tag": "Grammar",
+   "title_en": "Adjectives Order",
+   "title_ar": "ترتيب الصفات",
+   "lesson_id": "prep3-u4-l2",
+   "lesson_code": "4.2",
+   "lesson_title_ar": "القراءة: الصفة قبل الاسم",
+   "note_ar": "الصفة تأتي قبل الاسم، والترتيب ثابت",
+   "use": {
+    "ar": "عند وصف اسم بأكثر من صفة، الصفات لا تأتي بأي ترتيب. لها ترتيب ثابت في الإنجليزي، ولو بدّلته الجملة تصبح غريبة. الترتيب من الأول للآخر: الرأي، الحجم، العمر، الشكل، اللون، الجنسية، المادة."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الرأي / صفة عامة",
+     "title_en": "Opinion",
+     "items": [
+      {
+       "q": "beautiful, expensive, good, ugly, nice, lovely"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الحجم",
+     "title_en": "Size",
+     "items": [
+      {
+       "q": "big, small, long, little, short, narrow, wide"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "العمر",
+     "title_en": "Age",
+     "items": [
+      {
+       "q": "new, old, young, modern, ancient"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "الشكل",
+     "title_en": "Shape",
+     "items": [
+      {
+       "q": "curly, square, triangle, circle, straight, round"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "اللون",
+     "title_en": "Colour",
+     "items": [
+      {
+       "q": "white, red, yellow, blue, black, green"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "الجنسية / الأصل",
+     "title_en": "Origin",
+     "items": [
+      {
+       "q": "Iraqi, French, Italian, Japanese, British, Libyan"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "المادة",
+     "title_en": "Material",
+     "items": [
+      {
+       "q": "cotton, plastic, steel, silver, gold, wooden"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "الترتيب المختصر الذي يسهّل الحفظ: رأي، حجم، عمر، شكل، لون، أصل، مادة. أول حرف من كل واحدة: ر ح ع ش ل أ م.",
+     "ex": "a nice small new round white Italian leather bag"
+    },
+    {
+     "ar": "إذا كان لديك لونان، نضع and بينهما، وتبقى الصفة قبل الاسم.",
+     "ex": "They have a beautiful green and red house."
+    },
+    {
+     "ar": "لا نضيف and بين الصفات العادية، إلا إذا كانت آخر صفة.",
+     "ex": "a big old house (not: a big and old house)"
+    },
+    {
+     "ar": "الصفة لا تأخذ s في الجمع، تبقى كما هي.",
+     "ex": "two big cars (not: two bigs cars)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "The girl has (black, long, nice) hair.",
+     "answer": "The girl has nice long black hair."
+    },
+    {
+     "q": "Suha has (straight, beautiful, blond) hair.",
+     "answer": "Suha has beautiful straight blond hair."
+    },
+    {
+     "q": "It is a (little, French, beautiful, black) table.",
+     "answer": "It is a beautiful little black French table."
+    },
+    {
+     "q": "Nada has ........ hair.",
+     "options": [
+      "a- beautiful curly black",
+      "b- black beautiful curly",
+      "c- curly black beautiful"
+     ],
+     "answer": "a- beautiful curly black"
+    }
+   ]
+  },
+  {
+   "id": "telling-time-1",
+   "tag": "Grammar",
+   "title_en": "Telling the time",
+   "title_ar": "التعبير عن الوقت (1)",
+   "lesson_id": "prep3-u6-l5",
+   "lesson_code": "6.5",
+   "lesson_title_ar": "جدول الحصص",
+   "note_ar": "الجزء الثاني من نفس الموضوع ورقة مستقلة تحت",
+   "use": {
+    "ar": "للسؤال عن الوقت نقول: What time is it? أو What's the time? وللجواب عندنا طريقتان: نقرأ الساعة ثم الدقائق، أو نقرأ الدقائق ثم الساعة باستخدام past."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "نقرأ الساعة ثم الدقائق",
+     "title_en": "Hour then minutes",
+     "formula": "It is + hour + minutes",
+     "items": [
+      {
+       "q": "5:10",
+       "a": "It is five ten."
+      },
+      {
+       "q": "11:20",
+       "a": "It is eleven twenty."
+      },
+      {
+       "q": "7:40",
+       "a": "It is seven forty."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "نقرأ الدقائق ثم الساعة (باستخدام past)",
+     "title_en": "Minutes then hour",
+     "formula": "It is + minutes + past + hour",
+     "items": [
+      {
+       "q": "5:10",
+       "a": "It is ten past five."
+      },
+      {
+       "q": "11:20",
+       "a": "It is twenty past eleven."
+      },
+      {
+       "q": "9:05",
+       "a": "It is five past nine."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "إذا كان الرقم أقل من 12:00 نكتبه مباشرة.",
+     "ex": "10:00 > It is ten o'clock."
+    },
+    {
+     "ar": "إذا كان الرقم أكثر من 12:00 نطرح منه 12.",
+     "ex": "14:03 > 2:03 > It is two three. / 15:00 > 3:00 > It is three o'clock."
+    },
+    {
+     "ar": "إذا كانت الساعة بلا دقائق نكتب الساعة وبعدها كلمة o'clock.",
+     "ex": "7:00 > It's seven o'clock. / 16:00 > It's four o'clock."
+    },
+    {
+     "ar": "إذا كانت الساعة تشير إلى النصف (30 دقيقة) نستخدم half past.",
+     "ex": "8:30 > It's half past eight. / 17:30 > It's half past five."
+    }
+   ],
+   "practice": [
+    {
+     "q": "12:15",
+     "answer": "It is twelve fifteen. / It is a quarter past twelve."
+    },
+    {
+     "q": "6:30",
+     "answer": "It is half past six."
+    },
+    {
+     "q": "18:00",
+     "answer": "It is six o'clock."
+    },
+    {
+     "q": "20:45",
+     "answer": "It is eight forty-five. / It is a quarter to nine."
+    }
+   ]
+  },
+  {
+   "id": "telling-time-2",
+   "tag": "Grammar",
+   "title_en": "Telling the time (2)",
+   "title_ar": "التعبير عن الوقت (2)",
+   "lesson_id": "prep3-u4-l1",
+   "lesson_code": "4.1",
+   "lesson_title_ar": "السماع: الوقت من ... إلى",
+   "note_ar": "يكمّل ورقة الوقت (1)",
+   "use": {
+    "ar": "في هذا الجزء نكمل الربع والنصف، ونعرف كيف نقرأ الساعات التي تزيد على 12، والأرقام التي يجب حفظها للدقائق."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "إذا كانت الساعة تقرا ربع",
+     "title_en": "quarter past",
+     "formula": "It is + a quarter past + hour",
+     "items": [
+      {
+       "q": "10:15",
+       "a": "It's a quarter past ten."
+      },
+      {
+       "q": "17:15",
+       "a": "It's a quarter past five."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "إذا كانت الساعة تقرا إلا ربع",
+     "title_en": "quarter to",
+     "formula": "It is + a quarter to + next hour",
+     "note": "الدقائق 45 تعني باقي ربع على الساعة التي بعدها، فنقول to وليس past.",
+     "items": [
+      {
+       "q": "2:45",
+       "a": "It's a quarter to three."
+      },
+      {
+       "q": "15:45",
+       "a": "It's a quarter to four."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "الساعات فوق 12",
+     "title_en": "24-hour clock",
+     "note": "نطرح 12 ونقرأ: 13 الواحدة، 14 الثانية، 15 الثالثة، 16 الرابعة، 17 الخامسة، 18 السادسة، 19 السابعة، 20 الثامنة، 21 التاسعة، 22 العاشرة، 23 الحادية عشرة."
+    },
+    {
+     "n": 4,
+     "title_ar": "أرقام لازم تحفظها لكتابة الدقائق",
+     "title_en": "Minutes",
+     "items": [
+      {
+       "q": "1 one, 2 two, 3 three, 4 four, 5 five"
+      },
+      {
+       "q": "6 six, 7 seven, 8 eight, 9 nine, 10 ten"
+      },
+      {
+       "q": "11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen"
+      },
+      {
+       "q": "16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty"
+      },
+      {
+       "q": "29 twenty-nine, 30 thirty, 39 thirty-nine, 40 forty"
+      },
+      {
+       "q": "49 forty-nine, 50 fifty, 59 fifty-nine, 60 sixty"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "past معناها (وخّرت)، وto معناها (باقي). الدقائق من 1 إلى 30 مع past، ومن 31 إلى 59 مع to.",
+     "ex": "4:50 > It's ten to five."
+    },
+    {
+     "ar": "في السؤال على الوقت نستعمل at قبل الساعة.",
+     "ex": "The lesson starts at half past eight."
+    },
+    {
+     "ar": "لا نقول o'clock مع الدقائق، o'clock للساعة الكاملة فقط.",
+     "ex": "It's seven o'clock. (not: seven o'clock ten)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "11:45",
+     "answer": "It's a quarter to twelve."
+    },
+    {
+     "q": "21:15",
+     "answer": "It's a quarter past nine."
+    },
+    {
+     "q": "19:30",
+     "answer": "It's half past seven."
+    },
+    {
+     "q": "16:55",
+     "answer": "It's five to five."
+    }
+   ]
+  },
+  {
+   "id": "giving-reasons",
+   "tag": "Grammar",
+   "title_en": "Giving reasons",
+   "title_ar": "إعطاء السبب",
+   "lesson_id": "prep3-u1-l6",
+   "lesson_code": "1.6",
+   "lesson_title_ar": "مخيّم الشباب العالمي",
+   "use": {
+    "ar": "عندنا طريقتان للتعبير عن السبب: نقول لماذا الشيء موجود وماذا يتيح لك أن تفعل (so you can / so you can't)، أو نقول إنه موجود لمساعدتك (to help you)."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الطريقة الأولى: لذلك تستطيع / لذلك لا تستطيع",
+     "title_en": "so you can / so you can't",
+     "formula": "(what is in brackets) + so you can / so you can't + first sentence",
+     "note": "الجملة الأولى هي الشيء المذكور بالعربية، وما بين القوسين هو الفعل الذي تحصل عليه.",
+     "items": [
+      {
+       "q": "electric windows (open windows easily)",
+       "a": "Cars have electric windows, so you can open windows easily."
+      },
+      {
+       "q": "CD player (listen to music)",
+       "a": "Cars have a CD player, so you can listen to music."
+      },
+      {
+       "q": "airbags (be safe in a crash)",
+       "a": "Cars have airbags, so you can be safe in a crash."
+      },
+      {
+       "q": "tinted windows (see into the car easily)",
+       "a": "Cars have tinted windows, so you can't see into the car easily."
+      },
+      {
+       "q": "GPS (get lost)",
+       "a": "Cars have GPS, so you can't get lost."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الطريقة الثانية: لمساعدتك",
+     "title_en": "to help you",
+     "formula": "(what is in brackets) + to help you + first sentence",
+     "items": [
+      {
+       "q": "disc brakes (stop quickly)",
+       "a": "Cars have disc brakes to help you stop quickly."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "الفرق بين can و can't",
+     "title_en": "can / can't",
+     "note": "لو النتيجة إيجابية نستعمل can، ولو النتيجة سلبية (الشيء يمنع) نستعمل can't. ركّز على المعنى قبل الاختيار.",
+     "items": [
+      {
+       "q": "GPS (get lost)",
+       "a": "Cars have GPS, so you can't get lost."
+      },
+      {
+       "q": "GPS (find your way)",
+       "a": "Cars have GPS, so you can find your way."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "so تأتي قبل جملة النتيجة، وتسبقها فاصلة.",
+     "ex": "Cars have airbags, so you can be safe in a crash."
+    },
+    {
+     "ar": "إذا أردت تغيير الترتيب، يمكنك البدء بالنتيجة واستعمال because.",
+     "ex": "You can open the windows easily because cars have electric windows."
+    },
+    {
+     "ar": "بعد to help you يأتي فعل بلا to.",
+     "ex": "Cars have disc brakes to help you stop quickly."
+    }
+   ],
+   "practice": [
+    {
+     "q": "Cars have GPS so that you ( can / can't ) get lost.",
+     "answer": "can't"
+    },
+    {
+     "q": "sunroof (see the sky)",
+     "answer": "Cars have a sunroof, so you can see the sky."
+    },
+    {
+     "q": "seat belts (be safe)",
+     "answer": "Cars have seat belts to help you be safe."
+    }
+   ]
+  },
+  {
+   "id": "describing-places",
+   "tag": "Grammar",
+   "title_en": "Describing Place",
+   "title_ar": "وصف الأماكن",
+   "lesson_id": "prep3-u5-l6",
+   "lesson_code": "5.6",
+   "lesson_title_ar": "التلفونات: في البيت والمدينة",
+   "note_ar": "تُستعمل في وصف البيت والمدينة داخل الدروس",
+   "use": {
+    "ar": "عند وصف مكان، نستعمل There is للمفرد و There are للجمع، و It has إذا كان المكان يملك شيئًا. كل واحدة لها إثبات ونفي وسؤال."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "There is (مفرد): الإثبات",
+     "title_en": "Affirmative",
+     "formula": "There is + a/an + singular noun",
+     "items": [
+      {
+       "q": "There (is / are) a clock in my shop.",
+       "a": "There is a clock in my shop."
+      },
+      {
+       "q": "There (is / are) a small kitchen in the flat.",
+       "a": "There is a small kitchen in the flat."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "There is (مفرد): النفي",
+     "title_en": "Negative",
+     "formula": "There isn't + a/an + singular noun",
+     "items": [
+      {
+       "q": "There is an old castle in my town. (negative)",
+       "a": "There isn't an old castle in my town."
+      },
+      {
+       "q": "There is a bank in my street. (negative)",
+       "a": "There isn't a bank in my street."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "There is (مفرد): السؤال",
+     "title_en": "Question",
+     "formula": "Is there + a/an + singular noun ...?",
+     "items": [
+      {
+       "q": "There is a shop in my city. (question)",
+       "a": "Is there a shop in my city?"
+      },
+      {
+       "q": "There is a park near here. (question)",
+       "a": "Is there a park near here?"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "There are (جمع): الإثبات",
+     "title_en": "Affirmative",
+     "formula": "There are + (some / plenty of / lots of) + plural noun",
+     "items": [
+      {
+       "q": "There (is / are) lots of problems to discuss.",
+       "a": "There are lots of problems to discuss."
+      },
+      {
+       "q": "There (is / are) some shops in my street.",
+       "a": "There are some shops in my street."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "There are (جمع): النفي والسؤال",
+     "title_en": "Negative & Question",
+     "formula": "There aren't + plural | Are there + plural ...?",
+     "items": [
+      {
+       "q": "There are two cinemas here. (negative)",
+       "a": "There aren't two cinemas here."
+      },
+      {
+       "q": "There are any sandwiches? (question)",
+       "a": "Are there any sandwiches?"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "It has (المكان عنده شيء)",
+     "title_en": "It has",
+     "formula": "It has + a/an + noun",
+     "note": "نستخدمها عند الحديث عن المكان نفسه وما يملكه، وليس عما يوجد فيه.",
+     "items": [
+      {
+       "q": "My town (have / has) a big market.",
+       "a": "My town has a big market."
+      },
+      {
+       "q": "The school (have / has) a library.",
+       "a": "The school has a library."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "There is دائمًا مع المفرد، و There are مع الجمع. انظر إلى الاسم الذي بعدها قبل الاختيار.",
+     "ex": "There is a book. / There are books."
+    },
+    {
+     "ar": "some في الإثبات، و any في السؤال والنفي.",
+     "ex": "There are some chairs. / Are there any chairs? / There aren't any chairs."
+    },
+    {
+     "ar": "الاسم المفرد الذي يبدأ بحرف علة يأخذ an: an old castle، an apple.",
+     "ex": "There is an old mosque in the old city."
+    },
+    {
+     "ar": "في الوصف نضيف المكان: in my town، near the school، behind the shop.",
+     "ex": "There is a small café next to the school."
+    }
+   ],
+   "practice": [
+    {
+     "q": "........ any milk in the fridge?",
+     "options": [
+      "a- Is there",
+      "b- Are there",
+      "c- There is"
+     ],
+     "answer": "a- Is there"
+    },
+    {
+     "q": "There ........ a lot of students in the class.",
+     "options": [
+      "a- is",
+      "b- are",
+      "c- has"
+     ],
+     "answer": "b- are"
+    },
+    {
+     "q": "There ........ a new mosque in our street.",
+     "options": [
+      "a- are",
+      "b- is",
+      "c- have"
+     ],
+     "answer": "b- is"
+    },
+    {
+     "q": "My city ........ two hospitals.",
+     "options": [
+      "a- have",
+      "b- has",
+      "c- there are"
+     ],
+     "answer": "b- has"
+    }
+   ]
+  },
+  {
+   "id": "polite-description",
+   "tag": "Grammar",
+   "title_en": "Polite Description for People",
+   "title_ar": "وصف الناس بطريقة مؤدبة",
+   "lesson_id": "prep3-u6-l7",
+   "lesson_code": "6.7",
+   "lesson_title_ar": "خطط المستقبل المهني",
+   "note_ar": "يستعمل نفس كلمات quite / very / good at الذي في الدرس",
+   "use": {
+    "ar": "عند وصف إنسان، لا نقول الكلام القاسي مباشرة. عندنا أربع طرق نخفف بها الوصف ونجعله مؤدبًا: a bit، و isn't very، و can't + very well، و isn't very good at."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "إذا كانت الجملة الثانية مثبتة: نضيف a bit",
+     "title_en": "a bit",
+     "formula": "S + is + adjective → S + is + a bit + adjective",
+     "items": [
+      {
+       "q": "He is short.",
+       "a": "He is a bit short."
+      },
+      {
+       "q": "He is lazy.",
+       "a": "He is a bit lazy."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "إذا كانت الجملة الثانية منفية: نستعمل isn't very + عكس الصفة",
+     "title_en": "isn't very",
+     "formula": "S + is + adjective → S + isn't + very + opposite adjective",
+     "items": [
+      {
+       "q": "He is stupid.",
+       "a": "He isn't very clever."
+      },
+      {
+       "q": "She is slow.",
+       "a": "She isn't very fast."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "إذا كانت الجملة فيها can't + مصدر: نضيف very well",
+     "title_en": "can't ... very well",
+     "formula": "S + can't + verb → S + can't + verb + very well",
+     "items": [
+      {
+       "q": "He can't paint.",
+       "a": "He can't paint very well."
+      },
+      {
+       "q": "She can't cook.",
+       "a": "She can't cook very well."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "إذا كانت الجملة فيها can't + مصدر: نستعمل isn't very good at",
+     "title_en": "isn't very good at",
+     "formula": "S + can't + verb → S + isn't very good at + noun / v-ing",
+     "note": "بعد at يأتي اسم أو فعل بـ ing، وليس المصدر.",
+     "items": [
+      {
+       "q": "He can't play football.",
+       "a": "He isn't very good at football."
+      },
+      {
+       "q": "She can't sing.",
+       "a": "She isn't very good at singing."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "الهدف من الوصف المؤدب أن تقول الحقيقة بلا جرح. a bit تخفّف، و isn't very تلطّف.",
+     "ex": "He isn't very tall. (أحسن من: He is short.)"
+    },
+    {
+     "ar": "عكس الصفة لازم يكون صح: clever عكس stupid، fast عكس slow، tall عكس short.",
+     "ex": "She isn't very tall."
+    },
+    {
+     "ar": "good at تأخذ اسمًا أو فعلًا بـ ing، ولا تأخذ المصدر.",
+     "ex": "He is good at drawing. (not: good at draw)"
+    },
+    {
+     "ar": "في المدح لا نحتاج إلى تخفيف: نستعمل very أو quite.",
+     "ex": "She is very good at English."
+    }
+   ],
+   "practice": [
+    {
+     "q": "He can't swim. → (isn't very good at)",
+     "answer": "He isn't very good at swimming."
+    },
+    {
+     "q": "She is thin. → (a bit)",
+     "answer": "She is a bit thin."
+    },
+    {
+     "q": "He is weak. → (isn't very)",
+     "answer": "He isn't very strong."
+    },
+    {
+     "q": "They can't dance. → (very well)",
+     "answer": "They can't dance very well."
+    }
+   ]
+  },
+  {
+   "id": "passive-voice",
+   "tag": "Grammar",
+   "title_en": "The Passive",
+   "title_ar": "المبني للمجهول",
+   "lesson_id": "prep3-u5-l4",
+   "lesson_code": "5.4",
+   "lesson_title_ar": "من القاهرة لطرابلس",
+   "note_ar": "تتكرر في دروس القراءة والكتابة",
+   "use": {
+    "ar": "نستعمل المبني للمجهول عند التركيز على الشيء الذي وقع عليه الفعل، وليس على من فعله. الشيء المهم يأتي أول الجملة، ويُحذف الفاعل أو يُكتب بعد by.",
+    "table": [
+     {
+      "ar": "مضارع: am / is / are + التصريف الثالث",
+      "form": "Arabic is spoken in Libya."
+     },
+     {
+      "ar": "ماضي: was / were + التصريف الثالث",
+      "form": "The car was made in Japan."
+     },
+     {
+      "ar": "مع can: can be + التصريف الثالث",
+      "form": "Phones can be used in class."
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "من المعلوم للمجهول",
+     "title_en": "Active to passive",
+     "formula": "object + be + past participle (+ by + person)",
+     "note": "المفعول به يصبح فاعلًا، ويأخذ الفعل be في نفس الزمن، ويصبح الفعل الأصلي في التصريف الثالث.",
+     "items": [
+      {
+       "q": "They speak Arabic in Libya.",
+       "a": "Arabic is spoken in Libya."
+      },
+      {
+       "q": "People invented the telephone in 1876.",
+       "a": "The telephone was invented in 1876."
+      },
+      {
+       "q": "Someone stole my bike.",
+       "a": "My bike was stolen."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي والسؤال",
+     "title_en": "Negative & question",
+     "formula": "S + isn't / aren't / wasn't / weren't + p.p. | Is / Was + S + p.p.?",
+     "items": [
+      {
+       "q": "Coffee (not / grow) in Libya.",
+       "a": "Coffee isn't grown in Libya."
+      },
+      {
+       "q": "The letters (not / send) yesterday.",
+       "a": "The letters weren't sent yesterday."
+      },
+      {
+       "q": "the museum (build) in 1920?",
+       "a": "Was the museum built in 1920?"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "by + الذي دار الفعل",
+     "title_en": "by + agent",
+     "note": "إذا كان الشخص مهمًا نضيفه بعد by، وإذا لم يكن مهمًا نتركه.",
+     "items": [
+      {
+       "q": "The Pyramids (build) by the Egyptians.",
+       "a": "The Pyramids were built by the Egyptians."
+      },
+      {
+       "q": "This book (write) by a Libyan writer.",
+       "a": "This book was written by a Libyan writer."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "لازم تحفظ التصريف الثالث: write > wrote > written، make > made > made، build > built > built، speak > spoke > spoken.",
+     "ex": "The letter was written yesterday."
+    },
+    {
+     "ar": "المبني للمجهول في الحاضر يأخذ is/are، وفي الماضي يأخذ was/were. انظر إلى الزمن أولًا.",
+     "ex": "English is taught here. / English was taught here in 1990."
+    },
+    {
+     "ar": "مع can نستعمل can be + التصريف الثالث، والنفي cannot be + التصريف الثالث.",
+     "ex": "This machine can be used at home. / It cannot be used outside."
+    },
+    {
+     "ar": "إذا كان الفاعل غير مهم أو غير معروف، لا نحتاج by.",
+     "ex": "My wallet was stolen. (not: by someone)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "Rice ........ in many countries.",
+     "options": [
+      "a- grows",
+      "b- is grown",
+      "c- is growing"
+     ],
+     "answer": "b- is grown"
+    },
+    {
+     "q": "The school ........ in 1975.",
+     "options": [
+      "a- built",
+      "b- was built",
+      "c- is built"
+     ],
+     "answer": "b- was built"
+    },
+    {
+     "q": "These phones ........ be used in the exam.",
+     "options": [
+      "a- can",
+      "b- can be",
+      "c- can't be"
+     ],
+     "answer": "a- can"
+    },
+    {
+     "q": "The window ........ by the boys yesterday.",
+     "options": [
+      "a- broke",
+      "b- was broken",
+      "c- is broken"
+     ],
+     "answer": "b- was broken"
+    }
+   ]
+  },
+  {
+   "id": "used-to",
+   "tag": "Grammar",
+   "title_en": "used to",
+   "title_ar": "used to: عادة في الماضي",
+   "lesson_id": "prep3-u5-l1",
+   "lesson_code": "5.1",
+   "lesson_title_ar": "طرق قديمة في إرسال المعلومات",
+   "note_ar": "للماضي الذي توقف",
+   "use": {
+    "ar": "نستعمل used to + المصدر للكلام عن شيء كان يحدث بصفة مستمرة في الماضي ثم توقف. معناها: كان، وكان يعتاد."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + used to + verb (base)",
+     "note": "بعد used to يأتي المصدر بلا to وبلا ing.",
+     "items": [
+      {
+       "q": "People (use) smoke in restaurants.",
+       "a": "People used to smoke in restaurants."
+      },
+      {
+       "q": "He (be) a teacher.",
+       "a": "He used to be a teacher."
+      },
+      {
+       "q": "We (have) a small house.",
+       "a": "We used to have a small house."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + didn't use to + verb",
+     "note": "في النفي نرجع use بلا d، لأن did أخذت الزمن.",
+     "items": [
+      {
+       "q": "I (not / like) coffee.",
+       "a": "I didn't use to like coffee."
+      },
+      {
+       "q": "They (not / play) football.",
+       "a": "They didn't use to play football."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Did + S + use to + verb ...?",
+     "items": [
+      {
+       "q": "you (live) in Tripoli?",
+       "a": "Did you use to live in Tripoli?"
+      },
+      {
+       "q": "he (work) here?",
+       "a": "Did he use to work here?"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "used to ولا المضارع؟",
+     "title_en": "used to vs present",
+     "note": "used to للماضي الذي توقف. إذا كان الشيء لا يزال يحدث نستعمل المضارع البسيط.",
+     "items": [
+      {
+       "q": "He (used to / works) in a bank now.",
+       "a": "He works in a bank now."
+      },
+      {
+       "q": "He (used to / works) in a bank, but he retired.",
+       "a": "He used to work in a bank, but he retired."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "used to + مصدر، وليس used to + ing. الخطأ الشائع: used to playing.",
+     "ex": "He used to play tennis. (not: used to playing)"
+    },
+    {
+     "ar": "be used to + ing شيء آخر معناها (متعوّد على)، لا تخلط بينهما.",
+     "ex": "I am used to getting up early."
+    },
+    {
+     "ar": "في النفي والسؤال نستعمل use بلا d.",
+     "ex": "She didn't use to wear glasses."
+    },
+    {
+     "ar": "مع الأفعال التي لا تأخذ ing (know, have, be) used to هي الحل للماضي.",
+     "ex": "I used to know his name."
+    }
+   ],
+   "practice": [
+    {
+     "q": "My grandfather ........ walk to school.",
+     "options": [
+      "a- used to",
+      "b- use to",
+      "c- is used to"
+     ],
+     "answer": "a- used to"
+    },
+    {
+     "q": "Did she ........ to wear a uniform?",
+     "options": [
+      "a- used",
+      "b- use",
+      "c- using"
+     ],
+     "answer": "b- use"
+    },
+    {
+     "q": "They ........ live in Benghazi.",
+     "options": [
+      "a- didn't used to",
+      "b- didn't use to",
+      "c- don't used to"
+     ],
+     "answer": "b- didn't use to"
+    }
+   ]
+  },
+  {
+   "id": "going-to",
+   "tag": "Grammar",
+   "title_en": "be going to",
+   "title_ar": "المستقبل بـ be going to",
+   "lesson_id": "prep3-u6-l6",
+   "lesson_code": "6.6",
+   "lesson_title_ar": "ما ح يكونو؟",
+   "note_ar": "للخطط والمستقبل القريب",
+   "use": {
+    "ar": "نستعمل be going to + المصدر للكلام عن خطة ناوينها، أو عن شيء شبه مؤكد أنه سيحدث لأنه واضح الآن."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + am / is / are + going to + verb",
+     "items": [
+      {
+       "q": "I (study) medicine.",
+       "a": "I am going to study medicine."
+      },
+      {
+       "q": "She (be) a nurse.",
+       "a": "She is going to be a nurse."
+      },
+      {
+       "q": "They (travel) to Egypt.",
+       "a": "They are going to travel to Egypt."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + am / is / are + not + going to + verb",
+     "items": [
+      {
+       "q": "He (not / work) in a bank.",
+       "a": "He isn't going to work in a bank."
+      },
+      {
+       "q": "We (not / stay) at home.",
+       "a": "We aren't going to stay at home."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Am / Is / Are + S + going to + verb ...?",
+     "items": [
+      {
+       "q": "you (be) a doctor?",
+       "a": "Are you going to be a doctor?"
+      },
+      {
+       "q": "she (pass) the exam?",
+       "a": "Is she going to pass the exam?"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "when + حاضر، وبعدها going to",
+     "title_en": "when + present",
+     "note": "بعد when في المستقبل نستعمل المضارع البسيط، وليس will.",
+     "items": [
+      {
+       "q": "When I (finish) school, I (join) the university.",
+       "a": "When I finish school, I am going to join the university."
+      },
+      {
+       "q": "When he (grow) up, he (be) an engineer.",
+       "a": "When he grows up, he is going to be an engineer."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "going to يأخذ be حسب الفاعل: I am، he is، they are.",
+     "ex": "They are going to play. (not: They is going to play)"
+    },
+    {
+     "ar": "بعد going to يأتي المصدر بلا to الثانية.",
+     "ex": "She is going to buy a car. (not: to buy to)"
+    },
+    {
+     "ar": "الفرق: going to لخطة موجودة قبل الكلام، وwill لقرار لحظي أو عرض.",
+     "ex": "I'm going to visit my aunt on Friday. / The phone is ringing, I'll answer it."
+    },
+    {
+     "ar": "going to للمستقبل القريب الذي فيه دليل واضح.",
+     "ex": "Look at those clouds! It's going to rain."
+    }
+   ],
+   "practice": [
+    {
+     "q": "Next year I ........ study English at university.",
+     "options": [
+      "a- am going to",
+      "b- go to",
+      "c- going to"
+     ],
+     "answer": "a- am going to"
+    },
+    {
+     "q": "........ they going to move to a new house?",
+     "options": [
+      "a- Is",
+      "b- Are",
+      "c- Do"
+     ],
+     "answer": "b- Are"
+    },
+    {
+     "q": "When she ........, she is going to be a teacher.",
+     "options": [
+      "a- will finish",
+      "b- finishes",
+      "c- is finishing"
+     ],
+     "answer": "b- finishes"
+    },
+    {
+     "q": "He isn't ........ to buy a new phone.",
+     "options": [
+      "a- go",
+      "b- going",
+      "c- will"
+     ],
+     "answer": "b- going"
+    }
+   ]
+  },
+  {
+   "id": "first-conditional",
+   "tag": "Grammar",
+   "title_en": "First Conditional",
+   "title_ar": "الجملة الشرطية الأولى",
+   "lesson_id": "prep3-u7-l3",
+   "lesson_code": "7.3",
+   "lesson_title_ar": "حيوانات في خطر",
+   "note_ar": "للاحتمال الحقيقي في المستقبل",
+   "use": {
+    "ar": "نستعمل الجملة الشرطية الأولى للكلام عن احتمال حقيقي في المستقبل: إذا حدث الشرط، حدثت النتيجة. الشرط بـ if + مضارع بسيط، والنتيجة بـ will + مصدر."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "التركيب الأساسي",
+     "title_en": "if + present, will + verb",
+     "formula": "If + S + present simple, S + will + verb",
+     "note": "لا نستعمل will بعد if، نستعمل المضارع البسيط.",
+     "items": [
+      {
+       "q": "If we (not / protect) the animals, they (die).",
+       "a": "If we don't protect the animals, they will die."
+      },
+      {
+       "q": "If you (study) hard, you (pass).",
+       "a": "If you study hard, you will pass."
+      },
+      {
+       "q": "If it (rain), we (stay) at home.",
+       "a": "If it rains, we will stay at home."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "نبدأ بالنتيجة",
+     "title_en": "Result first",
+     "note": "إذا بدأنا بالنتيجة، نضع فاصلة قبل if.",
+     "items": [
+      {
+       "q": "They will die if we don't protect them.",
+       "a": "They will die if we don't protect them."
+      },
+      {
+       "q": "We will stay at home if it rains.",
+       "a": "We will stay at home if it rains."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "will ولا 'll",
+     "title_en": "will / 'll",
+     "note": "الاختصار 'll نفس المعنى، ونستعمله في الكلام.",
+     "items": [
+      {
+       "q": "If you don't hurry, you (miss) the bus.",
+       "a": "If you don't hurry, you'll miss the bus."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "النفي والتحذير",
+     "title_en": "Negative",
+     "formula": "If + S + don't / doesn't + verb, S + will / won't + verb",
+     "items": [
+      {
+       "q": "If you (not / stop) at the red light, you (have) an accident.",
+       "a": "If you don't stop at the red light, you will have an accident."
+      },
+      {
+       "q": "If we (not / recycle), the problem (not / stop).",
+       "a": "If we don't recycle, the problem won't stop."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "أشهر خطأ: If you will study. الصح: If you study.",
+     "ex": "If he comes, we will start."
+    },
+    {
+     "ar": "في جملة if الفاعل المفرد يأخذ s في المضارع.",
+     "ex": "If she works hard, she will succeed."
+    },
+    {
+     "ar": "can بدل will ممكنة إذا كانت النتيجة قدرة، والشرط يبقى مضارع.",
+     "ex": "If you finish early, you can go out."
+    },
+    {
+     "ar": "الفاصلة تأتي بين الجملتين فقط عندما نبدأ بـ if.",
+     "ex": "If it rains, we will stay. / We will stay if it rains."
+    }
+   ],
+   "practice": [
+    {
+     "q": "If you ........ hard, you will succeed.",
+     "options": [
+      "a- will work",
+      "b- work",
+      "c- worked"
+     ],
+     "answer": "b- work"
+    },
+    {
+     "q": "If it ........, we will cancel the trip.",
+     "options": [
+      "a- will rain",
+      "b- rains",
+      "c- rained"
+     ],
+     "answer": "b- rains"
+    },
+    {
+     "q": "We ........ go out if the weather is bad.",
+     "options": [
+      "a- will",
+      "b- won't",
+      "c- don't"
+     ],
+     "answer": "b- won't"
+    },
+    {
+     "q": "The animals will die if we ........ protect them.",
+     "options": [
+      "a- won't",
+      "b- don't",
+      "c- aren't"
+     ],
+     "answer": "b- don't"
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "unit": 1,
+   "title_ar": "مجلة المدرسة",
+   "points": [
+    {
+     "point_ar": "Possessive 's — ملكية الحاجة",
+     "lesson_code": "1.1",
+     "lesson_id": "prep3-u1-l1"
+    },
+    {
+     "point_ar": "Asking for and making suggestions — الاقتراح بأدب",
+     "lesson_code": "1.2",
+     "lesson_id": "prep3-u1-l2"
+    },
+    {
+     "point_ar": "Imperatives — جُمل الأمر للنصيحة",
+     "lesson_code": "1.4",
+     "lesson_id": "prep3-u1-l4"
+    },
+    {
+     "point_ar": "Notes والاختصارات",
+     "lesson_code": "1.4",
+     "lesson_id": "prep3-u1-l4"
+    },
+    {
+     "point_ar": "Making references — الضماير",
+     "lesson_code": "1.5",
+     "lesson_id": "prep3-u1-l5"
+    },
+    {
+     "point_ar": "Punctuation — الفاصلة العليا والـs",
+     "lesson_code": "1.5",
+     "lesson_id": "prep3-u1-l5"
+    },
+    {
+     "point_ar": "Speech marks — علامات الكلام",
+     "lesson_code": "1.5",
+     "lesson_id": "prep3-u1-l5"
+    },
+    {
+     "point_ar": "صيغ السؤال (Question forms)",
+     "lesson_code": "1.7",
+     "lesson_id": "prep3-u1-l7"
+    },
+    {
+     "point_ar": "for + مدة / since + وقت",
+     "lesson_code": "1.7",
+     "lesson_id": "prep3-u1-l7"
+    },
+    {
+     "point_ar": "الماضي البسيط والماضي المستمر",
+     "lesson_code": "1.7",
+     "lesson_id": "prep3-u1-l7"
+    },
+    {
+     "point_ar": "علامات الكلام (Speech marks)",
+     "lesson_code": "1.8",
+     "lesson_id": "prep3-u1-l8"
+    },
+    {
+     "point_ar": "fewer وfewer and fewer",
+     "lesson_code": "1.8",
+     "lesson_id": "prep3-u1-l8"
+    },
+    {
+     "point_ar": "طلب مؤدب: Would you mind ...?",
+     "lesson_code": "1.8",
+     "lesson_id": "prep3-u1-l8"
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title_ar": "الصحة مهمة",
+   "points": [
+    {
+     "point_ar": "should / shouldn't — النصيحة",
+     "lesson_code": "2.1",
+     "lesson_id": "prep3-u2-l1"
+    },
+    {
+     "point_ar": "عبارات التكرار (Adverbial phrases of frequency)",
+     "lesson_code": "2.1",
+     "lesson_id": "prep3-u2-l1"
+    },
+    {
+     "point_ar": "too much / too many / a little / a few",
+     "lesson_code": "2.2",
+     "lesson_id": "prep3-u2-l2"
+    },
+    {
+     "point_ar": "a lot of",
+     "lesson_code": "2.2",
+     "lesson_id": "prep3-u2-l2"
+    },
+    {
+     "point_ar": "الطلب المؤدب في المطعم",
+     "lesson_code": "2.3",
+     "lesson_id": "prep3-u2-l3"
+    },
+    {
+     "point_ar": "have / have got مع الأمراض",
+     "lesson_code": "2.3",
+     "lesson_id": "prep3-u2-l3"
+    },
+    {
+     "point_ar": "have / have got + مرض",
+     "lesson_code": "2.4",
+     "lesson_id": "prep3-u2-l4"
+    },
+    {
+     "point_ar": "ache اسم وفعل",
+     "lesson_code": "2.4",
+     "lesson_id": "prep3-u2-l4"
+    },
+    {
+     "point_ar": "you should / you shouldn't للنصيحة",
+     "lesson_code": "2.4",
+     "lesson_id": "prep3-u2-l4"
+    },
+    {
+     "point_ar": "want + مفعول + to + فعل",
+     "lesson_code": "2.5",
+     "lesson_id": "prep3-u2-l5"
+    },
+    {
+     "point_ar": "علامات التصحيح في المسوّدة",
+     "lesson_code": "2.5",
+     "lesson_id": "prep3-u2-l5"
+    },
+    {
+     "point_ar": "الأمر (Imperatives) في الرسائل",
+     "lesson_code": "2.6",
+     "lesson_id": "prep3-u2-l6"
+    },
+    {
+     "point_ar": "حروف الجر مع الأماكن",
+     "lesson_code": "2.6",
+     "lesson_id": "prep3-u2-l6"
+    },
+    {
+     "point_ar": "قواعد الليمريك",
+     "lesson_code": "2.7",
+     "lesson_id": "prep3-u2-l7"
+    },
+    {
+     "point_ar": "الترقيم في الكلام المباشر",
+     "lesson_code": "2.7",
+     "lesson_id": "prep3-u2-l7"
+    },
+    {
+     "point_ar": "but / and / when لربط الجُمل",
+     "lesson_code": "2.7",
+     "lesson_id": "prep3-u2-l7"
+    },
+    {
+     "point_ar": "had to — الواجب في الماضي",
+     "lesson_code": "2.8",
+     "lesson_id": "prep3-u2-l8"
+    },
+    {
+     "point_ar": "الحكي في الماضي (past simple)",
+     "lesson_code": "2.8",
+     "lesson_id": "prep3-u2-l8"
+    },
+    {
+     "point_ar": "too + صفة",
+     "lesson_code": "2.8",
+     "lesson_id": "prep3-u2-l8"
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title_ar": "الألعاب الأولمبية والرياضة",
+   "points": [
+    {
+     "point_ar": "play + رياضة",
+     "lesson_code": "3.1",
+     "lesson_id": "prep3-u3-l1"
+    },
+    {
+     "point_ar": "go + فعل+ing",
+     "lesson_code": "3.1",
+     "lesson_id": "prep3-u3-l1"
+    },
+    {
+     "point_ar": "do + رياضة فردية",
+     "lesson_code": "3.1",
+     "lesson_id": "prep3-u3-l1"
+    },
+    {
+     "point_ar": "مراجعة أزمنة في جُمل الرياضة",
+     "lesson_code": "3.1",
+     "lesson_id": "prep3-u3-l1"
+    },
+    {
+     "point_ar": "'s للملكية مع الجمع",
+     "lesson_code": "3.2",
+     "lesson_id": "prep3-u3-l2"
+    },
+    {
+     "point_ar": "How good are you at ...؟",
+     "lesson_code": "3.2",
+     "lesson_id": "prep3-u3-l2"
+    },
+    {
+     "point_ar": "أسماء الأيام والأوقات",
+     "lesson_code": "3.2",
+     "lesson_id": "prep3-u3-l2"
+    },
+    {
+     "point_ar": "الحجز بالمضارع المستمر للمستقبل",
+     "lesson_code": "3.3",
+     "lesson_id": "prep3-u3-l3"
+    },
+    {
+     "point_ar": "الفرق بين practise وpractice",
+     "lesson_code": "3.3",
+     "lesson_id": "prep3-u3-l3"
+    },
+    {
+     "point_ar": "المضارع التام والماضي المستمر",
+     "lesson_code": "3.3",
+     "lesson_id": "prep3-u3-l3"
+    },
+    {
+     "point_ar": "المقارنة (comparative)",
+     "lesson_code": "3.4",
+     "lesson_id": "prep3-u3-l4"
+    },
+    {
+     "point_ar": "won / lost / beat / lost to",
+     "lesson_code": "3.4",
+     "lesson_id": "prep3-u3-l4"
+    },
+    {
+     "point_ar": "قول الأرقام العشرية",
+     "lesson_code": "3.4",
+     "lesson_id": "prep3-u3-l4"
+    },
+    {
+     "point_ar": "قراية السنين",
+     "lesson_code": "3.5",
+     "lesson_id": "prep3-u3-l5"
+    },
+    {
+     "point_ar": "قراية الأرقام العشرية",
+     "lesson_code": "3.5",
+     "lesson_id": "prep3-u3-l5"
+    },
+    {
+     "point_ar": "الأسئلة بWhich / What / Who / When",
+     "lesson_code": "3.5",
+     "lesson_id": "prep3-u3-l5"
+    },
+    {
+     "point_ar": "used to be / used to have",
+     "lesson_code": "3.6",
+     "lesson_id": "prep3-u3-l6"
+    },
+    {
+     "point_ar": "topic sentence",
+     "lesson_code": "3.6",
+     "lesson_id": "prep3-u3-l6"
+    },
+    {
+     "point_ar": "but now",
+     "lesson_code": "3.6",
+     "lesson_id": "prep3-u3-l6"
+    },
+    {
+     "point_ar": "قراية السنين (dates)",
+     "lesson_code": "3.7",
+     "lesson_id": "prep3-u3-l7"
+    },
+    {
+     "point_ar": "الفرق بين take place وtake part",
+     "lesson_code": "3.7",
+     "lesson_id": "prep3-u3-l7"
+    },
+    {
+     "point_ar": "stand for",
+     "lesson_code": "3.7",
+     "lesson_id": "prep3-u3-l7"
+    },
+    {
+     "point_ar": "used to في الحكاية",
+     "lesson_code": "3.8",
+     "lesson_id": "prep3-u3-l8"
+    },
+    {
+     "point_ar": "أفعال الحكاية (past simple وpast perfect)",
+     "lesson_code": "3.8",
+     "lesson_id": "prep3-u3-l8"
+    },
+    {
+     "point_ar": "الحوار المباشر في الحكاية",
+     "lesson_code": "3.8",
+     "lesson_id": "prep3-u3-l8"
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title_ar": "متعة الإنجليزي 1: مراجعة الوحدات 1–3",
+   "points": [
+    {
+     "point_ar": "نغمة السؤال: الصوت ينزل ولا يطلع",
+     "lesson_code": "4.3",
+     "lesson_id": "prep3-u4-l3"
+    },
+    {
+     "point_ar": "التشديد في الجُملة",
+     "lesson_code": "4.3",
+     "lesson_id": "prep3-u4-l3"
+    },
+    {
+     "point_ar": "نقرا في مجموعات مش كلمة كلمة",
+     "lesson_code": "4.3",
+     "lesson_id": "prep3-u4-l3"
+    },
+    {
+     "point_ar": "صيغة السؤال بWhen do you ...?",
+     "lesson_code": "4.3",
+     "lesson_id": "prep3-u4-l3"
+    },
+    {
+     "point_ar": "used to للماضي اللي بطّل",
+     "lesson_code": "4.4",
+     "lesson_id": "prep3-u4-l4"
+    },
+    {
+     "point_ar": "جملة الموضوع (Topic sentence)",
+     "lesson_code": "4.4",
+     "lesson_id": "prep3-u4-l4"
+    },
+    {
+     "point_ar": "الماضي البسيط في حكي الويكاند",
+     "lesson_code": "4.4",
+     "lesson_id": "prep3-u4-l4"
+    },
+    {
+     "point_ar": "مراجعة المسوّدة",
+     "lesson_code": "4.4",
+     "lesson_id": "prep3-u4-l4"
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title_ar": "التواصل وتبادل المعلومات",
+   "points": [
+    {
+     "point_ar": "الأمر (Imperative) للنصيحة والإرشاد",
+     "lesson_code": "5.2",
+     "lesson_id": "prep3-u5-l2"
+    },
+    {
+     "point_ar": "الأمر المنفي: Don't + المصدر",
+     "lesson_code": "5.2",
+     "lesson_id": "prep3-u5-l2"
+    },
+    {
+     "point_ar": "should + المصدر للنصيحة",
+     "lesson_code": "5.2",
+     "lesson_id": "prep3-u5-l2"
+    },
+    {
+     "point_ar": "can وcan't + المصدر",
+     "lesson_code": "5.2",
+     "lesson_id": "prep3-u5-l2"
+    },
+    {
+     "point_ar": "ترتيب look it up",
+     "lesson_code": "5.2",
+     "lesson_id": "prep3-u5-l2"
+    },
+    {
+     "point_ar": "أنواع الكلمات (parts of speech)",
+     "lesson_code": "5.3",
+     "lesson_id": "prep3-u5-l3"
+    },
+    {
+     "point_ar": "الترتيب الأبجدي في القاموس",
+     "lesson_code": "5.3",
+     "lesson_id": "prep3-u5-l3"
+    },
+    {
+     "point_ar": "الكلمة عندها أكثر من معنى",
+     "lesson_code": "5.3",
+     "lesson_id": "prep3-u5-l3"
+    },
+    {
+     "point_ar": "تطلّع المعنى من السياق",
+     "lesson_code": "5.3",
+     "lesson_id": "prep3-u5-l3"
+    },
+    {
+     "point_ar": "الاسم مقابل الفعل في نفس الكلمة",
+     "lesson_code": "5.3",
+     "lesson_id": "prep3-u5-l3"
+    },
+    {
+     "point_ar": "المبني للمجهول في الماضي: was/were + التصريف الثالث",
+     "lesson_code": "5.5",
+     "lesson_id": "prep3-u5-l5"
+    },
+    {
+     "point_ar": "من المعلوم للمجهول",
+     "lesson_code": "5.5",
+     "lesson_id": "prep3-u5-l5"
+    },
+    {
+     "point_ar": "was/were able to = قدر في الماضي",
+     "lesson_code": "5.5",
+     "lesson_id": "prep3-u5-l5"
+    },
+    {
+     "point_ar": "الفرق بين المبني للمجهول في الحاضر والماضي",
+     "lesson_code": "5.5",
+     "lesson_id": "prep3-u5-l5"
+    },
+    {
+     "point_ar": "however وترتيبها في الجملة",
+     "lesson_code": "5.5",
+     "lesson_id": "prep3-u5-l5"
+    },
+    {
+     "point_ar": "الأمر المؤكَّد بـdo",
+     "lesson_code": "5.7",
+     "lesson_id": "prep3-u5-l7"
+    },
+    {
+     "point_ar": "الأمر المنفي بـDon't",
+     "lesson_code": "5.7",
+     "lesson_id": "prep3-u5-l7"
+    },
+    {
+     "point_ar": "الطلب المؤدّب: Could you ...? / Can you ...?",
+     "lesson_code": "5.7",
+     "lesson_id": "prep3-u5-l7"
+    },
+    {
+     "point_ar": "التعريف بالنفس في التلفون",
+     "lesson_code": "5.7",
+     "lesson_id": "prep3-u5-l7"
+    },
+    {
+     "point_ar": "I'd like to + مصدر",
+     "lesson_code": "5.7",
+     "lesson_id": "prep3-u5-l7"
+    },
+    {
+     "point_ar": "had to + مصدر",
+     "lesson_code": "5.8",
+     "lesson_id": "prep3-u5-l8"
+    },
+    {
+     "point_ar": "so did we",
+     "lesson_code": "5.8",
+     "lesson_id": "prep3-u5-l8"
+    },
+    {
+     "point_ar": "المضارع التام في الحكاية",
+     "lesson_code": "5.8",
+     "lesson_id": "prep3-u5-l8"
+    },
+    {
+     "point_ar": "المبني للمجهول (مراجعة)",
+     "lesson_code": "5.8",
+     "lesson_id": "prep3-u5-l8"
+    },
+    {
+     "point_ar": "make yourselves comfortable",
+     "lesson_code": "5.8",
+     "lesson_id": "prep3-u5-l8"
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title_ar": "الوظائف والمهن",
+   "points": [
+    {
+     "point_ar": "a / an قبل اسم المهنة",
+     "lesson_code": "6.1",
+     "lesson_id": "prep3-u6-l1"
+    },
+    {
+     "point_ar": "المضارع البسيط لوصف الخدمة",
+     "lesson_code": "6.1",
+     "lesson_id": "prep3-u6-l1"
+    },
+    {
+     "point_ar": "أسئلة who / what / where / when",
+     "lesson_code": "6.1",
+     "lesson_id": "prep3-u6-l1"
+    },
+    {
+     "point_ar": "interested in",
+     "lesson_code": "6.1",
+     "lesson_id": "prep3-u6-l1"
+    },
+    {
+     "point_ar": "أسئلة Wh- في المضارع البسيط",
+     "lesson_code": "6.2",
+     "lesson_id": "prep3-u6-l2"
+    },
+    {
+     "point_ar": "أسئلة Yes/No",
+     "lesson_code": "6.2",
+     "lesson_id": "prep3-u6-l2"
+    },
+    {
+     "point_ar": "الماضي في الأسئلة: did",
+     "lesson_code": "6.2",
+     "lesson_id": "prep3-u6-l2"
+    },
+    {
+     "point_ar": "have to / had to",
+     "lesson_code": "6.2",
+     "lesson_id": "prep3-u6-l2"
+    },
+    {
+     "point_ar": "enjoy + فعل بـing",
+     "lesson_code": "6.2",
+     "lesson_id": "prep3-u6-l2"
+    },
+    {
+     "point_ar": "الماضي البسيط في الحكاية",
+     "lesson_code": "6.3",
+     "lesson_id": "prep3-u6-l3"
+    },
+    {
+     "point_ar": "was/were + فعل بـing",
+     "lesson_code": "6.3",
+     "lesson_id": "prep3-u6-l3"
+    },
+    {
+     "point_ar": "be able to",
+     "lesson_code": "6.3",
+     "lesson_id": "prep3-u6-l3"
+    },
+    {
+     "point_ar": "الترتيب بالزمن",
+     "lesson_code": "6.3",
+     "lesson_id": "prep3-u6-l3"
+    },
+    {
+     "point_ar": "ضمائر الملكية والجرّ",
+     "lesson_code": "6.3",
+     "lesson_id": "prep3-u6-l3"
+    },
+    {
+     "point_ar": "أسئلة الحاضر البسيط بـDo",
+     "lesson_code": "6.4",
+     "lesson_id": "prep3-u6-l4"
+    },
+    {
+     "point_ar": "أسئلة بـIs",
+     "lesson_code": "6.4",
+     "lesson_id": "prep3-u6-l4"
+    },
+    {
+     "point_ar": "أداة السؤال What",
+     "lesson_code": "6.4",
+     "lesson_id": "prep3-u6-l4"
+    },
+    {
+     "point_ar": "in / at / with",
+     "lesson_code": "6.4",
+     "lesson_id": "prep3-u6-l4"
+    },
+    {
+     "point_ar": "a / an قبل الخدمة",
+     "lesson_code": "6.4",
+     "lesson_id": "prep3-u6-l4"
+    },
+    {
+     "point_ar": "الحكاية في الماضي",
+     "lesson_code": "6.8",
+     "lesson_id": "prep3-u6-l8"
+    },
+    {
+     "point_ar": "الكلام المنقول بعلامات التنصيص",
+     "lesson_code": "6.8",
+     "lesson_id": "prep3-u6-l8"
+    },
+    {
+     "point_ar": "be going to في الحكاية",
+     "lesson_code": "6.8",
+     "lesson_id": "prep3-u6-l8"
+    },
+    {
+     "point_ar": "duck وembarrassed",
+     "lesson_code": "6.8",
+     "lesson_id": "prep3-u6-l8"
+    },
+    {
+     "point_ar": "الاختصارات",
+     "lesson_code": "6.8",
+     "lesson_id": "prep3-u6-l8"
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title_ar": "نحميو عالمنا",
+   "points": [
+    {
+     "point_ar": "العنوان الصحفي بلا أدوات تعريف وبلا فعل be",
+     "lesson_code": "7.1",
+     "lesson_id": "prep3-u7-l1"
+    },
+    {
+     "point_ar": "المضارع البسيط في العناوين",
+     "lesson_code": "7.1",
+     "lesson_id": "prep3-u7-l1"
+    },
+    {
+     "point_ar": "الاسم + التصريف الثالث",
+     "lesson_code": "7.1",
+     "lesson_id": "prep3-u7-l1"
+    },
+    {
+     "point_ar": "الاقتباس في العنوان",
+     "lesson_code": "7.1",
+     "lesson_id": "prep3-u7-l1"
+    },
+    {
+     "point_ar": "should للنصيحة",
+     "lesson_code": "7.2",
+     "lesson_id": "prep3-u7-l2"
+    },
+    {
+     "point_ar": "must للإلزام",
+     "lesson_code": "7.2",
+     "lesson_id": "prep3-u7-l2"
+    },
+    {
+     "point_ar": "will للعرض والوعد",
+     "lesson_code": "7.2",
+     "lesson_id": "prep3-u7-l2"
+    },
+    {
+     "point_ar": "must و should بلا to",
+     "lesson_code": "7.2",
+     "lesson_id": "prep3-u7-l2"
+    },
+    {
+     "point_ar": "المبني للمجهول are polluted و is destroyed",
+     "lesson_code": "7.4",
+     "lesson_id": "prep3-u7-l4"
+    },
+    {
+     "point_ar": "if + مضارع, will + فعل",
+     "lesson_code": "7.4",
+     "lesson_id": "prep3-u7-l4"
+    },
+    {
+     "point_ar": "must و should في النصّ",
+     "lesson_code": "7.4",
+     "lesson_id": "prep3-u7-l4"
+    },
+    {
+     "point_ar": "can للإمكان والقدرة",
+     "lesson_code": "7.4",
+     "lesson_id": "prep3-u7-l4"
+    },
+    {
+     "point_ar": "may و might للاحتمال",
+     "lesson_code": "7.5",
+     "lesson_id": "prep3-u7-l5"
+    },
+    {
+     "point_ar": "might أضعف من may",
+     "lesson_code": "7.5",
+     "lesson_id": "prep3-u7-l5"
+    },
+    {
+     "point_ar": "will للنتيجة الأكيدة",
+     "lesson_code": "7.5",
+     "lesson_id": "prep3-u7-l5"
+    },
+    {
+     "point_ar": "burn fuels و trap heat",
+     "lesson_code": "7.5",
+     "lesson_id": "prep3-u7-l5"
+    },
+    {
+     "point_ar": "الأمر للنصيحة القوية: Don't + فعل",
+     "lesson_code": "7.6",
+     "lesson_id": "prep3-u7-l6"
+    },
+    {
+     "point_ar": "waste: فعل واسم وصفة",
+     "lesson_code": "7.6",
+     "lesson_id": "prep3-u7-l6"
+    },
+    {
+     "point_ar": "الأمر مع الأفعال المركّبة",
+     "lesson_code": "7.6",
+     "lesson_id": "prep3-u7-l6"
+    },
+    {
+     "point_ar": "?What do you think",
+     "lesson_code": "7.6",
+     "lesson_id": "prep3-u7-l6"
+    },
+    {
+     "point_ar": "الماضي البسيط في الحكاية",
+     "lesson_code": "7.8",
+     "lesson_id": "prep3-u7-l8"
+    },
+    {
+     "point_ar": "must وmustn't للواجب والمنع",
+     "lesson_code": "7.8",
+     "lesson_id": "prep3-u7-l8"
+    },
+    {
+     "point_ar": "had to للماضي",
+     "lesson_code": "7.8",
+     "lesson_id": "prep3-u7-l8"
+    },
+    {
+     "point_ar": "المضارع التام مع been",
+     "lesson_code": "7.8",
+     "lesson_id": "prep3-u7-l8"
+    },
+    {
+     "point_ar": "should للمشورة",
+     "lesson_code": "7.8",
+     "lesson_id": "prep3-u7-l8"
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title_ar": "نلعبو بالإنجليزي 2",
+   "points": [
+    {
+     "point_ar": "should للنصيحة و must للإلزام",
+     "lesson_code": "8.2",
+     "lesson_id": "prep3-u8-l2"
+    },
+    {
+     "point_ar": "المبني للمجهول: are made / are used / are sent",
+     "lesson_code": "8.2",
+     "lesson_id": "prep3-u8-l2"
+    },
+    {
+     "point_ar": "المضارع التام مع ever: Have you ever seen...?",
+     "lesson_code": "8.2",
+     "lesson_id": "prep3-u8-l2"
+    },
+    {
+     "point_ar": "used to + الفعل، والمضارع في النصف الثاني",
+     "lesson_code": "8.2",
+     "lesson_id": "prep3-u8-l2"
+    },
+    {
+     "point_ar": "الجملة المفتاحية (topic sentence)",
+     "lesson_code": "8.3",
+     "lesson_id": "prep3-u8-l3"
+    },
+    {
+     "point_ar": "has always wanted: المضارع التام مع always",
+     "lesson_code": "8.3",
+     "lesson_id": "prep3-u8-l3"
+    },
+    {
+     "point_ar": "used to + الفعل للحاجة اللي كانت تصير",
+     "lesson_code": "8.3",
+     "lesson_id": "prep3-u8-l3"
+    },
+    {
+     "point_ar": "نعرفو معنى الكلمة من السياق",
+     "lesson_code": "8.3",
+     "lesson_id": "prep3-u8-l3"
+    },
+    {
+     "point_ar": "علامات الترقيم الخمسة",
+     "lesson_code": "8.4",
+     "lesson_id": "prep3-u8-l4"
+    },
+    {
+     "point_ar": "كلمات الربط: when, because, but, so",
+     "lesson_code": "8.4",
+     "lesson_id": "prep3-u8-l4"
+    },
+    {
+     "point_ar": "الصفة تجي مع الاسم والظرف يجي مع الفعل",
+     "lesson_code": "8.4",
+     "lesson_id": "prep3-u8-l4"
+    },
+    {
+     "point_ar": "نراجعو المسوّدة قبل النسخة النهائية",
+     "lesson_code": "8.4",
+     "lesson_id": "prep3-u8-l4"
+    }
+   ]
+  }
+ ]
+}

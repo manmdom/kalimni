@@ -1,0 +1,1849 @@
+{
+ "schema_version": "1.0",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "rules": [
+  {
+   "id": "present-perfect",
+   "tag": "Grammar",
+   "title_en": "Present Perfect",
+   "title_ar": "المضارع التام",
+   "lesson_id": "prep2-u3-l1",
+   "lesson_code": "3.1",
+   "lesson_title_ar": "كمّلت شغلي",
+   "note_ar": "للنتيجة الذي لا يزال مهمة الآن",
+   "use": {
+    "ar": "نستعمل المضارع التام للكلام عن شيء حدث في وقت غير محدّد، ونتيجته لا تزال مهمة الآن. التركيب: have / has + التصريف الثالث.",
+    "table": [
+     {
+      "ar": "I / You / We / They",
+      "form": "have + past participle"
+     },
+     {
+      "ar": "He / She / It",
+      "form": "has + past participle"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + have / has + past participle",
+     "items": [
+      {
+       "q": "I (finish) my work.",
+       "a": "I have finished my work."
+      },
+      {
+       "q": "She (do) her homework.",
+       "a": "She has done her homework."
+      },
+      {
+       "q": "They (go) to the market.",
+       "a": "They have gone to the market."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + haven't / hasn't + past participle",
+     "items": [
+      {
+       "q": "He (not / eat) yet.",
+       "a": "He hasn't eaten yet."
+      },
+      {
+       "q": "We (not / see) that film.",
+       "a": "We haven't seen that film."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Have / Has + S + past participle ...?",
+     "items": [
+      {
+       "q": "you (finish) your homework?",
+       "a": "Have you finished your homework?"
+      },
+      {
+       "q": "she (ever / be) to London?",
+       "a": "Has she ever been to London?"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "كلمات تدلّ عليه",
+     "title_en": "Signal words",
+     "items": [
+      {
+       "q": "just / already / yet",
+       "a": "I have just finished. / She has already eaten. / He hasn't come yet."
+      },
+      {
+       "q": "ever / never",
+       "a": "Have you ever seen a lion? / I have never eaten sushi."
+      },
+      {
+       "q": "for / since",
+       "a": "I have lived here for five years. / since 2019."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "التصريف الثالث لازم تحفظه: do > did > done، go > went > gone، see > saw > seen، eat > ate > eaten.",
+     "ex": "She has written a letter."
+    },
+    {
+     "ar": "has مع he / she / it بس، و have مع الباقي.",
+     "ex": "He has finished. / They have finished."
+    },
+    {
+     "ar": "yet في النفي والسؤال، already في الإثبات، just للشيء الذي حدث قريبًا.",
+     "ex": "I haven't finished yet. / I have already finished."
+    },
+    {
+     "ar": "for + مدة، و since + وقت محدد.",
+     "ex": "for two hours / since morning"
+    }
+   ],
+   "practice": [
+    {
+     "q": "She ........ finished her work.",
+     "options": [
+      "a- have",
+      "b- has",
+      "c- is"
+     ],
+     "answer": "b- has"
+    },
+    {
+     "q": "I haven't seen him .........",
+     "options": [
+      "a- yet",
+      "b- already",
+      "c- ever"
+     ],
+     "answer": "a- yet"
+    },
+    {
+     "q": "They ........ to London twice.",
+     "options": [
+      "a- have been",
+      "b- has been",
+      "c- have went"
+     ],
+     "answer": "a- have been"
+    },
+    {
+     "q": "We have lived here ........ 2018.",
+     "options": [
+      "a- for",
+      "b- since",
+      "c- ago"
+     ],
+     "answer": "b- since"
+    }
+   ]
+  },
+  {
+   "id": "present-perfect-vs-past",
+   "tag": "Grammar",
+   "title_en": "Present Perfect vs Past Simple",
+   "title_ar": "المضارع التام ولا الماضي البسيط؟",
+   "lesson_id": "prep2-u5-l2",
+   "lesson_code": "5.2",
+   "lesson_title_ar": "المضارع التام ولا الماضي؟",
+   "note_ar": "الفرق في الوقت المحدد",
+   "use": {
+    "ar": "المضارع التام للوقت غير المحدد (لا نقول متين بالضبط)، والماضي البسيط للوقت المحدد الذي خلص (yesterday, last week, in 2019, ago)."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "المضارع التام: الوقت ليس محدد",
+     "title_en": "Present perfect",
+     "items": [
+      {
+       "q": "I (see) that film.",
+       "a": "I have seen that film."
+      },
+      {
+       "q": "She (visit) London three times.",
+       "a": "She has visited London three times."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الماضي البسيط: الوقت محدد",
+     "title_en": "Past simple",
+     "items": [
+      {
+       "q": "I (see) that film last night.",
+       "a": "I saw that film last night."
+      },
+      {
+       "q": "She (visit) London in 2022.",
+       "a": "She visited London in 2022."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "has gone to ولا has been to",
+     "title_en": "gone / been",
+     "note": "has gone to تعني أنه ذهب ولم يعد بعد، و has been to تعني أنه ذهب وعاد.",
+     "items": [
+      {
+       "q": "She isn't here. She (go) to the doctor.",
+       "a": "She has gone to the doctor."
+      },
+      {
+       "q": "I (be) to Egypt twice.",
+       "a": "I have been to Egypt twice."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "لو في الجملة كلمة وقت محدد (yesterday, last night, ago, in 2020) نستعمل الماضي البسيط.",
+     "ex": "We met yesterday. (not: We have met yesterday)"
+    },
+    {
+     "ar": "لو في just / already / yet / ever / never / since / for نستعمل المضارع التام.",
+     "ex": "I have just arrived."
+    },
+    {
+     "ar": "الفرق في النتيجة: التام النتيجة لا يزال موجودة، والماضي خلص.",
+     "ex": "I have lost my key. (المفتاح لا يزال ضائعًا) / I lost my key yesterday. (حكاية)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "I ........ my keys yesterday.",
+     "options": [
+      "a- have lost",
+      "b- lost",
+      "c- lose"
+     ],
+     "answer": "b- lost"
+    },
+    {
+     "q": "She ........ never been to Italy.",
+     "options": [
+      "a- has",
+      "b- have",
+      "c- was"
+     ],
+     "answer": "a- has"
+    },
+    {
+     "q": "We ........ to the beach last summer.",
+     "options": [
+      "a- have gone",
+      "b- went",
+      "c- have been"
+     ],
+     "answer": "b- went"
+    }
+   ]
+  },
+  {
+   "id": "comparatives-superlatives",
+   "tag": "Grammar",
+   "title_en": "Comparative & Superlative",
+   "title_ar": "المقارنة والتفضيل",
+   "lesson_id": "prep2-u5-l4",
+   "lesson_code": "5.4",
+   "lesson_title_ar": "المقارنة والتفضيل",
+   "note_ar": "المقارنة بين زوز، والتفضيل في مجموعة",
+   "use": {
+    "ar": "المقارنة (comparative) نقارنوا بين اثنين: صفة + er + than، ولا more + صفة + than. والتفضيل (superlative) نقول واحد هو الأحسن في مجموعة: the + صفة + est، ولا the most + صفة."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "صفة قصيرة: er / est",
+     "title_en": "Short adjectives",
+     "formula": "short adj + er + than | the + short adj + est",
+     "items": [
+      {
+       "q": "Ali is (tall) than Omar.",
+       "a": "Ali is taller than Omar."
+      },
+      {
+       "q": "Ali is the (tall) in the class.",
+       "a": "Ali is the tallest in the class."
+      },
+      {
+       "q": "This book is (cheap) than that one.",
+       "a": "This book is cheaper than that one."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "صفة طويلة: more / the most",
+     "title_en": "Long adjectives",
+     "formula": "more + adj + than | the most + adj",
+     "items": [
+      {
+       "q": "English is (interesting) than maths.",
+       "a": "English is more interesting than maths."
+      },
+      {
+       "q": "It is the (expensive) shop in town.",
+       "a": "It is the most expensive shop in town."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "استثناءات لازم تحفظها",
+     "title_en": "Irregular",
+     "items": [
+      {
+       "q": "good",
+       "a": "better than / the best"
+      },
+      {
+       "q": "bad",
+       "a": "worse than / the worst"
+      },
+      {
+       "q": "far",
+       "a": "farther / further than"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "مضاعفة الحرف الأخير",
+     "title_en": "Double the letter",
+     "note": "الفعل أو الصفة القصيرة الذي تنتهي بحرف ساكن نضاعفوه.",
+     "items": [
+      {
+       "q": "big",
+       "a": "bigger / the biggest"
+      },
+      {
+       "q": "hot",
+       "a": "hotter / the hottest"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "بعد المقارنة نستعمل than، وبعد التفضيل نستعمل in + مجموعة.",
+     "ex": "He is taller than me. / He is the tallest in the class."
+    },
+    {
+     "ar": "الصفة التي تنتهي بـ y نحذف y ونزيدوا ier / iest: happy > happier > the happiest.",
+     "ex": "She is happier today."
+    },
+    {
+     "ar": "لا نخلط: more taller غالط. اختار either er ولا more.",
+     "ex": "He is taller. / He is more careful."
+    }
+   ],
+   "practice": [
+    {
+     "q": "This car is ........ than that one.",
+     "options": [
+      "a- fast",
+      "b- faster",
+      "c- fastest"
+     ],
+     "answer": "b- faster"
+    },
+    {
+     "q": "She is the ........ girl in the class.",
+     "options": [
+      "a- cleverest",
+      "b- most cleverer",
+      "c- clever"
+     ],
+     "answer": "a- cleverest"
+    },
+    {
+     "q": "Today is ........ than yesterday.",
+     "options": [
+      "a- bad",
+      "b- worse",
+      "c- worst"
+     ],
+     "answer": "b- worse"
+    },
+    {
+     "q": "It is the ........ book in the library.",
+     "options": [
+      "a- more interesting",
+      "b- most interesting",
+      "c- interestingest"
+     ],
+     "answer": "b- most interesting"
+    }
+   ]
+  },
+  {
+   "id": "future-continuous",
+   "tag": "Grammar",
+   "title_en": "Future Continuous",
+   "title_ar": "المستقبل المستمر",
+   "lesson_id": "prep2-u2-l4",
+   "lesson_code": "2.4",
+   "lesson_title_ar": "ح نكون نمشي…",
+   "note_ar": "شيء ح تكون جارية في المستقبل",
+   "use": {
+    "ar": "نستعمل will be + فعل + ing للكلام عن شيء ح تكون تحدث في وقت معيّن في المستقبل.",
+    "table": [
+     {
+      "ar": "كل الفواعل",
+      "form": "will be + (v + ing)"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + will be + (v + ing)",
+     "items": [
+      {
+       "q": "At 8 o'clock tomorrow, I (study).",
+       "a": "At 8 o'clock tomorrow, I will be studying."
+      },
+      {
+       "q": "They (travel) at this time next week.",
+       "a": "They will be travelling at this time next week."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي والسؤال",
+     "title_en": "Negative & question",
+     "formula": "S + won't be + (v + ing) | Will + S + be + (v + ing) ...?",
+     "items": [
+      {
+       "q": "I (not / sleep) at ten.",
+       "a": "I won't be sleeping at ten."
+      },
+      {
+       "q": "you (work) tomorrow morning?",
+       "a": "Will you be working tomorrow morning?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "will be ثابتة مع كل الفواعل، والفعل الذي بعدها يأتي ing.",
+     "ex": "She will be waiting."
+    },
+    {
+     "ar": "الفرق: will للنتيجة، و will be + ing للشيء الذي سيكون جاريًا في وقت معيّن.",
+     "ex": "I will finish at 9. / At 9, I will be finishing my work."
+    },
+    {
+     "ar": "مع الأفعال التي لا تأخذ ing نستعمل will بسيطة.",
+     "ex": "I will know the answer tomorrow."
+    }
+   ],
+   "practice": [
+    {
+     "q": "At 7 tomorrow, we ........ breakfast.",
+     "options": [
+      "a- will have",
+      "b- will be having",
+      "c- have"
+     ],
+     "answer": "b- will be having"
+    },
+    {
+     "q": "This time next week, she ........ in Paris.",
+     "options": [
+      "a- will be walking",
+      "b- will walk",
+      "c- walks"
+     ],
+     "answer": "a- will be walking"
+    },
+    {
+     "q": "They ........ be working at midnight.",
+     "options": [
+      "a- will",
+      "b- won't",
+      "c- aren't"
+     ],
+     "answer": "b- won't"
+    }
+   ]
+  },
+  {
+   "id": "adverbs-manner",
+   "tag": "Grammar",
+   "title_en": "Adverbs of Manner",
+   "title_ar": "ظروف الحال (الصفة + ly)",
+   "lesson_id": "prep2-u3-l5",
+   "lesson_code": "3.5",
+   "lesson_title_ar": "ظرف الحال",
+   "note_ar": "كيف حدثت الحركة",
+   "use": {
+    "ar": "ظرف الحال يوصف كيف حدثت الحركة. نصنعوه من الصفة + ly: quick > quickly. والظرف يأتي بعد الفعل ولا بعد المفعول."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "القاعدة الأساسية",
+     "title_en": "adjective + ly",
+     "formula": "adjective + ly = adverb",
+     "items": [
+      {
+       "q": "quick >",
+       "a": "quickly"
+      },
+      {
+       "q": "slow >",
+       "a": "slowly"
+      },
+      {
+       "q": "careful >",
+       "a": "carefully"
+      },
+      {
+       "q": "quiet >",
+       "a": "quietly"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الاستثناءات",
+     "title_en": "Exceptions",
+     "items": [
+      {
+       "q": "happy >",
+       "a": "happily (y تولّي i)"
+      },
+      {
+       "q": "easy >",
+       "a": "easily"
+      },
+      {
+       "q": "good >",
+       "a": "well (وليس goodly)"
+      },
+      {
+       "q": "fast >",
+       "a": "fast (ما تتغيرش)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "الموقع في الجملة",
+     "title_en": "Position",
+     "note": "الظرف يأتي بعد الفعل ولا بعد المفعول به، وما يجيش بين الفعل والمفعول.",
+     "items": [
+      {
+       "q": "She speaks English (fluent).",
+       "a": "She speaks English fluently."
+      },
+      {
+       "q": "He drives (careful).",
+       "a": "He drives carefully."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "الصفة توصف الاسم، والظرف يوصف الفعل: a quick boy / he runs quickly.",
+     "ex": "She is a careful driver. / She drives carefully."
+    },
+    {
+     "ar": "good صفة، و well ظرفها.",
+     "ex": "He is a good player. / He plays well."
+    },
+    {
+     "ar": "hard ظرف بمعناها (بجد)، و hardly معناها آخر (بالكاد).",
+     "ex": "He works hard. / He hardly works."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She sings very .........",
+     "options": [
+      "a- beautiful",
+      "b- beautifully",
+      "c- beauty"
+     ],
+     "answer": "b- beautifully"
+    },
+    {
+     "q": "He is a ........ driver.",
+     "options": [
+      "a- careful",
+      "b- carefully",
+      "c- care"
+     ],
+     "answer": "a- careful"
+    },
+    {
+     "q": "They play football very .........",
+     "options": [
+      "a- good",
+      "b- well",
+      "c- goodly"
+     ],
+     "answer": "b- well"
+    }
+   ]
+  },
+  {
+   "id": "must-should",
+   "tag": "Grammar",
+   "title_en": "must / should",
+   "title_ar": "must و should",
+   "lesson_id": "prep2-u6-l2",
+   "lesson_code": "6.2",
+   "lesson_title_ar": "الإلزام والنصيحة",
+   "note_ar": "الإلزام ولا النصيحة",
+   "use": {
+    "ar": "must للإلزام القوي والمنع بـ mustn't، و should للنصيحة. بعدهم الفعل يأتي مصدر بلا to.",
+    "table": [
+     {
+      "ar": "must / mustn't",
+      "form": "إلزام أو منع"
+     },
+     {
+      "ar": "should / shouldn't",
+      "form": "نصيحة"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "must: لازم",
+     "title_en": "must",
+     "formula": "S + must + verb (base)",
+     "items": [
+      {
+       "q": "You (must) wear a seat belt.",
+       "a": "You must wear a seat belt."
+      },
+      {
+       "q": "We (must) respect the rules.",
+       "a": "We must respect the rules."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "mustn't: ممنوع",
+     "title_en": "mustn't",
+     "formula": "S + mustn't + verb (base)",
+     "note": "mustn't = ممنوع. و don't have to = ليس لازم (مسموح تخلّيها).",
+     "items": [
+      {
+       "q": "You (must / not) smoke here.",
+       "a": "You mustn't smoke here."
+      },
+      {
+       "q": "You (must / not) run in the corridor.",
+       "a": "You mustn't run in the corridor."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "should: نصيحة",
+     "title_en": "should",
+     "formula": "S + should / shouldn't + verb (base)",
+     "items": [
+      {
+       "q": "You (should) see a doctor.",
+       "a": "You should see a doctor."
+      },
+      {
+       "q": "He (should / not) eat too much sugar.",
+       "a": "He shouldn't eat too much sugar."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "بعد must و should الفعل مصدر بلا to وبلا s.",
+     "ex": "She must go. (not: must to go)"
+    },
+    {
+     "ar": "في الماضي نستعمل had to بدل must.",
+     "ex": "I had to work yesterday."
+    },
+    {
+     "ar": "mustn't تمنع، و don't have to تعني ليس لازم. الفرق كبير.",
+     "ex": "You mustn't park here. / You don't have to come."
+    }
+   ],
+   "practice": [
+    {
+     "q": "You ........ stop at the red light.",
+     "options": [
+      "a- must",
+      "b- must to",
+      "c- should to"
+     ],
+     "answer": "a- must"
+    },
+    {
+     "q": "You look ill. You ........ see a doctor.",
+     "options": [
+      "a- mustn't",
+      "b- should",
+      "c- shouldn't"
+     ],
+     "answer": "b- should"
+    },
+    {
+     "q": "Students ........ cheat in exams.",
+     "options": [
+      "a- mustn't",
+      "b- don't have to",
+      "c- shouldn't to"
+     ],
+     "answer": "a- mustn't"
+    }
+   ]
+  },
+  {
+   "id": "reflexive-pronouns",
+   "tag": "Grammar",
+   "title_en": "Reflexive Pronouns",
+   "title_ar": "الضمائر الانعكاسية",
+   "lesson_id": "prep2-u7-l2",
+   "lesson_code": "7.2",
+   "lesson_title_ar": "الضمائر الانعكاسية",
+   "note_ar": "الضمير يرجع على الفاعل",
+   "use": {
+    "ar": "الضمير الانعكاسي يرجع على الفاعل نفسه: لما الفاعل والمفعول نفس الشخص. myself, yourself, himself, herself, itself, ourselves, yourselves, themselves."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الضمائر",
+     "title_en": "The list",
+     "items": [
+      {
+       "q": "I >",
+       "a": "myself"
+      },
+      {
+       "q": "you (واحد) >",
+       "a": "yourself"
+      },
+      {
+       "q": "he >",
+       "a": "himself"
+      },
+      {
+       "q": "she >",
+       "a": "herself"
+      },
+      {
+       "q": "it >",
+       "a": "itself"
+      },
+      {
+       "q": "we >",
+       "a": "ourselves"
+      },
+      {
+       "q": "you (جمع) >",
+       "a": "yourselves"
+      },
+      {
+       "q": "they >",
+       "a": "themselves"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الاستعمال",
+     "title_en": "Use",
+     "items": [
+      {
+       "q": "I hurt ........ yesterday.",
+       "a": "I hurt myself yesterday."
+      },
+      {
+       "q": "She made the cake by ........",
+       "a": "She made the cake by herself."
+      },
+      {
+       "q": "They enjoyed ........ at the party.",
+       "a": "They enjoyed themselves at the party."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "by + ضمير انعكاسي",
+     "title_en": "by myself",
+     "note": "by myself معناها وحدي بلا مساعدة.",
+     "items": [
+      {
+       "q": "He did his homework by ........",
+       "a": "He did his homework by himself."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "الضمير الانعكاسي يرجع على الفاعل، لازم يطابقه في الشخص والعدد.",
+     "ex": "She looked at herself in the mirror."
+    },
+    {
+     "ar": "لا نستعمل الضمير الانعكاسي بعد الأفعال العادية الذي تأخذ مفعول عادي.",
+     "ex": "I saw him. (not: I saw myself) إلا لو قصدت نفسي."
+    },
+    {
+     "ar": "في التحذير: Be careful, you will hurt yourself.",
+     "ex": "Don't cut yourself!"
+    }
+   ],
+   "practice": [
+    {
+     "q": "She made the dress by .........",
+     "options": [
+      "a- herself",
+      "b- himself",
+      "c- itself"
+     ],
+     "answer": "a- herself"
+    },
+    {
+     "q": "We enjoyed ........ at the beach.",
+     "options": [
+      "a- ourself",
+      "b- ourselves",
+      "c- themselves"
+     ],
+     "answer": "b- ourselves"
+    },
+    {
+     "q": "He hurt ........ while playing.",
+     "options": [
+      "a- himself",
+      "b- herself",
+      "c- him"
+     ],
+     "answer": "a- himself"
+    }
+   ]
+  },
+  {
+   "id": "first-conditional-p2",
+   "tag": "Grammar",
+   "title_en": "First Conditional",
+   "title_ar": "الجملة الشرطية الأولى",
+   "lesson_id": "prep2-u7-l4",
+   "lesson_code": "7.4",
+   "lesson_title_ar": "الجملة الشرطية",
+   "use": {
+    "ar": "الجملة الشرطية الأولى للكلام عن احتمال حقيقي في المستقبل: إذا حدث الشرط، حدثت النتيجة. if + مضارع بسيط، والنتيجة will + مصدر."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "التركيب",
+     "title_en": "if + present, will",
+     "formula": "If + S + present simple, S + will + verb",
+     "items": [
+      {
+       "q": "If it (rain), we (stay) at home.",
+       "a": "If it rains, we will stay at home."
+      },
+      {
+       "q": "If you (not / hurry), you (miss) the bus.",
+       "a": "If you don't hurry, you will miss the bus."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النتيجة في الأول",
+     "title_en": "Result first",
+     "note": "لو بدينا بالنتيجة، الفاصلة تأتي قبل if.",
+     "items": [
+      {
+       "q": "We (stay) at home if it (rain).",
+       "a": "We will stay at home if it rains."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "التحذير",
+     "title_en": "Warning",
+     "items": [
+      {
+       "q": "If you (touch) that wire, you (get) a shock.",
+       "a": "If you touch that wire, you will get a shock."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "لا نستعمل will بعد if.",
+     "ex": "If he comes, we will start. (not: If he will come)"
+    },
+    {
+     "ar": "الفاعل المفرد في جملة if يأخذ s.",
+     "ex": "If she studies, she will pass."
+    },
+    {
+     "ar": "نستطيع نستعمل can ولا must في النتيجة.",
+     "ex": "If you finish early, you can go home."
+    }
+   ],
+   "practice": [
+    {
+     "q": "If you ........ hard, you will pass.",
+     "options": [
+      "a- will study",
+      "b- study",
+      "c- studied"
+     ],
+     "answer": "b- study"
+    },
+    {
+     "q": "We ........ go out if it rains.",
+     "options": [
+      "a- will",
+      "b- won't",
+      "c- don't"
+     ],
+     "answer": "b- won't"
+    },
+    {
+     "q": "If he ........ late, he will miss the bus.",
+     "options": [
+      "a- will be",
+      "b- is",
+      "c- be"
+     ],
+     "answer": "b- is"
+    }
+   ]
+  },
+  {
+   "id": "imperative",
+   "tag": "Grammar",
+   "title_en": "The Imperative",
+   "title_ar": "صيغة الأمر",
+   "lesson_id": "prep2-u7-l1",
+   "lesson_code": "7.1",
+   "lesson_title_ar": "صيغة الأمر",
+   "note_ar": "للنصيحة والتعليمات",
+   "use": {
+    "ar": "صيغة الأمر نستخدمها للنصيحة، للتعليمات، للتحذير، وللطلب. الفعل يأتي مصدر بلا فاعل، والنفي بـ Don't / Never."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الأمر المثبت",
+     "title_en": "Affirmative",
+     "formula": "verb (base) + ...",
+     "items": [
+      {
+       "q": "(open) the door, please.",
+       "a": "Open the door, please."
+      },
+      {
+       "q": "(be) careful!",
+       "a": "Be careful!"
+      },
+      {
+       "q": "(sit) down.",
+       "a": "Sit down."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الأمر المنفي",
+     "title_en": "Negative",
+     "formula": "Don't / Never + verb (base)",
+     "items": [
+      {
+       "q": "(not / run) in the corridor.",
+       "a": "Don't run in the corridor."
+      },
+      {
+       "q": "(never / touch) the wires.",
+       "a": "Never touch the wires."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "الأدب في الأمر",
+     "title_en": "Polite",
+     "note": "نضيف please، ولا نستعمل Could you ...? لو الطلب كبير.",
+     "items": [
+      {
+       "q": "Give me the book.",
+       "a": "Give me the book, please."
+      },
+      {
+       "q": "Close the window.",
+       "a": "Could you close the window, please?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "صيغة الأمر بلا فاعل، الفعل مصدر فقط.",
+     "ex": "Listen carefully."
+    },
+    {
+     "ar": "be في الأمر تبقى be، وما تولّيش is.",
+     "ex": "Be quiet. (not: You are quiet)"
+    },
+    {
+     "ar": "في التحذير نستعمل الأمر المنفي + النتيجة.",
+     "ex": "Don't play with fire, or you will get hurt."
+    }
+   ],
+   "practice": [
+    {
+     "q": "........ the door, please.",
+     "options": [
+      "a- Open",
+      "b- Opens",
+      "c- Opening"
+     ],
+     "answer": "a- Open"
+    },
+    {
+     "q": "........ smoke here.",
+     "options": [
+      "a- Not",
+      "b- Don't",
+      "c- Doesn't"
+     ],
+     "answer": "b- Don't"
+    },
+    {
+     "q": "........ careful with the knife.",
+     "options": [
+      "a- Be",
+      "b- Are",
+      "c- Is"
+     ],
+     "answer": "a- Be"
+    }
+   ]
+  },
+  {
+   "id": "adverbs-frequency",
+   "tag": "Grammar",
+   "title_en": "Adverbs of Frequency",
+   "title_ar": "ظروف التكرار",
+   "lesson_id": "prep2-u1-l4",
+   "lesson_code": "1.4",
+   "lesson_title_ar": "كم من مرة؟",
+   "note_ar": "كم مرة يحدث الشيء",
+   "use": {
+    "ar": "ظروف التكرار تقولوا كم مرة يحدث الشيء: always, usually, often, sometimes, rarely, never. مكانهم قبل الفعل الأساسي، وبعد الفعل be."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الترتيب من الأكثر للأقل",
+     "title_en": "Order",
+     "items": [
+      {
+       "q": "100%",
+       "a": "always"
+      },
+      {
+       "q": "90%",
+       "a": "usually"
+      },
+      {
+       "q": "70%",
+       "a": "often"
+      },
+      {
+       "q": "50%",
+       "a": "sometimes"
+      },
+      {
+       "q": "10%",
+       "a": "rarely / hardly ever"
+      },
+      {
+       "q": "0%",
+       "a": "never"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "المكان في الجملة",
+     "title_en": "Position",
+     "formula": "S + adverb + verb | S + be + adverb",
+     "note": "الظرف يأتي قبل الفعل الأساسي، وبعد am / is / are.",
+     "items": [
+      {
+       "q": "He (always / go) to school by bus.",
+       "a": "He always goes to school by bus."
+      },
+      {
+       "q": "She (usually / be) late.",
+       "a": "She is usually late."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "How often ...?",
+     "title_en": "How often",
+     "formula": "How often + do / does + S + verb?",
+     "items": [
+      {
+       "q": "(you / go) to the gym?",
+       "a": "How often do you go to the gym?"
+      },
+      {
+       "q": "I go twice a week.",
+       "a": "مرتين في الأسبوع."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "never منفية في المعنى، فما نستعملوش don't معها.",
+     "ex": "He never eats meat. (not: He doesn't never eat)"
+    },
+    {
+     "ar": "مع be الظرف يأتي بعدها: She is always happy.",
+     "ex": "They are often late."
+    },
+    {
+     "ar": "sometimes نستطيع نحطّوها في أول الجملة كمان.",
+     "ex": "Sometimes I walk to school."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She ........ goes to bed early.",
+     "options": [
+      "a- always",
+      "b- is always",
+      "c- always is"
+     ],
+     "answer": "a- always"
+    },
+    {
+     "q": "They are ........ late.",
+     "options": [
+      "a- usually",
+      "b- usual",
+      "c- usualy"
+     ],
+     "answer": "a- usually"
+    },
+    {
+     "q": "........ do you visit your grandmother?",
+     "options": [
+      "a- How much",
+      "b- How often",
+      "c- How many"
+     ],
+     "answer": "b- How often"
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "unit": 1,
+   "title_ar": "وقت فراغي",
+   "points": [
+    {
+     "point_ar": "The simple past (الماضي البسيط)",
+     "lesson_code": "1.1",
+     "lesson_id": "prep2-u1-l1"
+    },
+    {
+     "point_ar": "Questions with did",
+     "lesson_code": "1.1",
+     "lesson_id": "prep2-u1-l1"
+    },
+    {
+     "point_ar": "present vs past",
+     "lesson_code": "1.1",
+     "lesson_id": "prep2-u1-l1"
+    },
+    {
+     "point_ar": "Adjectives (الصفات)",
+     "lesson_code": "1.2",
+     "lesson_id": "prep2-u1-l2"
+    },
+    {
+     "point_ar": "more than / the biggest",
+     "lesson_code": "1.2",
+     "lesson_id": "prep2-u1-l2"
+    },
+    {
+     "point_ar": "Past simple في الحكاية",
+     "lesson_code": "1.2",
+     "lesson_id": "prep2-u1-l2"
+    },
+    {
+     "point_ar": "Possessive 's",
+     "lesson_code": "1.3",
+     "lesson_id": "prep2-u1-l3"
+    },
+    {
+     "point_ar": "Possessive pronouns",
+     "lesson_code": "1.3",
+     "lesson_id": "prep2-u1-l3"
+    },
+    {
+     "point_ar": "ثلاثة أعمدة للماضي",
+     "lesson_code": "1.3",
+     "lesson_id": "prep2-u1-l3"
+    },
+    {
+     "point_ar": "Present continuous",
+     "lesson_code": "1.5",
+     "lesson_id": "prep2-u1-l5"
+    },
+    {
+     "point_ar": "سؤال العادة",
+     "lesson_code": "1.5",
+     "lesson_id": "prep2-u1-l5"
+    },
+    {
+     "point_ar": "Why …? — Because",
+     "lesson_code": "1.5",
+     "lesson_id": "prep2-u1-l5"
+    },
+    {
+     "point_ar": "Imperative (صيغة الأمر)",
+     "lesson_code": "1.6",
+     "lesson_id": "prep2-u1-l6"
+    },
+    {
+     "point_ar": "with / through / between",
+     "lesson_code": "1.6",
+     "lesson_id": "prep2-u1-l6"
+    },
+    {
+     "point_ar": "same size",
+     "lesson_code": "1.6",
+     "lesson_id": "prep2-u1-l6"
+    },
+    {
+     "point_ar": "أنواع السؤال (be / do / did / can)",
+     "lesson_code": "1.7",
+     "lesson_id": "prep2-u1-l7"
+    },
+    {
+     "point_ar": "الضمائر ترجع على شنو",
+     "lesson_code": "1.7",
+     "lesson_id": "prep2-u1-l7"
+    },
+    {
+     "point_ar": "Joining with and / but / or",
+     "lesson_code": "1.7",
+     "lesson_id": "prep2-u1-l7"
+    },
+    {
+     "point_ar": "Past simple في القصة",
+     "lesson_code": "1.8",
+     "lesson_id": "prep2-u1-l8"
+    },
+    {
+     "point_ar": "had + الفعل التالت",
+     "lesson_code": "1.8",
+     "lesson_id": "prep2-u1-l8"
+    },
+    {
+     "point_ar": "ضمائر الملكية (مراجعة)",
+     "lesson_code": "1.8",
+     "lesson_id": "prep2-u1-l8"
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title_ar": "الفصول والطبيعة",
+   "points": [
+    {
+     "point_ar": "It is + صفة / It + فعل",
+     "lesson_code": "2.1",
+     "lesson_id": "prep2-u2-l1"
+    },
+    {
+     "point_ar": "بناء الكلمة: اسم > فعل > صفة",
+     "lesson_code": "2.1",
+     "lesson_id": "prep2-u2-l1"
+    },
+    {
+     "point_ar": "usually / often / sometimes",
+     "lesson_code": "2.1",
+     "lesson_id": "prep2-u2-l1"
+    },
+    {
+     "point_ar": "أسماء الشهور بحرف كبير",
+     "lesson_code": "2.2",
+     "lesson_id": "prep2-u2-l2"
+    },
+    {
+     "point_ar": "It rains in + شهر",
+     "lesson_code": "2.2",
+     "lesson_id": "prep2-u2-l2"
+    },
+    {
+     "point_ar": "will / won't للمستقبل",
+     "lesson_code": "2.2",
+     "lesson_id": "prep2-u2-l2"
+    },
+    {
+     "point_ar": "الفواصل في القائمة",
+     "lesson_code": "2.2",
+     "lesson_id": "prep2-u2-l2"
+    },
+    {
+     "point_ar": "الأعداد الترتيبية (ordinals)",
+     "lesson_code": "2.3",
+     "lesson_id": "prep2-u2-l3"
+    },
+    {
+     "point_ar": "كتابة التاريخ ونطقه",
+     "lesson_code": "2.3",
+     "lesson_id": "prep2-u2-l3"
+    },
+    {
+     "point_ar": "in / on مع الوقت",
+     "lesson_code": "2.3",
+     "lesson_id": "prep2-u2-l3"
+    },
+    {
+     "point_ar": "will للسؤال على العمر",
+     "lesson_code": "2.3",
+     "lesson_id": "prep2-u2-l3"
+    },
+    {
+     "point_ar": "in / on مع الأماكن",
+     "lesson_code": "2.5",
+     "lesson_id": "prep2-u2-l5"
+    },
+    {
+     "point_ar": "Future continuous: will be + -ing",
+     "lesson_code": "2.5",
+     "lesson_id": "prep2-u2-l5"
+    },
+    {
+     "point_ar": "السؤال بـ Will you be …؟",
+     "lesson_code": "2.5",
+     "lesson_id": "prep2-u2-l5"
+    },
+    {
+     "point_ar": "الحروف الكبيرة (capital letters)",
+     "lesson_code": "2.6",
+     "lesson_id": "prep2-u2-l6"
+    },
+    {
+     "point_ar": "الفواصل (commas)",
+     "lesson_code": "2.6",
+     "lesson_id": "prep2-u2-l6"
+    },
+    {
+     "point_ar": "have / don't have",
+     "lesson_code": "2.6",
+     "lesson_id": "prep2-u2-l6"
+    },
+    {
+     "point_ar": "حروف الجر الزمنية: at / in / from … to / until",
+     "lesson_code": "2.7",
+     "lesson_id": "prep2-u2-l7"
+    },
+    {
+     "point_ar": "المضارع البسيط للحقائق والعادات",
+     "lesson_code": "2.7",
+     "lesson_id": "prep2-u2-l7"
+    },
+    {
+     "point_ar": "How do you do? — تحية رسمية",
+     "lesson_code": "2.7",
+     "lesson_id": "prep2-u2-l7"
+    },
+    {
+     "point_ar": "الماضي البسيط في الحكي",
+     "lesson_code": "2.8",
+     "lesson_id": "prep2-u2-l8"
+    },
+    {
+     "point_ar": "المقارنة المتزايدة: -er and -er",
+     "lesson_code": "2.8",
+     "lesson_id": "prep2-u2-l8"
+    },
+    {
+     "point_ar": "could / couldn't",
+     "lesson_code": "2.8",
+     "lesson_id": "prep2-u2-l8"
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title_ar": "اختراعات عظيمة",
+   "points": [
+    {
+     "point_ar": "السؤال في المضارع التام: Have / Has + الفاعل + التصريف الثالث؟",
+     "lesson_code": "3.2",
+     "lesson_id": "prep2-u3-l2"
+    },
+    {
+     "point_ar": "الجواب القصير",
+     "lesson_code": "3.2",
+     "lesson_id": "prep2-u3-l2"
+    },
+    {
+     "point_ar": "الاختصارات: I've / hasn't / haven't",
+     "lesson_code": "3.2",
+     "lesson_id": "prep2-u3-l2"
+    },
+    {
+     "point_ar": "السؤال على الحالة والسبب",
+     "lesson_code": "3.3",
+     "lesson_id": "prep2-u3-l3"
+    },
+    {
+     "point_ar": "المضارع التام للسبب: just / already",
+     "lesson_code": "3.3",
+     "lesson_id": "prep2-u3-l3"
+    },
+    {
+     "point_ar": "somebody + has + التصريف الثالث",
+     "lesson_code": "3.3",
+     "lesson_id": "prep2-u3-l3"
+    },
+    {
+     "point_ar": "What has Zed done? — المضارع التام للسؤال على النتيجة",
+     "lesson_code": "3.4",
+     "lesson_id": "prep2-u3-l4"
+    },
+    {
+     "point_ar": "المضارع المستمر مقابل المضارع التام",
+     "lesson_code": "3.4",
+     "lesson_id": "prep2-u3-l4"
+    },
+    {
+     "point_ar": "السؤال الافتراضي: What would you invent?",
+     "lesson_code": "3.4",
+     "lesson_id": "prep2-u3-l4"
+    },
+    {
+     "point_ar": "المضارع التام المستمر: have / has been + الفعل + ing",
+     "lesson_code": "3.6",
+     "lesson_id": "prep2-u3-l6"
+    },
+    {
+     "point_ar": "since مقابل for",
+     "lesson_code": "3.6",
+     "lesson_id": "prep2-u3-l6"
+    },
+    {
+     "point_ar": "الأرقام والتواريخ في الإنجليزية",
+     "lesson_code": "3.6",
+     "lesson_id": "prep2-u3-l6"
+    },
+    {
+     "point_ar": "الماضي البسيط للحكي",
+     "lesson_code": "3.7",
+     "lesson_id": "prep2-u3-l7"
+    },
+    {
+     "point_ar": "ظروف الحال في الحكي",
+     "lesson_code": "3.7",
+     "lesson_id": "prep2-u3-l7"
+    },
+    {
+     "point_ar": "الكلام المنقول البسيط",
+     "lesson_code": "3.7",
+     "lesson_id": "prep2-u3-l7"
+    },
+    {
+     "point_ar": "الماضي البسيط في الحكي",
+     "lesson_code": "3.8",
+     "lesson_id": "prep2-u3-l8"
+    },
+    {
+     "point_ar": "المضارع التام في الكلام المباشر",
+     "lesson_code": "3.8",
+     "lesson_id": "prep2-u3-l8"
+    },
+    {
+     "point_ar": "was / were + ing للحكي المتواصل",
+     "lesson_code": "3.8",
+     "lesson_id": "prep2-u3-l8"
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title_ar": "مرح مع الإنجليزي 1",
+   "points": [
+    {
+     "point_ar": "Adverbs of manner — ظروف الحال",
+     "lesson_code": "4.1",
+     "lesson_id": "prep2-u4-l1"
+    },
+    {
+     "point_ar": "المكان في الجملة",
+     "lesson_code": "4.1",
+     "lesson_id": "prep2-u4-l1"
+    },
+    {
+     "point_ar": "Adverbs of frequency — ظروف التكرار",
+     "lesson_code": "4.1",
+     "lesson_id": "prep2-u4-l1"
+    },
+    {
+     "point_ar": "Exclamation mark — علامة التعجب",
+     "lesson_code": "4.2",
+     "lesson_id": "prep2-u4-l2"
+    },
+    {
+     "point_ar": "ترقيم الحوار المباشر",
+     "lesson_code": "4.2",
+     "lesson_id": "prep2-u4-l2"
+    },
+    {
+     "point_ar": "What a + صفة + اسم",
+     "lesson_code": "4.2",
+     "lesson_id": "prep2-u4-l2"
+    },
+    {
+     "point_ar": "Past simple و Past continuous",
+     "lesson_code": "4.3",
+     "lesson_id": "prep2-u4-l3"
+    },
+    {
+     "point_ar": "Present perfect",
+     "lesson_code": "4.3",
+     "lesson_id": "prep2-u4-l3"
+    },
+    {
+     "point_ar": "طلّع المعنى من السياق",
+     "lesson_code": "4.3",
+     "lesson_id": "prep2-u4-l3"
+    },
+    {
+     "point_ar": "Past simple في الحكي",
+     "lesson_code": "4.4",
+     "lesson_id": "prep2-u4-l4"
+    },
+    {
+     "point_ar": "Past continuous للخلفية",
+     "lesson_code": "4.4",
+     "lesson_id": "prep2-u4-l4"
+    },
+    {
+     "point_ar": "Being creative — نزيدو تفاصيل",
+     "lesson_code": "4.4",
+     "lesson_id": "prep2-u4-l4"
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title_ar": "حول العالم",
+   "points": [
+    {
+     "point_ar": "Present perfect مع ever وnever",
+     "lesson_code": "5.1",
+     "lesson_id": "prep2-u5-l1"
+    },
+    {
+     "point_ar": "has gone to وhas been to",
+     "lesson_code": "5.1",
+     "lesson_id": "prep2-u5-l1"
+    },
+    {
+     "point_ar": "أسماء البلدان بحرف كبير",
+     "lesson_code": "5.1",
+     "lesson_id": "prep2-u5-l1"
+    },
+    {
+     "point_ar": "Present perfect للتجارب: ever وnever",
+     "lesson_code": "5.3",
+     "lesson_id": "prep2-u5-l3"
+    },
+    {
+     "point_ar": "المضارع التام ولا الماضي البسيط؟ (مربّع ص50)",
+     "lesson_code": "5.3",
+     "lesson_id": "prep2-u5-l3"
+    },
+    {
+     "point_ar": "حرف الجر في آخر السؤال",
+     "lesson_code": "5.3",
+     "lesson_id": "prep2-u5-l3"
+    },
+    {
+     "point_ar": "Have you ever been to …?",
+     "lesson_code": "5.5",
+     "lesson_id": "prep2-u5-l5"
+    },
+    {
+     "point_ar": "the most + صفة (superlative)",
+     "lesson_code": "5.5",
+     "lesson_id": "prep2-u5-l5"
+    },
+    {
+     "point_ar": "Stating where a place is",
+     "lesson_code": "5.6",
+     "lesson_id": "prep2-u5-l6"
+    },
+    {
+     "point_ar": "Comparative & superlative — الصفات القصيرة",
+     "lesson_code": "5.6",
+     "lesson_id": "prep2-u5-l6"
+    },
+    {
+     "point_ar": "Capital letters — الحرف الكبير",
+     "lesson_code": "5.7",
+     "lesson_id": "prep2-u5-l7"
+    },
+    {
+     "point_ar": "Describing a country",
+     "lesson_code": "5.7",
+     "lesson_id": "prep2-u5-l7"
+    },
+    {
+     "point_ar": "Prepositions of place — حروف المكان",
+     "lesson_code": "5.7",
+     "lesson_id": "prep2-u5-l7"
+    },
+    {
+     "point_ar": "Present perfect: Have you ever ...?",
+     "lesson_code": "5.8",
+     "lesson_id": "prep2-u5-l8"
+    },
+    {
+     "point_ar": "Past participles — التصريف الثالث",
+     "lesson_code": "5.8",
+     "lesson_id": "prep2-u5-l8"
+    },
+    {
+     "point_ar": "Questions with a preposition",
+     "lesson_code": "5.8",
+     "lesson_id": "prep2-u5-l8"
+    },
+    {
+     "point_ar": "Comparatives and superlatives — مراجعة",
+     "lesson_code": "5.8",
+     "lesson_id": "prep2-u5-l8"
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title_ar": "أصدقاء في الخارج",
+   "points": [
+    {
+     "point_ar": "أدوات الربط: and / but / because / or / as well as",
+     "lesson_code": "6.1",
+     "lesson_id": "prep2-u6-l1"
+    },
+    {
+     "point_ar": "أسماء الجنسيات (Nationalities)",
+     "lesson_code": "6.1",
+     "lesson_id": "prep2-u6-l1"
+    },
+    {
+     "point_ar": "المستقبل المستمر: will be + verb-ing",
+     "lesson_code": "6.3",
+     "lesson_id": "prep2-u6-l3"
+    },
+    {
+     "point_ar": "الصفات لوصف الشكل (Describing people)",
+     "lesson_code": "6.3",
+     "lesson_id": "prep2-u6-l3"
+    },
+    {
+     "point_ar": "المقارنة: comparative و superlative",
+     "lesson_code": "6.4",
+     "lesson_id": "prep2-u6-l4"
+    },
+    {
+     "point_ar": "مضاعفة الحرف الأخير: big تصير bigger",
+     "lesson_code": "6.4",
+     "lesson_id": "prep2-u6-l4"
+    },
+    {
+     "point_ar": "التعارف الرسمي (Formal introductions)",
+     "lesson_code": "6.4",
+     "lesson_id": "prep2-u6-l4"
+    },
+    {
+     "point_ar": "الصفات: Adjectives",
+     "lesson_code": "6.5",
+     "lesson_id": "prep2-u6-l5"
+    },
+    {
+     "point_ar": "ظروف التكرار: Adverbs of frequency",
+     "lesson_code": "6.5",
+     "lesson_id": "prep2-u6-l5"
+    },
+    {
+     "point_ar": "المضارع التام: Present perfect",
+     "lesson_code": "6.6",
+     "lesson_id": "prep2-u6-l6"
+    },
+    {
+     "point_ar": "الصفة بعد be: it tastes / it is",
+     "lesson_code": "6.6",
+     "lesson_id": "prep2-u6-l6"
+    },
+    {
+     "point_ar": "can / can't للمسموح والممنوع",
+     "lesson_code": "6.7",
+     "lesson_id": "prep2-u6-l7"
+    },
+    {
+     "point_ar": "حروف الجر: in / at / before / after / from … to",
+     "lesson_code": "6.7",
+     "lesson_id": "prep2-u6-l7"
+    },
+    {
+     "point_ar": "الصفة والظرف: Adjective vs Adverb",
+     "lesson_code": "6.8",
+     "lesson_id": "prep2-u6-l8"
+    },
+    {
+     "point_ar": "الماضي البسيط في الحكي (Past simple in stories)",
+     "lesson_code": "6.8",
+     "lesson_id": "prep2-u6-l8"
+    },
+    {
+     "point_ar": "أدوات الربط: Link words",
+     "lesson_code": "6.8",
+     "lesson_id": "prep2-u6-l8"
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title_ar": "خطر!",
+   "points": [
+    {
+     "point_ar": "التحذير الإيجابي والسلبي: always / never",
+     "lesson_code": "7.3",
+     "lesson_id": "prep2-u7-l3"
+    },
+    {
+     "point_ar": "keep / let + مفعول + تكملة",
+     "lesson_code": "7.3",
+     "lesson_id": "prep2-u7-l3"
+    },
+    {
+     "point_ar": "السبب بعد التحذير",
+     "lesson_code": "7.3",
+     "lesson_id": "prep2-u7-l3"
+    },
+    {
+     "point_ar": "ago مع الماضي البسيط",
+     "lesson_code": "7.5",
+     "lesson_id": "prep2-u7-l5"
+    },
+    {
+     "point_ar": "المضارع التام البسيط في المحادثة: I've filled / I've got her",
+     "lesson_code": "7.5",
+     "lesson_id": "prep2-u7-l5"
+    },
+    {
+     "point_ar": "will للقرار الفوري",
+     "lesson_code": "7.5",
+     "lesson_id": "prep2-u7-l5"
+    },
+    {
+     "point_ar": "الحاضر المستمر لوصف صورة",
+     "lesson_code": "7.6",
+     "lesson_id": "prep2-u7-l6"
+    },
+    {
+     "point_ar": "الماضي المستمر: was / were + ing",
+     "lesson_code": "7.6",
+     "lesson_id": "prep2-u7-l6"
+    },
+    {
+     "point_ar": "الجملة الشرطية في التحذير على الطريق",
+     "lesson_code": "7.6",
+     "lesson_id": "prep2-u7-l6"
+    },
+    {
+     "point_ar": "must / mustn't — الإلزام والمنع",
+     "lesson_code": "7.7",
+     "lesson_id": "prep2-u7-l7"
+    },
+    {
+     "point_ar": "should / ought to / don't have to",
+     "lesson_code": "7.7",
+     "lesson_id": "prep2-u7-l7"
+    },
+    {
+     "point_ar": "الضمائر الانعكاسية بعد الأفعال",
+     "lesson_code": "7.7",
+     "lesson_id": "prep2-u7-l7"
+    },
+    {
+     "point_ar": "ترتيب الأحداث في القصة (زمن السرد)",
+     "lesson_code": "7.8",
+     "lesson_id": "prep2-u7-l8"
+    },
+    {
+     "point_ar": "had + التصريف الثالث: اللي صار قبل",
+     "lesson_code": "7.8",
+     "lesson_id": "prep2-u7-l8"
+    },
+    {
+     "point_ar": "الجمل الشرطية والتحذير في قصة البحر",
+     "lesson_code": "7.8",
+     "lesson_id": "prep2-u7-l8"
+    }
+   ]
+  }
+ ]
+}

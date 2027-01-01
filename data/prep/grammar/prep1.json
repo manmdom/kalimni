@@ -1,0 +1,2540 @@
+{
+ "schema_version": "1.0",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "rules": [
+  {
+   "id": "present-simple",
+   "tag": "Grammar",
+   "title_en": "Present Simple",
+   "title_ar": "المضارع البسيط",
+   "lesson_id": "prep1-u1-l2",
+   "lesson_code": "1.2",
+   "lesson_title_ar": "أوقات اليوم",
+   "note_ar": "للعادات والحقائق",
+   "use": {
+    "ar": "نستعمل المضارع البسيط للكلام عن شيء نعملها كل يوم، ولا عن حقيقة ثابتة، ولا عن عادة.",
+    "table": [
+     {
+      "ar": "مع I / You / We / They",
+      "form": "I play football every Friday."
+     },
+     {
+      "ar": "مع He / She / It",
+      "form": "He plays football every Friday."
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + verb (+ s مع he/she/it)",
+     "items": [
+      {
+       "q": "I (play) football every Wednesday.",
+       "a": "I play football every Wednesday."
+      },
+      {
+       "q": "He (play) football every Wednesday.",
+       "a": "He plays football every Wednesday."
+      },
+      {
+       "q": "My sister (go) to school at eight.",
+       "a": "My sister goes to school at eight."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + don't / doesn't + verb (base)",
+     "note": "لما نستعمل doesn't الفعل يرجع بلا s.",
+     "items": [
+      {
+       "q": "They (not / like) fish.",
+       "a": "They don't like fish."
+      },
+      {
+       "q": "He (not / like) fish.",
+       "a": "He doesn't like fish."
+      },
+      {
+       "q": "She (not / watch) TV in the morning.",
+       "a": "She doesn't watch TV in the morning."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Do / Does + S + verb (base) ...?",
+     "items": [
+      {
+       "q": "you (play) tennis?",
+       "a": "Do you play tennis?"
+      },
+      {
+       "q": "he (play) tennis?",
+       "a": "Does he play tennis?"
+      },
+      {
+       "q": "What (you / do) in the morning?",
+       "a": "What do you do in the morning?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "he / she / it يأخذون s في الإثبات بس، وفي النفي والسؤال الفعل يرجع بلا s.",
+     "ex": "He works. / He doesn't work. / Does he work?"
+    },
+    {
+     "ar": "أفعال تنتهي بـ o أو ch أو sh أو ss نزيدولها es: go > goes، watch > watches، wash > washes.",
+     "ex": "She watches TV."
+    },
+    {
+     "ar": "الفعل ينتهي بحرف ساكن + y نحذف y ونزيدوا ies: study > studies، carry > carries.",
+     "ex": "He studies English."
+    },
+    {
+     "ar": "كلمات تدلّ عليه: every day، always، usually، sometimes، never، on Mondays.",
+     "ex": "I always get up at six."
+    }
+   ],
+   "practice": [
+    {
+     "q": "My father ........ to work by car.",
+     "options": [
+      "a- go",
+      "b- goes",
+      "c- going"
+     ],
+     "answer": "b- goes"
+    },
+    {
+     "q": "They ........ like coffee.",
+     "options": [
+      "a- doesn't",
+      "b- don't",
+      "c- aren't"
+     ],
+     "answer": "b- don't"
+    },
+    {
+     "q": "........ she study in the evening?",
+     "options": [
+      "a- Do",
+      "b- Does",
+      "c- Is"
+     ],
+     "answer": "b- Does"
+    },
+    {
+     "q": "I ........ football on Fridays.",
+     "options": [
+      "a- plays",
+      "b- play",
+      "c- am play"
+     ],
+     "answer": "b- play"
+    }
+   ]
+  },
+  {
+   "id": "have-got",
+   "tag": "Grammar",
+   "title_en": "have got / has got",
+   "title_ar": "have got و has got",
+   "lesson_id": "prep1-u2-l1",
+   "lesson_code": "2.1",
+   "lesson_title_ar": "عندك خوات؟",
+   "note_ar": "للملكية والعايلة",
+   "use": {
+    "ar": "نستعمل have got / has got للكلام عن الذي نملكوه، ولا عن صفة فينا، ولا عن العايلة. I / You / We / They يأخذون have got، و He / She / It يأخذون has got."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + have / has + got + noun",
+     "items": [
+      {
+       "q": "I (have) two brothers.",
+       "a": "I have got two brothers."
+      },
+      {
+       "q": "She (have) a new bag.",
+       "a": "She has got a new bag."
+      },
+      {
+       "q": "They (have) a big house.",
+       "a": "They have got a big house."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + haven't / hasn't + got + noun",
+     "items": [
+      {
+       "q": "I (not / have) a car.",
+       "a": "I haven't got a car."
+      },
+      {
+       "q": "He (not / have) any sisters.",
+       "a": "He hasn't got any sisters."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Have / Has + S + got + noun ...?",
+     "items": [
+      {
+       "q": "you (have) a pen?",
+       "a": "Have you got a pen?"
+      },
+      {
+       "q": "she (have) a bike?",
+       "a": "Has she got a bike?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "في الإنجليزي البريطاني have got أشهر من have في الكلام. في النفي والسؤال نستعمل haven't / hasn't / Have you got.",
+     "ex": "Have you got a minute?"
+    },
+    {
+     "ar": "الجواب القصير: Yes, I have. / No, I haven't. وما نعيدوش got.",
+     "ex": "Has he got a car? Yes, he has."
+    },
+    {
+     "ar": "مع الأمراض نستعمل have got: I've got a headache.",
+     "ex": "She has got a cold."
+    },
+    {
+     "ar": "has got للمفرد الغائب فقط (he, she, it)، وليس للجمع.",
+     "ex": "They have got two cars."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She ........ got two sisters.",
+     "options": [
+      "a- have",
+      "b- has",
+      "c- is"
+     ],
+     "answer": "b- has"
+    },
+    {
+     "q": "........ you got a dictionary?",
+     "options": [
+      "a- Have",
+      "b- Has",
+      "c- Do"
+     ],
+     "answer": "a- Have"
+    },
+    {
+     "q": "I ........ got any money.",
+     "options": [
+      "a- hasn't",
+      "b- haven't",
+      "c- don't"
+     ],
+     "answer": "b- haven't"
+    },
+    {
+     "q": "My parents ........ got a farm.",
+     "options": [
+      "a- has",
+      "b- have",
+      "c- is"
+     ],
+     "answer": "b- have"
+    }
+   ]
+  },
+  {
+   "id": "possessive-s",
+   "tag": "Grammar",
+   "title_en": "Possessive 's",
+   "title_ar": "الملكية بـ 's",
+   "lesson_id": "prep1-u2-l4",
+   "lesson_code": "2.4",
+   "lesson_title_ar": "حق شكون هذا؟",
+   "note_ar": "مالك واحد ولا أكثر",
+   "use": {
+    "ar": "عندما نقول إن شيئًا يخص شخصًا، نضيف 's على اسم المالك ونضع الشيء بعده. والسؤال عليها بـ Whose."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "المالك واحد",
+     "title_en": "Singular owner",
+     "formula": "owner + 's + thing",
+     "items": [
+      {
+       "q": "the bag of Omar",
+       "a": "Omar's bag"
+      },
+      {
+       "q": "the room of my sister",
+       "a": "my sister's room"
+      },
+      {
+       "q": "the car of the teacher",
+       "a": "the teacher's car"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "المالك أكثر من واحد",
+     "title_en": "Plural owner",
+     "formula": "owners' + thing",
+     "note": "لو الاسم جمع ينتهي بـ s، نضع الشرطة بعدها بلا s ثانية.",
+     "items": [
+      {
+       "q": "the bags of the boys",
+       "a": "the boys' bags"
+      },
+      {
+       "q": "the magazines of the schools",
+       "a": "the schools' magazines"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال بـ Whose",
+     "title_en": "Whose",
+     "formula": "Whose + noun + is / are + this / these?",
+     "items": [
+      {
+       "q": "this book? (Ali)",
+       "a": "Whose book is this? It's Ali's."
+      },
+      {
+       "q": "these pens? (the students)",
+       "a": "Whose pens are these? They're the students'."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "الشرطة العليا (') تفرّق بين مالك واحد ومالكين: the boy's = ولد واحد، the boys' = ولاد.",
+     "ex": "the girl's dress / the girls' dresses"
+    },
+    {
+     "ar": "مع الأسماء التي جمعها شاذ (children, men, women) نضيف 's عادي.",
+     "ex": "the children's room"
+    },
+    {
+     "ar": "في الكلام 's تختصر is كمان، فالفرق من السياق.",
+     "ex": "He's a doctor. (is) / He's car. (غالط)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "the books of the students →",
+     "answer": "the students' books"
+    },
+    {
+     "q": "the phone of my father →",
+     "answer": "my father's phone"
+    },
+    {
+     "q": "........ bag is this? It's Hala's.",
+     "options": [
+      "a- Who",
+      "b- Whose",
+      "c- Which"
+     ],
+     "answer": "b- Whose"
+    }
+   ]
+  },
+  {
+   "id": "can-cant",
+   "tag": "Grammar",
+   "title_en": "can / can't",
+   "title_ar": "can و can't للقدرة",
+   "lesson_id": "prep1-u1-l7",
+   "lesson_code": "1.7",
+   "lesson_title_ar": "تستطيع تركب بسكليتة؟",
+   "note_ar": "للقدرة والطلب",
+   "use": {
+    "ar": "نستعمل can للكلام عن القدرة على فعل شيء، و can't لما لا نستطيع. بعدهم الفعل يأتي مصدر بلا to وبلا s."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + can + verb (base)",
+     "items": [
+      {
+       "q": "I (can) ride a bike.",
+       "a": "I can ride a bike."
+      },
+      {
+       "q": "She (can) swim very well.",
+       "a": "She can swim very well."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + can't + verb (base)",
+     "note": "can't = cannot، وفي الكلام نستعمل can't.",
+     "items": [
+      {
+       "q": "He (not / can) drive a car.",
+       "a": "He can't drive a car."
+      },
+      {
+       "q": "They (not / can) speak French.",
+       "a": "They can't speak French."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال والجواب",
+     "title_en": "Question",
+     "formula": "Can + S + verb (base) ...? Yes, S + can. / No, S + can't.",
+     "items": [
+      {
+       "q": "you (can) ride a bike?",
+       "a": "Can you ride a bike?"
+      },
+      {
+       "q": "she (can) play the guitar?",
+       "a": "Can she play the guitar?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "بعد can الفعل بلا to وبلا s، حتى مع he / she.",
+     "ex": "He can swim. (not: He can swims / to swim)"
+    },
+    {
+     "ar": "can لا تأخذ do في السؤال، السؤال تبدأ بـ Can على طول.",
+     "ex": "Can you help me? (not: Do you can help me?)"
+    },
+    {
+     "ar": "can للطلب المؤدب كمان: Can I have a cake?",
+     "ex": "Can I borrow your ruler?"
+    },
+    {
+     "ar": "في الماضي can تولّي could.",
+     "ex": "When I was five, I could swim."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She ........ ride a horse.",
+     "options": [
+      "a- can",
+      "b- cans",
+      "c- can to"
+     ],
+     "answer": "a- can"
+    },
+    {
+     "q": "........ you speak English?",
+     "options": [
+      "a- Do",
+      "b- Can",
+      "c- Are"
+     ],
+     "answer": "b- Can"
+    },
+    {
+     "q": "He ........ swim when he was two.",
+     "options": [
+      "a- can",
+      "b- could",
+      "c- can't"
+     ],
+     "answer": "b- could"
+    },
+    {
+     "q": "They ........ play tennis very well.",
+     "options": [
+      "a- can't",
+      "b- don't can",
+      "c- not can"
+     ],
+     "answer": "a- can't"
+    }
+   ]
+  },
+  {
+   "id": "like-ing",
+   "tag": "Grammar",
+   "title_en": "like + -ing",
+   "title_ar": "like و الأفعال التي بعدها ing",
+   "lesson_id": "prep1-u3-l5",
+   "lesson_code": "3.5",
+   "lesson_title_ar": "شن يحبّو يعملو؟",
+   "note_ar": "بعد like / love / hate / enjoy",
+   "use": {
+    "ar": "بعد أفعال الحب والكره (like, love, hate, enjoy) الفعل الذي بعدهم يأتي بـ ing، ليس مصدر.",
+    "table": [
+     {
+      "ar": "إثبات",
+      "form": "I like reading."
+     },
+     {
+      "ar": "نفي",
+      "form": "I don't like reading."
+     },
+     {
+      "ar": "مع he / she",
+      "form": "He likes reading."
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + like / love / hate + verb-ing",
+     "items": [
+      {
+       "q": "I (like / read) stories.",
+       "a": "I like reading stories."
+      },
+      {
+       "q": "She (love / swim).",
+       "a": "She loves swimming."
+      },
+      {
+       "q": "They (hate / wait).",
+       "a": "They hate waiting."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي والسؤال",
+     "title_en": "Negative & question",
+     "formula": "S + don't / doesn't + like + verb-ing | Do / Does + S + like + verb-ing?",
+     "items": [
+      {
+       "q": "He (not / like / play) football.",
+       "a": "He doesn't like playing football."
+      },
+      {
+       "q": "you (like / watch) TV?",
+       "a": "Do you like watching TV?"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "الأفعال التي تأخذ ing",
+     "title_en": "Verbs + -ing",
+     "note": "like، love، enjoy، hate، don't mind. كلهم يأخذون ing بعدهم.",
+     "items": [
+      {
+       "q": "I enjoy (listen) to music.",
+       "a": "I enjoy listening to music."
+      },
+      {
+       "q": "She doesn't mind (help) her mother.",
+       "a": "She doesn't mind helping her mother."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "like + ing يعني generally نحبها، و like + to + مصدر مقبولة في الإنجليزي لكن ing أشهر في المنهج.",
+     "ex": "I like swimming."
+    },
+    {
+     "ar": "لو الفاعل he / she / it الفعل like يأخذ s، والفعل التاني يبقى ing بلا s.",
+     "ex": "He likes playing. (not: He likes plays)"
+    },
+    {
+     "ar": "قواعد الـ ing ترجع لها في ورقة إضافة ing.",
+     "ex": "run > running، make > making"
+    },
+    {
+     "ar": "بعد want نستعمل to + مصدر، وليس ing.",
+     "ex": "I want to play. (not: I want playing)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "I like ........ books.",
+     "options": [
+      "a- read",
+      "b- reading",
+      "c- to reading"
+     ],
+     "answer": "b- reading"
+    },
+    {
+     "q": "She ........ watching films.",
+     "options": [
+      "a- like",
+      "b- likes",
+      "c- liking"
+     ],
+     "answer": "b- likes"
+    },
+    {
+     "q": "They don't like ........ early.",
+     "options": [
+      "a- get up",
+      "b- getting up",
+      "c- to get up"
+     ],
+     "answer": "b- getting up"
+    }
+   ]
+  },
+  {
+   "id": "there-is-are",
+   "tag": "Grammar",
+   "title_en": "There is / There are",
+   "title_ar": "There is و There are",
+   "lesson_id": "prep1-u4-l2",
+   "lesson_code": "4.2",
+   "lesson_title_ar": "بيتي: الغرف ووين كل واحدة",
+   "note_ar": "مع حروف المكان",
+   "use": {
+    "ar": "نستعمل There is للكلام عن شيء واحد موجود، و There are عن أكثر من شيء. معها نستعمل حروف المكان: in، on، next to، behind، in front of، between، opposite."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "There is (مفرد)",
+     "title_en": "Singular",
+     "formula": "There is + a/an + singular noun + place",
+     "items": [
+      {
+       "q": "There (be) a bed in my room.",
+       "a": "There is a bed in my room."
+      },
+      {
+       "q": "There (be) a small kitchen downstairs.",
+       "a": "There is a small kitchen downstairs."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "There are (جمع)",
+     "title_en": "Plural",
+     "formula": "There are + plural noun + place",
+     "items": [
+      {
+       "q": "There (be) two chairs in the kitchen.",
+       "a": "There are two chairs in the kitchen."
+      },
+      {
+       "q": "There (be) four seasons in a year.",
+       "a": "There are four seasons in a year."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "There isn't / aren't + noun",
+     "items": [
+      {
+       "q": "There (be) not a garden in my house.",
+       "a": "There isn't a garden in my house."
+      },
+      {
+       "q": "There (be) not any books on the shelf.",
+       "a": "There aren't any books on the shelf."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "حروف المكان",
+     "title_en": "Prepositions of place",
+     "items": [
+      {
+       "q": "The bank is next to the school.",
+       "a": "البنك جنب المدرسة."
+      },
+      {
+       "q": "The shop is opposite the mosque.",
+       "a": "الدكان مقابل الجامع."
+      },
+      {
+       "q": "The cat is under the table.",
+       "a": "القطة تحت الطاولة."
+      },
+      {
+       "q": "The garden is behind the house.",
+       "a": "الحديقة ورا البيت."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "There is مع المفرد، و There are مع الجمع. عدّ الاسم الذي بعدها قبل ما تختار.",
+     "ex": "There is one window. / There are two windows."
+    },
+    {
+     "ar": "في السؤال: Is there ...? / Are there ...? والجواب Yes, there is. / No, there aren't.",
+     "ex": "Is there a bank near here?"
+    },
+    {
+     "ar": "في النفي مع الجمع نستعمل any.",
+     "ex": "There aren't any shops."
+    },
+    {
+     "ar": "There's اختصار There is، وما نستعملوهاش مع الجمع.",
+     "ex": "There's a park. / There are parks."
+    }
+   ],
+   "practice": [
+    {
+     "q": "There ........ three bedrooms in my house.",
+     "options": [
+      "a- is",
+      "b- are",
+      "c- be"
+     ],
+     "answer": "b- are"
+    },
+    {
+     "q": "There ........ a lamp on the desk.",
+     "options": [
+      "a- is",
+      "b- are",
+      "c- have"
+     ],
+     "answer": "a- is"
+    },
+    {
+     "q": "The supermarket is ........ the bank. (قبالتها)",
+     "options": [
+      "a- opposite",
+      "b- under",
+      "c- between"
+     ],
+     "answer": "a- opposite"
+    }
+   ]
+  },
+  {
+   "id": "present-continuous-p1",
+   "tag": "Grammar",
+   "title_en": "Present Continuous",
+   "title_ar": "المضارع المستمر",
+   "lesson_id": "prep1-u5-l3",
+   "lesson_code": "5.3",
+   "lesson_title_ar": "ما صاير توا؟",
+   "note_ar": "الآن وفي الصورة",
+   "use": {
+    "ar": "نستعمل المضارع المستمر للكلام عن شيء تحدث توا، في هذه اللحظة، ولا في الصورة الذي نرى فيها.",
+    "table": [
+     {
+      "ar": "I",
+      "form": "I am + (v + ing)"
+     },
+     {
+      "ar": "He / She / It",
+      "form": "He is + (v + ing)"
+     },
+     {
+      "ar": "You / We / They",
+      "form": "They are + (v + ing)"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + am / is / are + (v + ing)",
+     "items": [
+      {
+       "q": "The boys (play) football now.",
+       "a": "The boys are playing football now."
+      },
+      {
+       "q": "She (wear) a blue dress.",
+       "a": "She is wearing a blue dress."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + am / is / are + not + (v + ing)",
+     "items": [
+      {
+       "q": "He (not / sleep).",
+       "a": "He isn't sleeping."
+      },
+      {
+       "q": "They (not / listen) to me.",
+       "a": "They aren't listening to me."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Am / Is / Are + S + (v + ing) ...?",
+     "items": [
+      {
+       "q": "the boys (play) football?",
+       "a": "Are the boys playing football?"
+      },
+      {
+       "q": "What (you / do)?",
+       "a": "What are you doing?"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "قواعد إضافة ing",
+     "title_en": "-ing spelling",
+     "items": [
+      {
+       "q": "play / watch / read",
+       "a": "playing / watching / reading"
+      },
+      {
+       "q": "make / write / come",
+       "a": "making / writing / coming"
+      },
+      {
+       "q": "run / sit / swim",
+       "a": "running / sitting / swimming"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "المضارع البسيط للعادة، والمستمر للشيء الذي يحدث الآن.",
+     "ex": "I play every day. / I am playing now."
+    },
+    {
+     "ar": "كلمات تدلّ عليه: now، at the moment، Look!، Listen!.",
+     "ex": "Listen! The baby is crying."
+    },
+    {
+     "ar": "أفعال الحالة لا تأخذ ing: like، want، know، have (ملكية).",
+     "ex": "I want a drink. (not: I am wanting)"
+    }
+   ],
+   "practice": [
+    {
+     "q": "Look! The cat ........ under the table.",
+     "options": [
+      "a- sleeps",
+      "b- is sleeping",
+      "c- sleeping"
+     ],
+     "answer": "b- is sleeping"
+    },
+    {
+     "q": "They ........ TV at the moment.",
+     "options": [
+      "a- watch",
+      "b- are watching",
+      "c- watches"
+     ],
+     "answer": "b- are watching"
+    },
+    {
+     "q": "What ........ she ........?",
+     "options": [
+      "a- is / wearing",
+      "b- does / wearing",
+      "c- are / wearing"
+     ],
+     "answer": "a- is / wearing"
+    }
+   ]
+  },
+  {
+   "id": "was-were",
+   "tag": "Grammar",
+   "title_en": "was / were",
+   "title_ar": "was و were",
+   "lesson_id": "prep1-u5-l6",
+   "lesson_code": "5.6",
+   "lesson_title_ar": "أين كنتي البارح؟",
+   "note_ar": "ماضي am / is / are",
+   "use": {
+    "ar": "was و were هي الماضي من am / is / are. نستعملوهم للكلام عن مكان كنا فيه، ولا حالة كانت في الماضي.",
+    "table": [
+     {
+      "ar": "I / He / She / It",
+      "form": "was"
+     },
+     {
+      "ar": "You / We / They",
+      "form": "were"
+     }
+    ]
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + was / were + place / adjective",
+     "items": [
+      {
+       "q": "I (be) at home yesterday.",
+       "a": "I was at home yesterday."
+      },
+      {
+       "q": "They (be) at the beach last Friday.",
+       "a": "They were at the beach last Friday."
+      },
+      {
+       "q": "It (be) very hot last summer.",
+       "a": "It was very hot last summer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + wasn't / weren't + ...",
+     "items": [
+      {
+       "q": "She (not / be) at school.",
+       "a": "She wasn't at school."
+      },
+      {
+       "q": "We (not / be) ready.",
+       "a": "We weren't ready."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Was / Were + S + ...?",
+     "items": [
+      {
+       "q": "you (be) at the market?",
+       "a": "Were you at the market?"
+      },
+      {
+       "q": "he (be) ill yesterday?",
+       "a": "Was he ill yesterday?"
+      },
+      {
+       "q": "Where (you / be) last night?",
+       "a": "Where were you last night?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "you دائمًا معها were، حتى لو كان واحد.",
+     "ex": "You were right."
+    },
+    {
+     "ar": "في السؤال نقدّموا was / were قبل الفاعل، وما نحتاجوش did.",
+     "ex": "Were you at home? (not: Did you were)"
+    },
+    {
+     "ar": "at / in / on مع الأماكن: at school، in the room، on the bus.",
+     "ex": "I was at the shop."
+    }
+   ],
+   "practice": [
+    {
+     "q": "They ........ at the park yesterday.",
+     "options": [
+      "a- was",
+      "b- were",
+      "c- are"
+     ],
+     "answer": "b- were"
+    },
+    {
+     "q": "I ........ tired last night.",
+     "options": [
+      "a- was",
+      "b- were",
+      "c- am"
+     ],
+     "answer": "a- was"
+    },
+    {
+     "q": "........ you at home?",
+     "options": [
+      "a- Was",
+      "b- Were",
+      "c- Did"
+     ],
+     "answer": "b- Were"
+    }
+   ]
+  },
+  {
+   "id": "past-simple-p1",
+   "tag": "Grammar",
+   "title_en": "Past Simple",
+   "title_ar": "الماضي البسيط",
+   "lesson_id": "prep1-u7-l1",
+   "lesson_code": "7.1",
+   "lesson_title_ar": "الماضي البسيط: ما عملو الناس",
+   "note_ar": "شيء حدث وانتهى",
+   "use": {
+    "ar": "نستعمل الماضي البسيط للكلام عن شيء حدث وانتهى في وقت معيّن في الماضي. الأفعال المنتظمة تأخذ ed، والشاذة لها شكل خاص."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات: فعل منتظم",
+     "title_en": "Regular verbs",
+     "formula": "S + verb + ed",
+     "items": [
+      {
+       "q": "He (play) football yesterday.",
+       "a": "He played football yesterday."
+      },
+      {
+       "q": "We (visit) our uncle last Friday.",
+       "a": "We visited our uncle last Friday."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "الإثبات: فعل شاذ",
+     "title_en": "Irregular verbs",
+     "note": "أفعال لا تأخذ ed، لها شكل ثاني لازم تحفظه.",
+     "items": [
+      {
+       "q": "go",
+       "a": "went"
+      },
+      {
+       "q": "see",
+       "a": "saw"
+      },
+      {
+       "q": "eat",
+       "a": "ate"
+      },
+      {
+       "q": "have",
+       "a": "had"
+      },
+      {
+       "q": "read",
+       "a": "read (نفس الكتابة، نطق مختلف)"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + didn't + verb (base)",
+     "note": "بعد didn't الفعل يرجع مصدر بلا ed.",
+     "items": [
+      {
+       "q": "He (not / play) yesterday.",
+       "a": "He didn't play yesterday."
+      },
+      {
+       "q": "They (not / go) to school.",
+       "a": "They didn't go to school."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Did + S + verb (base) ...?",
+     "items": [
+      {
+       "q": "you (play) football yesterday?",
+       "a": "Did you play football yesterday?"
+      },
+      {
+       "q": "she (go) to the market?",
+       "a": "Did she go to the market?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "الفعل ينتهي بـ e نضيف d فقط: like > liked، live > lived.",
+     "ex": "We lived in Benghazi."
+    },
+    {
+     "ar": "الفعل ينتهي بحرف ساكن + y نحذف y ونزيدوا ied: study > studied، carry > carried.",
+     "ex": "She studied hard."
+    },
+    {
+     "ar": "الفعل القصير نضاعف الحرف الأخير: stop > stopped، plan > planned.",
+     "ex": "The bus stopped."
+    },
+    {
+     "ar": "كلمات تدلّ عليه: yesterday، last week، ago، in 2019.",
+     "ex": "I met him two days ago."
+    }
+   ],
+   "practice": [
+    {
+     "q": "She ........ TV last night.",
+     "options": [
+      "a- watch",
+      "b- watched",
+      "c- watches"
+     ],
+     "answer": "b- watched"
+    },
+    {
+     "q": "They ........ to the beach yesterday.",
+     "options": [
+      "a- goed",
+      "b- went",
+      "c- gone"
+     ],
+     "answer": "b- went"
+    },
+    {
+     "q": "I ........ see him at school.",
+     "options": [
+      "a- didn't",
+      "b- don't",
+      "c- wasn't"
+     ],
+     "answer": "a- didn't"
+    },
+    {
+     "q": "........ you finish your homework?",
+     "options": [
+      "a- Do",
+      "b- Did",
+      "c- Were"
+     ],
+     "answer": "b- Did"
+    }
+   ]
+  },
+  {
+   "id": "some-any",
+   "tag": "Grammar",
+   "title_en": "some / any",
+   "title_ar": "some و any",
+   "lesson_id": "prep1-u8-l3",
+   "lesson_code": "8.3",
+   "lesson_title_ar": "فيه سندويشات؟",
+   "note_ar": "في الإثبات والسؤال والنفي",
+   "use": {
+    "ar": "some في الجملة المثبتة، و any في السؤال والنفي. نستعملوهم مع الجمع ومع الأسماء التي ما تتعدّش (milk, water, bread)."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "some في الإثبات",
+     "title_en": "some",
+     "items": [
+      {
+       "q": "There are (some / any) sandwiches.",
+       "a": "There are some sandwiches."
+      },
+      {
+       "q": "I have (some / any) milk.",
+       "a": "I have some milk."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "any في السؤال",
+     "title_en": "any",
+     "items": [
+      {
+       "q": "Are there (some / any) sandwiches?",
+       "a": "Are there any sandwiches?"
+      },
+      {
+       "q": "Have you got (some / any) bread?",
+       "a": "Have you got any bread?"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "any في النفي",
+     "title_en": "any",
+     "items": [
+      {
+       "q": "There isn't (some / any) water.",
+       "a": "There isn't any water."
+      },
+      {
+       "q": "We don't have (some / any) apples.",
+       "a": "We don't have any apples."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "الجواب المختصر",
+     "title_en": "Short answers",
+     "formula": "Is there ...? Yes, there is. / No, there isn't. | Are there ...? Yes, there are. / No, there aren't.",
+     "items": [
+      {
+       "q": "Is there any tea? (نعم)",
+       "a": "Yes, there is."
+      },
+      {
+       "q": "Are there any eggs? (لا)",
+       "a": "No, there aren't."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "some كمان في العرض والطلب المؤدب: Would you like some tea?",
+     "ex": "Can I have some water, please?"
+    },
+    {
+     "ar": "الأسماء التي ما تتعدّش لا تأخذ a ولا جمع: milk، bread، water، tea.",
+     "ex": "some milk (not: a milk / milks)"
+    },
+    {
+     "ar": "any في السؤال بمعنى (فيه شي؟)، والجواب يكون بـ some لو الإجابة نعم.",
+     "ex": "Are there any cakes? Yes, there are some cakes."
+    }
+   ],
+   "practice": [
+    {
+     "q": "There are ........ oranges on the table.",
+     "options": [
+      "a- any",
+      "b- some",
+      "c- a"
+     ],
+     "answer": "b- some"
+    },
+    {
+     "q": "Is there ........ milk in the fridge?",
+     "options": [
+      "a- any",
+      "b- some",
+      "c- a"
+     ],
+     "answer": "a- any"
+    },
+    {
+     "q": "We don't have ........ bread.",
+     "options": [
+      "a- some",
+      "b- any",
+      "c- a"
+     ],
+     "answer": "b- any"
+    }
+   ]
+  },
+  {
+   "id": "will-future",
+   "tag": "Grammar",
+   "title_en": "will",
+   "title_ar": "المستقبل بـ will",
+   "lesson_id": "prep1-u9-l6",
+   "lesson_code": "9.6",
+   "lesson_title_ar": "في نهاية الأسبوع: will والخطط",
+   "note_ar": "للمستقبل والوعود",
+   "use": {
+    "ar": "نستعمل will + المصدر للكلام عن المستقبل: قرار لحظي، وعد، عرض مساعدة، ولا توقّع. الاختصار 'll في الكلام."
+   },
+   "sections": [
+    {
+     "n": 1,
+     "title_ar": "الإثبات",
+     "title_en": "Affirmative",
+     "formula": "S + will + verb (base)",
+     "items": [
+      {
+       "q": "I (sweep) the floor.",
+       "a": "I will sweep the floor."
+      },
+      {
+       "q": "We (visit) them next week.",
+       "a": "We will visit them next week."
+      },
+      {
+       "q": "She (help) you.",
+       "a": "She'll help you."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "النفي",
+     "title_en": "Negative",
+     "formula": "S + won't + verb (base)",
+     "items": [
+      {
+       "q": "He (not / come) tomorrow.",
+       "a": "He won't come tomorrow."
+      },
+      {
+       "q": "They (not / finish) today.",
+       "a": "They won't finish today."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "السؤال",
+     "title_en": "Question",
+     "formula": "Will + S + verb (base) ...?",
+     "items": [
+      {
+       "q": "you (come) with us?",
+       "a": "Will you come with us?"
+      },
+      {
+       "q": "How long (it / take)?",
+       "a": "How long will it take?"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "ar": "بعد will الفعل مصدر بلا to وبلا s.",
+     "ex": "He will go. (not: will goes)"
+    },
+    {
+     "ar": "will للقرار اللحظي، و going to للخطة الذي موجودة قبل.",
+     "ex": "I'll answer the phone. / I'm going to travel on Friday."
+    },
+    {
+     "ar": "في السؤال على المساعدة نستعمل Shall I ...? أحيانًا، و Will you ...? للطلب.",
+     "ex": "Will you help me, please?"
+    }
+   ],
+   "practice": [
+    {
+     "q": "I ........ call you tomorrow.",
+     "options": [
+      "a- will",
+      "b- am",
+      "c- do"
+     ],
+     "answer": "a- will"
+    },
+    {
+     "q": "She ........ come to the party.",
+     "options": [
+      "a- won't",
+      "b- doesn't will",
+      "c- not will"
+     ],
+     "answer": "a- won't"
+    },
+    {
+     "q": "........ you open the window, please?",
+     "options": [
+      "a- Will",
+      "b- Do",
+      "c- Are"
+     ],
+     "answer": "a- Will"
+    }
+   ]
+  }
+ ],
+ "extra": [
+  {
+   "unit": 1,
+   "title_ar": "الهوايات والروتين اليومي",
+   "points": [
+    {
+     "point_ar": "my / her / his / our / their",
+     "lesson_code": "1.1",
+     "lesson_id": "prep1-u1-l1"
+    },
+    {
+     "point_ar": "I'm / He's / She's + العمر",
+     "lesson_code": "1.1",
+     "lesson_id": "prep1-u1-l1"
+    },
+    {
+     "point_ar": "I + فعل (بلا s)",
+     "lesson_code": "1.3",
+     "lesson_id": "prep1-u1-l3"
+    },
+    {
+     "point_ar": "in the morning / in the afternoon / in the evening",
+     "lesson_code": "1.3",
+     "lesson_id": "prep1-u1-l3"
+    },
+    {
+     "point_ar": "قول الوقت: 7.30 / 1.15 / 4.45",
+     "lesson_code": "1.4",
+     "lesson_id": "prep1-u1-l4"
+    },
+    {
+     "point_ar": "he/she + الفعل بـ s",
+     "lesson_code": "1.4",
+     "lesson_id": "prep1-u1-l4"
+    },
+    {
+     "point_ar": "every + يوم",
+     "lesson_code": "1.5",
+     "lesson_id": "prep1-u1-l5"
+    },
+    {
+     "point_ar": "go + ing / play + لعبة",
+     "lesson_code": "1.5",
+     "lesson_id": "prep1-u1-l5"
+    },
+    {
+     "point_ar": "every Tuesday = on Tuesdays",
+     "lesson_code": "1.6",
+     "lesson_id": "prep1-u1-l6"
+    },
+    {
+     "point_ar": "I like reading / I don't like games",
+     "lesson_code": "1.6",
+     "lesson_id": "prep1-u1-l6"
+    },
+    {
+     "point_ar": "أدوات السؤال",
+     "lesson_code": "1.8",
+     "lesson_id": "prep1-u1-l8"
+    },
+    {
+     "point_ar": "but للتعارض",
+     "lesson_code": "1.8",
+     "lesson_id": "prep1-u1-l8"
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title_ar": "العايلة والوظايف",
+   "points": [
+    {
+     "point_ar": "This is … / These are …",
+     "lesson_code": "2.2",
+     "lesson_id": "prep1-u2-l2"
+    },
+    {
+     "point_ar": "has got مع العدد",
+     "lesson_code": "2.2",
+     "lesson_id": "prep1-u2-l2"
+    },
+    {
+     "point_ar": "What does … do? — He's / She's a …",
+     "lesson_code": "2.3",
+     "lesson_id": "prep1-u2-l3"
+    },
+    {
+     "point_ar": "a قبل الوظيفة",
+     "lesson_code": "2.3",
+     "lesson_id": "prep1-u2-l3"
+    },
+    {
+     "point_ar": "my / your / his / her + اسم  ←→  mine / yours / his / hers بلا اسم",
+     "lesson_code": "2.5",
+     "lesson_id": "prep1-u2-l5"
+    },
+    {
+     "point_ar": "Is this your …? — Yes, it's mine / No, it's Omar's",
+     "lesson_code": "2.5",
+     "lesson_id": "prep1-u2-l5"
+    },
+    {
+     "point_ar": "always / sometimes / never + الفعل",
+     "lesson_code": "2.6",
+     "lesson_id": "prep1-u2-l6"
+    },
+    {
+     "point_ar": "he + الفعل بـ s",
+     "lesson_code": "2.6",
+     "lesson_id": "prep1-u2-l6"
+    },
+    {
+     "point_ar": "Have you got a …? — Yes, I have. / No, I haven't.",
+     "lesson_code": "2.7",
+     "lesson_id": "prep1-u2-l7"
+    },
+    {
+     "point_ar": "I feel ill.",
+     "lesson_code": "2.7",
+     "lesson_id": "prep1-u2-l7"
+    },
+    {
+     "point_ar": "always / sometimes / never في وصف الشغل",
+     "lesson_code": "2.8",
+     "lesson_id": "prep1-u2-l8"
+    },
+    {
+     "point_ar": "ترتيب السؤال بـ do",
+     "lesson_code": "2.8",
+     "lesson_id": "prep1-u2-l8"
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title_ar": "اللي نحبّه واللي ما نحبّوش",
+   "points": [
+    {
+     "point_ar": "الأرقام 10 … 100",
+     "lesson_code": "3.1",
+     "lesson_id": "prep1-u3-l1"
+    },
+    {
+     "point_ar": "قراية الجمع: plus / equals",
+     "lesson_code": "3.1",
+     "lesson_id": "prep1-u3-l1"
+    },
+    {
+     "point_ar": "How much is …? / How much are …?",
+     "lesson_code": "3.2",
+     "lesson_id": "prep1-u3-l2"
+    },
+    {
+     "point_ar": "الأرقام الكبيرة",
+     "lesson_code": "3.2",
+     "lesson_id": "prep1-u3-l2"
+    },
+    {
+     "point_ar": "الفلوس البريطانية",
+     "lesson_code": "3.3",
+     "lesson_id": "prep1-u3-l3"
+    },
+    {
+     "point_ar": "Can I have …? / Here you are.",
+     "lesson_code": "3.3",
+     "lesson_id": "prep1-u3-l3"
+    },
+    {
+     "point_ar": "Can I borrow …? — Yes, here you are. / No, sorry.",
+     "lesson_code": "3.4",
+     "lesson_id": "prep1-u3-l4"
+    },
+    {
+     "point_ar": "borrow ≠ have",
+     "lesson_code": "3.4",
+     "lesson_id": "prep1-u3-l4"
+    },
+    {
+     "point_ar": "الفعل الصح مع النشاط",
+     "lesson_code": "3.6",
+     "lesson_id": "prep1-u3-l6"
+    },
+    {
+     "point_ar": "Do you like + ing? — Yes, I do / No, I don't",
+     "lesson_code": "3.6",
+     "lesson_id": "prep1-u3-l6"
+    },
+    {
+     "point_ar": "Do you want to …? — No, it's too cold.",
+     "lesson_code": "3.7",
+     "lesson_id": "prep1-u3-l7"
+    },
+    {
+     "point_ar": "الاقتراح: Let's …",
+     "lesson_code": "3.7",
+     "lesson_id": "prep1-u3-l7"
+    },
+    {
+     "point_ar": "can للقدرة والإمكانية",
+     "lesson_code": "3.8",
+     "lesson_id": "prep1-u3-l8"
+    },
+    {
+     "point_ar": "also / or",
+     "lesson_code": "3.8",
+     "lesson_id": "prep1-u3-l8"
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title_ar": "في البيت وحول المدينة",
+   "points": [
+    {
+     "point_ar": "حروف المكان",
+     "lesson_code": "4.1",
+     "lesson_id": "prep1-u4-l1"
+    },
+    {
+     "point_ar": "It's ولا They're؟",
+     "lesson_code": "4.1",
+     "lesson_id": "prep1-u4-l1"
+    },
+    {
+     "point_ar": "Where's = Where is",
+     "lesson_code": "4.1",
+     "lesson_id": "prep1-u4-l1"
+    },
+    {
+     "point_ar": "There's + مكان",
+     "lesson_code": "4.3",
+     "lesson_id": "prep1-u4-l3"
+    },
+    {
+     "point_ar": "next to / opposite / between / behind / in front of",
+     "lesson_code": "4.3",
+     "lesson_id": "prep1-u4-l3"
+    },
+    {
+     "point_ar": "التصحيح",
+     "lesson_code": "4.3",
+     "lesson_id": "prep1-u4-l3"
+    },
+    {
+     "point_ar": "by + وسيلة",
+     "lesson_code": "4.4",
+     "lesson_id": "prep1-u4-l4"
+    },
+    {
+     "point_ar": "walk / cycle / run",
+     "lesson_code": "4.4",
+     "lesson_id": "prep1-u4-l4"
+    },
+    {
+     "point_ar": "always / sometimes",
+     "lesson_code": "4.4",
+     "lesson_id": "prep1-u4-l4"
+    },
+    {
+     "point_ar": "How do you travel to …?",
+     "lesson_code": "4.4",
+     "lesson_id": "prep1-u4-l4"
+    },
+    {
+     "point_ar": "الأمر والنهي",
+     "lesson_code": "4.5",
+     "lesson_id": "prep1-u4-l5"
+    },
+    {
+     "point_ar": "at the crossroads",
+     "lesson_code": "4.5",
+     "lesson_id": "prep1-u4-l5"
+    },
+    {
+     "point_ar": "معنى اللوحة",
+     "lesson_code": "4.5",
+     "lesson_id": "prep1-u4-l5"
+    },
+    {
+     "point_ar": "There's … but there isn't …",
+     "lesson_code": "4.6",
+     "lesson_id": "prep1-u4-l6"
+    },
+    {
+     "point_ar": "وصف الطريق",
+     "lesson_code": "4.6",
+     "lesson_id": "prep1-u4-l6"
+    },
+    {
+     "point_ar": "at / on",
+     "lesson_code": "4.6",
+     "lesson_id": "prep1-u4-l6"
+    },
+    {
+     "point_ar": "السؤال بأدب",
+     "lesson_code": "4.7",
+     "lesson_id": "prep1-u4-l7"
+    },
+    {
+     "point_ar": "ترتيب الاتجاهات",
+     "lesson_code": "4.7",
+     "lesson_id": "prep1-u4-l7"
+    },
+    {
+     "point_ar": "at / past / on",
+     "lesson_code": "4.7",
+     "lesson_id": "prep1-u4-l7"
+    },
+    {
+     "point_ar": "Do you …?",
+     "lesson_code": "4.8",
+     "lesson_id": "prep1-u4-l8"
+    },
+    {
+     "point_ar": "Can you …?",
+     "lesson_code": "4.8",
+     "lesson_id": "prep1-u4-l8"
+    },
+    {
+     "point_ar": "أماكن / أجزاء البيت / وسايل نقل",
+     "lesson_code": "4.8",
+     "lesson_id": "prep1-u4-l8"
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title_ar": "الهدوم والتسوّق",
+   "points": [
+    {
+     "point_ar": "الصفة قبل الاسم",
+     "lesson_code": "5.1",
+     "lesson_id": "prep1-u5-l1"
+    },
+    {
+     "point_ar": "Have you got …?",
+     "lesson_code": "5.1",
+     "lesson_id": "prep1-u5-l1"
+    },
+    {
+     "point_ar": "Whose …?",
+     "lesson_code": "5.1",
+     "lesson_id": "prep1-u5-l1"
+    },
+    {
+     "point_ar": "a pair of",
+     "lesson_code": "5.1",
+     "lesson_id": "prep1-u5-l1"
+    },
+    {
+     "point_ar": "is wearing",
+     "lesson_code": "5.2",
+     "lesson_id": "prep1-u5-l2"
+    },
+    {
+     "point_ar": "تحويل الجملة",
+     "lesson_code": "5.2",
+     "lesson_id": "prep1-u5-l2"
+    },
+    {
+     "point_ar": "a / بلا a",
+     "lesson_code": "5.2",
+     "lesson_id": "prep1-u5-l2"
+    },
+    {
+     "point_ar": "-ing spelling",
+     "lesson_code": "5.4",
+     "lesson_id": "prep1-u5-l4"
+    },
+    {
+     "point_ar": "وصف صورة",
+     "lesson_code": "5.4",
+     "lesson_id": "prep1-u5-l4"
+    },
+    {
+     "point_ar": "المقارنة",
+     "lesson_code": "5.4",
+     "lesson_id": "prep1-u5-l4"
+    },
+    {
+     "point_ar": "ترتيب الصفتين",
+     "lesson_code": "5.5",
+     "lesson_id": "prep1-u5-l5"
+    },
+    {
+     "point_ar": "too + صفة",
+     "lesson_code": "5.5",
+     "lesson_id": "prep1-u5-l5"
+    },
+    {
+     "point_ar": "this / these / that / those",
+     "lesson_code": "5.5",
+     "lesson_id": "prep1-u5-l5"
+    },
+    {
+     "point_ar": "الطلب بأدب",
+     "lesson_code": "5.5",
+     "lesson_id": "prep1-u5-l5"
+    },
+    {
+     "point_ar": "was / were في الحكاية",
+     "lesson_code": "5.7",
+     "lesson_id": "prep1-u5-l7"
+    },
+    {
+     "point_ar": "إبداء الراي",
+     "lesson_code": "5.7",
+     "lesson_id": "prep1-u5-l7"
+    },
+    {
+     "point_ar": "السؤال على الثمن والرفض",
+     "lesson_code": "5.7",
+     "lesson_id": "prep1-u5-l7"
+    },
+    {
+     "point_ar": "Have got",
+     "lesson_code": "5.8",
+     "lesson_id": "prep1-u5-l8"
+    },
+    {
+     "point_ar": "too big / too small",
+     "lesson_code": "5.8",
+     "lesson_id": "prep1-u5-l8"
+    },
+    {
+     "point_ar": "ترتيب الحكاية",
+     "lesson_code": "5.8",
+     "lesson_id": "prep1-u5-l8"
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title_ar": "الحيوانات والطبيعة",
+   "points": [
+    {
+     "point_ar": "It's got / It hasn't got",
+     "lesson_code": "6.1",
+     "lesson_id": "prep1-u6-l1"
+    },
+    {
+     "point_ar": "It can / It can't",
+     "lesson_code": "6.1",
+     "lesson_id": "prep1-u6-l1"
+    },
+    {
+     "point_ar": "What is it?",
+     "lesson_code": "6.1",
+     "lesson_id": "prep1-u6-l1"
+    },
+    {
+     "point_ar": "مفرد وجمع أعضاء الجسم",
+     "lesson_code": "6.1",
+     "lesson_id": "prep1-u6-l1"
+    },
+    {
+     "point_ar": "Is it …?",
+     "lesson_code": "6.2",
+     "lesson_id": "prep1-u6-l2"
+    },
+    {
+     "point_ar": "Has it got …?",
+     "lesson_code": "6.2",
+     "lesson_id": "prep1-u6-l2"
+    },
+    {
+     "point_ar": "Can it …?",
+     "lesson_code": "6.2",
+     "lesson_id": "prep1-u6-l2"
+    },
+    {
+     "point_ar": "a / an",
+     "lesson_code": "6.2",
+     "lesson_id": "prep1-u6-l2"
+    },
+    {
+     "point_ar": "ظروف التكرار",
+     "lesson_code": "6.3",
+     "lesson_id": "prep1-u6-l3"
+    },
+    {
+     "point_ar": "They + فعل جمع",
+     "lesson_code": "6.3",
+     "lesson_id": "prep1-u6-l3"
+    },
+    {
+     "point_ar": "العكس (opposites)",
+     "lesson_code": "6.3",
+     "lesson_id": "prep1-u6-l3"
+    },
+    {
+     "point_ar": "المضارع البسيط للسؤال عن العادة",
+     "lesson_code": "6.4",
+     "lesson_id": "prep1-u6-l4"
+    },
+    {
+     "point_ar": "الحاضر المستمر للصورة",
+     "lesson_code": "6.4",
+     "lesson_id": "prep1-u6-l4"
+    },
+    {
+     "point_ar": "is / are",
+     "lesson_code": "6.4",
+     "lesson_id": "prep1-u6-l4"
+    },
+    {
+     "point_ar": "الاسم والصفة",
+     "lesson_code": "6.5",
+     "lesson_id": "prep1-u6-l5"
+    },
+    {
+     "point_ar": "الحاضر المستمر للطقس",
+     "lesson_code": "6.5",
+     "lesson_id": "prep1-u6-l5"
+    },
+    {
+     "point_ar": "There are clouds",
+     "lesson_code": "6.5",
+     "lesson_id": "prep1-u6-l5"
+    },
+    {
+     "point_ar": "What's the weather like?",
+     "lesson_code": "6.5",
+     "lesson_id": "prep1-u6-l5"
+    },
+    {
+     "point_ar": "in + الفصل",
+     "lesson_code": "6.6",
+     "lesson_id": "prep1-u6-l6"
+    },
+    {
+     "point_ar": "الطقس في الفصل",
+     "lesson_code": "6.6",
+     "lesson_id": "prep1-u6-l6"
+    },
+    {
+     "point_ar": "There are four seasons",
+     "lesson_code": "6.6",
+     "lesson_id": "prep1-u6-l6"
+    },
+    {
+     "point_ar": "الشهور والفصول في إنجلترا",
+     "lesson_code": "6.7",
+     "lesson_id": "prep1-u6-l7"
+    },
+    {
+     "point_ar": "من … لـ …",
+     "lesson_code": "6.7",
+     "lesson_id": "prep1-u6-l7"
+    },
+    {
+     "point_ar": "أستراليا معكوسة",
+     "lesson_code": "6.7",
+     "lesson_id": "prep1-u6-l7"
+    },
+    {
+     "point_ar": "Which is the first month of …?",
+     "lesson_code": "6.7",
+     "lesson_id": "prep1-u6-l7"
+    },
+    {
+     "point_ar": "مراجعة الوحدة",
+     "lesson_code": "6.8",
+     "lesson_id": "prep1-u6-l8"
+    },
+    {
+     "point_ar": "When do …?",
+     "lesson_code": "6.8",
+     "lesson_id": "prep1-u6-l8"
+    },
+    {
+     "point_ar": "How many legs has it got?",
+     "lesson_code": "6.8",
+     "lesson_id": "prep1-u6-l8"
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title_ar": "الماضي والحاضر",
+   "points": [
+    {
+     "point_ar": "was / were",
+     "lesson_code": "7.2",
+     "lesson_id": "prep1-u7-l2"
+    },
+    {
+     "point_ar": "did للسؤال في الماضي",
+     "lesson_code": "7.2",
+     "lesson_id": "prep1-u7-l2"
+    },
+    {
+     "point_ar": "in the morning / afternoon / evening",
+     "lesson_code": "7.2",
+     "lesson_id": "prep1-u7-l2"
+    },
+    {
+     "point_ar": "حاضر ولا ماضي؟",
+     "lesson_code": "7.3",
+     "lesson_id": "prep1-u7-l3"
+    },
+    {
+     "point_ar": "أفعال شاذة",
+     "lesson_code": "7.3",
+     "lesson_id": "prep1-u7-l3"
+    },
+    {
+     "point_ar": "السؤال",
+     "lesson_code": "7.3",
+     "lesson_id": "prep1-u7-l3"
+    },
+    {
+     "point_ar": "Did you …?",
+     "lesson_code": "7.4",
+     "lesson_id": "prep1-u7-l4"
+    },
+    {
+     "point_ar": "الترتيب في الحكاية",
+     "lesson_code": "7.4",
+     "lesson_id": "prep1-u7-l4"
+    },
+    {
+     "point_ar": "didn't = did not",
+     "lesson_code": "7.4",
+     "lesson_id": "prep1-u7-l4"
+    },
+    {
+     "point_ar": "it",
+     "lesson_code": "7.5",
+     "lesson_id": "prep1-u7-l5"
+    },
+    {
+     "point_ar": "very / too",
+     "lesson_code": "7.5",
+     "lesson_id": "prep1-u7-l5"
+    },
+    {
+     "point_ar": "I didn't like it",
+     "lesson_code": "7.5",
+     "lesson_id": "prep1-u7-l5"
+    },
+    {
+     "point_ar": "was / were",
+     "lesson_code": "7.6",
+     "lesson_id": "prep1-u7-l6"
+    },
+    {
+     "point_ar": "How long",
+     "lesson_code": "7.6",
+     "lesson_id": "prep1-u7-l6"
+    },
+    {
+     "point_ar": "What time",
+     "lesson_code": "7.6",
+     "lesson_id": "prep1-u7-l6"
+    },
+    {
+     "point_ar": "noun / pronoun / verb / adjective",
+     "lesson_code": "7.7",
+     "lesson_id": "prep1-u7-l7"
+    },
+    {
+     "point_ar": "الصور في النص",
+     "lesson_code": "7.7",
+     "lesson_id": "prep1-u7-l7"
+    },
+    {
+     "point_ar": "read → read",
+     "lesson_code": "7.8",
+     "lesson_id": "prep1-u7-l8"
+    },
+    {
+     "point_ar": "كلمات الترتيب",
+     "lesson_code": "7.8",
+     "lesson_id": "prep1-u7-l8"
+    },
+    {
+     "point_ar": "adjectives",
+     "lesson_code": "7.8",
+     "lesson_id": "prep1-u7-l8"
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title_ar": "الأكل والصحة",
+   "points": [
+    {
+     "point_ar": "الطلب بأدب",
+     "lesson_code": "8.1",
+     "lesson_id": "prep1-u8-l1"
+    },
+    {
+     "point_ar": "a و an",
+     "lesson_code": "8.1",
+     "lesson_id": "prep1-u8-l1"
+    },
+    {
+     "point_ar": "some",
+     "lesson_code": "8.1",
+     "lesson_id": "prep1-u8-l1"
+    },
+    {
+     "point_ar": "They're finished",
+     "lesson_code": "8.1",
+     "lesson_id": "prep1-u8-l1"
+    },
+    {
+     "point_ar": "أسماء الأوعية",
+     "lesson_code": "8.2",
+     "lesson_id": "prep1-u8-l2"
+    },
+    {
+     "point_ar": "الجمع في الأوعية",
+     "lesson_code": "8.2",
+     "lesson_id": "prep1-u8-l2"
+    },
+    {
+     "point_ar": "small و big",
+     "lesson_code": "8.2",
+     "lesson_id": "prep1-u8-l2"
+    },
+    {
+     "point_ar": "طلبين في جملة",
+     "lesson_code": "8.2",
+     "lesson_id": "prep1-u8-l2"
+    },
+    {
+     "point_ar": "معدود وغير معدود",
+     "lesson_code": "8.4",
+     "lesson_id": "prep1-u8-l4"
+    },
+    {
+     "point_ar": "some مع غير المعدود",
+     "lesson_code": "8.4",
+     "lesson_id": "prep1-u8-l4"
+    },
+    {
+     "point_ar": "أسماء الكميات",
+     "lesson_code": "8.4",
+     "lesson_id": "prep1-u8-l4"
+    },
+    {
+     "point_ar": "lots of",
+     "lesson_code": "8.4",
+     "lesson_id": "prep1-u8-l4"
+    },
+    {
+     "point_ar": "lots of",
+     "lesson_code": "8.5",
+     "lesson_id": "prep1-u8-l5"
+    },
+    {
+     "point_ar": "too many",
+     "lesson_code": "8.5",
+     "lesson_id": "prep1-u8-l5"
+    },
+    {
+     "point_ar": "too much",
+     "lesson_code": "8.5",
+     "lesson_id": "prep1-u8-l5"
+    },
+    {
+     "point_ar": "الصفة قبل الاسم",
+     "lesson_code": "8.5",
+     "lesson_id": "prep1-u8-l5"
+    },
+    {
+     "point_ar": "الأمر للإثبات",
+     "lesson_code": "8.6",
+     "lesson_id": "prep1-u8-l6"
+    },
+    {
+     "point_ar": "الأمر للنفي",
+     "lesson_code": "8.6",
+     "lesson_id": "prep1-u8-l6"
+    },
+    {
+     "point_ar": "more و too many",
+     "lesson_code": "8.6",
+     "lesson_id": "prep1-u8-l6"
+    },
+    {
+     "point_ar": "أسئلة الاستبيان",
+     "lesson_code": "8.6",
+     "lesson_id": "prep1-u8-l6"
+    },
+    {
+     "point_ar": "ترتيب الظرف",
+     "lesson_code": "8.7",
+     "lesson_id": "prep1-u8-l7"
+    },
+    {
+     "point_ar": "السلم من الأكثر للأقل",
+     "lesson_code": "8.7",
+     "lesson_id": "prep1-u8-l7"
+    },
+    {
+     "point_ar": "tidy و clean",
+     "lesson_code": "8.7",
+     "lesson_id": "prep1-u8-l7"
+    },
+    {
+     "point_ar": "الفعل + المفعول",
+     "lesson_code": "8.7",
+     "lesson_id": "prep1-u8-l7"
+    },
+    {
+     "point_ar": "I'll للوعد",
+     "lesson_code": "8.8",
+     "lesson_id": "prep1-u8-l8"
+    },
+    {
+     "point_ar": "We'll للجمع",
+     "lesson_code": "8.8",
+     "lesson_id": "prep1-u8-l8"
+    },
+    {
+     "point_ar": "Can someone …?",
+     "lesson_code": "8.8",
+     "lesson_id": "prep1-u8-l8"
+    },
+    {
+     "point_ar": "الأمر في البيت",
+     "lesson_code": "8.8",
+     "lesson_id": "prep1-u8-l8"
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title_ar": "التواريخ وأعياد الميلاد",
+   "points": [
+    {
+     "point_ar": "الأعداد الترتيبية",
+     "lesson_code": "9.1",
+     "lesson_id": "prep1-u9-l1"
+    },
+    {
+     "point_ar": "من 20 وطلع",
+     "lesson_code": "9.1",
+     "lesson_id": "prep1-u9-l1"
+    },
+    {
+     "point_ar": "on قبل التاريخ",
+     "lesson_code": "9.1",
+     "lesson_id": "prep1-u9-l1"
+    },
+    {
+     "point_ar": "كيف نقرا التاريخ",
+     "lesson_code": "9.1",
+     "lesson_id": "prep1-u9-l1"
+    },
+    {
+     "point_ar": "السؤال على اليوم",
+     "lesson_code": "9.1",
+     "lesson_id": "prep1-u9-l1"
+    },
+    {
+     "point_ar": "to / on / at",
+     "lesson_code": "9.2",
+     "lesson_id": "prep1-u9-l2"
+    },
+    {
+     "point_ar": "أسئلة الدعوة",
+     "lesson_code": "9.2",
+     "lesson_id": "prep1-u9-l2"
+    },
+    {
+     "point_ar": "does في السؤال",
+     "lesson_code": "9.2",
+     "lesson_id": "prep1-u9-l2"
+    },
+    {
+     "point_ar": "it في الحفلة",
+     "lesson_code": "9.2",
+     "lesson_id": "prep1-u9-l2"
+    },
+    {
+     "point_ar": "ثلاث طرق للاقتراح",
+     "lesson_code": "9.3",
+     "lesson_id": "prep1-u9-l3"
+    },
+    {
+     "point_ar": "الرفض بأدب",
+     "lesson_code": "9.3",
+     "lesson_id": "prep1-u9-l3"
+    },
+    {
+     "point_ar": "الموافقة",
+     "lesson_code": "9.3",
+     "lesson_id": "prep1-u9-l3"
+    },
+    {
+     "point_ar": "like + ing",
+     "lesson_code": "9.3",
+     "lesson_id": "prep1-u9-l3"
+    },
+    {
+     "point_ar": "went = ماضي go",
+     "lesson_code": "9.3",
+     "lesson_id": "prep1-u9-l3"
+    },
+    {
+     "point_ar": "How about …؟",
+     "lesson_code": "9.4",
+     "lesson_id": "prep1-u9-l4"
+    },
+    {
+     "point_ar": "a pair of",
+     "lesson_code": "9.4",
+     "lesson_id": "prep1-u9-l4"
+    },
+    {
+     "point_ar": "too + صفة",
+     "lesson_code": "9.4",
+     "lesson_id": "prep1-u9-l4"
+    },
+    {
+     "point_ar": "doesn't like / doesn't play with",
+     "lesson_code": "9.4",
+     "lesson_id": "prep1-u9-l4"
+    },
+    {
+     "point_ar": "How about …؟",
+     "lesson_code": "9.5",
+     "lesson_id": "prep1-u9-l5"
+    },
+    {
+     "point_ar": "أسباب الرفض",
+     "lesson_code": "9.5",
+     "lesson_id": "prep1-u9-l5"
+    },
+    {
+     "point_ar": "الحروف الكبيرة",
+     "lesson_code": "9.5",
+     "lesson_id": "prep1-u9-l5"
+    },
+    {
+     "point_ar": "النقطة",
+     "lesson_code": "9.5",
+     "lesson_id": "prep1-u9-l5"
+    },
+    {
+     "point_ar": "الماضي البسيط",
+     "lesson_code": "9.7",
+     "lesson_id": "prep1-u9-l7"
+    },
+    {
+     "point_ar": "أفعال شاذة",
+     "lesson_code": "9.7",
+     "lesson_id": "prep1-u9-l7"
+    },
+    {
+     "point_ar": "couldn't",
+     "lesson_code": "9.7",
+     "lesson_id": "prep1-u9-l7"
+    },
+    {
+     "point_ar": "so",
+     "lesson_code": "9.7",
+     "lesson_id": "prep1-u9-l7"
+    },
+    {
+     "point_ar": "but",
+     "lesson_code": "9.7",
+     "lesson_id": "prep1-u9-l7"
+    },
+    {
+     "point_ar": "is staying / is going",
+     "lesson_code": "9.8",
+     "lesson_id": "prep1-u9-l8"
+    },
+    {
+     "point_ar": "by + وسيلة النقل",
+     "lesson_code": "9.8",
+     "lesson_id": "prep1-u9-l8"
+    },
+    {
+     "point_ar": "When did …?",
+     "lesson_code": "9.8",
+     "lesson_id": "prep1-u9-l8"
+    },
+    {
+     "point_ar": "When is he going to …?",
+     "lesson_code": "9.8",
+     "lesson_id": "prep1-u9-l8"
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title_ar": "من زمان بعيد",
+   "points": [
+    {
+     "point_ar": "Where can you see …?",
+     "lesson_code": "10.1",
+     "lesson_id": "prep1-u10-l1"
+    },
+    {
+     "point_ar": "Which one …?",
+     "lesson_code": "10.1",
+     "lesson_id": "prep1-u10-l1"
+    },
+    {
+     "point_ar": "أوقات",
+     "lesson_code": "10.1",
+     "lesson_id": "prep1-u10-l1"
+    },
+    {
+     "point_ar": "الجمع بلا the",
+     "lesson_code": "10.1",
+     "lesson_id": "prep1-u10-l1"
+    },
+    {
+     "point_ar": "الاقتراح بـ Let's",
+     "lesson_code": "10.2",
+     "lesson_id": "prep1-u10-l2"
+    },
+    {
+     "point_ar": "I'd like to",
+     "lesson_code": "10.2",
+     "lesson_id": "prep1-u10-l2"
+    },
+    {
+     "point_ar": "الرفض مع السبب",
+     "lesson_code": "10.2",
+     "lesson_id": "prep1-u10-l2"
+    },
+    {
+     "point_ar": "too و very",
+     "lesson_code": "10.2",
+     "lesson_id": "prep1-u10-l2"
+    },
+    {
+     "point_ar": "What shall we do today?",
+     "lesson_code": "10.2",
+     "lesson_id": "prep1-u10-l2"
+    },
+    {
+     "point_ar": "الماضي: was / had / ate",
+     "lesson_code": "10.3",
+     "lesson_id": "prep1-u10-l3"
+    },
+    {
+     "point_ar": "How long …?",
+     "lesson_code": "10.3",
+     "lesson_id": "prep1-u10-l3"
+    },
+    {
+     "point_ar": "How many …?",
+     "lesson_code": "10.3",
+     "lesson_id": "prep1-u10-l3"
+    },
+    {
+     "point_ar": "What did it eat?",
+     "lesson_code": "10.3",
+     "lesson_id": "prep1-u10-l3"
+    },
+    {
+     "point_ar": "السؤال على الطريق",
+     "lesson_code": "10.4",
+     "lesson_id": "prep1-u10-l4"
+    },
+    {
+     "point_ar": "الجواب بالاتجاهات",
+     "lesson_code": "10.4",
+     "lesson_id": "prep1-u10-l4"
+    },
+    {
+     "point_ar": "أسئلة الماضي",
+     "lesson_code": "10.4",
+     "lesson_id": "prep1-u10-l4"
+    },
+    {
+     "point_ar": "was born",
+     "lesson_code": "10.5",
+     "lesson_id": "prep1-u10-l5"
+    },
+    {
+     "point_ar": "When + ماضي",
+     "lesson_code": "10.5",
+     "lesson_id": "prep1-u10-l5"
+    },
+    {
+     "point_ar": "أفعال الماضي",
+     "lesson_code": "10.5",
+     "lesson_id": "prep1-u10-l5"
+    },
+    {
+     "point_ar": "السؤال بـ Did",
+     "lesson_code": "10.5",
+     "lesson_id": "prep1-u10-l5"
+    },
+    {
+     "point_ar": "المضارع المستمر",
+     "lesson_code": "10.6",
+     "lesson_id": "prep1-u10-l6"
+    },
+    {
+     "point_ar": "وصف الصورة",
+     "lesson_code": "10.6",
+     "lesson_id": "prep1-u10-l6"
+    },
+    {
+     "point_ar": "الهدوم والألوان",
+     "lesson_code": "10.6",
+     "lesson_id": "prep1-u10-l6"
+    },
+    {
+     "point_ar": "was / were",
+     "lesson_code": "10.7",
+     "lesson_id": "prep1-u10-l7"
+    },
+    {
+     "point_ar": "at + مكان",
+     "lesson_code": "10.7",
+     "lesson_id": "prep1-u10-l7"
+    },
+    {
+     "point_ar": "أسماء المحلات بـ 's",
+     "lesson_code": "10.7",
+     "lesson_id": "prep1-u10-l7"
+    },
+    {
+     "point_ar": "التوصيل بالسماع",
+     "lesson_code": "10.8",
+     "lesson_id": "prep1-u10-l8"
+    },
+    {
+     "point_ar": "صوت a",
+     "lesson_code": "10.8",
+     "lesson_id": "prep1-u10-l8"
+    },
+    {
+     "point_ar": "صوت ea و er",
+     "lesson_code": "10.8",
+     "lesson_id": "prep1-u10-l8"
+    }
+   ]
+  }
+ ]
+}

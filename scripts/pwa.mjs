@@ -178,6 +178,23 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  // /data/ (بيانات الدروس والقواعد) تتغيّر مع كل نشر: الشبكة أولاً حتى ما يشوفش المتعلم
+  // نسخة قديمة من الكاش، والكاش احتياطي لما ماكو نت.
+  if (url.pathname.startsWith('/data/')) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const key = new Request(url.origin + url.pathname);
+      try {
+        const res = await fetch(key, { cache: 'no-cache' });
+        if (res && res.ok) { try { await cache.put(key, res.clone()); } catch (e) {} return res; }
+        return (await cache.match(key)) || res;
+      } catch (e) {
+        return (await cache.match(key)) || Response.error();
+      }
+    })());
+    return;
+  }
+
   if (isAsset(url)) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE);

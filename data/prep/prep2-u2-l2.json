@@ -209,7 +209,7 @@
     "audio_needed": true,
     "instruction": "Listen and repeat the names of the months. (Audio track 13)",
     "answers_ar": "المقطع 13. الشهور بالترتيب: January, February, March, April, May, June, July, August, September, October, November, December.",
-    "why_ar": "الشهور حفظ بالترتيب، من January لـ December. علاش الترتيب؟ لأن التاريخ يمشي على تسلسل السنة، ولو ما عرفتش الترتيب ما تقدرش تقرا تاريخ."
+    "why_ar": "الشهور تُحفظ بالترتيب من January إلى December. ولماذا الترتيب؟ لأن التاريخ يسير على تسلسل السنة، ولو لم تعرف الترتيب لم تستطع قراءة تاريخ."
    },
    {
     "exercise": "B",
@@ -217,7 +217,7 @@
     "audio_needed": true,
     "instruction": "Listen and read. Learn the poem. Which country is this? (Audio track 14)",
     "answers_ar": "المقطع 14. الجواب: ليبيا. الشعر يحكي على بلد فيه المثلجات في مارس وأبريل والشمس في مايو، وهذا ما يصيرش في إنجلترا (كتاب المعلم ص38 يقول الشعر على ليبيا). ونص الشعر كامل في explain.",
-    "why_ar": "القصيدة توصف بلد فيه مثلجات في مارس وأبريل وشمس في مايو. علاش ليبيا؟ لأن الطقس هذا ما يصيرش في إنجلترا، فالبلد لازم يكون دافي في الربيع."
+    "why_ar": "القصيدة تصف بلدًا فيه مثلجات في مارس وأبريل وشمس في مايو. ولماذا ليبيا؟ لأن هذا الطقس لا يحدث في إنجلترا، فالبلد لا بد أن يكون دافئًا في الربيع."
    },
    {
     "exercise": "C",
@@ -225,7 +225,7 @@
     "audio_needed": false,
     "instruction": "Look at the table and answer questions about England. 1 When does it snow? 2 When is it cloudy? 3 When is it windy? 4 Which is the coldest month? 5 Which is the hottest month?",
     "answers_ar": "1 It snows in January and February. 2 It is cloudy in October. 3 It is windy in March and September. 4 The coldest month is January. 5 The hottest month is July.",
-    "why_ar": "كل جواب من الجدول: دوّر على الشهر اللي فيه الكلمة (snow، cloudy، windy). وسؤال coldest/hottest ياخذ أقل وأكثر درجة، مش أول شهر في الجدول."
+    "why_ar": "كل جواب من الجدول: ابحث عن الشهر الذي فيه الكلمة (snow أو cloudy أو windy). وسؤال coldest وhottest يأخذ أقل درجة وأكثرها لا أول شهر في الجدول."
    },
    {
     "exercise": "D",
@@ -233,7 +233,7 @@
     "audio_needed": false,
     "instruction": "Research and present: your favourite season.",
     "answers_ar": "مشروع مفتوح: كل طالب يختار فصله المفضّل ويحكي علاش، ويقلّب على صور ومعلومات عليه. مافيش جواب كتابي.",
-    "why_ar": "مشروع: تختار فصلك المفضّل وتعلّل علاش. ما فيه جواب ثابت، والتقييم على السبب."
+    "why_ar": "مشروع: تختار فصلك المفضل وتذكر السبب. ولا جواب ثابت، والتقييم على السبب."
    },
    {
     "exercise": "E",
@@ -242,7 +242,7 @@
     "instruction": "Now do Exercises A to D on pages 15 and 16 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين A إلى D محلولين تحت في workbook_answers على صفحات 15 و 16.",
     "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
-    "why_ar": "إحالة: تمارين A–D ص15–16، محلولين تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمارين من A إلى D صفحتي 15 و16 محلولة تحت في تبويب الواجب."
    }
   ],
   "workbook_answers": [
@@ -252,22 +252,22 @@
     "lesson_code": "2.2",
     "audio_needed": false,
     "instruction": "Make sentences about the weather in Libya. Use words from each box.",
-    "why_ar": "تجمع من كل صندوق كلمة: It + ظرف + فعل (rains)، ولا It is + ظرف + صفة (sunny). القاعدة: الصفة تحتاج is، والفعل ما يحتاجش.",
+    "why_ar": "تجمع من كل صندوق كلمة: It ثم ظرف ثم فعل (rains)، أو It is ثم ظرف ثم صفة (sunny). والقاعدة: الصفة تحتاج is، والفعل لا يحتاجها.",
     "answers": [
      {
       "n": 1,
       "answer": "It usually rains in January.",
-      "why_ar": "It + usually + rains."
+      "why_ar": "It ثم usually ثم rains."
      },
      {
       "n": 2,
       "answer": "It is often sunny in July.",
-      "why_ar": "It is + often + sunny (صفة، فنجيبو is)."
+      "why_ar": "It is ثم often ثم sunny، لأن sunny صفة فنحتاج is."
      },
      {
       "n": 3,
       "answer": "It is sometimes cloudy in December.",
-      "why_ar": "نفس الشكل: is + sometimes + صفة."
+      "why_ar": "الشكل نفسه: is ثم sometimes ثم صفة."
      }
     ],
     "verify_note_ar": "أجوبة ممكنة؛ التمرين مفتوح والطالب يبني جمعه هو من الصناديق."
@@ -278,22 +278,22 @@
     "lesson_code": "2.2",
     "audio_needed": false,
     "instruction": "Write three sentences about the weather in Libya.",
-    "why_ar": "ثلاث جمل على طقس ليبيا، وكل وحدة بظرف مختلف (usually، often، sometimes). نفس القاعدة من التمرين اللي قبلو.",
+    "why_ar": "ثلاث جمل عن طقس ليبيا، وفي كل واحدة ظرف مختلف (usually وoften وsometimes). والقاعدة نفسها التي في التمرين قبله.",
     "answers": [
      {
       "n": 1,
       "answer": "It is usually hot.",
-      "why_ar": "جواب من كتاب المعلم ص40."
+      "why_ar": "جواب من كتاب المعلم صفحة 40."
      },
      {
       "n": 2,
       "answer": "It is often sunny.",
-      "why_ar": "جواب من كتاب المعلم ص40."
+      "why_ar": "جواب من كتاب المعلم صفحة 40."
      },
      {
       "n": 3,
       "answer": "It is sometimes windy.",
-      "why_ar": "جواب من كتاب المعلم ص40."
+      "why_ar": "جواب من كتاب المعلم صفحة 40."
      }
     ]
    },
@@ -303,27 +303,27 @@
     "lesson_code": "2.2",
     "audio_needed": false,
     "instruction": "Now read the weather forecast on page 21 of your Course Book again and answer these questions about the weather in London tomorrow. 1 Will it be dry tomorrow morning? 2 Will it rain tomorrow afternoon? 3 Will it be warm tomorrow evening? 4 What will the temperature be tomorrow afternoon?",
-    "why_ar": "الجواب من النشرة: الصباح cloudy with rain، فما هوش dry. يعني تقرا النشرة وتقارنها بالسؤال، والجواب No لأن الوصف مختلف.",
+    "why_ar": "الجواب من النشرة: الصباح غائم مع مطر، فهو ليس جافًا. أي تقرأ النشرة وتقارنها بالسؤال، والجواب No لأن الوصف مختلف.",
     "answers": [
      {
       "n": 1,
       "answer": "No. Tomorrow morning it will be cloudy with some rain.",
-      "why_ar": "النشرة تقول cloudy with some rain in the morning، فما هوش dry."
+      "why_ar": "النشرة تقول غائم مع بعض المطر في الصباح، فهو ليس جافًا."
      },
      {
       "n": 2,
       "answer": "No. It will be dry and sunny tomorrow afternoon.",
-      "why_ar": "بعد الظهر ينشف ويولي مشمس."
+      "why_ar": "بعد الظهر يجف ويصير مشمسًا."
      },
      {
       "n": 3,
       "answer": "No. Tomorrow evening it will be cool.",
-      "why_ar": "It will be cooler in the evening."
+      "why_ar": "في المساء يصير الجو أبرد."
      },
      {
       "n": 4,
       "answer": "The temperature will be 18 degrees tomorrow afternoon.",
-      "why_ar": "نفس الحرارة المذكورة في النشرة: 18 درجة."
+      "why_ar": "الحرارة نفسها المذكورة في النشرة: 18 درجة."
      }
     ],
     "verify_note_ar": "الكتاب يحيل لصفحة 21 من كتاب الحصة، والنشرة فعلاً في ص20 (الفرق وحدة في ترقيم الطبعة). الأسئلة محلولة من نص النشرة ص20."
@@ -334,7 +334,7 @@
     "lesson_code": "2.2",
     "audio_needed": false,
     "instruction": "Write two sentences about the weather in your town at the weekend and about what you will or won't do.",
-    "why_ar": "جملتين: وحدة على الطقس ووحدة على اللي ح تعملو، وبينهم so. علاش so؟ لأنها تربط السبب بالنتيجة (الجو مشمس، فح نمشي للبحر).",
+    "why_ar": "جملتان: واحدة عن الطقس وواحدة عمّا ستفعله، وبينهما so. ولماذا so؟ لأنها تربط السبب بالنتيجة (الجو مشمس، فأذهب إلى البحر).",
     "answers": [
      {
       "n": 1,
@@ -344,7 +344,7 @@
      {
       "n": 2,
       "answer": "On Saturday it will be windy, so I won't go fishing.",
-      "why_ar": "won't = will not، ونفس ترتيب المثال: On Thursday it will be windy, so I won't go to the park."
+      "why_ar": "won't تعني will not، والترتيب نفسه الذي في المثال."
      }
     ],
     "verify_note_ar": "التمرين مفتوح؛ الجوابين على نمط المثال المطبوع في الصفحة."
@@ -355,22 +355,22 @@
     "lesson_code": "2.2",
     "audio_needed": false,
     "instruction": "Write sentences about something you did … last night, last Friday, last year.",
-    "why_ar": "هنا الماضي: last night و last Friday يقولولك الزمن، فالفعل في الماضي (started، met). نفس قاعدة درس ١.١.",
+    "why_ar": "هنا الماضي: last night وlast Friday يدلان على الزمن، فالفعل في الماضي (started وmet). وهي القاعدة نفسها التي في درس 1.1.",
     "answers": [
      {
       "n": 1,
       "answer": "I started reading my new book last night.",
-      "why_ar": "جواب من كتاب المعلم ص40."
+      "why_ar": "جواب من كتاب المعلم صفحة 40."
      },
      {
       "n": 2,
       "answer": "Last Friday I met my friends after going to the mosque.",
-      "why_ar": "جواب من كتاب المعلم ص40، والوقت في الأول."
+      "why_ar": "جواب من كتاب المعلم صفحة 40، والوقت في الأول."
      },
      {
       "n": 3,
       "answer": "We went on holiday to the UK last year.",
-      "why_ar": "جواب من كتاب المعلم ص40."
+      "why_ar": "جواب من كتاب المعلم صفحة 40."
      }
     ]
    }
@@ -425,7 +425,7 @@
      "raining"
     ],
     "answer": "rains",
-    "why_ar": "مع It الفعل ياخذ -s: It rains in April."
+    "why_ar": "مع It يأخذ الفعل s: It rains in April."
    },
    {
     "q_en": "In England, which is the hottest month?",
@@ -435,7 +435,7 @@
      "December"
     ],
     "answer": "July",
-    "why_ar": "الجدول يوري يوليو 26 درجة، وهي الأعلى."
+    "why_ar": "الجدول يذكر يوليو 26 درجة، وهي الأعلى."
    }
   ],
   "meta": {

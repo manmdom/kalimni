@@ -189,7 +189,7 @@
     "instruction": "Look and match. (train, car, plane, motorbike, bicycle)",
     "answers_ar": "1 plane (محرّك الطيارة) — 2 car (الكرهبة الصفرا) — 3 bicycle (البشكليتة) — 4 motorbike (الموتور) — 5 train (الترن في المحطة).",
     "verify_note_ar": "الصور مقروءة من ص38؛ وترتيب الصور غير ترتيب الكلمات في الصندوق — لازم نتبعو الصورة مش رقم الكلمة.",
-    "why_ar": "توصيل من الصورة: كل صورة توري جزء من الوسيلة (محرّك، عجلة، محطة). ابدا باللي تعرفو أكيد، والباقي يكمّل بالحذف."
+    "why_ar": "توصيل من الصورة: كل صورة تعرض جزءًا من الوسيلة (محرك أو عجلة أو محطة). ابدأ بما تعرفه بيقين، والباقي يكمل بالاستبعاد."
    },
    {
     "exercise": "B",
@@ -198,7 +198,7 @@
     "instruction": "Look at the table. Predict. (speed kph / date)",
     "answers_ar": "التوقّع قبل السماع. الأجوبة الصح بعد السماع (من كتاب المعلم ص66): plane: 7,692.66 kph — 28/3/2004. car: 1,227.98 kph — 15/10/1997. motorbike: 518.45 kph — 14/7/1990. train: 515.30 kph — 18/5/1990. bicycle: 268.83 kph — 3/10/1995. أسرع واحدة الطيارة، وأبطأ واحدة البشكليتة.",
     "verify_note_ar": "الأرقام من نص المقطع في كتاب المعلم ص65–66. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
-    "why_ar": "توقّع قبل السماع. الأرقام الصح من الصوت ومن كتاب المعلم. والترتيب المنطقي: الطيارة أسرع، والبشكليتة أبطأ."
+    "why_ar": "توقع قبل السماع. والأرقام الصحيحة من الصوت ومن كتاب المعلم. والترتيب المنطقي: الطائرة أسرع والدراجة أبطأ."
    },
    {
     "exercise": "C",
@@ -207,7 +207,7 @@
     "instruction": "Discuss your predictions. Then listen and check.",
     "answers_ar": "نقارنو التوقّع باللي سمعناه. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
     "audio_track": 26,
-    "why_ar": "قارن توقعك بالصوت. غلطك هنا عادي، الهدف تدريب الأذن مش العلامة."
+    "why_ar": "قارن توقعك بالصوت. والخطأ هنا عادي، فالهدف تدريب الأذن لا الدرجة."
    },
    {
     "exercise": "D",
@@ -215,7 +215,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A to C on page 36 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على صفحة 36.",
-    "why_ar": "إحالة: تمارين A–C ص36، محلولين تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمارين من A إلى C صفحة 36 محلولة تحت في تبويب الواجب."
    }
   ],
   "workbook_answers": [
@@ -225,17 +225,17 @@
     "lesson_code": "3.6",
     "audio_needed": false,
     "instruction": "Complete the word web below. Do some research and add examples of your own.",
-    "why_ar": "شبكة الكلمات: كل وسيلة تحت نوعها (برّ، بحر، جو). والقاعدة: الوسيلة تنتمي لمكان واحد، فما تحطّهاش في زوز.",
+    "why_ar": "شبكة الكلمات: كل وسيلة تحت نوعها (بر أو بحر أو جو). والقاعدة: الوسيلة تنتمي إلى مكان واحد فلا تضعها في اثنين.",
     "answers": [
      {
       "n": 1,
       "answer": "By land: car, bus, train, motorbike, bicycle, lorry, taxi",
-      "why_ar": "كل وسيلة تمشي على الأرض. car مكتوبة كنموذج في الشبكة."
+      "why_ar": "كل وسيلة تسير على الأرض، وcar مكتوبة كنموذج في الشبكة."
      },
      {
       "n": 2,
       "answer": "By sea: ship, boat, ferry",
-      "why_ar": "كل وسيلة تمشي في البحر."
+      "why_ar": "كل وسيلة تسير في البحر."
      },
      {
       "n": 3,
@@ -251,32 +251,32 @@
     "lesson_code": "3.6",
     "audio_needed": false,
     "instruction": "Match each invention with the correct date. (1 train 2 car 3 plane 4 motorbike 5 bicycle — a 1903, b 1817, c 1885, d 1885, e 1804)",
-    "why_ar": "كل اختراع مع تاريخو: الترن 1804، والكرهبة 1885. والقاعدة: التاريخ القديم مش بالضرورة الأول، فقارن بالمعنى.",
+    "why_ar": "كل اختراع مع تاريخه: القطار 1804، والسيارة 1885. والقاعدة: التاريخ الأقدم ليس بالضرورة الأول، فقارن بالمعنى.",
     "answers": [
      {
       "n": 1,
       "answer": "train – e (1804)",
-      "why_ar": "أول ترن بمحرّك بخار 1804 — وهذا يطابق تمرين C اللي يقول since 1804."
+      "why_ar": "أول قطار بمحرك بخاري 1804، وهذا يطابق تمرين C الذي يقول since 1804."
      },
      {
       "n": 2,
       "answer": "car – c أو d (1885)",
-      "why_ar": "أول كرهبة بمحرّك بنزين 1885 — وتمرين C يقول for more than 130 years. الكتاب يعطي c و d بنفس السنة بلا تمييز، فالاتنين مقبولين."
+      "why_ar": "أول سيارة بمحرك بنزين 1885، وتمرين C يقول for more than 130 years. والكتاب يعطي c وd في السنة نفسها بلا تمييز، فكلاهما مقبول."
      },
      {
       "n": 3,
       "answer": "plane – a (1903)",
-      "why_ar": "أول طيارة للأخوان رايت 1903 — وتمرين C يقول since 1903."
+      "why_ar": "أول طائرة للأخوين رايت 1903، وتمرين C يقول since 1903."
      },
      {
       "n": 4,
       "answer": "motorbike – d أو c (1885)",
-      "why_ar": "الموتور كذلك 1885 — وتمرين C يقول since 1885. مقبول يتبدّل مع الكرهبة بلا غلط."
+      "why_ar": "الدراجة النارية كذلك 1885، وتمرين C يقول since 1885، ويجوز تبديلها مع السيارة بلا خطأ."
      },
      {
       "n": 5,
       "answer": "bicycle – b (1817)",
-      "why_ar": "أول دراجة (draisienne) 1817 — وتمرين C يقول for more than 200 years."
+      "why_ar": "أول دراجة 1817، وتمرين C يقول for more than 200 years."
      }
     ],
     "verify_note_ar": "مفتاح كتاب المعلم ص66: 1 train e ؛ 2 car c/d ؛ 3 plane b ؛ 4 motorbike c/d ؛ 5 bicycle a — يعني car–c/motorbike–d ولا car–d/motorbike–c الاتنين صح، وtrain–e و plane–a و bicycle–b ثابتين. التواريخ من تمرين C في نفس الصفحة: 1804 للترن، 1903 للطيارة، 1885 للكرهبة (for more than 130 years)، 1885 للموتور، وأكثر من 200 سنة للبشكليتة."
@@ -287,32 +287,32 @@
     "lesson_code": "3.6",
     "audio_needed": false,
     "instruction": "Complete the sentences. (1 People have been riding trains since … 2 People have been driving cars for … 3 People have been flying in planes since … 4 People have been … motorbikes … 5 People have been … bicycles …)",
-    "why_ar": "since مع نقطة بداية (since 1804)، و for مع مدة (for 130 years). علاش الفرق؟ لأن since تحدد وقت، و for تحدد طول.",
+    "why_ar": "since مع نقطة بداية كما في since 1804، وfor مع مدة كما في for 130 years. ولماذا الفرق؟ لأن since تحدد وقتًا وfor تحدد طولًا.",
     "answers": [
      {
       "n": 1,
       "answer": "… since 1804.",
-      "why_ar": "التاريخ نقطة بداية > since."
+      "why_ar": "التاريخ نقطة بداية، فيأتي since."
      },
      {
       "n": 2,
       "answer": "… for more than 130 years.",
-      "why_ar": "من 1885 لهذا اليوم أكثر من 130 سنة > for + مدة."
+      "why_ar": "من 1885 إلى اليوم أكثر من 130 سنة، فـfor مع المدة."
      },
      {
       "n": 3,
       "answer": "… since 1903.",
-      "why_ar": "أول طيارة 1903 > since."
+      "why_ar": "أول طائرة 1903، فيأتي since."
      },
      {
       "n": 4,
       "answer": "People have been riding motorbikes since 1885.",
-      "why_ar": "الفعل ride + ing = riding، والتاريخ > since."
+      "why_ar": "ride ثم ing تصير riding، والتاريخ يأخذ since."
      },
      {
       "n": 5,
       "answer": "People have been riding bicycles for more than 200 years.",
-      "why_ar": "من 1817 > أكثر من 200 سنة > for + مدة."
+      "why_ar": "من 1817 أكثر من 200 سنة، فـfor مع المدة."
      }
     ],
     "verify_note_ar": "الحل من كتاب المعلم ص66 (وفي الكتاب مطبوع «have riding» بلا been — غلطة مطبعية، الصح have been riding)."
@@ -358,7 +358,7 @@
      "the bicycle"
     ],
     "answer": "the plane",
-    "why_ar": "الطيارة 7,692.66 kph — أسرع رقم في الجدول."
+    "why_ar": "الطائرة 7,692.66 كيلومترًا في الساعة، وهي أسرع رقم في الجدول."
    },
    {
     "q_en": "People have been riding trains ___ 1804.",
@@ -368,7 +368,7 @@
      "from"
     ],
     "answer": "since",
-    "why_ar": "1804 نقطة بداية، فنستعملو since."
+    "why_ar": "1804 نقطة بداية، فنستعمل since."
    },
    {
     "q_en": "The pilot has been ___ for two hours.",
@@ -378,7 +378,7 @@
      "flown"
     ],
     "answer": "flying",
-    "why_ar": "بعد has been يجي الفعل + ing."
+    "why_ar": "بعد has been يأتي الفعل بصيغة ing."
    }
   ],
   "meta": {

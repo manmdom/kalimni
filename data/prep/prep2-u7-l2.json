@@ -193,7 +193,7 @@
     ],
     "audio_needed": false,
     "verify_note_ar": "أسماء الكلمات مطبوعة تحت الصور في كتاب الحصة ص77 — ما فيهاش تخمين.",
-    "why_ar": "المعاني من الصور: الكلمة مكتوبة تحت الصورة اللي توريها، فالصورة هي التعريف."
+    "why_ar": "المعاني من الصور: الكلمة مكتوبة تحت الصورة التي تعرضها، فالصورة هي التعريف."
    },
    {
     "exercise": "B",
@@ -208,7 +208,7 @@
     ],
     "audio_needed": false,
     "verify_note_ar": "الأسئلة مفتوحة للتصنيف (كتاب المعلم ص127)، ما فيهاش قائمة أجوبة رسمية. التصنيف هنا مبني على معنى الكلمات وعلى شرح الكتاب نفسه.",
-    "why_ar": "التصنيف على نوع الخطر: sick من حاجة تدخل الجسم، و hurt من حاجة تجرح ولا تحرق. والتصنيف على الأثر."
+    "why_ar": "التصنيف بحسب نوع الخطر: sick لما يدخل الجسم، وhurt لما يجرح أو يحرق. والتصنيف بحسب الأثر."
    },
    {
     "exercise": "C",
@@ -224,7 +224,7 @@
     ],
     "audio_needed": false,
     "verify_note_ar": "الحلول من كتاب المعلم ص127، وطابقتها مع الصور الستة في ص77: a الزجاج، b الدوا، c المسبح، d الشقّاط، e السكاكين، f الكيس البلاستيك.",
-    "why_ar": "التحذير يطابق الصورة بالنتيجة: You'll cut yourself مع الزجاج، و You'll make yourself sick مع الدوا. والنتيجة هي اللي توصّلك."
+    "why_ar": "التحذير يطابق الصورة بالنتيجة: «You'll cut yourself» مع الزجاج، و«You'll make yourself sick» مع الدواء. والنتيجة هي التي توصلك."
    },
    {
     "exercise": "D",
@@ -234,7 +234,7 @@
      "التلاميذ يقارنو أجوبتهم في الثنائيات قبل ما يصحّح المعلم — الحل فوق في تمرين C."
     ],
     "audio_needed": false,
-    "why_ar": "مراجعة بين التلاميذ: تقارن التوصيل مع صاحبك قبل التصحيح. ما فيه حل جديد، والحل هو اللي في C."
+    "why_ar": "مراجعة بين التلاميذ: تقارن التوصيل مع صاحبك قبل التصحيح. ولا حل جديد، والحل هو الذي في C."
    },
    {
     "exercise": "E",
@@ -244,7 +244,7 @@
      "إحالة على كتاب الواجب ص76، والحل تحت في تمرين A وتمرين B."
     ],
     "audio_needed": false,
-    "why_ar": "إحالة: تمرين A و B ص76، محلولين تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمرينان A وB صفحة 76 محلولان تحت في تبويب الواجب."
    }
   ],
   "workbook_answers": [
@@ -254,17 +254,17 @@
     "lesson_code": "7.2",
     "audio_needed": false,
     "instruction": "Complete the table. These words with self added are called reflexive pronouns.",
-    "why_ar": "الضمائر المنعكسة: my + self = myself، و him + self = himself. والقاعدة: الضمير ياخذ شكل الفاعل، و self تتبدل (self للمفرد، و selves للجمع).",
+    "why_ar": "الضمائر المنعكسة: my مع self تصير myself، وhim مع self تصير himself. والقاعدة: الضمير يأخذ شكل الفاعل، وself تتغير (self للمفرد وselves للجمع).",
     "answers": [
      {
       "n": "singular",
       "answer": "my + self = myself | your + self = yourself | him + self = himself | her + self = herself",
-      "why_ar": "في المفرد نزيدو self، ونبدّلو my / your / him / her على الضمير المناسب."
+      "why_ar": "في المفرد نضيف self ونبدل my وyour وhim وher بحسب الضمير المناسب."
      },
      {
       "n": "plural",
       "answer": "our + selves = ourselves | your + selves = yourselves | them + selves = themselves",
-      "why_ar": "في الجمع نزيدو selves (بالـ v)، وyour تتكرّر في المفرد والجمع لكن النهاية تفرّق بيناتهم: yourself / yourselves."
+      "why_ar": "في الجمع نضيف selves بالـv، وyour تتكرر في المفرد والجمع لكن النهاية تفرق بينهما: yourself وyourselves."
      }
     ],
     "verify_note_ar": "الحلول من كتاب المعلم ص127، وطابقتها مع جدول الصفحة نفسه."
@@ -275,27 +275,27 @@
     "lesson_code": "7.2",
     "audio_needed": false,
     "instruction": "Why are the things in box 1 dangerous for children? Write sentences. Use the verbs in box 2.",
-    "why_ar": "تكتب علاش كل حاجة خطيرة: glass يقطع، و matches تحرق. والسبب يجي بعد can ولا will.",
+    "why_ar": "تكتب لماذا كل شيء خطير: glass يقطع، وmatches تحرق. والسبب يأتي بعد can أو will.",
     "answers": [
      {
       "n": "1 glass",
       "answer": "Glass can cut them.",
-      "why_ar": "الزجاج يقطع. المثال محطوط في الكتاب نفسه."
+      "why_ar": "الزجاج يقطع، والمثال موجود في الكتاب نفسه."
      },
      {
       "n": "2 matches",
       "answer": "Matches can burn them.",
-      "why_ar": "الشقّاط يحرق."
+      "why_ar": "أعواد الثقاب تحرق."
      },
      {
       "n": "3 medicine",
       "answer": "Medicine can make them sick.",
-      "why_ar": "الدوا بكمية كبيرة يمرّض."
+      "why_ar": "الدواء بكمية كبيرة يمرض."
      },
      {
       "n": "4 knives",
       "answer": "Knives can cut them.",
-      "why_ar": "السكاكين تقطع. (كتاب المعلم يكتبها «Knives and scissors can cut them» — نفس المعنى، والسكين هي اللي في الصورة.)"
+      "why_ar": "السكاكين تقطع، وكتاب المعلم يذكر السكاكين والمقص، والمعنى نفسه والسكين هي التي في الصورة."
      },
      {
       "n": "5 pools",
@@ -305,7 +305,7 @@
      {
       "n": "6 plastic bags",
       "answer": "Plastic bags can kill them.",
-      "why_ar": "الكيس البلاستيك يخنق ويقتل."
+      "why_ar": "الكيس البلاستيكي يخنق ويقتل."
      }
     ],
     "verify_note_ar": "الحلول من كتاب المعلم ص127 (الستة كلهم موجودين). الترتيب هنا على ترتيب صندوق 1 في الكتاب (glass, matches, medicine, knives, pools, plastic bags) — كتاب المعلم يرتّبهم بشكل مختلف شوية، فالتلميذ يتبع ترتيب الصندوق اللي في كتابه. الترتيب ما يهمش أصلاً: الفراغات مرقّمة 1–6 والبند 1 معطى كامل في الكتاب (Glass can cut them.). وملاحظة: الفعل cut يجي مع glass وknives، فما فيهاش ستة أفعال مختلفة لست كلمات."
@@ -367,7 +367,7 @@
      "themselves"
     ],
     "answer": 0,
-    "why_ar": "الفاعل she (بنت) = الضمير الانعكاسي herself."
+    "why_ar": "الفاعل she أي بنت، والضمير المنعكس herself."
    },
    {
     "q_en": "Which one can kill a small child?",
@@ -377,7 +377,7 @@
      "a match"
     ],
     "answer": 0,
-    "why_ar": "الكيس البلاستيك يخنق الولد الصغير. الزجاج يقطع والشقّاط يحرق، لكن القتل هنا للكيس."
+    "why_ar": "الكيس البلاستيكي يخنق الطفل الصغير، أما الزجاج فيقطع وأعواد الثقاب فتحرق، والقتل هنا للكيس."
    },
    {
     "q_en": "Which sentence is a correct warning?",
@@ -387,7 +387,7 @@
      "Don't play with matches! You burn yourself will."
     ],
     "answer": 0,
-    "why_ar": "الضمير الصحيح yourself، وترتيب الجملة: الفاعل + will + الفعل."
+    "why_ar": "الضمير الصحيح yourself، وترتيب الجملة: الفاعل ثم will ثم الفعل."
    }
   ],
   "meta": {

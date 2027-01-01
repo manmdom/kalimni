@@ -172,7 +172,7 @@
     ],
     "audio_needed": false,
     "verify_note_ar": "المفتاح من كتاب المعلم ص76: 1b 2d 3a 4f 5e 6c، مطابق لصفحة الحصة 45.",
-    "why_ar": "حوار ناقص: اقرا الرد اللي بعد الفراغ قبل اللي قبلو، هو اللي يحدد الجملة. والجملة الزايدة تبقى بلا موضع."
+    "why_ar": "حوار ناقص: اقرأ الرد الذي بعد الفراغ قبل الذي قبله، فهو الذي يحدد الجملة. والجملة الزائدة تبقى بلا موضع."
    },
    {
     "exercise": "B",
@@ -184,7 +184,7 @@
     ],
     "audio_needed": true,
     "verify_note_ar": "نص المقطع من كتاب المعلم ص76–77 (Track 29 Part 2) ومن Transcripts كتاب الحصة ص93+. المقطع ما سمعناهوش؛ الأجوبة من النص المكتوب.",
-    "why_ar": "تحقّق سماعي: نفس ترتيب A. لو غلطت، ارجع للجملتين اللي حوالي الفراغ."
+    "why_ar": "تحقق سماعي بالترتيب نفسه. ولو أخطأت فارجع إلى الجملتين المحيطتين بالفراغ."
    }
   ],
   "workbook_answers": [
@@ -194,17 +194,17 @@
     "lesson_code": "4.2",
     "audio_needed": false,
     "instruction": "Write the sentences correctly. Use capital letters and the correct punctuation.",
-    "why_ar": "علامات الترقيم: علامة التعجب والاستفهام داخل التنصيص، وفاصلة بعد said، وحرف كبير في أول كل جملة. والأخطاء هنا في الشكل مش في المعنى.",
+    "why_ar": "علامات الترقيم: علامة التعجب والاستفهام داخل التنصيص، وفاصلة بعد said، وحرف كبير في أول كل جملة. والأخطاء هنا في الشكل لا في المعنى.",
     "answers": [
      {
       "n": 1,
       "answer": "\"Really!\" said Khalid, surprised. \"I don't believe you!\"",
-      "why_ar": "علامة التعجب داخل التنصيص، وفاصلة بعد said Khalid، و Really و I بحرف كبير."
+      "why_ar": "علامة التعجب داخل التنصيص، وفاصلة بعد said Khalid، وReally وI بحرف كبير."
      },
      {
       "n": 2,
       "answer": "\"Be quiet!\" said the teacher. \"Please take out your pens, pencils, rubbers, workbooks and notebooks.\"",
-      "why_ar": "فاصلة بين كل حاجة في القائمة، والجملة الأخيرة طلب، وتنتهي بنقطة مش بعلامة تعجب (ملاحظة كتاب المعلم)."
+      "why_ar": "فاصلة بين كل عنصر في القائمة، والجملة الأخيرة طلب وتنتهي بنقطة لا بعلامة تعجب، كما يلاحظ كتاب المعلم."
      }
     ],
     "verify_note_ar": "الأجوبة من كتاب المعلم ص77 (WB A)."
@@ -215,17 +215,17 @@
     "lesson_code": "4.2",
     "audio_needed": false,
     "instruction": "Complete the conversations with the expressions in the box.",
-    "why_ar": "التعابير من الموقف: Hang on! لما تطلب من حد يستنى، و How do you do? في أول تعارف. كل تعبير مع موقفو.",
+    "why_ar": "التعابير من الموقف: Hang on حين تطلب من أحد أن ينتظر، وHow do you do في أول تعارف. وكل تعبير مع موضعه.",
     "answers": [
      {
       "n": 1,
       "answer": "Hang on!",
-      "why_ar": "واحد يطلب من صاحبه يستنّى شويّة."
+      "why_ar": "أحدهم يطلب من صاحبه أن ينتظر قليلًا."
      },
      {
       "n": 2,
       "answer": "How do you do?",
-      "why_ar": "تحية أول مرة نتعرّفو على واحد."
+      "why_ar": "تحية عند أول تعارف."
      },
      {
       "n": 3,
@@ -240,7 +240,7 @@
      {
       "n": 5,
       "answer": "Never mind.",
-      "why_ar": "تطمين: ما فيش مشكلة، ما يهمّش."
+      "why_ar": "تطمين: لا مشكلة ولا يهم."
      }
     ],
     "verify_note_ar": "الأجوبة من كتاب المعلم ص77 (WB B). العبارات الخمسة في الصندوق: Never mind. / How do you do? / Hang on! / That's very kind of you. / That's a good idea."
@@ -286,7 +286,7 @@
      "Where is my bag"
     ],
     "answer": "What a lovely day",
-    "why_ar": "جملة تعجّب على حاجة حلوة، تنتهي بـ !."
+    "why_ar": "جملة تعجب على شيء جميل، فتنتهي بعلامة تعجب."
    },
    {
     "q_en": "Complete: ____ a big present!",
@@ -296,7 +296,7 @@
      "Which"
     ],
     "answer": "What",
-    "why_ar": "التعجّب من اسم: What a + صفة + اسم."
+    "why_ar": "التعجب من اسم يكون بـWhat a ثم صفة ثم اسم."
    },
    {
     "q_en": "What did Ahmad buy Khalid?",
@@ -306,7 +306,7 @@
      "a bicycle"
     ],
     "answer": "a model plane",
-    "why_ar": "من الحوار: I've just bought him a model plane — مش كتاب."
+    "why_ar": "من الحوار: «I've just bought him a model plane» لا كتابًا."
    }
   ],
   "meta": {

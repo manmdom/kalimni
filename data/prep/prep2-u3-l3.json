@@ -189,7 +189,7 @@
     "instruction": "Read and match. (Match pictures A–H with sentences 1–8.)",
     "answers_ar": "A–3، B–2، C–5، D–8، E–7، F–1، G–6، H–4. A ياسر حاطط يدّه على راسه وأمه تسأل > 3 «حاسس بالغثيان، كليت شوكولاتة هلبا». B جميل زعفان > 2 «أحمد راح للبحر بلا بيا». C هالة متضايقة وشنطتها > 5 «نسيت كتب الإنجليزي». D منى فرحانة بعلبة هدية > 8 «بابا عطاني هدية». E زينب متحمّسة > 7 «بابا تلفن وشرى لي كمبيوتر جديد». F سلمان خايف > 1 «توا قريت قصة جني». G نورة حزينة عند الثلاجة > 6 «حد شرب الليموناضة كلها». H جاك قلقان عند قفص الفيل > 4 «حد خذا فيلي».",
     "verify_note_ar": "الحل من كتاب المعلم ص60: A3; B2; C5; D8; E7; F1; G6; H4. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
-    "why_ar": "توصيل: كل صورة توري إحساس (غثيان، زعف، فرح)، والجملة اللي فيها نفس الإحساس هي الجواب. وكل جملة فيها have/has + تصريف ثالث تشرح علاش الإحساس هذا."
+    "why_ar": "توصيل: كل صورة تعرض إحساسًا (غثيان أو ضيق أو فرح)، والجملة التي فيها الإحساس نفسه هي الجواب. وكل جملة فيها have أو has ثم تصريف ثالث تشرح سبب هذا الإحساس."
    },
    {
     "exercise": "B",
@@ -198,7 +198,7 @@
     "instruction": "Now listen and check your answers.",
     "answers_ar": "الطالب يسمع المقطع ويتأكد من التوصيل. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
     "audio_track": 24,
-    "why_ar": "تسمع وتتأكد. لو غلطت، المشكل في قراية الإحساس من الصورة، مش في القاعدة."
+    "why_ar": "تسمع وتتأكد. ولو أخطأت فالمشكلة في قراءة الإحساس من الصورة لا في القاعدة."
    },
    {
     "exercise": "C",
@@ -207,7 +207,7 @@
     "instruction": "Talk about two incidents in your life. How did they make you feel?",
     "answers_ar": "نموذج: Last week I lost my phone in the market. I was very worried because my father gave it to me. Then a man phoned my mother and said, 'I've found a phone.' I was so happy. وموقف ثاني: مرة قريت قصة مرعبة في الليل وحدي، وخلّتني خايف وما نمتش.",
     "verify_note_ar": "سؤال حر — الجواب نموذج من عندنا.",
-    "why_ar": "تحكي موقفين من حياتك: واحد خلّاك خايف وواحد فرحان. استعمل الماضي (I lost) والمضارع التام (I've found)."
+    "why_ar": "تحكي موقفين من حياتك: واحدًا أخافك وواحدًا أفرحك. استعمل الماضي (I lost) والمضارع التام (I've found)."
    },
    {
     "exercise": "D",
@@ -215,7 +215,7 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A to D on pages 31, 32 and 33 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C و D محلولين تحت في workbook_answers على الصفحات 31 و 32 و 33.",
-    "why_ar": "إحالة: تمارين A–D ص31–33، محلولين تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمارين من A إلى D صفحات 31 إلى 33 محلولة تحت في تبويب الواجب."
    }
   ],
   "workbook_answers": [
@@ -225,7 +225,7 @@
     "lesson_code": "3.3",
     "audio_needed": false,
     "instruction": "Look at page 34 of your Course Book. Find the verbs and complete the table. (Verb / Past participle: go, eat, drink, take, buy, read, forgot, give)",
-    "why_ar": "من صفحة 34: كل جملة فيها فعل في المضارع التام، تطلّع منّها المصدر والتصريف الثالث (go – gone). الجملة هي المصدر حقك.",
+    "why_ar": "من صفحة 34: كل جملة فيها فعل في المضارع التام، تستخرج منها المصدر والتصريف الثالث (go – gone). والجملة هي مصدرك.",
     "answers": [
      {
       "n": 1,
@@ -255,12 +255,12 @@
      {
       "n": 6,
       "answer": "read – read",
-      "why_ar": "من الجملة 1: I've just read a ghost story. التصريف الثالث نفس الشكل، بس النطق يتغيّر /red/."
+      "why_ar": "من الجملة 1: I've just read a ghost story، والتصريف الثالث بالشكل نفسه لكن النطق يتغير إلى /red/."
      },
      {
       "n": 7,
       "answer": "forget – forgotten",
-      "why_ar": "من الجملة 5: I've forgotten my English books. (الكتاب كتب في عمود الفعل «forgot» بالغلط، والأصل forget)."
+      "why_ar": "من الجملة 5: I've forgotten my English books، والكتاب كتب في عمود الفعل forgot بالخطأ والأصل forget."
      },
      {
       "n": 8,
@@ -276,27 +276,27 @@
     "lesson_code": "3.3",
     "audio_needed": false,
     "instruction": "Now complete these questions and answers about the people on page 34 of the Course Book. (1 Has Ahmad gone to the park? No, he … . He … 2 Has Tamara forgotten her pen? No, … 3 Why is Zaynab excited? 4 Why is Salman frightened?)",
-    "why_ar": "الجواب القصير يتبع المساعد: hasn't للفاعل المفرد، و haven't للجمع. وبعدها الجملة الصح من الصورة.",
+    "why_ar": "الجواب القصير يتبع المساعد: hasn't للمفرد وhaven't للجمع، ثم الجملة الصحيحة من الصورة.",
     "answers": [
      {
       "n": 1,
       "answer": "No, he hasn't. He has gone to the beach.",
-      "why_ar": "الجواب القصير hasn't، وبعدها الجملة الصح: راح للبحر مش للحديقة."
+      "why_ar": "الجواب القصير hasn't، ثم الجملة الصحيحة: ذهب إلى البحر لا إلى الحديقة."
      },
      {
       "n": 2,
       "answer": "No, she hasn't. She has forgotten her English books.",
-      "why_ar": "الجملة 5 في صفحة 34: نسات كتب الإنجليزي مش القلم. (الكتاب سمّاها Tamara، والجملة في الكتاب على هالة — نفس الفكرة)."
+      "why_ar": "الجملة 5 في صفحة 34: نسيت كتب الإنجليزية لا القلم. والكتاب سمّاها Tamara والجملة فيه على هالة، والفكرة نفسها."
      },
      {
       "n": 3,
       "answer": "Her father has bought her a new computer.",
-      "why_ar": "الجملة 7: باباها شرى ليها كمبيوتر جديد."
+      "why_ar": "الجملة 7: اشترى لها أبوها حاسوبًا جديدًا."
      },
      {
       "n": 4,
       "answer": "He has just read a ghost story.",
-      "why_ar": "الجملة 1: توا قرا قصة جني."
+      "why_ar": "الجملة 1: قرأ للتو قصة عن جن."
      }
     ],
     "verify_note_ar": "الحل من كتاب المعلم ص60–61."
@@ -307,62 +307,62 @@
     "lesson_code": "3.3",
     "audio_needed": false,
     "instruction": "Find 11 words to describe feelings. Read from left to right and from top to bottom.",
-    "why_ar": "كلمات الإحساس مخبّية في الشبكة: اقرا من اليسار لليمين ومن فوق لتحت. ابدا بالكلمات اللي تعرفها.",
+    "why_ar": "كلمات الإحساس مخفية في الشبكة: اقرأ من اليسار إلى اليمين ومن أعلى إلى أسفل، وابدأ بالكلمات التي تعرفها.",
     "answers": [
      {
       "n": 1,
       "answer": "أفقي: sad",
-      "why_ar": "السطر الأول، من العمود 4 لـ 6."
+      "why_ar": "في السطر الأول من العمود 4 إلى 6."
      },
      {
       "n": 2,
       "answer": "أفقي: sick",
-      "why_ar": "السطر الثاني، من العمود 1 لـ 4."
+      "why_ar": "في السطر الثاني من العمود 1 إلى 4."
      },
      {
       "n": 3,
       "answer": "أفقي: frightened",
-      "why_ar": "السطر الثالث، من العمود 2 لـ 11."
+      "why_ar": "في السطر الثالث من العمود 2 إلى 11."
      },
      {
       "n": 4,
       "answer": "أفقي: happy",
-      "why_ar": "السطر الخامس، من العمود 1 لـ 5."
+      "why_ar": "في السطر الخامس من العمود 1 إلى 5."
      },
      {
       "n": 5,
       "answer": "أفقي: excited",
-      "why_ar": "السطر السابع، من العمود 3 لـ 9."
+      "why_ar": "في السطر السابع من العمود 3 إلى 9."
      },
      {
       "n": 6,
       "answer": "أفقي: great",
-      "why_ar": "السطر الثامن، من العمود 5 لـ 9."
+      "why_ar": "في السطر الثامن من العمود 5 إلى 9."
      },
      {
       "n": 7,
       "answer": "عمودي: thirsty",
-      "why_ar": "العمود الأول، من السطر الرابع للعاشر."
+      "why_ar": "في العمود الأول من السطر الرابع إلى العاشر."
      },
      {
       "n": 8,
       "answer": "عمودي: upset",
-      "why_ar": "العمود الثالث، من السطر الرابع للثامن."
+      "why_ar": "في العمود الثالث من السطر الرابع إلى الثامن."
      },
      {
       "n": 9,
       "answer": "عمودي: hungry",
-      "why_ar": "العمود التاسع، من السطر الأول للسادس."
+      "why_ar": "في العمود التاسع من السطر الأول إلى السادس."
      },
      {
       "n": 10,
       "answer": "عمودي: tired",
-      "why_ar": "العمود السادس، من السطر السادس للعاشر."
+      "why_ar": "في العمود السادس من السطر السادس إلى العاشر."
      },
      {
       "n": 11,
       "answer": "عمودي: angry",
-      "why_ar": "العمود الخامس، من السطر الأول للخامس."
+      "why_ar": "في العمود الخامس من السطر الأول إلى الخامس."
      }
     ],
     "verify_note_ar": "الحل مستخرج من شبكة الصفحة نفسها (11 كلمة: sad, sick, frightened, happy, excited, great, thirsty, upset, hungry, tired, angry)."
@@ -373,27 +373,27 @@
     "lesson_code": "3.3",
     "audio_needed": false,
     "instruction": "Write about these four people. How do they feel? Why?",
-    "why_ar": "تكتب على كل واحد: كيف يحس وعلاش، والسبب في المضارع التام (has drunk too much). السبب هو اللي يخلي الجملة كاملة.",
+    "why_ar": "تكتب عن كل واحد: كيف يحس ولماذا، والسبب في المضارع التام (has drunk too much). والسبب هو الذي يجعل الجملة كاملة.",
     "answers": [
      {
       "n": 1,
       "answer": "Muna feels sick because she has drunk too much lemonade.",
-      "why_ar": "منى ماسكة كاس في فمها وطبق قدامها — شربت ليموناضة هلبا فحسّت بالغثيان. ومفتاح كتاب المعلم ص60 يقول: has drunk too much lemonade."
+      "why_ar": "منى تمسك كأسًا عند فمها وطبق أمامها، فقد شربت كثيرًا من الليموناضة وأحست بالغثيان. ومفتاح كتاب المعلم صفحة 60 يقول: has drunk too much lemonade."
      },
      {
       "n": 2,
       "answer": "Mrs Salman is happy because Hamed has brought her some flowers.",
-      "why_ar": "الولد جاب ليها ورد — حامد جاب ورد فأم سالم فرحانة."
+      "why_ar": "الولد جاء بورد، فحامد أحضر لها وردًا وأم سالم فرحة."
      },
      {
       "n": 3,
       "answer": "The teacher is angry because Jalal hasn't brought his books.",
-      "why_ar": "المعلم زعفان والولد جا بلا كتب — جلال ما جابش كتُبُه."
+      "why_ar": "المعلم غاضب والولد جاء بلا كتب، أي أن جلالًا لم يحضر كتبه."
      },
      {
       "n": 4,
       "answer": "Noora is upset because Ahmed has gone out without her.",
-      "why_ar": "نورة متضايقة، والفقاعة اللي فوق راسها توري أحمد راقد ومرتاح (لافتة REST) وهي قاعدة في الدار — والجملة 2 في الكتاب تقول Ahmed has gone out without me، يعني أحمد خرج بلا بيها."
+      "why_ar": "نورة منزعجة، وفقاعة كلامها تعرض أحمد مستلقيًا مرتاحًا (لافتة REST) وهي جالسة في البيت، والجملة 2 في الكتاب تقول «Ahmed has gone out without me»، أي أنه خرج من غيرها."
      }
     ],
     "verify_note_ar": "الحل من كتاب المعلم ص60–61."
@@ -439,7 +439,7 @@
      "forget"
     ],
     "answer": "forgotten",
-    "why_ar": "بعد has يجي التصريف الثالث: forgotten."
+    "why_ar": "بعد has يأتي التصريف الثالث: forgotten."
    },
    {
     "q_en": "What do you say when you see that your friend is sad?",
@@ -449,7 +449,7 @@
      "What's your name?"
     ],
     "answer": "What's the matter?",
-    "why_ar": "نسألو على الحالة بـ What's the matter? ولا What's wrong?"
+    "why_ar": "نسأل عن الحال بـ«What's the matter?» أو «What's wrong?»."
    },
    {
     "q_en": "Somebody ___ taken my elephant.",
@@ -459,7 +459,7 @@
      "is"
     ],
     "answer": "has",
-    "why_ar": "somebody مفرد، فمعاها has."
+    "why_ar": "somebody مفرد فيأخذ has."
    }
   ],
   "meta": {

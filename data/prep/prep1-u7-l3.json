@@ -1,0 +1,416 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.3 (Present and past). المصدر: كتاب الحصة ص55، وكتاب الواجب ص51. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l3",
+  "order": 3,
+  "code": "7.3",
+  "title_en": "Present and past",
+  "title_ar": "الحاضر والماضي — الأفعال الشاذة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 55,
+    "pdf_page": 57
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "51-52",
+    "pdf_page": [
+     51,
+     52
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يفرّق بين العادة (حاضر) والحدث اللي فات (ماضي)",
+   "يعرف أفعال شاذة: drink/drank، do/did، have/had، buy/bought، go/went، drive/drove",
+   "يسأل What does he …? / What did he …?",
+   "يكتب الفعل في الماضي ويكمّل بيه جمل"
+  ],
+  "vocabulary": [
+   {
+    "en": "drink / drank",
+    "ar_ly": "يشرب / شرب",
+    "ipa": "/drɪŋk/ /dræŋk/",
+    "example": "I drink juice. I drank some juice this morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "do / did",
+    "ar_ly": "يعمل / عمل",
+    "ipa": "/duː/ /dɪd/",
+    "example": "I do my homework. I did it yesterday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "have / had",
+    "ar_ly": "ياكل / عندو / كان",
+    "ipa": "/hæv/ /hæd/",
+    "example": "We had chicken and salad for lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "buy / bought",
+    "ar_ly": "يشري / شرا",
+    "ipa": "/baɪ/ /bɔːt/",
+    "example": "I bought a shirt last week.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "go / went",
+    "ar_ly": "يمشي / مشى",
+    "ipa": "/ɡəʊ/ /went/",
+    "example": "I went shopping in the mall.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drive / drove",
+    "ar_ly": "يسوق / ساق",
+    "ipa": "/draɪv/ /drəʊv/",
+    "example": "My father drove to work yesterday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "usually / often / sometimes",
+    "ar_ly": "عادةً / مرات هلبا / مرات",
+    "ipa": "/ˈjuːʒuəli/ /ˈɒfn/ /ˈsʌmtaɪmz/",
+    "example": "My father usually drives to work.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "the mall",
+    "ar_ly": "المول (سوق كبير)",
+    "ipa": "/ðə mɔːl/",
+    "example": "I buy clothes in the mall.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "حاضر ولا ماضي؟",
+    "explain_ar": "كلمات الحاضر: usually, often, sometimes, every evening. كلمات الماضي: yesterday, this morning, last week."
+   },
+   {
+    "point": "أفعال شاذة",
+    "explain_ar": "drink→drank، do→did، have→had، buy→bought، go→went، drive→drove. ما نزيدوش ed."
+   },
+   {
+    "point": "السؤال",
+    "explain_ar": "What does Ali drink in the morning? (حاضر) / What did he drink this morning? (ماضي)"
+   }
+  ],
+  "explain": [
+   {
+    "en": "I drink juice in the morning. I drank some juice this morning.",
+    "ar_ly": "نشرب عصير في الصباح. شربت عصير صباح اليوم.",
+    "label_ar": "لوحة 1 (كتاب الحصة ص55)"
+   },
+   {
+    "en": "I do my homework every evening. I did my homework yesterday evening.",
+    "ar_ly": "نعمل واجبي كل ليلة. عملت واجبي البارح في الليل.",
+    "label_ar": "لوحة 2 (كتاب الحصة ص55)"
+   },
+   {
+    "en": "We often have chicken and salad for lunch. We had chicken and salad for lunch yesterday.",
+    "ar_ly": "مرات هلبا نتعشّو دجاج وسلاطة. البارح تعشّينا دجاج وسلاطة.",
+    "label_ar": "لوحة 3 (كتاب الحصة ص55)"
+   },
+   {
+    "en": "I buy clothes in the mall. I bought a shirt last week.",
+    "ar_ly": "نشري هدوم من المول. شريت قميص الأسبوع اللي فات.",
+    "label_ar": "لوحة 4 (كتاب الحصة ص55)"
+   },
+   {
+    "en": "I sometimes go shopping in the supermarket. I went shopping in the mall yesterday.",
+    "ar_ly": "مرات نمشي نتسوّق في السوق الكبير. البارح مشيت نتسوّق في المول.",
+    "label_ar": "لوحة 5 (كتاب الحصة ص55)"
+   },
+   {
+    "en": "My father usually drives to work. My father drove to work yesterday.",
+    "ar_ly": "بابا عادةً يسوق للخدمة. البارح ساق للخدمة.",
+    "label_ar": "لوحة 6 (كتاب الحصة ص55)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 55,
+    "instruction": "Read about Ali.",
+    "answers_ar": "ست لوحات: كل لوحة فيها جملة بالحاضر (عادة) وجملة بالماضي (مرة وحدة). الأفعال: drink/drank، do/did، have/had، buy/bought، go/went، drive/drove.",
+    "why_ar": "ست لوحات، كل وحدة فيها حاضر (عادة) وماضي (مرة). علاش الفرق؟ لأن الحاضر يقول «كل يوم» والماضي يقول «أمس». والأفعال الشاذة: drink ← drank، buy ← bought، go ← went.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 55,
+    "instruction": "Make questions about Ali. Use the words in the box. (What drink/morning? …)",
+    "answers": [
+     {
+      "n": "drink / morning",
+      "answer": "What does Ali drink in the morning? / What did he drink this morning?",
+      "why_ar": "حاضر بـ does + فعل بلا s، وماضي بـ did + فعل بلا ed."
+     },
+     {
+      "n": "do / evening",
+      "answer": "What does Ali do every evening? / What did he do yesterday evening?",
+      "why_ar": "نفس النمط."
+     },
+     {
+      "n": "have / lunch",
+      "answer": "What does he often have for lunch? / What did he have for lunch yesterday?",
+      "why_ar": "have/had."
+     },
+     {
+      "n": "buy / mall",
+      "answer": "What does he buy in the mall? / What did he buy last week?",
+      "why_ar": "buy/bought."
+     },
+     {
+      "n": "Where / go shopping",
+      "answer": "Where does he sometimes go shopping? / Where did he go shopping yesterday?",
+      "why_ar": "Where للسؤال على المكان."
+     },
+     {
+      "n": "How / father go / work",
+      "answer": "How does his father usually go to work? / How did his father go to work yesterday?",
+      "why_ar": "How للسؤال على الطريقة (يسوق)."
+     }
+    ],
+    "why_ar": "نصنعو سؤالين لكل كلمة: What does Ali drink in the morning? (عادة) وWhat did he drink this morning? (مرة). علاش does وdid؟ لأن does للحاضر وdid للماضي، والفعل بعدهم مجرد."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 51,
+    "lesson_code": "7.3",
+    "instruction": "Write the verbs in the past tense.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "go → went",
+      "why_ar": "المثال المحلول في الكتاب."
+     },
+     {
+      "n": 2,
+      "answer": "am / is → was",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 3,
+      "answer": "drink → drank",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 4,
+      "answer": "buy → bought",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 5,
+      "answer": "have → had",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 6,
+      "answer": "drive → drove",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 7,
+      "answer": "do → did",
+      "why_ar": "شاذ."
+     }
+    ],
+    "why_ar": "نكتبو الفعل في الماضي: go ← went، drink ← drank، buy ← bought. علاش ما زدناش ed؟ لأنها أفعال شاذة، وكل واحدة عندها شكل خاص لازم تحفظو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "51-52",
+    "lesson_code": "7.3",
+    "instruction": "Complete the sentences with the verbs you wrote.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It was a hot day.",
+      "why_ar": "am/is → was."
+     },
+     {
+      "n": 2,
+      "answer": "Ali's father drove the boys to town.",
+      "why_ar": "drive → drove (صورة كرهبة)."
+     },
+     {
+      "n": 3,
+      "answer": "The boys went shopping.",
+      "why_ar": "go → went."
+     },
+     {
+      "n": 4,
+      "answer": "Ali bought a yellow shirt.",
+      "why_ar": "buy → bought."
+     },
+     {
+      "n": 5,
+      "answer": "Then they had ice creams.",
+      "why_ar": "have → had."
+     },
+     {
+      "n": 6,
+      "answer": "They also drank cold orange juice.",
+      "why_ar": "drink → drank."
+     },
+     {
+      "n": 7,
+      "answer": "In the evening, Ali did his homework.",
+      "why_ar": "do → did."
+     }
+    ],
+    "why_ar": "نكمّلو الجمل بنفس الأفعال: It was a hot day، Ali bought a yellow shirt. علاش was؟ لأن be في الماضي was/were، والباقي أفعال شاذة من تمرين A."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 52,
+    "lesson_code": "7.3",
+    "instruction": "Now use four of the verbs to write your own sentences.",
+    "answers_ar": "تمرين حر. نموذج: I went to the market yesterday. / I bought some bread. / I had lunch at home. / I did my homework in the evening.",
+    "why_ar": "نكتبو أربع جمل بأفعال من القائمة: I went to the market yesterday. علاش yesterday؟ لأن الفعل في الماضي يحتاج وقت في الماضي باش المعنى يوضح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l3-img1",
+    "path": "prep1/u7/images/prep1-u7-l3-cb-a.jpg",
+    "caption_ar": "اللوحات الست — حاضر وماضي (كتاب الحصة ص55)",
+    "w": 800,
+    "h": 1011,
+    "bytes": 123944
+   },
+   {
+    "id": "prep1-u7-l3-img2",
+    "path": "prep1/u7/images/prep1-u7-l3-cb-b.jpg",
+    "caption_ar": "تمرين B — كوّن الأسئلة (كتاب الحصة ص55)",
+    "w": 800,
+    "h": 427,
+    "bytes": 31282
+   },
+   {
+    "id": "prep1-u7-l3-img3",
+    "path": "prep1/u7/images/prep1-u7-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — الأفعال في الماضي (كتاب الواجب ص51)",
+    "w": 800,
+    "h": 462,
+    "bytes": 18897
+   },
+   {
+    "id": "prep1-u7-l3-img4",
+    "path": "prep1/u7/images/prep1-u7-l3-wb-b.jpg",
+    "caption_ar": "تمرين B — كمّل الجمل (كتاب الواجب ص51)",
+    "w": 800,
+    "h": 360,
+    "bytes": 18960
+   },
+   {
+    "id": "prep1-u7-l3-img5",
+    "path": "prep1/u7/images/prep1-u7-l3-wb-b2.jpg",
+    "caption_ar": "تمرين B — بنود 2–7 (كتاب الواجب ص52)",
+    "w": 800,
+    "h": 708,
+    "bytes": 40940
+   },
+   {
+    "id": "prep1-u7-l3-img6",
+    "path": "prep1/u7/images/prep1-u7-l3-wb-c.jpg",
+    "caption_ar": "تمرين C — اكتب أربع جمل (كتاب الواجب ص52)",
+    "w": 800,
+    "h": 317,
+    "bytes": 19922
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "buy → ___",
+    "options": [
+     "bought",
+     "buyed",
+     "buied"
+    ],
+    "answer": "bought",
+    "why_ar": "شاذ."
+   },
+   {
+    "q_en": "What ___ Ali drink in the morning?",
+    "options": [
+     "does",
+     "did",
+     "do"
+    ],
+    "answer": "does",
+    "why_ar": "حاضر + هو → does."
+   },
+   {
+    "q_en": "My father ___ to work yesterday.",
+    "options": [
+     "drove",
+     "drives",
+     "drive"
+    ],
+    "answer": "drove",
+    "why_ar": "yesterday → ماضي."
+   },
+   {
+    "q_en": "go → ___",
+    "options": [
+     "went",
+     "goed",
+     "gone"
+    ],
+    "answer": "went",
+    "why_ar": "شاذ."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.3 واجب B بند 1: الصورة (شمس) تحدد was؛ باقي البنود محلولة من صور ص52."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص55 كصورة (1 يناير 2027).",
+   "workbook_answers — ص51؛ الأفعال الشاذة متأكدة."
+  ]
+ }
+}

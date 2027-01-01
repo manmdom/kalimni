@@ -1,0 +1,386 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الرابع في الوحدة 7: نصّ على تلوّث الأنهار في إفريقيا، مطابقة الفقرات بالمواضيع، معاني الكلمات من التعريفات، وواجب صفحة 82.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l4",
+  "order": 4,
+  "code": "7.4",
+  "title_en": "Please keep the rivers clean!",
+  "title_ar": "خلّيو الأنهار نقيّة!",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "86",
+    "pdf_page": "87"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "82",
+    "pdf_page": "83"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة (86) وتمرين واجب في ص82. مفتاح الأجوبة في كتاب المعلّم ص140."
+  },
+  "objectives_ar": [
+   "يقرا نصّ على الميّة والتلوّث في إفريقيا ويطابق كل فقرة بموضوعها",
+   "يحدّد ضرر التلوّث الثلاثة: المواطن، الأنهار، والصحّة",
+   "يستخرج معاني كلمات جديدة من التعريفات: volunteer، pollute، litter، habitats",
+   "يعطي حلول لتنظيف الأنهار بترتيب منطقي",
+   "يفهم المبني للمجهول are polluted و is destroyed",
+   "يعبّر على مسؤوليته الشخصية في النضافة"
+  ],
+  "vocabulary": [
+   {
+    "en": "river",
+    "ar_ly": "نهر",
+    "ipa": "/ˈrɪvə(r)/",
+    "example": "The river water must be safe for drinking, fishing, swimming and boating.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sewage",
+    "ar_ly": "مجرى الصرف، ميّة الوسخ",
+    "ipa": "/ˈsuːɪdʒ/",
+    "example": "Many rivers are polluted with sewage.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rubbish",
+    "ar_ly": "زبالة",
+    "ipa": "/ˈrʌbɪʃ/",
+    "example": "We can have teams of volunteers to pick up the rubbish along the banks.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "industrial waste",
+    "ar_ly": "نفايات المصانع",
+    "ipa": "/ɪnˈdʌstriəl weɪst/",
+    "example": "Many rivers are polluted with sewage, rubbish and industrial waste.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "destroy",
+    "ar_ly": "يخرّب، يدمّر",
+    "ipa": "/dɪˈstrɔɪ/",
+    "example": "This destroys the natural habitats of the wildlife.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "habitat",
+    "ar_ly": "موطن، مكان عيش الحيوان",
+    "ipa": "/ˈhæbɪtæt/",
+    "example": "The natural habitats of the wildlife are destroyed by waste.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "damage",
+    "ar_ly": "ضرر، يضرّ",
+    "ipa": "/ˈdæmɪdʒ/",
+    "example": "It also causes huge damage to health.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "litter",
+    "ar_ly": "يرمي الزبالة",
+    "ipa": "/ˈlɪtə(r)/",
+    "example": "Do not litter the river banks.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "volunteer",
+    "ar_ly": "متطوّع",
+    "ipa": "/ˌvɒlənˈtɪə(r)/",
+    "example": "Many volunteers came to clean up the river.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "power station",
+    "ar_ly": "محطّة كهرباء",
+    "ipa": "/ˈpaʊə(r) ˌsteɪʃn/",
+    "example": "Waste comes from factories, hospitals and power stations.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "factory",
+    "ar_ly": "مصنع",
+    "ipa": "/ˈfækt(ə)ri/",
+    "example": "A factory can put its waste into the river.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "solution",
+    "ar_ly": "حلّ",
+    "ipa": "/səˈluːʃn/",
+    "example": "Remember, you are the solution to water pollution.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المبني للمجهول are polluted و is destroyed",
+    "explain_ar": "النصّ يحكي على النهر، موش على اللي يلوّثو: «Many rivers are polluted with sewage»، «This destroys the natural habitats» و«the natural habitats are destroyed». الشكل: اسم + is/are + التصريف الثالث. نستعملوه وقتاش اللي مهم هو الحاجة اللي صارلها، موش الفاعل."
+   },
+   {
+    "point": "if + مضارع, will + فعل",
+    "explain_ar": "الشرط والنتيجة: «The river will clean itself if we stop littering». و«If we want to have clean rivers and oceans, we must have clean minds». بعد if نستعملو المضارع البسيط، والنتيجة بـ will ولا must ولا can. ما نقولوش if we will stop."
+   },
+   {
+    "point": "must و should في النصّ",
+    "explain_ar": "النصّ يعطي حلول بإلزام: «First, we must stop littering»، «we must have clean minds». و«everyone should do something to keep the rivers clean» نصيحة للجميع. must على اللي لازم، should على اللي خير لو صار."
+   },
+   {
+    "point": "can للإمكان والقدرة",
+    "explain_ar": "«We can make our rivers safer»، «We can have teams of volunteers»، «People can force their government». can معناها نقدر ولا ممكن، والفعل بعدها بلا to وبلا s."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Matching paragraphs to topics.",
+    "ar_ly": "النصّ أربع فقرات، وكل فقرة عندها موضوع. الفقرة 1 تحكي على الميّة في إفريقيا (أنهار كبيرة بس ميّة شرب قليلة وسمك أقل). الفقرة 2 على التلوّث في الأنهار (صرف، زبالة، نفايات مصانع). الفقرة 3 على اللي لازم يتعمل. الفقرة 4 على الحلّ. أول جملة في كل فقرة هي الجملة اللي تعطينا الموضوع، ولهذا نبداو بيها.",
+    "label_ar": "مطابقة الفقرة بالموضوع"
+   },
+   {
+    "en": "Three effects of water pollution.",
+    "ar_ly": "التلوّث يخرّب مواطن الحيوانات البرية، يضرّ الأنهار الجميلة، ويسبّب ضرر كبير للصحّة. الفقرة 2 تعطينا الثلاثة في جملتين: «This destroys the natural habitats of the wildlife and damages our beautiful rivers. It also causes huge damage to health».",
+    "label_ar": "ضرر التلوّث"
+   },
+   {
+    "en": "What needs to be done.",
+    "ar_ly": "الفقرة 3 تعطي خطة: نوقّفو رمي الزبالة، نعملو فرق متطوّعين ينقّو الضفاف، ونقودو حملات تنظيف، والناس تقدر تجبر الحكومة توقّف الصرف ونفايات المصانع. لاحظ الترتيب: الأول الحاجة اللي في يدنا (الزبالة)، وبعدها الحاجة اللي تحتاج سلطة (الحكومة).",
+    "label_ar": "شنو لازم يتعمل"
+   },
+   {
+    "en": "Finding word meanings from definitions.",
+    "ar_ly": "تمرين B يعطينا تعريف ونقلّبو على الكلمة في النصّ: شخص يخدم بلا خلاص هو volunteer، تزيد حوايج مضرة للميّة هو pollute، ترمي زبالة هو litter، والأماكن اللي تعيش فيها الحيوانات هي habitats. الطريقة: نقراو التعريف، نشوفو نوع الكلمة (اسم ولا فعل)، ونقلّبو في النصّ على الكلمة اللي تعطي نفس المعنى.",
+    "label_ar": "معاني الكلمات من التعريف"
+   },
+   {
+    "en": "The solution starts with people.",
+    "ar_ly": "الفقرة 4 تقول «you are the solution to water pollution»، يعني الحلّ يبدا من الفرد: كان كل واحد وقّف يرمي الزبالة، النهر ينقّي روحو. «If we want to have clean rivers and oceans, we must have clean minds» معناها النضافة تبدا من العقل والسلوك قبل الميّة.",
+    "label_ar": "الحلّ يبدا منّا"
+   },
+   {
+    "en": "Reading a long text for detail.",
+    "ar_ly": "النصّ طويل وفيه كلمات جديدة. ما نترجمش كل كلمة: نقراو الجملة كاملة، ونفهمو الكلمة من اللي حواليها. مثلاً «industrial waste» نفهموها من «factories» في نفس الجملة، و«banks» هنا معناها ضفاف النهر موش البنوك.",
+    "label_ar": "قراية نصّ طويل"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "86",
+    "audio_needed": false,
+    "instruction": "Read the text and match the paragraphs to these topics. (a What needs to be done, b Water in Africa, c The solution, d Water pollution in rivers)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b Water in Africa",
+      "why_ar": "b Water in Africa: الفقرة الأولى تحكي على الميّة في إفريقيا وقلّتها."
+     },
+     {
+      "n": 2,
+      "answer": "d Water pollution in rivers",
+      "why_ar": "d Water pollution in rivers: الفقرة الثانية على التلوّث في الأنهار."
+     },
+     {
+      "n": 3,
+      "answer": "a What needs to be done",
+      "why_ar": "a What needs to be done: الفقرة الثالثة على اللي لازم يتدار."
+     },
+     {
+      "n": 4,
+      "answer": "c The solution",
+      "why_ar": "c The solution: الفقرة الرابعة على الحل."
+     }
+    ],
+    "verify_note_ar": "المفتاح مطبوع في كتاب المعلّم ص140: 1 b، 2 d، 3 a، 4 c.",
+    "why_ar": "المطلوب: توصّل كل فقرة بموضوعها. الطريقة: أول جملة في الفقرة تقول الموضوع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "86",
+    "audio_needed": false,
+    "instruction": "Find words in the text that match these definitions. 1 a person who does a job without pay 2 to add harmful things to water, etc. 3 to drop rubbish 4 places where animals live",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "volunteer",
+      "why_ar": "volunteer: واحد يتطوّع يخدم بلا فلوس، والدليل الجملة اللي فيها help بلا مقابل."
+     },
+     {
+      "n": 2,
+      "answer": "pollute",
+      "why_ar": "pollute: يلوّث، والدليل «sewage and chemicals» اللي تدخل في الميّة."
+     },
+     {
+      "n": 3,
+      "answer": "litter",
+      "why_ar": "litter: الزبالة اللي تتكب في الشارع، والدليل cans وplastic bags."
+     },
+     {
+      "n": 4,
+      "answer": "habitats",
+      "why_ar": "habitats: الأماكن اللي تعيش فيها الحيوانات، والدليل wildlife."
+     }
+    ],
+    "verify_note_ar": "المفتاح مطبوع في كتاب المعلّم ص140.",
+    "why_ar": "المطلوب: تلقى الكلمة من تعريفها. الطريقة: volunteer، pollute، litter، habitats كل وحدة عندها تعريف."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "86",
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 82 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A on page 82.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص82. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص86.",
+    "why_ar": "التمرين يحوّل للواجب ص82."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "82",
+    "lesson_code": "7.4",
+    "audio_needed": false,
+    "instruction": "Read the text on page 86 of your Course Book and answer these questions. Write short answers. 1 Name three negative effects of water pollution. 2 Name two things that can be done to clean up rivers. 3 Name two activities people can enjoy in clean rivers. 4 Which three buildings create sewage and waste in the rivers?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It destroys wildlife habitats, damages the rivers and damages health.",
+      "why_ar": "النص يقول إن التلوّث يخرّب أماكن الحيوانات، ويضرّ الأنهار، ويضرّ صحة الناس."
+     },
+     {
+      "n": 2,
+      "answer": "Stop littering, and force the government to stop sewage and waste from factories.",
+      "why_ar": "الحلول: نوقفو الزبالة، ونجبرو الحكومة توقّف المجاري والكيماويات."
+     },
+     {
+      "n": 3,
+      "answer": "Fishing and swimming.",
+      "why_ar": "الناس كانو يستعملو النهر في الصيد والسباحة، وهذا اللي خسروه."
+     },
+     {
+      "n": 4,
+      "answer": "Factories, hospitals and power stations.",
+      "why_ar": "المصانع والسبيطارات ومحطات الكهرباء هي اللي ترمي في الميّة."
+     }
+    ],
+    "verify_note_ar": "أجوبة ممكنة مطبوعة في كتاب المعلّم ص140. صورة صفحة 82 كاملة موجودة في الدرس 5 لأن نصّ التمارين فيها مشترك بين الدرسين.",
+    "why_ar": "المطلوب: تجاوب على أسئلة على النص. الطريقة: نقرا السؤال ونقلّبو على الجملة في النص."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l4-img1",
+    "path": "prep3/u7/images/prep3-u7-l4-img1.jpg",
+    "caption_ar": "صفحة 86 كاملة من كتاب الحصة: نصّ «Please keep the rivers clean» بأربع فقرات، صورة العاملين في النهر، تمرين المطابقة A، وتعريفات الكلمات B",
+    "w": 800,
+    "h": 1076,
+    "bytes": 106402
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "86",
+   "note_ar": "نص القراية هو نصّ «Please keep the rivers clean» في ص86.",
+   "method_ar": "mp3 للنصّ بأربع فقرات، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Many countries in Africa, despite the large rivers, are unable to provide drinking water for most of their people. In addition, there are a lot fewer fish than there were before.",
+    "Many rivers are polluted with sewage, rubbish and industrial waste. Millions of tons of waste go into the rivers and streams every year. This destroys the natural habitats of the wildlife and damages our beautiful rivers. It also causes huge damage to health.",
+    "The river water must be safe for drinking, fishing, swimming and boating. We can make our rivers safer and healthier for wildlife and people. In fact, everyone should do something to keep the rivers clean. First, we must stop littering. We can have teams of volunteers to pick up the rubbish along the banks. The river will clean itself if we stop littering. Then, we can also lead river clean-up efforts. People can force their government to do something to stop sewage and waste.",
+    "Remember, you are the solution to water pollution. If we want to have clean rivers and oceans, we must have clean minds."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Which paragraph is about water in Africa?",
+    "options": [
+     "Paragraph 1",
+     "Paragraph 2",
+     "Paragraph 4"
+    ],
+    "answer": "Paragraph 1",
+    "why_ar": "كتاب المعلّم ص140: 1 b."
+   },
+   {
+    "q_en": "What does water pollution destroy?",
+    "options": [
+     "the natural habitats of the wildlife",
+     "the factories",
+     "the government"
+    ],
+    "answer": "the natural habitats of the wildlife",
+    "why_ar": "الفقرة 2 في ص86."
+   },
+   {
+    "q_en": "Who can pick up the rubbish along the banks?",
+    "options": [
+     "teams of volunteers",
+     "the government only",
+     "the factories"
+    ],
+    "answer": "teams of volunteers",
+    "why_ar": "الفقرة 3: We can have teams of volunteers."
+   },
+   {
+    "q_en": "Which three buildings create sewage and waste?",
+    "options": [
+     "factories, hospitals and power stations",
+     "schools, shops and parks",
+     "rivers, streams and oceans"
+    ],
+    "answer": "factories, hospitals and power stations",
+    "why_ar": "كتاب المعلّم ص140، جواب 4."
+   },
+   {
+    "q_en": "What does 'you are the solution' mean?",
+    "options": [
+     "every person must change their behaviour",
+     "the government will solve everything",
+     "the river cleans itself alone"
+    ],
+    "answer": "every person must change their behaviour",
+    "why_ar": "الفقرة 4: If we want clean rivers, we must have clean minds."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "مفتاح الدرس مطبوع في كتاب المعلّم ص140 وقابلناه. ما فماش سماع في هذا الدرس. تمرين الواجب A أجوبته «possible answers» في المفتاح، فبعض الأجوبة الصحيحة من النصّ مقبولة حتى كانت بصياغة مختلفة."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: مطابقة الفقرة بالموضوع، ضرر التلوّث، الخطة، معاني الكلمات، الحلّ من الفرد، وقراية نصّ طويل.",
+   "شرح المبني للمجهول والشرط if مع will من نصّ الدرس."
+  ]
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.5 (What happened when Ali was two?). المصدر: كتاب الحصة ص81، وكتاب الواجب ص78. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l5",
+  "order": 5,
+  "code": "10.5",
+  "title_en": "What happened when Ali was two?",
+  "title_ar": "شنو صار لما كان علي عندو سنتين؟ — الماضي",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 81,
+    "pdf_page": 83
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 78,
+    "pdf_page": 78
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يحكي على الماضي: was born · moved house · started school · got a bike · fell off",
+   "يستعمل When + ماضي: When I was two, my brother was born.",
+   "يسأل What happened when …? ويجاوب",
+   "يسمع قصّة ويعرف العمر اللي صار فيه كل حدث"
+  ],
+  "vocabulary": [
+   {
+    "en": "born",
+    "ar_ly": "تولّد",
+    "ipa": "/bɔːn/",
+    "example": "my brother Khaled was born",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "move house",
+    "ar_ly": "يبدّل الدار",
+    "ipa": "/muːv haʊs/",
+    "example": "When I was seven, we moved house.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fall off",
+    "ar_ly": "يطيح من",
+    "ipa": "/fɔːl ɒf/",
+    "example": "I fell off it and hurt my arm.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hurt",
+    "ar_ly": "يجرح / يوجّع",
+    "ipa": "/hɜːt/",
+    "example": "I hurt my arm.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "remember",
+    "ar_ly": "يتفكّر",
+    "ipa": "/rɪˈmembə/",
+    "example": "What do you remember?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "start school",
+    "ar_ly": "يبدا المدرسة",
+    "ipa": "/stɑːt skuːl/",
+    "example": "I started school when I was six.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bike",
+    "ar_ly": "بيسكليت",
+    "ipa": "/baɪk/",
+    "example": "I got a bike when I was eight.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "life",
+    "ar_ly": "حياة",
+    "ipa": "/laɪf/",
+    "example": "I'm writing about my life.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "happen",
+    "ar_ly": "يصير",
+    "ipa": "/ˈhæpən/",
+    "example": "What happened next?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "was born",
+    "explain_ar": "My brother Khaled was born = خويا خالد تولّد. نستعملو was born مع المولود."
+   },
+   {
+    "point": "When + ماضي",
+    "explain_ar": "When I was two, my brother Khaled was born. — When تربط زوز أفكار، والجزءين في الماضي."
+   },
+   {
+    "point": "أفعال الماضي",
+    "explain_ar": "start → started · move → moved · get → got · fall → fell · hurt → hurt (ما تتبدّلش)."
+   },
+   {
+    "point": "السؤال بـ Did",
+    "explain_ar": "Did you like school? — Yes, I did. · Were you happy? — No, I wasn't. (was/were ما ياخدوش did)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What are you writing, Ali? — I'm writing about my life.",
+    "ar_ly": "شنو تكتب، علي؟ — نكتب على حياتي.",
+    "label_ar": "الحوار (ص81)"
+   },
+   {
+    "en": "When I was two, my brother Khaled was born.",
+    "ar_ly": "لما كان عمري سنتين، تولّد خويا خالد.",
+    "label_ar": "الحوار (ص81)"
+   },
+   {
+    "en": "I started school when I was six.",
+    "ar_ly": "بديت المدرسة لما كان عمري ست سنين.",
+    "label_ar": "الحوار (ص81)"
+   },
+   {
+    "en": "When I was seven, we moved house.",
+    "ar_ly": "لما كان عمري سبع سنين، بدّلنا الدار.",
+    "label_ar": "الحوار (ص81)"
+   },
+   {
+    "en": "I got a bike when I was eight. When I was nine, I fell off it and hurt my arm.",
+    "ar_ly": "جبت بيسكليت لما كان عمري ثمان سنين. ولما كان عمري تسع سنين، طحت منّها وجرحت ذراعي.",
+    "label_ar": "الحوار (ص81)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 81,
+    "instruction": "Say the words. Practise the correct pronunciation.",
+    "answers_ar": "is / was born · move / moved house · fall / fell off",
+    "why_ar": "ثلاث تعبيرات: was born (تولّد)، moved house (بدّل دار)، fell off (طاح من). علاش نتعلموهم؟ لأنهم يتكررو في حكاية حياة علي.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 81,
+    "instruction": "Listen and follow the conversation.",
+    "answers_ar": "الحوار مطبوع كامل في الصفحة: علي يحكي على حياته — تولّد خوه خالد وهو عندو سنتين، بدا المدرسة وهو عندو ستة، بدّل الدار وهو عندو سبعة، جاب بيسكليت وهو عندو ثمانية، وطح منها وجرح ذراعو وهو عندو تسعة.",
+    "why_ar": "الحوار: علي يحكي حياته من عمر سنتين لين تسعة. علاش بالعمر؟ لأن كل حدث مربوط بعمر، والعمر هو اللي يرتّب.",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي مش متوفر معانا. الحوار مطبوع كامل في نفس الصفحة، فما فيهوش تخمين."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 81,
+    "instruction": "Ask and answer questions about Ali.",
+    "answers_ar": "What happened when Ali was two? — His brother Khaled was born. · When Ali was six? — He started school. · When he was seven? — He moved house. · When he was eight? — He got a bike. · When he was nine? — He fell off his bike and hurt his arm.",
+    "why_ar": "نسألو: What happened when Ali was two? — His brother was born. علاش was؟ لأن السؤال في الماضي، والجواب في الماضي.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 78,
+    "lesson_code": "10.5",
+    "instruction": "Complete the sentences about Ali's life. (CB page 81)",
+    "answers_ar": "1 When Ali was two, his brother Khalid was born. · 2 When he was six, he started school. · 3 When he was seven, he moved house. · 4 When he was eight, he got a bike. · 5 When he was nine, he fell off it and hurt his arm.",
+    "why_ar": "نكمّلو الجمل: When Ali was two, his brother Khalid was born. علاش was born؟ لأنها صيغة ثابتة للميلاد، ما نقولوش borned.",
+    "audio_needed": false,
+    "verify_note_ar": "الأعمار كلها من التابسكريبت المطبوع: كتاب الواجب — Tapescript، Cassette section 54، ص89: «My brother Khalid was born when I was two» · «I started school when I was six» · «When I was seven, we moved house» · «I got a bike when I was eight» · «When I was nine, I fell off it and hurt my arm»."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 78,
+    "lesson_code": "10.5",
+    "instruction": "Listen to Fatima and write the ages.",
+    "answers_ar": "sister was born 3 (معطى) · started school 6 · moved to a flat 4 · moved to a house 7 · brother was born 6 · got a camera 9",
+    "why_ar": "سماع: نسمع فاطمة ونكتب الأعمار. علاش ما نخمّنوش؟ لأن الأعمار في الصوت مش في الصفحة.",
+    "audio_needed": true,
+    "verify_note_ar": "الأعمار من التابسكريبت المطبوع: كتاب الواجب — Tapescript، Cassette section 55، ص89: «when I was three I remember my sister was born» · «when I was four I remember we moved» (لشقة) · «He was born when I was six» (الأخ) · «I started school when I was six» · «we moved just after that. I was seven» (لبيت) · «when I was nine I got my first camera»."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l5-img1",
+    "path": "prep1/u10/images/prep1-u10-l5-cb-a.jpg",
+    "caption_ar": "تمرين A — كلمات مع الصور: is / was born · move / moved house · fall / fell off (كتاب الحصة ص81)",
+    "w": 800,
+    "h": 856,
+    "bytes": 105570
+   },
+   {
+    "id": "prep1-u10-l5-img2",
+    "path": "prep1/u10/images/prep1-u10-l5-cb-b.jpg",
+    "caption_ar": "تمرين B — حوار علي على حياته + قاعدة When (كتاب الحصة ص81)",
+    "w": 800,
+    "h": 575,
+    "bytes": 69436
+   },
+   {
+    "id": "prep1-u10-l5-img3",
+    "path": "prep1/u10/images/prep1-u10-l5-cb-c.jpg",
+    "caption_ar": "تمرين C — نسألو ونجاوبو على علي (كتاب الحصة ص81)",
+    "w": 800,
+    "h": 293,
+    "bytes": 30586
+   },
+   {
+    "id": "prep1-u10-l5-img4",
+    "path": "prep1/u10/images/prep1-u10-l5-wb-a.jpg",
+    "caption_ar": "تمرين A — نكمّلو الجمل على حياة علي (كتاب الواجب ص78)",
+    "w": 800,
+    "h": 640,
+    "bytes": 40506
+   },
+   {
+    "id": "prep1-u10-l5-img5",
+    "path": "prep1/u10/images/prep1-u10-l5-wb-b.jpg",
+    "caption_ar": "تمرين B — نسمعو لفاتمة ونكتبو الأعمار (كتاب الواجب ص78)",
+    "w": 800,
+    "h": 443,
+    "bytes": 23730
+   },
+   {
+    "id": "prep1-u10-l5-img6",
+    "path": "prep1/u10/images/prep1-u10-l5-wb-c.jpg",
+    "caption_ar": "تمرين B — خانات الأعمار اللي نكتبو فيها (كتاب الواجب ص78)",
+    "w": 800,
+    "h": 445,
+    "bytes": 30478
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "When Ali was two, his brother Khaled ___.",
+    "options": "was born|born|is born",
+    "answer": "was born",
+    "why_ar": "الماضي من «يتولّد» = was born."
+   },
+   {
+    "q_en": "I ___ off my bike and hurt my arm.",
+    "options": "fall|fell|falled",
+    "answer": "fell",
+    "why_ar": "الماضي من fall = fell."
+   },
+   {
+    "q_en": "___ I was seven, we moved house.",
+    "options": "When|What|Where",
+    "answer": "When",
+    "why_ar": "When تربط الزمن بالحدث."
+   },
+   {
+    "q_en": "Did you like school? — Yes, I ___.",
+    "options": "did|do|was",
+    "answer": "did",
+    "why_ar": "الجواب على Did يكون بـ did."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.5 CB B وWB B — تمرين سماع بلا ملف صوتي معانا. الحوار مطبوع في ص81، وأعمار فاطمة من نصّ السماع المطبوع في كتاب الواجب (Tapescript، قسم 55)."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص81 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص78 + نصّ السماع المطبوع في آخر كتاب الواجب."
+  ],
+  "lesson_id": "prep1-u10-l5"
+ }
+}

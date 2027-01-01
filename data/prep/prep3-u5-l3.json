@@ -1,0 +1,568 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.3 (Working Out Meanings). المصدر: كتاب الحصة ص59، كتاب الواجب ص52–54، ومفتاح كتاب المعلّم ص94–96. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l3",
+  "order": 3,
+  "code": "5.3",
+  "title_en": "Working Out Meanings",
+  "title_ar": "كيفاش تطلّع معنى الكلمة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "59",
+    "pdf_page": "60"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "52–54",
+    "pdf_page": "53–55"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. تمرين الواجب A في النصف السفلي من ص52، وتمارين B وC وD في ص53، وتمرين E في ص54. مفتاح الأجوبة في كتاب المعلّم ص94–96."
+  },
+  "objectives_ar": [
+   "يفهم مكوّنات مدخل القاموس: الكلمة، نوعها، ومعانيها المرقّمة",
+   "يرتّب كلمات حسب الترتيب الأبجدي",
+   "يفكّ الاختصارات: n. v. adj. adv. pron. prep. conj.",
+   "يحلّل جملة ويحدّد نوع كل كلمة فيها",
+   "يطلّع معنى كلمة جديدة من السياق بلا قاموس (chesterfield, depressed, galloped, cautious)"
+  ],
+  "vocabulary": [
+   {
+    "en": "abbreviation",
+    "ar_ly": "اختصار",
+    "ipa": "/əˌbriːviˈeɪʃ(ə)n/",
+    "example": "Tip 2: It is also important to know the meanings of the abbreviations below.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "adjective",
+    "ar_ly": "صفة",
+    "ipa": "/ˈædʒɪktɪv/",
+    "example": "adj. is short for adjective.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "adverb",
+    "ar_ly": "حال (كلمة توصف الفعل)",
+    "ipa": "/ˈædvɜːb/",
+    "example": "adv. is short for adverb.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "pronoun",
+    "ar_ly": "ضمير (he, she, it, we, they)",
+    "ipa": "/ˈprəʊnaʊn/",
+    "example": "pron. is short for pronoun.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "alphabetical order",
+    "ar_ly": "الترتيب الأبجدي (من A لـZ)",
+    "ipa": "/ˌælfəˈbetɪk(ə)l ˈɔːdə/",
+    "example": "All the words in a dictionary are in alphabetical order.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "definition",
+    "ar_ly": "تعريف الكلمة، معناها في القاموس",
+    "ipa": "/ˌdefɪˈnɪʃ(ə)n/",
+    "example": "A dictionary gives the definition of a word.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "meaning",
+    "ar_ly": "معنى",
+    "ipa": "/ˈmiːnɪŋ/",
+    "example": "A word can have more than one meaning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "work out",
+    "ar_ly": "تطلّع، تفهم حاجة بالتفكير",
+    "ipa": "/wɜːk aʊt/",
+    "example": "You can work out the meaning of a new word from the sentence.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "entry",
+    "ar_ly": "مدخل في القاموس (الكلمة ومعناها)",
+    "ipa": "/ˈentri/",
+    "example": "The word bank has six meanings in this dictionary entry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "part of speech",
+    "ar_ly": "نوع الكلمة في الجملة (اسم، فعل، صفة...)",
+    "ipa": "/pɑːt əv spiːtʃ/",
+    "example": "What part of speech is each word?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "noun",
+    "ar_ly": "اسم (كلمة تعني شخص ولا حاجة ولا مكان)",
+    "ipa": "/naʊn/",
+    "example": "Nouns are the names of people or things.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "verb",
+    "ar_ly": "فعل (كلمة تدلّ على عمل ولا حالة)",
+    "ipa": "/vɜːb/",
+    "example": "Verbs tell us about a state or an action.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "preposition",
+    "ar_ly": "حرف جر (in, at, on, under, by...)",
+    "ipa": "/ˌprepəˈzɪʃ(ə)n/",
+    "example": "There are many kinds of preposition, for example to, at, on and in.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "conjunction",
+    "ar_ly": "حرف ربط (and, but, so, or, when)",
+    "ipa": "/kənˈdʒʌŋkʃ(ə)n/",
+    "example": "And, so, but and when are conjunctions.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "possible",
+    "ar_ly": "ممكن، معقول",
+    "ipa": "/ˈpɒsəb(ə)l/",
+    "example": "It is possible that a chesterfield is a kind of plant.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "impossible",
+    "ar_ly": "مستحيل، ما ينفعش",
+    "ipa": "/ɪmˈpɒsəb(ə)l/",
+    "example": "A cat is impossible as the meaning of chesterfield.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "comb",
+    "ar_ly": "مشط (اسم)، يمشّط (فعل)",
+    "ipa": "/kəʊm/",
+    "example": "A comb is a thing with teeth used to keep your hair tidy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chesterfield",
+    "ar_ly": "كنبة، صوفا (قطعة أثاث)",
+    "ipa": "/ˈtʃestəfiːld/",
+    "example": "We have a green chesterfield that is very comfortable to sit on.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "depressed",
+    "ar_ly": "مكتئب، حزين وحالو حالة",
+    "ipa": "/dɪˈprest/",
+    "example": "Noora was depressed because her best friend was in hospital.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "galloped",
+    "ar_ly": "جرى بسرعة (الحصان)، انطلق",
+    "ipa": "/ˈɡæləpt/",
+    "example": "Jamal galloped along the street and was the first to reach home.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cautious",
+    "ar_ly": "حذر، متعقّل ومحتاط",
+    "ipa": "/ˈkɔːʃəs/",
+    "example": "Nadia is a cautious girl. She always looks left and right before crossing the street.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أنواع الكلمات (parts of speech)",
+    "explain_ar": "كل كلمة في الجملة عندها نوع: اسم (n.)، فعل (v.)، صفة (adj.) توصف الاسم، حال (adv.) توصف الفعل، ضمير (pron.) ينوب على الاسم، حرف جر (prep.)، حرف ربط (conj.) يوصل جملتين ولا كلمتين."
+   },
+   {
+    "point": "الترتيب الأبجدي في القاموس",
+    "explain_ar": "كلمات القاموس مرتّبة أبجدياً حرف بحرف. لما تقلّب على كلمة، قارن الحرف الأول، وإذا تساوى الحرف الأول شوف الثاني، وهكذا. مثال: bank قبل bank holiday، وbig قبل black لأن i قبل l."
+   },
+   {
+    "point": "الكلمة عندها أكثر من معنى",
+    "explain_ar": "الكلمة تقدر تكون عندها بزّاف معاني، وكل معنى مرقّم في القاموس. لازم تختار المعنى اللي يناسب الجملة: bank في «He sat on the grassy bank» هي الأرض اللي على طرف النهر، وماهيش البنك."
+   },
+   {
+    "point": "تطلّع المعنى من السياق",
+    "explain_ar": "ما تحتاجش دايماً قاموس. شوف الكلمات اللي في نفس الجملة: «We have a green chesterfield that is very comfortable to sit on» — green وcomfortable to sit on يقولولك إنها قطعة أثاث."
+   },
+   {
+    "point": "الاسم مقابل الفعل في نفس الكلمة",
+    "explain_ar": "بزّاف كلمات تخدم اسم وفعل: comb (مشط / يمشّط)، bank (بنك / يحطّ فلوس في البنك)، work out (تحسب / تطلّع معنى). النوع يتحدّد من مكان الكلمة في الجملة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "We need dictionaries to find the meanings of words and to check their spelling.",
+    "ar_ly": "نحتاجو القواميس باش نلقاو معاني الكلمات ونصحّحو الكتابة.",
+    "label_ar": "المقدمة — علاش القاموس"
+   },
+   {
+    "en": "Tip 1: All the words in a dictionary are in alphabetical order. To find a word quickly, you need to know the alphabet very well.",
+    "ar_ly": "النصيحة 1: كلمات القاموس كلها مرتّبة أبجدياً، فباش تلقى الكلمة بسرعة لازم تعرف الحروف الأبجدية مليح.",
+    "label_ar": "النصيحة 1 — الترتيب الأبجدي"
+   },
+   {
+    "en": "Tip 2: It is also important to know the meanings of the abbreviations below: (n.) (v.) (adj.) (adv.) (pron.) (prep.) (conj.)",
+    "ar_ly": "النصيحة 2: لازم تعرف معاني الاختصارات: n. اسم، v. فعل، adj. صفة، adv. حال، pron. ضمير، prep. حرف جر، conj. حرف ربط.",
+    "label_ar": "النصيحة 2 — الاختصارات"
+   },
+   {
+    "en": "Tip 3: A word can have more than one meaning, and you will find all of them in a dictionary. It is important to choose the correct meaning.",
+    "ar_ly": "النصيحة 3: الكلمة تقدر يكون عندها أكثر من معنى، وتلقى كلهم في القاموس. المهم تختار المعنى الصحيح اللي يناسب الجملة.",
+    "label_ar": "النصيحة 3 — أكثر من معنى"
+   },
+   {
+    "en": "Sometimes you don't need a dictionary. You can work out the meanings of a word by looking for clues in the same sentence or in other sentences.",
+    "ar_ly": "بعض المرات ما تحتاجش قاموس: تقدر تطلّع معنى الكلمة من الإشارات اللي في نفس الجملة ولا في الجمل اللي قبلها وبعدها.",
+    "label_ar": "نصيحة القراية — تطلّع المعنى من السياق"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "59",
+    "audio_needed": false,
+    "instruction": "Read the text about dictionaries then answer the questions that follow. 1 Who can put these words into alphabetical order the fastest? 2 Work out what the abbreviations mean. Then find an example of each in this sentence: The black horse ran fast, so it won the race easily.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "bag, belt, better, bicycle, blue, book, box, boy, bright, build, bus, but",
+      "why_ar": "الترتيب في القاموس حرف بحرف: ba قبل be قبل bi قبل bl قبل bo قبل br قبل bu. وكان أول حرفين واحد، نقارنو الثالث."
+     },
+     {
+      "n": 2,
+      "answer": "n. = noun, v. = verb, adj. = adjective, adv. = adverb, pron. = pronoun, prep. = preposition, conj. = conjunction",
+      "why_ar": "الاختصارات: n. اسم، v. فعل، adj. صفة، adv. حال، pron. ضمير، prep. حرف جر، conj. حرف ربط."
+     },
+     {
+      "n": 3,
+      "answer": "The black horse ran fast, so it won the race easily: adj. (black), n. (horse), v. (ran), adv. (fast), conj. (so), pron. (it), v. (won), n. (race), adv. (easily).",
+      "why_ar": "نحلّلو الجملة كلمة كلمة: black صفة، horse اسم، ran فعل، fast حال، so حرف ربط، it ضمير، won فعل، the أداة، race اسم، easily حال."
+     },
+     {
+      "n": 4,
+      "answer": "There is no example of a preposition in this sentence.",
+      "why_ar": "ما لقيناش حرف جر في الجملة، فالجواب: ما فماش مثال على حرف الجر."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص94 (لائحة الترتيب الأبجدي) وص95 (تحليل الجملة كلمة كلمة).",
+    "why_ar": "المطلوب: تتعلم ترتيب القاموس والاختصارات. الطريقة: حرف بحرف، ونوع الكلمة من الاختصار (n., v., adj.)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "59",
+    "audio_needed": false,
+    "instruction": "Read this dictionary entry. Find the correct definition for bank in each of the sentences a-d. Is it a noun or a verb?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a - 3 (noun)",
+      "why_ar": "«He sat on the grassy bank»: bank هنا ضفّة النهر، وهي اسم (3)."
+     },
+     {
+      "n": 2,
+      "answer": "b - 6 (verb)",
+      "why_ar": "«The plane banked to the left»: banked هنا فعل يعني مالت الطيارة (6)."
+     },
+     {
+      "n": 3,
+      "answer": "c - 2 (noun)",
+      "why_ar": "«He wanted to see better, so he went to the bank»: البنك، وهو اسم (2)."
+     },
+     {
+      "n": 4,
+      "answer": "d - 5 (verb)",
+      "why_ar": "«She banks her money»: الفعل بمعنى تحطّ فلوسها في البنك (5)."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص95: a 3 (noun), b 6 (verb), c 2 (noun), d 5 (verb).",
+    "why_ar": "المطلوب: تختار معنى bank المناسب لكل جملة. الطريقة: السياق هو اللي يحدد المعنى (ضفة النهر، البنك، الفعل)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "59",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to E on pages 52, 53 and 54 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to E on pages 52, 53 and 54.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص52 و53 و54. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص52 و53 و54."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "52",
+    "lesson_code": "5.3",
+    "audio_needed": false,
+    "instruction": "Write these words in the correct places in the table. (across, or, she, me, and, under, above, him, but, in, so, them, when, you, at)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Conjunction: or, and, but, so, when",
+      "why_ar": "حروف الربط توصل كلمتين ولا جملتين: or, and, but, so, when."
+     },
+     {
+      "n": 2,
+      "answer": "Preposition: across, under, above, in, at",
+      "why_ar": "حروف الجر تحدد المكان والاتجاه: across, under, above, in, at."
+     },
+     {
+      "n": 3,
+      "answer": "Pronoun: she, me, him, them, you",
+      "why_ar": "الضمائر تنوب على الأسماء: she, me, him, them, you."
+     }
+    ],
+    "verify_note_ar": "الجدول مطبوع بحلولو في كتاب المعلّم ص95.",
+    "why_ar": "المطلوب: تصنّف الكلمات حسب نوعها. الطريقة: حروف الربط توصل، حروف الجر تحدد المكان، والضمائر تنوب."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "53",
+    "lesson_code": "5.3",
+    "audio_needed": false,
+    "instruction": "Read the sentences. What part of speech is each word? Write the abbreviations.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a Rasha works at home on Fridays: 1 n. 2 v. 3 prep. 4 n. 5 prep. 6 n.",
+      "why_ar": "Rasha اسم، works فعل، at حرف جر، home اسم، on حرف جر، Fridays اسم."
+     },
+     {
+      "n": 2,
+      "answer": "b I was tired, so I walked home slowly: 1 pron. 2 v. 3 adj. 4 conj. 5 pron. 6 v. 7 n. 8 adv.",
+      "why_ar": "I ضمير، was فعل، tired صفة، so حرف ربط، I ضمير، walked فعل، home اسم، slowly حال."
+     },
+     {
+      "n": 3,
+      "answer": "c Sami's new motorbike goes fast: 1 n. 2 adj. 3 n. 4 v. 5 adv.",
+      "why_ar": "Sami's اسم، new صفة، motorbike اسم، goes فعل، fast حال."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص95، ورقم كل كلمة مطابق للفراغ في كتاب الواجب ص53.",
+    "why_ar": "المطلوب: تحدد نوع كل كلمة في الجملة. الطريقة: نسألو شنو وظيفة الكلمة (فاعل، فعل، صفة، حرف)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "53",
+    "lesson_code": "5.3",
+    "audio_needed": false,
+    "instruction": "Read the dictionary entry and write sentences. Follow the instructions. comb (n.) 1. a thing with teeth used to keep your hair tidy. 2. the top of a male chicken's head. 3. the place where bees keep honey. comb (v.) 4. to make your hair tidy. 5. to look for something very carefully in one place. 1 (verb, entry 4) 2 (noun, entry 1)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: She combed her hair before she went to school.",
+      "why_ar": "المعنى 4 (فعل): يمشّط الشعر. نستعملو الفعل في جملة كاملة، والفاعل هو اللي يمشّط."
+     },
+     {
+      "n": 2,
+      "answer": "Example: I need a comb to keep my hair tidy.",
+      "why_ar": "المعنى 1 (اسم): المشط، الحاجة اللي نمشّطو بيها."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة حرّ: الطالب يكتب جملة بكل معنى. الأمثلة من الكاتب، والمثال الأول في الكتاب (noun, entry 3) محلول: Bees keep their honey in a comb.",
+    "why_ar": "المطلوب: تكتب جُمل من معاني الكلمة في القاموس. الطريقة: كل معنى (اسم ولا فعل) ياخذ جملة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "53",
+    "lesson_code": "5.3",
+    "audio_needed": false,
+    "instruction": "Study the Reading tip below and learn how to work out meanings. What is a chesterfield? 1 We have a chesterfield. 2 We have a green chesterfield. 3 We have a green chesterfield that is very comfortable to sit on.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "1 a possible, b possible, c possible",
+      "why_ar": "كل المعاني ممكنة (a وb وc)، لأن الجملة ما فيها دليل يحدد المعنى."
+     },
+     {
+      "n": 2,
+      "answer": "2 a impossible, b possible, c possible",
+      "why_ar": "«green» تستبعد القطّ، فـa مستحيل، وb وc ممكنين."
+     },
+     {
+      "n": 3,
+      "answer": "3 c correct: a chesterfield is a piece of furniture.",
+      "why_ar": "«comfortable to sit on» تحسم المعنى: chesterfield قطعة أثاث، فالجواب c."
+     }
+    ],
+    "verify_note_ar": "العلامات (possible / impossible / correct) مطبوعة في كتاب الواجب ص54 نفسها، والجواب النهائي: chesterfield = a piece of furniture.",
+    "why_ar": "المطلوب: تحكم أي معنى ممكن وأي مستحيل من السياق. الطريقة: الكلمات اللي في الجملة تستبعد المعاني الغالطة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "54",
+    "lesson_code": "5.3",
+    "audio_needed": false,
+    "instruction": "Read each sentence. Circle the word that means the same as the underlined word. 1 depressed 2 galloped 3 cautious",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b sad",
+      "why_ar": "depressed تعني حزين ومكتئب، فالجواب sad. happy عكسها."
+     },
+     {
+      "n": 2,
+      "answer": "a ran",
+      "why_ar": "galloped تعني جرى بسرعة زي الحصان، فالجواب ran."
+     },
+     {
+      "n": 3,
+      "answer": "b careful",
+      "why_ar": "cautious تعني حذر ومحتاط، فالجواب careful. tidy معناها مرتّب."
+     }
+    ],
+    "verify_note_ar": "الاختيارات مطبوعة في كتاب الواجب ص54؛ الطالب يختار المرادف من السياق بلا قاموس.",
+    "why_ar": "المطلوب: تلقى الكلمة اللي عندها نفس المعنى. الطريقة: depressed=sad، galloped=ran، cautious=careful."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l3-img1",
+    "path": "prep3/u5/images/prep3-u5-l3-img1.jpg",
+    "caption_ar": "صفحة 59 كاملة من كتاب الحصة: نصائح القاموس الثلاث، سؤال الترتيب الأبجدي والاختصارات، ومدخل bank بالصور",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98330
+   },
+   {
+    "id": "prep3-u5-l3-img2",
+    "path": "prep3/u5/images/prep3-u5-l3-img2.jpg",
+    "caption_ar": "النصف السفلي من صفحة 52 من كتاب الواجب: تمرين A جدول حرف الربط وحرف الجر والضمير",
+    "w": 800,
+    "h": 532,
+    "bytes": 35620
+   },
+   {
+    "id": "prep3-u5-l3-img3",
+    "path": "prep3/u5/images/prep3-u5-l3-img3.jpg",
+    "caption_ar": "صفحة 53 من كتاب الواجب: تمرين B أنواع الكلمات، تمرين C مدخل comb، وتمرين D نصيحة القراية",
+    "w": 800,
+    "h": 1070,
+    "bytes": 66333
+   },
+   {
+    "id": "prep3-u5-l3-img4",
+    "path": "prep3/u5/images/prep3-u5-l3-img4.jpg",
+    "caption_ar": "صفحة 54 من كتاب الواجب: تمرين D بجمل chesterfield الثلاث، وتمرين E المرادفات الثلاثة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 54763
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "59",
+   "note_ar": "نص القراية هو صفحة DICTIONARY TIPS اللي فوق في ص59 (ثلاث نصائح). الصوت: قارئ واحد يقرا النصائح وحدة وحدة.",
+   "method_ar": "mp3 لنص النصائح، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "We need dictionaries to find the meanings of words and to check their spelling. Remember:",
+    "Tip 1: All the words in a dictionary are in alphabetical order. To find a word quickly, you need to know the alphabet very well.",
+    "Tip 2: It is also important to know the meanings of the abbreviations below. (n.) (v.) (adj.) (adv.) (pron.) (prep.) (conj.)",
+    "Tip 3: A word can have more than one meaning, and you will find all of them in a dictionary. It is important to choose the correct meaning."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "All the words in a dictionary are in ... order.",
+    "options": [
+     "alphabetical",
+     "number",
+     "date"
+    ],
+    "answer": "alphabetical",
+    "why_ar": "النصيحة 1 في ص59."
+   },
+   {
+    "q_en": "What does the abbreviation pron. mean?",
+    "options": [
+     "pronoun",
+     "preposition",
+     "production"
+    ],
+    "answer": "pronoun",
+    "why_ar": "pron. = pronoun، وprep. = preposition. لا تخلط بينهم."
+   },
+   {
+    "q_en": "In 'He sat on the grassy bank', bank means ...",
+    "options": [
+     "ground next to a river",
+     "a place where you keep money",
+     "to turn a plane"
+    ],
+    "answer": "ground next to a river",
+    "why_ar": "المعنى 3 في مدخل bank (ص59)، والكلمة اسم هنا."
+   },
+   {
+    "q_en": "In 'The plane banked to the left', bank is ...",
+    "options": [
+     "a verb",
+     "a noun",
+     "a preposition"
+    ],
+    "answer": "a verb",
+    "why_ar": "المعنى 6: يلوّح بالطيارة على جنب، وهذا فعل."
+   },
+   {
+    "q_en": "A chesterfield is ...",
+    "options": [
+     "a piece of furniture",
+     "a kind of cat",
+     "a kind of plant"
+    ],
+    "answer": "a piece of furniture",
+    "why_ar": "«comfortable to sit on» تحسم إنها كنبة (كتاب الواجب ص54)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين الواجب C كتابة حرّة؛ الأمثلة من الكاتب وما لقيناش ليه جواب مطبوع في كتاب المعلّم.",
+    "تمارين D وE في الواجب الحلول مطبوعة في التمرين نفسه (possible / impossible / correct)، وكتاب المعلّم ما زادش عليها.",
+    "صفحة الواجب 52 مشتركة بين الدرسين 5.2 و5.3، فالصورة مقسومة على الدرسين.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصائح ص59 ومن تمارين الواجب.",
+   "شرح أنواع الكلمات والترتيب الأبجدي من كتاب المعلّم ص94–95.",
+   "أمثلة المفردات من جمل التمارين نفسها في كتاب الحصة والواجب."
+  ]
+ }
+}

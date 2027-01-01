@@ -1,0 +1,438 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.7 (Meet a Local Personality). المصدر: كتاب الحصة ص18، وكتاب الواجب ص13–14. الأجوبة مقارنة بمفتاح كتاب المعلّم ص34–35 (التفاصيل في verify_note_ar متاع كل تمرين). الصفحات مقروءة كصور 300dpi، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l7",
+  "order": 7,
+  "code": "1.7",
+  "title_en": "Meet a Local Personality",
+  "title_ar": "قابل شخصية من المدينة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "18",
+    "pdf_page": "19"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "13-14",
+    "pdf_page": "14-15"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا مقابلة ويطلّع منها معلومات محدّدة بسرعة (scanning) بلا ما يقرا كل حاجة",
+   "يفهم معنى improve ويطلّع من المقابلة شنو لازم يتحسّن في المدينة",
+   "يستعمل صيغ السؤال: How long...? / Do you enjoy...? / What kind of people...? / What's your favourite...?",
+   "يفرّق بين الماضي البسيط والماضي المستمر في حكاية (was walking / saw)",
+   "يقلّد المقابلة مع صاحبه بنطق وتنغيم صحيح (role-play)"
+  ],
+  "vocabulary": [
+   {
+    "en": "local",
+    "ar_ly": "محلّي (من نفس المدينة)",
+    "ipa": "/ˈləʊkl/",
+    "example": "Meet a local personality.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "personality",
+    "ar_ly": "شخصية (واحد معروف)",
+    "ipa": "/ˌpɜːsəˈnæləti/",
+    "example": "He is a local personality in our town.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "improve",
+    "ar_ly": "يحسّن / يصلّح للأحسن",
+    "ipa": "/ɪmˈpruːv/",
+    "example": "The roads should be improved.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "headteacher",
+    "ar_ly": "مدير مدرسة",
+    "ipa": "/ˌhedˈtiːtʃə(r)/",
+    "example": "He is the headteacher of a high school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "paperwork",
+    "ar_ly": "خدمة الورق (كتابة وأوراق)",
+    "ipa": "/ˈpeɪpəwɜːk/",
+    "example": "I don't enjoy doing paperwork.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mosque",
+    "ar_ly": "جامع",
+    "ipa": "/mɒsk/",
+    "example": "On Fridays I go to the mosque.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "litter bin",
+    "ar_ly": "سلة المهملات",
+    "ipa": "/ˈlɪtə bɪn/",
+    "example": "Put the paper in the litter bin.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "empty",
+    "ar_ly": "فارغ",
+    "ipa": "/ˈempti/",
+    "example": "He drops empty cans in the classroom.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drop",
+    "ar_ly": "يطيّح / يخلّي الحاجة تنزل",
+    "ipa": "/drɒp/",
+    "example": "Don't drop paper in the classroom.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bridge",
+    "ar_ly": "قنطرة / جسر",
+    "ipa": "/brɪdʒ/",
+    "example": "The roads and bridges should be improved.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spare time",
+    "ar_ly": "وقت الفراغ",
+    "ipa": "/ˌspeə ˈtaɪm/",
+    "example": "What do you like doing in your spare time?",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "suggestion",
+    "ar_ly": "اقتراح",
+    "ipa": "/səˈdʒestʃən/",
+    "example": "Do you have any suggestions for making the town better?",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "صيغ السؤال (Question forms)",
+    "explain_ar": "المقابلة كلها أسئلة. أنواعها: How long have you been a headteacher? (على المدة) / Do you enjoy your work? (سؤال بنعم ولا) / What do you like doing in your spare time? (what + like + doing) / What kind of people do you like and dislike? / What's your favourite food? / Do you have any suggestions...? — كل سؤال يبدا بفعل مساعد (do/does/have) ولا بكلمة سؤال (what/which/how long)."
+   },
+   {
+    "point": "for + مدة / since + وقت",
+    "explain_ar": "How long have you been a headteacher? — I've worked as a headteacher for ten years. «for ten years» مدة كاملة. و«since 2016» نقطة بداية. في درس 1.3 خدينا نفس الحاجة مع السيد جيمز."
+   },
+   {
+    "point": "الماضي البسيط والماضي المستمر",
+    "explain_ar": "لما نحكيو حكاية: الماضي المستمر (was/were + فعل+ing) للحاجة اللي كانت ماشية، والماضي البسيط للحدث اللي قطعها. I was walking in the park when I saw my brother. = كنت نمشي في الحدائق لما شفت خويا. وشوف: He was playing on his skateboard / he fell off."
+   }
+  ],
+  "explain": [
+   {
+    "en": "This month, we talked to Yahya Fawzi, the headteacher of a high school in the city.",
+    "ar_ly": "هذا الشهر حكيو مع يحيى فوزي، مدير مدرسة ثانوية في المدينة.",
+    "label_ar": "مقدمة المقابلة"
+   },
+   {
+    "en": "How long have you been a headteacher, Mr Fawzi? - I've worked as a headteacher for ten years. Before that, I was a maths teacher.",
+    "ar_ly": "قدّاش صارلك مدير؟ — عشر سنين مدير، وقبل هكي كنت أستاذ رياضيات.",
+    "label_ar": "السؤال الأول"
+   },
+   {
+    "en": "Do you enjoy your work? - I love teaching young people and working with other teachers. I don't enjoy doing paperwork.",
+    "ar_ly": "يحب خدمتو؟ — يحب يعلّم الشباب ويشتغل مع الأساتذة، وما يحبش خدمة الورق (paperwork).",
+    "label_ar": "الخدمة"
+   },
+   {
+    "en": "What do you like doing in your spare time? - I don't like sitting at home in the evenings, so I go out a lot. I go to a French class on Mondays. On Fridays I go to the mosque.",
+    "ar_ly": "في وقت الفراغ: ما يحبش يقعد في الدار بالليل، فيخرج هلبا. الاثنين يروح لدرس فرنساوي، والجمعة يروح للجامع.",
+    "label_ar": "وقت الفراغ"
+   },
+   {
+    "en": "What kind of people do you like and dislike? - I like people who can tell a good story. I really enjoy listening to them. I don't like students who drop paper and empty cans in the classrooms and don't put them in the litter bins.",
+    "ar_ly": "يحب الناس اللي يعرفو يحكيو سالفة زينة ويسمع ليهم، وما يحبش الطلبة اللي يطيّحو الورق والكوكاكات الفارغة في القسم وما يرميوهاش في سلة المهملات.",
+    "label_ar": "الناس"
+   },
+   {
+    "en": "What's your favourite food? - I love Libyan food.",
+    "ar_ly": "أكلو المفضّل: الماكلة الليبية.",
+    "label_ar": "الأكل"
+   },
+   {
+    "en": "What's your favourite TV programme? - I don't watch much television because I'm usually out. But I like some programmes about health. Health for all is my favourite.",
+    "ar_ly": "ما يتفرّجش هلبا خاطر غالباً برّه، بس يحب برامج الصحة، والمفضّل عنده Health for all.",
+    "label_ar": "التلفزة"
+   },
+   {
+    "en": "What's your favourite place in town? - The old centre of Tripoli. I go there every weekend.",
+    "ar_ly": "المكان المفضّل: وسط طرابلس القديم، يروح ليه كل ويكاند.",
+    "label_ar": "المكان"
+   },
+   {
+    "en": "Do you have any suggestions for making the town better? - The town needs some more parks. The roads and bridges should be improved, too.",
+    "ar_ly": "اقتراحاتو: المدينة تحتاج حدائق أكثر، والطرق والقناطر لازم يتحسّنو.",
+    "label_ar": "الاقتراحات"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "18",
+    "audio_needed": false,
+    "instruction": "Read the interview from an online school magazine and find out what Mr Fawzi thinks should be improved.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The town needs some more parks. The roads and bridges should be improved, too.",
+      "why_ar": "الجواب في آخر المقابلة: سألوه على اقتراحات، فقال إن المدينة محتاجة حدائق أكثر، والطُرق والجسور لازم تتحسّن. سؤال what should be improved يوجّهك لسؤال الاقتراحات."
+     }
+    ],
+    "why_ar": "المطلوب: تقرا المقابلة وتلقى شنو لازم يتحسّن في المدينة. الطريقة: نقرا سؤال الاقتراحات في الآخر، والجواب يجي من كلام الشخص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "18",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 13 and 14 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (pages 13-14).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص13 و14. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص13 و14."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "13",
+    "lesson_code": "1.7",
+    "audio_needed": false,
+    "instruction": "Read the interview on page 18 of your Course Book then answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He works at a high school.",
+      "why_ar": "المقدمة تعرّف الشخص: the headteacher of a high school in the city، يعني يخدم في مدرسة ثانوية. نقراو التعريف قبل ما نجاوبو."
+     },
+     {
+      "n": 2,
+      "answer": "He dislikes doing paperwork and sitting at home in the evenings.",
+      "why_ar": "قال زوز حوايج بالنفي: «I don't enjoy doing paperwork» و«I don't like sitting at home in the evenings». السؤال على اللي ما يعجبوش، فنجمعو الاثنين."
+     },
+     {
+      "n": 3,
+      "answer": "He is learning French.",
+      "why_ar": "«I go to a French class on Mondays»: كل اثنين عندو حصة فرنساوي، يعني يتعلّم فرنساوي. الدليل French class."
+     },
+     {
+      "n": 4,
+      "answer": "c) a place to put rubbish",
+      "why_ar": "litter bin = سلة المهملات. الجزء الأول litter يعني الزبالة اللي تتكب في الشارع، موش سلة ورد ولا علبة أكل."
+     },
+     {
+      "n": 5,
+      "answer": "It is a programme about health.",
+      "why_ar": "«I like some programmes about health. Health for all is...»: البرنامج على الصحة، والدليل كلمة health في اسم البرنامج."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص34 (1 He works at a high school. 2 He dislikes doing paperwork and sitting at home in the evenings. 3 He is learning French. 4 c 5 It is a programme about health.)",
+    "why_ar": "المطلوب: تجاوب على أسئلة على المقابلة. الطريقة: نقرا المقدمة للتعريف، ونقلّبو على الجملة اللي تجاوب في النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "14",
+    "lesson_code": "1.7",
+    "audio_needed": false,
+    "instruction": "Read and complete this story. Write the correct forms of the verbs in brackets.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "was walking",
+      "why_ar": "was walking: الحكاية كانت ماشية في الخلفية، فالماضي المستمر was + الفعل + ing. الماضي البسيط يحكي على حدث قصير، والمستمر على حاجة كانت مازالت تمشي."
+     },
+     {
+      "n": 2,
+      "answer": "saw",
+      "why_ar": "saw: حدث قصير قطع الخلفية، فالماضي البسيط. ماضي see = saw، وهو فعل شاذ ما ياخذش ed."
+     },
+     {
+      "n": 3,
+      "answer": "was playing",
+      "why_ar": "was playing: كان يلعب في نفس اللحظة اللي شفتو فيها، فالماضي المستمر."
+     },
+     {
+      "n": 4,
+      "answer": "said",
+      "why_ar": "said: فعل قصير في الماضي البسيط، وماضي say = said."
+     },
+     {
+      "n": 5,
+      "answer": "went",
+      "why_ar": "went: ماضي go = went، فعل شاذ ما ياخذش ed."
+     },
+     {
+      "n": 6,
+      "answer": "shouted",
+      "why_ar": "shouted: ماضي بسيط عادي، نزيدو ed على الفعل shout."
+     },
+     {
+      "n": 7,
+      "answer": "fell",
+      "why_ar": "fell: ماضي fall = fell، فعل شاذ. المعنى طاح."
+     },
+     {
+      "n": 8,
+      "answer": "started",
+      "why_ar": "started: ماضي بسيط، start + ed. الحدث بدا بعد اللي قبضو."
+     },
+     {
+      "n": 9,
+      "answer": "walked",
+      "why_ar": "walked: ماضي بسيط، walk + ed. الحدث كمّل بعد اللي صار."
+     },
+     {
+      "n": 10,
+      "answer": "has",
+      "why_ar": "has: كلمة Now تدل على الحاضر، فالمضارع البسيط has (he has a black eye)."
+     }
+    ],
+    "why_ar": "المطلوب: تصرّف الأفعال بين قوسين. القاعدة: الماضي المستمر للحكاية اللي كانت ماشية، والماضي البسيط للحدث القصير اللي قطعها."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l7-img1",
+    "path": "prep3/u1/images/prep3-u1-l7-img1.jpg",
+    "caption_ar": "نص المقابلة كاملة مع السيد يحيى فوزي (لوحة المقابلة من كتاب الحصة ص18)",
+    "w": 800,
+    "h": 844,
+    "bytes": 96304
+   },
+   {
+    "id": "prep3-u1-l7-img2",
+    "path": "prep3/u1/images/prep3-u1-l7-img2.jpg",
+    "caption_ar": "تمرين الواجب A — الأسئلة 1 و2 و3 على المقابلة (كتاب الواجب ص13)",
+    "w": 800,
+    "h": 331,
+    "bytes": 20406
+   },
+   {
+    "id": "prep3-u1-l7-img3",
+    "path": "prep3/u1/images/prep3-u1-l7-img3.jpg",
+    "caption_ar": "تمرين الواجب A — السؤال 4 (litter bin) والسؤال 5، وتمرين B حكاية الماضي (كتاب الواجب ص14)",
+    "w": 800,
+    "h": 746,
+    "bytes": 41222
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "18",
+   "note_ar": "نص القراءة: المقابلة كاملة. الصوت: صوت للصحفي يقرا الأسئلة وصوت للسيد فوزي يقرا الأجوبة، سرعة 0.95–1.0، بتوقّف قصير بين كل سؤال وجواب.",
+   "method_ar": "mp3 لكل سؤال+جواب + ملف كامل للمقابلة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Meet a Local Personality",
+    "This month, we talked to Yahya Fawzi, the headteacher of a high school in the city.",
+    "How long have you been a headteacher, Mr Fawzi? - I've worked as a headteacher for ten years. Before that, I was a maths teacher.",
+    "Do you enjoy your work? - I love teaching young people and working with other teachers. I don't enjoy doing paperwork.",
+    "What do you like doing in your spare time? - I don't like sitting at home in the evenings, so I go out a lot. I go to a French class on Mondays. On Fridays I go to the mosque.",
+    "What kind of people do you like and dislike? - I like people who can tell a good story. I really enjoy listening to them. I don't like students who drop paper and empty cans in the classrooms and don't put them in the litter bins.",
+    "What's your favourite food? - I love Libyan food.",
+    "What's your favourite TV programme? - I don't watch much television because I'm usually out. But I like some programmes about health. Health for all is my favourite.",
+    "What's your favourite place in town? - The old centre of Tripoli. I go there every weekend.",
+    "Do you have any suggestions for making the town better? - The town needs some more parks. The roads and bridges should be improved, too."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What is Mr Fawzi's job?",
+    "options": [
+     "He is a headteacher.",
+     "He is a maths teacher.",
+     "He is a journalist."
+    ],
+    "answer": "He is a headteacher.",
+    "why_ar": "توا مدير، وقبل هكي كان أستاذ رياضيات."
+   },
+   {
+    "q_en": "How long has he been a headteacher?",
+    "options": [
+     "For ten years.",
+     "For ten months.",
+     "Since last year."
+    ],
+    "answer": "For ten years.",
+    "why_ar": "«I've worked as a headteacher for ten years.»"
+   },
+   {
+    "q_en": "What does he dislike about his work?",
+    "options": [
+     "Doing paperwork.",
+     "Teaching young people.",
+     "Working with teachers."
+    ],
+    "answer": "Doing paperwork.",
+    "why_ar": "«I don't enjoy doing paperwork.»"
+   },
+   {
+    "q_en": "What should be improved in the town?",
+    "options": [
+     "The parks, roads and bridges.",
+     "The schools and hospitals.",
+     "The mosques."
+    ],
+    "answer": "The parks, roads and bridges.",
+    "why_ar": "آخر جواب: parks أكثر، والطرق والقناطر يتحسّنو."
+   },
+   {
+    "q_en": "On Fridays Mr Fawzi goes to ___.",
+    "options": [
+     "the mosque",
+     "a French class",
+     "the old centre of Tripoli"
+    ],
+    "answer": "the mosque",
+    "why_ar": "«On Fridays I go to the mosque.» ودرس الفرنساوي الاثنين."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين A في كتاب الحصة سؤال scanning — جوابو في آخر المقابلة، متأكد من النص.",
+    "الأجوبة كلها مقارنة بمفتاح كتاب المعلّم ص34–35."
+   ],
+   "status_ar": "متوافق مع أنماط مراجعة 1 يناير 2027 — مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من نص المقابلة.",
+   "الأمثلة في vocabulary مأخوذة من نص المقابلة نفسها.",
+   "شرح القاعدة (صيغ السؤال والماضي المستمر) من صندوق القواعد ومن تمارين الواجب."
+  ]
+ }
+}

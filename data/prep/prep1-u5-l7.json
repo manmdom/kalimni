@@ -1,0 +1,309 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.7 (The yellow shirt (1)). المصدر: كتاب الحصة ص43، وكتاب الواجب ص40. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l7",
+  "order": 7,
+  "code": "5.7",
+  "title_en": "The yellow shirt (1)",
+  "title_ar": "القميص الأصفر — الجزء الأول",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 43,
+    "pdf_page": 45
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 40,
+    "pdf_page": 40
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا حكاية مصوّرة ويفهم ترتيب الأحداث",
+   "يستعمل was/were في الحكاية: We were at the beach yesterday",
+   "يعبّر على الراي: I don't like the colour / I don't like it / That's too expensive",
+   "يجمّع الكلمات في مجموعات: هدوم، صفات، محلات، أفعال"
+  ],
+  "vocabulary": [
+   {
+    "en": "shirt",
+    "ar_ly": "قميص",
+    "ipa": "/ʃɜːt/",
+    "example": "I want to buy a shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jumper",
+    "ar_ly": "بلوزة صوف",
+    "ipa": "/ˈdʒʌmpə/",
+    "example": "T-shirt, jumper, belt, boots.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "belt",
+    "ar_ly": "حزام",
+    "ipa": "/belt/",
+    "example": "a leather belt",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boots",
+    "ar_ly": "صبابط طويلة",
+    "ipa": "/buːts/",
+    "example": "boots and shoes",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "colour",
+    "ar_ly": "لون",
+    "ipa": "/ˈkʌlə/",
+    "example": "I don't like the colour.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What do you think of …?",
+    "ar_ly": "شنو رايك في …؟",
+    "ipa": "/wɒt duː juː θɪŋk əv/",
+    "example": "What do you think of this one?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "How about …?",
+    "ar_ly": "وشرايك في …؟",
+    "ipa": "/haʊ əˈbaʊt/",
+    "example": "How about this one?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wear",
+    "ar_ly": "يلبس",
+    "ipa": "/weə/",
+    "example": "I wear a shirt to school.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "was / were في الحكاية",
+    "explain_ar": "We were at the beach yesterday. (كنا في البحر البارح). yesterday = البارح، والفعل ولّى ماضي."
+   },
+   {
+    "point": "إبداء الراي",
+    "explain_ar": "Do you like this one? — No, not really. I don't like the colour. / What do you think of this one? — No, I don't like it."
+   },
+   {
+    "point": "السؤال على الثمن والرفض",
+    "explain_ar": "How much is it? — It's twenty dinars. That's too expensive. (غالية هلبا)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What do you want to do today, Omar? — Let's go to the beach. — We were at the beach yesterday. — Ok. Let's go shopping. I want to buy a shirt.",
+    "ar_ly": "شنو تحب تعمل اليوم يا عمر؟ — يالله نمشيو للبحر. — كنا في البحر البارح. — ماشي، نمشيو نتسوّقو. نحب نشري قميص.",
+    "label_ar": "نص مطبوع في الكتاب (ص43)"
+   },
+   {
+    "en": "Do you like this one? — No, not really. I don't like the colour. / What do you think of this one? — No, I don't like it.",
+    "ar_ly": "تحب هذا؟ — لا، مش هكي هلبا. ما عجبنيش اللون. / شنو رايك في هذا؟ — لا، ما عجبنيش.",
+    "label_ar": "نص مطبوع في الكتاب (ص43)"
+   },
+   {
+    "en": "How about this one? — How much is it? Look! It's twenty dinars. That's too expensive.",
+    "ar_ly": "وشرايك في هذا؟ — قدّاش؟ شوف! عشرين دينار. غالية هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص43)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 43,
+    "instruction": "Look at the pictures. Talk about what is happening.",
+    "answers_ar": "حوار حر: زوز صبيان (عمر وأحمد) في محل هدوم، عمر يحب يشري قميص ويجرّب ألوان وأثمان.",
+    "audio_needed": false,
+    "why_ar": "حوار حر على الصور: عمر وأحمد في محل الهدوم، عمر يجرّب قميص ويسأل على اللون والثمن. علاش نبداو بالحوار؟ لأن القصة الجاية على نفس المشهد."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 43,
+    "instruction": "Listen and follow the story.",
+    "answers_ar": "الحكاية مطبوعة كاملة في الصفحة (6 لوحات). الترتيب: (1) شنو نعملو اليوم؟ (2) كنا في البحر البارح، نمشيو نتسوّقو. (3) ما عجبنيش اللون الوردي. (4) ما عجبنيش هذا. (5) عشرين دينار — غالية. (6) «هذاك الراجل يشري قميص حلو». القصة تكمل في ص44 (6 لوحات) — ص43 فيها A وB، وص44 فيها C بس.",
+    "why_ar": "الحكاية مطبوعة في ست لوحات، ونقراوها بالترتيب. علاش بالترتيب؟ لأن كل لوحة تكمل اللي قبلها، والقصة تكمل في ص44.",
+    "audio_needed": true
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 40,
+    "lesson_code": "5.7",
+    "instruction": "Add three more words to each group.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "T-shirt → jumper, belt, boots",
+      "why_ar": "كلهم هدوم."
+     },
+     {
+      "n": 2,
+      "answer": "small → big, new, expensive",
+      "why_ar": "كلهم صفات."
+     },
+     {
+      "n": 3,
+      "answer": "shoe shop → supermarket, café, clothes shop",
+      "why_ar": "كلهم محلات/أماكن شراء."
+     },
+     {
+      "n": 4,
+      "answer": "wear → buy, go, like",
+      "why_ar": "كلهم أفعال."
+     }
+    ],
+    "why_ar": "نزيدو ثلاث كلمات لكل مجموعة: T-shirt ← jumper, belt, boots. علاش؟ لأن كل مجموعة فئة (هدوم، صفات، محلات، أفعال)، والكلمة الجديدة لازم تكون من نفس الفئة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 40,
+    "lesson_code": "5.7",
+    "instruction": "Answer the questions. (Where were you at nine o'clock yesterday morning? …)",
+    "answers_ar": "أسئلة شخصية، الأجوبة من الطالب. النمط: Where were you at nine o'clock yesterday morning? — I was at school. / at home. Where were you at half past three yesterday afternoon? — I was in the café. / at home. (وسؤال 3 و4 في ص41).",
+    "why_ar": "أسئلة على أمس: Where were you at nine o'clock yesterday morning? — I was at school. علاش was؟ لأن الجواب عن نفسك (I)، وI تاخذ was."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l7-img1",
+    "path": "prep1/u5/images/prep1-u5-l7-cb-story1.jpg",
+    "caption_ar": "بداية الحكاية — لوحات 1 و2 (كتاب الحصة ص43)",
+    "w": 800,
+    "h": 733,
+    "bytes": 96129
+   },
+   {
+    "id": "prep1-u5-l7-img2",
+    "path": "prep1/u5/images/prep1-u5-l7-cb-story2.jpg",
+    "caption_ar": "لوحات 3 و4 — الألوان اللي ما عجبتوش (كتاب الحصة ص43)",
+    "w": 800,
+    "h": 626,
+    "bytes": 103881
+   },
+   {
+    "id": "prep1-u5-l7-img3",
+    "path": "prep1/u5/images/prep1-u5-l7-cb-story3.jpg",
+    "caption_ar": "لوحات 5 و6 — الثمن والعشرين دينار (كتاب الحصة ص43)",
+    "w": 800,
+    "h": 394,
+    "bytes": 59990
+   },
+   {
+    "id": "prep1-u5-l7-img4",
+    "path": "prep1/u5/images/prep1-u5-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — زيد 3 كلمات لكل مجموعة (كتاب الواجب ص40)",
+    "w": 800,
+    "h": 619,
+    "bytes": 31098
+   },
+   {
+    "id": "prep1-u5-l7-img5",
+    "path": "prep1/u5/images/prep1-u5-l7-wb-b1.jpg",
+    "caption_ar": "تمرين B — سؤال 1 و2 (كتاب الواجب ص40)",
+    "w": 800,
+    "h": 501,
+    "bytes": 25666
+   },
+   {
+    "id": "prep1-u5-l7-img6",
+    "path": "prep1/u5/images/prep1-u5-l7-wb-b2.jpg",
+    "caption_ar": "تمرين B — سؤال 3 و4 (كتاب الواجب ص41)",
+    "w": 800,
+    "h": 509,
+    "bytes": 18239
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "We ___ at the beach yesterday.",
+    "options": [
+     "was",
+     "were",
+     "are"
+    ],
+    "answer": "were",
+    "why_ar": "We → were."
+   },
+   {
+    "q_en": "That's too ___ . (غالية هلبا)",
+    "options": [
+     "expensive",
+     "big",
+     "new"
+    ],
+    "answer": "expensive",
+    "why_ar": "too expensive = غالية هلبا."
+   },
+   {
+    "q_en": "___ do you think of this one?",
+    "options": [
+     "What",
+     "Where",
+     "Who"
+    ],
+    "answer": "What",
+    "why_ar": "What do you think of …? = شنو رايك في …؟"
+   },
+   {
+    "q_en": "T-shirt, jumper, belt, ___",
+    "options": [
+     "boots",
+     "café",
+     "buy"
+    ],
+    "answer": "boots",
+    "why_ar": "كلمة هدوم."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "5.7 CB B: الحكاية مطبوعة كاملة فالحل من النص، بس ما فيهاش صوت رسمي (audio_needed=true)."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص43 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص40–41؛ مجموعات الكلمات محسومة من صندوق الكلمات نفسه."
+  ]
+ }
+}

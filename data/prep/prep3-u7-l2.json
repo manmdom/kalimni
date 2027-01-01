@@ -1,0 +1,496 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الثاني في الوحدة 7: مقالة على التعليم في إفريقيا، محادثة على مزاد الخير، قواعد should و must و will، وواجب صفحات 79 و80.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l2",
+  "order": 2,
+  "code": "7.2",
+  "title_en": "How can we help?",
+  "title_ar": "كيفاش نعاونو؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "83",
+    "pdf_page": "84"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "79-80",
+    "pdf_page": "80-81"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. مفتاح أجوبة الدرس في كتاب المعلّم ص134–136، ونصّ السماعين 43 و44 في ص135–136."
+  },
+  "objectives_ar": [
+   "يقرا مقالة على ولاد إفريقيا اللي ما يقدروش يمشيو للمدرسة ويحدّد علاش سارة زعلانة",
+   "يسمع محادثة ويحدّد الخطة اللي اتّفقت عليها البنات",
+   "يفرّق بين should (نصيحة) وmust (إلزام) ويستعملهم في جُمل صحيحة",
+   "يستعمل will و'll في العروض والوعود",
+   "يعرض حاجة يجيبها لمزاد الخير ويبني محادثة على النموذج",
+   "يكتب إيميل قصير على مزاد صار: علاش، شكون، شنو جاب، شنو شرا، وقدّاش جمع"
+  ],
+  "vocabulary": [
+   {
+    "en": "must",
+    "ar_ly": "لازم، ضروري",
+    "ipa": "/mʌst/",
+    "example": "We must do something.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "should",
+    "ar_ly": "من الأفضل، المفروض (نصيحة)",
+    "ipa": "/ʃʊd/",
+    "example": "We should do something.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "will",
+    "ar_ly": "ح (للمستقبل والعرض)",
+    "ipa": "/wɪl/",
+    "example": "I will bring some CDs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dollar",
+    "ar_ly": "دولار",
+    "ipa": "/ˈdɒlə(r)/",
+    "example": "Just 100 dollars will pay for one African child to go to school for a year.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sell",
+    "ar_ly": "يبيع",
+    "ipa": "/sel/",
+    "example": "At the sale, they sell books, cakes and clothes.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "bring-and-buy sale",
+    "ar_ly": "مزاد الخير (كل واحد يجيب حاجة وتتباع)",
+    "ipa": "/ˌbrɪŋ ən ˈbaɪ seɪl/",
+    "example": "Let's have a bring-and-buy sale.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "playground",
+    "ar_ly": "ساحة المدرسة",
+    "ipa": "/ˈpleɪɡraʊnd/",
+    "example": "In the school playground, I hope.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bake",
+    "ar_ly": "يخبز في الفرن",
+    "ipa": "/beɪk/",
+    "example": "I'll bake some cakes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "headmistress",
+    "ar_ly": "مديرة المدرسة",
+    "ipa": "/ˌhedˈmɪstrəs/",
+    "example": "Let's go and ask the headmistress.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "education",
+    "ar_ly": "التعليم",
+    "ipa": "/ˌedʒuˈkeɪʃn/",
+    "example": "Their children must go without education.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "future",
+    "ar_ly": "المستقبل",
+    "ipa": "/ˈfjuːtʃə(r)/",
+    "example": "This is very bad for their future and for the future of Africa.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "advertise",
+    "ar_ly": "يعلن، يعمل إشهار",
+    "ipa": "/ˈædvətaɪz/",
+    "example": "We can advertise it in the school magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "should للنصيحة",
+    "explain_ar": "نستعملو should وقتاش نعطيو نصيحة، موش أمر: «You should work harder». بعد should يجي الفعل بلا to وبلا s: should go، should help، should collect. (صندوق القواعد في ص83)"
+   },
+   {
+    "point": "must للإلزام",
+    "explain_ar": "must أقوى من should. معناها «لازم» ولا «ضروري»، وفيها إلزام: «You must work harder. If you don't, you'll fail your exam». الفعل بعد must يجي بلا to وبلا s. (ص83)"
+   },
+   {
+    "point": "will للعرض والوعد",
+    "explain_ar": "وقتاش نعرضو مساعدة ولا نوعدو بحاجة، نستعملو will واختصارها 'll: «I'll bring some CDs»، «I'll bake some cakes»، «I'll help». will تجي مع كل الضمائر بلا تبديل: I will، she will، they will."
+   },
+   {
+    "point": "must و should بلا to",
+    "explain_ar": "زوز أفعال مساعدة، وبعدهم الفعل يجي مباشر: must go، should do، must collect. ما نقولوش must to go ولا should to do. هذا فرق مهم مع have to اللي تاخذ to."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Why was Sarah upset after reading the article?",
+    "ar_ly": "سارة قرات مقالة على بلدان إفريقية فيها الناس لازم يخلّصو باش ولادهم يمشيو للمدرسة. كثير عايلات فقيرة ما تقدرش، والولاد يبقاو بلا تعليم. المقالة تقول إن 100 دولار بس تكفّي ولد إفريقي للسنة كاملة. سارة زعلت لأن المبلغ صغير على ناس عندهم، وكبير على ناس ما عندهمش.",
+    "label_ar": "النص: علاش سارة زعلانة"
+   },
+   {
+    "en": "should gives advice, must gives a strong obligation.",
+    "ar_ly": "نورا قالت «We should do something» يعني هذا راي ونصيحة. سارة ردّت «No. We must do something» يعني لازم، موش اختيار. لهذا must أقوى: كان قلنا should، المعنى «خير لو نديرو حاجة»، وكان قلنا must، المعنى «ما فماش منها، لازم نديرو».",
+    "label_ar": "should و must: النصيحة والإلزام"
+   },
+   {
+    "en": "must also appears in the article.",
+    "ar_ly": "في المقالة نفسها: «their children must go without education» يعني الولاد مجبرين يبقاو بلا تعليم، موش باختيارهم. هنا must ما جاءتش نصيحة، جاءت حقيقة قاسية. وهذا يورّينا إن must تتحط على الحاجة اللي ما فماش منها.",
+    "label_ar": "must في المقالة"
+   },
+   {
+    "en": "will for offers and promises.",
+    "ar_ly": "كل وحدة في المحادثة عرضت حاجة بـ will: ليلى قالت «Let's have a bring-and-buy sale»، داليا «I'll bring some plants»، نورا «I'll bake some cakes»، سارة «I'll bring some CDs». will هنا موش وعد بعيد، هي عرض حاضر: «أنا ح نجيب». الاختصار 'll هو اللي يسمعوه في الكلام.",
+    "label_ar": "will: العرض والوعد"
+   },
+   {
+    "en": "From a problem to a plan.",
+    "ar_ly": "المحادثة تعطينا خطة كاملة: المشكلة (ولاد بلا تعليم)، الفكرة (bring-and-buy sale)، الإشهار (مجلة المدرسة)، المكان (ساحة المدرسة)، والتصريح (مديرة المدرسة). كل وحدة زادت حاجة، وفي الآخر ولّى عندهم خطة تنفّذ. هذي طريقة نبنو بيها أي خطة في الكلام.",
+    "label_ar": "من المشكلة للخطة"
+   },
+   {
+    "en": "Writing an email about the sale.",
+    "ar_ly": "لما نكتبو إيميل على مزاد صار، نحكيو بالترتيب: علاش المزاد، شحال من واحد جاء، شنو جبت إنت وصاحبك، شنو شريت، وقدّاش جمعو. نبداو بتحية، ونكمّلو بجُمل قصيرة في الماضي (was, brought, bought, came)، ونقفلو بسؤال ولا تحية.",
+    "label_ar": "كتابة الإيميل"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "83",
+    "audio_needed": false,
+    "instruction": "Sarah was very upset when she read this article. Read it and find out why.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "She was upset because in many African countries parents are too poor to pay for their children to go to school, so the children must go without education.",
+      "why_ar": "المقالة تقول «many parents are too poor to pay for their children's education»: الأولياء فقراء ما يقدروش يخلصو، وهذا اللي زعّل سارة."
+     }
+    ],
+    "verify_note_ar": "الجواب الممكن مطبوع في كتاب المعلّم ص134، ومبني على نصّ المقالة في ص83.",
+    "why_ar": "المطلوب: تقرا المقالة وتعرف علاش سارة زعلانة. الطريقة: نلقاو الجملة اللي فيها السبب (too poor to pay)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "83",
+    "audio_needed": true,
+    "instruction": "Listen 42 to the conversation. What did Sarah and her friends decide to do?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They decided to have a bring-and-buy sale.",
+      "why_ar": "كتاب المعلّم ص134: سارة وعايلتها قررو يديرو bring-and-buy sale، يعني يبيعو حوايج قديمة ويشرو حوايج."
+     }
+    ],
+    "verify_note_ar": "الجواب مطبوع في كتاب المعلّم ص134، ونصّ السماع 42 هو المحادثة المطبوعة في ص83.",
+    "why_ar": "المطلوب: تسمع المحادثة وتعرف شنو قررو. الطريقة: نسمعو الاقتراح (bring-and-buy sale)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "83",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box then find examples of should and must in Exercises A and B.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Exercise A: Unfortunately, many parents are too poor to do this, so their children must go without education.",
+      "why_ar": "مثال must في المقالة: «many parents are too poor to do this» معناها لازم يخلصو، وما يقدروش. must للإلزام."
+     },
+     {
+      "n": 2,
+      "answer": "Exercise B: We should do something.",
+      "why_ar": "«We should do something»: should نصيحة، يعني من الأفضل نديرو حاجة."
+     },
+     {
+      "n": 3,
+      "answer": "Exercise B: We must do something.",
+      "why_ar": "«We must do something»: must أقوى من should، يعني إلزام ما فيه اختيار."
+     },
+     {
+      "n": 4,
+      "answer": "Exercise B: We must collect money to send some children to school.",
+      "why_ar": "«We must collect money»: إلزام ثاني، لأن الهدف كبير ويحتاج عمل."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص135 تحت «Answers».",
+    "why_ar": "المطلوب: تلقى أمثلة على must وshould في النص. القاعدة: must إلزام، وshould نصيحة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "83",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to E on pages 79 and 80 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to E on pages 79 and 80.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص79 و80. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص83.",
+    "why_ar": "التمرين يحوّل للواجب ص79 و80."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "79",
+    "lesson_code": "7.2",
+    "audio_needed": true,
+    "instruction": "Underline the strong syllable in the words below. Then listen and check your answers. (something, advertise, everyone, playground, headmistress)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "SOMEthing",
+      "why_ar": "SOMEthing: النبرة على SOME، لأنه أول مقطع في الكلمة المركّبة."
+     },
+     {
+      "n": 2,
+      "answer": "ADvertise",
+      "why_ar": "ADvertise: النبرة على AD."
+     },
+     {
+      "n": 3,
+      "answer": "EVERYone",
+      "why_ar": "EVERYone: النبرة على EV، وأول مقطع في الكلمة المركّبة هو اللي يتشدّد."
+     },
+     {
+      "n": 4,
+      "answer": "PLAYground",
+      "why_ar": "PLAYground: النبرة على PLAY، والكلمة مركّبة من play + ground."
+     },
+     {
+      "n": 5,
+      "answer": "HEADmistress",
+      "why_ar": "HEADmistress: النبرة على HEAD."
+     }
+    ],
+    "verify_note_ar": "المفتاح في كتاب المعلّم ص135 يقول «See 43» والكلمات نفسها مطبوعة، لكن الشدّ موش مخطّط في الصفحة؛ الشدّ مكتوب على القاعدة المعروفة.",
+    "why_ar": "المطلوب: تحدد المقطع القوي. الطريقة: الكلمة المركّبة تنبر على أول جزء (SOMEthing)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "79",
+    "lesson_code": "7.2",
+    "audio_needed": false,
+    "instruction": "Complete these sentences with should or must. 1 We ___ do our homework. 2 We ___ eat five pieces of fruit or vegetables every day. 3 People ___ do what they say they are going to do. 4 You ___ wear a seat belt on a plane when it is taking off and landing. 5 You ___ take a test before you can drive a car.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "must/should",
+      "why_ar": "must ولا should: الجملة إلزام (لازم نعاونو)، وكتاب المعلّم يقبل الاثنين حسب القوة."
+     },
+     {
+      "n": 2,
+      "answer": "should",
+      "why_ar": "should: نصيحة صحية، موش قانون، فالنصيحة أخفّ من الإلزام."
+     },
+     {
+      "n": 3,
+      "answer": "should",
+      "why_ar": "should: نصيحة على الصدق، والإنسان يختار."
+     },
+     {
+      "n": 4,
+      "answer": "must",
+      "why_ar": "must: «if you don't...» تورّي نتيجة خطيرة، فالإلزام أقوى."
+     },
+     {
+      "n": 5,
+      "answer": "must",
+      "why_ar": "must: نفس السبب، النتيجة الخطيرة تخلّيها إلزام."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص135.",
+    "why_ar": "المطلوب: تختار should ولا must. القاعدة: must للإلزام والنتيجة الخطيرة، وshould للنصيحة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "79",
+    "lesson_code": "7.2",
+    "audio_needed": true,
+    "instruction": "Listen 44 and write notes. 1 What are the three girls going to bring to the bring-and-buy sale? (Suad, Wisal, Widad) 2 When are they going to hold the sale?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Suad - a camera, Wisal - some books, Widad - a doll",
+      "why_ar": "من السماع 44: سعاد عندها كاميرا، وصال كتب، ووداد دمية. نكتبو الملاحظات بالاسم والحاجة."
+     },
+     {
+      "n": 2,
+      "answer": "4 o'clock on Monday",
+      "why_ar": "«4 o'clock on Monday»: الوقت هو أربعة يوم الاثنين."
+     }
+    ],
+    "verify_note_ar": "الأجوبة ونصّ السماع 44 مطبوعين في كتاب المعلّم ص135–136.",
+    "why_ar": "المطلوب: تسمع وتكتب ملاحظات. الطريقة: الاسم، الحاجة اللي ح يجيب، والوقت."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "80",
+    "lesson_code": "7.2",
+    "audio_needed": false,
+    "instruction": "Imagine that there is going to be a bring-and-buy sale at your school. What will you and your partner bring as gifts? Make conversations.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: We're having a bring-and-buy sale at school. I'll bring some books and my brother will bring a football. Oh, that's lovely. Bring them to school tomorrow morning, please.",
+      "why_ar": "تمرين محادثة: تقول شنو ح تجيب للبيع وعلاش، وتستعمل I'll bring... وهذا مثال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين حرّ في أزواج (كتاب المعلّم ص136)؛ كل محادثة على النموذج مقبولة.",
+    "why_ar": "المطلوب: تحضّر محادثة على البيع. الطريقة: I'll bring... وكل واحد يقول شنو ح يجيب."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "80",
+    "lesson_code": "7.2",
+    "audio_needed": false,
+    "instruction": "You went to a bring-and-buy sale. Write a short email to a friend telling him or her all about it. Say what the sale was for, how many people were there, what you and your friend brought, what you bought, and how much money the sale brought in.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Hi Fatima, Yesterday we had a bring-and-buy sale at school. It was to collect money for children who cannot pay for school. There were more than a hundred people there. I brought some cakes and my friend brought some plants. I bought two books and a jacket. The sale brought in about 200 dollars. Are you going to have one at your school? Salma",
+      "why_ar": "إيميل قصير: تحية، شنو صار في البيع، وشنو شرا كل واحد، وسؤال في الآخر. هذا مثال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "جواب ممكن مطبوع في كتاب المعلّم ص136 (إيميل نسرين لفاطمة).",
+    "why_ar": "المطلوب: تكتب إيميل قصير على البيع. الطريقة: تحية، شنو صار، وشنو شرى كل واحد."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l2-img1",
+    "path": "prep3/u7/images/prep3-u7-l2-img1.jpg",
+    "caption_ar": "صفحة 83 كاملة من كتاب الحصة: مقالة «Send a child to school for 100 dollars»، محادثة السماع 42، وصندوق should و must",
+    "w": 800,
+    "h": 1076,
+    "bytes": 105918
+   },
+   {
+    "id": "prep3-u7-l2-img2",
+    "path": "prep3/u7/images/prep3-u7-l2-img2.jpg",
+    "caption_ar": "صفحة 79 كاملة من كتاب الواجب: تمرين A (المقطع القوي)، B (should/must)، وC (ملاحظات السماع 44)",
+    "w": 800,
+    "h": 1076,
+    "bytes": 53050
+   },
+   {
+    "id": "prep3-u7-l2-img3",
+    "path": "prep3/u7/images/prep3-u7-l2-img3.jpg",
+    "caption_ar": "صفحة 80 كاملة من كتاب الواجب: تمرين D (محادثة المزاد) وE (إيميل على المزاد)",
+    "w": 800,
+    "h": 1076,
+    "bytes": 55198
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "83",
+   "note_ar": "نص القراية هو مقالة «Send a child to school for 100 dollars» والمحادثة المطبوعة في ص83.",
+   "method_ar": "mp3 للمقالة وmp3 للمحادثة (السماع 42)، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Send a child to school for 100 dollars!",
+    "In many African countries, people have to pay to go to school. Unfortunately, many parents are too poor to do this, so their children must go without education. This is very bad for their future and for the future of Africa. Did you know that just 100 dollars will pay for one African child to go to school for a year?"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Why was Sarah upset?",
+    "options": [
+     "Because many African children cannot go to school",
+     "Because she lost her money",
+     "Because the school was closed"
+    ],
+    "answer": "Because many African children cannot go to school",
+    "why_ar": "المقالة في ص83: children must go without education."
+   },
+   {
+    "q_en": "What did the friends decide to do?",
+    "options": [
+     "have a bring-and-buy sale",
+     "write a letter to the headmistress",
+     "collect old clothes only"
+    ],
+    "answer": "have a bring-and-buy sale",
+    "why_ar": "كتاب المعلّم ص134."
+   },
+   {
+    "q_en": "Which is stronger: should or must?",
+    "options": [
+     "must",
+     "should",
+     "they are the same"
+    ],
+    "answer": "must",
+    "why_ar": "صندوق القواعد ص83: must أقوى، معناها has to."
+   },
+   {
+    "q_en": "Who is going to bring a camera to the sale?",
+    "options": [
+     "Suad",
+     "Wisal",
+     "Widad"
+    ],
+    "answer": "Suad",
+    "why_ar": "السماع 44، كتاب المعلّم ص136."
+   },
+   {
+    "q_en": "When is the sale?",
+    "options": [
+     "4 o'clock on Monday",
+     "4 o'clock on Friday",
+     "Monday morning"
+    ],
+    "answer": "4 o'clock on Monday",
+    "why_ar": "كتاب المعلّم ص136."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "شدّة المقطع في تمرين الواجب A موش مطبوعة في كتاب المعلّم ص135 (المفتاح يقول See 43)؛ الشدّ مكتوب على القاعدة المعروفة للكلمات."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: النص، should، must في المقالة، will، بناء الخطة من المشكلة، وكتابة الإيميل.",
+   "محادثة وإيميل نموذجيين من واجب ص80 ومن مثال كتاب المعلّم ص136."
+  ]
+ }
+}

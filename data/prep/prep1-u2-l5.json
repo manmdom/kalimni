@@ -1,0 +1,318 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.5 (It's mine!). المصدر: كتاب الحصة ص17، وكتاب الواجب ص16. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l5",
+  "order": 5,
+  "code": "2.5",
+  "title_en": "It's mine!",
+  "title_ar": "حقّي! — mine / yours / his / hers",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 17,
+    "pdf_page": 19
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 16,
+    "pdf_page": 16
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يفرق بين my pen و mine",
+   "يسأل Is this your …? ويجاوب It's mine / It's Omar's",
+   "يعرف أسماء الملكية: mine, yours, his, hers",
+   "يستعمل 's ولا اسم صاحب الحاجة في نفس الجملة"
+  ],
+  "vocabulary": [
+   {
+    "en": "bag",
+    "ar_ly": "شنطة",
+    "ipa": "/bæɡ/",
+    "example": "Is this your red bag?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ruler",
+    "ar_ly": "مسطرة",
+    "ipa": "/ˈruːlə(r)/",
+    "example": "It's Ahmed's ruler.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pen",
+    "ar_ly": "قلم",
+    "ipa": "/pen/",
+    "example": "That's my pen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mine",
+    "ar_ly": "حقّي",
+    "ipa": "/maɪn/",
+    "example": "Yes, it's mine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "yours",
+    "ar_ly": "حقّك",
+    "ipa": "/jɔːz/",
+    "example": "Is it yours?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hers",
+    "ar_ly": "حقّها",
+    "ipa": "/hɜːz/",
+    "example": "It's hers.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "my / your / his / her + اسم  ←→  mine / yours / his / hers بلا اسم",
+    "explain_ar": "لو جبت الاسم بعدها نقولو my pen، your ruler، his bag، her book. ولو ما جبتش الاسم نقولو mine، yours، his، hers: It's my pen = It's mine. ملاحظة: his ما تتبدّلش (his pen = his)."
+   },
+   {
+    "point": "Is this your …? — Yes, it's mine / No, it's Omar's",
+    "explain_ar": "السؤال: Is this your red bag? والجواب: No, it's Omar's (حق عمر) ولا Yes, it's mine."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Hasan and his friend: Is this your red bag, Hasan? — No, it's Omar's. / What about this black one? Is it yours? — Yes, it's mine. Is this your ruler? — No, it's Ahmed's ruler … but that's my pen.",
+    "ar_ly": "حسن وصاحبه: هذي شنطتك الحمرا يا حسن؟ — لا، حق عمر. / وهذاك الأسود؟ حقّك؟ — اي، حقّي. / هذي مسطرتك؟ — لا، مسطرة أحمد… بس هذا قلمي.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   },
+   {
+    "en": "Look! It's my pen → It's mine · It's your pen → It's yours · It's his pen → It's his · It's her pen → It's hers.",
+    "ar_ly": "شوف! my pen تولّي mine، و your pen تولّي yours، و his pen تولّي his، و her pen تولّي hers.",
+    "label_ar": "صندوق Look! المطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 17,
+    "instruction": "Listen and follow.",
+    "answers_ar": "الحوار كامل: Is this your red bag, Hasan? / No, it's Omar's. // What about this black one? Is it yours? / Yes, it's mine. Is this your ruler? / No, it's Ahmed's ruler … but that's my pen. — اللي يسأل هو صاحب حسن، وحسن هو اللي يجاوب (الشنطة الحمرا حق عمر، والسودا حق حسن، والمسطرة حق أحمد، والقلم حق اللي يسأل).",
+    "audio_needed": true,
+    "why_ar": "هذا درس الملكية بالضمائر: your = بتاعك، mine = بتاعي، yours = بتاعك (وحدها). والحوار يقول: الشنطة الحمرا حق عمر، السودا حق حسن، المسطرة حق أحمد. علاش mine ومو my bag؟ لأن mine تكفي وحدها وما تحتاجش اسم بعدها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 17,
+    "instruction": "Match the correct names with the objects.",
+    "answers": [
+     {
+      "n": "Ali",
+      "answer": "القلم (pen)",
+      "why_ar": "آخر بالون في الحوار: «that's my pen» — والقلم حق اللي يسأل، وهو مش حسن ولا عمر ولا أحمد، فباقي اسم واحد: علي."
+     },
+     {
+      "n": "Omar",
+      "answer": "الشنطة الحمرا (red bag)",
+      "why_ar": "«Is this your red bag, Hasan? — No, it's Omar's»."
+     },
+     {
+      "n": "Hasan",
+      "answer": "الشنطة السودا (black bag)",
+      "why_ar": "«What about this black one? Is it yours? — Yes, it's mine» وحسن هو اللي يجاوب."
+     },
+     {
+      "n": "Ahmed",
+      "answer": "المسطرة (ruler)",
+      "why_ar": "«No, it's Ahmed's ruler»."
+     }
+    ],
+    "why_ar": "نوصلو كل اسم بحاجته من الحوار: علي ← القلم، عمر ← الشنطة الحمرا، حسن ← السودا، أحمد ← المسطرة. علاش من الحوار؟ لأن كل واحد قال «حق شكون» في كلامه."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 17,
+    "instruction": "Ask and answer questions about your things in groups.",
+    "answers_ar": "تمرين كلام: Is this your pen? — Yes, it's mine. / No, it's Ali's. نماذج: Whose is this bag? — It's mine. · Is this your ruler? — No, it's hers. · Are these your books? — Yes, they're mine.",
+    "audio_needed": false,
+    "why_ar": "نسألو على حوايجنا: Is this your pen? — Yes, it's mine. / No, it's Ali's. علاش mine مرة وAli's مرة؟ لأن mine للمتكلم وAli's لاسم شخص. وللجمع: Are these your books? — Yes, they're mine."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 16,
+    "lesson_code": "2.5",
+    "instruction": "Match the questions with the correct answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Whose car is this? — It's the teacher's.",
+      "why_ar": "سؤال على صاحب الحاجة، والجواب 's."
+     },
+     {
+      "n": 2,
+      "answer": "Is this Jack's flat? — No, he lives in a house.",
+      "why_ar": "السؤال على الشقة، والجواب ينفي ويقول بيت."
+     },
+     {
+      "n": 3,
+      "answer": "Are these your brothers? — No, I've got two sisters.",
+      "why_ar": "السؤال على الخوت، والجواب يقول عنده زوز خوات."
+     },
+     {
+      "n": 4,
+      "answer": "Whose bikes are these? — The red one is mine and the blue one is Ali's.",
+      "why_ar": "سؤال على البسكليتات، والجواب يوزّعهم بين mine و Ali's."
+     },
+     {
+      "n": 5,
+      "answer": "Are these chocolates yours? — No, they are for my mother.",
+      "why_ar": "السؤال yours، والجواب يقول ماهيش حقه — لأمه."
+     }
+    ],
+    "why_ar": "نوصلو السؤال بالجواب. علاش ما نطابقوش بالترتيب؟ لأن الأسئلة على حوايج مختلفة (car، flat، brothers، bikes، chocolates)، وكل جواب يجاوب وحدة بس. ندوّرو على الكلمة المشتركة بين السؤال والجواب."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 16,
+    "lesson_code": "2.5",
+    "instruction": "Rewrite the sentences. Use one word in place of the underlined words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "That's not your juice, it's mine. (محلول)",
+      "why_ar": "my juice → mine."
+     },
+     {
+      "n": 2,
+      "answer": "The blue bike is Ali's.",
+      "why_ar": "Ali's bike → Ali's (نحذفو bike)."
+     },
+     {
+      "n": 3,
+      "answer": "This flat is his.",
+      "why_ar": "his flat → his."
+     },
+     {
+      "n": 4,
+      "answer": "Are these pencils yours?",
+      "why_ar": "your pencils → yours."
+     },
+     {
+      "n": 5,
+      "answer": "Is this black car the doctor's?",
+      "why_ar": "the doctor's car → the doctor's."
+     },
+     {
+      "n": 6,
+      "answer": "No, the blue one is hers.",
+      "why_ar": "her car → hers."
+     }
+    ],
+    "why_ar": "كل جملة فيها كلمات مكررة، فنبدّلوهم بكلمة وحدة: my juice ← mine، his flat ← his، her car ← hers. علاش كلمة وحدة؟ لأن التكرار يطوّل الجملة، والإنجليزي يحب الاختصار."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l5-img1",
+    "path": "prep1/u2/images/prep1-u2-l5-cb-a.jpg",
+    "caption_ar": "حوار 2.5 — Is this your red bag? (كتاب الحصة ص17)",
+    "w": 800,
+    "h": 666,
+    "bytes": 47158
+   },
+   {
+    "id": "prep1-u2-l5-img2",
+    "path": "prep1/u2/images/prep1-u2-l5-cb-b-look.jpg",
+    "caption_ar": "تمرين B بالأشياء وصندوق Look! (كتاب الحصة ص17)",
+    "w": 800,
+    "h": 693,
+    "bytes": 51992
+   },
+   {
+    "id": "prep1-u2-l5-img3",
+    "path": "prep1/u2/images/prep1-u2-l5-wb-a-b.jpg",
+    "caption_ar": "تمرين A (توصيل) و B (إعادة كتابة) (كتاب الواجب ص16)",
+    "w": 800,
+    "h": 1216,
+    "bytes": 65968
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الحوار والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "It's my pen. = It's ___.",
+    "options": [
+     "mine",
+     "my",
+     "me"
+    ],
+    "answer": "mine",
+    "why_ar": "my pen بلا اسم تولّي mine."
+   },
+   {
+    "q_en": "Is this your bag? — Yes, it's ___.",
+    "options": [
+     "yours",
+     "your",
+     "you"
+    ],
+    "answer": "yours",
+    "why_ar": "your bag بلا اسم تولّي yours."
+   },
+   {
+    "q_en": "It's her book. = It's ___.",
+    "options": [
+     "hers",
+     "her",
+     "she"
+    ],
+    "answer": "hers",
+    "why_ar": "her book بلا اسم تولّي hers."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (200dpi، 1 يناير 2027).",
+   "توصيل الأسماء بالأشياء في تمرين B: الكتاب ما يعطيش الجواب، والحل من الحوار نفسه (الأربعة أسماء كلهم مذكورين)."
+  ]
+ }
+}

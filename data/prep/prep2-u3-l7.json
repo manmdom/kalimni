@@ -1,0 +1,497 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.7 (Once Upon a Time …). المصدر: كتاب الحصة 39، وكتاب الواجب 37–38. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l7",
+  "order": 7,
+  "code": "3.7",
+  "title_en": "Once Upon a Time …",
+  "title_ar": "كان يا ما كان…",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 39,
+    "pdf_page": 40,
+    "page_range_ar": "39"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 37,
+    "pdf_page": 38,
+    "page_range_ar": "37–38"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يسمع قصة الراعي والذئب ويرتّب الصور حسب أحداث القصة",
+   "يفهم مغزى القصة: اللي يكذب ما حد يصدّقه حتى لما يقول الحق",
+   "يعرف كلمات القصة: shepherd, sheep, wolf, bored, dead, tell a lie",
+   "يعيد يحكي القصة بالماضي البسيط وبظروف الحال (loudly, sadly, happily)"
+  ],
+  "vocabulary": [
+   {
+    "en": "shepherd",
+    "ar_ly": "راعي",
+    "ipa": "/ˈʃepəd/",
+    "example": "Once upon a time, there was a shepherd.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sheep",
+    "ar_ly": "خروف / غنم",
+    "ipa": "/ʃiːp/",
+    "example": "The shepherd was looking after his sheep.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wolf",
+    "ar_ly": "ذيب",
+    "ipa": "/wʊlf/",
+    "example": "A wolf has eaten my sheep!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bored",
+    "ar_ly": "مِلّان / زهقان",
+    "ipa": "/bɔːd/",
+    "example": "I'm bored.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "funny",
+    "ar_ly": "مضحك",
+    "ipa": "/ˈfʌni/",
+    "example": "That's not funny.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dead",
+    "ar_ly": "ميّت",
+    "ipa": "/ded/",
+    "example": "All of his sheep were dead.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tell a lie",
+    "ar_ly": "يكذب",
+    "ipa": "/tel ə laɪ/",
+    "example": "Do not tell a lie.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "laugh at somebody",
+    "ar_ly": "يضحك على حد",
+    "ipa": "/lɑːf æt/",
+    "example": "Do not laugh at people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "village",
+    "ar_ly": "قرية / بلدة",
+    "ipa": "/ˈvɪlɪdʒ/",
+    "example": "He ran into the village and shouted.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "field",
+    "ar_ly": "حقل / مزرعة",
+    "ipa": "/fiːld/",
+    "example": "The men went to the field.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "believe",
+    "ar_ly": "يصدّق",
+    "ipa": "/bɪˈliːv/",
+    "example": "We don't believe you.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shout",
+    "ar_ly": "يعيّط",
+    "ipa": "/ʃaʊt/",
+    "example": "He ran into the village and shouted.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "once upon a time",
+    "ar_ly": "كان يا ما كان",
+    "ipa": "/wʌns əˈpɒn ə taɪm/",
+    "example": "Once upon a time, there was a shepherd.",
+    "vocabulary_type": "phrase"
+   },
+   {
+    "en": "look after",
+    "ar_ly": "يعتني بـ / يرعى",
+    "ipa": "/lʊk ˈɑːftə/",
+    "example": "He was looking after his sheep all day.",
+    "vocabulary_type": "phrase"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط للحكي",
+    "explain_ar": "القصص تتحكى بالماضي البسيط: was، ran، shouted، laughed، went، saw، were. والأفعال الشاذة نحفظوها: go > went، see > saw، eat > ate."
+   },
+   {
+    "point": "ظروف الحال في الحكي",
+    "explain_ar": "loudly (بصوت عالي)، sadly (بحزن)، happily (بفرح)، angrily (بزعاف)، quickly (بالسريع). الظرف يزيد الحياة للقصة: He sat down and cried sadly."
+   },
+   {
+    "point": "الكلام المنقول البسيط",
+    "explain_ar": "في القصة الشخصيات تهدر: 'That's not funny,' one of the men said. / 'We don't believe you.' نكتبو كلامهم بين علامتين تنصيص، ونقولو بعدها said."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Once upon a time, there was a shepherd. He was bored. 'I've done nothing all day,' he said. Then he had an idea. He ran into the village and shouted, 'A wolf has eaten my sheep!'",
+    "ar_ly": "كان يا ما كان، كان فيه راعي غنم. كان زهقان وقال: «ما عملت حتى حاجة اليوم كله». وبعدها جاتو فكرة: جرى للقرية وعيّط: «الذيب كلا غنمي!» — لاحظ: has eaten (مضارع تام) في الكلام المباشر، والحكي كله ماضي.",
+    "label_ar": "بداية القصة ص39"
+   },
+   {
+    "en": "The men of the village ran to the field, but there was no wolf and the sheep were eating happily. The shepherd laughed loudly. 'That's not funny,' one of the men said angrily. The shepherd did this four times and the men went to the field every time.",
+    "ar_ly": "رجال القرية جرّو للحقل، بس ما كانش ذيب، والغنم كانت تاكل بفرح (happily). الراعي ضحك بصوت عالي (loudly). واحد من الرجال قال بزعاف (angrily): «هذا مش مضحك». وعملها الراعي أربع مرات، والرجال كل مرة يمشيو للحقل.",
+    "label_ar": "وسط القصة ص39"
+   },
+   {
+    "en": "On the fifth day, the shepherd saw a wolf near his sheep. He ran to the village. 'Come quickly,' he said. 'I've seen a wolf.' 'We don't believe you,' said one of the men and they didn't go to the field. The shepherd went back to the field. All of his sheep were dead. He sat down and cried sadly.",
+    "ar_ly": "في اليوم الخامس، الراعي شاف ذيب قريب من غنمه. جرى للقرية وقال: «تعالو بالسريع، شفت ذيب». واحد من الرجال قال: «ما نصدّقوكش»، وما مشيوش للحقل. الراعي رجع للحقل، ولقى غنمه كلها ميّتة. قعد وقعد يعيّط بحزن (cried sadly).",
+    "label_ar": "آخر القصة ص39"
+   },
+   {
+    "en": "Which of these does the story tell you? Do not laugh at people. / Do not tell a lie. / Wolves are dangerous.",
+    "ar_ly": "الدرس اللي في القصة: «ما تكذبش» (Do not tell a lie). لأنه لما كذب أربع مرات، في المرة الخامسة ما حد صدّقو. «ما تضحكش على الناس» فكرة مليحة بس مش هي المقصودة هنا، و«الذئاب خطيرة» معلومة مش درس.",
+    "label_ar": "تمرين B ص39"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 39,
+    "audio_needed": true,
+    "instruction": "Look at the pictures. Do you know this story? Listen to the story and put the pictures in order.",
+    "answers_ar": "أرقام الصناديق من كتاب المعلم ص67 (من اليسار لليمين، من فوق لتحت): 7 – 2 – 3 / 1 – 6 – 4 / 5.\nجدول الصورة > الرقم:\nفوق: 1 الراعي عيّاط مع غنمه > 7 ؛ 2 «A wolf!» > 2 ؛ 3 «That's not funny» والراعي يضحك > 3.\nتحت: 4 «I'm bored» > 1 ؛ 5 «We don't believe you» > 6 ؛ 6 «Not again!» > 4.\nوالصورة السابعة (الذيب عند الغنم) > 5.\nوترتيب الأحداث بنفس الأرقام: 1 الراعي زهقان («I'm bored») ؛ 2 عيّط «A wolf!» ؛ 3 الرجال جرّو ولقاو الغنم تاكل، وواحد منهم قال «That's not funny» والراعي ضحك ؛ 4 الرجال قالو «Not again!» ؛ 5 الذيب جا الحقيقي ؛ 6 الرجال ما صدّقوهش («We don't believe you») ؛ 7 الراعي قعد يعيّط على غنمه الميّتة.",
+    "verify_note_ar": "أرقام الصناديق من كتاب المعلم ص67 حرفياً (7 2 3 / 1 6 4 / 5)، وترتيب الأحداث مستخرج من نص القصة في كتاب الواجب ص37 ومن الصور — الاتنين متطابقين. المقطع الرسمي 27.",
+    "audio_track": 27,
+    "why_ar": "ترتيب القصة من الصور: الراعي يزهق، يصيح «ذيب!»، الناس تجيو وتلقى ما فماش، وبعدها يجي الذيب بجد. الترتيب يتبع السبب والنتيجة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 39,
+    "audio_needed": false,
+    "instruction": "Answer the question. Which of these does the story tell you? (Do not laugh at people. / Do not tell a lie. / Wolves are dangerous.)",
+    "answers_ar": "Do not tell a lie. (ما تكذبش) — لأنو الكذب خلّى الناس ما يصدّقوهش لما قال الحق.",
+    "verify_note_ar": "الحل من كتاب المعلم ص67.",
+    "why_ar": "الدرس من آخر القصة: الناس ما صدّقوهش لما قال الحق، فالدرس «ما تكذبش»."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 39,
+    "audio_needed": true,
+    "instruction": "What do you think these words mean? (shepherd, sheep, bored, wolf, funny, dead)",
+    "answers_ar": "shepherd = راعي الغنم. sheep = خروف/غنم. bored = زهقان/مِلّان. wolf = ذيب. funny = مضحك. dead = ميّت. والمعاني تنفهم من الصور ومن القصة.",
+    "verify_note_ar": "شرح معاني كلمات من القصة (كتاب المعلم ص67).",
+    "audio_track": 27,
+    "why_ar": "المعاني من الصورة والقصة: shepherd و sheep في نفس المشهد، و bored إحساس الراعي، و wolf هو الخطر. القصة تعطيك المعنى بلا ترجمة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 39,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on pages 37 and 38 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على الصفحتين 37 و 38.",
+    "why_ar": "إحالة: تمارين A–C ص37–38، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 37,
+    "lesson_code": "3.7",
+    "audio_needed": true,
+    "instruction": "Listen to the story on page 39 of your Course Book again and answer the questions. Write notes. (1 How did the shepherd feel? 2 He said a wolf was eating his sheep. Was this true? 3 What were the sheep doing when the men ran to the field? 4 How many times did they go to the field? 5 Did they see a wolf? 6 What did the shepherd see on the fifth day? 7 Why did the men not go to the field? 8 Why did the shepherd cry?)",
+    "why_ar": "كل جواب من القصة: هو قال بنفسو I'm bored، وما كانش ذيب. والجواب القصير يكفي.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bored.",
+      "why_ar": "هو قال بنفسه: I'm bored."
+     },
+     {
+      "n": 2,
+      "answer": "No.",
+      "why_ar": "ما كانش ذيب — كان كذب."
+     },
+     {
+      "n": 3,
+      "answer": "Eating happily.",
+      "why_ar": "the sheep were eating happily."
+     },
+     {
+      "n": 4,
+      "answer": "Four times.",
+      "why_ar": "The shepherd did this four times."
+     },
+     {
+      "n": 5,
+      "answer": "No.",
+      "why_ar": "there was no wolf — ما لقاو حتى ذيب."
+     },
+     {
+      "n": 6,
+      "answer": "A wolf near his sheep.",
+      "why_ar": "في اليوم الخامس شاف ذيب حقيقي."
+     },
+     {
+      "n": 7,
+      "answer": "Because they didn't believe him.",
+      "why_ar": "قالولو: We don't believe you."
+     },
+     {
+      "n": 8,
+      "answer": "Because all his sheep were dead.",
+      "why_ar": "لقى غنمه كلها ميّتة، فقعد يعيّط."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص68، والقصة مقروءة من ص39.",
+    "audio_track": 27
+   },
+   {
+    "exercise": "B",
+    "printed_page": 37,
+    "lesson_code": "3.7",
+    "audio_needed": false,
+    "instruction": "Read the story about the shepherd. Write the missing words and sentences.",
+    "why_ar": "تكمّل القصة بالكلمات الناقصة: shepherd و bored، والفعل في المضارع التام (I've done).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "shepherd",
+      "why_ar": "البطل: راعي الغنم."
+     },
+     {
+      "n": 2,
+      "answer": "bored",
+      "why_ar": "He was bored — زهقان."
+     },
+     {
+      "n": 3,
+      "answer": "I've done",
+      "why_ar": "الجملة: I've done nothing all day."
+     },
+     {
+      "n": 4,
+      "answer": "idea",
+      "why_ar": "Then he had an idea — جاتو فكرة."
+     },
+     {
+      "n": 5,
+      "answer": "has eaten my sheep",
+      "why_ar": "الجملة: A wolf has eaten my sheep!"
+     },
+     {
+      "n": 6,
+      "answer": "ran to the field",
+      "why_ar": "الرجال جرّو للحقل."
+     },
+     {
+      "n": 7,
+      "answer": "wolf",
+      "why_ar": "there was no wolf."
+     },
+     {
+      "n": 8,
+      "answer": "happily",
+      "why_ar": "the sheep were eating happily — بفرح."
+     },
+     {
+      "n": 9,
+      "answer": "loudly",
+      "why_ar": "The shepherd laughed loudly — بصوت عالي."
+     },
+     {
+      "n": 10,
+      "answer": "funny",
+      "why_ar": "That's not funny — هذا مش مضحك."
+     },
+     {
+      "n": 11,
+      "answer": "angrily",
+      "why_ar": "one of the men said angrily — بزعاف."
+     },
+     {
+      "n": 12,
+      "answer": "four",
+      "why_ar": "The shepherd did this four times."
+     },
+     {
+      "n": 13,
+      "answer": "fifth",
+      "why_ar": "On the fifth day — اليوم الخامس."
+     },
+     {
+      "n": 14,
+      "answer": "quickly",
+      "why_ar": "Come quickly — تعال بالسريع."
+     },
+     {
+      "n": 15,
+      "answer": "seen a wolf",
+      "why_ar": "I've seen a wolf — شفت ذيب."
+     },
+     {
+      "n": 16,
+      "answer": "don't believe you",
+      "why_ar": "We don't believe you — ما نصدّقوكش."
+     },
+     {
+      "n": 17,
+      "answer": "didn't go to the field",
+      "why_ar": "they didn't go to the field — ما مشيوش."
+     },
+     {
+      "n": 18,
+      "answer": "to the field",
+      "why_ar": "The shepherd went back to the field."
+     },
+     {
+      "n": 19,
+      "answer": "sheep",
+      "why_ar": "All of his sheep — غنمه كلها."
+     },
+     {
+      "n": 20,
+      "answer": "were dead",
+      "why_ar": "were dead — كانو ميّتين."
+     },
+     {
+      "n": 21,
+      "answer": "sadly",
+      "why_ar": "He sat down and cried sadly — بحزن."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص68 و ص70، ومقارن بنص القصة في كتاب الحصة ص39."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 38,
+    "lesson_code": "3.7",
+    "audio_needed": false,
+    "instruction": "Write your own story. With a friend, write a short story about a boy or girl who got into trouble by not telling the truth.",
+    "why_ar": "تكتب قصة مع صاحبك: بداية (Once upon a time)، وبعدها حدث، وبعدها نتيجة. استعمل الماضي والمضارع التام.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "نموذج من كتاب المعلم ص70: Once upon a time, there was a princess. She had a beautiful necklace. One day she lost it and she told her father that her sister had taken it. Her father was very angry with her sister. The next day the princess found the necklace in her pocket. She was very sorry and she told her father the truth. Her father was angry with her, and her sister was sad.",
+      "why_ar": "النموذج فيه نفس عناصر القصة: بداية بـ Once upon a time، مشكلة بسبب كذبة، وبعدها الحق بان."
+     }
+    ],
+    "verify_note_ar": "النموذج من كتاب المعلم ص70."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l7-img1",
+    "path": "prep2/u3/images/prep2-u3-l7-cb-pictures.jpg",
+    "caption_ar": "تمرين A: ست صور من قصة الراعي نرتّبوها (كتاب الحصة ص39)",
+    "w": 800,
+    "h": 889,
+    "bytes": 99424
+   },
+   {
+    "id": "prep2-u3-l7-img2",
+    "path": "prep2/u3/images/prep2-u3-l7-cb-picture7.jpg",
+    "caption_ar": "الصورة السابعة: الذئب عند الخروف (ص39)",
+    "w": 331,
+    "h": 462,
+    "bytes": 18377
+   },
+   {
+    "id": "prep2-u3-l7-img3",
+    "path": "prep2/u3/images/prep2-u3-l7-wb-notes.jpg",
+    "caption_ar": "تمرين A: ثمانية أسئلة نجاوبو عليها بملاحظات قصيرة (كتاب الواجب ص37)",
+    "w": 800,
+    "h": 679,
+    "bytes": 53604
+   },
+   {
+    "id": "prep2-u3-l7-img4",
+    "path": "prep2/u3/images/prep2-u3-l7-wb-gaps.jpg",
+    "caption_ar": "تمرين B: نص القصة بواحد وعشرين فراغ (كتاب الواجب ص37–38)",
+    "w": 800,
+    "h": 698,
+    "bytes": 52733
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس قصة سماع (Once Upon a Time، ص39) ونصها مكتوب كذلك في كتاب الواجب ص37. الصوت ما تولّدش توا — الحقل جاهز للمرحلة الجاية المقطع الرسمي رقم 27. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Why did the men not go to the field on the fifth day?",
+    "options": [
+     "because they didn't believe the shepherd",
+     "because they were eating",
+     "because it was raining"
+    ],
+    "answer": "because they didn't believe the shepherd",
+    "why_ar": "قالولو: We don't believe you، لأنو كذب عليهم قبل."
+   },
+   {
+    "q_en": "What is the lesson of the story?",
+    "options": [
+     "Do not tell a lie.",
+     "Wolves are dangerous.",
+     "Do not laugh at people."
+    ],
+    "answer": "Do not tell a lie.",
+    "why_ar": "الكذب خلّى الناس ما يصدّقوهش لما قال الحق."
+   },
+   {
+    "q_en": "He sat down and cried ___.",
+    "options": [
+     "sadly",
+     "sad",
+     "sadness"
+    ],
+    "answer": "sadly",
+    "why_ar": "الظرف يوصّف الفعل cried: sadly."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

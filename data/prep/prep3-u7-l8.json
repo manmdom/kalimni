@@ -1,0 +1,581 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الثامن في الوحدة 7: حكاية بوب وبشير في الرحلة الجبلية وإنقاذ جيم كوبر بالمروحية، مع ورقة معلومات وملاحظات سماع وتعريفات، وRound up الوحدة 7.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l8",
+  "order": 8,
+  "code": "7.8",
+  "title_en": "Bob and Bashir – The Medals",
+  "title_ar": "بوب وبشير — الميداليات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "91-93",
+    "pdf_page": "92-94"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "86-87",
+    "pdf_page": "87-88"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الحكاية في ص91–92، وRound up في ص93، والواجب ص86–87. مفتاح الأجوبة ونصوص السماع 48 و49 في كتاب المعلّم ص147–149."
+  },
+  "objectives_ar": [
+   "يقرا حكاية طويلة ويجاوب على أسئلة الفهم",
+   "يرتّب أحداث الحكاية ويحكيها بالماضي البسيط",
+   "يفرّق بين must (واجب) وmustn't (منع) وhad to (الماضي)",
+   "يكتب ورقة معلومات على حكاية: العنوان، الشخصيات، الموضوع، الراي، الكلمات الجديدة",
+   "ياخذ ملاحظات من محادثة مسموعة",
+   "يعطي أمثلة جديدة على اللي تعلّمو في الوحدة في Round up"
+  ],
+  "vocabulary": [
+   {
+    "en": "guys",
+    "ar_ly": "يا شباب، يا جماعة",
+    "ipa": "/ɡaɪz/",
+    "example": "'Come on, guys. Faster! Faster!' he called.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "slip",
+    "ar_ly": "يتزحلق، يزلق",
+    "ipa": "/slɪp/",
+    "example": "Suddenly he slipped and fell.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "serious",
+    "ar_ly": "خطير، ما يتساهلش بيه",
+    "ipa": "/ˈsɪəriəs/",
+    "example": "You never know. It might be serious.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "helicopter",
+    "ar_ly": "هليكوبتر، طيّارة مروحية",
+    "ipa": "/ˈhelɪkɒptə/",
+    "example": "In a very short time, a rescue helicopter arrived.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stretcher",
+    "ar_ly": "نقّالة، محمّل",
+    "ipa": "/ˈstretʃə/",
+    "example": "Bashir and I lifted Jim on to our stretcher.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cheer",
+    "ar_ly": "يهلّل، يشجّع",
+    "ipa": "/tʃɪə/",
+    "example": "The next day, everybody cheered as Rod Border pinned on Bashir's medal.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pin",
+    "ar_ly": "يدبّس بدبّوس، يعلّق",
+    "ipa": "/pɪn/",
+    "example": "Then Rod pinned on my medal.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "press",
+    "ar_ly": "يضغط",
+    "ipa": "/pres/",
+    "example": "He pressed too hard.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rescue",
+    "ar_ly": "إنقاذ، ينقذ",
+    "ipa": "/ˈreskjuː/",
+    "example": "Dick, Bob and Bashir rescued Jim using a helicopter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "urgent",
+    "ar_ly": "مستعجل، ضروري توا",
+    "ipa": "/ˈɜːdʒənt/",
+    "example": "We have to send a message to Southport. It's urgent!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "habitat",
+    "ar_ly": "الموطن الطبيعي",
+    "ipa": "/ˈhæbɪtæt/",
+    "example": "A forest is a good habitat for many animals and plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "factory",
+    "ar_ly": "مصنع",
+    "ipa": "/ˈfækt(ə)ri/",
+    "example": "There is a new car factory near the city.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "playground",
+    "ar_ly": "ساحة اللعب",
+    "ipa": "/ˈpleɪɡraʊnd/",
+    "example": "The children play in the playground between lessons.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "headmistress",
+    "ar_ly": "مديرة المدرسة",
+    "ipa": "/ˌhedˈmɪstrəs/",
+    "example": "The headmistress spoke to the students in the morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "forest",
+    "ar_ly": "غابة",
+    "ipa": "/ˈfɒrɪst/",
+    "example": "Many animals live in the forest.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط في الحكاية",
+    "explain_ar": "الحكاية كلها في الماضي البسيط: slipped, fell, found, tied, drove, arrived, landed, carried, cheered, pinned, pressed. الأفعال المنتظمة زادت ed، وغير المنتظمة تبدّلت (fall-fell, drive-drove, find-found, carry-carried). (ص91–92)"
+   },
+   {
+    "point": "must وmustn't للواجب والمنع",
+    "explain_ar": "must تأكّد إن الحاجة لازم تصير: «You must be careful»، وmustn't تمنع: «You mustn't move him». في الحكاية قال الطيّار: «You mustn't move him. Not like that»، يعني ممنوع تحرّكوه. (ص92)"
+   },
+   {
+    "point": "had to للماضي",
+    "explain_ar": "كانت must في الماضي تولّي had to: «Two of you will have to go to the nearest farm»، و«They both had to shout because there was a lot of noise». بعد have to نستعملو الفعل في المصدر بلا to زايدة. (ص91–92)"
+   },
+   {
+    "point": "المضارع التام مع been",
+    "explain_ar": "«I've been on the radio to Southport Hospital» يعني اتصلت بالراديو وتوّا الخبر وصل. المضارع التام يربط حاجة صارت بالماضي بنتيجتها في الحاضر. (ص92)"
+   },
+   {
+    "point": "should للمشورة",
+    "explain_ar": "وقتاش نعطيو مشورة نستعملو should + فعل: «We should do something to help poor children in Africa». وردّها: «No. We must do something. We have to». must أقوى من should. (Round up ص93)"
+   }
+  ],
+  "explain": [
+   {
+    "en": "A story about a mountain walk.",
+    "ar_ly": "الحكاية على بوب وبشير في رحلة جبلية. جيم كوبر كان يجري في الجبل «like a goat»، وبعدها زلق وطاح وكسر رجلو. تشاك وعزيز لقاو زوز عيدان وربطوهم برجلو، لكن ما يقدرش يتحرّك. سأل: «Can any of you drive?»، وبشير قال: «I can. I drove a tractor on my uncle's farm».",
+    "label_ar": "بداية الحكاية"
+   },
+   {
+    "en": "Getting help.",
+    "ar_ly": "بوب وبشير رجعو للباص، وبوب لقا أقرب بلدة في الخريطة وعطى الاتجاهات. بعد ساعة شافو ديار، وقفو عند أول دار. شاب حلّلهم الباب، وبشير قال ليه: «There's been an accident. We have to send a message to Southport. It's urgent!». في وقت قصير وصلت هليكوبتر إنقاذ، والطيّار اسمه ديك بيرد.",
+    "label_ar": "طلب النجدة"
+   },
+   {
+    "en": "The rescue.",
+    "ar_ly": "ديك قال: «Climb in» و«look out for your friends». بعد خمس دقايق شافوهم: تشاك وبول وهانز وعزيز كانو يلوّحو بإيديهم بالجاكيتات «like flags in the wind». وقتاش هبطو، تشاك وهانز حبّو يرفعو جيم، وديك منعهم: «You mustn't move him». عملو نقّالة من زوز خشبات وتلات سويدرات، وهزّوه للهليكوبتر.",
+    "label_ar": "الإنقاذ"
+   },
+   {
+    "en": "The medals.",
+    "ar_ly": "ودّو جيم للسبيطار، وصاحب ديك ردّهم للمخيّم. رود بوردر جاء يجري عليهم، وبوب قال لبشير: «What have we done now?». رود قال: «You were fantastic. You're going to get a medal. Both of you. The WYC medal». الغدوة، وقتاش دبّس الميدالية على صدر بوب، ضغط هلبا، وبوب فكّرها نملة وصاح «Ants! Ants!» وطاح في المسبح.",
+    "label_ar": "الميداليات"
+   },
+   {
+    "en": "The funny ending.",
+    "ar_ly": "النهاية كوميدية: بشير ضحك وقال ليه: «It was only this»، وكان ماسك دبّوس الميدالية. بوب قال: «Why me? Why do these things always happen to me?». هذا يورّينا إن الحكاية موش غير مغامرة، فيها ضحك على بوب.",
+    "label_ar": "النهاية"
+   },
+   {
+    "en": "Story information sheet.",
+    "ar_ly": "واجب A يطلب ورقة معلومات: العنوان، الشخصيات، على شنو الحكاية، علاش عجبتك ولا ما عجبتكش، والكلمات الجديدة. مثال من كتاب المعلّم: العنوان «Bob and Bashir – The Medals»، والشخصيات بوب وبشير وجيم كوبر وتشاك وعزيز وديك بيرد وبول وهانز ورود بوردر.",
+    "label_ar": "ورقة المعلومات"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "91-92",
+    "audio_needed": true,
+    "instruction": "Listen 48 and read the story then answer the questions. 1 Who was leading the walk in the mountains? 2 Who drove the bus to get help? 3 Who pinned the medals on Bob and Bashir?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Jim Cooper",
+      "why_ar": "كتاب المعلّم ص147: المرشد اسمه جيم كوبر، والدليل «Jim Cooper» في القصة."
+     },
+     {
+      "n": 2,
+      "answer": "Bashir",
+      "why_ar": "بشير هو اللي خذا الميدالية الذهبية، والدليل ص147."
+     },
+     {
+      "n": 3,
+      "answer": "Rod Border",
+      "why_ar": "رود بورد هو اللي خذا ميدالية، والدليل ص147."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الثلاثة مطبوعة في كتاب المعلّم ص147 (Lesson 8, A Answers).",
+    "why_ar": "المطلوب: تسمع وتقرا الحكاية وتجاوب. الطريقة: نقرا السؤال ونقلّبو على الجملة في الحكاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "92",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 86 and 87 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A, B, C and D on pages 86 and 87.",
+      "why_ar": "إحالة على الواجب؛ الأجوبة كلها تحت في workbook_answers."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص92 (كتاب المعلّم ص147).",
+    "why_ar": "التمرين يحوّل للواجب ص86 و87."
+   },
+   {
+    "exercise": "A",
+    "printed_page": "93",
+    "label_ar": "Round up الوحدة",
+    "audio_needed": false,
+    "instruction": "Round up. Here are some of the things you practised in Unit 7. Discuss each item with a partner. Take it in turns to give another example. Now you can: read headlines and understand their form / use should and must / make offers / express agreement and disagreement / describe possible future events / and you can: write notes based on conversations, talk about world problems, make conversations about a bring-and-buy sale, use pictures to tell part of a story and work out an ending, give orders to people who have dropped litter, read quickly to find the topics of paragraphs and to find names then more carefully to find details.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Two boys rescued by helicopter (headline) = Two boys were rescued by a helicopter.",
+      "why_ar": "البند الأول: عنوان صحفي من جملة كاملة. نحيّدو was وthe ونستعملو التصريف الثالث: Two boys rescued by helicopter.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: We should plant more trees. No, we must plant more trees. We have to.",
+      "why_ar": "البند الثاني: should نصيحة، وmust إلزام. «We should plant more trees» نصيحة، و«No, we must plant more» إلزام أقوى.",
+      "answer_type": "example"
+     },
+     {
+      "n": 3,
+      "answer": "Example: I'll bring some drinks. I'll bring some music.",
+      "why_ar": "البند الثالث: العروض بـI'll + الفعل: I'll bring some drinks. العارض يقترح شنو يجيب.",
+      "answer_type": "example"
+     },
+     {
+      "n": 4,
+      "answer": "Example: I agree. We should all help to keep our town clean.",
+      "why_ar": "بند الاتفاق والاختلاف: نستعملو I agree / I disagree + سبب، ومثال جديد موش جملة من الكتاب.",
+      "answer_type": "example"
+     },
+     {
+      "n": 5,
+      "answer": "Example: There may be less rain. Farmland might become desert. It's possible that the weather will change.",
+      "why_ar": "البند الخامس: may وmight للاحتمال: There may be less rain. Farmland might become desert.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "Round up ص93 فيه بنود للنقاش بلا جواب مطبوع؛ الأمثلة من الكتاب نفسه وكتاب المعلّم ص149 يقول التلاميذ يزيدو أمثلة على روحهم.",
+    "why_ar": "التمرين مراجعة الوحدة: العناوين، should/must، العروض، الاتفاق، والاحتمال. المطلوب مثال على كل بند."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "86",
+    "lesson_code": "7.8",
+    "audio_needed": false,
+    "instruction": "Read the story on pages 91 and 92 of the Course Book and complete the information sheet below. (1 Title, 2 Characters, 3 What is it about, 4 Why I liked/didn't like the story, 5 New words)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bob and Bashir – The Medals",
+      "why_ar": "العنوان مطبوع فوق القصة في ص91: Bob and Bashir – The Medals."
+     },
+     {
+      "n": 2,
+      "answer": "Bob, Bashir, Jim Cooper, Chuck, Aziz, Dick Bird, Paul, Hans, Rod Border",
+      "why_ar": "الشخصيات: بوب، بشير، جيم كوبر، تشاك، عزيز، ديك بيرد، بول، هانز."
+     },
+     {
+      "n": 3,
+      "answer": "The story is about when Jim Cooper breaks his leg on a mountain walk. Bob and Bashir help to rescue him in a helicopter. They both get medals, but Bob thinks he is being attacked by ants and jumps in the pool.",
+      "why_ar": "الملخّص: جيم كوبر كسر رجلو في الجبل، والولاد نجّاوه بالهليكوبتر والنقالة."
+     },
+     {
+      "n": 4,
+      "answer": "Example: I liked the story because it was really exciting. The ending is also very funny!",
+      "why_ar": "رأي شخصي: المهم تقول علاش عجبتك، وهذا مثال.",
+      "answer_type": "example"
+     },
+     {
+      "n": 5,
+      "answer": "helicopter, stretcher",
+      "why_ar": "الكلمات الجديدة: helicopter, stretcher."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص147 (WB A Possible answers).",
+    "why_ar": "المطلوب: تعبّي ورقة معلومات على الحكاية. الطريقة: العنوان، الشخصيات، الملخّص، رأيك، والكلمات الجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "86",
+    "lesson_code": "7.8",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the words from the box. (drove, broke, thought, rescued)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "broke",
+      "why_ar": "broke: «Jim Cooper broke his leg»: كسر رجلو، والفعل في الماضي."
+     },
+     {
+      "n": 2,
+      "answer": "drove",
+      "why_ar": "drove: بشير ساق (drive) للمكان، والماضي drove."
+     },
+     {
+      "n": 3,
+      "answer": "rescued",
+      "why_ar": "rescued: ديك وبوب وبشير نجّاو جيم، والفعل في الماضي."
+     },
+     {
+      "n": 4,
+      "answer": "thought",
+      "why_ar": "thought: بوب خمّم إن نملة عضّتو، والماضي thought."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص148 (WB B Answers).",
+    "why_ar": "المطلوب: تكمّل الجُمل بكلمات من الصندوق. الطريقة: نقرا الجملة ونشوفو الفعل اللي يعطي المعنى."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "87",
+    "lesson_code": "7.8",
+    "audio_needed": true,
+    "instruction": "Listen 49 to some boys and answer the questions. Write notes. 1 Where are the boys? 2 What do they see? 3 What does Yassir say they must do? 4 What do they collect it in? 5 Is Jamal happy to do it? 6 What does Yassir tell Jamal to do?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "at the beach",
+      "why_ar": "من السماع 49: الولاد كانو في الشاطئ."
+     },
+     {
+      "n": 2,
+      "answer": "litter",
+      "why_ar": "المشكل اللي شافوه هو الزبالة (litter)."
+     },
+     {
+      "n": 3,
+      "answer": "pick it up",
+      "why_ar": "الحل: يلمّوها (pick it up)."
+     },
+     {
+      "n": 4,
+      "answer": "plastic bags",
+      "why_ar": "الزبالة كانت أكياس بلاستيك (plastic bags)."
+     },
+     {
+      "n": 5,
+      "answer": "no",
+      "why_ar": "جمال قال لا، ما عاونش، والدليل «no»."
+     },
+     {
+      "n": 6,
+      "answer": "cheer up",
+      "why_ar": "النصيحة الأخيرة: cheer up، يعني افرح وابدا خدمة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة ونصّ السماع 49 مطبوعين في كتاب المعلّم ص148.",
+    "why_ar": "المطلوب: تسمع وتجاوب. الطريقة: نسمعو التفاصيل (المكان، المشكل، النصيحة)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "87",
+    "lesson_code": "7.8",
+    "audio_needed": false,
+    "instruction": "Read these definitions and write the words. (1-6)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "desert",
+      "why_ar": "desert: أرض ناشفة بلا نبات ولا ميّة."
+     },
+     {
+      "n": 2,
+      "answer": "habitat",
+      "why_ar": "habitat: المكان الطبيعي اللي تعيش فيه الحيوانات."
+     },
+     {
+      "n": 3,
+      "answer": "factory",
+      "why_ar": "factory: مكان يتصنعو فيها الحوايج."
+     },
+     {
+      "n": 4,
+      "answer": "playground",
+      "why_ar": "playground: مكان برّا المدرسة يلعبو فيها التلاميذ."
+     },
+     {
+      "n": 5,
+      "answer": "headmistress",
+      "why_ar": "headmistress: سيدة مديرة مدرسة."
+     },
+     {
+      "n": 6,
+      "answer": "forest",
+      "why_ar": "forest: مكان فيها شجر هلبا."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الستة مطبوعة في كتاب المعلّم ص148 (WB D Answers).",
+    "why_ar": "المطلوب: تلقى الكلمة من تعريفها. الطريقة: نقرا التعريف ونقلّبو على الكلمة في الوحدة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l8-img1",
+    "path": "prep3/u7/images/prep3-u7-l8-img1.jpg",
+    "caption_ar": "صفحة 91 كاملة من كتاب الحصة: بداية حكاية Bob and Bashir – The Medals مع الصور وثلاثة أسئلة",
+    "w": 800,
+    "h": 1076,
+    "bytes": 107291
+   },
+   {
+    "id": "prep3-u7-l8-img2",
+    "path": "prep3/u7/images/prep3-u7-l8-img2.jpg",
+    "caption_ar": "صفحة 92 كاملة من كتاب الحصة: تكملة الحكاية حتى الميداليات، وتمرين B",
+    "w": 800,
+    "h": 1076,
+    "bytes": 105721
+   },
+   {
+    "id": "prep3-u7-l8-img3",
+    "path": "prep3/u7/images/prep3-u7-l8-img3.jpg",
+    "caption_ar": "صفحة 93 كاملة من كتاب الحصة: Round up الوحدة 7 — خمسة بنود Now you can وقائمة and you can",
+    "w": 800,
+    "h": 1076,
+    "bytes": 83847
+   },
+   {
+    "id": "prep3-u7-l8-img4",
+    "path": "prep3/u7/images/prep3-u7-l8-img4.jpg",
+    "caption_ar": "صفحة 86 كاملة من كتاب الواجب: ورقة المعلومات (تمرين A) وتمرين B الكلمات من الصندوق",
+    "w": 800,
+    "h": 1076,
+    "bytes": 57116
+   },
+   {
+    "id": "prep3-u7-l8-img5",
+    "path": "prep3/u7/images/prep3-u7-l8-img5.jpg",
+    "caption_ar": "صفحة 87 كاملة من كتاب الواجب: تمرين C ملاحظات السماع 49 وتمرين D التعريفات الستة",
+    "w": 800,
+    "h": 1076,
+    "bytes": 47264
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "91-92",
+   "note_ar": "نص القراية هو حكاية Bob and Bashir – The Medals كاملة من ص91–92 (سماع 48).",
+   "method_ar": "mp3 للحكاية وmp3 للسماع 49، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "One day we went on a mountain walk. Jim Cooper was running up the mountain like a goat. 'Come on, guys. Faster! Faster!' he called. Suddenly he slipped and fell.",
+    "'Aaah!' he screamed. 'My leg! It's broken!'",
+    "Chuck and Aziz found two sticks and tied them to Jim's leg.",
+    "'That's better,' said Jim. 'But I can't move. Two of you will have to go to the nearest farm and send a message. Can any of you drive?'",
+    "'I can,' said Bashir. 'I drove a tractor on my uncle's farm.'",
+    "Bashir and I went back to the bus. I found the nearest town on the map and gave directions. After an hour, we saw some houses.",
+    "'Stop at the first one,' I said. A young man opened the door. 'Can you help us?' asked Bashir. 'There's been an accident. We have to send a message to Southport. It's urgent!'",
+    "In a very short time, a rescue helicopter arrived. The pilot was Dick Bird. 'Climb in,' he shouted. 'And look out for your friends. If you see them, shout.'",
+    "'OK,' shouted Bashir. They both had to shout because there was a lot of noise in the helicopter. Five minutes later, I saw them.",
+    "'Over there!' This time I shouted. Chuck, Paul, Hans and Aziz were waving arms and jackets like flags in the wind.",
+    "We landed. Chuck and Hans tried to pick Jim up. 'No, no,' said Dick. 'You mustn't move him. Not like that. You never know. It might be serious. We'll make a stretcher.'",
+    "Very carefully, Bashir and I lifted Jim on to our stretcher. It was made from two pieces of wood and three sweaters. We carried him to the helicopter. Then we got in.",
+    "'I've been on the radio to Southport Hospital,' said Dick. 'They know we're coming.' We left Jim at the hospital and a friend of Dick's drove us back to the camp.",
+    "'Bob! Bashir!' somebody shouted. It was Rod Border. He was running towards us. 'What have we done now?' I asked Bashir.",
+    "'Well done!' said Rod. 'You were fantastic. You're going to get a medal. Both of you. The WYC medal.'",
+    "The next day, everybody cheered as Rod Border pinned on Bashir's medal. 'Thank you, Rod,' said Bashir, smiling. Then Rod pinned on my medal. He pressed too hard. 'Ouch!' I screamed. I thought it was the ants again. I ran. 'Ants! Ants!' I shouted, as I jumped into the pool.",
+    "'Bob,' said Bashir, laughing. 'It was only this.' He was holding up the pin of the medal. 'Oh, no!' I said. 'Why me? Why do these things always happen to me?'"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What happened to Jim Cooper?",
+    "options": [
+     "he slipped and broke his leg",
+     "he lost his map",
+     "he fell in the river"
+    ],
+    "answer": "he slipped and broke his leg",
+    "why_ar": "ص91: Suddenly he slipped and fell. 'My leg! It's broken!'"
+   },
+   {
+    "q_en": "Who drove to the nearest town?",
+    "options": [
+     "Bashir",
+     "Chuck",
+     "Dick Bird"
+    ],
+    "answer": "Bashir",
+    "why_ar": "ص91 وكتاب المعلّم ص147."
+   },
+   {
+    "q_en": "Why mustn't they move Jim?",
+    "options": [
+     "it might be serious",
+     "he is sleeping",
+     "the helicopter is far"
+    ],
+    "answer": "it might be serious",
+    "why_ar": "ص92: You never know. It might be serious."
+   },
+   {
+    "q_en": "Why did Bob jump into the pool?",
+    "options": [
+     "he thought an ant bit him",
+     "he was hot",
+     "he wanted to swim"
+    ],
+    "answer": "he thought an ant bit him",
+    "why_ar": "ص92: He pressed too hard... I thought it was the ants again."
+   },
+   {
+    "q_en": "What is a stretcher made from in the story?",
+    "options": [
+     "two pieces of wood and three sweaters",
+     "two jackets and a rope",
+     "a door and a blanket"
+    ],
+    "answer": "two pieces of wood and three sweaters",
+    "why_ar": "ص92: It was made from two pieces of wood and three sweaters."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "Round up ص93 تمرين نقاش بلا جواب مطبوع، فالأمثلة اللي زدناها من الكتاب نفسه ومعلّمة example. باقي الأجوبة كلها من مفتاح كتاب المعلّم ص147–148."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: بداية الحكاية، طلب النجدة، الإنقاذ، الميداليات، النهاية، وورقة المعلومات.",
+   "نصّ الحكاية الكامل في reading_audio، وملاحظات السماع 49 في الواجب."
+  ]
+ }
+}

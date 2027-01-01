@@ -1,0 +1,524 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.6 (The World Youth Camp). المصدر: كتاب الحصة ص16–17، وكتاب الواجب ص11–13. الحلول من مفتاح كتاب المعلّم (ص31–33) + قراءة الصفحات كصور 300dpi.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l6",
+  "order": 6,
+  "code": "1.6",
+  "title_en": "The World Youth Camp",
+  "title_ar": "مخيّم الشباب العالمي — إعلان واستمارة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "16-17",
+    "pdf_page": "17-18"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "11-13",
+    "pdf_page": "12-14"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا إعلان ويعرف يطلّع منّو المعلومة بالتفصيل (منو، وكتاش، وين، كيفاش تسجّل)",
+   "يقرا استمارتين معمّرتين ويقارن بينهم: شنو مشترك وشنو مختلف",
+   "يعبّي استمارة تسجيل على روحه بالإنجليزي",
+   "يعبّر على اللي يعجبو واللي ما يعجبوش مع السبب: I like ... because ...",
+   "يستعمل الضماير اللي ترجع للاسم (relative clauses): people who ..."
+  ],
+  "vocabulary": [
+   {
+    "en": "youth",
+    "ar_ly": "شباب (جمع، بمعنى الشباب كمجموعة)",
+    "ipa": "/juːθ/",
+    "example": "The World Youth Camp is for young people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "advertisement",
+    "ar_ly": "إعلان (اختصارها ad)",
+    "ipa": "/ədˈvɜːtɪsmənt/",
+    "example": "Read the advertisement for the camp.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "camp",
+    "ar_ly": "مخيّم",
+    "ipa": "/kæmp/",
+    "example": "I go camping every weekend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "campfire",
+    "ar_ly": "نار المخيّم",
+    "ipa": "/ˈkæmpfaɪə(r)/",
+    "example": "Can you cook over a campfire?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "adventure",
+    "ar_ly": "مغامرة",
+    "ipa": "/ədˈventʃə(r)/",
+    "example": "Do you enjoy sport and adventure?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "application form",
+    "ar_ly": "استمارة تسجيل",
+    "ipa": "/ˌæplɪˈkeɪʃn fɔːm/",
+    "example": "Fill in an application form and send it to us.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fill in",
+    "ar_ly": "يعبّي (استمارة)",
+    "ipa": "/ˌfɪl ˈɪn/",
+    "example": "Fill in this application form.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in common",
+    "ar_ly": "مشترك / نفس الحاجة",
+    "ipa": "/ɪn ˈkɒmən/",
+    "example": "List the things the boys have in common.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "age",
+    "ar_ly": "عمر / سن",
+    "ipa": "/eɪdʒ/",
+    "example": "Age: 16",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "address",
+    "ar_ly": "عنوان (الدار والشارع والمدينة والبلد)",
+    "ipa": "/əˈdres/",
+    "example": "What is your address?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "language",
+    "ar_ly": "لغة",
+    "ipa": "/ˈlæŋɡwɪdʒ/",
+    "example": "Which languages do you speak?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hobby",
+    "ar_ly": "هواية",
+    "ipa": "/ˈhɒbi/",
+    "example": "My favourite hobby is swimming.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sleeping bag",
+    "ar_ly": "كيس النعاس (كيس النوم)",
+    "ipa": "/ˈsliːpɪŋ bæɡ/",
+    "example": "I love lying in my sleeping bag.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "scuba-diving",
+    "ar_ly": "الغوص بالأسطوانات",
+    "ipa": "/ˈskuːbə daɪvɪŋ/",
+    "example": "I would like to go scuba-diving.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "climbing",
+    "ar_ly": "تسلّق (الجبل)",
+    "ipa": "/ˈklaɪmɪŋ/",
+    "example": "Climbing is an adventure sport.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ballooning",
+    "ar_ly": "الطيران بالمنطاد",
+    "ipa": "/bəˈluːnɪŋ/",
+    "example": "I would like to go ballooning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "windsurfing",
+    "ar_ly": "التزلّج على الموج بالشراع",
+    "ipa": "/ˈwɪndsɜːfɪŋ/",
+    "example": "I would like to go horse-riding and windsurfing.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "horse-riding",
+    "ar_ly": "ركوب الخيل",
+    "ipa": "/ˈhɔːs raɪdɪŋ/",
+    "example": "I would like to go horse-riding.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spare time",
+    "ar_ly": "وقت الفراغ",
+    "ipa": "/ˌspeə ˈtaɪm/",
+    "example": "What do you do in your spare time?",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "Would you like to?",
+    "ar_ly": "تحبّ ...؟ / تشتي ...؟",
+    "ipa": "/wʊd juː ˈlaɪk tə/",
+    "example": "Would you like to go to the camp?",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Expressing likes and dislikes + reasons",
+    "explain_ar": "يعجبني: I like / I love / I enjoy + الفعل بـing. ما يعجبنيش: I don't like / I hate + الفعل بـing. والسبب بbecause: I like camping because I like cooking outside on a fire. ملاحظة: enjoy يجي بعدها ing دايمًا، ما تجيش enjoy to cook."
+   },
+   {
+    "point": "Relative clauses — people who ...",
+    "explain_ar": "باش توصف نوع من الناس، تحطّ who بعد people: I like people who tell jokes (الناس اللي يقولوا نكت). I don't like people who tell lies (اللي يكذبوا). الضمير who يرجع للاسم اللي قبلها."
+   },
+   {
+    "point": "Questions in a form",
+    "explain_ar": "الاستمارة تسأل بنفس أسئلة المقابلة: How often do you go camping? (قدّاش مرة تروح للمخيّم) / Which countries have you been to? (شنو البلاد اللي زرتها) / Which languages do you speak? / What do you do in your spare time? / Why do you want to come to the WYC?"
+   }
+  ],
+  "explain": [
+   {
+    "en": "The World Youth Camp is in Australia. Boys go from 26th July to 16th August; girls go from 17th August to 7th September.",
+    "ar_ly": "مخيّم الشباب العالمي في أستراليا. الأولاد من 26 يوليو حتى 16 أغسطس، والبنات من 17 أغسطس حتى 7 سبتمبر.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "To join, you fill in an application form and send it to Rod Border, WYC, PO Box 5782, Southport, Australia — or email it to wycsouthport@wyc.co.",
+    "ar_ly": "لازم تعبّي استمارة وتوصّلها للعنوان اللي في الإعلان، ولا تبعتها بالإيميل. الاستمارة فيها: الاسم، العمر، العنوان، قدّاش تروح للتخييم، علاش تحب التخييم، شنو البلاد اللي زرتها، شنو اللغات اللي تحكي، شنو تدير في وقت فراغك، وعلاش تحب تروح للمخيّم.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "On page 17 there are two completed forms: Bashir Hamza from Azzawyah in Libya (16) and Bob Walker from Ashby in England (15). You compare them to find what they have in common.",
+    "ar_ly": "في ص17 زوز استمارات معمّرين: بشير حمزة من الزاوية في ليبيا (16 سنة) وبوب ووكر من آشبي في إنجلترا (15 سنة). تقارن بينهم باش تلقى شنو مشترك.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "16",
+    "audio_needed": false,
+    "instruction": "Read the advertisement for the World Youth Camp then discuss the questions in pairs. Would you like to go? Why? Why not?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Facts from the advertisement: the camp is in Australia; boys from 26th July to 16th August; girls from 17th August to 7th September; you must like camping and walking, be able to cook over a campfire, enjoy sport and adventure, and want to see the world. You apply by filling in a form and sending it to Rod Border, WYC, PO Box 5782, Southport, Australia, or by email to wycsouthport@wyc.co.",
+      "why_ar": "نقاش حرّ: ناخذو المعطيات من الإعلان (أستراليا، من 26 يوليو لـ16 أغسطس، للولاد)، وكل واحد يقول يحب يروح ولا لا وعلاش. ما فماش جواب غلط."
+     }
+    ],
+    "why_ar": "المطلوب: تقرا إعلان المخيّم وتناقش الأسئلة. الطريقة: نجمعو المعطيات من الإعلان (المكان، التاريخ، الشروط) وكل واحد يعطي رأيو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "16",
+    "audio_needed": false,
+    "instruction": "Read the two application forms on page 17. List the things the boys have in common and the things that they don't have in common.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "In common: both like cooking and eating outside; both like listening to music; both speak English.",
+      "why_ar": "المشترك يطلع من الجُمل المتشابهة: بشير قال «I like cooking outside on a fire» وبوب قال «I also like cooking outside». كلمة also هي اللي تقولك إنهم متشابهين."
+     },
+     {
+      "n": 2,
+      "answer": "Not in common: (1) Bashir goes camping every weekend, Bob only in the summer holidays. (2) Bashir has never been to another country; Bob has been to France, Germany and the USA. (3) Bashir speaks Arabic and English; Bob speaks English and French. (4) Bashir's hobby is swimming; Bob's hobby is skating. (5) Bashir would like horse-riding and windsurfing; Bob would like ballooning. (6) Bashir is 16 and Libyan; Bob is 15 and British.",
+      "why_ar": "الاختلاف يطلع من التفاصيل الصغيرة: بشير يخيّم كل ويكاند وبوب غير في العطلة، وكل واحد عندو هواية مختلفة. نقارنو سطر بسطر."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من مفتاح كتاب المعلّم ص32؛ أول حاجة يطلّعوها الطلبة هي الطياب.",
+    "why_ar": "المطلوب: تقارن استمارتين وتلقى المشترك واللي موش مشترك. الطريقة: نقرا سطر بسطر في الزوز ونعلّمو الفرق."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "16",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to E on pages 11, 12 and 13 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to E (pages 11-13).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص11 و12 و13. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص11 و12 و13."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "11",
+    "lesson_code": "1.6",
+    "audio_needed": false,
+    "instruction": "Fill in this application form.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Name: (your name). Age: (your age). Address: (your address). How often do you go camping? - Every weekend / once a month / never. Why do you like camping? - I like cooking outside on a fire and sleeping in a tent. Which other countries have you been to? - I have been to Tunisia and Egypt. Which languages do you speak? - I speak Arabic and English. What do you do in your spare time? - I like swimming and playing chess. Why do you want to come to the WYC? - I want to meet young people from other countries.",
+      "why_ar": "استمارة تتعبّى على روحك: الاسم، العمر، العنوان، وكل جواب في الخانة متاعو. هذي أجوبة نموذجية على شكل استمارة."
+     },
+     {
+      "n": 2,
+      "answer": "If you do not like camping: I don't like camping because I don't like sleeping outside.",
+      "why_ar": "إذا ما تحبّش التخييم، الكتاب يطلب السبب: نكتبو جملة كاملة فيها because والسبب."
+     }
+    ],
+    "why_ar": "المطلوب: تعبّي استمارة على روحك. الطريقة: كل جواب في خانتو، وكان ما تحبّش التخييم تكتب السبب."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "12",
+    "lesson_code": "1.6",
+    "instruction": "Read the descriptions of people in the box. Write sentences using 'I like ...' or 'I don't like ...'.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I don't like people who never do their homework.",
+      "why_ar": "نموذج من الكتاب: don't like + people + who + فعل. who تربط الشخص بالحاجة اللي ما تحبّهاش فيه."
+     },
+     {
+      "n": 2,
+      "answer": "I like people who tell jokes.",
+      "why_ar": "حاجة زينة = I like people who tell jokes. who ترجع لـpeople (جمع)، فالفعل يجي بلا s."
+     },
+     {
+      "n": 3,
+      "answer": "I don't like people who laugh at me.",
+      "why_ar": "حاجة خايبة = I don't like people who laugh at me. نفس التركيب مع النفي."
+     },
+     {
+      "n": 4,
+      "answer": "I don't like people who copy my homework.",
+      "why_ar": "don't like + who copy: الفعل بعد who يجي بلا s لأنه يرجع لpeople، والنفي في الأول."
+     },
+     {
+      "n": 5,
+      "answer": "I like people who help other people.",
+      "why_ar": "like + who help: نفس القاعدة. who للجمع، والفعل في صورته الأساسية."
+     },
+     {
+      "n": 6,
+      "answer": "I don't like people who tell lies.",
+      "why_ar": "don't like + who tell lies: الفعل tell بلا s لأن who ترجع لpeople."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص33.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تكتب جُمل على الناس اللي تحبهم واللي ما تحبهمش. القاعدة: like/don't like + people + who + فعل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "12",
+    "lesson_code": "1.6",
+    "instruction": "Write this paragraph with the correct punctuation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Nadia and Dana wrote stories for the class magazine. Both stories are very good, but the editor says she can only print one. Which of the girls' stories will the team choose? 'I think Nadia's is the best,' Sarah said. Everyone agreed, so Nadia's story will be in the magazine.",
+      "why_ar": "الترقيم: حرف كبير في بداية كل جملة، نقطة في الآخر، فاصلة قبل but، وفاصلة عليا في مواضع الملكية."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص33.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تكتب فقرة بترقيم صحيح. القاعدة: حرف كبير في أول كل جملة، نقطة، وفاصلة قبل but."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "13",
+    "lesson_code": "1.6",
+    "instruction": "Work out these messages and write them as full sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Please go to the shop. I'm very hungry.",
+      "why_ar": "الاختصارات: Pls. = Please وv. = very. نحوّلوهم لكلمات كاملة ونكتبو جُمل كاملة بترقيمها."
+     },
+     {
+      "n": 2,
+      "answer": "Do your homework. I'm very tired.",
+      "why_ar": "h.w. = homework وv. = very. نفس الطريقة: الاختصار يتفتح لكلمة كاملة، والجملة تتكتب كاملة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص33.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تفتح الاختصارات وتكتب جُمل كاملة. الطريقة: Pls. = Please، h.w. = homework، v. = very."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "13",
+    "lesson_code": "1.6",
+    "instruction": "Read the answers below and write the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "How often do you go swimming?",
+      "why_ar": "الجواب «three times a week» يحكي على عدد المرات، فالسؤال يبدا بـHow often."
+     },
+     {
+      "n": 2,
+      "answer": "Which (other) countries have you been to?",
+      "why_ar": "الجواب فيه بلاد، فالسؤال Which countries. which نسألو بيها على الاختيار من مجموعة."
+     },
+     {
+      "n": 3,
+      "answer": "Which languages do you speak?",
+      "why_ar": "الجواب فيه لغات، فالسؤال Which languages. نفس قاعدة which countries."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص33–34.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تكتب السؤال من الجواب. الطريقة: الجواب يقول المعلومة، ونختار أداة السؤال المناسبة (How often، Which)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l6-img1",
+    "path": "prep3/u1/images/prep3-u1-l6-img1.jpg",
+    "caption_ar": "إعلان مخيّم الشباب العالمي (كتاب الحصة ص16)",
+    "w": 800,
+    "h": 784,
+    "bytes": 65386
+   },
+   {
+    "id": "prep3-u1-l6-img2",
+    "path": "prep3/u1/images/prep3-u1-l6-img2.jpg",
+    "caption_ar": "استمارة بشير حمزة واستمارة بوب ووكر (كتاب الحصة ص17)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 103437
+   },
+   {
+    "id": "prep3-u1-l6-img3",
+    "path": "prep3/u1/images/prep3-u1-l6-img3.jpg",
+    "caption_ar": "استمارة فاضية يعبّيها الطالب (كتاب الواجب ص11)",
+    "w": 800,
+    "h": 650,
+    "bytes": 38169
+   },
+   {
+    "id": "prep3-u1-l6-img4",
+    "path": "prep3/u1/images/prep3-u1-l6-img4.jpg",
+    "caption_ar": "تمارين B وC — who + الترقيم (كتاب الواجب ص12)",
+    "w": 800,
+    "h": 752,
+    "bytes": 49966
+   },
+   {
+    "id": "prep3-u1-l6-img5",
+    "path": "prep3/u1/images/prep3-u1-l6-img5.jpg",
+    "caption_ar": "تمارين D وE — فتح الاختصارات وكتابة السؤال (كتاب الواجب ص13)",
+    "w": 800,
+    "h": 599,
+    "bytes": 30719
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "16-17",
+   "note_ar": "الصوت على الإعلان والاستمارتين: قراءة واضحة وبطيئة (0.9) خاطر فيه أرقام وتواريخ وعنوان وإيميل، والعنوان يتقرا حرف بحرف.",
+   "method_ar": "mp3 للإعلان + mp3 لكل استمارة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "World Youth Camp (WYC). Come to the World Youth Camp. Get to know other young people from different countries.",
+    "Can you answer 'Yes' to these questions? Do you like camping and walking? Can you cook over a campfire? Do you enjoy sport and adventure? Do you want to see the world? The WYC is for you.",
+    "Boys from 26th July to 16th August. Girls from 17th August to 7th September.",
+    "Fill in an application form and send it to: Rod Border, WYC, PO Box 5782, Southport, Australia. Or email it to: wycsouthport@wyc.co",
+    "WYC Application Form. Name: Bashir Hamza. Age: 16. Address: 31 Omar Mokhtar Street, Azzawyah, Libya. How often do you go camping? I go camping every weekend. Why do you like camping? I like cooking outside on a fire. I really like camping on the beach. I love lying in my sleeping bag, listening to the sea before I go to sleep. Which other countries have you been to? I have never been to another country. Which languages do you speak? I speak Arabic and English. What do you do in your spare time? I enjoy watching television and listening to music at home. My favourite hobby is swimming. I also like playing chess and sailing. Why do you want to come to the WYC? I would like to come to the WYC because I want to meet young people from other countries. I would like to go horse-riding and windsurfing.",
+    "WYC Application Form. Name: Bob Walker. Age: 15. Address: 23 Middle Street, Ashby, England. How often do you go camping? I go camping in my summer holidays. Why do you like camping? I really enjoy sitting round a campfire in the evening talking and singing. I also like cooking and eating outside. Which other countries have you been to? I have been to France, Germany and the USA. Which languages do you speak? I speak English and French. What do you do in your spare time? I listen to a lot of music and I enjoy cooking. My favourite hobby is skating. I want to win a competition one day. Why do you want to come to the WYC? I would like to come to the WYC because I want to see Australia. I want to see all the strange animals that live there. I have seen a lot of TV programmes about them. I would like to go ballooning."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Boys can go to the WYC from ___.",
+    "options": [
+     "26th July to 16th August",
+     "17th August to 7th September",
+     "1st July to 1st August"
+    ],
+    "answer": "26th July to 16th August",
+    "why_ar": "التواريخ في الإعلان: الأولاد 26/7–16/8 والبنات 17/8–7/9."
+   },
+   {
+    "q_en": "Bashir has never been to ___.",
+    "options": [
+     "another country",
+     "the beach",
+     "a camp"
+    ],
+    "answer": "another country",
+    "why_ar": "في استمارته: I have never been to another country."
+   },
+   {
+    "q_en": "I like people ___ help other people.",
+    "options": [
+     "who",
+     "which",
+     "where"
+    ],
+    "answer": "who",
+    "why_ar": "people ناس = الضمير who."
+   },
+   {
+    "q_en": "I enjoy ___ outside on a fire.",
+    "options": [
+     "cooking",
+     "to cook",
+     "cook"
+    ],
+    "answer": "cooking",
+    "why_ar": "enjoy يجي بعدها الفعل بـing."
+   },
+   {
+    "q_en": "Bob's favourite hobby is ___.",
+    "options": [
+     "skating",
+     "swimming",
+     "sailing"
+    ],
+    "answer": "skating",
+    "why_ar": "في استمارة بوب: My favourite hobby is skating."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين A في كتاب الحصة نقاش حرّ — ما فيهوش جواب واحد.",
+    "تمرين الواجب A استمارة شخصية — الأجوبة نموذجية."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب.",
+   "أجوبة B وC وD وE مطابقة لمفتاح كتاب المعلّم (ص32–34).",
+   "تمرين الواجب A شخصي، فالجواب نموذج على استمارة بشير."
+  ]
+ }
+}

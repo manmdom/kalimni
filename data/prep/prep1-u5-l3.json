@@ -1,0 +1,371 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.3 (What's happening …?). المصدر: كتاب الحصة ص39، وكتاب الواجب ص36. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l3",
+  "order": 3,
+  "code": "5.3",
+  "title_en": "What's happening …?",
+  "title_ar": "شنو صاير توا؟ — المضارع المستمر",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 39,
+    "pdf_page": 41
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 36,
+    "pdf_page": 37
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يوصف اللي صاير توا: He's drinking water / They're playing football",
+   "يستعمل المضارع المستمر: am/is/are + الفعل + ing",
+   "يسأل Is he …? / Are they …? ويجاوب Yes/No",
+   "يوصف صور ويتعرّف عليها من الوصف"
+  ],
+  "vocabulary": [
+   {
+    "en": "What's happening?",
+    "ar_ly": "شنو صاير؟",
+    "ipa": "/wɒts ˈhæpənɪŋ/",
+    "example": "What's happening in the picture?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drink",
+    "ar_ly": "يشرب",
+    "ipa": "/drɪŋk/",
+    "example": "He's drinking water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "eat",
+    "ar_ly": "ياكل",
+    "ipa": "/iːt/",
+    "example": "She's eating an ice-cream.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "read",
+    "ar_ly": "يقرا",
+    "ipa": "/riːd/",
+    "example": "Dad is reading the newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "draw",
+    "ar_ly": "يرسم",
+    "ipa": "/drɔː/",
+    "example": "Ahmed is drawing a picture.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cook",
+    "ar_ly": "يطبخ",
+    "ipa": "/kʊk/",
+    "example": "Mum is cooking.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "watch TV",
+    "ar_ly": "يتفرّج في التلفزة",
+    "ipa": "/wɒtʃ tiː viː/",
+    "example": "Huda and Nisrin are watching TV.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "play",
+    "ar_ly": "يلعب",
+    "ipa": "/pleɪ/",
+    "example": "They're playing football.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "swim",
+    "ar_ly": "يعوم",
+    "ipa": "/swɪm/",
+    "example": "Dad is swimming in the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المضارع المستمر",
+    "explain_ar": "am/is/are + الفعل + ing: I am drinking. He is drinking. They are drinking. النفي: is not / are not. السؤال: Is he drinking?"
+   },
+   {
+    "point": "متى نستعملوه",
+    "explain_ar": "نستعملوه للحاجة اللي صايرة توا بالضبط: It's 5 o'clock. Fatima is eating an ice-cream. مش عادة كل يوم."
+   },
+   {
+    "point": "الجمع والواو",
+    "explain_ar": "He is wearing … و He is wearing a blue shirt, white socks and black shoes — الجمع بيناتهم بـ and، والواو الأخيرة قبل آخر حاجة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Fatima is eating an ice-cream. It's 5 o'clock.",
+    "ar_ly": "فاطمة تاكل في آيس كريم. الساعة خمسة.",
+    "label_ar": "نص مطبوع في الكتاب (تمرين A)"
+   },
+   {
+    "en": "Is Ahmed watching TV? — No. He's drawing a picture.",
+    "ar_ly": "أحمد يتفرّج في التلفزة؟ — لا. هو يرسم صورة.",
+    "label_ar": "نص مطبوع في الكتاب (تمرين B)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 39,
+    "instruction": "Listen and point to the correct picture. It's 5 o'clock.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Khalid is drinking water.",
+      "why_ar": "كوب ماء في إيده."
+     },
+     {
+      "n": 2,
+      "answer": "Alia is opening a box (orange juice).",
+      "why_ar": "تفتح علبة عصير."
+     },
+     {
+      "n": 3,
+      "answer": "Tarek and Ali are playing a game (draughts).",
+      "why_ar": "قاعدين يلعبو على رقعة."
+     },
+     {
+      "n": 4,
+      "answer": "Huda and Nisrin are watching TV.",
+      "why_ar": "قاعدين قدّام التلفزة."
+     },
+     {
+      "n": 5,
+      "answer": "Ahmed is drawing a picture.",
+      "why_ar": "يرسم بقلم على ورقة."
+     },
+     {
+      "n": 6,
+      "answer": "Mum is cooking.",
+      "why_ar": "واقفة على الطبّاخة."
+     },
+     {
+      "n": 7,
+      "answer": "Dad is reading the newspaper.",
+      "why_ar": "قاعد يقرا جريدة."
+     },
+     {
+      "n": 8,
+      "answer": "Fatima is eating an ice-cream.",
+      "why_ar": "ماسكة آيس كريم وتاكل فيه."
+     }
+    ],
+    "why_ar": "الحاضر المستمر: كل واحد يدير حاجة توا. Khalid is drinking، وHuda وNisrin are watching. علاش is مرة وare مرة؟ لأن الفاعل وحدة ولا زوز. والقاعدة: am/is/are + فعل + ing.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 39,
+    "instruction": "Now work with a friend. Close your book and ask questions.",
+    "answers_ar": "حوار. النموذج المطبوع: Is Ahmed watching TV? — No. He's drawing a picture. نماذج: Is Khalid eating? — No, he's drinking water. / Are Huda and Nisrin watching TV? — Yes, they are. / Is Dad reading? — Yes, he is.",
+    "why_ar": "نسألو ونجاوبو: Is Ahmed watching TV? — No, he's drawing a picture. علاش No, he's؟ لأن السؤال بدا بـ Is، والجواب يتبع is، والنفي يبدا بـ No وبعدها الجملة الصح.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 39,
+    "instruction": "What are people in your family doing now?",
+    "answers_ar": "حوار حر. نماذج: My father is reading. / My mother is cooking. / My brother is playing football. / I am doing my homework.",
+    "why_ar": "نحكيو على عايلتنا: My father is reading. علاش is؟ لأن father = he. وعلاش ing؟ لأن الفعل في الحاضر المستمر ياخذ ing دايماً.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 36,
+    "lesson_code": "5.3",
+    "instruction": "Look at the picture and complete the sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Dad is swimming in the sea.",
+      "why_ar": "الأب في الموية يعوم."
+     },
+     {
+      "n": 2,
+      "answer": "Mum is reading a magazine.",
+      "why_ar": "الأم قاعدة تقرا مجلة."
+     },
+     {
+      "n": 3,
+      "answer": "Nisrin is drinking orangeade.",
+      "why_ar": "نسرين ماسكة كاس عصير."
+     },
+     {
+      "n": 4,
+      "answer": "Hasan and Ali are playing football.",
+      "why_ar": "زوز أولاد يلعبو كورة على الرمل."
+     }
+    ],
+    "why_ar": "نكمّلو الجمل من الصورة: Dad is swimming. علاش is مرة وare مرة؟ لأن Dad وحدة، وHasan and Ali زوز ← are."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 37,
+    "lesson_code": "5.3",
+    "instruction": "Work with a partner. Student A – page 81, Student B – page 82. What are the girls doing? Tick your chart.",
+    "answers_ar": "تمرين معلومات ناقصة (info gap) بين زوز طلبة: كل واحد يشوف صفحة مختلفة ويعمّر الجدول بالسؤال. ما فيهوش جواب واحد — الجواب عند كل طالب في صفحته (ص81/82).",
+    "why_ar": "تمرين معلومات ناقصة: كل واحد عندو صفحة (81 ولا 82) ويعمّر الجدول بالسؤال. علاش؟ لأن الجواب موزّع، ولازم تسأل باش تلقاه — نفس فكرة 1.4.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 37,
+    "lesson_code": "5.3",
+    "instruction": "Ask and answer questions about your partner's pictures. Tick the other chart.",
+    "answers_ar": "تكملة التمرين B: نفس الحوار. النموذج المطبوع: Is Amna watching TV? — No, she isn't.",
+    "why_ar": "نفس الحوار بالجواب القصير: Is Amna watching TV? — No, she isn't. علاش she isn't؟ لأن Amna بنت، والجواب القصير يتبع is.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l3-img1",
+    "path": "prep1/u5/images/prep1-u5-l3-cb-a.jpg",
+    "caption_ar": "تمرين A — ثمان صور: خالد، علياء، طارق وعلي، هدى ونسرين، أحمد، أمي، أبي، فاطمة (كتاب الحصة ص39)",
+    "w": 800,
+    "h": 672,
+    "bytes": 93942
+   },
+   {
+    "id": "prep1-u5-l3-img2",
+    "path": "prep1/u5/images/prep1-u5-l3-cb-b.jpg",
+    "caption_ar": "تمرين B — Is Ahmed watching TV? (كتاب الحصة ص39)",
+    "w": 800,
+    "h": 254,
+    "bytes": 26301
+   },
+   {
+    "id": "prep1-u5-l3-img3",
+    "path": "prep1/u5/images/prep1-u5-l3-cb-c-look.jpg",
+    "caption_ar": "تمرين C + جدول المضارع المستمر Look! (كتاب الحصة ص39)",
+    "w": 800,
+    "h": 531,
+    "bytes": 32844
+   },
+   {
+    "id": "prep1-u5-l3-img4",
+    "path": "prep1/u5/images/prep1-u5-l3-wb-a-pic.jpg",
+    "caption_ar": "تمرين A — صورة الشاطئ (حسن، علي، نسرين، أمي، أبي) (كتاب الواجب ص36)",
+    "w": 800,
+    "h": 507,
+    "bytes": 58028
+   },
+   {
+    "id": "prep1-u5-l3-img5",
+    "path": "prep1/u5/images/prep1-u5-l3-wb-a-sent.jpg",
+    "caption_ar": "تمرين A — الجمل الأربع الناقصة (كتاب الواجب ص37)",
+    "w": 800,
+    "h": 381,
+    "bytes": 16688
+   },
+   {
+    "id": "prep1-u5-l3-img6",
+    "path": "prep1/u5/images/prep1-u5-l3-wb-b-c.jpg",
+    "caption_ar": "تمرين B و C — جداول المعلومات الناقصة (كتاب الواجب ص37)",
+    "w": 800,
+    "h": 631,
+    "bytes": 52262
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "It's 5 o'clock. Fatima ___ an ice-cream.",
+    "options": [
+     "is eating",
+     "eats",
+     "eat"
+    ],
+    "answer": "is eating",
+    "why_ar": "حاجة صايرة توا → المضارع المستمر."
+   },
+   {
+    "q_en": "___ they playing football? — Yes, they are.",
+    "options": [
+     "Are",
+     "Is",
+     "Do"
+    ],
+    "answer": "Are",
+    "why_ar": "they → Are."
+   },
+   {
+    "q_en": "Dad is ___ the newspaper.",
+    "options": [
+     "reading",
+     "read",
+     "reads"
+    ],
+    "answer": "reading",
+    "why_ar": "بعد is نزيدو ing."
+   },
+   {
+    "q_en": "Is Ahmed watching TV? — No. He's ___ a picture.",
+    "options": [
+     "drawing",
+     "draw",
+     "draws"
+    ],
+    "answer": "drawing",
+    "why_ar": "drawing = يرسم."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي: تمرين A في كتاب الحصة مسجّل في الأصل (Listen and point) — الصور واضحة فالحل كامل.",
+    "تمرين B في كتاب الواجب info gap — ما فيهوش جواب واحد؛ الجواب في صفحات 81/82."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "course_book_answers — من قراءة ص39 كصورة (1 يناير 2027)؛ الصور واضحة.",
+   "workbook_answers A — من صورة ص36 والجمل في ص37."
+  ]
+ }
+}

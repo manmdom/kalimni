@@ -1,0 +1,467 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.7 (Olympic Facts and Figures). المصدر: كتاب الحصة ص43، كتاب الواجب ص40–41، ومفتاح كتاب المعلّم ص72–73. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l7",
+  "order": 7,
+  "code": "3.7",
+  "title_en": "Olympic Facts and Figures",
+  "title_ar": "حقائق وأرقام الأولمبياد",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "43",
+    "pdf_page": "44"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "40-41",
+    "pdf_page": "41-42"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. نص حقائق بنقاط (bullet points) وتمرين مطابقة الكلمات، وword tree في الواجب ص41.."
+  },
+  "objectives_ar": [
+   "يعرف نوع النص من شكلو وعنوانو (نص حقائق وأرقام، موش حكاية)",
+   "يطلّع معلومة محدّدة من النص بسرعة (رقم، سنة، اسم)",
+   "يفهم كلمات جديدة من السياق: take place، take part، medals",
+   "يقرا السنين بالإنجليزي (1896 = eighteen ninety-six)",
+   "يراجع مفردات الوحدة كاملة في word tree"
+  ],
+  "vocabulary": [
+   {
+    "en": "facts",
+    "ar_ly": "حقائق",
+    "ipa": "/fækts/",
+    "example": "The text is about Olympic facts and figures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "figures",
+    "ar_ly": "أرقام",
+    "ipa": "/ˈfɪɡəz/",
+    "example": "Olympic facts and figures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bullet point",
+    "ar_ly": "نقطة سودا في أول السطر داخل لائحة",
+    "ipa": "/ˈbʊlɪt pɔɪnt/",
+    "example": "The text is organized using bullet points.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "modern",
+    "ar_ly": "حديث / عصري",
+    "ipa": "/ˈmɒdn/",
+    "example": "A Frenchman started the modern Olympic Games.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ring",
+    "ar_ly": "حلقة",
+    "ipa": "/rɪŋ/",
+    "example": "The five rings on the Olympic flag stand for the five continents.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "continent",
+    "ar_ly": "قارّة",
+    "ipa": "/ˈkɒntɪnənt/",
+    "example": "Each continent has a different colour.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take part",
+    "ar_ly": "يشارك",
+    "ipa": "/teɪk pɑːt/",
+    "example": "More than 200 countries take part in the London Olympic Games.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "flag",
+    "ar_ly": "علم / بيرق",
+    "ipa": "/flæɡ/",
+    "example": "The five rings are on the Olympic flag.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take place",
+    "ar_ly": "يتقام / صار",
+    "ipa": "/teɪk pleɪs/",
+    "example": "The Games take place every four years.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "medal",
+    "ar_ly": "ميدالية",
+    "ipa": "/ˈmedl/",
+    "example": "The winner gets a gold medal.",
+    "vocabulary_type": "review_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "قراية السنين (dates)",
+    "explain_ar": "1896 = eighteen ninety-six، و1981 = nineteen eighty-one، و2014 = two thousand and fourteen. الألف نكتبوها two thousand وموش «two thousands»."
+   },
+   {
+    "point": "الفرق بين take place وtake part",
+    "explain_ar": "take place = الحدث صار/تقام (The Games take place every four years). take part = شخص شارك (More than 200 countries took part). ما نخلطوش بيناتهم."
+   },
+   {
+    "point": "stand for",
+    "explain_ar": "stand for = يمثّل / يعني: The five rings stand for the five continents. الحلقات الخمس تمثّل القارات الخمس."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The old Olympic Games took place in Greece two thousand years ago. In 1896, a Frenchman started the modern Olympic Games. They take place every four years.",
+    "ar_ly": "الألعاب الأولمبية القديمة كانت تقام في اليونان من ألفي سنة. وفي 1896 راجل فرنساوي بدا الأولمبياد الحديث، واللي يتقام كل أربع سنين.",
+    "label_ar": "النقطة 1 — البداية"
+   },
+   {
+    "en": "Pierre de Coubertin started the modern Olympic Games. He thought that everybody should enjoy taking part in the Games. He said, 'The most important thing in the Olympic Games is not to win, but to take part.'",
+    "ar_ly": "بيير دو كوبيرتان بدا الأولمبياد الحديث. كان يشوف إن كل الناس لازم يستانسو بالمشاركة. وقال: «أهم حاجة في الأولمبياد موش الربح، إنما المشاركة».",
+    "label_ar": "النقطة 2 — دو كوبيرتان"
+   },
+   {
+    "en": "More than 200 countries took part in the London Olympic Games in 2012. Over 80 countries won medals. The athletes competed in 26 different events.",
+    "ar_ly": "أكثر من 200 بلاد شاركت في أولمبياد لندن 2012، وأكثر من 80 بلاد ربحت ميداليات. واللاعبين تنافسو في 26 لعبة مختلفة.",
+    "label_ar": "النقطة 3 — الأرقام"
+   },
+   {
+    "en": "The athletes who come first, second and third win medals. The winner gets a gold medal, the athlete who comes second gets a silver medal and the third gets a bronze medal.",
+    "ar_ly": "اللي يجي الأول والثاني والثالث ياخذ ميدالية: الأول ذهبية، والثاني فضية، والثالث برونزية.",
+    "label_ar": "النقطة 4 — الميداليات"
+   },
+   {
+    "en": "The five rings on the Olympic flag stand for the five continents. Each continent has a different colour. Blue is for Europe, yellow for Asia, black for Africa, green for Australia and red for America.",
+    "ar_ly": "الحلقات الخمس في العلم الأولمبي تمثّل القارات الخمس، وكل قارّة عندها لون: الأزرق لأوروبا، والأصفر لآسيا، والأسود لأفريقيا، والأخضر لأستراليا، والأحمر لأمريكا.",
+    "label_ar": "النقطة 5 — الحلقات الخمس"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "43",
+    "audio_needed": false,
+    "instruction": "Below is a text about Olympic facts and figures. What type of information do you think it will include?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Information about the Olympics with numbers: dates, countries, medals and the Olympic flag. It is factual information, not a story or an essay.",
+      "why_ar": "نص معلومات وأرقام: تواريخ، بلاد، ميداليات، وأصل الألعاب الأولمبية. الدليل الأرقام اللي في كل نقطة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص72 (A: a text about facts and figures will give information involving numbers، ونقاط bullet points دليل على نص معلوماتي).",
+    "why_ar": "المطلوب: تعرف نوع النص. الطريقة: النص فيه أرقام وتواريخ وميداليات، فهو نص معلومات وأرقام."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "43",
+    "audio_needed": false,
+    "instruction": "Find these words in the text quickly and match them to their meaning.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b happen",
+      "why_ar": "take place يعني يصير ولا يتقام. الدليل من النص: «The Olympic Games take place every four years»."
+     },
+     {
+      "n": 2,
+      "answer": "c competed in the Games",
+      "why_ar": "took part in يعني شارك في. الدليل: «More than 200 countries took part»."
+     },
+     {
+      "n": 3,
+      "answer": "a what the winners get",
+      "why_ar": "medals هي اللي ياخذوها الفايزين: ذهب وفضة وبرونز."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص72 (B Answers: 1 b, 2 c, 3 a).",
+    "why_ar": "المطلوب: تلقى الكلمة من معناها في النص. الطريقة: take place، took part in، medals كل وحدة عندها تعريف."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "43",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 40 and 41 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (pages 40-41).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص40 و41. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص40 و41."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "40",
+    "lesson_code": "3.7",
+    "audio_needed": false,
+    "instruction": "Read the text on page 43 of your Course Book and answer these questions quickly.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Gold medals.",
+      "why_ar": "النقطة 4: الفايز الأول ياخذ ذهبية، فالجواب Gold medals."
+     },
+     {
+      "n": 2,
+      "answer": "More than 200.",
+      "why_ar": "النقطة 3: أكثر من 200 بلاد شاركت، والدليل more than 200."
+     },
+     {
+      "n": 3,
+      "answer": "The five continents.",
+      "why_ar": "النقطة 5: الحلقات الخمسة تمثّل القارات الخمس."
+     },
+     {
+      "n": 4,
+      "answer": "A Frenchman who started the modern Olympic Games.",
+      "why_ar": "النقطة 2: بيير دو كوبيرتان فرنساوي بدا الألعاب الحديثة."
+     },
+     {
+      "n": 5,
+      "answer": "No. He thought it was more important to take part.",
+      "why_ar": "النقطة 2: «The most important thing is not to win but to take part»، يعني المشاركة أهم من الفوز."
+     },
+     {
+      "n": 6,
+      "answer": "1896.",
+      "why_ar": "النقطة 1: الألعاب الحديثة بدات في 1896، فالجواب السنة."
+     },
+     {
+      "n": 7,
+      "answer": "Every four years.",
+      "why_ar": "النقطة 1: «every four years»، فالجواب كل أربع سنين."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص73 (WB A Answers 1-7).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على النص. الطريقة: كل جواب في نقطة مرقّمة من النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "41",
+    "lesson_code": "3.7",
+    "audio_needed": false,
+    "instruction": "Fill in this word tree. Then answer: Which game is this?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "ADVANCED",
+      "why_ar": "عكس beginners هو advanced، لأن المبتدئ والمتقدّم زوز مستويين."
+     },
+     {
+      "n": 2,
+      "answer": "SCORE",
+      "why_ar": "«At the end of the game the score was...»: score هي النتيجة."
+     },
+     {
+      "n": 3,
+      "answer": "FINAL",
+      "why_ar": "آخر مباراة في مسابقة = final (النهائي)."
+     },
+     {
+      "n": 4,
+      "answer": "LOSE",
+      "why_ar": "عكس win هو lose: ربح ضد خسر."
+     },
+     {
+      "n": 5,
+      "answer": "SECOND",
+      "why_ar": "اللي يجي بعد first هو second."
+     },
+     {
+      "n": 6,
+      "answer": "OLYMPIC",
+      "why_ar": "«The Olympic Games take place every four years»: الكلمة هي Olympic."
+     },
+     {
+      "n": 7,
+      "answer": "BEAT",
+      "why_ar": "«We won the game» يعني غلبنا، فالفعل beat (التصريف الثاني)."
+     },
+     {
+      "n": 8,
+      "answer": "RACE",
+      "why_ar": "«You have to run fast in the 100 metres»: race هي السباق."
+     },
+     {
+      "n": 9,
+      "answer": "MEDAL",
+      "why_ar": "«Athletes win a medal if they come first»: medal هي الميدالية."
+     },
+     {
+      "n": 10,
+      "answer": "GOAL",
+      "why_ar": "نقطة في كرة القدم = goal."
+     },
+     {
+      "n": 11,
+      "answer": "The game is VOLLEYBALL.",
+      "why_ar": "الكلمات كامل تجتمع في لعبة وحدة: VOLLEYBALL، لأن فيها فريق ونتيجة ونقاط وميدالية في الأولمبياد."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص73 (WB B Answers 1 ADVANCED, 2 SCORE, 3 FINAL, 4 LOSE, 5 SECOND, 6 OLYMPIC, 7 BEAT, 8 RACE, 9 MEDAL, 10 GOAL، واللعبة VOLLEYBALL).",
+    "why_ar": "المطلوب: تكمّل شجرة الكلمات وتطلع اللعبة. الطريقة: كل تعريف يعطي كلمة، والكلمات تجتمع في لعبة وحدة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l7-img1",
+    "path": "prep3/u3/images/prep3-u3-l7-img1.jpg",
+    "caption_ar": "صفحة 43 كاملة: نص Olympic facts and figures بخمس نقاط، وتمرين B لمطابقة الكلمات مع معناها",
+    "w": 800,
+    "h": 1070,
+    "bytes": 97002
+   },
+   {
+    "id": "prep3-u3-l7-img2",
+    "path": "prep3/u3/images/prep3-u3-l7-img2.jpg",
+    "caption_ar": "نص الحقائق الأولمبية مكبّر: من 1896 والألعاب كل أربع سنين، وكلمة دو كوبيرتان، وأكثر من 200 بلاد، والميداليات، والحلقات الخمس",
+    "w": 800,
+    "h": 621,
+    "bytes": 59855
+   },
+   {
+    "id": "prep3-u3-l7-img3",
+    "path": "prep3/u3/images/prep3-u3-l7-img3.jpg",
+    "caption_ar": "تمرين B مكبّر: take place / took part in / medals مع a وb وc",
+    "w": 800,
+    "h": 297,
+    "bytes": 30663
+   },
+   {
+    "id": "prep3-u3-l7-img4",
+    "path": "prep3/u3/images/prep3-u3-l7-img4.jpg",
+    "caption_ar": "صفحة الواجب 40 كاملة: صورة العلم الأولمبي، سبعة أسئلة على النص، وSpeaking tip على قراية السنين",
+    "w": 800,
+    "h": 1070,
+    "bytes": 67913
+   },
+   {
+    "id": "prep3-u3-l7-img5",
+    "path": "prep3/u3/images/prep3-u3-l7-img5.jpg",
+    "caption_ar": "تمرين الواجب A مكبّر: الأسئلة السبعة على النص",
+    "w": 800,
+    "h": 388,
+    "bytes": 29691
+   },
+   {
+    "id": "prep3-u3-l7-img6",
+    "path": "prep3/u3/images/prep3-u3-l7-img6.jpg",
+    "caption_ar": "صفحة الواجب 41 كاملة: تمرين B — word tree بعشرة كلمات و«Which game is this?»",
+    "w": 800,
+    "h": 1070,
+    "bytes": 45132
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "43",
+   "note_ar": "نص الحقائق الأولمبية بنقاطو الخمس. الصوت: قارئ واحد واضح، ووقفة قصيرة بين كل نقطة واللي بعدها، والأرقام تتقرا كيما في Speaking tip.",
+   "method_ar": "mp3 للنص كامل + mp3 لكل نقطة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Olympic facts and figures",
+    "The old Olympic Games took place in Greece two thousand years ago. In 1896, a Frenchman started the modern Olympic Games. They take place every four years.",
+    "Pierre de Coubertin started the modern Olympic Games. He thought that everybody should enjoy taking part in the Games. He said, 'The most important thing in the Olympic Games is not to win, but to take part.'",
+    "More than 200 countries took part in the London Olympic Games in 2012. Over 80 countries won medals. The athletes competed in 26 different events.",
+    "The athletes who come first, second and third win medals. The winner gets a gold medal, the athlete who comes second gets a silver medal and the third gets a bronze medal.",
+    "The five rings on the Olympic flag stand for the five continents. Each continent has a different colour. Blue is for Europe, yellow for Asia, black for Africa, green for Australia and red for America."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "When did the modern Olympic Games start?",
+    "options": [
+     "1896",
+     "1981",
+     "2012"
+    ],
+    "answer": "1896",
+    "why_ar": "النقطة 1: في 1896."
+   },
+   {
+    "q_en": "How often do the Olympic Games take place?",
+    "options": [
+     "every four years",
+     "every two years",
+     "every year"
+    ],
+    "answer": "every four years",
+    "why_ar": "النقطة 1."
+   },
+   {
+    "q_en": "What do the five rings stand for?",
+    "options": [
+     "the five continents",
+     "the five medals",
+     "the five sports"
+    ],
+    "answer": "the five continents",
+    "why_ar": "النقطة 5."
+   },
+   {
+    "q_en": "The athlete who comes second gets a ...",
+    "options": [
+     "silver medal",
+     "gold medal",
+     "bronze medal"
+    ],
+    "answer": "silver medal",
+    "why_ar": "النقطة 4."
+   },
+   {
+    "q_en": "How do we say 1896?",
+    "options": [
+     "eighteen ninety-six",
+     "one thousand eight hundred ninety-six",
+     "eighteen nine six"
+    ],
+    "answer": "eighteen ninety-six",
+    "why_ar": "Speaking tip في الواجب ص40."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين A: جواب مفتوح على نوع النص — الجواب صياغة الكاتب على ملاحظة المفتاح ص72.",
+    "تمرين الواجب B: الـword tree مرسوم في ص41؛ الترتيب من مفتاح ص73.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من النص اللي فيه خمس نقاط.",
+   "شرح قراية السنين، والفرق بين take place وtake part، ومعنى stand for.",
+   "أمثلة المفردات من النص ومن تمرين الواجب B."
+  ]
+ }
+}

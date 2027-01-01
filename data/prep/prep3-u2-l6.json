@@ -1,0 +1,442 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.6 ('Get well' Cards). المصدر: كتاب الحصة ص29، وكتاب الواجب ص26. الأجوبة مقارنة بمفتاح كتاب المعلّم ص52. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l6",
+  "order": 6,
+  "code": "2.6",
+  "title_en": "'Get well' Cards",
+  "title_ar": "كروت «شافك الله»",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "29",
+    "pdf_page": "30"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "26",
+    "pdf_page": "27"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يختار كرت «get well» لصاحبو ويشرح علاش اختاره",
+   "يوصّل كل كرت بالرسالة اللي جواها من المعنى",
+   "يصنع كرت بيدو (ورق مقوّى، ثنية، رسمة، رسالة)",
+   "يكتب رسالة قصيرة لصاحبو المريض بنفس خطة رسالة سارة",
+   "يستعمل الأمر (imperatives): Cheer up! Hurry up! Get well soon!"
+  ],
+  "vocabulary": [
+   {
+    "en": "card",
+    "ar_ly": "كرت",
+    "ipa": "/kɑːd/",
+    "example": "Choose a card for a friend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "get well",
+    "ar_ly": "تشفى / ترجع مليح",
+    "ipa": "/ˌɡet ˈwel/",
+    "example": "Hurry up and get well.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cheer up",
+    "ar_ly": "ارفع معنوياتك / تفاءل",
+    "ipa": "/ˌtʃɪər ˈʌp/",
+    "example": "Cheer up! You'll be better soon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hurry up",
+    "ar_ly": "دير بالك بالزربة / عجّل",
+    "ipa": "/ˌhʌri ˈʌp/",
+    "example": "Hurry up and get better.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "as soon as you can",
+    "ar_ly": "في أسرع وقت تقدر",
+    "ipa": "/əz ˈsuːn əz juː kæn/",
+    "example": "Fly back to us as soon as you can.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "miss",
+    "ar_ly": "توحّش (تفتقد)",
+    "ipa": "/mɪs/",
+    "example": "We miss you very much.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leave",
+    "ar_ly": "يخرج من / يسيب",
+    "ipa": "/liːv/",
+    "example": "I hope your leg does not hurt too much and that you will be able to leave hospital soon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "best wishes",
+    "ar_ly": "أطيب التمنيات",
+    "ipa": "/ˌbest ˈwɪʃɪz/",
+    "example": "All your friends in class send you their best wishes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "accident",
+    "ar_ly": "حادث",
+    "ipa": "/ˈæksɪdənt/",
+    "example": "I was very sorry to hear about your accident.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "note",
+    "ar_ly": "ورقة قصيرة / رسالة صغيرة",
+    "ipa": "/nəʊt/",
+    "example": "Read the note Sarah sent to her friend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coach",
+    "ar_ly": "مدرّب",
+    "ipa": "/kəʊtʃ/",
+    "example": "Then we had a visit from a netball coach.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "hospital",
+    "ar_ly": "سبيطار",
+    "ipa": "/ˈhɒspɪtl/",
+    "example": "We will come and see you on Friday if you are still in hospital.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأمر (Imperatives) في الرسائل",
+    "explain_ar": "في الكروت والرسائل نستعملو الفعل بلا فاعل: Cheer up! Hurry up! Get well soon! Sit down. هذي أوامر ودّية، والـ! تعطيها نبرة حماس."
+   },
+   {
+    "point": "حروف الجر مع الأماكن",
+    "explain_ar": "in hospital (مريض راقد)، on our team (في الفريق)، in the house. ما نقولوش at hospital لما نحكو على المريض."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Which words are on all the cards? - Get well soon.",
+    "ar_ly": "شنو الكلمة اللي في كل الكروت؟ — Get well soon (تشفى بالزربة).",
+    "label_ar": "تمرين A س1"
+   },
+   {
+    "en": "When do we send Get well cards to friends? - When they are sick.",
+    "ar_ly": "وقتاش نبعثو كروت «get well» للصحاب؟ — لما يمرضو.",
+    "label_ar": "تمرين A س3"
+   },
+   {
+    "en": "You can play anywhere on our team.",
+    "ar_ly": "تقدر تلعب في أي مكان في فريقنا. (الكرت متاع كورة القدم)",
+    "label_ar": "الرسالة A"
+   },
+   {
+    "en": "You leave a big hole in our lives. We miss you very much.",
+    "ar_ly": "سيبت فراغ كبير في حياتنا، وتوحّشناك هلبا.",
+    "label_ar": "الرسالة B"
+   },
+   {
+    "en": "Cheer up! You'll be better soon.",
+    "ar_ly": "ارفع معنوياتك! قريب تولّي مليح.",
+    "label_ar": "الرسالة C"
+   },
+   {
+    "en": "Hurry up and get better.",
+    "ar_ly": "عجّل وبرا من المرض.",
+    "label_ar": "الرسالة D"
+   },
+   {
+    "en": "Fly back to us as soon as you can.",
+    "ar_ly": "طير راجع لينا في أسرع وقت تقدر. (الكرت متاع العصافير)",
+    "label_ar": "الرسالة E"
+   },
+   {
+    "en": "There's no colour in the house when you're away.",
+    "ar_ly": "ما فماش لون في الدار لما تغيب. (الكرت متاع الورد)",
+    "label_ar": "الرسالة F"
+   },
+   {
+    "en": "Dear Muna, I was very sorry to hear about your accident. I hope your leg does not hurt too much and that you will be able to leave hospital soon.",
+    "ar_ly": "عزيزتي منى، حزنت هلبا لما سمعت على الحادث. نتمنّى رجلك ما توجعكش هلبا وتقدر تخرج من السبيطار قريب.",
+    "label_ar": "رسالة سارة — البداية"
+   },
+   {
+    "en": "We have had an unusual week at school. First, we had a visit from a nurse called Fawzia. She gave us a talk about food. ... Then we had a visit from a netball coach.",
+    "ar_ly": "كان عندنا جمعة مش عادية في المدرسة. أول حاجة، جاتنا ممرّضة اسمها فوزية وعطاتنا محاضرة على الأكل. ... وبعدها جانا مدرّب كرة شبكة.",
+    "label_ar": "رسالة سارة — الوسط"
+   },
+   {
+    "en": "All your friends in class miss you and send you their best wishes. We will come and see you on Friday if you are still in hospital. Love Sarah",
+    "ar_ly": "صحابك الكل في القسم توحّشوك ويبعثولك أطيب التمنيات. نجيوك نزوروك الجمعة إذا مازلت في السبيطار. تحياتي، سارة",
+    "label_ar": "رسالة سارة — الخاتمة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "29",
+    "audio_needed": false,
+    "instruction": "Talk about the cards with your partner. Discuss the following questions. 1 Which words are on all the cards? 2 Do you think any of the cards is funny? 3 When do we send Get well cards to friends? 4 Choose a card for a friend. Why did you choose it?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Get well soon.",
+      "why_ar": "الكروت الستة كامل مكتوب فيهم «Get well soon»، وهي العبارة اللي تتبعت للمريض."
+     },
+     {
+      "n": 2,
+      "answer": "Possible answer: I think the card with the frogs driving the car is funny!",
+      "why_ar": "سؤال رأي: أي كرت عجبك وعلاش. الجواب يتبدّل، والمهم التعليل."
+     },
+     {
+      "n": 3,
+      "answer": "When they are sick.",
+      "why_ar": "الكرت يتبعت لما يكون حد مريض، لأن الرسالة تقول get well يعني تشفى."
+     },
+     {
+      "n": 4,
+      "answer": "Possible answer: I chose the card with the birds for my friend because he likes music.",
+      "why_ar": "سؤال شخصي: تختار كرت لصاحبك وتعلّل. هذا مثال."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص52 (Answers 1–4).",
+    "why_ar": "المطلوب: تناقش الكروت. الطريقة: نقرا العبارة المكتوبة في الكروت، ونقول أي واحدة عجبتنا وعلاش."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "29",
+    "audio_needed": false,
+    "instruction": "Match the cards with the messages inside.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "1 E",
+      "why_ar": "كرت العصافير: «Fly back to us as soon as you can» تمشي مع الطيور، فالجواب E."
+     },
+     {
+      "n": 2,
+      "answer": "2 C",
+      "why_ar": "كرت السنجاب: «Cheer up! You'll be better soon» — cheer up تحية للمريض، فالجواب C."
+     },
+     {
+      "n": 3,
+      "answer": "3 F",
+      "why_ar": "كرت الورد: «There's no colour in the house without you» — الورد هو اللون، فالجواب F."
+     },
+     {
+      "n": 4,
+      "answer": "4 B",
+      "why_ar": "كرت الدلفين: «You leave a big hole in our lives» — الدلفين والما، فالجواب B."
+     },
+     {
+      "n": 5,
+      "answer": "5 D",
+      "why_ar": "كرت الكرهبة: «Hurry up and get better» — الاستعجال يمشي مع السرعة، فالجواب D."
+     },
+     {
+      "n": 6,
+      "answer": "6 A",
+      "why_ar": "كرت لاعب الكورة: «You can play anywhere on our team» — الكورة والفريق، فالجواب A."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص52 (1E, 2C, 3F, 4B, 5D, 6A).",
+    "why_ar": "المطلوب: توصّل كل كرت بالرسالة اللي جوّاه. الطريقة: الصورة في الكرت تعطي الكلمة المفتاح (birds, flowers, car)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "29",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 26 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (page 26).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص26. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص26."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "26",
+    "lesson_code": "2.6",
+    "audio_needed": false,
+    "instruction": "Imagine you have a friend who is sick. Make a Get well card for him or her. 1 Get a piece of card - not paper - about 20 cm by 28 cm. 2 Fold it in the middle. 3 Draw a picture or pictures on the front. 4 Write a message on the inside.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Practical task: a piece of card 20 cm by 28 cm, folded in the middle.",
+      "why_ar": "الخطوة 1 و2: ورق مقوّى مقاس 20 في 28 سم، يتطوى من الوسط، باش يولّي كرت."
+     },
+     {
+      "n": 2,
+      "answer": "Draw a picture on the front and write a message inside, e.g. Get well soon! Cheer up! We miss you.",
+      "why_ar": "الخطوة 3 و4: رسمة على القدام ورسالة قصيرة في الداخل (Get well soon ولا Cheer up)."
+     }
+    ],
+    "why_ar": "المطلوب: تصنع كرت «Get well». الطريقة: ورق مقوّى يتطوى، رسمة على القدام، ورسالة قصيرة في الداخل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "26",
+    "lesson_code": "2.6",
+    "audio_needed": false,
+    "instruction": "Read the note Sarah sent to her friend. Then write one to your sick friend.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Model: Dear Ali, I was very sorry to hear about your accident. I hope your leg does not hurt too much and that you will be back at school soon. We had a test in English this week. It was not easy, but I think I did well. All your friends in class miss you and send you their best wishes. We will come and see you on Friday. Love, Omar",
+      "why_ar": "نموذج على خطة سارة: تحية، تعبير تعاطف (I was very sorry to hear)، وبعدها أمنية (I hope...)."
+     }
+    ],
+    "why_ar": "المطلوب: تكتب رسالة لصاحبك المريض. الطريقة: تحية، تعبير تعاطف (I was very sorry to hear)، وأمنية (I hope)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l6-img1",
+    "path": "prep3/u2/images/prep3-u2-l6-img1.jpg",
+    "caption_ar": "صفحة 29 كاملة: الكروت الستة، الرسائل الستة، وتمارين A وB وC",
+    "w": 800,
+    "h": 1070,
+    "bytes": 89522
+   },
+   {
+    "id": "prep3-u2-l6-img2",
+    "path": "prep3/u2/images/prep3-u2-l6-img2.jpg",
+    "caption_ar": "الكروت الستة مكبّرة مع الرسائل اللي جوّاها (A–F) — تمرين B",
+    "w": 800,
+    "h": 631,
+    "bytes": 57034
+   },
+   {
+    "id": "prep3-u2-l6-img3",
+    "path": "prep3/u2/images/prep3-u2-l6-img3.jpg",
+    "caption_ar": "أعلى صفحة الواجب 26: تمرين A — أربع خطوات لصنع الكرت بالصور",
+    "w": 800,
+    "h": 378,
+    "bytes": 23312
+   },
+   {
+    "id": "prep3-u2-l6-img4",
+    "path": "prep3/u2/images/prep3-u2-l6-img4.jpg",
+    "caption_ar": "أسفل صفحة الواجب 26: تمرين B — رسالة سارة لصاحبتها منى كنموذج",
+    "w": 800,
+    "h": 513,
+    "bytes": 46674
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "26",
+   "note_ar": "نص القراءة: رسالة سارة لصاحبتها منى (كتاب الواجب ص26). الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرات.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Dear Muna,",
+    "I was very sorry to hear about your accident. I hope your leg does not hurt too much and that you will be able to leave hospital soon.",
+    "We have had an unusual week at school. First, we had a visit from a nurse called Fawzia. She gave us a talk about food. It was very interesting and I really enjoyed it. Now I can tell you which food is good for you and which is not so good. Then we had a visit from a netball coach. She was fantastic. We learned a lot from her. She showed us little things to make our game better. I will show them to you when you are back at school.",
+    "All your friends in class miss you and send you their best wishes. We will come and see you on Friday if you are still in hospital.",
+    "Love Sarah"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Which words are on all the Get well cards?",
+    "options": [
+     "Get well soon",
+     "Best wishes",
+     "Cheer up"
+    ],
+    "answer": "Get well soon",
+    "why_ar": "مكتوبة في الكروت الستة."
+   },
+   {
+    "q_en": "When do we send Get well cards?",
+    "options": [
+     "When a friend is sick",
+     "When a friend has a birthday",
+     "When a friend travels"
+    ],
+    "answer": "When a friend is sick",
+    "why_ar": "الكرت يتبعت للمريض."
+   },
+   {
+    "q_en": "Which message goes with the card of the birds?",
+    "options": [
+     "Fly back to us as soon as you can.",
+     "Hurry up and get better.",
+     "There's no colour in the house when you're away."
+    ],
+    "answer": "Fly back to us as soon as you can.",
+    "why_ar": "كرت العصافير — تمرين B: 1E."
+   },
+   {
+    "q_en": "What was wrong with Muna?",
+    "options": [
+     "She had an accident and her leg hurt.",
+     "She had a headache.",
+     "She had toothache."
+    ],
+    "answer": "She had an accident and her leg hurt.",
+    "why_ar": "«I was very sorry to hear about your accident. I hope your leg does not hurt too much»."
+   },
+   {
+    "q_en": "What did Sarah write in the middle paragraph?",
+    "options": [
+     "News about the week at school",
+     "Her holiday plans",
+     "A recipe"
+    ],
+    "answer": "News about the week at school",
+    "why_ar": "حكت على زيارة الممرّضة فوزية ومدرّب كرة الشبكة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين A في كتاب الحصة أسئلة رأي — أجوبة نماذج من مفتاح المعلّم.",
+    "تمرين الواجب A خدمة يدوي وB كتابة حرّة — الجواب نموذج."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الكروت والرسالة.",
+   "شرح الأمر وحروف الجر من ملاحظات كتاب المعلّم ص52.",
+   "أمثلة المفردات من الرسائل ومن رسالة سارة."
+  ]
+ }
+}

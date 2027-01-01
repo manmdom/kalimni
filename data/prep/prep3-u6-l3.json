@@ -1,0 +1,455 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.3 (A Day in the Life of a Firefighter). المصدر: كتاب الحصة ص72، كتاب الواجب ص65–66، ومفتاح كتاب المعلّم ص114–116 مع السماع 37. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u6",
+  "order": 6,
+  "title_en": "Jobs and Professions",
+  "title_ar": "الوظائف والمهن",
+  "course_book_pages": [
+   68,
+   79
+  ],
+  "workbook_pages": [
+   63,
+   76
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u6-l3",
+  "order": 3,
+  "code": "6.3",
+  "title_en": "A Day in the Life of a Firefighter",
+  "title_ar": "يوم من حياة رجل إطفاء",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "72",
+    "pdf_page": "73"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "65-66",
+    "pdf_page": "66-67"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة في كتاب الحصة وصفحتين في الواجب. السماع 37 (حكاية رجل الإطفاء) في كتاب المعلّم ص115."
+  },
+  "objectives_ar": [
+   "يستعمل الصور والتعليقات باش يبني حكاية يوم رجل إطفاء",
+   "يتوقّع نهاية الحكاية قبل ما يسمعها",
+   "يرتّب جُمل الحكاية من 1 لـ14 حسب الترتيب الصحيح (WB A)",
+   "يستخرج معاني equipment وtrapped وupside down من السياق",
+   "يحكي على شعورو في آخر النهار بـ tired وupset"
+  ],
+  "vocabulary": [
+   {
+    "en": "check",
+    "ar_ly": "يتفقّد، يتأكّد من",
+    "ipa": "/tʃek/",
+    "example": "I checked my equipment.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fire station",
+    "ar_ly": "محطّة الإطفاء",
+    "ipa": "/ˈfaɪə(r) ˌsteɪʃn/",
+    "example": "When I arrived at the fire station yesterday morning, I checked my equipment as usual.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "equipment",
+    "ar_ly": "عتاد، تجهيزات",
+    "ipa": "/ɪˈkwɪpmənt/",
+    "example": "I checked my equipment as usual.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "heat",
+    "ar_ly": "الحرارة، السخانة",
+    "ipa": "/hiːt/",
+    "example": "The heat was terrible and some people were trapped inside.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "trapped",
+    "ar_ly": "محبوس، ما يقدرش يخرج",
+    "ipa": "/træpt/",
+    "example": "Some people were trapped inside.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hose",
+    "ar_ly": "خرطوم الميّة",
+    "ipa": "/həʊz/",
+    "example": "We got out our hoses and pointed them at the building.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "on fire",
+    "ar_ly": "يحرق، مولّع",
+    "ipa": "/ɒn ˈfaɪə(r)/",
+    "example": "The supermarket is on fire!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "upside down",
+    "ar_ly": "مقلوب على ظهرو",
+    "ipa": "/ˌʌpsaɪd ˈdaʊn/",
+    "example": "One car was on fire and another was upside down on the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "side",
+    "ar_ly": "جنب، طرف",
+    "ipa": "/saɪd/",
+    "example": "The driver of the burning car was standing by the side of the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "injured",
+    "ar_ly": "مجروح، مصاب",
+    "ipa": "/ˈɪndʒəd/",
+    "example": "He was badly injured.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط في الحكاية",
+    "explain_ar": "الحكاية كلها في الماضي: I checked, we drove, the fire was burning, we saved. الأفعال المنتظمة تاخذ -ed، وغير المنتظمة تتبدّل (drive/drove، get/got، go/went)."
+   },
+   {
+    "point": "was/were + فعل بـing",
+    "explain_ar": "«the fire was burning strongly» و«some people were trapped» — was/were + ing تحكي على حاجة كانت قاعدة تصير في وقت معيّن في الماضي."
+   },
+   {
+    "point": "be able to",
+    "explain_ar": "«we were able to go into the building» — قدرنا ندخلو. be able to = تقدر/قدروا، ونقدرو نستعملوها في الماضي كانت ولا في المستقبل."
+   },
+   {
+    "point": "الترتيب بالزمن",
+    "explain_ar": "في الحكاية الترتيب مهم: When we got there / Twenty minutes later / At two o'clock / At the end of the day. هالكلمات تربط الأحداث ببعضها."
+   },
+   {
+    "point": "ضمائر الملكية والجرّ",
+    "explain_ar": "«the side of the road» و«the driver of the burning car» — of تربط اسمين، والأول بلا the كان الكلام عام."
+   }
+  ],
+  "explain": [
+   {
+    "en": "When I arrived at the fire station yesterday morning, I checked my equipment as usual.",
+    "ar_ly": "لما وصلت لمحطّة الإطفاء صباح أمس، اتفقّدت عتادي كالعادة.",
+    "label_ar": "الصورة 1 — الصباح"
+   },
+   {
+    "en": "'The supermarket is on fire! Come quickly!' (10.00)",
+    "ar_ly": "«السوبرماركت مولّع! أجيو بسرعة!» — الساعة عشرة.",
+    "label_ar": "الصورة 2 — المكالمة"
+   },
+   {
+    "en": "'People are trapped inside.' (10.05)",
+    "ar_ly": "«فما ناس محبوسين لداخل» — الساعة عشرة وخمسة.",
+    "label_ar": "الصورة 3 — الوصول"
+   },
+   {
+    "en": "We pointed our hoses at the building.",
+    "ar_ly": "وجّهنا الخراطيم على العمارة.",
+    "label_ar": "الصورة 4 — الخراطيم"
+   },
+   {
+    "en": "We went into the building. (10.25)",
+    "ar_ly": "دخلنا للعمارة — الساعة عشرة وخمسة وعشرين.",
+    "label_ar": "الصورة 5 — الدخول"
+   },
+   {
+    "en": "We saved all the people.",
+    "ar_ly": "أنقذنا الناس الكل.",
+    "label_ar": "الصورة 6 — الإنقاذ"
+   },
+   {
+    "en": "'Accident on the ring road!' (14.00)",
+    "ar_ly": "«حادث في الطريق الدائري!» — الساعة ثنتين.",
+    "label_ar": "الصورة 7 — نداء ثاني"
+   },
+   {
+    "en": "One car was on fire and another was upside down.",
+    "ar_ly": "كرهبة كانت مولّعة وأخرى مقلوبة على ظهرها.",
+    "label_ar": "الصورة 8 — الحادث"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "72",
+    "audio_needed": false,
+    "instruction": "A firefighter talked about a day in his life. Use the pictures to tell the rest of the story of his day. What do you think happened next?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: He checked his equipment at the fire station. At ten o'clock they were told there was a fire in a supermarket in the middle of town. They drove through the streets as fast as possible. The fire was burning strongly and people were trapped inside. They pointed their hoses at the building and went in. Twenty minutes later the fire was out and they saved all the people. At two o'clock they were called to an accident on the ring road.",
+      "why_ar": "تمرين حرّ على الصور 1-8: نحوّلو كل صورة لجملة في الماضي (He checked his equipment، At ten o'clock they got a call)، وكل جملة تكمل اللي قبلها.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين توقّع حرّ (كتاب المعلّم ص114–115)؛ النصّ الحقيقي هو السماع 37 المطبوع في ص115.",
+    "why_ar": "المطلوب: تحكي نهار رجل إطفاء من الصور. الطريقة: كل صورة جملة في الماضي، وترتيب زمني."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "72",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on pages 65 and 66 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to C on pages 65 and 66.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص65 و66. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص65 و66."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "65",
+    "lesson_code": "6.3",
+    "audio_needed": false,
+    "instruction": "This is the story of the firefighter's day, but the sentences are in the wrong order. Work out the correct order. (a–i في صفحة 65، وj–n في صفحة 66)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "g",
+      "why_ar": "g: «We were told there was a...» هي البداية، لأنها تعطي الخبر اللي بدا بيه النهار."
+     },
+     {
+      "n": 2,
+      "answer": "d",
+      "why_ar": "d: «We drove through the streets» تجي بعد الخبر، لأنهم مشاو للحادثة."
+     },
+     {
+      "n": 3,
+      "answer": "a",
+      "why_ar": "a: «When we got there, the f...» بعد الوصول، لأن when تحكي على اللحظة اللي وصلو فيها."
+     },
+     {
+      "n": 4,
+      "answer": "f",
+      "why_ar": "f: «The heat was terrible» وصف الحال وقت الوصول."
+     },
+     {
+      "n": 5,
+      "answer": "e",
+      "why_ar": "e: «We got out our hoses» بعد الوصف، لأنهم بداو يخدمو."
+     },
+     {
+      "n": 6,
+      "answer": "b",
+      "why_ar": "b: «Twenty minutes later, th...» بعد عشرين دقيقة، فالمؤشر الزمني يحدد المكان."
+     },
+     {
+      "n": 7,
+      "answer": "c",
+      "why_ar": "c: «We saved all the people» نتيجة العمل."
+     },
+     {
+      "n": 8,
+      "answer": "j",
+      "why_ar": "j: «At two o'clock, we were...» وقت جديد، فبدا جزء جديد من النهار."
+     },
+     {
+      "n": 9,
+      "answer": "k",
+      "why_ar": "k: «The police helped us get...» بعد الحادثة، لأن البوليس ينظّم المرور."
+     },
+     {
+      "n": 10,
+      "answer": "m",
+      "why_ar": "m: «One car was on fire and...» تفصيل على الحادثة."
+     },
+     {
+      "n": 11,
+      "answer": "i",
+      "why_ar": "i: «Fortunately, the driver...» بعد التفصيل، لأن fortunately تعطي نتيجة زينة."
+     },
+     {
+      "n": 12,
+      "answer": "h",
+      "why_ar": "h: «However, the driver of t...» however تقلب المعنى، فتجي بعد الخبر الزين."
+     },
+     {
+      "n": 13,
+      "answer": "n",
+      "why_ar": "n: «We put the fire out quic...» بعد كل التفاصيل، لأنها نهاية العملية."
+     },
+     {
+      "n": 14,
+      "answer": "l",
+      "why_ar": "l: «He was badly injured» آخر تفصيل، والجملة تقول شنو صار للسوّاق."
+     }
+    ],
+    "verify_note_ar": "الترتيب الكامل مطبوع في كتاب المعلّم ص115: 1 g 2 d 3 a 4 f 5 e 6 b 7 c 8 j 9 k 10 m 11 i 12 h 13 n 14 l.",
+    "why_ar": "المطلوب: ترتّب جُمل الحكاية. الطريقة: نلقاو البداية، وبعدها المؤشرات الزمنية (Twenty minutes later، At two o'clock)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "66",
+    "lesson_code": "6.3",
+    "audio_needed": true,
+    "instruction": "Listen and check your answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Check your answers with listening 37.",
+      "why_ar": "نقارنو الترتيب مع السماع 37، ونصلّحو اللي غلط."
+     }
+    ],
+    "verify_note_ar": "تمرين سماع للتحقّق؛ النص في كتاب المعلّم ص115.",
+    "why_ar": "المطلوب: تسمع وتصحّح الترتيب. نقارنو مع السماع 37."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "66",
+    "lesson_code": "6.3",
+    "audio_needed": false,
+    "instruction": "Tick the correct meaning. 1 equipment: a things needed for a job / b where firefighters work / c clothes 2 trapped: a very hot / b very frightened / c not able to get out 3 upside down: a burning / b the wrong way up / c old",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a",
+      "why_ar": "equipment هي العتاد والتجهيزات اللي يحتاجها رجل الإطفاء: خراطيم، خوذة، حبال."
+     },
+     {
+      "n": 2,
+      "answer": "c",
+      "why_ar": "trapped يعني ما يقدرش يخرج، محبوس في المكان."
+     },
+     {
+      "n": 3,
+      "answer": "b",
+      "why_ar": "upside down يعني مقلوب، والكرهبة اللي قلبت ولّت فوق حتّها."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص116: 1 a 2 c 3 b.",
+    "why_ar": "المطلوب: تختار المعنى الصح للكلمة. الطريقة: نقرا الجملة، ونشوفو المعنى اللي يمشي مع السياق."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u6-l3-img1",
+    "path": "prep3/u6/images/prep3-u6-l3-img1.jpg",
+    "caption_ar": "صفحة 72 كاملة من كتاب الحصة: فقاعة الحكاية، ثماني صور بالتعليقات والتوقيتات، وتمرين B",
+    "w": 800,
+    "h": 1070,
+    "bytes": 125475
+   },
+   {
+    "id": "prep3-u6-l3-img2",
+    "path": "prep3/u6/images/prep3-u6-l3-img2.jpg",
+    "caption_ar": "صفحة 65 كاملة من كتاب الواجب: تكملة تمرين C (الأسئلة 4–8)، تمرين A الجُمل a–i، وبداية الحكاية",
+    "w": 800,
+    "h": 1070,
+    "bytes": 73518
+   },
+   {
+    "id": "prep3-u6-l3-img3",
+    "path": "prep3/u6/images/prep3-u6-l3-img3.jpg",
+    "caption_ar": "صفحة 66 من كتاب الواجب: تكملة تمرين A (j–n)، الفقرة الأخيرة، تمرين B وتمرين C",
+    "w": 800,
+    "h": 1070,
+    "bytes": 69981
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "72",
+   "note_ar": "النص المقروء هو تعليقات الصور الثمانية في ص72، والحكاية الكاملة في واجب ص65–66. والصوت المطلوب: السماع 37.",
+   "method_ar": "mp3 لتعليقات الصور + mp3 للسماع 37، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "When I arrived at the fire station yesterday morning, I checked my equipment as usual.",
+    "'The supermarket is on fire! Come quickly!'",
+    "'People are trapped inside.'",
+    "We pointed our hoses at the building.",
+    "We went into the building.",
+    "We saved all the people.",
+    "'Accident on the ring road!'",
+    "One car was on fire and another was upside down."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What time was the first call?",
+    "options": [
+     "ten o'clock",
+     "two o'clock",
+     "half past ten"
+    ],
+    "answer": "ten o'clock",
+    "why_ar": "الصورة 2 مكتوب عليها 10.00 (ص72)."
+   },
+   {
+    "q_en": "What was on fire first?",
+    "options": [
+     "a supermarket",
+     "a school",
+     "a car"
+    ],
+    "answer": "a supermarket",
+    "why_ar": "«We were told there was a fire in a supermarket in the middle of town» (كتاب المعلّم ص115)."
+   },
+   {
+    "q_en": "What does 'trapped' mean?",
+    "options": [
+     "not able to get out",
+     "very hot",
+     "old"
+    ],
+    "answer": "not able to get out",
+    "why_ar": "تمرين C في واجب ص66 (كتاب المعلّم ص116)."
+   },
+   {
+    "q_en": "How many minutes did the supermarket fire take to put out?",
+    "options": [
+     "twenty minutes",
+     "two hours",
+     "five minutes"
+    ],
+    "answer": "twenty minutes",
+    "why_ar": "«Twenty minutes later, the fire was out» (ص115)."
+   },
+   {
+    "q_en": "How did the firefighter feel at the end of the day?",
+    "options": [
+     "tired and upset",
+     "happy and excited",
+     "bored"
+    ],
+    "answer": "tired and upset",
+    "why_ar": "«At the end of the day, I was tired and upset about the accident» (واجب ص66)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "الحكاية الكاملة (السماع 37) مأخوذة من النص المطبوع في كتاب المعلّم ص115، والصوت نفسه ما سمعناهش.",
+    "تمرين كتاب الحصة A توقّع حرّ؛ المثال من الكاتب وموش نصّ الكتاب.",
+    "التوقيتات (10.00، 10.05، 10.25، 14.00) مأخوذة من الصور في ص72."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من الصور الثمانية ومن السماع 37.",
+   "شرح was/were + ing وbe able to من جُمل الحكاية.",
+   "أمثلة المفردات من جُمل الحكاية والصور."
+  ]
+ }
+}

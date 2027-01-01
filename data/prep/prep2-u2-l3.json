@@ -1,0 +1,502 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.3 (What's the date?). المصدر: كتاب الحصة 22، وكتاب الواجب 17–18. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l3",
+  "order": 3,
+  "code": "2.3",
+  "title_en": "What's the date?",
+  "title_ar": "شنو التاريخ؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 22,
+    "pdf_page": 23,
+    "page_range_ar": "22"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 17,
+    "pdf_page": 18,
+    "page_range_ar": "17–18"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يعدّ الأيام في الشهور من الشعر: 30 / 31 / 28 / 29",
+   "يعرف الأعداد الترتيبية من first إلى thirty-first ويكتبهم صح",
+   "يسأل ويجاوب على التاريخ: When is your birthday? — the twenty-eighth of February",
+   "يكتب التاريخ بالشكلين: 1st July و 1 July"
+  ],
+  "vocabulary": [
+   {
+    "en": "date",
+    "ar_ly": "تاريخ",
+    "ipa": "/deɪt/",
+    "example": "What's the date today?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "calendar",
+    "ar_ly": "روزنامة (تقويم)",
+    "ipa": "/ˈkælɪndə/",
+    "example": "Look at the calendar.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leap year",
+    "ar_ly": "سنة كبيسة",
+    "ipa": "/liːp jɪə/",
+    "example": "February has 29 days in a leap year.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "birthday",
+    "ar_ly": "عيد الميلاد",
+    "ipa": "/ˈbɜːθdeɪ/",
+    "example": "When is your birthday?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "first",
+    "ar_ly": "الأول",
+    "ipa": "/fɜːst/",
+    "example": "The first of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "second",
+    "ar_ly": "الثاني",
+    "ipa": "/ˈsekənd/",
+    "example": "The second of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "third",
+    "ar_ly": "الثالث",
+    "ipa": "/θɜːd/",
+    "example": "The third of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fourth",
+    "ar_ly": "الرابع",
+    "ipa": "/fɔːθ/",
+    "example": "The fourth of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fifth",
+    "ar_ly": "الخامس",
+    "ipa": "/fɪfθ/",
+    "example": "The fifth of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "twelfth",
+    "ar_ly": "الثاني عشر",
+    "ipa": "/twelfθ/",
+    "example": "The twelfth of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "twentieth",
+    "ar_ly": "العشرين",
+    "ipa": "/ˈtwentiəθ/",
+    "example": "The twentieth of July.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "thirty-first",
+    "ar_ly": "الواحد والثلاثين",
+    "ipa": "/ˈθɜːti fɜːst/",
+    "example": "July has thirty-one days, so the last date is the thirty-first.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأعداد الترتيبية (ordinals)",
+    "explain_ar": "first, second, third, fourth… الأغلب نزيدو -th على العدد: four > fourth، six > sixth. وفيه استثناءات: first, second, third, fifth, eighth, ninth, twelfth. والعشرات تبدل y إلى ie: twenty > twentieth. والمركّب ياخذ -th على الآخر: twenty-first."
+   },
+   {
+    "point": "كتابة التاريخ ونطقه",
+    "explain_ar": "نقولو the first of July ولا July the first. ونكتبو 1st July ولا 1 July. وفي الكلام العادي: on 24th December."
+   },
+   {
+    "point": "in / on مع الوقت",
+    "explain_ar": "in + شهر ولا سنة: in July, in 2016. و on + يوم محدد: on 24th December, on my birthday."
+   },
+   {
+    "point": "will للسؤال على العمر",
+    "explain_ar": "How old will you be on your next birthday? — I'll be thirteen. نسألو بـ will خاطر عيد الميلاد الجاي في المستقبل."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Thirty days has September, April, June and November. All the rest have thirty-one, except February alone, with only twenty-eight days clear and twenty-nine in each leap year.",
+    "ar_ly": "الشعر يعطي عدد أيام الشهور: سبتمبر وأبريل ويونيو ونوفمبر 30 يوم. والباقي كامل 31 يوم، إلا فبراير وحده: 28 يوم، و 29 في السنة الكبيسة (leap year).",
+    "label_ar": "الشعر ص22 — عدد الأيام"
+   },
+   {
+    "en": "1 How many days are there in one year? 2 How many days are there in a leap year?",
+    "ar_ly": "1 في السنة 365 يوم. 2 في السنة الكبيسة 366 يوم (فبراير ياخذ 29). السنة الكبيسة تجي كل 4 سنين: 2016، 2020، 2024، 2028.",
+    "label_ar": "أسئلة الشعر ص22"
+   },
+   {
+    "en": "Vocabulary tip: We say the first of July or July the first. We write 1st July or 1 July.",
+    "ar_ly": "نقولو the first of July ولا July the first. ونكتبو 1st July ولا 1 July. والروزنامة في الصفحة روزنامة يوليو: 31 يوم، والأسبوع يبدا من السبت، و1 يوليو يوم الأحد.",
+    "label_ar": "صندوق التاريخ ص22"
+   },
+   {
+    "en": "Ask and answer: When is your birthday? — My birthday is the twenty-eighth of February. How old will you be on your next birthday? — I'll be thirteen. Independence Day is 24th December.",
+    "ar_ly": "السؤال على عيد الميلاد: When is your birthday? والجواب: My birthday is the twenty-eighth of February. والسؤال على العمر: How old will you be on your next birthday? والجواب: I'll be thirteen. وعيد الاستقلال 24 ديسمبر.",
+    "label_ar": "حوار ص22"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 22,
+    "audio_needed": true,
+    "instruction": "Listen and read. Learn the rhyme. Answer the questions. 1 How many days are there in one year? 2 How many days are there in a leap year? (Audio track 15)",
+    "answers_ar": "المقطع 15. 1 There are 365 days in one year. 2 There are 366 days in a leap year. والكروت في الصفحة: 30 يوم (September, April, June, November) / 31 يوم (January, March, May, July, August, October, December) / 28 يوم (February) / 29 يوم (February في السنة الكبيسة).",
+    "why_ar": "القصيدة على أيام السنة: 365 يوم، والكبيسة 366. علاش الكبيسة؟ لأن فبراير ياخذ 29 يوم كل أربع سنين، فنزيدو يوم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 22,
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 17 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين A محلول تحت في workbook_answers على صفحة 17.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمرين A ص17، محلول تحت في تبويب الواجب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 22,
+    "audio_needed": false,
+    "instruction": "Read these aloud. Then say all the dates on the calendar.",
+    "answers_ar": "الأعداد الترتيبية: first (1st), second (2nd), third (3rd), fourth (4th), fifth (5th), sixth, seventh, eighth, ninth, tenth, eleventh, twelfth, thirteenth, fourteenth, fifteenth, sixteenth, seventeenth, eighteenth, nineteenth, twentieth, twenty-first, twenty-second, twenty-third, twenty-fourth, twenty-fifth, twenty-sixth, twenty-seventh, twenty-eighth, twenty-ninth, thirtieth, thirty-first. وبعدها الطالب يقول كل تاريخ في روزنامة يوليو: the first of July … the thirty-first of July.",
+    "why_ar": "الأعداد الترتيبية: first و second و third شاذين، والباقي +th، و fifth و twelfth يتبدلو، و twenty يولي twentieth. والتاريخ يقرا: the + ترتيبي + of + شهر."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 22,
+    "audio_needed": false,
+    "instruction": "Ask and answer. When is your birthday? How old will you be on your next birthday?",
+    "answers_ar": "نشاط كلام. النموذج: My birthday is the twenty-eighth of February. / I'll be thirteen. وكل طالب يجاوب بتاريخه وعمره. وملاحظة الصفحة: Independence Day is 24th December.",
+    "why_ar": "تسأل على الميلاد: When is your birthday? والجواب the twenty-eighth of February. والعمر بـ will be لأنو جاي في المستقبل."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 22,
+    "audio_needed": false,
+    "instruction": "Now do Exercises B to D on pages 17 and 18 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين B و C و D محلولين تحت في workbook_answers على صفحات 17 و 18.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين B–D ص17–18، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 17,
+    "lesson_code": "2.3",
+    "audio_needed": false,
+    "instruction": "Look at page 22 of your Course Book and answer these questions. 1 Which month has the shortest name? 2 Which month has the longest name? 3 When does it rain in England? 4 When is it sunny? 5 When does it rain in Libya?",
+    "why_ar": "من صفحة 22: أقصر اسم May (ثلاث حروف) وأطول اسم September (تسع). العدّ حرف حرف، مش بالعين.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "May has the shortest name.",
+      "why_ar": "May أقصر اسم شهر: 3 حروف."
+     },
+     {
+      "n": 2,
+      "answer": "September has the longest name.",
+      "why_ar": "September أطول اسم: 9 حروف."
+     },
+     {
+      "n": 3,
+      "answer": "It rains in April, May, July, November and December.",
+      "why_ar": "من رموز جدول إنجلترا: المطر في هذي الشهور."
+     },
+     {
+      "n": 4,
+      "answer": "It is sunny in May, June, July and August.",
+      "why_ar": "رمز الشمس في الجدول في هذي الشهور."
+     },
+     {
+      "n": 5,
+      "answer": "In Libya, it rains in November and December.",
+      "why_ar": "المطر في ليبيا يجي في آخر الخريف وأول الشتا."
+     }
+    ],
+    "verify_note_ar": "الكتاب يحيل لصفحة 22 من كتاب الحصة؛ الأسئلة 1 و2 من القافية والروزنامة ص22، والأسئلة 3–5 من جدول إنجلترا في ص21 (الفرق وحدة في ترقيم الطبعة)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 17,
+    "lesson_code": "2.3",
+    "audio_needed": false,
+    "instruction": "Draw lines from the numbers to the words.",
+    "why_ar": "الترتيبي والرقم: 1st = first، و 2nd = second، و 3rd = third. علاش هذولا شاذين؟ لأنهم ما ياخذوش th، والباقي ياخذها (4th = fourth).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "1st – first",
+      "why_ar": "استثناء."
+     },
+     {
+      "n": 2,
+      "answer": "2nd – second",
+      "why_ar": "استثناء."
+     },
+     {
+      "n": 3,
+      "answer": "3rd – third",
+      "why_ar": "استثناء."
+     },
+     {
+      "n": 4,
+      "answer": "4th – fourth",
+      "why_ar": "+th."
+     },
+     {
+      "n": 5,
+      "answer": "5th – fifth",
+      "why_ar": "fifth فيها ve > f."
+     },
+     {
+      "n": 6,
+      "answer": "13th – thirteenth",
+      "why_ar": "+th على thirteen."
+     },
+     {
+      "n": 7,
+      "answer": "18th – eighteenth",
+      "why_ar": "+th، وتنطق /eɪˈtiːnθ/."
+     },
+     {
+      "n": 8,
+      "answer": "20th – twentieth",
+      "why_ar": "twenty > twentieth (y > ie)."
+     },
+     {
+      "n": 9,
+      "answer": "21st – twenty-first",
+      "why_ar": "المركّب ياخذ -st على الآخر."
+     },
+     {
+      "n": 10,
+      "answer": "26th – twenty-sixth",
+      "why_ar": "المركّب ياخذ -th على الآخر."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص42."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 18,
+    "lesson_code": "2.3",
+    "audio_needed": false,
+    "instruction": "Read the rhyme on page 22 of your Course Book and complete this table.",
+    "why_ar": "من القصيدة: الشهور اللي فيها 31 هي الباقي، وفبراير 28 ولا 29. اقرا القصيدة وطابق كل شهر بالعدد حقو.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Jan. 31",
+      "why_ar": "من الشعر: الباقي كامل 31."
+     },
+     {
+      "n": 2,
+      "answer": "Feb. 28/29",
+      "why_ar": "فبراير 28، وفي السنة الكبيسة 29."
+     },
+     {
+      "n": 3,
+      "answer": "Mar. 31",
+      "why_ar": "من الباقي."
+     },
+     {
+      "n": 4,
+      "answer": "Apr. 30",
+      "why_ar": "أبريل من الأربعة اللي فيهم 30."
+     },
+     {
+      "n": 5,
+      "answer": "May 31",
+      "why_ar": "من الباقي."
+     },
+     {
+      "n": 6,
+      "answer": "Jun. 30",
+      "why_ar": "يونيو من الأربعة."
+     },
+     {
+      "n": 7,
+      "answer": "Jul. 31",
+      "why_ar": "من الباقي."
+     },
+     {
+      "n": 8,
+      "answer": "Aug. 31",
+      "why_ar": "من الباقي."
+     },
+     {
+      "n": 9,
+      "answer": "Sep. 30",
+      "why_ar": "سبتمبر من الأربعة."
+     },
+     {
+      "n": 10,
+      "answer": "Oct. 31",
+      "why_ar": "من الباقي."
+     },
+     {
+      "n": 11,
+      "answer": "Nov. 30",
+      "why_ar": "نوفمبر من الأربعة."
+     },
+     {
+      "n": 12,
+      "answer": "Dec. 31",
+      "why_ar": "من الباقي."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص42."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 18,
+    "lesson_code": "2.3",
+    "audio_needed": false,
+    "instruction": "Ask your classmates about their birthdays. Then write sentences.",
+    "why_ar": "تسأل أصحابك وتسجّل: التاريخ بالكلمات والعمر بـ will be. ما فيه جواب ثابت، والتصحيح على الصيغة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "When is your birthday? — My birthday is the … of …",
+      "why_ar": "سؤال وجواب شخصي، والتاريخ بالكلمات."
+     },
+     {
+      "n": 2,
+      "answer": "On my next birthday, I will be fourteen.",
+      "why_ar": "نموذج ممكن: العمر الجاي بالكلمات مش بالأرقام."
+     },
+     {
+      "n": 3,
+      "answer": "On my father's next birthday, my father will be forty-five.",
+      "why_ar": "نموذج ممكن، ونفس الشكل للفراغ الثالث (my brother/sister)."
+     }
+    ],
+    "verify_note_ar": "التمرين واحد بجزئين: جدول أعياد الميلاد + جمل التكملة. الأجوبة نماذج من عند الطالب؛ المطلوب الشكل: تاريخ بالكلمات + will للعمر الجاي."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l3-img1",
+    "path": "prep2/u2/images/prep2-u2-l3-cb-rhyme-cards.jpg",
+    "caption_ar": "كروت الأيام: 30 / 31 / 28 / 29 يوم (كتاب الحصة ص22)",
+    "w": 800,
+    "h": 437,
+    "bytes": 43122
+   },
+   {
+    "id": "prep2-u2-l3-img2",
+    "path": "prep2/u2/images/prep2-u2-l3-cb-calendar-july.jpg",
+    "caption_ar": "روزنامة يوليو والأعداد الترتيبية 1st–31st (كتاب الحصة ص22)",
+    "w": 744,
+    "h": 264,
+    "bytes": 13250
+   },
+   {
+    "id": "prep2-u2-l3-img3",
+    "path": "prep2/u2/images/prep2-u2-l3-cb-ordinals.jpg",
+    "caption_ar": "جدول الأعداد الترتيبية كامل (كتاب الحصة ص22)",
+    "w": 800,
+    "h": 462,
+    "bytes": 46146
+   },
+   {
+    "id": "prep2-u2-l3-img4",
+    "path": "prep2/u2/images/prep2-u2-l3-wb-days-table.jpg",
+    "caption_ar": "جدول عدد أيام كل شهر (كتاب الواجب ص18)",
+    "w": 800,
+    "h": 690,
+    "bytes": 35603
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس فيه شعر (rhyme) على أيام الشهور. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "How many days are there in September?",
+    "options": [
+     "30",
+     "31",
+     "28"
+    ],
+    "answer": "30",
+    "why_ar": "سبتمبر من الأربعة اللي فيهم 30 يوم."
+   },
+   {
+    "q_en": "February has ___ days in a leap year.",
+    "options": [
+     "29",
+     "28",
+     "31"
+    ],
+    "answer": "29",
+    "why_ar": "السنة الكبيسة تزيد يوم على فبراير."
+   },
+   {
+    "q_en": "We write the date 1st July. How do we say it?",
+    "options": [
+     "the first of July",
+     "the one of July",
+     "the first July day"
+    ],
+    "answer": "the first of July",
+    "why_ar": "نقولو the first of July ولا July the first."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

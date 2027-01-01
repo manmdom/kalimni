@@ -1,0 +1,513 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.8 (Khalid and the Key). المصدر: كتاب الحصة 40، وكتاب الواجب 38–40. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l8",
+  "order": 8,
+  "code": "3.8",
+  "title_en": "Khalid and the Key",
+  "title_ar": "خالد والمفتاح",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 40,
+    "pdf_page": 41,
+    "page_range_ar": "40"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 38,
+    "pdf_page": 39,
+    "page_range_ar": "38–40"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا قصة خالد والمفتاح ويفهم المشكلة اللي صارت في رحلة الصيد",
+   "يستعمل الماضي البسيط في الحكي والمضارع التام في الكلام: I've lost it!",
+   "يعرف كلمات القصة: key, string, boat, beach, huge, perhaps, suddenly",
+   "يعيد يحكي القصة بترتيب، ويجاوب على السؤالين بجمل كاملة"
+  ],
+  "vocabulary": [
+   {
+    "en": "key",
+    "ar_ly": "مفتاح",
+    "ipa": "/kiː/",
+    "example": "Khalid's father gave Khalid the car key.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "string",
+    "ar_ly": "خيط / حبل رفيع",
+    "ipa": "/strɪŋ/",
+    "example": "He put the key round his neck on some string.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "neck",
+    "ar_ly": "رقبة",
+    "ipa": "/nek/",
+    "example": "He put the key round his neck.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boat",
+    "ar_ly": "قارب / فلوكة",
+    "ipa": "/bəʊt/",
+    "example": "Uncle Waleed was waiting for him on his boat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beach",
+    "ar_ly": "شاطئ",
+    "ipa": "/biːtʃ/",
+    "example": "When they got to the beach, Uncle Waleed's car was already there.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "huge",
+    "ar_ly": "ضخم / كبير هلبا",
+    "ipa": "/hjuːdʒ/",
+    "example": "Help me. This one is huge!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cut up",
+    "ar_ly": "يقطّع",
+    "ipa": "/kʌt ʌp/",
+    "example": "Can you cut it up, please, Khalid?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "perhaps",
+    "ar_ly": "يمكن / ربّما",
+    "ipa": "/pəˈhæps/",
+    "example": "Perhaps the fish has eaten it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "suddenly",
+    "ar_ly": "فجأة",
+    "ipa": "/ˈsʌdnli/",
+    "example": "Suddenly, he stopped.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "worried",
+    "ar_ly": "قلقان",
+    "ipa": "/ˈwʌrid/",
+    "example": "I was worried because my father gave it to me.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pleased",
+    "ar_ly": "راضي / مبسوط",
+    "ipa": "/pliːzd/",
+    "example": "Khalid's mother was very pleased with the big fish.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lose – lost",
+    "ar_ly": "يضيّع",
+    "ipa": "/luːz/",
+    "example": "The key's gone! I've lost it!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "find – found",
+    "ar_ly": "يلقى",
+    "ipa": "/faɪnd/",
+    "example": "I've found something!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "gone",
+    "ar_ly": "مشى / راح (ما لقيناهش)",
+    "ipa": "/ɡɒn/",
+    "example": "It's gone! The key's gone!",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط في الحكي",
+    "explain_ar": "القصة كلها ماضي: went، was، gave، put، sailed، caught، helped، said، looked، found، was cutting. الأفعال الشاذة: give > gave، put > put، catch > caught، say > said، find > found، lose > lost."
+   },
+   {
+    "point": "المضارع التام في الكلام المباشر",
+    "explain_ar": "لما الشخص يهدر على حاجة صارت توا: 'It's gone! The key's gone! I've lost it!' يعني المفتاح ضاع توا والنتيجة مازالت: ما لقيناهش."
+   },
+   {
+    "point": "was / were + ing للحكي المتواصل",
+    "explain_ar": "Khalid was cutting up the fish when suddenly he stopped. was + الفعل + ing = كان مازال يعمل في الحاجة، وبعدها صار حاجة ثانية (when)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "One day Khalid went fishing with his father. When they got to the beach, Uncle Waleed's car was already there. He was waiting for them on his boat. Khalid's father gave Khalid the car key. 'Look after this, please, Khalid,' he said. 'I'll be busy. Don't lose it.' 'No, Dad,' said Khalid. He put the key round his neck on some string.",
+    "ar_ly": "نهار من النهارات، خالد راح يصيّد مع أبوه. لما وصلو للشاطئ، كرهبة عمّو وليد كانت غادي قبله، وكان يستنى فيهم في الفلوكة. أبوه عطاه مفتاح الكرهبة وقال: «دير بالك عليه، ح نكون مشغول. ما تضيّعوش». خالد قال: «لا يا بابا»، وربط المفتاح في رقبته بخيط.",
+    "label_ar": "بداية القصة ص40"
+   },
+   {
+    "en": "They sailed out to sea and Uncle Waleed and Khalid's father started fishing. 'I've caught one!' said Uncle Waleed. 'Me too,' said Khalid's father. They both caught two more. Then … 'Help! Quickly, Khalid. Help me. This one is huge!' Khalid helped his father pull the huge fish into the boat.",
+    "ar_ly": "طلعو للبحر وبداو يصيّدو. عمّو وليد قال: «صدت واحدة!» وأبوه قال: «وأنا كذلك». وصدو زوز زيادة. وبعدها: «عاوني! بالسريع يا خالد، هذه ضخمة!» وخالد عاون أبوه يجرّ الحوتة الكبيرة للفلوكة.",
+    "label_ar": "الصيد ص40"
+   },
+   {
+    "en": "'OK,' said Uncle Waleed. 'That's enough fish. Let's go back.' They sailed back to the beach. Khalid's father said, 'The key, please, Khalid.' Khalid put his hand to his neck. 'It's gone! The key's gone! I've lost it,' he said. 'Oh, no!' They looked inside the boat and on the beach. They looked in the sand near the car. The key wasn't there. 'I'm sorry, Dad,' said Khalid. 'I'm very sorry.'",
+    "ar_ly": "عمّو وليد قال: «خلاص، الحوت يكفي، نرجعو». رجعو للشاطئ، وأبوه قال: «المفتاح يا خالد». خالد حطّ يده على رقبته: «مشى! المفتاح مشى! ضيّعتو». دوّرو في الفلوكة وفي الشاطئ وفي الرملة قريب من الكرهبة، والمفتاح ما كانش. خالد قال: «سامحني يا بابا، أنا متأسف هلبا».",
+    "label_ar": "المفتاح ضاع ص40"
+   },
+   {
+    "en": "'All right, Khalid. Don't worry,' said his father. 'I have another key at home.' 'Perhaps the fish has eaten it,' said Uncle Waleed. They all laughed. 'Right, let's go home,' Waleed said. 'We'll come back for your car tomorrow.' Khalid's mother was very pleased with the big fish. 'I'll cook it for dinner,' she said. 'Can you cut it up, please, Khalid?' 'Yes, Mum,' said Khalid sadly. 'Khalid, don't worry,' said his father. 'It was only a car key. Now cut up the fish.' Khalid was cutting up the fish when suddenly he stopped. 'Dad! Dad!' he shouted. 'I've found something!'",
+    "ar_ly": "أبوه قال: «خلاص يا خالد، ما تقلقش، عندي مفتاح ثاني في الدار». عمّو وليد قال: «يمكن الحوت كلا المفتاح»، وضحكو كاملين. ورجعو للدار. أمه فرحت هلبا بالحوتة وقالت: «ح نطبخها للعشا، تقطّعها لي يا خالد؟» خالد قال بحزن: «اي يا أمي». أبوه قال: «ما تقلقش، هذا مفتاح كرهبة وبس». خالد كان يقطّع في الحوتة، وفجأة وقف وعيّط: «بابا! بابا! لقيت حاجة!»",
+    "label_ar": "نهاية القصة ص40"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 40,
+    "audio_needed": false,
+    "instruction": "Read the story and answer the questions. (1 Why did Uncle Waleed take Khalid and his father home? 2 What has Khalid found?)",
+    "answers_ar": "1 لأنهم خلّصو الصيد (That's enough fish. Let's go back)، والمفتاح ضاع فما قدروش يمشيو بكرهبة خالد وأبوه — فرجعو للدار وعمّو وليد قال «نرجعو لكرهبتكم غدوة».\n2 الأرجح إنه لقى المفتاح — بس النص ما يقولش صريح. النص يوقف عند «Dad! Dad! I've found something!»، وعمّو وليد كان قال «Perhaps the fish has eaten it». يعني لقى حاجة في الحوتة، وأقرب استنتاج إنها المفتاح، وهذا استنتاج مش مكتوب في النص.",
+    "verify_note_ar": "الحل مستخرج من نص القصة ص40. جواب 2 استنتاجي ومعلّم كذلك — النص ما يذكرش المفتاح صريح. المقطع الرسمي 28.",
+    "why_ar": "سؤال 1 يربط السبب بالنتيجة: خلّصو الصيد والمفتاح ضاع، فرجعو. سؤال 2 ما فيه جواب صريح في النص، فتقول الأرجح وتعلّلو بآخر جملة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 40,
+    "audio_needed": true,
+    "instruction": "Now listen to the story.",
+    "answers_ar": "سماع للقصة كاملة. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "audio_track": 28,
+    "why_ar": "سماع للقصة كاملة: تتابع الأحداث بالصوت بعد ما قريتها. ما فيه حل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 40,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to F on pages 38, 39 and 40 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A إلى F محلولين تحت في workbook_answers على الصفحات 38 و 39 و 40.",
+    "why_ar": "إحالة: تمارين A–F ص38–40، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 38,
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Complete the information sheet below. (1 Title 2 Characters 3 What is the story about? 4 Why I liked/didn't like the story 5 New words)",
+    "why_ar": "ورقة معلومات: العنوان من ص40، والشخصيات الأربعة، والملخّص. نفس تمرين ١.٨ A.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Khalid and the Key",
+      "why_ar": "عنوان القصة في كتاب الحصة ص40."
+     },
+     {
+      "n": 2,
+      "answer": "Khalid, his father, Uncle Waleed and Khalid's mother",
+      "why_ar": "الأربعة اللي يظهرو في القصة."
+     },
+     {
+      "n": 3,
+      "answer": "The story is about Khalid, who lost the car key in the sea, and then found it inside a big fish.",
+      "why_ar": "ملخص في جملة واحدة."
+     },
+     {
+      "n": 4,
+      "answer": "نموذج: I liked the story because it was funny and surprising at the end.",
+      "why_ar": "رأي الطالب مع تعليل — ما فيهاش جواب واحد صح."
+     },
+     {
+      "n": 5,
+      "answer": "huge, string, perhaps, suddenly, cut up, pleased",
+      "why_ar": "كلمات جديدة من القصة."
+     }
+    ],
+    "verify_note_ar": "النموذج من كتاب المعلم ص72."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 38,
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Read the sentences and tick (✓) the correct words. (1 Can you tell me the way / weigh to the park? 2 The zebra ate / eight the leaves on the tree. 3 Aziz rode / road on an elephant at the zoo. 4 Sameera lend / lent me a book to read.)",
+    "why_ar": "اختيار الكلمة الصح: كل زوج فيهم كلمة قريبة في الشكل ومختلفة في المعنى (way / weigh). اقرا الجملة كاملة قبل ما تختار.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "way",
+      "why_ar": "the way = الطريق. weigh = يوزن، ما تمشيش مع «to the park»."
+     },
+     {
+      "n": 2,
+      "answer": "ate",
+      "why_ar": "ate = كلا (ماضي eat). eight = ثمانية."
+     },
+     {
+      "n": 3,
+      "answer": "rode",
+      "why_ar": "rode = ركب (ماضي ride). road = طريق."
+     },
+     {
+      "n": 4,
+      "answer": "lent",
+      "why_ar": "lent = قرّض (ماضي lend). lend = يقرّض في المضارع، والجملة ماضي."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص72."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 39,
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Write these sentences correctly. (1 can you come and play at my house tonight 2 noora has gone to america on an aeroplane 3 faten and rana bought some oranges pineapples and bananas in the market)",
+    "why_ar": "تصحيح الجمل: حرف كبير في البداية، وعلامة سؤال في الآخر، ونقطة في النهاية. الأخطاء في الشكل مش في المعنى.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Can you come and play at my house tonight?",
+      "why_ar": "حرف كبير في البداية وعلامة سؤال في الآخر."
+     },
+     {
+      "n": 2,
+      "answer": "Noora has gone to America on an aeroplane.",
+      "why_ar": "Noora و America بحرف كبير (أسماء)، ونقطة في الآخر."
+     },
+     {
+      "n": 3,
+      "answer": "Faten and Rana bought some oranges, pineapples and bananas in the market.",
+      "why_ar": "Faten و Rana بحرف كبير، وفاصلة بين عناصر القائمة، ونقطة في الآخر."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص72."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 39,
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Read the sentences and tick (✓) the correct words. (1 Have you washed / watched your hands today, Len? 2 The wolf walked very quickly / quietly and the sheep did not hear him. 3 Len did his homework very badly / sadly and had to do it again. 4 Oh, no, said Jamal. I haven't bought / brought the ball back from the park.)",
+    "why_ar": "نفس الطريقة: الكلمة الصح على حسب المعنى (washed مش watched، و quietly مش quickly).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "washed",
+      "why_ar": "غسل اليدين، مش شاهدهن."
+     },
+     {
+      "n": 2,
+      "answer": "quietly",
+      "why_ar": "الغنم ما سمعتوش > مشى بهدوء، مش بالسريع."
+     },
+     {
+      "n": 3,
+      "answer": "badly",
+      "why_ar": "أعاد الواجب > عمله بشكل سيّئ."
+     },
+     {
+      "n": 4,
+      "answer": "brought",
+      "why_ar": "ما جابش الكورة > bring > brought، مش buy."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص72."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 39,
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Read and complete the sentences. Use the past participles of the verbs in the box. (drink, eat, give, see, take, go)",
+    "why_ar": "التصريف الثالث بعد has: eaten و given. القاعدة من درس ٣.١: المنتظم +ed والشاذ يتبدل.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "eaten",
+      "why_ar": "Len is not hungry because he has eaten three burgers. eat > eaten."
+     },
+     {
+      "n": 2,
+      "answer": "given",
+      "why_ar": "Len has given her some flowers. give > given."
+     },
+     {
+      "n": 3,
+      "answer": "gone",
+      "why_ar": "They have gone shopping. go > gone."
+     },
+     {
+      "n": 4,
+      "answer": "seen",
+      "why_ar": "Have you seen my book? see > seen."
+     },
+     {
+      "n": 5,
+      "answer": "taken",
+      "why_ar": "Gwen has taken it to her room. take > taken."
+     },
+     {
+      "n": 6,
+      "answer": "drunk",
+      "why_ar": "I've drunk three cups this morning. drink > drunk."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص72."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 40,
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Change the words in brackets into adverbs. (1 Jamil ran to school very (fast) … 2 I can do this test (easy) … 3 You can speak English very (good) … 4 Listen to the CD (careful) … 5 Rashid asked (polite) … 6 the students were playing (happy) … 7 Be quiet, boys! said the teacher (angry) …)",
+    "why_ar": "تحويل الصفة لظرف: easy > easily، و fast ما تتغيّرش لأنها صفة وظرف في نفس الوقت. والقاعدة: y ولّت i قبل ly.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "fast",
+      "why_ar": "fast ما تتغيّرش — هي صفة وظرف في نفس الوقت."
+     },
+     {
+      "n": 2,
+      "answer": "easily",
+      "why_ar": "easy > easily (y ولّت i)."
+     },
+     {
+      "n": 3,
+      "answer": "well",
+      "why_ar": "good > well (شاذة)."
+     },
+     {
+      "n": 4,
+      "answer": "carefully",
+      "why_ar": "careful + ly."
+     },
+     {
+      "n": 5,
+      "answer": "politely",
+      "why_ar": "polite + ly."
+     },
+     {
+      "n": 6,
+      "answer": "happily",
+      "why_ar": "happy > happily."
+     },
+     {
+      "n": 7,
+      "answer": "angrily",
+      "why_ar": "angry > angrily."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص72."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l8-img1",
+    "path": "prep2/u3/images/prep2-u3-l8-cb-story.jpg",
+    "caption_ar": "قصة خالد والمفتاح كاملة مع الصورتين والسؤالين (كتاب الحصة ص40)",
+    "w": 800,
+    "h": 1063,
+    "bytes": 138335
+   },
+   {
+    "id": "prep2-u3-l8-img2",
+    "path": "prep2/u3/images/prep2-u3-l8-wb-infosheet.jpg",
+    "caption_ar": "تمرين A: ورقة معلومات على القصة بخمسة أسئلة (كتاب الواجب ص38)",
+    "w": 800,
+    "h": 569,
+    "bytes": 30705
+   },
+   {
+    "id": "prep2-u3-l8-img3",
+    "path": "prep2/u3/images/prep2-u3-l8-wb-tick.jpg",
+    "caption_ar": "تمرين D: نختار الكلمة الصح من كل زوج (كتاب الواجب ص39)",
+    "w": 800,
+    "h": 466,
+    "bytes": 39038
+   },
+   {
+    "id": "prep2-u3-l8-img4",
+    "path": "prep2/u3/images/prep2-u3-l8-wb-participles.jpg",
+    "caption_ar": "تمرين E: التصريف الثالث للأفعال الستة (كتاب الواجب ص39)",
+    "w": 800,
+    "h": 635,
+    "bytes": 51865
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس قصة قراءة (Khalid and the Key، ص40) والمقطع الصوتي يقراها. الصوت ما تولّدش توا — الحقل جاهز للمرحلة الجاية المقطع الرسمي رقم 28. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Where did Khalid put the car key?",
+    "options": [
+     "round his neck on some string",
+     "in his pocket",
+     "in the boat"
+    ],
+    "answer": "round his neck on some string",
+    "why_ar": "النص: He put the key round his neck on some string."
+   },
+   {
+    "q_en": "What did Khalid find at the end of the story?",
+    "options": [
+     "the key inside the big fish",
+     "a new car",
+     "Uncle Waleed's key"
+    ],
+    "answer": "the key inside the big fish",
+    "why_ar": "كان يقطّع في الحوتة وفجأة قال I've found something — المفتاح كان في الحوتة."
+   },
+   {
+    "q_en": "The key's gone! I ___ it!",
+    "options": [
+     "have lost",
+     "has lost",
+     "lose"
+    ],
+    "answer": "have lost",
+    "why_ar": "مع I نستعملو have + التصريف الثالث lost."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

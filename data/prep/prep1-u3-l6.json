@@ -1,0 +1,307 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.6 (Activities). المصدر: كتاب الحصة ص26، وكتاب الواجب ص24. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l6",
+  "order": 6,
+  "code": "3.6",
+  "title_en": "Activities",
+  "title_ar": "الأنشطة — play / ride / go / make",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 26,
+    "pdf_page": 28
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 24,
+    "pdf_page": 24
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يوصّل الفعل بالنشاط الصح: play computer games, ride a bike, go shopping, make cakes",
+   "يسأل Do you like …? ويجاوب Yes, I do / No, I don't",
+   "يحكي على صاحبه: He/She likes … but doesn't like …",
+   "يكتب جمل بـ and / or"
+  ],
+  "vocabulary": [
+   {
+    "en": "play",
+    "ar_ly": "يلعب",
+    "ipa": "/pleɪ/",
+    "example": "play computer games / play volleyball",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ride",
+    "ar_ly": "يركب",
+    "ipa": "/raɪd/",
+    "example": "ride a bike / ride a horse",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "go",
+    "ar_ly": "يمشي / يروح",
+    "ipa": "/ɡəʊ/",
+    "example": "go shopping / go to the beach",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "make",
+    "ar_ly": "يعمل / يوجّد",
+    "ipa": "/meɪk/",
+    "example": "make cakes / make salads",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Do you like …?",
+    "ar_ly": "تحب …؟",
+    "ipa": "/duː juː laɪk/",
+    "example": "Do you like playing table tennis?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Yes, I do. / No, I don't.",
+    "ar_ly": "إي نحب. / لا ما نحبش.",
+    "ipa": "/jes aɪ duː/",
+    "example": "Do you like playing computer games? — No, I don't.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الفعل الصح مع النشاط",
+    "explain_ar": "play: computer games, volleyball, table tennis, football. ride: a bike, a horse. go: shopping, to the beach. make: cakes, salads."
+   },
+   {
+    "point": "Do you like + ing? — Yes, I do / No, I don't",
+    "explain_ar": "السؤال بـ Do you like …? والجواب القصير Yes, I do. ولا No, I don't. (مش Yes, I like)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Do you like playing table tennis? — Yes, I do. / Do you like playing computer games? — No, I don't. / Anna likes playing table tennis, but she doesn't like playing computer games.",
+    "ar_ly": "تحب تلعب تنس الطاولة؟ — إي. / تحب تلعب ألعاب كمبيوتر؟ — لا. / آنا تحب تنس الطاولة، بس ما تحبش ألعاب الكمبيوتر.",
+    "label_ar": "نص مطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 26,
+    "instruction": "Match the activities to the verbs.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "go shopping"
+     },
+     {
+      "n": 2,
+      "answer": "make cakes"
+     },
+     {
+      "n": 3,
+      "answer": "ride a bike"
+     },
+     {
+      "n": 4,
+      "answer": "play computer games"
+     },
+     {
+      "n": 5,
+      "answer": "ride a horse"
+     },
+     {
+      "n": 6,
+      "answer": "play volleyball"
+     },
+     {
+      "n": 7,
+      "answer": "make salads"
+     },
+     {
+      "n": 8,
+      "answer": "go to the beach"
+     }
+    ],
+    "why_ar": "نطابقو النشاط بالفعل اللي يجي معاه: go shopping، make cakes، ride a bike، play computer games. علاش go مع shopping وplay مع games؟ لأن go تحب الحركة وplay تحب اللعب — نفس القاعدة اللي في 1.3 و1.5."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 26,
+    "instruction": "Ask and answer in pairs.",
+    "answers_ar": "نموذج الكتاب: Do you like playing table tennis? — Yes, I do. / Do you like playing computer games? — No, I don't. الطالب يسأل صاحبه عن أنشطة من A.",
+    "audio_needed": false,
+    "why_ar": "السؤال Do you like + فعل بـ ing? والجواب Yes, I do. / No, I don't. علاش نعيدو do؟ لأن السؤال بدا بـ do، والجواب القصير يتبعو."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 26,
+    "instruction": "Tell the class about your partner.",
+    "answers_ar": "نموذج: Anna likes playing table tennis, but she doesn't like playing computer games. — الطالب يحكي على صاحبه بـ likes / doesn't like.",
+    "why_ar": "نحكيو على صاحبنا: Anna likes playing table tennis, but she doesn't like playing computer games. علاش likes فيها s؟ لأن Anna = she. وعلاش doesn't like بلا s؟ لأن الـ s انتقلت لـ doesn't."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 24,
+    "lesson_code": "3.6",
+    "instruction": "Fill the gaps with the verbs from Exercise 3.5A.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "make cakes"
+     },
+     {
+      "n": 2,
+      "answer": "ride a horse"
+     },
+     {
+      "n": 3,
+      "answer": "read, write and speak English"
+     },
+     {
+      "n": 4,
+      "answer": "drive a car"
+     },
+     {
+      "n": 5,
+      "answer": "Fish swim"
+     },
+     {
+      "n": 6,
+      "answer": "Birds fly"
+     },
+     {
+      "n": 7,
+      "answer": "paint pictures"
+     },
+     {
+      "n": 8,
+      "answer": "play tennis"
+     },
+     {
+      "n": 9,
+      "answer": "sing a song"
+     }
+    ],
+    "why_ar": "نكمّلو الفراغات بأفعال من تمرين 3.5A. علاش من 3.5؟ لأن نفس الأفعال تتكرر، والدرس يبني على اللي قبله."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 25,
+    "lesson_code": "3.6",
+    "instruction": "Read the sentences. Then write sentences about yourself using the same pattern.",
+    "answers_ar": "Look!: I like swimming, painting pictures and speaking English. / I don't like singing songs, making cakes or playing tennis. تمرين كتابة شخصية: الطالب يكتب شن يحب وشن ما يحبش. نموذج: I like playing football and reading. I don't like shopping or cooking.",
+    "why_ar": "نكتبو شن نحب وشن ما نحبش: I like swimming, painting and speaking English. علاش and مرة وor مرة؟ لأن and في الجملة الموجبة، وor في المنفية — وخطأ شائع إنك تستعمل and في النفي."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l6-img1",
+    "path": "prep1/u3/images/prep1-u3-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — توصيل الأنشطة بالأفعال (كتاب الحصة ص26)",
+    "w": 800,
+    "h": 842,
+    "bytes": 68502
+   },
+   {
+    "id": "prep1-u3-l6-img2",
+    "path": "prep1/u3/images/prep1-u3-l6-cb-b-c.jpg",
+    "caption_ar": "تمرين B و C — Do you like …? والحلما على الصاحب (ص26)",
+    "w": 800,
+    "h": 376,
+    "bytes": 38694
+   },
+   {
+    "id": "prep1-u3-l6-img3",
+    "path": "prep1/u3/images/prep1-u3-l6-wb-c.jpg",
+    "caption_ar": "صندوق Look! — and / or (كتاب الواجب ص25)",
+    "w": 800,
+    "h": 749,
+    "bytes": 42693
+   },
+   {
+    "id": "prep1-u3-l6-img4",
+    "path": "prep1/u3/images/prep1-u3-l6-wb-a.jpg",
+    "caption_ar": "تمرين A — إكمال الفراغات بأفعال 3.5 (كتاب الواجب ص24)",
+    "w": 800,
+    "h": 745,
+    "bytes": 27849
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ shopping",
+    "options": [
+     "go",
+     "play",
+     "make"
+    ],
+    "answer": "go",
+    "why_ar": "go shopping."
+   },
+   {
+    "q_en": "___ computer games",
+    "options": [
+     "play",
+     "ride",
+     "go"
+    ],
+    "answer": "play",
+    "why_ar": "play computer games."
+   },
+   {
+    "q_en": "Do you like playing tennis? — Yes, I ___.",
+    "options": [
+     "do",
+     "don't",
+     "like"
+    ],
+    "answer": "do",
+    "why_ar": "الجواب القصير: Yes, I do."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص26 و24–25 كصور (1 يناير 2027)."
+  ]
+ }
+}

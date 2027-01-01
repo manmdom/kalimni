@@ -1,0 +1,328 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 6 — الدرس 6.2 (Staying Safe Online). المصدر: كتاب الحصة 65، وكتاب الواجب 64. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u6",
+  "order": 6,
+  "title_en": "Friends Abroad",
+  "title_ar": "أصدقاء في الخارج",
+  "course_book_pages": [
+   64,
+   73
+  ],
+  "workbook_pages": [
+   61,
+   70
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u6-l2",
+  "order": 2,
+  "code": "6.2",
+  "title_en": "Staying Safe Online",
+  "title_ar": "تبقى آمن على الإنترنت",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 65,
+    "pdf_page": 66,
+    "page_range_ar": "65"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 64,
+    "pdf_page": 65,
+    "page_range_ar": "64"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص64 = PDF 65، ص68 = PDF 69؛ الواجب ص61 = PDF 62، ص66 = PDF 67؛ المعلم ص104 = PDF 105."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "التلميذ يناقش الأمان على الإنترنت ويعطي رأيه في قواعد البوستر.",
+   "يقرا بوستر فيه أربع قواعد ويعرف الغرض منو.",
+   "يستعمل must / must not للإلزام و should / should not للنصيحة.",
+   "يفرّق بين never و always في الأمر والتحذير.",
+   "يتعلّم مفردات الشبكات الاجتماعية: tag, post, upload, link.",
+   "يكتب ثلاث قواعد جديدة للأمان على الإنترنت."
+  ],
+  "vocabulary": [
+   {
+    "en": "safe",
+    "ar_ly": "آمن / سالم",
+    "ipa": "/seɪf/",
+    "example": "Be safe when you use the internet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stranger",
+    "ar_ly": "غريب، حد ما نعرفوهش",
+    "ipa": "/ˈstreɪndʒə(r)/",
+    "example": "You must not speak to strangers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "personal information",
+    "ar_ly": "معلومات شخصية (عنوان، تلفون، كلمة سر)",
+    "ipa": "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/",
+    "example": "Never share your personal information online.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "trust",
+    "ar_ly": "يثق",
+    "ipa": "/trʌst/",
+    "example": "Share your photos only with people you trust.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "friend request",
+    "ar_ly": "طلب صداقة على الشبكات الاجتماعية",
+    "ipa": "/frend rɪˈkwest/",
+    "example": "Only accept friend requests from people you know.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "respect",
+    "ar_ly": "احترام / يحترم",
+    "ipa": "/rɪˈspekt/",
+    "example": "Treat other people with respect.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "share",
+    "ar_ly": "يشارك / يوصّل حاجة لحد",
+    "ipa": "/ʃeə(r)/",
+    "example": "Share your good experiences with your friends.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "upload",
+    "ar_ly": "يرفع صورة ولا ملف على الإنترنت",
+    "ipa": "/ˌʌpˈləʊd/",
+    "example": "Upload the photo of your class project.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "post",
+    "ar_ly": "ينشر حاجة على الإنترنت",
+    "ipa": "/pəʊst/",
+    "example": "Never post your address online.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tag",
+    "ar_ly": "يعلّم اسم حد في صورة (tag)",
+    "ipa": "/tæɡ/",
+    "example": "Tag your classmates in the photo.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "link",
+    "ar_ly": "رابط (لينك) / يربط",
+    "ipa": "/lɪŋk/",
+    "example": "Send me the link to the group.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "digital skills",
+    "ar_ly": "مهارات رقمية",
+    "ipa": "/ˌdɪdʒɪtl ˈskɪlz/",
+    "example": "You learn new digital skills.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "must / must not — الإلزام والمنع",
+    "explain_ar": "must معناها «لازم»، وmust not معناها «ممنوع / ما لازمش». نستعملوهم لما القاعدة قوية وواجب تتبعها. مثال: You must respect other people. / You must not give your password to anyone. ما نقولوش must to — الفعل يجي بعد must على طول بلا to."
+   },
+   {
+    "point": "should / should not — النصيحة",
+    "explain_ar": "should معناها «خيرلك / يستحسن»، وshould not معناها «ما يستحسنش». أضعف من must: نصيحة مش قانون. مثال: You should ask your parents before you meet a friend from the internet. / You should not post a photo you will regret later."
+   },
+   {
+    "point": "never / always — ظروف التكرار في الأمر",
+    "explain_ar": "never معناها «عمرك ما / أبداً»، وalways معناها «ديما». في القواعد والتحذير نجيبوهم في أول الجملة: Never share your address. / Always tell your parents. وبعد never الفعل يجي في الإثبات مش في النفي: نقولو Never share، ما نقولوش Never don't share."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Staying Safe Online",
+    "ar_ly": "الدرس هذا على الأمان لما نستعملو الإنترنت والشبكات الاجتماعية. في كتاب الحصة كاين بوستر فيه أربع قواعد كبيرة: Be Safe (كون آمن)، Be Cool (كون هادي وما تسبّش)، Respect Others (احترم الناس)، Have Fun (تسلّى). نقراو البوستر، نتناقشو على الأسئلة، ونستعملو must وshould باش نكتبو قواعد."
+   },
+   {
+    "label_ar": "البوستر: أربع قواعد",
+    "en": "The poster",
+    "ar_ly": "البوستر فيه أربع نقاط، وكل واحدة بجملة:\nBe Safe: ما تشاركش معلوماتك الشخصية إلا مع ناس تثق فيهم وتعرفهم، وما تقبلش طلبات صداقة إلا من ناس تعرفهم.\nBe Cool: احكي على تجاربك الزينة والوحشة مع صحابك ولا مع واحد يقدر يعاونك.\nRespect Others: احترم الناس، وهم كذلك يحترموك.\nHave Fun: تعرّف على صحاب جدد، شارك تجاربك، وتعلّم مهارات رقمية جديدة.\nنصيحة زايدة (من عندنا، مش في البوستر): الإنترنت يبقى زين لما نستعملوه بالعقل — تعلّم، شارك، وتسلّى بلا ما تأذي حد ولا تأذي روحك."
+   },
+   {
+    "label_ar": "must ولا should؟",
+    "en": "must / should",
+    "ar_ly": "الفرق بسيط لكن مهم. must = إلزام، ما فيهاش نقاش: You must not speak to strangers. should = نصيحة، خيرلك تعملها: You should tell your parents. في التمرين لما نشوفو «it is a good idea» نختارو should، ولما نشوفو «it is a rule / it is forbidden» نختارو must."
+   },
+   {
+    "label_ar": "قاعدة ذهبية",
+    "en": "A golden rule",
+    "ar_ly": "أي حاجة ما تقولهاش لغراب في الشارع، ما تكتبهاش على الإنترنت. العنوان، التلفون، اسم المدرسة، كلمة السر، صور الدار: هذي كلها ما تخرجش. وإذا حد على الإنترنت طلب منك حاجة تخلّيك ما مرتاحش، قول لأبوك ولا أمك على طول."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 65,
+    "instruction": "In groups. Read the poster and answer the questions.",
+    "answers_ar": [
+     "1. Why should you only accept friend requests from people you know? — Because you cannot see who is behind the account. A stranger can pretend to be your friend and then ask for your personal information or your password. (خاطر ما تشوفش منو اللي مورا الحساب؛ الغريب يقدر يدير روحه صاحبك ويطلب معلوماتك ولا كلمة سرك)",
+     "2. What type of information should you share with people online? — Only safe information, like your hobbies, your favourite subject or your favourite football team. Never your address, your phone number, your school name or your passwords. (كان معلومات عادية كيف الهوايات والمادة اللي تحبها؛ عمرك ما تعطي العنوان ولا التلفون ولا كلمة السر)",
+     "3. How do you feel about meeting your friends online? — سؤال شخصي. مثال: «It is fun because I can talk to my cousins in another city, but I am careful and I only talk to people I know in real life.»",
+     "4. What advice would you add to the poster? — سؤال مفتوح. مثال: «Never meet alone someone you met online. Always tell your parents if a message makes you feel uncomfortable.»"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأسئلة مفتوحة للنقاش في مجموعات (كتاب المعلم ص107)، ما فيهاش جواب واحد صحيح. الأجوبة هنا إرشادية ومكتوبة بالدارجة في الشرح.",
+    "why_ar": "الجواب من البوستر: ما تشوفش اللي وراء الحساب، فالغريب يقدر يتظاهر. يعني كل جواب يعلّل بخطر، مش بقاعدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 65,
+    "instruction": "Make a Facebook group for your class. Use it to share your experiences with others.",
+    "answers_ar": [
+     "نشاط عملي في القسم: نعملو مجموعة للقسم، نستعملو فيها كلمات tag / post / upload / link، ونتناقشو شنو مسموح ينشر وشنو لا. ما فيهوش جواب مكتوب."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص107. النشاط يحتاج إنترنت في القسم — إذا ما كانش، يتعمل على ورق: التلميذ يرسم «صفحة» ويكتب فيها منشور صحيح ومنشور ممنوع.",
+    "why_ar": "نشاط عملي: تعملو مجموعة للقسم وتستعملو كلمات tag و post و upload و link. ما فيه جواب مكتوب، والتقييم على المناقشة."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 64,
+    "lesson_code": "6.2",
+    "audio_needed": false,
+    "instruction": "Circle the correct word.",
+    "why_ar": "should not للنصيحة، و must not للمنع القوي. وهنا نصيحة على السلامة، فـ should not.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "You should not speak to strangers.",
+      "why_ar": "نصيحة، مش قانون مكتوب / should not."
+     },
+     {
+      "n": "2",
+      "answer": "Never share personal information with people you don't know.",
+      "why_ar": "تحذير قوي مع never، والفعل بعدها في الإثبات / share."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص107."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 64,
+    "lesson_code": "6.2",
+    "audio_needed": false,
+    "instruction": "Write three more sentences about rules to stay safe online.",
+    "why_ar": "تكتب قواعد سلامة من عندك: never add، و don't share. والقاعدة: النصيحة تجي بأمر ولا نهي.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "On social media, never add people you don't know.",
+      "why_ar": "نموذج من كتاب المعلم ص107."
+     },
+     {
+      "n": "2",
+      "answer": "Never share your address or private email online.",
+      "why_ar": "نموذج من كتاب المعلم ص107."
+     },
+     {
+      "n": "3",
+      "answer": "Only post photos you are happy for everyone to see.",
+      "why_ar": "نموذج من كتاب المعلم ص107."
+     }
+    ],
+    "verify_note_ar": "الأجوبة «possible answers» في كتاب المعلم ص107، فالتلميذ يقدر يكتب غيرها بشرط يكون المعنى صحيح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u6-l2-img1",
+    "path": "prep2/u6/images/l2_poster.jpg",
+    "caption_ar": "بوستر Be Safe / Be Cool / Respect Others / Have Fun كامل (كتاب الحصة ص65)",
+    "w": 800,
+    "h": 624,
+    "bytes": 42329
+   },
+   {
+    "id": "prep2-u6-l2-img2",
+    "path": "prep2/u6/images/l2_questions.jpg",
+    "caption_ar": "الأسئلة الأربعة A على البوستر (ص65)",
+    "w": 800,
+    "h": 413,
+    "bytes": 34062
+   },
+   {
+    "id": "prep2-u6-l2-img3",
+    "path": "prep2/u6/images/wb_l2ab.jpg",
+    "caption_ar": "تمرين A (must / should not) وتمرين B (ثلاث جمل على الأمان) — كتاب الواجب ص64",
+    "w": 800,
+    "h": 653,
+    "bytes": 31988
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "نص البوستر (Be Safe / Be Cool / Respect Others / Have Fun) في كتاب الحصة ص65. لازم صوت: mp3 للبوستر كامل + mp3 لكل سؤال. ما نولّدوش الصوت توا.",
+   "method_ar": "mp3 للنص كامل + mp3 لكل فقرة/جملة، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "You must not to speak to strangers.",
+     "You must not speak to strangers.",
+     "You must not speaking to strangers."
+    ],
+    "answer": 1,
+    "why_ar": "بعد must / must not الفعل يجي بلا to وبلا ing."
+   },
+   {
+    "q_en": "Which word gives advice, not a strong rule?",
+    "options": [
+     "must",
+     "should",
+     "never"
+    ],
+    "answer": 1,
+    "why_ar": "should نصيحة؛ must وnever أقوى منها."
+   },
+   {
+    "q_en": "A stranger sends you a friend request. What do you do?",
+    "options": [
+     "You accept it and send your address",
+     "You don't accept it and you tell your parents",
+     "You accept it but you don't write anything"
+    ],
+    "answer": 1,
+    "why_ar": "القاعدة في البوستر: ما تقبلش طلبات من ناس ما تعرفهمش، وقول لأهلك."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح الفرق بين must وshould بجملة اختبار واضحة («it is a rule» يعني must، «it is a good idea» يعني should) باش التلميذ ما يغلطش في التمرين.",
+   "زدنا «قاعدة ذهبية» بالدارجة تربط الدرس بالحياة: أي حاجة ما تقولهاش لغراب في الشارع، ما تكتبهاش على الإنترنت."
+  ]
+ }
+}

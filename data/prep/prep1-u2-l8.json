@@ -1,0 +1,275 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.8 (Who am I?). المصدر: كتاب الحصة ص20، وكتاب الواجب ص19. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l8",
+  "order": 8,
+  "code": "2.8",
+  "title_en": "Who am I?",
+  "title_ar": "من أنا؟ — توصيف الوظايف",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 20,
+    "pdf_page": 22
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 19,
+    "pdf_page": 19
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا وصف وظيفة ويوصّله بالصورة الصح",
+   "يستعمل always / sometimes / never في الوصف",
+   "يرتّب كلمات السؤال (Where do you live? …)",
+   "يسأل ويجاوب على يومه هو (pair work)"
+  ],
+  "vocabulary": [
+   {
+    "en": "doctor",
+    "ar_ly": "طبيب",
+    "ipa": "/ˈdɒktə(r)/",
+    "example": "I work in a hospital. I help people who are ill.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "farmer",
+    "ar_ly": "فلاح",
+    "ipa": "/ˈfɑːmə(r)/",
+    "example": "I work with animals. I never work in the city.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "teacher",
+    "ar_ly": "معلّم",
+    "ipa": "/ˈtiːtʃə(r)/",
+    "example": "I work with children. I start work at seven o'clock.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "university",
+    "ar_ly": "جامعة",
+    "ipa": "/ˌjuːnɪˈvɜːsəti/",
+    "example": "I go to university every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "animals",
+    "ar_ly": "حيوانات",
+    "ipa": "/ˈænɪmlz/",
+    "example": "I work with animals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "city",
+    "ar_ly": "مدينة",
+    "ipa": "/ˈsɪti/",
+    "example": "I never work in the city.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "always / sometimes / never في وصف الشغل",
+    "explain_ar": "نستعملوها زي الدرس 2.6: I always get up early. I sometimes work at night. I never work in the city. الظرف قبل الفعل."
+   },
+   {
+    "point": "ترتيب السؤال بـ do",
+    "explain_ar": "كلمات السؤال: Where do you live? / What do you do every day? / What do you do in the evening? الترتيب: أداة السؤال + do + الفاعل + الفعل."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Who am I? — 1) I work in a hospital all day. I sometimes work at night. I help people who are ill. 2) I always get up early. I work with animals. I never work in the city. 3) I work with children. I always start work at seven o'clock in the morning. 4) I go to university every day and I read books. I sometimes study at night.",
+    "ar_ly": "من أنا؟ ١) نخدم في المستشفى طول النهار، ومرات بالليل، ونعاون الناس المرضى. ٢) ديما نقوم بكري، نخدم مع الحيوانات، وعمري ما نخدم في المدينة. ٣) نخدم مع الأطفال، وديما نبدا الخدمة الساعة سبعة الصبح. ٤) نمشي للجامعة كل يوم ونقرا كتب، ومرات ندرس بالليل.",
+    "label_ar": "الجمل المطبوعة في الكتاب (ص20)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 20,
+    "instruction": "Read the sentences and match them to the correct pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b)",
+      "why_ar": "الجملة فيها مستشفى وليل ونعاون المرضى — والصورة b راجل بلبسة بيضا (بالطو) وحاطط سمّاعة طبيب في رقبته."
+     },
+     {
+      "n": 2,
+      "answer": "c)",
+      "why_ar": "«نخدم مع الحيوانات» و«عمري ما نخدم في المدينة» — والصورة c راجل لابس طاقية بيضا (فلاح)."
+     },
+     {
+      "n": 3,
+      "answer": "d)",
+      "why_ar": "«نخدم مع الأطفال» و«نبدا الساعة سبعة» — والصورة d راجل بنظّارة وبدلة وماسك كتاب/ملف: معلّم."
+     },
+     {
+      "n": 4,
+      "answer": "a)",
+      "why_ar": "«نمشي للجامعة كل يوم ونقرا كتب» — باقية الصورة a (طالبة جامعية)."
+     }
+    ],
+    "why_ar": "نطابقو الجمل بالصور. علاش؟ لأن كل جملة توصف شخص: عمرو، مدينته، خواته — والوصف هو اللي يوصّل للصورة.",
+    "verify_note_ar": "الكتاب ما فيهوش مفتاح مطبوع للتمرين. التوصيل مستخرج من إشارات الصور نفسها (1 يناير 2027)، وأوضح إشارة هي السمّاعة الطبية في b."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 20,
+    "instruction": "Talk about other people in pairs.",
+    "answers_ar": "تمرين كلام. النموذج المطبوع: «She's got an older sister and a younger brother. She lives in a big flat. Who is she?» والجواب: Aisha! — الطالب يوصف واحد من الصف والثاني يخمّن (بلا تخمين في الكتاب: الجواب المطبوع Aisha).",
+    "audio_needed": false,
+    "why_ar": "نوصفو واحد في القسم: She's got an older sister and a younger brother. She lives in a big flat. Who is she? علاش نبداو بـ She's got؟ لأنها تقول العايلة، وlives تقول المكان، وبهم الاثنين نعرفو شكون."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 19,
+    "lesson_code": "2.8",
+    "instruction": "Write the words in the correct order to make questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Where do you live?"
+     },
+     {
+      "n": 2,
+      "answer": "What do you do every day?"
+     },
+     {
+      "n": 3,
+      "answer": "What do you do in the evening?"
+     }
+    ],
+    "why_ar": "نرتبو الكلمات باش نصنعو سؤال: Where do you live? علاش do؟ لأنها الفعل المساعد في الحاضر البسيط، ومكانها بعد أداة الاستفهام — نفس قاعدة 1.6.",
+    "verify_note_ar": "الصفحة مقروءة من ص19 (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 19,
+    "lesson_code": "2.8",
+    "instruction": "Listen and check your answers. Who is speaking?",
+    "answers_ar": "ما ينحلش من الصفحة: التمرين سماع. الأسئلة الثلاثة في A هي الصح، بس «شكون اللي يحكي» ما نعرفوهش بلا الصوت، والصوت الرسمي لأولى إعدادي غير متوفر.",
+    "audio_needed": true,
+    "why_ar": "سماع: الأسئلة صح، بس شكون اللي يحكي ما نعرفوهش بلا الصوت. علاش ما نخمّنوش؟ لأن الاسم ما هو مكتوب في الصفحة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 19,
+    "lesson_code": "2.8",
+    "instruction": "Work with a partner. Ask and answer the questions.",
+    "answers_ar": "تمرين كلام. نموذج: Where do you live? — I live in Tripoli. / What do you do every day? — I go to school and I do my homework. / What do you do in the evening? — I sometimes watch TV and I always read a book.",
+    "audio_needed": false,
+    "why_ar": "نجاوبو على الأسئلة الثلاثة بحياتنا: I live in…، I go to school…، I sometimes watch TV. علاش الجواب يبدا بـ I؟ لأن السؤال do you، والجواب يرجع للفاعل you ← I."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l8-img1",
+    "path": "prep1/u2/images/prep1-u2-l8-cb-a.jpg",
+    "caption_ar": "تمرين A — أربع جمل وأربع صور للوظايف (كتاب الحصة ص20)",
+    "w": 800,
+    "h": 1125,
+    "bytes": 87769
+   },
+   {
+    "id": "prep1-u2-l8-img2",
+    "path": "prep1/u2/images/prep1-u2-l8-cb-b.jpg",
+    "caption_ar": "تمرين B — لعبة Who is she? (كتاب الحصة ص20)",
+    "w": 800,
+    "h": 470,
+    "bytes": 26326
+   },
+   {
+    "id": "prep1-u2-l8-img3",
+    "path": "prep1/u2/images/prep1-u2-l8-wb-a.jpg",
+    "caption_ar": "تمرين A — ترتيب كلمات السؤال (كتاب الواجب ص19)",
+    "w": 800,
+    "h": 659,
+    "bytes": 32420
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الحوار والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ do you live? — I live in Benghazi.",
+    "options": [
+     "Where",
+     "What",
+     "Who"
+    ],
+    "answer": "Where",
+    "why_ar": "سؤال على المكان = Where."
+   },
+   {
+    "q_en": "I work with animals. I ___ work in the city.",
+    "options": [
+     "never",
+     "always",
+     "sometimes"
+    ],
+    "answer": "never",
+    "why_ar": "عمري ما نخدم في المدينة = never."
+   },
+   {
+    "q_en": "What do you do ___ the evening?",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "why_ar": "in the evening / in the morning / in the afternoon."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "workbook_answers B (Listen and check) — تمرين سماع؛ «شكون اللي يحكي» ما يتعرفش بلا الصوت الرسمي.",
+    "course_book_answers A — الكتاب ما فيهوش مفتاح مطبوع؛ التوصيل مستخرج من إشارات الصور (السمّاعة الطبية، الطاقية، النظّارة والبدلة).",
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "doctor / farmer / teacher — مفردات مساعدة: الوظايف مش مكتوبة كقائمة مفردات في الصفحة، بس هي جواب التمرين. الكلمات الإنجليزية من الجمل المطبوعة.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (1 يناير 2027)."
+  ]
+ }
+}

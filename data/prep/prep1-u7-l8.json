@@ -1,0 +1,273 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.8 (A new job). المصدر: كتاب الحصة ص60، وكتاب الواجب ص56. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l8",
+  "order": 8,
+  "code": "7.8",
+  "title_en": "A new job",
+  "title_ar": "يوم بو علي — رتّب الصور واحلما",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 60,
+    "pdf_page": 62
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 56,
+    "pdf_page": 56
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يرتّب صور حكاية بالترتيب الزمني",
+   "يحكي يوم بو علي بأفعال الماضي مع First/Next/Then/Finally",
+   "يعرف إن read في الماضي تتكتب كيفها وتتنطق /red/",
+   "يستعمل صفات (interesting, dangerous, important, expensive, fantastic)"
+  ],
+  "vocabulary": [
+   {
+    "en": "get up / got up",
+    "ar_ly": "يقوم من النوم / قام",
+    "ipa": "/ɡet ʌp/ /ɡɒt ʌp/",
+    "example": "He got up at six o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "talk / talked",
+    "ar_ly": "يهدر / هدر",
+    "ipa": "/tɔːk/ /tɔːkt/",
+    "example": "He talked to his wife.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hospital",
+    "ar_ly": "مستشفى",
+    "ipa": "/ˈhɒspɪtl/",
+    "example": "He went to the hospital.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "job",
+    "ar_ly": "وظيفة / خدمة",
+    "ipa": "/dʒɒb/",
+    "example": "A new job.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "important",
+    "ar_ly": "مهم",
+    "ipa": "/ɪmˈpɔːtnt/",
+    "example": "My father's job is important.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dangerous",
+    "ar_ly": "خطير",
+    "ipa": "/ˈdeɪndʒərəs/",
+    "example": "Snakes are dangerous animals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fantastic",
+    "ar_ly": "رائع",
+    "ipa": "/fænˈtæstɪk/",
+    "example": "It was fantastic!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "finally",
+    "ar_ly": "في الآخر",
+    "ipa": "/ˈfaɪnəli/",
+    "example": "Finally, he went to bed.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "read → read",
+    "explain_ar": "read في الماضي تتكتب كيفها بالضبط، بس تتنطق /red/ مش /riːd/. نفس الحاجة مع put, cut."
+   },
+   {
+    "point": "كلمات الترتيب",
+    "explain_ar": "First, he… / Next, he… / Then, he… / Finally, he… — تربط الحكاية بالترتيب."
+   },
+   {
+    "point": "adjectives",
+    "explain_ar": "الصفة توصف الاسم: a fantastic film / dangerous animals. ما تجيش بعدها s ولا ed."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What did Ali's father do today?",
+    "ar_ly": "شنو عمل بو علي اليوم؟",
+    "label_ar": "عنوان التمرين (ص60)"
+   },
+   {
+    "en": "First, he got up. Next, he had breakfast. Then he read the newspaper and talked to his wife. After that, he drove to the hospital. Finally, he went to bed.",
+    "ar_ly": "أول حاجة قام من النوم، وبعدها فطر، وقرا الجرنان وهدر مع مراته، وبعدها ساق للمستشفى، وفي الآخر رقد.",
+    "label_ar": "نموذج حكاية بكلمات الترتيب (صياغة الكاتب)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 60,
+    "instruction": "What did Ali's father do today? Put the pictures in the correct order to tell the story.",
+    "answers_ar": "الترتيب: 5 (قام من النوم) ← 4 (فطر: شاهي وخبز وجبن) ← 3 (قرا الجرنان) ← 2 (هدر مع مراته قبل ما يخرج) ← 1 (وصل للمستشفى — الخدمة الجديدة) ← 6 (رقد في الليل).",
+    "why_ar": "نرتّبو صور يوم أبو علي من الصبح للمسا: قام، فطر، قرا الجرنان، هدر مع مراته، وصل للمستشفى، رقد. علاش الوقت؟ لأن ترتيب اليوم هو اللي يرتّب الصور."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 60,
+    "instruction": "Listen and check your answers.",
+    "answers_ar": "السمع يأكد الترتيب. المصدر بلا صوت، فالترتيب مبني على الصور والساعة.",
+    "why_ar": "السمع يأكد الترتيب. علاش ما أكدناش؟ لأن الصوت مش متوفر، والترتيب مبني على الصور والساعة.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 60,
+    "instruction": "Now tell the story in pairs.",
+    "answers_ar": "نموذج: Ali's father got up at six o'clock. First, he had breakfast. Next, he read the newspaper. Then he talked to his wife and drove to the hospital. Finally, he went to bed.",
+    "why_ar": "نحكيو القصة بكلمات الترتيب: First، Next، Then، Finally. علاش هذي الكلمات؟ لأنها تربط الأحداث ببعضها وتخلي الترتيب واضح."
+   },
+   {
+    "exercise": "Look!",
+    "printed_page": 60,
+    "instruction": "present read → past read",
+    "answers_ar": "read (نقرا) /riːd/ ← read (قريت) /red/. نفس الكتابة، النطق يتبدّل.",
+    "why_ar": "read (نقرا) تنطق /riːd/، وread (قريت) تنطق /red/ — نفس الكتابة والنطق يتبدّل. علاش؟ لأن الإنجليزي فيه أفعال شاذة تتكتب زي ما هي وتنطق مختلفة في الماضي."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 56,
+    "lesson_code": "7.8",
+    "instruction": "Look at Course Book page 60. Use the verbs in the box to write about Ali's father. Use your exercise book.",
+    "answers_ar": "نموذج: Ali's father got up early. He had breakfast. Then he read the newspaper and talked to his wife. After that, he drove to the hospital. Finally, he went home and went to bed.",
+    "why_ar": "نكتبو على يوم أبو علي بأفعال من الصندوق: got up، had breakfast، read the newspaper. علاش؟ لأن الأفعال هي اللي تحكي الأحداث، والترتيب يجي من القصة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l8-img1",
+    "path": "prep1/u7/images/prep1-u7-l8-cb-title.jpg",
+    "caption_ar": "عنوان الدرس 7.8 (كتاب الحصة ص60)",
+    "w": 800,
+    "h": 761,
+    "bytes": 118263
+   },
+   {
+    "id": "prep1-u7-l8-img2",
+    "path": "prep1/u7/images/prep1-u7-l8-cb-a.jpg",
+    "caption_ar": "تمرين A — رتّب الصور (كتاب الحصة ص60)",
+    "w": 800,
+    "h": 742,
+    "bytes": 113853
+   },
+   {
+    "id": "prep1-u7-l8-img3",
+    "path": "prep1/u7/images/prep1-u7-l8-cb-bc-look.jpg",
+    "caption_ar": "تمرين B و C وصناديق Look! (كتاب الحصة ص60)",
+    "w": 800,
+    "h": 403,
+    "bytes": 30151
+   },
+   {
+    "id": "prep1-u7-l8-img4",
+    "path": "prep1/u7/images/prep1-u7-l8-wb-a.jpg",
+    "caption_ar": "تمرين A — اكتب عن بو علي (كتاب الواجب ص56)",
+    "w": 800,
+    "h": 352,
+    "bytes": 19000
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "He ___ up at six o'clock.",
+    "options": [
+     "got",
+     "get",
+     "gets"
+    ],
+    "answer": "got",
+    "why_ar": "الماضي الشاذ: get up → got up."
+   },
+   {
+    "q_en": "read (past) sounds like ___",
+    "options": [
+     "red",
+     "reed",
+     "readed"
+    ],
+    "answer": "red",
+    "why_ar": "read الماضي = /red/."
+   },
+   {
+    "q_en": "Snakes are ___ animals.",
+    "options": [
+     "dangerous",
+     "expensive",
+     "important"
+    ],
+    "answer": "dangerous",
+    "why_ar": "الحيات خطيرة."
+   },
+   {
+    "q_en": "___ , he went to bed.",
+    "options": [
+     "Finally",
+     "First",
+     "Next"
+    ],
+    "answer": "Finally",
+    "why_ar": "آخر خطوة في الحكاية."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.8 CB A: الترتيب بين الصورتين 2 و3 (الجرنان / الهدر مع المراة) مش مقطوع من الصور بوحدها — المصدر بلا صوت؛ كتبت الاحتمال وعلّمت عليه.",
+    "7.8 CB B معلّم audio_needed (الصوت مش موجود في المصدر)."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص60 (الترتيب استنتاج من الصور والساعة).",
+   "workbook_answers — ص56."
+  ]
+ }
+}

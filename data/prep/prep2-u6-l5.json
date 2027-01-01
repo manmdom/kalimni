@@ -1,0 +1,446 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 6 — الدرس 6.5 (Fawzi's First Meal in Japan). المصدر: كتاب الحصة 68–69، وكتاب الواجب 69. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u6",
+  "order": 6,
+  "title_en": "Friends Abroad",
+  "title_ar": "أصدقاء في الخارج",
+  "course_book_pages": [
+   64,
+   73
+  ],
+  "workbook_pages": [
+   61,
+   70
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u6-l5",
+  "order": 5,
+  "code": "6.5",
+  "title_en": "Fawzi's First Meal in Japan",
+  "title_ar": "أول ماكلة لفوزي في اليابان",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 68,
+    "pdf_page": 69,
+    "page_range_ar": "68–69"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 69,
+    "pdf_page": 70,
+    "page_range_ar": "69"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص64 = PDF 65، ص68 = PDF 69؛ الواجب ص61 = PDF 62، ص66 = PDF 67؛ المعلم ص104 = PDF 105."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "التلميذ يقرا محادثة طويلة ويستخرج الفروق بين اليابان وليبيا في الأكل.",
+   "يستعمل الصفات باش يوصف الناس والحوايج.",
+   "يستعمل ظروف التكرار always / sometimes / never في مكانها الصح.",
+   "يعلّم على الجمل الصحيحة في جدول مقارنة بين بلدين.",
+   "يكتب جمل مقارنة بين اليابان وليبيا بظروف التكرار.",
+   "يتعلّم أدب الضيافة والكلام على الأكل باحترام."
+  ],
+  "vocabulary": [
+   {
+    "en": "hungry",
+    "ar_ly": "جيعان",
+    "ipa": "/ˈhʌŋɡri/",
+    "example": "Come and eat, Fawzi. Are you hungry?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "kneel",
+    "ar_ly": "يبرك على ركبتيه",
+    "ipa": "/niːl/",
+    "example": "In Japan we kneel on the floor when we eat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "floor",
+    "ar_ly": "أرضية، بلاط الدار",
+    "ipa": "/flɔː(r)/",
+    "example": "We sit on the floor in my house.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chopsticks",
+    "ar_ly": "عصي الأكل، اللي ياكلو بيها في آسيا",
+    "ipa": "/ˈtʃɒpstɪks/",
+    "example": "In Japan we always eat with chopsticks.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "raw",
+    "ar_ly": "نيء، مش مطيّب",
+    "ipa": "/rɔː/",
+    "example": "This is raw fish. We eat it with a sauce.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sauce",
+    "ar_ly": "صلصة",
+    "ipa": "/sɔːs/",
+    "example": "We eat raw fish with a sauce.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vegetables",
+    "ar_ly": "خضرة",
+    "ipa": "/ˈvedʒtəblz/",
+    "example": "Have some of these vegetables.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tasty",
+    "ar_ly": "بنين، فيه بنة",
+    "ipa": "/ˈteɪsti/",
+    "example": "It's different from home, but it tastes nice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "delicious",
+    "ar_ly": "بنين هلبا",
+    "ipa": "/dɪˈlɪʃəs/",
+    "example": "Japanese food is delicious.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "always",
+    "ar_ly": "ديما، في كل مرة",
+    "ipa": "/ˈɔːlweɪz/",
+    "example": "We always cook meat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sometimes",
+    "ar_ly": "مرات، بعض المرات",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "example": "Sometimes I cook fish.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "never",
+    "ar_ly": "عمرها ما، أبداً",
+    "ipa": "/ˈnevə(r)/",
+    "example": "We never eat with chopsticks in Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "usually",
+    "ar_ly": "عادةً، في الغالب",
+    "ipa": "/ˈjuːʒuəli/",
+    "example": "In my country we usually eat with knives, forks and spoons.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الصفات: Adjectives",
+    "explain_ar": "الصفة كلمة توصف بيها حد ولا حاجة: traditional clothes، a kind man، delicious food. الصفة ما تتبدّلش مع الجمع ولا مع المؤنث: a kind man / kind people، وبلاهاش s. تجي قبل الاسم (delicious food) ولا بعد فعل be (The food is delicious)."
+   },
+   {
+    "point": "ظروف التكرار: Adverbs of frequency",
+    "explain_ar": "always (100%، ديما)، usually (في الغالب)، sometimes (مرات)، never (0%، أبداً). مكانها قبل الفعل العادي: We always cook meat. I sometimes cook fish. وبعد فعل be: He is always hungry. وnever روحها نافية، فما نزيدوش not معاها: نقولو We never eat with chopsticks، مش We don't never eat."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Fawzi's First Meal in Japan",
+    "ar_ly": "أول ماكلة لفوزي في دار يوكي. المحادثة كلها على الفروق بين اليابان وليبيا: كيفاش يقعدو، بشنو ياكلو، وشنو ياكلو. من هنا نتعلّمو الصفات وظروف التكرار، ونتعلّمو نكتبو مقارنة بين بلدين."
+   },
+   {
+    "label_ar": "الفروق الستة في المحادثة",
+    "en": "Six differences",
+    "ar_ly": "1) الجلوس: في اليابان يبركو على ركبتيهم على الأرض، وفي ليبيا نقعدو على الأرض عادي. 2) الأكل: في اليابان ياكلو بالعصي ديما، وفي ليبيا بالسكين والشوكة والملعقة. 3) الصعوبة: فوزي لقى العصي صعيبة، ويوكي قالو «You'll learn». 4) السمك: في اليابان ياكلو سمك نيء مع الصلصة، وفي ليبيا أم فوزي ديما تطيّب السمك. 5) اللحم: في اليابان ديما يطيّبو اللحم، وفي ليبيا كذلك. 6) البنة: فوزي قال الأكل مختلف على دارهم، بصح بنين."
+   },
+   {
+    "label_ar": "أدب الضيافة في المحادثة",
+    "en": "Being polite at the table",
+    "ar_ly": "لاحظ كلام فوزي: «Oh, thanks. Well, it's different from home, but it tastes nice.» يعني حتى كيف ما عجبوش الحال، ما قالش حاجة تخسّر أم يوكي، بالعكس شكرها وقال بنين. هذا أدب لازم نتعلّموه: في دار الناس، ما نعيّبوش الأكل."
+   },
+   {
+    "label_ar": "always / sometimes / never في المكان الصح",
+    "en": "Where the adverb goes",
+    "ar_ly": "القاعدة بسيطة: الظرف يجي قبل الفعل العادي، وبعد فعل be. People always cook meat. / People never eat raw fish. / He is always hungry. وإذا حبّينا نبداو الجملة بالظرف، نقدرو: Sometimes I cook fish."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 68,
+    "instruction": "Listen and read. Then look for the differences between Japan and Libya.",
+    "answers_ar": [
+     "نسمعو المحادثة 38 ونقراوها، بعدها نلقاو الفروق بين البلدين.",
+     "1) الجلوس: في اليابان يبركو على ركبتيهم (We kneel on the floor)، وفي ليبيا نقعدو على الأرض (We sit on the floor in my house).",
+     "2) الأكل: في اليابان ديما بالعصي (We always eat with chopsticks)، وفي ليبيا بالسكين والشوكة والملعقة (we usually eat with knives, forks and spoons).",
+     "3) السمك: في اليابان نيء مع الصلصة (raw fish … we eat it with a sauce)، وفي ليبيا مطيّب (At home my mother always cooks the fish).",
+     "4) اللحم: في البلدين مطيّب ديما (We always cook meat)."
+    ],
+    "audio_needed": true,
+    "audio_track": "38",
+    "verify_note_ar": "المحادثة 38 ونصها في كتاب المعلم ص113، والفروق مستخرجة من كلام اللوحات نفسها.",
+    "why_ar": "الفروق بين البلدين: كل فرق يجي من جملتين، وحدة على اليابان ووحدة على ليبيا (kneel / sit، chopsticks / hands)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 69,
+    "instruction": "Practise the conversations.",
+    "answers_ar": [
+     "نشاط شفوي: التلاميذ ياخدو الأدوار (Mrs Ono / Fawzi / Yuki) ويعاودو المحادثة في مجموعات.",
+     "ما فيهوش جواب مكتوب، المطلوب النطق الصحيح والطلاقة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص113.",
+    "why_ar": "نشاط شفوي: تاخذ الأدوار وتعاود المحادثة. ما فيه جواب مكتوب، والتقييم على الطلاقة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 69,
+    "instruction": "Replace the adjectives in the boxes above with new ones.",
+    "answers_ar": [
+     "نبدّلو الصفات اللي في صندوق القاعدة بصفات جديدة من عندنا، ونعاودو الجمل.",
+     "نموذج: «Some people wear very expensive clothes.» / «Mr Ono was very friendly.»",
+     "ونستعملو كذلك صفات من الدرس: delicious, tasty, traditional, kind, interesting."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص114. التمرين مفتوح، والجواب نموذج.",
+    "why_ar": "تبدّل الصفة بصفة من نفس النوع (expensive، friendly) والجملة تبقى صحيحة. ما فيه جواب واحد."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 69,
+    "instruction": "Now do Exercises A to C on page 69 of the Workbook.",
+    "answers_ar": [
+     "الحل كامل تحت في تمارين كتاب الواجب A وB وC."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص114.",
+    "why_ar": "إحالة: تمارين A–C ص69، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 69,
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Read pages 68 and 69 of your Course Book and tick the true statements. Put a tick in column 1 if it is true for Japan. Put a tick in column 2 if it is true for Libya.",
+    "why_ar": "تصحيح الجملة على حسب البلد: kneel في اليابان، و sit على الأرض في ليبيا. والدليل من النص.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "People kneel on the floor when they eat. = Japan ✓",
+      "why_ar": "يوكي: «We kneel on the floor, like this.»"
+     },
+     {
+      "n": "2",
+      "answer": "People sometimes sit on the floor when they eat. = Libya ✓",
+      "why_ar": "فوزي: «We sit on the floor in my house.»"
+     },
+     {
+      "n": "3",
+      "answer": "People always cook fish. = Libya ✓",
+      "why_ar": "فوزي: «At home my mother always cooks the fish.» في اليابان ياكلو السمك نيء."
+     },
+     {
+      "n": "4",
+      "answer": "People always cook meat. = Japan ✓ وLibya ✓",
+      "why_ar": "أم يوكي: «We always cook meat.» وفوزي ما عارضهاش، فاللحم مطيّب في البلدين."
+     },
+     {
+      "n": "5",
+      "answer": "People sometimes eat with knives, forks and spoons. = Libya ✓",
+      "why_ar": "فوزي: «In my country we usually eat with knives, forks and spoons.»"
+     }
+    ],
+    "verify_note_ar": "الجمل الخمسة من كتاب الواجب ص69، والعلامات من كتاب المعلم ص113."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 69,
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Complete these sentences about Japan. Use always, sometimes or never.",
+    "why_ar": "الظرف من النص: always للعادة الدايمة، و sometimes للي يصير مرات. والظرف يجي قبل الفعل العادي.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "People always kneel on the floor when they eat.",
+      "why_ar": "يوكي قال «We kneel on the floor» بلا استثناء، يعني always."
+     },
+     {
+      "n": "2",
+      "answer": "People never sit on the floor when they eat.",
+      "why_ar": "هو قال إنهم يبركو، مش يقعدو، فـnever."
+     },
+     {
+      "n": "3",
+      "answer": "People always eat with chopsticks.",
+      "why_ar": "«In Japan we always eat with chopsticks.»"
+     },
+     {
+      "n": "4",
+      "answer": "People never use knives, forks and spoons.",
+      "why_ar": "العصي هي الأساس، وفوزي قال السكين والشوكة في بلادو."
+     },
+     {
+      "n": "5",
+      "answer": "People sometimes eat raw fish.",
+      "why_ar": "من المحادثة (track 38): أم يوكي تقول «We don't cook it. This is raw fish. We eat it with a sauce.» يعني ياكلوه نيء مع صوص. وفوزي يقول في دارهم أمه دايمًا تطيّب السمك: «At home my mother always cooks the fish.» فالجواب sometimes (مرات، مش دايمًا)."
+     },
+     {
+      "n": "6",
+      "answer": "People always cook meat.",
+      "why_ar": "أم يوكي: «Of course. We always cook meat.»"
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص113."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 69,
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Use your answers in A and B to write about the differences between Japan and Libya.",
+    "why_ar": "تكتب المقارنة: In Japan… but in Libya…. والقاعدة: but للتعارض، والظرف في موضعو.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "In Japan, people always kneel on the floor, but in Libya we sometimes sit on the floor and we never kneel on the floor.",
+      "why_ar": "نموذج من كتاب المعلم ص114."
+     },
+     {
+      "n": "2",
+      "answer": "In Japan, people always eat with chopsticks, but in Libya we usually eat with knives, forks and spoons.",
+      "why_ar": "نموذج من كتاب المعلم ص114."
+     },
+     {
+      "n": "3",
+      "answer": "In Japan, people sometimes eat raw fish, but in Libya we always cook fish.",
+      "why_ar": "نموذج من كتاب المعلم ص114."
+     }
+    ],
+    "verify_note_ar": "الأجوبة «possible answers» من كتاب المعلم ص114."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u6-l5-img1",
+    "path": "prep2/u6/images/cb68_dialogues1.jpg",
+    "caption_ar": "أول أربع لوحات من المحادثة في دار يوكي: الأكل، الجلوس على الأرض، عصي الأكل، والسكين والشوكة (كتاب الحصة ص68)",
+    "w": 800,
+    "h": 786,
+    "bytes": 84107
+   },
+   {
+    "id": "prep2-u6-l5-img2",
+    "path": "prep2/u6/images/cb68_dialogues2.jpg",
+    "caption_ar": "آخر لوحتين: صعوبة عصي الأكل، والسمك النيء مع الصلصة (ص68)",
+    "w": 800,
+    "h": 511,
+    "bytes": 53642
+   },
+   {
+    "id": "prep2-u6-l5-img3",
+    "path": "prep2/u6/images/cb69_panels.jpg",
+    "caption_ar": "لوحتان زايدتين: أم يوكي تطيب السمك، والأكل بالعصي واللحم والخضرة (ص69)",
+    "w": 800,
+    "h": 560,
+    "bytes": 51106
+   },
+   {
+    "id": "prep2-u6-l5-img4",
+    "path": "prep2/u6/images/cb69_grammar.jpg",
+    "caption_ar": "صندوقين القواعد: الصفات (Adjectives) وظروف التكرار (Adverbs of frequency) (ص69)",
+    "w": 800,
+    "h": 508,
+    "bytes": 48518
+   },
+   {
+    "id": "prep2-u6-l5-img5",
+    "path": "prep2/u6/images/wb_l5a.jpg",
+    "caption_ar": "تمرين A: نعلّمو ✓ في عمود Japan ولا Libya على خمس جمل (كتاب الواجب ص69)",
+    "w": 800,
+    "h": 563,
+    "bytes": 38243
+   },
+   {
+    "id": "prep2-u6-l5-img6",
+    "path": "prep2/u6/images/wb_l5b.jpg",
+    "caption_ar": "تمرين B: نكمّلو ست جمل بـ always / sometimes / never (ص69)",
+    "w": 800,
+    "h": 411,
+    "bytes": 27883
+   },
+   {
+    "id": "prep2-u6-l5-img7",
+    "path": "prep2/u6/images/wb_l5c.jpg",
+    "caption_ar": "تمرين C: نكتبو على الفروق بين اليابان وليبيا (ص69)",
+    "w": 800,
+    "h": 405,
+    "bytes": 23583
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه محادثة طويلة (track 38) تقرا وتتسمع في القسم، فيها كلام أم يوكي وفوزي ويوكي. نص المحادثة كامل في كتاب المعلم ص113، ونصه موجود في كتاب الحصة ص68–69.",
+   "method_ar": "mp3 للنص كامل + mp3 لكل فقرة/جملة، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "In Japan, people ___ kneel on the floor when they eat.",
+    "options": [
+     "never",
+     "always",
+     "sometimes"
+    ],
+    "answer": 1,
+    "why_ar": "يوكي قال «We kneel on the floor, like this» بلا استثناء."
+   },
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "We never don't eat with chopsticks.",
+     "We never eat with chopsticks.",
+     "We eat never with chopsticks."
+    ],
+    "answer": 1,
+    "why_ar": "never نافية روحها، فما نزيدوش don't، ومكانها قبل الفعل."
+   },
+   {
+    "q_en": "Fawzi says 'it's different from home, but it tastes nice.' This shows he is:",
+    "options": [
+     "rude about the food",
+     "polite about the food",
+     "hungry"
+    ],
+    "answer": 1,
+    "why_ar": "ما عيّبش الأكل، قال مختلف بصح بنين، وهذا أدب مع أهل الدار."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح «أدب الضيافة في المحادثة»: كيفاش فوزي ردّ على أم يوكي بلا ما يزعّلها، خاطر هذا جزء من الدرس ما مكتوبش صريح في الكتاب.",
+   "زدنا قاعدة never النافية (ما نزيدوش not معاها) خاطرها غلطة متكررة عند التلاميذ، وحطّينا مثال غالط وصحّحناه في الاختبار."
+  ]
+ }
+}

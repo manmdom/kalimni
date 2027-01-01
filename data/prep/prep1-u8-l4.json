@@ -1,0 +1,372 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.4 (Making a cake). المصدر: كتاب الحصة ص64، وكتاب الواجب ص60-61. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   64
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l4",
+  "order": 4,
+  "code": "8.4",
+  "title_en": "Making a cake",
+  "title_ar": "نعملو كيكة — الكميات والعدّ",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 64,
+    "pdf_page": 66
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "60-61",
+    "pdf_page": [
+     60,
+     61
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي مكوّنات الكيكة: flour, sugar, butter, oil, eggs, milk, biscuits",
+   "يفرّق بين المعدود وغير المعدود: an egg / some flour",
+   "يستعمل كميات: a bag of flour, a kilo of apples, a litre of oil, a carton of milk, a packet of biscuits",
+   "يقرا قائمة مشتريات ويطابقها مع الحوار"
+  ],
+  "vocabulary": [
+   {
+    "en": "flour",
+    "ar_ly": "دقيق / طحين",
+    "ipa": "/ˈflaʊə/",
+    "example": "a bag of flour",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sugar",
+    "ar_ly": "سكر",
+    "ipa": "/ˈʃʊɡə/",
+    "example": "some sugar",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "butter",
+    "ar_ly": "زبدة",
+    "ipa": "/ˈbʌtə/",
+    "example": "some butter",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "oil",
+    "ar_ly": "زيت",
+    "ipa": "/ɔɪl/",
+    "example": "a litre of oil",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "eggs",
+    "ar_ly": "بيض",
+    "ipa": "/eɡz/",
+    "example": "lots of eggs",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "milk",
+    "ar_ly": "حليب",
+    "ipa": "/mɪlk/",
+    "example": "a carton of milk",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "kilo",
+    "ar_ly": "كيلو",
+    "ipa": "/ˈkiːləʊ/",
+    "example": "a kilo of apples",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "litre",
+    "ar_ly": "لتر",
+    "ipa": "/ˈliːtə/",
+    "example": "a litre of oil",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "carton",
+    "ar_ly": "كرتونة",
+    "ipa": "/ˈkɑːtn/",
+    "example": "a carton of milk",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bag",
+    "ar_ly": "كيس",
+    "ipa": "/bæɡ/",
+    "example": "a bag of flour",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "معدود وغير معدود",
+    "explain_ar": "معدود نعدّوه: egg → eggs، apple → apples، tomato → tomatoes. وغير معدود ما نعدّوهش: flour, sugar, oil, milk, butter, rice, water, bread."
+   },
+   {
+    "point": "some مع غير المعدود",
+    "explain_ar": "some flour, some sugar, some oil — بلا a."
+   },
+   {
+    "point": "أسماء الكميات",
+    "explain_ar": "a bag of flour، a kilo of apples، a litre of oil، a carton of milk، a packet of biscuits، a bottle of water."
+   },
+   {
+    "point": "lots of",
+    "explain_ar": "lots of eggs = بيض كثير. تنفع للمعدود وغير المعدود."
+   }
+  ],
+  "explain": [
+   {
+    "en": "We've got lots of eggs, but we haven't got any milk.",
+    "ar_ly": "عندنا بيض كثير، بس ما عندناش حليب.",
+    "label_ar": "من حوار علي وأمه (ص64)"
+   },
+   {
+    "en": "We need a bag of flour and a litre of oil.",
+    "ar_ly": "نحتاجو كيس دقيق ولتر زيت.",
+    "label_ar": "من حوار علي وأمه (ص64)"
+   },
+   {
+    "en": "a bag of flour / a kilo of apples / a litre of oil / a carton of milk",
+    "ar_ly": "كيس دقيق / كيلو تفاح / لتر زيت / كرتونة حليب",
+    "label_ar": "صندوق Look! (ص64)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 64,
+    "instruction": "What do you need to make a cake?",
+    "answers_ar": "مكوّنات الكيكة في الرسمة: flour، sugar، biscuits، oil، butter، eggs.",
+    "why_ar": "مكوّنات الكيكة: flour، sugar، biscuits، oil، butter، eggs. علاش كلهم؟ لأن الكيكة تحتاجهم كاملين، ولو نقص واحد ما تنجحش.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 64,
+    "instruction": "Ali's mother is going to make a cake. Listen and read the conversation.",
+    "answers_ar": "الحوار بين علي وأمه على مكوّنات الكيكة: عندهم بيض هلبا، ما عندهمش حليب، والزيت قليل — والأم تحسب شنو ناقص باش تشري من الحانوت.",
+    "why_ar": "الحوار بين علي وأمه: عندهم بيض هلبا، وما عندهمش حليب، والزيت قليل. علاش الأم تحسب؟ لأنها لازم تعرف شنو ناقص قبل ما تمشي للحانوت.",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع وقراية: الصوت الرسمي مش متوفر؛ النص مطبوع في الصفحة والحل من النص بلا تخمين."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 64,
+    "instruction": "Which is Ali's shopping list?",
+    "answers_ar": "القائمة الصح هي الوسطى: 1 carton of milk · 1 kilo of apples · 1 litre of oil. (الأولى: 1 litre of milk · ½ kilo of apples · 2 packets of biscuits — والثالثة: 2 bags of sugar · 2 kilos of onions · a packet of butter.)",
+    "why_ar": "القائمة الصح هي الوسطى: carton of milk، kilo of apples، litre of oil. علاش؟ لأن الحليب والزيت والتفاح هم الناقصين في الحوار.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "E",
+    "printed_page": 64,
+    "instruction": "Practise asking for things on the shopping lists.",
+    "answers_ar": "تدريب حرّ: Can I have a carton of milk, please? / I need a kilo of apples and a litre of oil.",
+    "why_ar": "نطلب بالكمية: Can I have a carton of milk? علاش carton؟ لأن الحليب يتباع في كرتونة، والكمية تتكتب بكلمتها.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 60,
+    "lesson_code": "8.4",
+    "instruction": "Find the words and label the pictures.",
+    "answers_ar": "1 flour · 2 sugar · 3 biscuits · 4 oil · 5 butter · 6 eggs.",
+    "why_ar": "نلقاو الكلمات ونسمّيو الصور: flour، sugar، biscuits، oil، butter، eggs. علاش؟ لأن نفس المكوّنات تتكرر في حوار الكيكة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 60,
+    "lesson_code": "8.4",
+    "instruction": "Complete the sentences. (CB page 64)",
+    "answers_ar": "1 Ali's mother doesn't need any eggs or flour. · 2 There isn't any milk. · 3 There isn't much oil. · 4 She wants a kilo of apples from the shop (and a litre of oil). · 5 She doesn't need biscuits.",
+    "why_ar": "نكمّلو من الحوار: She doesn't need any eggs. علاش any؟ لأن الجملة منفية. وThere isn't any milk — نفس القاعدة.",
+    "verify_note_ar": "الجمل مكتوبة على إطار الطبعة: 1 doesn't / any / flour · 2 isn't any · 3 isn't much · 4 a kilo of apples · 5 doesn't need.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 60,
+    "lesson_code": "8.4",
+    "instruction": "Put the words in the right box: countable / uncountable.",
+    "answers_ar": "معدود: grape، potato، egg، tomato، melon، orange، date، apple، sandwich، onion، carrot. غير معدود: coffee، cheese، rice، flour، oil، meat، bread، milk، sugar، butter، water.",
+    "why_ar": "نقسمو معدود وغير معدود: grape وegg معدود، وrice وflour غير معدود. علاش؟ لأن المعدود نعدّوه بالحبة، وغير المعدود بالكمية (كيلو، لتر).",
+    "audio_needed": false
+   },
+   {
+    "exercise": "D",
+    "printed_page": 61,
+    "lesson_code": "8.4",
+    "instruction": "Complete with the right quantity words.",
+    "answers_ar": "a bottle of water · a glass of juice · a bag of flour · a bunch of grapes · a kilo of apples · four bottles of water · six eggs · two glasses of juice · a litre of oil · a packet of biscuits.",
+    "why_ar": "كلمات الكمية: a bottle of water، a bag of flour، a kilo of apples. علاش كل واحدة مختلفة؟ لأن كل حاجة تتحسب بحاجتها، وهذا اللي يخلي الكمية مفهومة.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l4-img1",
+    "path": "prep1/u8/images/prep1-u8-l4-cb-a.jpg",
+    "caption_ar": "تمرين A — مكوّنات الكيكة (كتاب الحصة ص64)",
+    "w": 800,
+    "h": 349,
+    "bytes": 28399
+   },
+   {
+    "id": "prep1-u8-l4-img2",
+    "path": "prep1/u8/images/prep1-u8-l4-cb-bc.jpg",
+    "caption_ar": "تمرين B و C — حوار علي وأمه (كتاب الحصة ص64)",
+    "w": 800,
+    "h": 761,
+    "bytes": 77624
+   },
+   {
+    "id": "prep1-u8-l4-img3",
+    "path": "prep1/u8/images/prep1-u8-l4-cb-d.jpg",
+    "caption_ar": "تمرين D — أي قائمة مشتريات صح (كتاب الحصة ص64)",
+    "w": 800,
+    "h": 472,
+    "bytes": 42428
+   },
+   {
+    "id": "prep1-u8-l4-img4",
+    "path": "prep1/u8/images/prep1-u8-l4-cb-e.jpg",
+    "caption_ar": "تمرين E — تدريب على الكميات (كتاب الحصة ص64)",
+    "w": 800,
+    "h": 318,
+    "bytes": 57189
+   },
+   {
+    "id": "prep1-u8-l4-img5",
+    "path": "prep1/u8/images/prep1-u8-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — كلمات الكيكة في الشبكة (كتاب الواجب ص60)",
+    "w": 800,
+    "h": 441,
+    "bytes": 25359
+   },
+   {
+    "id": "prep1-u8-l4-img6",
+    "path": "prep1/u8/images/prep1-u8-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — كمّل الجمل (كتاب الواجب ص60)",
+    "w": 800,
+    "h": 527,
+    "bytes": 28756
+   },
+   {
+    "id": "prep1-u8-l4-img7",
+    "path": "prep1/u8/images/prep1-u8-l4-wb-c1.jpg",
+    "caption_ar": "تمرين C (1) — رتّب: countable و uncountable (كتاب الواجب ص60)",
+    "w": 800,
+    "h": 362,
+    "bytes": 27027
+   },
+   {
+    "id": "prep1-u8-l4-img8",
+    "path": "prep1/u8/images/prep1-u8-l4-wb-c2.jpg",
+    "caption_ar": "تمرين C (2) — بقية الكلمات (كتاب الواجب ص60)",
+    "w": 800,
+    "h": 523,
+    "bytes": 27360
+   },
+   {
+    "id": "prep1-u8-l4-img9",
+    "path": "prep1/u8/images/prep1-u8-l4-wb-d.jpg",
+    "caption_ar": "تمرين D — a bottle of / a kilo of … (كتاب الواجب ص61)",
+    "w": 800,
+    "h": 932,
+    "bytes": 40467
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "We need ___ flour.",
+    "options": [
+     "a",
+     "some",
+     "an"
+    ],
+    "answer": "some",
+    "why_ar": "flour غير معدود، فمعاه some."
+   },
+   {
+    "q_en": "a kilo of ___",
+    "options": [
+     "apples",
+     "milk",
+     "oil"
+    ],
+    "answer": "apples",
+    "why_ar": "الكيلو نوزنو بيه حاجة معدودة مثل التفاح."
+   },
+   {
+    "q_en": "potato → ___",
+    "options": [
+     "potatos",
+     "potatoes",
+     "potatoies"
+    ],
+    "answer": "potatoes",
+    "why_ar": "نضيفو es للكلمات اللي تنتهي بـ o."
+   },
+   {
+    "q_en": "a ___ of oil",
+    "options": [
+     "litre",
+     "packet",
+     "bunch"
+    ],
+    "answer": "litre",
+    "why_ar": "الزيت يتكال باللتر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.4 CB C — الحوار فيه كلام بصوت منخفض؛ الكميات اللي انكتبت هي اللي باينة في الصفحة، والباقي ما نخمّنوش.",
+    "8.4 WB B — الجمل من ص64، والكلمات الناقصة انقروا من الحوار."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص64 كصورة (1 يناير 2027).",
+   "workbook_answers — ص60–61."
+  ]
+ }
+}

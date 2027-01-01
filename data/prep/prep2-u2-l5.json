@@ -1,0 +1,331 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.5 (I Will Be Walking ...). المصدر: كتاب الحصة 24، وكتاب الواجب 21. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l5",
+  "order": 5,
+  "code": "2.5",
+  "title_en": "I Will Be Walking ...",
+  "title_ar": "ح نكون نمشي…",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 24,
+    "pdf_page": 25,
+    "page_range_ar": "24"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 21,
+    "pdf_page": 22,
+    "page_range_ar": "21"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم (شفناه على الفوتر): الواجب ص19 = PDF 20، ص20 = PDF 21، ص21 = PDF 22، ص22 = PDF 23، ص23 = PDF 24؛ والحصة ص23 = PDF 24، ص24 = PDF 25، ص25 = PDF 26."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الأماكن: mountains, city, town, river, village, island, lake, coast",
+   "يفرّق بين in و on مع الأماكن: in a town / on an island",
+   "يتكلم على عطلته الجاية بـ will be + -ing: I will be walking in the mountains",
+   "يسأل ويجاوب: Will you be staying on an island? — No, I will be visiting my friends"
+  ],
+  "vocabulary": [
+   {
+    "en": "mountains",
+    "ar_ly": "جبال",
+    "ipa": "/ˈmaʊntənz/",
+    "example": "I will be walking in the mountains in the holidays.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "city",
+    "ar_ly": "مدينة",
+    "ipa": "/ˈsɪti/",
+    "example": "I live in a city.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "town",
+    "ar_ly": "بلدة",
+    "ipa": "/taʊn/",
+    "example": "I live in a town.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "village",
+    "ar_ly": "قريّة",
+    "ipa": "/ˈvɪlɪdʒ/",
+    "example": "I will be visiting my friends in a village.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "river",
+    "ar_ly": "نهر / وادي",
+    "ipa": "/ˈrɪvə/",
+    "example": "I live on a river.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "island",
+    "ar_ly": "جزيرة",
+    "ipa": "/ˈaɪlənd/",
+    "example": "Will you be staying on an island?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "I live on a lake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coast",
+    "ar_ly": "الساحل",
+    "ipa": "/kəʊst/",
+    "example": "I live on the coast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boat ride",
+    "ar_ly": "رحلة بالفلوكة",
+    "ipa": "/bəʊt raɪd/",
+    "example": "I will be going on a boat ride.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "travelling",
+    "ar_ly": "مسافر",
+    "ipa": "/ˈtrævəlɪŋ/",
+    "example": "I will be travelling by plane.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "in / on مع الأماكن",
+    "explain_ar": "in + بلاد/مدينة/قرية/جبل: in a town, in a village, in a city, in the mountains. و on + نهر/بحيرة/جزيرة/ساحل: on a river, on a lake, on an island, on the coast. القاعدة: الحاجة اللي كأنها سطح ولا خط > on."
+   },
+   {
+    "point": "Future continuous: will be + -ing",
+    "explain_ar": "على حاجة ح تكون ماشية في المستقبل: I will be walking in the mountains in the holidays. I will be staying for ten days. الشكل: will be + فعل + ing."
+   },
+   {
+    "point": "السؤال بـ Will you be …؟",
+    "explain_ar": "السؤال: Will you be staying on an island? والجواب: Yes, I will. / No, I won't. ولا جواب كامل: No, I will be visiting my friends in a village."
+   }
+  ],
+  "explain": [
+   {
+    "en": "1 mountains 2 a city 3 a town 4 a river 5 a village 6 an island 7 a lake 8 the coast",
+    "ar_ly": "ثمان صور في الصفحة، وكل واحدة ليها اسم: 1 جبال / 2 مدينة (city) / 3 بلدة (town) / 4 وادي / 5 قريّة / 6 جزيرة / 7 بحيرة / 8 الساحل.",
+    "label_ar": "صور الأماكن ص24"
+   },
+   {
+    "en": "I will be walking in the mountains in the holidays.",
+    "ar_ly": "الولد في الصفحة يقول: ح نكون نمشي في الجبال في العطلة. هذا هو المستقبل المستمر: will be + الفعل + ing.",
+    "label_ar": "جملة النموذج ص24"
+   },
+   {
+    "en": "I live in a town. I live in a village. I live in a city. I live in the mountains. I live on a river. I live on a lake. I live on an island. I live on the coast.",
+    "ar_ly": "نص المقطع 19: نسكن في بلدة صغيرة / في قريّة / في مدينة كبيرة / في الجبال. ونسكن على وادي / على بحيرة / على جزيرة / على الساحل. لاحظ in مع الأماكن و on مع اللي كأنه سطح.",
+    "label_ar": "نص المقطع 19 ص24"
+   },
+   {
+    "en": "Will you be staying on an island in the holidays? — No, I will be visiting my friends in a village.",
+    "ar_ly": "السؤال: ح تكون قاعد في جزيرة في العطلة؟ والجواب: لا، ح نكون نزور صحابي في قريّة. نفس الشكل في السؤال والجواب: will be + -ing.",
+    "label_ar": "حوار ص24"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 24,
+    "audio_needed": false,
+    "instruction": "Look at the pictures and name the places.",
+    "answers_ar": "1 mountains / 2 a city / 3 a town / 4 a river / 5 a village / 6 an island / 7 a lake / 8 the coast.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص44.",
+    "why_ar": "أسماء الأماكن من الصورة: city كبيرة، و town أصغر، و village صغيرة، و island أرض في البحر، و coast وين البحر يلزق في البرّ."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 24,
+    "audio_needed": true,
+    "instruction": "Listen and repeat.",
+    "answers_ar": "نص المقطع 19: I live in a town. / I live in a village. / I live in a city. / I live in the mountains. / I live on a river. / I live on a lake. / I live on an island. / I live on the coast.",
+    "verify_note_ar": "نص المقطع 19 من كتاب المعلم ص45. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "why_ar": "القاعدة: in مع town و village و city و mountains، و on مع river و lake و island و coast. كل كلمة تتحفظ مع حرفها."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 24,
+    "audio_needed": false,
+    "instruction": "Ask and answer about what you will be doing in the holidays.",
+    "answers_ar": "نشاط كلام. النموذج: Will you be staying on an island in the holidays? — No, I will be visiting my friends in a village. وكل طالب يسأل صاحبه ويجاوب بـ will be + -ing.",
+    "why_ar": "تسأل على العطلة بـ will be + -ing (Will you be staying…?) والجواب نفس الصيغة. نفس القاعدة من درس ٢.٤."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 24,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 21 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين A و B محلولين تحت في workbook_answers على صفحة 21.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمرين A و B ص21، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 21,
+    "lesson_code": "2.5",
+    "audio_needed": false,
+    "instruction": "Complete the sentences (in future continuous) using the words in the brackets.",
+    "why_ar": "will be + -ing: I will be visiting. علاش؟ لأن الفعل ماشي مستمر في المستقبل، مش حاجة ح تصير مرة وحدة وخلاص.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I will be visiting my friends next weekend.",
+      "why_ar": "النموذج المعطى في الصفحة."
+     },
+     {
+      "n": 2,
+      "answer": "I will be going on a boat ride.",
+      "why_ar": "go > will be going."
+     },
+     {
+      "n": 3,
+      "answer": "I will be travelling by plane.",
+      "why_ar": "travel > travelling (نضاعفو الـ l)."
+     },
+     {
+      "n": 4,
+      "answer": "I will be staying for ten days.",
+      "why_ar": "stay > staying."
+     },
+     {
+      "n": 5,
+      "answer": "I will be buying gifts for everybody.",
+      "why_ar": "buy > buying."
+     },
+     {
+      "n": 6,
+      "answer": "I will be taking pictures all the time.",
+      "why_ar": "take > taking."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص45."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 21,
+    "lesson_code": "2.5",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with true information about yourself. (Next year, I ___ years old. / I ___ in grade ___. / My friend's birthday is on ___. / My birthday is on ___.)",
+    "why_ar": "تكتب على روحك: العمر والصف. الجواب شخصي، والتصحيح على الصيغة (I will be…).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Next year, I will be fourteen years old.",
+      "why_ar": "نموذج ممكن؛ الطالب يحط عمره الحقيقي."
+     },
+     {
+      "n": 2,
+      "answer": "I will be in grade eight.",
+      "why_ar": "نموذج ممكن؛ الطالب يحط صفّه."
+     },
+     {
+      "n": 3,
+      "answer": "My friend's birthday is on the tenth of March.",
+      "why_ar": "تاريخ بالكلمات، مش بالأرقام."
+     },
+     {
+      "n": 4,
+      "answer": "My birthday is on the twelfth of September.",
+      "why_ar": "تاريخ بالكلمات، مش بالأرقام."
+     }
+    ],
+    "verify_note_ar": "الأجوبة شخصية (كتاب المعلم ص45 يقول Students' own answers)؛ النماذج على شكل الصفحة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l5-img1",
+    "path": "prep2/u2/images/prep2-u2-l5-cb-places.jpg",
+    "caption_ar": "ثمان صور للأماكن: mountains, city, town, river, village, island, lake, coast (كتاب الحصة ص24)",
+    "w": 800,
+    "h": 883,
+    "bytes": 99491
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس فيه مقطع سماع وتكرار (19) بس مافيهش نص قراءة. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "I live ___ an island.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why_ar": "الجزيرة كأنها سطح، فنجيبو on."
+   },
+   {
+    "q_en": "I will be ___ in the mountains in the holidays.",
+    "options": [
+     "walking",
+     "walk",
+     "walked"
+    ],
+    "answer": "walking",
+    "why_ar": "بعد will be الفعل ياخذ -ing."
+   },
+   {
+    "q_en": "Which place is bigger: a city or a village?",
+    "options": [
+     "a city",
+     "a village",
+     "the same"
+    ],
+    "answer": "a city",
+    "why_ar": "city مدينة كبيرة، وvillage قريّة صغيرة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

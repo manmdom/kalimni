@@ -1,0 +1,367 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 6 — الدرس 6.1 (Parts of the body). المصدر: كتاب الحصة ص45، وكتاب الواجب ص42. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u6",
+  "order": 6,
+  "title_en": "Animals and nature",
+  "title_ar": "الحيوانات والطبيعة",
+  "course_book_pages": [
+   45,
+   52
+  ],
+  "workbook_pages": [
+   42,
+   49
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u6-l1",
+  "order": 1,
+  "code": "6.1",
+  "title_en": "Parts of the body",
+  "title_ar": "أعضاء الجسم وأسماء الحيوانات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 45,
+    "pdf_page": 47
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 42,
+    "pdf_page": 42
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي أعضاء الجسم: head, neck, arm, hand, leg, feet",
+   "يعرف أسماء الحيوانات: fish, tiger, monkey, elephant, snake, giraffe",
+   "يوصف حيوان: It's got … / It hasn't got … / It can … / It can't …",
+   "يخمّن الحيوان من وصف مقروء"
+  ],
+  "vocabulary": [
+   {
+    "en": "head",
+    "ar_ly": "راس",
+    "ipa": "/hed/",
+    "example": "Its head is small.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "neck",
+    "ar_ly": "رقبة",
+    "ipa": "/nek/",
+    "example": "It's got a long neck.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "arm",
+    "ar_ly": "ذراع",
+    "ipa": "/ɑːm/",
+    "example": "He's got two arms.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hand",
+    "ar_ly": "إيد",
+    "ipa": "/hænd/",
+    "example": "Wash your hands.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leg",
+    "ar_ly": "ساق",
+    "ipa": "/leɡ/",
+    "example": "It's got four long legs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "feet",
+    "ar_ly": "أقدام (جمع foot)",
+    "ipa": "/fiːt/",
+    "example": "My feet are cold.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fish",
+    "ar_ly": "حوتة",
+    "ipa": "/fɪʃ/",
+    "example": "It's a fish.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tiger",
+    "ar_ly": "نمر",
+    "ipa": "/ˈtaɪɡə/",
+    "example": "The tiger has got black stripes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "monkey",
+    "ar_ly": "قرد",
+    "ipa": "/ˈmʌŋki/",
+    "example": "It's a monkey.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "elephant",
+    "ar_ly": "فيل",
+    "ipa": "/ˈelɪfənt/",
+    "example": "It's an elephant.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "snake",
+    "ar_ly": "حية",
+    "ipa": "/sneɪk/",
+    "example": "It's a snake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "giraffe",
+    "ar_ly": "زرافة",
+    "ipa": "/dʒɪˈrɑːf/",
+    "example": "A giraffe has got a long neck.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "It's got / It hasn't got",
+    "explain_ar": "It's got = عندها (لحيوان): It's got a long neck. النفي: It hasn't got any ears. الجمع: It's got four legs."
+   },
+   {
+    "point": "It can / It can't",
+    "explain_ar": "It can run fast. / It can't fly. (تقدر تجري / ما تقدرش تطير)."
+   },
+   {
+    "point": "What is it?",
+    "explain_ar": "السؤال على الحيوان: What is it? — It's a giraffe."
+   },
+   {
+    "point": "مفرد وجمع أعضاء الجسم",
+    "explain_ar": "foot → feet (جمع شاذ). arm → arms، leg → legs، hand → hands."
+   }
+  ],
+  "explain": [
+   {
+    "en": "It's tall. It's got a long neck and a small head. It's got four long legs. It can run fast, but it can't fly. What is it?",
+    "ar_ly": "طويلة. عندها رقبة طويلة وراس صغير. عندها أربع سقانين طوال. تقدر تجري بسرعة، بس ما تقدرش تطير. شنو هي؟",
+    "label_ar": "نص مطبوع في الكتاب (ص45)"
+   },
+   {
+    "en": "It's big and dangerous. It's got black stripes. It can run and climb. What is it?",
+    "ar_ly": "كبيرة وخطيرة. عندها خطوط كحلا. تقدر تجري وتطلع. شنو هي؟",
+    "label_ar": "نص مطبوع في الكتاب (ص45)"
+   },
+   {
+    "en": "It's small and orange. It's got two eyes, but it hasn't got any ears or feet. It can swim but it can't fly. What is it?",
+    "ar_ly": "صغيرة وبرتقالية. عندها زوز عيون، بس ما عندهاش وذنين ولا أقدام. تقدر تعوم بس ما تقدرش تطير. شنو هي؟",
+    "label_ar": "نص مطبوع في الكتاب (ص45)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 45,
+    "instruction": "Say the words. Practise the correct pronunciation.",
+    "answers_ar": "أعضاء الجسم على الرسمة: 1 head، 2 neck، 3 arm، 4 hand، 5 leg، 6 feet. والحيوانات: a) fish، b) tiger، c) monkey، d) elephant، e) snake، f) giraffe.",
+    "why_ar": "أعضاء الجسم: head، neck، arm، hand، leg، feet. علاش feet مش foots؟ لأن foot جمعها شاذة: foot ← feet، وما تاخذش s. والحيوانات: fish، tiger، monkey، elephant، snake، giraffe.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 45,
+    "instruction": "Read the descriptions and guess the animal.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a giraffe",
+      "why_ar": "رقبة طويلة وراس صغير وأربع سقانين طوال — الزرافة."
+     },
+     {
+      "n": 2,
+      "answer": "a tiger",
+      "why_ar": "خطوط كحلا وتقدر تجري وتطلع — النمر."
+     },
+     {
+      "n": 3,
+      "answer": "a fish",
+      "why_ar": "صغيرة وبرتقالية، زوز عيون، بلا وذنين وبلا أقدام، تعوم — الحوتة."
+     }
+    ],
+    "why_ar": "نقرا الوصف ونخمّن الحيوان: رقبة طويلة ← giraffe، خطوط ← tiger، يعيش في الماء ← fish. علاش من الوصف؟ لأن الوصف يذكر صفات، والصفات هي اللي تحدد الحيوان."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 42,
+    "lesson_code": "6.1",
+    "instruction": "Write the words and match them to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "arms → الصورة 3",
+      "why_ar": "rmas = arms (الزوز دراعين مفرودين)."
+     },
+     {
+      "n": 2,
+      "answer": "legs → الصورة 5",
+      "why_ar": "gsle = legs (الساقين)."
+     },
+     {
+      "n": 3,
+      "answer": "feet → الصورة 4",
+      "why_ar": "eeft = feet (الأقدام)."
+     },
+     {
+      "n": 4,
+      "answer": "hands → الصورة 6",
+      "why_ar": "ndsha = hands (الإيد المعلّقة)."
+     },
+     {
+      "n": 5,
+      "answer": "neck → الصورة 1",
+      "why_ar": "ckne = neck (الرقبة)."
+     },
+     {
+      "n": 6,
+      "answer": "head → الصورة 2",
+      "why_ar": "deah = head (الراس)."
+     }
+    ],
+    "why_ar": "نكتبو أعضاء الجسم ونوصّلوهم بالصورة. علاش؟ لأن أسماء الجسم تتكرر في وصف الحيوانات الجاي: It has got four legs."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 42,
+    "lesson_code": "6.1",
+    "instruction": "Listen to descriptions of three animals. Tick the correct pictures.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والحل يحتاج التسجيل الأصلي — ما نخمّنوش.",
+    "audio_needed": true,
+    "why_ar": "سماع: نسمع وصف ثلاث حيوانات ونعلّمو. علاش ما نخمّنوش؟ لأن الوصف في الصوت مش في الصفحة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 42,
+    "lesson_code": "6.1",
+    "instruction": "Describe two more animals. Use the phrases in the box. (It has got … / It hasn't got … / It can … / It can't …)",
+    "answers_ar": "تمرين حر. نموذج: This is a snake. It hasn't got legs or arms. It can't walk, but it can move fast. / This is an elephant. It's got big ears. It can't climb, but it can carry heavy things.",
+    "why_ar": "نوصفو حيوانين: It has got… / It hasn't got… / It can… علاش has got وhasn't got؟ لأنها تقول اللي عندو واللي ما عندوش، وcan تقول اللي يقدر يديره."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u6-l1-img1",
+    "path": "prep1/u6/images/prep1-u6-l1-cb-body.jpg",
+    "caption_ar": "رسمة الجسم بأعضاءه المرقّمة (كتاب الحصة ص45)",
+    "w": 800,
+    "h": 860,
+    "bytes": 103018
+   },
+   {
+    "id": "prep1-u6-l1-img2",
+    "path": "prep1/u6/images/prep1-u6-l1-cb-animals.jpg",
+    "caption_ar": "صور الحيوانات a–f (كتاب الحصة ص45)",
+    "w": 800,
+    "h": 803,
+    "bytes": 93931
+   },
+   {
+    "id": "prep1-u6-l1-img3",
+    "path": "prep1/u6/images/prep1-u6-l1-cb-b.jpg",
+    "caption_ar": "تمرين B — اقرا الوصف واعرف الحيوان (كتاب الحصة ص45)",
+    "w": 800,
+    "h": 447,
+    "bytes": 43805
+   },
+   {
+    "id": "prep1-u6-l1-img4",
+    "path": "prep1/u6/images/prep1-u6-l1-wb-a.jpg",
+    "caption_ar": "تمرين A — رتّب الحروف ووصّل بالصورة (كتاب الواجب ص42)",
+    "w": 800,
+    "h": 530,
+    "bytes": 32592
+   },
+   {
+    "id": "prep1-u6-l1-img5",
+    "path": "prep1/u6/images/prep1-u6-l1-wb-bc.jpg",
+    "caption_ar": "تمرين B (سماع) و C (وصف حيوانين) (كتاب الواجب ص42)",
+    "w": 800,
+    "h": 696,
+    "bytes": 73273
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "foot → ___",
+    "options": [
+     "feet",
+     "foots",
+     "footes"
+    ],
+    "answer": "feet",
+    "why_ar": "جمع شاذ."
+   },
+   {
+    "q_en": "A giraffe has got a long ___ .",
+    "options": [
+     "neck",
+     "hand",
+     "feet"
+    ],
+    "answer": "neck",
+    "why_ar": "الزرافة رقبتها طويلة."
+   },
+   {
+    "q_en": "A fish ___ fly.",
+    "options": [
+     "can't",
+     "can",
+     "isn't"
+    ],
+    "answer": "can't",
+    "why_ar": "الحوتة ما تطيرش."
+   },
+   {
+    "q_en": "It's got black stripes. It's a ___ .",
+    "options": [
+     "tiger",
+     "monkey",
+     "elephant"
+    ],
+    "answer": "tiger",
+    "why_ar": "الخطوط الكحلا للنمر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "6.1 واجب B — تمرين سماع بلا صوت رسمي، ما انحلّش."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص45 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص42؛ التوصيل متأكد من الصور المكبّرة (arms↔3 هو المثال المطبوع)."
+  ]
+ }
+}

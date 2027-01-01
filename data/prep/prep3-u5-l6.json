@@ -1,0 +1,455 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.6 (Telephones). المصدر: كتاب الحصة ص63، كتاب الواجب ص58، ومفتاح كتاب المعلّم ص101–102. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l6",
+  "order": 6,
+  "code": "5.6",
+  "title_en": "Telephones",
+  "title_ar": "التلفونات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "63",
+    "pdf_page": "64"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "58",
+    "pdf_page": "59"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة وصفحة وحدة في الواجب. صندوق القواعد (present passive with can) تحت في ص63."
+  },
+  "objectives_ar": [
+   "يقرا نصّين على التلفون الأرضي والتلفون النقال ويطلّع فايدتهم وعيوبهم",
+   "يفرّق بين landline وmobile phone وsmartphone",
+   "يستعمل can be used وcannot be used (المبني للمجهول مع can)",
+   "يستعمل less ... than وmore ... للمقارنة",
+   "يكمّل رسالة نصية ناقصة بالكلمات المناسبة"
+  ],
+  "vocabulary": [
+   {
+    "en": "access",
+    "ar_ly": "يوصل لحاجة ويستعملها (فعل)",
+    "ipa": "/ˈækses/",
+    "example": "Many mobile phones can be used to access the internet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "send",
+    "ar_ly": "يبعت",
+    "ipa": "/send/",
+    "example": "A landline phone sends and receives signals through a wire.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "receive",
+    "ar_ly": "يستقبل",
+    "ipa": "/rɪˈsiːv/",
+    "example": "A mobile phone receives signals from a special mast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "landline",
+    "ar_ly": "تلفون أرضي (بسلك)",
+    "ipa": "/ˈlændlaɪn/",
+    "example": "The wire is called the landline.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mobile phone",
+    "ar_ly": "تلفون نقال، موبايل",
+    "ipa": "/ˈməʊbaɪl fəʊn/",
+    "example": "A mobile phone does not need a landline.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "advantage",
+    "ar_ly": "فايدة، ميزة",
+    "ipa": "/ədˈvɑːntɪdʒ/",
+    "example": "One advantage of a mobile phone is that you can use it almost anywhere.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "disadvantage",
+    "ar_ly": "عيب، نقطة ضعف",
+    "ipa": "/ˌdɪsədˈvɑːntɪdʒ/",
+    "example": "The disadvantage of a landline is that it can only be used in one place.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "telephone",
+    "ar_ly": "تلفون",
+    "ipa": "/ˈtelɪfəʊn/",
+    "example": "You can phone people all over the world on the telephone.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "smartphone",
+    "ar_ly": "تلفون ذكي",
+    "ipa": "/ˈsmɑːt fəʊn/",
+    "example": "Many mobile phones are smartphones.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "reliable",
+    "ar_ly": "موثوق، ما يخذلش",
+    "ipa": "/rɪˈlaɪəb(ə)l/",
+    "example": "Landline phones are often more reliable.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "phone mast",
+    "ar_ly": "برج الشبكة (يبعت الإشارة)",
+    "ipa": "/ˈfəʊn mɑːst/",
+    "example": "A mobile phone sends signals to a special phone mast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "useful",
+    "ar_ly": "مفيد",
+    "ipa": "/ˈjuːsf(ə)l/",
+    "example": "Landline phones are less useful than mobile phones.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take a photograph",
+    "ar_ly": "ياخذ تصويرة",
+    "ipa": "/teɪk ə ˈfəʊtəɡrɑːf/",
+    "example": "Many mobile phones can be used to take a photograph.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المبني للمجهول مع can: can be + التصريف الثالث",
+    "explain_ar": "لما تحكي على حاجة ممكنة ولا مسموحة، استعمل can be + التصريف الثالث: «Landline phones can be used in one place». الفاعل ما يديرش الفعل، الفعل يصير فيه."
+   },
+   {
+    "point": "النفي: cannot be + التصريف الثالث",
+    "explain_ar": "«Mobile phones cannot be used without batteries» — ما ينفعش تستعملهم بلا بطارية. cannot كلمة وحدة (ولا can't في الكلام)."
+   },
+   {
+    "point": "can be used to + مصدر",
+    "explain_ar": "باش تقول علاش تخدم الحاجة: «Many mobile phones can also be used to take photographs, play music and access the internet». بعد to الفعل في المصدر."
+   },
+   {
+    "point": "المقارنة: less useful than وmore reliable",
+    "explain_ar": "«Landline phones are less useful than mobile phones» (أقل فايدة)، و«they are often more reliable» (أكثر ثقة). الصفة القصيرة تاخذ er، والطويلة تاخذ more / less."
+   }
+  ],
+  "explain": [
+   {
+    "en": "A landline phone sends and receives signals through a wire. The wire is called the landline.",
+    "ar_ly": "التلفون الأرضي يبعت ويستقبل الإشارات عبر سلك، والسلك هذا يسمّوه landline.",
+    "label_ar": "نص التلفون الأرضي — 1"
+   },
+   {
+    "en": "All landlines are connected, so you can phone people all over the world. Landline phones are less useful than mobile phones, because they can only be used in one place. However, they are often more reliable.",
+    "ar_ly": "كل الأسلاك موصولة مع بعضها، فتقدر تعيّط لناس في الدنيا الكل. التلفون الأرضي أقل فايدة من النقال لأنه يخدم كان في مكان واحد. لكنه في الغالب أكثر ثقة وما يخذلش.",
+    "label_ar": "نص التلفون الأرضي — 2"
+   },
+   {
+    "en": "A mobile phone does not need a landline, because it sends signals to a special mast using radio waves. The mast sends the radio waves to another phone.",
+    "ar_ly": "التلفون النقال ما يحتاجش سلك، لأنه يبعت الإشارات لبرج خاص بموجات الراديو، والبرج يبعث الموجات لتلفون آخر.",
+    "label_ar": "نص التلفون النقال — 1"
+   },
+   {
+    "en": "There are mobile phone masts in most places, so mobile phones can be used almost anywhere. Many mobile phones can also be used to take photographs, play music and access the internet. These are called smartphones.",
+    "ar_ly": "أبراج الشبكة موجودة في أغلب البلايص، فالنقال يخدم تقريباً في أي مكان. وبزّاف من النقالات تقدر تاخذ بيها تصاور وتشغّل موسيقى وتدخل للإنترنت، وهذي تتسمّى تلفونات ذكية.",
+    "label_ar": "نص التلفون النقال — 2"
+   },
+   {
+    "en": "Expressing ability: Present passive with can. Landline phones can be used in one place. Mobile phones cannot be used without batteries.",
+    "ar_ly": "التعبير على الإمكانية: can be used وcannot be used. الأرضي يخدم في مكان واحد، والنقال ما يخدمش بلا بطارية.",
+    "label_ar": "صندوق القواعد — can be used"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "63",
+    "audio_needed": false,
+    "instruction": "Look at the pictures. Which of these kinds of phones have you used? (1 landline phone 2 mobile phone 3 mobile phone mast 4 smartphone)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I have used a mobile phone and a smartphone, but I have never used a landline phone.",
+      "why_ar": "سؤال على تجربتك: أي نوع تلفون استعملت. تجاوب بـI have used... وI have never used...، والمهم تقول علاش."
+     }
+    ],
+    "verify_note_ar": "تمرين شخصي مفتوح، وكتاب المعلّم ص101 يطلب مناقشة الصور ومعاني landline وmobile وsmartphone قبل القراية.",
+    "why_ar": "المطلوب: تقول أي تلفون استعملت. الطريقة: I have used / I have never used، وتعلّل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "63",
+    "audio_needed": false,
+    "instruction": "Read the texts. Find the advantages and disadvantages of each kind of phone.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Landline phone - advantages: you can phone people all over the world, and it is often more reliable than a mobile phone.",
+      "why_ar": "المنفعة: «All landlines are connected by wires» و«you can phone people all over the world»: يوصل لأي بلاد."
+     },
+     {
+      "n": 2,
+      "answer": "Landline phone - disadvantages: it can only be used in one place.",
+      "why_ar": "العيب: «they can only be used in one place»: ما يتنقلش، مربوط في مكان واحد."
+     },
+     {
+      "n": 3,
+      "answer": "Mobile phone - advantages: it does not need a landline, it can be used almost anywhere, and smartphones can take photographs, play music and access the internet.",
+      "why_ar": "منافع النقال: «can be used almost anywhere» و«does not need a landline»: يمشي معاك في كل مكان."
+     },
+     {
+      "n": 4,
+      "answer": "Mobile phone - disadvantages: it is often less reliable than a landline phone.",
+      "why_ar": "عيوب النقال: «often less reliable» و«batteries need charging»: يقطع أكثر ويحتاج شارج."
+     }
+    ],
+    "verify_note_ar": "الجدول مطبوع في كتاب المعلّم ص101 (Possible answers) بفايدتين وعيبين لكل نوع.",
+    "why_ar": "المطلوب: تلقى منافع وعيوب كل نوع تلفون. الطريقة: نقرا النص ونصنّفو الجملة: منفعة ولا عيب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "63",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box then do Exercises A and B on page 58 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B on page 58.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص58. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص58."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "58",
+    "lesson_code": "5.6",
+    "audio_needed": false,
+    "instruction": "Layla's mobile phone is not working properly. Some words are missing. Complete the message with the words from the box. (did, one, likes, buy, message, was wearing, wants, very)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "message",
+      "why_ar": "«I had a text message from T...»: message هي الرسالة، والدليل text قبلها."
+     },
+     {
+      "n": 2,
+      "answer": "did",
+      "why_ar": "سؤال في الماضي: «Where did Layla...»: did تجي في السؤال الماضي، والفعل بعدها في المصدر."
+     },
+     {
+      "n": 3,
+      "answer": "buy",
+      "why_ar": "«Where did Layla buy the red...»: بعد did الفعل يجي في المصدر، فـbuy بلا ed."
+     },
+     {
+      "n": 4,
+      "answer": "was wearing",
+      "why_ar": "«the red dress she was wearing»: كان مازال لابسها، فالماضي المستمر was wearing."
+     },
+     {
+      "n": 5,
+      "answer": "likes",
+      "why_ar": "«She likes it very much»: الفاعل she مفرد، فالفعل ياخذ s."
+     },
+     {
+      "n": 6,
+      "answer": "very",
+      "why_ar": "«very much» تجي مع like باش تقوّي المعنى: تحبّه هلبا."
+     },
+     {
+      "n": 7,
+      "answer": "wants",
+      "why_ar": "«and she wants to buy a blue...»: الفاعل she، فالفعل wants ياخذ s."
+     },
+     {
+      "n": 8,
+      "answer": "buy",
+      "why_ar": "بعد to الفعل يجي في المصدر: to buy، بلا ed وبلا ing."
+     },
+     {
+      "n": 9,
+      "answer": "one",
+      "why_ar": "«a blue one»: one تنوب على الكلمة اللي قبلها (dress)، باش ما نعاودوهاش."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص102 بنفس الترتيب: message, did, buy, was wearing, likes, very, wants, buy, one.",
+    "why_ar": "المطلوب: تكمّل رسالة ناقصة. الطريقة: نقرا الجملة ونشوفو الكلمة اللي تكمّل المعنى (did، buy، was wearing)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "58",
+    "lesson_code": "5.6",
+    "audio_needed": false,
+    "instruction": "Read the texts on page 63 of the Course Book. Read the statements below and write T for true, F for false or DS if the texts don't say. 1 A landline sends and receives signals through radio waves. 2 Smartphones can access the internet. 3 Some mobile phones are waterproof. 4 Landline phones are often more reliable than mobile phones. 5 Mobile phones can be used to phone people all over the world. 6 Landline phones can be used to take photographs.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "F",
+      "why_ar": "F: «A landline phone sends and receives...» ما قالش إنو ما يخدمش. النص يقول العكس."
+     },
+     {
+      "n": 2,
+      "answer": "T",
+      "why_ar": "T: «Many mobile phones can also...»: النقال يدير حوايج زايدة."
+     },
+     {
+      "n": 3,
+      "answer": "DS",
+      "why_ar": "DS: النص ما قالش حتى حاجة على مقارنة الأسعار، فما نقدروش نحكمو."
+     },
+     {
+      "n": 4,
+      "answer": "T",
+      "why_ar": "T: «However, they are often more...»: النقال أقل اعتمادية من الأرضي."
+     },
+     {
+      "n": 5,
+      "answer": "T",
+      "why_ar": "T: النص يقول إن النقال يحتاج شارج، ومفتاح كتاب المعلّم يأكّد."
+     },
+     {
+      "n": 6,
+      "answer": "F",
+      "why_ar": "F: التصوير بالنقال مش بالأرضي، والنص يقول التصوير موجود في النقال."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص102: 1 F، 2 T، 3 DS، 4 T، 5 T، 6 F.",
+    "why_ar": "المطلوب: تحكم T ولا F ولا DS. الطريقة: DS يعني النص ما قالش، فما نحكمش من راسنا."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l6-img1",
+    "path": "prep3/u5/images/prep3-u5-l6-img1.jpg",
+    "caption_ar": "صفحة 63 كاملة من كتاب الحصة: تمرين A والصور الأربعة، نص التلفون الأرضي، وصندوق القواعد",
+    "w": 800,
+    "h": 1070,
+    "bytes": 95325
+   },
+   {
+    "id": "prep3-u5-l6-img2",
+    "path": "prep3/u5/images/prep3-u5-l6-img2.jpg",
+    "caption_ar": "نصف الصفحة السفلي مكبّر: صورة برج الشبكة والتلفون الذكي مع نص التلفون النقال",
+    "w": 800,
+    "h": 471,
+    "bytes": 48212
+   },
+   {
+    "id": "prep3-u5-l6-img3",
+    "path": "prep3/u5/images/prep3-u5-l6-img3.jpg",
+    "caption_ar": "صفحة 58 من كتاب الواجب: تمرين A الرسالة الناقصة بتسع فراغات، وتمرين B ست جمل صح أو غلط أو ما قالش",
+    "w": 800,
+    "h": 1070,
+    "bytes": 58322
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "63",
+   "note_ar": "نصّين قراية: التلفون الأرضي والتلفون النقال. الصوت: قارئ واحد، ووقفة قصيرة بين النصّين.",
+   "method_ar": "mp3 لكل نص + mp3 للنصّين كاملين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "A landline phone sends and receives signals through a wire. The wire is called the landline. All landlines are connected, so you can phone people all over the world. Landline phones are less useful than mobile phones, because they can only be used in one place. However, they are often more reliable.",
+    "A mobile phone does not need a landline, because it sends signals to a special mast using radio waves. The mast sends the radio waves to another phone. There are mobile phone masts in most places, so mobile phones can be used almost anywhere. Many mobile phones can also be used to take photographs, play music and access the internet. These are called smartphones."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "A landline phone sends and receives signals through ...",
+    "options": [
+     "a wire",
+     "radio waves",
+     "a satellite"
+    ],
+    "answer": "a wire",
+    "why_ar": "أول جملة في نص ص63."
+   },
+   {
+    "q_en": "What is the disadvantage of a landline phone?",
+    "options": [
+     "It can only be used in one place.",
+     "It is not reliable.",
+     "It cannot phone other countries."
+    ],
+    "answer": "It can only be used in one place.",
+    "why_ar": "«they can only be used in one place»."
+   },
+   {
+    "q_en": "A mobile phone sends signals to ...",
+    "options": [
+     "a mast",
+     "a wire",
+     "a landline"
+    ],
+    "answer": "a mast",
+    "why_ar": "«it sends signals to a special mast using radio waves»."
+   },
+   {
+    "q_en": "'Mobile phones cannot be used without batteries.' This is ...",
+    "options": [
+     "the present passive with can",
+     "the past passive",
+     "the active"
+    ],
+    "answer": "the present passive with can",
+    "why_ar": "cannot be + used = مجهول مع can (صندوق القواعد ص63)."
+   },
+   {
+    "q_en": "A smartphone can also ...",
+    "options": [
+     "take photographs, play music and access the internet",
+     "wash the dishes",
+     "send letters by post"
+    ],
+    "answer": "take photographs, play music and access the internet",
+    "why_ar": "آخر جملتين في نص التلفون النقال."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "السؤال 5 في تمرين الواجب B: الجملة صحيحة استنتاجاً من «All landlines are connected» والنقال يخدم بنفس الشبكة، وكتاب المعلّم ص102 يعطيها T.",
+    "تمرين A في كتاب الحصة شخصي؛ المثال من الكاتب.",
+    "ترجمة بعض المفردات التقنية (phone mast) من شرح كتاب المعلّم ص101.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نص ص63 ومن صندوق القواعد.",
+   "جدول الفوايد والعيوب في تمرين B من كتاب المعلّم ص101.",
+   "أمثلة المفردات من نص ص63 ومن الرسالة الناقصة في كتاب الواجب ص58."
+  ]
+ }
+}

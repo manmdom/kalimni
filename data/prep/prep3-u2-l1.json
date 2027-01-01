@@ -1,0 +1,528 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.1 (Keep fit!). المصدر: كتاب الحصة ص24، وكتاب الواجب ص17–19. الأجوبة مقارنة بمفتاح كتاب المعلّم ص40–41 (Possible answers). الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l1",
+  "order": 1,
+  "code": "2.1",
+  "title_en": "Keep fit!",
+  "title_ar": "خلّيك في لياقة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "24",
+    "pdf_page": "25"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "17-19",
+    "pdf_page": "18-20"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا نص ويطلّع الفكرة العامة متاع كل فقرة (reading for gist)",
+   "يفسّر الصور ويعطي نصيحة بالكلام للوليد اللي مش fit",
+   "يسأل ويسأل روحو أسئلة شخصية على الصحة والرياضة ويكتب ملاحظات",
+   "يستعمل should / shouldn't + الفعل باش يعطي نصيحة",
+   "يستعمل عبارات التكرار: every day, once a week, twice a week, often, not very often"
+  ],
+  "vocabulary": [
+   {
+    "en": "keep fit",
+    "ar_ly": "تحافظ على لياقتك",
+    "ipa": "/ˌkiːp ˈfɪt/",
+    "example": "If you want to enjoy life, you should get fit and keep fit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "get fit",
+    "ar_ly": "تولّي في لياقة",
+    "ipa": "/ˌget ˈfɪt/",
+    "example": "You should get fit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fitness",
+    "ar_ly": "اللياقة",
+    "ipa": "/ˈfɪtnəs/",
+    "example": "Fitness is very important.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "unfit",
+    "ar_ly": "مش في لياقة",
+    "ipa": "/ˌʌnˈfɪt/",
+    "example": "Unfit people cannot enjoy life.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "out of breath",
+    "ar_ly": "يتنفّس بصعوبة (يلهث)",
+    "ipa": "/ˌaʊt əv ˈbreθ/",
+    "example": "They cannot walk without getting tired and out of breath.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "regularly",
+    "ar_ly": "بانتظام",
+    "ipa": "/ˈreɡjələli/",
+    "example": "You should take exercise regularly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tired",
+    "ar_ly": "تعبان",
+    "ipa": "/ˈtaɪəd/",
+    "example": "They get tired very quickly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take exercise",
+    "ar_ly": "يدير رياضة",
+    "ipa": "/ˌteɪk ˈeksəsaɪz/",
+    "example": "You should take exercise every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "form",
+    "ar_ly": "نوع / شكل",
+    "ipa": "/fɔːm/",
+    "example": "Swimming and cycling are very good forms of exercise.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "either",
+    "ar_ly": "حتى (في النفي)",
+    "ipa": "/ˈaɪðə(r)/",
+    "example": "Walking to your bedroom will not make you fit either.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "all the time",
+    "ar_ly": "طول الوقت",
+    "ipa": "/ˌɔːl ðə ˈtaɪm/",
+    "example": "You have to run all the time.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "netball",
+    "ar_ly": "كرة الشبكة (لعبة بنات شبيهة بالباسكت)",
+    "ipa": "/ˈnetbɔːl/",
+    "example": "Games like football, basketball and netball give you plenty of exercise.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "cycle",
+    "ar_ly": "يركب بسكليتة",
+    "ipa": "/ˈsaɪkl/",
+    "example": "You can cycle to school every day.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "should / shouldn't — النصيحة",
+    "explain_ar": "باش تعطي نصيحة، تستعمل should + الفعل بلا to: You should take some exercise. وفي النفي shouldn't: You shouldn't go to bed late. ما نزيدوش s على الفعل بعد should، وما نقولوش should to."
+   },
+   {
+    "point": "عبارات التكرار (Adverbial phrases of frequency)",
+    "explain_ar": "every day / every Thursday / once a week / twice a week / often / sometimes / not very often / all the time. هذي تجي في آخر الجملة ولا في أولها: You should walk every day. / Twice a week I play football."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Fitness is very important. Unfit people cannot enjoy life.",
+    "ar_ly": "اللياقة مهمة هلبا. اللي مش في لياقة ما يقدرش يستمتع بحياتو.",
+    "label_ar": "الفقرة الأولى — علاش اللياقة مهمة"
+   },
+   {
+    "en": "They get tired very quickly, so they cannot play games. They cannot run. In fact, they cannot even walk without getting tired and out of breath.",
+    "ar_ly": "يتعبو بسرعة، فما يقدروش يلعبو. ما يقدروش يجريو، وحتى المشي يتعبو فيه ويلهثو.",
+    "label_ar": "الفقرة الأولى — نتائج الضعف"
+   },
+   {
+    "en": "So, if you want to enjoy life, you should get fit and keep fit.",
+    "ar_ly": "فإذا تحب تستمتع بحياتك، لازم تولّي في لياقة وتحافظ عليها.",
+    "label_ar": "الفقرة الأولى — النصيحة"
+   },
+   {
+    "en": "How can you get fit? You should take exercise regularly. Games like football, basketball and netball give you plenty of exercise because you have to run all the time.",
+    "ar_ly": "كيفاش تولّي في لياقة؟ لازم تدير رياضة بانتظام. ألعاب كيما الكورة والباسكت والكرة الشبكية تعطيك رياضة هلبا خاطر تجري طول الوقت.",
+    "label_ar": "الفقرة الثانية — الطريقة"
+   },
+   {
+    "en": "Swimming and cycling are also very good forms of exercise. If you don't like any of these, you can just go walking.",
+    "ar_ly": "العوم والبسكليتة أنواع رياضة زينة. وإذا ما عجبكش حتى واحد منهم، امشي غير بالخطوة.",
+    "label_ar": "الفقرة الثانية — أنواع الرياضة"
+   },
+   {
+    "en": "You should walk quickly for about twenty minutes every day. Walking slowly will not make you fit and walking to your bedroom will not either!",
+    "ar_ly": "امشي بسرعة حوالي عشرين دقيقة كل يوم. المشي بالشوية ما ينفعش، والمشي لغرفتك حتى هو ما ينفعش!",
+    "label_ar": "الفقرة الثانية — المشي"
+   },
+   {
+    "en": "Some people think that taking exercise is boring, but it doesn't have to be. If you take exercise with your friends, you will have fun.",
+    "ar_ly": "ناس يحسبو الرياضة مملّة، بس ما لازمش تكون هكي. إذا ديرت الرياضة مع صحابك، تتفكّه وتنبسط.",
+    "label_ar": "الفقرة الثانية — الرياضة ما هيش مملّة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "24",
+    "audio_needed": false,
+    "instruction": "Read this advice blog. What is each paragraph about?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Paragraph 1: why fitness is important. Paragraph 2: how you can get fit.",
+      "why_ar": "الجملة الأولى في الفقرة تقول لك الموضوع: «Fitness is very important» تحكي على علاش، و«How can you get fit?» تحكي على الكيفية. اقرا أول جملة تعرف الفقرة على شنو."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص40.",
+    "why_ar": "المطلوب: تقرا نص وتلقى موضوع كل فقرة. الطريقة: الجملة الأولى في الفقرة هي المفتاح، وتقول لك على شنو الفقرة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "24",
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 17 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A (page 17).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص17. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص17."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "24",
+    "audio_needed": false,
+    "instruction": "Look at the pictures below. Which of these boys do you think is fit?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "We don't know for sure, but only Omar is likely to be fit.",
+      "why_ar": "شوف الصور: زايد يتعب بسرعة، أحمد يقعد قدام التلفزة، فوزي يسوق حتى لمسافات قصيرة. عمر هو الوحيد اللي يبان fit. وعلاش نقولو «ما نعرفوش بالضبط»؟ لأن الصورة ما تورّيش كلشي."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص41 (only Omar is likely to be fit).",
+    "why_ar": "المطلوب: تحكم من الصور شكون fit. الطريقة: نشوفو الحركة والنشاط في كل صورة، والجواب يقول «ما نعرفوش بالضبط» لأن الصورة ما تورّيش كلشي."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "24",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box below then give advice to the boys who are unfit.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Zaid, you're unfit. You should take some exercise, and maybe go to bed earlier.",
+      "why_ar": "النصيحة بـshould + الفعل بلا to: should take some exercise. علاش موش must؟ لأن must أمر وقانون، وshould نصيحة نقولوها لصاحبك."
+     },
+     {
+      "n": 2,
+      "answer": "Ahmed, you shouldn't watch TV all the time. You should play games and get fit.",
+      "why_ar": "النفي shouldn't + الفعل: shouldn't watch TV. وبعدها نصيحة إيجابية should play games، لأن النصيحة الكاملة تقول شنو ما تديرش وشنو تدير."
+     },
+     {
+      "n": 3,
+      "answer": "Fawzi, you shouldn't drive everywhere. You should walk and get fit.",
+      "why_ar": "نفس الطريقة: shouldn't drive (النفي) + should walk (البديل). should تجي مع كل الفاعلين بلا s."
+     }
+    ],
+    "why_ar": "المطلوب: تعطي نصيحة لكل ولد موش fit. القاعدة: should + الفعل للنصيحة، وshouldn't + الفعل للنفي."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "24",
+    "audio_needed": false,
+    "instruction": "Now do Exercises B to E on pages 17, 18 and 19 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises B, C, D and E (pages 17-19).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص17 و18 و19. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص17 و18 و19."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "17",
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Read the advice blog on page 24 of your Course Book and answer these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Paragraph 1: why fitness is important. Paragraph 2: how you can get fit.",
+      "why_ar": "نفس تمرين A في الكتاب: الجملة الأولى في كل فقرة هي الموضوع. ما تحتاجش تقرا كلشي باش تعرف الفقرة على شنو."
+     },
+     {
+      "n": 2,
+      "answer": "Unfit people cannot enjoy life.",
+      "why_ar": "النص يقول «Unfit people cannot enjoy life»: اللي موش fit ما يقدرش يستمتع بحياتو."
+     },
+     {
+      "n": 3,
+      "answer": "They get tired and out of breath.",
+      "why_ar": "«they cannot even walk without getting tired and out of breath»: يتعبو ويقطعو نفسهم حتى في المشي."
+     },
+     {
+      "n": 4,
+      "answer": "It helps you to get fit; it helps you to enjoy life.",
+      "why_ar": "الفقرة تقول إن الرياضة تخليك fit وتساعدك تستمتع بحياتك، فالفايدة زوز: الصحة والمتعة."
+     },
+     {
+      "n": 5,
+      "answer": "Football, basketball, netball, swimming, cycling and walking.",
+      "why_ar": "الفقرة الثانية تعدّدهم كاملين: football, basketball, netball, swimming, cycling and walking."
+     },
+     {
+      "n": 6,
+      "answer": "a regularly  b fit  c unfit  d forms",
+      "why_ar": "a regularly = often، b fit = قادر يتحرّك ويجري بلا تعب، c unfit = العكس، d forms = أنواع الرياضة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص40 (Possible answers 1–6).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على النص. الطريقة: نقرا الجملة اللي تجاوب، ونكتبوها بكلماتنا."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "17",
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "What other forms of exercise do you know? Make a list together.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "tennis, volleyball, athletics, running",
+      "why_ar": "قائمة مفتوحة: أي رياضة صحيحة. الكتاب يقبل tennis, volleyball, athletics, running وغيرها."
+     }
+    ],
+    "why_ar": "المطلوب: تزيد رياضات على القائمة. جواب مفتوح، وأي رياضة صحيحة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "18",
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Complete these sentences to give advice to the boys on page 24 of your Course Book.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Ahmed, you shouldn't watch TV all the time. You should play games.",
+      "why_ar": "نصيحة للولد: النفي shouldn't + الفعل (watch TV)، وبعدها should + البديل (play games)."
+     },
+     {
+      "n": 2,
+      "answer": "Zaid, you should take exercise regularly and get fit.",
+      "why_ar": "should + take exercise regularly: النصيحة في صيغة إيجابية، والفعل بلا to."
+     },
+     {
+      "n": 3,
+      "answer": "Fawzi, you shouldn't drive everywhere. You should walk.",
+      "why_ar": "shouldn't drive + should walk: نفس التركيب، النفي وبعدو البديل."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص41.",
+    "why_ar": "المطلوب: تكمّل جُمل نصيحة. القاعدة: shouldn't + الفعل للنفي، وshould + الفعل للبديل."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "18",
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Write these sentences again using should or shouldn't.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "You shouldn't let children play with matches.",
+      "why_ar": "Don't let أمر بالنفي، ولما نحوّلوها نصيحة نستعملو shouldn't + let."
+     },
+     {
+      "n": 2,
+      "answer": "You should use the zebra crossing when you cross the road.",
+      "why_ar": "Use the zebra crossing أمر إيجابي، ويتحوّل لنصيحة بـshould + use."
+     },
+     {
+      "n": 3,
+      "answer": "You shouldn't cycle on the wrong side of the road.",
+      "why_ar": "Never يعني ولا مرة، وهي نفي قوي، فتحوّل لـshouldn't + cycle."
+     },
+     {
+      "n": 4,
+      "answer": "You should keep medicine out of the reach of children.",
+      "why_ar": "Keep medicine أمر إيجابي، ويتحوّل لـshould + keep."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص41.",
+    "why_ar": "المطلوب: تحوّل جُمل الأمر لنصيحة. القاعدة: Don't let تولّي shouldn't let، وUse تولّي should use."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "19",
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Study the Vocabulary tip below then ask and answer the questions on the next page.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Do you play any games? - Yes, I play football. / Which games? - Football and basketball. / How often? - Twice a week. / For how long? - For about an hour.",
+      "why_ar": "أسئلة على روحك: تجاوب بعبارات التكرار (once a week, sometimes) وتزيد التفاصيل. هذا مثال."
+     },
+     {
+      "n": 2,
+      "answer": "Example: Do you go walking? - Yes, sometimes. / How often? - Once a week. / Where? - In the park. / For how long? - For twenty minutes.",
+      "why_ar": "نفس الطريقة: How often؟ تجاوب بـonce ولا twice، وWhere؟ تجاوب بالمكان."
+     },
+     {
+      "n": 3,
+      "answer": "Example: Do you think you are fit? - No, not very fit. I get tired quickly.",
+      "why_ar": "سؤال على لياقتك: تجاوب بصدق وتعلّل، زي I get tired quickly."
+     }
+    ],
+    "why_ar": "المطلوب: تسأل وتجاوب على لياقتك. الطريقة: How often؟ How long؟ والجواب بعبارات التكرار (once a week)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l1-img1",
+    "path": "prep3/u2/images/prep3-u2-l1-img1.jpg",
+    "caption_ar": "صفحة 24 كاملة: نص Take my advice، وصور الوليد الأربعة (زايد، أحمد، عمر، فوزي)، وصندوق القواعد should",
+    "w": 800,
+    "h": 1070,
+    "bytes": 114043
+   },
+   {
+    "id": "prep3-u2-l1-img2",
+    "path": "prep3/u2/images/prep3-u2-l1-img2.jpg",
+    "caption_ar": "صفحة الواجب 17 كاملة: تمرين A (ستة أسئلة على النص) وتمرين B (قائمة الرياضات)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 57972
+   },
+   {
+    "id": "prep3-u2-l1-img3",
+    "path": "prep3/u2/images/prep3-u2-l1-img3.jpg",
+    "caption_ar": "صفحة الواجب 18 كاملة: تمرين C (تكميل النصيحة) وD (should/shouldn't) وE (صندوق التكرار)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 58648
+   },
+   {
+    "id": "prep3-u2-l1-img4",
+    "path": "prep3/u2/images/prep3-u2-l1-img4.jpg",
+    "caption_ar": "أعلى صفحة الواجب 19: أسئلة تمرين E الثلاثة على الرياضة واللياقة",
+    "w": 800,
+    "h": 487,
+    "bytes": 23007
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "24",
+   "note_ar": "نص القراءة: Take my advice (فقرتين). الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرتين.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Take my advice ...",
+    "Fitness is very important. Unfit people cannot enjoy life. They get tired very quickly, so they cannot play games. They cannot run. In fact, they cannot even walk without getting tired and out of breath. So, if you want to enjoy life, you should get fit and keep fit.",
+    "How can you get fit? You should take exercise regularly. Games like football, basketball and netball give you plenty of exercise because you have to run all the time. Swimming and cycling are also very good forms of exercise. If you don't like any of these, you can just go walking. You should walk quickly for about twenty minutes every day. Walking slowly will not make you fit and walking to your bedroom will not either! Some people think that taking exercise is boring, but it doesn't have to be. If you take exercise with your friends, you will have fun."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What is the first paragraph about?",
+    "options": [
+     "Why fitness is important",
+     "How you can get fit",
+     "Playing games"
+    ],
+    "answer": "Why fitness is important",
+    "why_ar": "أول جملة: Fitness is very important."
+   },
+   {
+    "q_en": "What happens to unfit people?",
+    "options": [
+     "They get tired very quickly.",
+     "They sleep a lot.",
+     "They eat too much."
+    ],
+    "answer": "They get tired very quickly.",
+    "why_ar": "من النص: They get tired very quickly, so they cannot play games."
+   },
+   {
+    "q_en": "How long should you walk every day?",
+    "options": [
+     "About twenty minutes",
+     "About two hours",
+     "About five minutes"
+    ],
+    "answer": "About twenty minutes",
+    "why_ar": "«You should walk quickly for about twenty minutes every day.»"
+   },
+   {
+    "q_en": "Which of these is NOT a form of exercise in the text?",
+    "options": [
+     "Driving a car",
+     "Swimming",
+     "Cycling"
+    ],
+    "answer": "Driving a car",
+    "why_ar": "النص يحكي على football, basketball, netball, swimming, cycling وwalking — الكرهبة ما هيش رياضة."
+   },
+   {
+    "q_en": "What does the text say about exercise with friends?",
+    "options": [
+     "You will have fun.",
+     "It is boring.",
+     "It is dangerous."
+    ],
+    "answer": "You will have fun.",
+    "why_ar": "«If you take exercise with your friends, you will have fun.»"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين C في كتاب الحصة وB في الواجب أسئلتهما مفتوحة (رأي وقائمة) — الأجوبة نماذج من مفتاح المعلّم.",
+    "تمرين الواجب E خدمة في زوزات وأسئلة شخصية — الأجوبة نماذج."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من نص الكتاب.",
+   "شرح should/shouldn't وعبارات التكرار من صندوقي الكتاب (Functional grammar وVocabulary tip).",
+   "أمثلة المفردات كلها من النص نفسه."
+  ]
+ }
+}

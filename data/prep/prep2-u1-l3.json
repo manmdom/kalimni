@@ -1,0 +1,526 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.3 (Whose scrapbooks are these?). المصدر: كتاب الحصة 11، وكتاب الواجب 6–8. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l3",
+  "order": 3,
+  "code": "1.3",
+  "title_en": "Whose scrapbooks are these?",
+  "title_ar": "حق من هذي السكرابوكس؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 11,
+    "pdf_page": 12,
+    "page_range_ar": "11"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 6,
+    "pdf_page": 7,
+    "page_range_ar": "6–8"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا ست نصوص قصيرة ويستنتج صاحب كل سكرابوك من الصور والكلام",
+   "يتعلم ضمائر الملكية: mine, yours, his, hers, ours, theirs",
+   "يصنّف ماضي الأفعال: منتظم (-ed) / شاذ / ما يتبدلش",
+   "يتكلم على اهتماماته في وقت الفراغ"
+  ],
+  "vocabulary": [
+   {
+    "en": "scrapbook",
+    "ar_ly": "سكرابوك (ألبوم قصاصات)",
+    "ipa": "/ˈskræpbʊk/",
+    "example": "Whose scrapbooks are these?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stamps",
+    "ar_ly": "طوابع",
+    "ipa": "/stæmps/",
+    "example": "I have lots of pictures and stamps.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "collect",
+    "ar_ly": "يجمع",
+    "ipa": "/kəˈlekt/",
+    "example": "You can guess what I collect.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "interested in",
+    "ar_ly": "مهتم بـ",
+    "ipa": "/ˈɪntrəstɪd ɪn/",
+    "example": "I'm interested in birds.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "keep",
+    "ar_ly": "يحفظ / يخلّي",
+    "ipa": "/kiːp/",
+    "example": "I ask everyone to keep their stamps for me.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "enjoy",
+    "ar_ly": "يستمتع",
+    "ipa": "/ɪnˈdʒɔɪ/",
+    "example": "I enjoy collecting pictures of plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shape",
+    "ar_ly": "شكل",
+    "ipa": "/ʃeɪp/",
+    "example": "I love the colours and the shapes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "country",
+    "ar_ly": "بلد (جمع: بلدان)",
+    "ipa": "/ˈkʌntri/",
+    "example": "I like finding out about other countries.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "flowers",
+    "ar_ly": "ورد",
+    "ipa": "/ˈflaʊəz/",
+    "example": "I collect pictures of plants and flowers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pilot",
+    "ar_ly": "طيّار",
+    "ipa": "/ˈpaɪlət/",
+    "example": "I want to be a pilot.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Possessive 's",
+    "explain_ar": "Number 3 is Maysam's = السكرابوك حق ميسام. نزيدو 's على اسم صاحب الحاجة. وفي السؤال: Whose scrapbooks are these? = حق من هذي السكرابوكس؟"
+   },
+   {
+    "point": "Possessive pronouns",
+    "explain_ar": "mine, yours, his, hers, ours, theirs تجي وحدها بلا اسم بعدها: Scrapbook 3 is mine. وما نقولوش Scrapbook 3 is my. Adam's = his، Muna's = hers، Adel وJamil = theirs."
+   },
+   {
+    "point": "ثلاثة أعمدة للماضي",
+    "explain_ar": "الأفعال في الماضي ثلاثة أنواع: منتظم ياخذ -ed (listen > listened)، شاذ يتبدل كامل (see > saw)، وشاذ ما يتبدلش (put > put، read > read)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Scrapbook 1: plants and flowers. 2: birds. 3: stamps. 4: planes and flying. 5: a football player. 6: animals, an elephant.",
+    "ar_ly": "سكرابوك 1: ورد ونباتات. 2: طيور. 3: طوابع. 4: طيارات وطيران. 5: لاعب كورة. 6: حيوانات، فيل.",
+    "label_ar": "ملخّص من الكاتب لصور ص11"
+   },
+   {
+    "en": "Maysam: other countries, pictures and stamps. Adel: Africa, animals, cuts out pictures. Muna: birds, takes photos. Adam: wants to be a pilot, planes and flying. Amna: plants and flowers, colours and shapes. Jamil: football, watches it on TV, goes to matches.",
+    "ar_ly": "ميسام: بلدان أخرى، صور وطوابع. عادل: أفريقيا والحيوانات ويقصّ الصور. مُنى: طيور وتصوّر. آدم: يحب يكون طيّار، طيارات وطيران. أمنة: نباتات وورد وألوان وأشكال. جميل: كورة، يشوفها في التلفزة ويروح للماتشات.",
+    "label_ar": "ملخّص من الكاتب لكلام الأشخاص ص11"
+   },
+   {
+    "en": "How to work it out: each person says what they are interested in, and the scrapbook pictures show that same interest. Match the interest to the picture, then write: Number 1 is Amna's.",
+    "ar_ly": "كيفاش تحلّها: كل واحد يحكي على اللي يهمّه، وصور السكرابوك توري نفس الاهتمام. طابق الاهتمام مع الصورة وبعدها اكتب: Number 1 is Amna's.",
+    "label_ar": "ملخّص من الكاتب لطريقة الحل"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 11,
+    "instruction": "Read and work it out. Write your answers in your note book.",
+    "answers_ar": "1 حق أمنة (ورد ونباتات) / 2 حق مُنى (طيور) / 3 حق ميسام (طوابع وبلدان) / 4 حق وليد (طيارات) / 5 حق جميل (كورة) / 6 حق عادل (حيوانات، فيل). والصيغة: Number 1 is Amna's.",
+    "audio_needed": false,
+    "verify_note_ar": "المقطع 3 (Transcripts ص93) يقول بالحرف: Waleed: I want to be a pilot… Scrapbook 4 is mine. ومفتاح كتاب المعلم يدعمه (4 Waleed's). المطبوع في صفحة الطالب ص11 تحت صورة الولد يكتب «Adam»، وهذا خطأ في الكتاب: الاسم الصح من الصوت هو Waleed. وآدم في ص13 (درس 5، الأطلال) مؤكد بالاسم في نص المقطع 7، فهو ولد آخر.",
+    "why_ar": "درس اليوم على الملكية: نقولو حق من الحاجة. كل سكرابوك فيه حوايج نوع واحد، فتعرف صاحبه من الاهتمام: طوابع = ميسام، طيارات = وليد. والصيغة: Number 1 is Amna's، يعني الاسم + 's."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 11,
+    "instruction": "Listen and check your answers.",
+    "answers_ar": "Number 1 is Amna's. Number 2 is Muna's. Number 3 is Maysam's. Number 4 is Waleed's. Number 5 is Jamil's. Number 6 is Adel's. (الصوت يقول Number 4 is Waleed's، والصفحة المطبوعة فيها Adam — خطأ مطبعي في الكتاب.)",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "تسمع وتتأكد. وانتبه: الصفحة فيها خطأ مطبعي، كتبو Adam والصوت يقول Waleed. خذ بالصوت، هو الصح."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 11,
+    "instruction": "Talk about what you do in your spare time.",
+    "answers_ar": "نشاط كلام بلا جواب ثابت: كل طالب يحكي على اهتمامه هو، ويستعمل I like / I enjoy / I'm interested in.",
+    "audio_needed": false,
+    "why_ar": "توا تحكي على وقت فراغك: I like / I enjoy / I'm interested in + حاجة. نفس فكرة السكرابوك: اهتمامك هو اللي يعرّفك."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 6,
+    "lesson_code": "1.3",
+    "instruction": "Complete the table.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "listen > listened",
+      "why_ar": "منتظم: +ed."
+     },
+     {
+      "n": 2,
+      "answer": "learn > learned",
+      "why_ar": "منتظم: +ed."
+     },
+     {
+      "n": 3,
+      "answer": "stay > stayed",
+      "why_ar": "منتظم: +ed."
+     },
+     {
+      "n": 4,
+      "answer": "see > saw",
+      "why_ar": "شاذ: يتبدل كامل."
+     },
+     {
+      "n": 5,
+      "answer": "make > made",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 6,
+      "answer": "go > went",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 7,
+      "answer": "take > took",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 8,
+      "answer": "get (up) > got up",
+      "why_ar": "شاذ: غير في get والـ up تبقى."
+     },
+     {
+      "n": 9,
+      "answer": "am/is/are > was/were",
+      "why_ar": "was مع I/he/she/it، و were مع you/we/they."
+     },
+     {
+      "n": 10,
+      "answer": "do > did",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 11,
+      "answer": "have > had",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 12,
+      "answer": "put > put",
+      "why_ar": "شاذ وما يتبدلش."
+     },
+     {
+      "n": 13,
+      "answer": "read > read",
+      "why_ar": "شاذ وما يتبدلش في الكتابة، بس تنطق /red/."
+     }
+    ],
+    "why_ar": "جدول: العمود الأول المصدر، والثاني الماضي. القاعدة من درس ١.١: المنتظم +ed، والشاذ يتبدل (see > saw، go > went). راجع كل واحد وحدو.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص23. دليل الصفحة: الفوتر المطبوع ص6 شفناه على PDF 7."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 6,
+    "lesson_code": "1.3",
+    "instruction": "Can you find 13 past tense forms hidden in this puzzle?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "الكلمات الـ13: looked, cut, ran, drove, sat, heard, fell, ate, threw, knocked, helped, shouted, came",
+      "why_ar": "هذي كل الأفعال المخفية في الشبكة."
+     },
+     {
+      "n": 2,
+      "answer": "Clue 1: look > looked",
+      "why_ar": "منتظم +ed."
+     },
+     {
+      "n": 3,
+      "answer": "Clue 2: drive > drove",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 4,
+      "answer": "Clue 3: hear > heard",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 5,
+      "answer": "Clue 4: sit > sat",
+      "why_ar": "شاذ."
+     },
+     {
+      "n": 6,
+      "answer": "Clue 5: shout > shouted",
+      "why_ar": "منتظم +ed."
+     },
+     {
+      "n": 7,
+      "answer": "Clue 6: knock > knocked",
+      "why_ar": "منتظم +ed."
+     },
+     {
+      "n": 8,
+      "answer": "Clue 7: help > helped",
+      "why_ar": "منتظم +ed."
+     },
+     {
+      "n": 9,
+      "answer": "Clue 8: throw > threw",
+      "why_ar": "شاذ."
+     }
+    ],
+    "why_ar": "الشبكة كلها أفعال ماضي. الطريقة: اقرا الجملة اللي تحت الشبكة، شوف الفعل فيها، وبعدها دوّر على الماضي حقو في الحروف. الأفعال اللي في الشبكة هي نفسها اللي في الجمل.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص23."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 7,
+    "lesson_code": "1.3",
+    "instruction": "Read and complete this paragraph about Richard. Use the verbs in brackets in the past simple or past continuous tense.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "wanted",
+      "why_ar": "want منتظم: wanted."
+     },
+     {
+      "n": 2,
+      "answer": "asked",
+      "why_ar": "ask منتظم: asked."
+     },
+     {
+      "n": 3,
+      "answer": "gave",
+      "why_ar": "give شاذ: give > gave."
+     },
+     {
+      "n": 4,
+      "answer": "were walking",
+      "why_ar": "الحكاية كانت ماشية: were + walking (they)."
+     },
+     {
+      "n": 5,
+      "answer": "forgot",
+      "why_ar": "forget شاذ: forget > forgot."
+     },
+     {
+      "n": 6,
+      "answer": "saw",
+      "why_ar": "see شاذ: saw."
+     },
+     {
+      "n": 7,
+      "answer": "was selling",
+      "why_ar": "كان يبيع في نفس الوقت: was + selling (a man)."
+     },
+     {
+      "n": 8,
+      "answer": "didn't like",
+      "why_ar": "نفي في الماضي: didn't + المصدر like."
+     },
+     {
+      "n": 9,
+      "answer": "bought",
+      "why_ar": "buy شاذ: bought."
+     },
+     {
+      "n": 10,
+      "answer": "didn't buy",
+      "why_ar": "نفي: didn't + buy."
+     }
+    ],
+    "why_ar": "نفس القاعدة، بس هنا داخل حكاية. كل فعل بين قوسين حوّلو للماضي، و was walking ماضي مستمر لأن الحكاية كانت ماشية وقتها.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص24."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 7,
+    "lesson_code": "1.3",
+    "instruction": "Now use a suitable adjective in these sentences. You can use each word once only.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "delicious",
+      "why_ar": "أكل: delicious = لذيذ."
+     },
+     {
+      "n": 2,
+      "answer": "horrible",
+      "why_ar": "حادث: horrible ولا terrible، والزوز معناهم واحد تقريباً."
+     },
+     {
+      "n": 3,
+      "answer": "beautiful",
+      "why_ar": "حصان عربي: beautiful ولا lovely."
+     },
+     {
+      "n": 4,
+      "answer": "boring",
+      "why_ar": "جميل ما يحبّش الكورة: boring = ممل."
+     },
+     {
+      "n": 5,
+      "answer": "lovely",
+      "why_ar": "فستان في الواجهة: beautiful ولا lovely."
+     },
+     {
+      "n": 6,
+      "answer": "terrible",
+      "why_ar": "أطفال يخدمو كل النهار: horrible ولا terrible."
+     },
+     {
+      "n": 7,
+      "answer": "fantastic",
+      "why_ar": "سرعة 110 كم في الساعة: fantastic = رهيب."
+     }
+    ],
+    "why_ar": "الصفة تجي على حسب الاسم اللي توصفو: الأكل delicious، والحادث horrible، والكورة boring. يعني ما تختارش الصفة على هواك، اختارها من معنى الاسم.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص24."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 8,
+    "lesson_code": "1.3",
+    "instruction": "Read and complete the sentences with the words in the box. (mine, yours, hers, ours, theirs)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "hers",
+      "why_ar": "الساعة حق سارة: hers."
+     },
+     {
+      "n": 2,
+      "answer": "yours",
+      "why_ar": "الجملة تحكي مع بن: الكتاب اللي خلاه في بيتي حق بن = yours."
+     },
+     {
+      "n": 3,
+      "answer": "ours … theirs",
+      "why_ar": "الكرة حقنا احنا: ours. والولاد يظنوها حقهم: theirs."
+     },
+     {
+      "n": 4,
+      "answer": "mine",
+      "why_ar": "اللابتوب حقي: mine."
+     }
+    ],
+    "why_ar": "ضمائر الملكية: hers (حقها)، yours (حقك)، ours (حقنا)، theirs (حقهم)، mine (حقي). القاعدة: كل واحد ياخذ حقو من غير ما نعاودو الاسم. علاش hers في الأولى؟ لأن الساعة حق سارة، مش حقنا.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص24."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l3-img1",
+    "path": "prep2/u1/images/prep2-u1-l3-cb-scrapbooks.jpg",
+    "caption_ar": "الست سكرابوكس (كتاب الحصة ص11)",
+    "w": 800,
+    "h": 524,
+    "bytes": 55834
+   },
+   {
+    "id": "prep2-u1-l3-img2",
+    "path": "prep2/u1/images/prep2-u1-l3-cb-people.jpg",
+    "caption_ar": "الأشخاص الستة وكلامهم على اهتماماتهم (كتاب الحصة ص11)",
+    "w": 800,
+    "h": 606,
+    "bytes": 72324
+   },
+   {
+    "id": "prep2-u1-l3-img3",
+    "path": "prep2/u1/images/prep2-u1-l3-wb-wordsearch.jpg",
+    "caption_ar": "شبكة الأفعال: 13 فعل في الماضي (كتاب الواجب ص6)",
+    "w": 800,
+    "h": 830,
+    "bytes": 66590
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "This is Muna's scrapbook. It's ___.",
+    "options": [
+     "her",
+     "hers",
+     "she"
+    ],
+    "answer": "hers",
+    "why_ar": "بلا اسم بعدها نستعملو hers."
+   },
+   {
+    "q_en": "I ___ my friends at the park yesterday.",
+    "options": [
+     "see",
+     "saw",
+     "seen"
+    ],
+    "answer": "saw",
+    "why_ar": "see شاذ: see > saw، و yesterday ماضي."
+   },
+   {
+    "q_en": "___ scrapbooks are these? They're Jamil's.",
+    "options": [
+     "Who",
+     "Whose",
+     "Which"
+    ],
+    "answer": "Whose",
+    "why_ar": "السؤال على صاحب الحاجة يبدا بـ Whose."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

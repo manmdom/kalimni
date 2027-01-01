@@ -1,0 +1,347 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.3 (What shall we do today?). المصدر: كتاب الحصة ص71، وكتاب الواجب ص68-69. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l3",
+  "order": 3,
+  "code": "9.3",
+  "title_en": "What shall we do today?",
+  "title_ar": "شنو نعملو اليوم؟ — الاقتراحات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 71,
+    "pdf_page": 73
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "68-69",
+    "pdf_page": [
+     68,
+     69
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقترح بأنواع ثلاثة: Shall we …? / Would you like to …? / Let's …",
+   "يرفض بأدب ويقول السبب: No, thanks. I went there yesterday. / I don't like watching TV.",
+   "يوافق بحماس: That's a good idea! / All right.",
+   "يعمل حوار قصير مع زميلو على شنو يعملو بعد الظهر"
+  ],
+  "vocabulary": [
+   {
+    "en": "shall we",
+    "ar_ly": "نعملو…؟ (اقتراح)",
+    "ipa": "/ʃæl wiː/",
+    "example": "Shall we go shopping?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Would you like to",
+    "ar_ly": "تحب ت…؟",
+    "ipa": "/wʊd juː laɪk tuː/",
+    "example": "Would you like to visit Hala?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Let's",
+    "ar_ly": "خلّينا",
+    "ipa": "/lets/",
+    "example": "Let's go to the museum.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "Let's go to the museum.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shopping",
+    "ar_ly": "تسوّق",
+    "ipa": "/ˈʃɒpɪŋ/",
+    "example": "Shall we go shopping?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "present",
+    "ar_ly": "هدية",
+    "ipa": "/ˈpreznt/",
+    "example": "I want to buy a present for Hala.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "holiday",
+    "ar_ly": "عطلة",
+    "ipa": "/ˈhɒlədeɪ/",
+    "example": "They are on holiday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "idea",
+    "ar_ly": "فكرة",
+    "ipa": "/aɪˈdɪə/",
+    "example": "That's a good idea!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "yesterday",
+    "ar_ly": "أمس",
+    "ipa": "/ˈjestədeɪ/",
+    "example": "I went there yesterday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "watch TV",
+    "ar_ly": "نتفرّج تلفزيون",
+    "ipa": "/wɒtʃ ˌtiː ˈviː/",
+    "example": "I don't like watching TV.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "park",
+    "ar_ly": "حديقة عامة",
+    "ipa": "/pɑːk/",
+    "example": "Shall we go to the park?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "game",
+    "ar_ly": "لعبة",
+    "ipa": "/ɡeɪm/",
+    "example": "Let's play a game.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "ثلاث طرق للاقتراح",
+    "explain_ar": "Shall we + فعل؟ · Would you like to + فعل؟ · Let's + فعل. الثلاثة معناهم نقترح حاجة على صاحبنا."
+   },
+   {
+    "point": "الرفض بأدب",
+    "explain_ar": "No, thanks. I went there yesterday. / I don't think so. / I don't like watching TV. — نرفضو بس نقولو السبب."
+   },
+   {
+    "point": "الموافقة",
+    "explain_ar": "That's a good idea! / All right. / OK. — هذا جواب الموافقة."
+   },
+   {
+    "point": "like + ing",
+    "explain_ar": "بعد like وdon't like الفعل ياخد ing: I don't like watching TV. I like painting."
+   },
+   {
+    "point": "went = ماضي go",
+    "explain_ar": "I went there yesterday — went هي ماضي go، ومعاها yesterday."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What shall we do today, Aisha?",
+    "ar_ly": "شنو نعملو اليوم يا عائشة؟",
+    "label_ar": "من الحوار (ص71)"
+   },
+   {
+    "en": "Would you like to visit Hala? — No. She isn't at home today.",
+    "ar_ly": "تحب نزورو هالة؟ — لا. هي مش في البيت اليوم.",
+    "label_ar": "من الحوار (ص71)"
+   },
+   {
+    "en": "Well, let's go to the museum. — No, thanks. I went there yesterday.",
+    "ar_ly": "طيب، خلّينا نروحو للمتحف. — لا، شكراً. رحت له أمس.",
+    "label_ar": "من الحوار (ص71)"
+   },
+   {
+    "en": "All right. Shall we go shopping? — That's a good idea!",
+    "ar_ly": "طيب. نروحو نتسوّقو؟ — فكرة مليحة!",
+    "label_ar": "من الحوار (ص71)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 71,
+    "instruction": "Listen and follow the conversation. Then practise it with a partner.",
+    "answers_ar": "الحوار كامل: فاطمة تقترح وعائشة ترفض أو توافق — 1 زيارة هالة: لا، مش في البيت · 2 المتحف: لا، رحت له أمس · 3 تلفزيون: عائشة ما تحبّش تتفرّج · 4 التسوّق: فكرة مليحة، فاطمة تبي تشري هدية لهالة لعيد ميلادها السبت.",
+    "why_ar": "الحوار: فاطمة تقترح وعائشة ترفض أو توافق. علاش كل رفض بسببه؟ لأن الرفض لازم يكون مع سبب (مش في البيت، رحت له أمس، ما تحبش).",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي مش متوفر. النص مطبوع كامل في الصفحة، والحل من النص بلا تخمين."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 71,
+    "instruction": "Work with a partner. Have a conversation about what you want to do this afternoon.",
+    "answers_ar": "الصور الأربعة: 1 السينما · 2 مقهى/مطعم · 3 رف نظارات شمسية ملوّنة (close-up) · 4 البحر. تدريب حرّ: Shall we go to the cinema? — That's a good idea! / Would you like to go to the beach? — No, thanks. It's too hot.",
+    "why_ar": "نقترحو: Shall we go to the cinema? — That's a good idea! علاش Shall we؟ لأنها اقتراح، والجواب إما موافقة أو رفض بسببه.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 68,
+    "lesson_code": "9.3",
+    "instruction": "Answer the questions. (CB page 71)",
+    "answers_ar": "1. Where are Fatima and Aisha? → They're at home. · 2. Is Hala at home today? → No, she isn't. · 3. Do the girls watch TV? → No, they don't. · 4. Does Aisha want to go shopping? → Yes, she does. · 5. What does Fatima want to buy? → A present for Hala.",
+    "why_ar": "نجاوبو من الحوار: They're at home، No, she isn't، Yes, she does. علاش is مرة وdoes مرة؟ لأن is للسؤال عن الحالة، وdoes للسؤال عن الفعل.",
+    "verify_note_ar": "السؤال 1: النص يقول إنهم مش في المدرسة وفي عطلة، والرسمة توريهم قاعدين في البيت — كتبنا «at home» على هذا الأساس.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 68,
+    "lesson_code": "9.3",
+    "instruction": "Work with a partner. Make conversations.",
+    "answers_ar": "تدريب شفوي بنفس النموذج: What shall we do today? — Let's go to the park. — No, I did that yesterday. — OK. Would you like to play a game? — I don't think so. — OK. Shall we watch TV? — That's a good idea!",
+    "why_ar": "نصنعو حوار بنفس النموذج: What shall we do today? — Let's go to the park. علاش Let's؟ لأنها اقتراح، وعلاش No, I did that yesterday؟ لأن الرفض دايماً بسببه.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 68,
+    "lesson_code": "9.3",
+    "instruction": "Now write a conversation.",
+    "answers_ar": "نموذج: A: What shall we do today? B: Let's go to the museum. A: No, I did that yesterday. B: OK. Would you like to go shopping? A: I don't think so. B: OK. Shall we play a game? A: That's a good idea!",
+    "why_ar": "نكتبو الحوار بأسطر: سؤال، اقتراح، رفض، اقتراح ثاني، موافقة. علاش نفس الترتيب؟ لأن الحوار في الكتاب ماشي هكي.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l3-img1",
+    "path": "prep1/u9/images/prep1-u9-l3-cb-a.jpg",
+    "caption_ar": "تمرين A — حوار فاطمة وعائشة: What shall we do today? (كتاب الحصة ص71)",
+    "w": 800,
+    "h": 803,
+    "bytes": 89005
+   },
+   {
+    "id": "prep1-u9-l3-img2",
+    "path": "prep1/u9/images/prep1-u9-l3-cb-b.jpg",
+    "caption_ar": "جدول الاقتراحات وتمرين B بالصور الأربعة (كتاب الحصة ص71)",
+    "w": 800,
+    "h": 932,
+    "bytes": 106431
+   },
+   {
+    "id": "prep1-u9-l3-img3",
+    "path": "prep1/u9/images/prep1-u9-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — خمسة أسئلة على الحوار (كتاب الواجب ص68)",
+    "w": 800,
+    "h": 991,
+    "bytes": 41377
+   },
+   {
+    "id": "prep1-u9-l3-img4",
+    "path": "prep1/u9/images/prep1-u9-l3-wb-b.jpg",
+    "caption_ar": "تمرين B — حوارات شفوية مع الزميل (كتاب الواجب ص68)",
+    "w": 800,
+    "h": 691,
+    "bytes": 39187
+   },
+   {
+    "id": "prep1-u9-l3-img5",
+    "path": "prep1/u9/images/prep1-u9-l3-wb-c.jpg",
+    "caption_ar": "تمرين C — نكتبو الحوار (كتاب الواجب ص68)",
+    "w": 800,
+    "h": 416,
+    "bytes": 23598
+   },
+   {
+    "id": "prep1-u9-l3-img6",
+    "path": "prep1/u9/images/prep1-u9-l3-wb-c2.jpg",
+    "caption_ar": "تمرين C — بقية الحوار (كتاب الواجب ص69)",
+    "w": 800,
+    "h": 227,
+    "bytes": 6993
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ we go shopping?",
+    "options": [
+     "Shall",
+     "Do",
+     "Are"
+    ],
+    "answer": "Shall",
+    "why_ar": "الاقتراح بـ Shall we + فعل."
+   },
+   {
+    "q_en": "Would you like ___ visit Hala?",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": "to",
+    "why_ar": "Would you like to + فعل."
+   },
+   {
+    "q_en": "I don't like ___ TV.",
+    "options": [
+     "watch",
+     "watching",
+     "watched"
+    ],
+    "answer": "watching",
+    "why_ar": "بعد like الفعل ياخد ing."
+   },
+   {
+    "q_en": "— Shall we go to the park? — That's a good ___!",
+    "options": [
+     "idea",
+     "time",
+     "day"
+    ],
+    "answer": "idea",
+    "why_ar": "الموافقة تكون: That's a good idea!"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.3 CB A — سماع بلا صوت رسمي؛ النص مطبوع كامل في الصفحة فالحل من النص.",
+    "9.3 CB B و WB B — تدريب حرّ بلا جواب ثابت.",
+    "9.3 WB A سؤال 1 — المكان (at home) من الرسمة، والنص يقول بس إنهم في عطلة ومش في المدرسة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص71 كصورة (1 يناير 2027).",
+   "workbook_answers — ص68–69."
+  ]
+ }
+}

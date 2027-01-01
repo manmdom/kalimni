@@ -1,0 +1,318 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.7 (The castle). المصدر: كتاب الحصة ص59، وكتاب الواجب ص55. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l7",
+  "order": 7,
+  "code": "7.7",
+  "title_en": "The castle",
+  "title_ar": "يوم في طرابلس — أسماء وأفعال وضمائر",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 59,
+    "pdf_page": 61
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "55-56",
+    "pdf_page": [
+     55,
+     56
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا نص فيه صور ويعوّضها بأفعال الماضي",
+   "يفرّق بين noun و verb و pronoun",
+   "يعيد يحكي يوم فاطمة بكلامه",
+   "يعرف adjective كوصف"
+  ],
+  "vocabulary": [
+   {
+    "en": "castle",
+    "ar_ly": "قلعة / سرايا",
+    "ipa": "/ˈkɑːsl/",
+    "example": "They walked around the castle.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pot",
+    "ar_ly": "قدر / إناء قديم",
+    "ipa": "/pɒt/",
+    "example": "They looked at the old pots.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jewellery",
+    "ar_ly": "حُلي / مصوغات",
+    "ipa": "/ˈdʒuːəlri/",
+    "example": "Fatima liked the jewellery best.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "day out",
+    "ar_ly": "يوم ترفيه خارج الدار",
+    "ipa": "/deɪ aʊt/",
+    "example": "Fatima's day out.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "newspaper",
+    "ar_ly": "جرنان",
+    "ipa": "/ˈnjuːzpeɪpə/",
+    "example": "Her father read the newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "while",
+    "ar_ly": "بينما",
+    "ipa": "/waɪl/",
+    "example": "Fatima watched a film while her father read the newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "noun / verb / pronoun / adjective",
+    "ar_ly": "اسم / فعل / ضمير / صفة",
+    "ipa": "/naʊn/ /vɜːb/ /ˈprəʊnaʊn/ /ˈædʒɪktɪv/",
+    "example": "car = noun; went = verb; they = pronoun; big = adjective",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "noun / pronoun / verb / adjective",
+    "explain_ar": "noun = اسم حاجة أو شخص (castle, Tripoli). pronoun = ضمير يعوّض الاسم (he, they, it). verb = فعل (went, drove). adjective = صفة توصف (big, expensive, cold)."
+   },
+   {
+    "point": "الصور في النص",
+    "explain_ar": "كل صورة تعوّض فعل في الماضي: كرهبة = drove، متحف = went، ماشيين = walked، وجه ضاحك = liked، إيد فيها فلوس = bought، عينين = watched، كتاب = read، طنجرة = cooked."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Last Thursday, Fatima's father drove to Tripoli with Fatima and her brothers. First, they went to the museum and looked at the old pots and jewellery.",
+    "ar_ly": "الخميس اللي فات، بو فاطمة ساق لطرابلس مع فاطمة وخوتها. أول حاجة مشاو للمتحف وشافو القدور القديمة والحُلي.",
+    "label_ar": "نص مطبوع في الكتاب (ص59) — الأفعال معوّضة بصور"
+   },
+   {
+    "en": "Then they walked around the castle. Fatima liked the jewellery best. After that, they went to the park and bought some ice-creams.",
+    "ar_ly": "بعدها مشاو حول القلعة، وفاطمة عجبها الحُلي أكثر حاجة. وبعد ذلك مشاو للحديقة وشراو آيس كريم.",
+    "label_ar": "نص مطبوع في الكتاب (ص59)"
+   },
+   {
+    "en": "In the evening, they went home and Fatima watched a film on TV while her father read the newspaper and her mother cooked dinner.",
+    "ar_ly": "في العشية رجعو للدار، فاطمة شافت فيلم في التلفزة بينما بوها قرا الجرنان وأمها طيّبت العشا.",
+    "label_ar": "نص مطبوع في الكتاب (ص59)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 59,
+    "instruction": "Read about Fatima's day out. Talk about the missing words with a partner.",
+    "answers_ar": "الترتيب: drove (كرهبة) — went (مبنى المتحف) — walked (زوز ماشيين) — liked (وجه ضاحك) — bought (إيد وفيها خمسة = شرا) — watched (عينين) — read (كتاب) — cooked (طنجرة).",
+    "why_ar": "نكمّلو الكلمات الناقصة من الصور: drove (كرهبة)، went (مبنى)، bought (إيد فيها خمسة). علاش من الصورة؟ لأن كل صورة توري الفعل، والكلمة هي اللي تقولو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 59,
+    "instruction": "Close your book and try to remember what Fatima did.",
+    "answers_ar": "نموذج: Last Thursday Fatima went to Tripoli with her father and brothers. They went to the museum, walked around the castle, went to the park and bought ice-creams. In the evening she watched a film and her parents read and cooked.",
+    "why_ar": "نحكيو على يوم فاطمة من الذاكرة: went to the museum، walked around the castle. علاش بالترتيب؟ لأن اليوم ماشي بالوقت: الصبح، بعدها العصر، بعدها المسا."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "Look!",
+    "printed_page": 55,
+    "lesson_code": "7.7",
+    "instruction": "nouns / pronouns / verbs",
+    "answers_ar": "noun = اسم حاجة أو شخص (Ahmed, car). pronoun = ضمير يعوّض الاسم (he, she). verb = الفعل اللي يقول شنو نديرو (go, didn't go).",
+    "why_ar": "noun اسم (Ahmed, car)، pronoun ضمير يعوّض الاسم (he, she)، verb فعل (go). علاش نفرقو بينهم؟ لأن كل واحد مكانو في الجملة، ولو خلطناهم الجملة تخرب."
+   },
+   {
+    "exercise": "A",
+    "printed_page": 55,
+    "lesson_code": "7.7",
+    "instruction": "Write these words in the correct places in the table.",
+    "answers_ar": "Noun: pot / castle / jewellery / Tripoli. Verb: drove / cooked / went / bought. Pronoun: we / they / it / she.",
+    "why_ar": "نحطو كل كلمة في مكانها: Noun (pot, castle)، Verb (drove, cooked)، Pronoun (we, they). علاش؟ لأن نفس التقسيم اللي في Look!، والتمرين يثبّتو."
+   },
+   {
+    "exercise": "Look! (2)",
+    "printed_page": 55,
+    "lesson_code": "7.7",
+    "instruction": "adjectives describe people and things: big, expensive, cold",
+    "answers_ar": "adjective = صفة توصف الاسم: big (كبير)، expensive (غالي)، cold (بارد).",
+    "why_ar": "adjective صفة توصف الاسم: big، expensive، cold. علاش تجي قبل الاسم؟ لأنها تزيد معنى للاسم (a big castle)، وممكن تجي بعد was/were: the castle was big."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 56,
+    "lesson_code": "7.7",
+    "instruction": "Choose the best adjective to complete the sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "interesting",
+      "why_ar": "فيلم مثير للاهتمام."
+     },
+     {
+      "n": 2,
+      "answer": "dangerous",
+      "why_ar": "الحيات حيوانات خطيرة."
+     },
+     {
+      "n": 3,
+      "answer": "expensive",
+      "why_ar": "كرهبة جديدة من طرابلس = غالية."
+     },
+     {
+      "n": 4,
+      "answer": "important",
+      "why_ar": "وظيفة الطبيب مهمة."
+     },
+     {
+      "n": 5,
+      "answer": "fantastic",
+      "why_ar": "عجبها الحُلي أكثر حاجة = رائع."
+     }
+    ],
+    "why_ar": "نختارو الصفة المناسبة: interesting، dangerous، expensive. علاش؟ لأن كل جملة تحكي على حاجة، والصفة لازم تناسبها."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l7-img1",
+    "path": "prep1/u7/images/prep1-u7-l7-cb-pic.jpg",
+    "caption_ar": "صورة سرايا طرابلس (كتاب الحصة ص59)",
+    "w": 800,
+    "h": 622,
+    "bytes": 71621
+   },
+   {
+    "id": "prep1-u7-l7-img2",
+    "path": "prep1/u7/images/prep1-u7-l7-cb-a.jpg",
+    "caption_ar": "نص يوم فاطمة بالصور (كتاب الحصة ص59)",
+    "w": 800,
+    "h": 555,
+    "bytes": 48190
+   },
+   {
+    "id": "prep1-u7-l7-img3",
+    "path": "prep1/u7/images/prep1-u7-l7-cb-b.jpg",
+    "caption_ar": "تمرين B — احلما من غير كتاب (كتاب الحصة ص59)",
+    "w": 800,
+    "h": 633,
+    "bytes": 55773
+   },
+   {
+    "id": "prep1-u7-l7-img4",
+    "path": "prep1/u7/images/prep1-u7-l7-wb-look.jpg",
+    "caption_ar": "صندوق Look! — noun / pronoun / verb (كتاب الواجب ص55)",
+    "w": 800,
+    "h": 668,
+    "bytes": 54086
+   },
+   {
+    "id": "prep1-u7-l7-img5",
+    "path": "prep1/u7/images/prep1-u7-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — جدول الأسماء والأفعال والضمائر (كتاب الواجب ص55)",
+    "w": 800,
+    "h": 1192,
+    "bytes": 89266
+   },
+   {
+    "id": "prep1-u7-l7-img6",
+    "path": "prep1/u7/images/prep1-u7-l7-wb-b.jpg",
+    "caption_ar": "تمرين B — اختار الصفة (كتاب الواجب ص56)",
+    "w": 800,
+    "h": 503,
+    "bytes": 35245
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "They ___ around the castle. (walk)",
+    "options": [
+     "walked",
+     "walks",
+     "walking"
+    ],
+    "answer": "walked",
+    "why_ar": "الماضي المنتظم + ed."
+   },
+   {
+    "q_en": "castle = ?",
+    "options": [
+     "noun",
+     "verb",
+     "pronoun"
+    ],
+    "answer": "noun",
+    "why_ar": "اسم حاجة."
+   },
+   {
+    "q_en": "they = ?",
+    "options": [
+     "noun",
+     "verb",
+     "pronoun"
+    ],
+    "answer": "pronoun",
+    "why_ar": "ضمير."
+   },
+   {
+    "q_en": "big, expensive, cold = ?",
+    "options": [
+     "adjectives",
+     "verbs",
+     "pronouns"
+    ],
+    "answer": "adjectives",
+    "why_ar": "صفات توصف."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص59.",
+   "workbook_answers — ص55."
+  ]
+ }
+}

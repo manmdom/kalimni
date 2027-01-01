@@ -1,0 +1,535 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس السابع في الوحدة 7: مقالة على الزحف الصحراوي في ليبيا، أسبابه وحلوله، مع تمارين التعريفات والأسئلة القصيرة والأضداد في واجب صفحات 84–85.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l7",
+  "order": 7,
+  "code": "7.7",
+  "title_en": "The Moving Desert",
+  "title_ar": "الزحف الصحراوي",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "90",
+    "pdf_page": "91"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "84-85",
+    "pdf_page": "85-86"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة قراية وحدة في كتاب الحصة (90) وصفحتين في الواجب (84 و85). مفتاح الأجوبة في كتاب المعلّم ص145–146."
+  },
+  "objectives_ar": [
+   "يقرا مقالة طويلة على موضوع بيئي ويستخرج منها الفكرة الرئيسية والتفاصيل",
+   "يدوّر على كلمة في المقالة من تعريف مكتوب (استخراج المعنى من السياق)",
+   "يستعمل مضارع مستمر مع still لوصف حاجة مازالت تتبدّل",
+   "يشرح أسباب الزحف الصحراوي وحلوله بكلماتو",
+   "يكتب أضداد الكلمات (disagree, disappear, female, child)",
+   "يشارك في مناقشة جماعية على حلول حماية الأرض"
+  ],
+  "vocabulary": [
+   {
+    "en": "cause",
+    "ar_ly": "سبب، يسبّب",
+    "ipa": "/kɔːz/",
+    "example": "The problem is caused by social, political, economic or natural factors.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "challenge",
+    "ar_ly": "تحدّي",
+    "ipa": "/ˈtʃælɪndʒ/",
+    "example": "This problem damages all aspects of life and is a challenge to many people across the world.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "environment",
+    "ar_ly": "البيئة",
+    "ipa": "/ɪnˈvaɪrənmənt/",
+    "example": "Deserts which move harm both the environment and the people who live there.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "expand",
+    "ar_ly": "يتوسّع، يكبر",
+    "ipa": "/ɪkˈspænd/",
+    "example": "Recent satellite pictures show that the desert is still expanding.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fertile",
+    "ar_ly": "خصيب، مليح للزرع",
+    "ipa": "/ˈfɜːtaɪl/",
+    "example": "Many fertile areas have disappeared.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "farmland",
+    "ar_ly": "أرض زراعية",
+    "ipa": "/ˈfɑːmlænd/",
+    "example": "Farmland needs to be given a rest from animals and crops.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "moving desert",
+    "ar_ly": "الزحف الصحراوي",
+    "ipa": "/ˈmuːvɪŋ ˈdezət/",
+    "example": "The moving desert is a danger from which many countries around the world suffer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rainfall",
+    "ar_ly": "نزول المطر، كمية المطر",
+    "ipa": "/ˈreɪnfɔːl/",
+    "example": "Sand storms, low rainfall, keeping too many animals, over-farming and tree cutting creates dry zones.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "suffer",
+    "ar_ly": "يعاني",
+    "ipa": "/ˈsʌfə/",
+    "example": "People in the north of Libya suffer when fertile land becomes desert.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vegetation",
+    "ar_ly": "النباتات، الغطاء النباتي",
+    "ipa": "/ˌvedʒəˈteɪʃn/",
+    "example": "Vegetation is very good for protecting the soil.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "agriculture",
+    "ar_ly": "الزراعة",
+    "ipa": "/ˈæɡrɪkʌltʃə/",
+    "example": "The fertile areas in the north of the country are extremely important for agriculture.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "irrigation",
+    "ar_ly": "الريّ",
+    "ipa": "/ˌɪrɪˈɡeɪʃn/",
+    "example": "Another solution is to build highly efficient irrigation systems.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "government",
+    "ar_ly": "الحكومة",
+    "ipa": "/ˈɡʌvənmənt/",
+    "example": "The government is looking for solutions.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "region",
+    "ar_ly": "منطقة، جهة",
+    "ipa": "/ˈriːdʒən/",
+    "example": "The Jebel Akhdar region near Benghazi is extremely important for agriculture.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "وصف حاجة تتبدّل توا: المضارع المستمر",
+    "explain_ar": "وقتاش نحكيو على حاجة مازالت تصير وتتبدّل قدام عينينا، نستعملو المضارع المستمر: «the desert is still expanding»، «People in Libya are beginning to realize how serious the problem is». كلمة still تأكّد إن الحاجة مازالت مستمرة. (ص90)"
+   },
+   {
+    "point": "المضارع البسيط للحقائق",
+    "explain_ar": "الحقائق الثابتة تجي في المضارع البسيط: «Vegetation is very good for protecting the soil»، «Ninety per cent of Libya is covered by desert»، «The problem is caused by social, political, economic or natural factors». هنا ما نستعملوش المستمر لأن الحاجة موش في وسط التبدّل. (ص90)"
+   },
+   {
+    "point": "السبب والنتيجة: caused by و Therefore",
+    "explain_ar": "باش نحكيو على السبب نقولو caused by: «The problem is caused by social, political, economic or natural factors». وباش نعطيو النتيجة بعد السبب نبداو بـ Therefore: «Therefore, one solution is to use water piped from deep underground». وكلمة However تبدّل الاتجاه: «However, recent satellite pictures show that the desert is still expanding». (ص90)"
+   },
+   {
+    "point": "الأضداد: dis- وfemale وchild",
+    "explain_ar": "بعض الأضداد تتبنى بالبادئة dis: agree يعني disagree، appear يعني disappear. وبعضها كلمة مختلفة تماماً: male يعني female، adult يعني child. هذا اللي في واجب ص85 تمرين C. (واجب ص85)"
+   },
+   {
+    "point": "الكلمات المركّبة",
+    "explain_ar": "الإنجليزية تبني كلمات مركّبة من زوز: rainfall (rain + fall)، farmland (farm + land)، over-farming (over + farming)، sand storms (sand + storms). المعنى يجي من الجزئين. (ص90)"
+   }
+  ],
+  "explain": [
+   {
+    "en": "A newspaper article about the moving desert.",
+    "ar_ly": "ص90 فيه مقالة من موقع «Environmental Awareness» على الزحف الصحراوي. المقالة تبدا بالتعريف: الصحراء اللي تتحرّك ولا تكبر خطر يعاني منو بزّاف دول، وسببه عوامل اجتماعية وسياسية واقتصادية وطبيعية. بعدها تعطي الأسباب: عواصف الرمل، قلّة المطر، تربية حيوانات كثيرة، الزرع المفرط، وقطع الشجر.",
+    "label_ar": "المقالة"
+   },
+   {
+    "en": "Why Libya matters in the article.",
+    "ar_ly": "المقالة تقول 90% من ليبيا صحراء، فالأراضي الخصبة في الشمال مهمة هلبا: منطقة الجبل الأخضر قريب بنغازي، وسهل الجفارة اللي عليها طرابلس. لازم نحميوهم. وبعدها تقول إن صور الأقمار الصناعية الحديثة تورّي إن الصحراء مازالت تتوسّع، وإن الناس في ليبيا بداو يدركو خطورة المشكلة والحكومة تدوّر على حلول.",
+    "label_ar": "ليبيا في المقالة"
+   },
+   {
+    "en": "The solutions in the article.",
+    "ar_ly": "المقالة تعطي ثلاث حلول: الأول، نباتات تغطي التراب وتحميه، فنستعملو ميّة من جوف الأرض باش نعملو واحات مصنوعة. الثاني، نساوبو شبكات ريّ فعّالة: تخلّي التراب رطب بس موش غارق، وتقطّر الميّة شوية بشوية بدل ما ترشّها. الثالث، التعليم: الخطة الوطنية للتنمية الزراعية تعلّم الناس إن الأرض الزراعية تحتاج راحة من الحيوانات والمحاصيل من وقت لوقت.",
+    "label_ar": "الحلول"
+   },
+   {
+    "en": "Answering the two questions.",
+    "ar_ly": "سؤال A فيه زوز أسئلة. الأول: الأسباب الرئيسية للزحف الصحراوي هي العواصف الرملية، قلّة المطر، تربية حيوانات كثيرة، الزرع المفرط، وقطع الشجر. الثاني: الخبر المليح هو إن فيه حلول، والحكومة تدوّر عليهم. الجواب مكتوب في كتاب المعلّم ص146.",
+    "label_ar": "أسئلة الفهم"
+   },
+   {
+    "en": "Finding words by their definitions.",
+    "ar_ly": "واجب A يعطيك تعريف وتدوّر على الكلمة في المقالة. الطريقة: اقرا التعريف، دوّر على الكلمة اللي معناها قريب، وتأكّد من الجملة اللي حوليها. مثلاً «an area of land where nothing grows» هي desert، و«the scientific word for plants and trees» هي vegetation.",
+    "label_ar": "التعريفات"
+   },
+   {
+    "en": "Discussing in groups.",
+    "ar_ly": "تمرين C يسألك على رايك: شنو يصير كان ما عملوش حاجة؟ شنو المشاكل في الخطة الوطنية؟ وشنو طرق أخرى تحمي بيها الأرض؟ مثال من كتاب المعلّم: كان ما عملوش حاجة، الأراضي الخصبة في شمال ليبيا تقدر تولّي صحراء وما نقدرش نزرعو ماكلة.",
+    "label_ar": "المناقشة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "90",
+    "audio_needed": false,
+    "instruction": "Read the article and answer these questions. 1 What are the main causes of the moving desert? 2 What is the good news?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Sand storms, low rainfall, keeping too many animals, over-farming, tree cutting.",
+      "why_ar": "المقالة تعدّد الأسباب: عواصف الرملة، قلّة المطر، تربية حيوانات هلبا، والزراعة الزايدة."
+     },
+     {
+      "n": 2,
+      "answer": "People in Libya are beginning to realize how serious the problem is, and the government is looking for solutions.",
+      "why_ar": "«People in Libya are beginning to realize how serious the problem is, and the government is looking for solutions»: الناس بداو يفهمو الخطورة، والحكومة تحوّس على حلول."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص146 (Lesson 7, A Answers).",
+    "why_ar": "المطلوب: تقرا المقالة وتجاوب. الطريقة: الأسباب في أول المقالة، والخبر الزين في آخرها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "90",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 84 and 85 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A, B, C and D on pages 84 and 85.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص84 و85. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص90 (كتاب المعلّم ص146).",
+    "why_ar": "التمرين يحوّل للواجب ص84 و85."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "90",
+    "audio_needed": false,
+    "instruction": "Discuss these questions. What do you think will happen if people don't do anything? What problems do you think there might be with the National Plan for Agricultural Development? What other ways can you think of to protect the land from growing deserts?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "If people don't do anything, the fertile areas in the north of Libya might become desert, so we would not be able to grow any food. This would be terrible.",
+      "why_ar": "لو ما دارو حتى حاجة، الأراضي الخصبة في الشمال تولّي صحرا، والناس تتفرّق."
+     },
+     {
+      "n": 2,
+      "answer": "A problem with the National Plan for Agricultural Development is that some people need to use their farmland all the time to have enough food. Or they need it for their animals. They don't have enough land to stop using it.",
+      "why_ar": "الخطة الوطنية للزراعة عندها مشكل في الميّة والتمويل، فما نجحتش كامل."
+     },
+     {
+      "n": 3,
+      "answer": "Example: plant trees and grass to hold the soil, stop cutting trees, use less water and teach children about the problem.",
+      "why_ar": "حلول ممكنة: نغرسو شجر وحشيش يمسك التراب، نوقفو قطع الشجر، وننظّمو الميّة.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "جوابين مطبوعين في كتاب المعلّم ص146 (Possible answers)، والثالث راي حرّ.",
+    "why_ar": "المطلوب: تناقش المستقبل والحلول. الطريقة: نقولو شنو ح يصير لو ما دارو حتى حاجة، وشنو الحلول."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "84",
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Find words in the article on page 90 of your Course Book that mean the same as the definitions. (1-8)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "desert",
+      "why_ar": "desert: أرض ناشفة بلا ميّة ولا نبات."
+     },
+     {
+      "n": 2,
+      "answer": "vegetation",
+      "why_ar": "vegetation: الكلمة العلمية للنبات اللي يغطّي الأرض."
+     },
+     {
+      "n": 3,
+      "answer": "agriculture",
+      "why_ar": "agriculture: صناعة الزراعة."
+     },
+     {
+      "n": 4,
+      "answer": "irrigation",
+      "why_ar": "irrigation: نظام توصيل الميّة للأرض."
+     },
+     {
+      "n": 5,
+      "answer": "challenge",
+      "why_ar": "challenge: موقف صعيب يحتاج حل."
+     },
+     {
+      "n": 6,
+      "answer": "fertile",
+      "why_ar": "fertile: أرض تقدر تنبت وتزرع."
+     },
+     {
+      "n": 7,
+      "answer": "government",
+      "why_ar": "government: الجماعة اللي تدير البلد."
+     },
+     {
+      "n": 8,
+      "answer": "region",
+      "why_ar": "region: منطقة داخل بلاد."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الثمانية مطبوعة في كتاب المعلّم ص146 (WB A Answers).",
+    "why_ar": "المطلوب: تلقى الكلمات من تعريفاتها. الطريقة: desert، vegetation، agriculture، irrigation كل وحدة عندها تعريف."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "84",
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Now write short answers to these questions. 1 List three causes of the moving desert. 2 What happens to the land when the desert moves? 3 Where in Libya is the moving desert a problem? 4 What are the best ways to stop the desert growing? List three ways.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Sand storms, low rainfall, over-farming.",
+      "why_ar": "الأسباب: عواصف الرملة، قلّة المطر، والزراعة الزايدة."
+     },
+     {
+      "n": 2,
+      "answer": "It makes the land less fertile.",
+      "why_ar": "الزراعة الزايدة تخلّي الأرض أقل خصوبة، لأنها تاخذ منها كل شي."
+     },
+     {
+      "n": 3,
+      "answer": "The fertile areas in the north, near Benghazi and Tripoli.",
+      "why_ar": "المناطق الخصبة في الشمال، قريب من بنغازي وطرابلس."
+     },
+     {
+      "n": 4,
+      "answer": "Growing vegetation, building irrigation systems, educating people.",
+      "why_ar": "الحلول: نبات، أنظمة ريّ، وتعليم الناس."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص146.",
+    "why_ar": "المطلوب: تجاوب بأجوبة قصيرة. الطريقة: الأسباب، النتيجة، المكان، والحلول."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "85",
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Write the opposite of these words. (1 agree, 2 appear, 3 male, 4 adult)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "disagree",
+      "why_ar": "عكس agree هو disagree، والبادئة dis- تقلب المعنى."
+     },
+     {
+      "n": 2,
+      "answer": "disappear",
+      "why_ar": "عكس appear هو disappear، بنفس البادئة."
+     },
+     {
+      "n": 3,
+      "answer": "female",
+      "why_ar": "عكس male هو female، وكلمة مختلفة تماماً."
+     },
+     {
+      "n": 4,
+      "answer": "child",
+      "why_ar": "عكس adult هو child، وكلمة مختلفة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص146 (WB C Answers).",
+    "why_ar": "المطلوب: تكتب عكس الكلمات. الطريقة: dis- للعكس (agree/disagree)، وكلمات مختلفة (male/female)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "85",
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the words from the box. (hunted, nets, melt, desert, wasteful, rise, litter, education)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "education",
+      "why_ar": "education: «too poor to get any education»: التعليم."
+     },
+     {
+      "n": 2,
+      "answer": "melt, rise",
+      "why_ar": "melt وrise: الجليد يذوب (melt) والميّة تطلع (rise)."
+     },
+     {
+      "n": 3,
+      "answer": "hunted",
+      "why_ar": "hunted: الحيوانات تتصيّد، والفعل hunt في الماضي hunted."
+     },
+     {
+      "n": 4,
+      "answer": "Litter",
+      "why_ar": "Litter: الزبالة في الشارع، والحرف الكبير لأنها بداية الجملة."
+     },
+     {
+      "n": 5,
+      "answer": "wasteful",
+      "why_ar": "wasteful: تخلّي النور كله مولّع، وهذا تبذير."
+     },
+     {
+      "n": 6,
+      "answer": "Nets",
+      "why_ar": "Nets: الشباك اللي يستعملوها الصيادين."
+     },
+     {
+      "n": 7,
+      "answer": "desert",
+      "why_ar": "desert: الصحرا، وهي موضوع المقالة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص146 (WB D Answers).",
+    "why_ar": "المطلوب: تكمّل الجُمل بكلمات من الصندوق. الطريقة: نقرا الجملة ونشوفو الكلمة اللي تعطي معنى."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l7-img1",
+    "path": "prep3/u7/images/prep3-u7-l7-img1.jpg",
+    "caption_ar": "صفحة 90 كاملة من كتاب الحصة: مقالة THE MOVING DESERT، سؤال الفهم A، وتمرين المناقشة C",
+    "w": 800,
+    "h": 1076,
+    "bytes": 118729
+   },
+   {
+    "id": "prep3-u7-l7-img2",
+    "path": "prep3/u7/images/prep3-u7-l7-img2.jpg",
+    "caption_ar": "صفحة 84 كاملة من كتاب الواجب: تمرين A التعريفات الثمانية وتمرين B الأسئلة القصيرة",
+    "w": 800,
+    "h": 1076,
+    "bytes": 54370
+   },
+   {
+    "id": "prep3-u7-l7-img3",
+    "path": "prep3/u7/images/prep3-u7-l7-img3.jpg",
+    "caption_ar": "صفحة 85 كاملة من كتاب الواجب: تمرين C الأضداد وتمرين D إكمال الجُمل بالكلمات من الصندوق",
+    "w": 800,
+    "h": 1076,
+    "bytes": 42157
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "90",
+   "note_ar": "نص القراية هو مقالة THE MOVING DESERT كاملة من ص90.",
+   "method_ar": "mp3 للمقالة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "The moving desert is a danger from which many countries around the world suffer. The problem is caused by social, political, economic or natural factors. Deserts which 'move' or increase in size like this harm both the environment and the people who live there.",
+    "Sand storms, low rainfall, keeping too many animals, over-farming and tree cutting creates dry zones. Many fertile areas have disappeared. This problem damages all aspects of life and is a challenge to many people across the world, especially in Africa. Ninety per cent of Libya is covered by desert, so the fertile areas in the north of the country – the Jebel Akhdar region near Benghazi, and the Jifara Plain on which Tripoli stands – are extremely important for agriculture and must be protected.",
+    "However, recent satellite pictures show that the desert is still expanding. People in Libya are beginning to realize how serious the problem is, and the government is looking for solutions.",
+    "Vegetation is very good for protecting the soil. Therefore, one solution is to use water piped from deep underground to create man-made oases. Another solution is to build highly efficient irrigation systems. These systems keep the soil wet, but not too wet, so that not all the nutrients are washed away. They work by dripping water onto the soil slowly, rather than sprinkling it.",
+    "Finally, a big factor is education. The National Plan for Agricultural Development is teaching people that, every now and then, farmland needs to be given a rest from animals and crops. That way, the soil doesn't get too dry and turn into desert."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What causes the moving desert?",
+    "options": [
+     "sand storms and low rainfall",
+     "too much rain",
+     "cold weather"
+    ],
+    "answer": "sand storms and low rainfall",
+    "why_ar": "الفقرة الثانية في ص90."
+   },
+   {
+    "q_en": "How much of Libya is covered by desert?",
+    "options": [
+     "ninety per cent",
+     "fifty per cent",
+     "ten per cent"
+    ],
+    "answer": "ninety per cent",
+    "why_ar": "ص90: Ninety per cent of Libya is covered by desert."
+   },
+   {
+    "q_en": "Where are Libya's fertile areas?",
+    "options": [
+     "in the north",
+     "in the south",
+     "in the east only"
+    ],
+    "answer": "in the north",
+    "why_ar": "ص90: الجبل الأخضر قريب بنغازي وسهل الجفارة اللي عليها طرابلس."
+   },
+   {
+    "q_en": "Why are drip irrigation systems good?",
+    "options": [
+     "they keep the soil wet but not too wet",
+     "they use sea water",
+     "they are cheap"
+    ],
+    "answer": "they keep the soil wet but not too wet",
+    "why_ar": "ص90: so that not all the nutrients are washed away."
+   },
+   {
+    "q_en": "What is the opposite of 'agree'?",
+    "options": [
+     "disagree",
+     "appear",
+     "adult"
+    ],
+    "answer": "disagree",
+    "why_ar": "واجب ص85 تمرين C."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "جواب السؤال الثالث في تمرين المناقشة C موش مطبوع في كتاب المعلّم؛ عطيناه كنموذج من الكاتب وعلّمناه example. باقي الأجوبة كلها من مفتاح ص146."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: المقالة، ليبيا في المقالة، الحلول، أسئلة الفهم، التعريفات، والمناقشة.",
+   "نصّ المقالة الكامل للصوت في reading_audio."
+  ]
+ }
+}

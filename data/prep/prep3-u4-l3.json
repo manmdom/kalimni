@@ -1,0 +1,374 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 4 (Fun with English 1، وحدة مراجعة) — الدرس 4.3 (Speaking). المصدر: كتاب الحصة ص52، كتاب الواجب ص47، وكتاب المعلّم ص83–84 مع نصي السماع 28 و29. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "متعة الإنجليزي 1: مراجعة الوحدات 1–3",
+  "course_book_pages": [
+   48,
+   53
+  ],
+  "workbook_pages": [
+   44,
+   50
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u4-l3",
+  "order": 3,
+  "code": "4.3",
+  "title_en": "Speaking",
+  "title_ar": "الكلام (المحادثة)",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "52",
+    "pdf_page": "53"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "47",
+    "pdf_page": "48"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. نصا السماع 28 و29 مطبوعان في كتاب المعلّم ص84."
+  },
+  "objectives_ar": [
+   "يقرا جُمل ومحادثات قصيرة بصوت واضح وبمجموعات مش كلمة كلمة",
+   "يفرّق بين نغمة سؤال بكلمة سؤال (الصوت ينزل) وسؤال عادي (الصوت يطلع)",
+   "يعرف وين التشديد في الجُملة",
+   "يحضّر عرض قصير على الرياضة في حياتو بالملاحظات ويعرضو قدام المجموعة"
+  ],
+  "vocabulary": [
+   {
+    "en": "presentation",
+    "ar_ly": "عرض (تقديم قدام الناس)",
+    "ipa": "/ˌpreznˈteɪʃn/",
+    "example": "Prepare a presentation about the importance of sports and exercise in your life.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "practise",
+    "ar_ly": "يتدرّب",
+    "ipa": "/ˈpræktɪs/",
+    "example": "You will only improve your speaking if you practise.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "pronunciation",
+    "ar_ly": "النطق",
+    "ipa": "/prəˌnʌnsiˈeɪʃn/",
+    "example": "Try to pronounce words as you have heard them, so your pronunciation gets better.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beginners",
+    "ar_ly": "مبتدئين",
+    "ipa": "/bɪˈɡɪnəz/",
+    "example": "The beginners' class is at ten o'clock on Saturday morning.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "swimming lesson",
+    "ar_ly": "حصة سباحة",
+    "ipa": "/ˈswɪmɪŋ ˈlesn/",
+    "example": "When do you have swimming lessons?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "awful",
+    "ar_ly": "مزرّي / فظيع",
+    "ipa": "/ˈɔːfl/",
+    "example": "I feel awful and I have a headache.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "doctor",
+    "ar_ly": "طبيب",
+    "ipa": "/ˈdɒktə(r)/",
+    "example": "Have you been to the doctor?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "voice",
+    "ar_ly": "الصوت",
+    "ipa": "/vɔɪs/",
+    "example": "When you ask questions beginning with question words, your voice goes down at the end.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "phrase",
+    "ar_ly": "عبارة (مجموعة كلمات)",
+    "ipa": "/freɪz/",
+    "example": "Say the words in phrases, not one word at a time.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "group",
+    "ar_ly": "مجموعة",
+    "ipa": "/ɡruːp/",
+    "example": "In groups, prepare a presentation about the importance of sports.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "نغمة السؤال: الصوت ينزل ولا يطلع",
+    "explain_ar": "إذا السؤال يبدا بكلمة سؤال (What, Why, Who, When, How, Which) الصوت ينزل في آخر السؤال. وإذا السؤال جوابو نعم ولا لا (Can I help you? Are you good at swimming?) الصوت يطلع في الآخر."
+   },
+   {
+    "point": "التشديد في الجُملة",
+    "explain_ar": "ما كل كلمة تتقرا بنفس القوة. الكلمات المهمة (المعنى) تتشدّد، والكلمات الصغيرة (a, the, to) تمرّ خفيفة. في التمرين C الكلمات المشدّدة تحتها خط."
+   },
+   {
+    "point": "نقرا في مجموعات مش كلمة كلمة",
+    "explain_ar": "«We say words in groups»: نقرا الجُملة كتل واحدة، وعينك تكون على الكلمة اللي جاية. القراية كلمة كلمة تخلّي الكلام يتقطّع وما يتفهمش."
+   },
+   {
+    "point": "صيغة السؤال بWhen do you ...?",
+    "explain_ar": "للسؤال على الوقت: When do you have swimming lessons? والجواب: The beginners' class is at ten o'clock on Saturday morning. نستعملو do مع الفعل العادي وis مع الوقت."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Remember! Practice makes perfect. You will only improve your speaking if you practise.",
+    "ar_ly": "افتكر! التمرين هو اللي يخليك تتقن. ما تتحسّنش في الكلام إلا إذا تدرّبت.",
+    "label_ar": "التذكير — التمرين"
+   },
+   {
+    "en": "Tip 1: Practise speaking by reading. You want someone to hear you, so always speak clearly. Try to pronounce words as you have heard them on the audio.",
+    "ar_ly": "النصيحة 1: تدرّب على الكلام بالقراية. انت تحب حد يسمعك، فتكلم دايماً بوضوح. وانطق الكلمات كيما سمعتها في الصوت.",
+    "label_ar": "النصيحة 1 — اقرا بصوت"
+   },
+   {
+    "en": "Tip 2: Asking questions. When you ask questions beginning with question words, your voice goes down at the end. When you ask other questions, your voice goes up at the end.",
+    "ar_ly": "النصيحة 2: السؤال. سؤال يبدا بكلمة سؤال: صوتك ينزل في الآخر. سؤال عادي جوابو نعم ولا لا: صوتك يطلع في الآخر.",
+    "label_ar": "النصيحة 2 — نغمة السؤال"
+   },
+   {
+    "en": "How are you? You look tired. - I feel awful and I have a headache. - Have you been to the doctor? - No. I'll go this afternoon.",
+    "ar_ly": "كيف حالك؟ شكلك تعبان. - حاسس روحي خايب وعندي وجيعة في الراس. - مشيت للطبيب؟ - لا، نمشي هالعشية.",
+    "label_ar": "المحادثة 1"
+   },
+   {
+    "en": "Can I help you? - When do you have swimming lessons? - Are you good at swimming? - No. I'm a beginner. - The beginners' class is at ten o'clock on Saturday morning.",
+    "ar_ly": "نقدر نعاونك؟ - وقتاش عندك حصص السباحة؟ - انت مليح في السباحة؟ - لا، أنا مبتدئ. - حصة المبتدئين الساعة عشرة صباح السبت.",
+    "label_ar": "المحادثة 2"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "52",
+    "audio_needed": false,
+    "instruction": "Study the information blog about improving your speaking. Discuss why each tip is useful.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Tip 1: Practise speaking by reading. Speak clearly, pronounce words as you heard them, and don't stop after each word.",
+      "why_ar": "التلميح الأول: اقرا بصوت عالي باش تتدرّب على النطق. تنطق الكلمات بوضوح وتوقف في المكان الصح."
+     },
+     {
+      "n": 2,
+      "answer": "Tip 2: Asking questions. Question-word questions go down at the end; other questions go up.",
+      "why_ar": "التلميح الثاني: النغمة تفرّق بين السؤال والخبر. سؤال بأداة استفهام ينزل في الآخر، وسؤال yes/no يطلع."
+     }
+    ],
+    "verify_note_ar": "النصيحتان مطبوعتان كاملتين في كتاب الحصة ص52.",
+    "why_ar": "المطلوب: تقرا تلميحات الكلام. الطريقة: القراية بصوت عالي تدرّب النطق، والنغمة تفرّق بين السؤال والخبر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "52",
+    "audio_needed": true,
+    "instruction": "Listen, then read these sentences aloud.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It's very hot today.",
+      "why_ar": "جملة قصيرة، والتشديد على very وhot، لأنهم الكلمات اللي فيها المعنى."
+     },
+     {
+      "n": 2,
+      "answer": "It was very hot and windy yesterday.",
+      "why_ar": "نفس النغمة مع was والصفة الجديدة windy: الكلمات المهمة تتشدّد، والباقي يمشي خفيف."
+     },
+     {
+      "n": 3,
+      "answer": "It was very hot and windy when we went to the beach last weekend.",
+      "why_ar": "جملة أطول: تتقرا في مجموعات، مش كلمة كلمة. الوقفة تجي بعد hot and windy، وبعد beach."
+     }
+    ],
+    "verify_note_ar": "الجُمل الثلاث مطبوعة في ص52 ونص السماع 28 في كتاب المعلّم ص84.",
+    "why_ar": "المطلوب: تسمع وتقرا الجُمل بصوت عالي. الطريقة: نركّزو على الكلمات المهمة والنغمة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "52",
+    "audio_needed": true,
+    "instruction": "Listen to these conversations. Then read them aloud.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "How are you? You look tired. - I feel awful and I have a headache. - Have you been to the doctor? - No. I'll go this afternoon.",
+      "why_ar": "سؤال عادي: الصوت يطلع في الآخر. والخبر (I feel awful) ينزل. هكّا السامع يعرف يسأل ولا يجاوب."
+     },
+     {
+      "n": 2,
+      "answer": "Can I help you? - When do you have swimming lessons? - Are you good at swimming? - No. I'm a beginner. - The beginners' class is at ten o'clock on Saturday morning.",
+      "why_ar": "سؤال بـWhen: الصوت ينزل في الآخر. وسؤال Are you...؟ يطلع، لأنه سؤال yes/no."
+     }
+    ],
+    "verify_note_ar": "المحادثتان مطبوعتان في ص52 والنص كامل في كتاب المعلّم ص84.",
+    "why_ar": "المطلوب: تقرا المحادثات بصوت عالي. الطريقة: سؤال yes/no يطلع في الآخر، وسؤال When ينزل."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "52",
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 47 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A on page 47.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص47. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص47."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "47",
+    "lesson_code": "4.3",
+    "audio_needed": false,
+    "instruction": "In groups, prepare a presentation about the importance of sports and exercise in your life. Use notes to prepare your presentation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example notes: sports in my life - football twice a week - walk to school - feel fit and happy - sleep better.",
+      "why_ar": "الملاحظات كلمات قصيرة واختصارات (football twice a week، walk to school)، مش جُمل كاملة، لأنها للاستعمال السريع."
+     },
+     {
+      "n": 2,
+      "answer": "Example presentation: Sports are very important in my life. I play football twice a week with my friends, and I walk to school every day. When I do exercise I feel fit and happy, and I sleep better at night. I think everybody should do some sport every day.",
+      "why_ar": "العرض يبدا بجملة تقول الفكرة، وبعدها التفاصيل من الملاحظات، وآخر جملة تختم. هذا مثال، والجواب الجماعي حرّ."
+     }
+    ],
+    "verify_note_ar": "تمرين حر (عرض شفهي) — كتاب المعلّم ص84 يقول الطالب يحضّر نقاط قليلة ويعرض. الجواب هنا مثال.",
+    "why_ar": "المطلوب: تحضّر عرض على الرياضة. الطريقة: ملاحظات قصيرة في الأول، وبعدها عرض بجُمل كاملة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u4-l3-img1",
+    "path": "prep3/u4/images/prep3-u4-l3-img1.jpg",
+    "caption_ar": "صفحة 52 كاملة من كتاب الحصة: نصائح الكلام والجُمل الثلاث والمحادثتان القصيرتان",
+    "w": 800,
+    "h": 1070,
+    "bytes": 92218
+   },
+   {
+    "id": "prep3-u4-l3-img2",
+    "path": "prep3/u4/images/prep3-u4-l3-img2.jpg",
+    "caption_ar": "صفحة 47 من كتاب الواجب: النصوص الثلاثة وتمرين A (العرض الشفهي في مجموعات)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 87915
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "52",
+   "note_ar": "الدرس كلام وسماع، ما فيهش نص قراءة طويل. الصوت المطلوب: الجُمل الثلاث (28) والمحادثتان القصيرتان (29).",
+   "method_ar": "mp3 للجُمل ولمحادثات القراية بصوت عالي، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "In a question beginning with 'When', your voice goes ...",
+    "options": [
+     "down at the end",
+     "up at the end",
+     "louder"
+    ],
+    "answer": "down at the end",
+    "why_ar": "نصيحة 2 في ص52."
+   },
+   {
+    "q_en": "In 'Are you good at swimming?', your voice goes ...",
+    "options": [
+     "up at the end",
+     "down at the end",
+     "quiet"
+    ],
+    "answer": "up at the end",
+    "why_ar": "سؤال جوابو نعم ولا لا — الصوت يطلع."
+   },
+   {
+    "q_en": "'I feel awful' means ...",
+    "options": [
+     "I feel very bad",
+     "I feel happy",
+     "I feel hungry"
+    ],
+    "answer": "I feel very bad",
+    "why_ar": "awful = حالة تعبانة هلبا."
+   },
+   {
+    "q_en": "When do you have swimming lessons? - ...",
+    "options": [
+     "At ten o'clock on Saturday morning",
+     "I'm a beginner",
+     "No, I can't swim"
+    ],
+    "answer": "At ten o'clock on Saturday morning",
+    "why_ar": "من المحادثة 2 في ص52."
+   },
+   {
+    "q_en": "When you read aloud, you should ...",
+    "options": [
+     "speak clearly and say words in groups",
+     "stop after every word",
+     "read very fast"
+    ],
+    "answer": "speak clearly and say words in groups",
+    "why_ar": "نصيحة 1 في ص52."
+   },
+   {
+    "q_en": "To prepare a presentation, you first ...",
+    "options": [
+     "write short notes",
+     "write the whole speech",
+     "memorise the book"
+    ],
+    "answer": "write short notes",
+    "why_ar": "من تمرين الواجب A ص47 وإرشاد كتاب المعلّم ص84."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين الواجب A عرض شفهي حر — الجواب مثال، وما فيهش جواب واحد صحيح.",
+    "أجوبة السماع 28 و29 من كتاب المعلّم ص84، والتحقّق من الصوت نفسه ما صارش."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصائح الكلام ومن نصوص السماع 28 و29.",
+   "أمثلة المفردات من ص52 ومن تمرين الواجب ص47.",
+   "مثال العرض الشفهي مكتوب من الكاتب على نمط إرشاد كتاب المعلّم ص84."
+  ]
+ }
+}

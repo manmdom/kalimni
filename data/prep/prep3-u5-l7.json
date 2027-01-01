@@ -1,0 +1,476 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.7 (On the Phone). المصدر: كتاب الحصة ص64، كتاب الواجب ص59، ومفتاح كتاب المعلّم ص103–105 مع نصّي السماع 31 و32. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l7",
+  "order": 7,
+  "code": "5.7",
+  "title_en": "On the Phone",
+  "title_ar": "في التلفون",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "64",
+    "pdf_page": "65"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "59",
+    "pdf_page": "60"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة وصفحة وحدة في الواجب. نصّي السماع 31 (أنس والمستوصف) و32 (النسخة المحسّنة) في كتاب المعلّم ص103–104."
+  },
+  "objectives_ar": [
+   "يقرا نصائح مدوّنة Speak up! ويعرف شنو يدير وشنو ما يديرش في مكالمة مهمة",
+   "يسمع مكالمة ويحلّل غلطات المتكلّم: ما عرّفش بنفسو، ما قالش علاش يعيّط، ما كانش عارف شنو يقول، ما تكلّمش بوضوح",
+   "يستعمل الأمر المؤكَّد بـdo والأمر المنفي بـDon't",
+   "يستعمل الطلب المؤدّب: Could you repeat that, please? / Can you spell that, please?",
+   "يعمل حوار تلفوني قصير مع صحابو حسب نصائح الدرس"
+  ],
+  "vocabulary": [
+   {
+    "en": "speak up",
+    "ar_ly": "ارفع صوتك، تكلّم بصوت مسموع",
+    "ipa": "/spiːk ʌp/",
+    "example": "The blog is called Speak up!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "waste time",
+    "ar_ly": "تضيّع وقت",
+    "ipa": "/weɪst taɪm/",
+    "example": "Don't waste time trying to think of things as you speak.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clearly",
+    "ar_ly": "بوضوح",
+    "ipa": "/ˈklɪəli/",
+    "example": "Do speak slowly and clearly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ring",
+    "ar_ly": "يعيّط، يتلفن (فعل)",
+    "ipa": "/rɪŋ/",
+    "example": "He rings the medical centre to make an appointment.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "appointment",
+    "ar_ly": "موعد",
+    "ipa": "/əˈpɔɪntmənt/",
+    "example": "I'd like to make an appointment, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "introduce",
+    "ar_ly": "يعرّف بنفسو",
+    "ipa": "/ˌɪntrəˈdjuːs/",
+    "example": "Do introduce yourself.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "polite",
+    "ar_ly": "مؤدب",
+    "ipa": "/pəˈlaɪt/",
+    "example": "It is not polite to wait for the other person to ask who you are.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "repeat",
+    "ar_ly": "يعاود، يقول مرة ثانية",
+    "ipa": "/rɪˈpiːt/",
+    "example": "I'm sorry. Could you repeat that, please?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spell",
+    "ar_ly": "يتهجّى الحروف",
+    "ipa": "/spel/",
+    "example": "Can you spell that, please?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "receptionist",
+    "ar_ly": "موظّف الاستقبال",
+    "ipa": "/rɪˈsepʃ(ə)nɪst/",
+    "example": "The receptionist answered the phone at the medical centre.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stomach ache",
+    "ar_ly": "وجع بطن",
+    "ipa": "/ˈstʌmək eɪk/",
+    "example": "Anas has a stomach ache.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "nervous",
+    "ar_ly": "متوتّر، خايف",
+    "ipa": "/ˈnɜːvəs/",
+    "example": "Don't speak too fast even if you are nervous.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأمر المؤكَّد بـdo",
+    "explain_ar": "«Do introduce yourself» و«Do speak slowly and clearly» — do قبل الفعل في الأمر تقوّي الطلب وتخلّيه تأكيد. الجملة تنفع بلا do، لكن do تخلّيها أقوى (كتاب المعلّم ص103)."
+   },
+   {
+    "point": "الأمر المنفي بـDon't",
+    "explain_ar": "«Don't wait for the other person to ask who you are» و«Don't speak too fast» — النفي في الأمر دايماً Don't + الفعل في المصدر."
+   },
+   {
+    "point": "الطلب المؤدّب: Could you ...? / Can you ...?",
+    "explain_ar": "«Could you repeat that, please?» و«Can you spell that, please?» — نستعملو Could you وCan you باش نطلبو حاجة بأدب، وplease تزيد تأدّب."
+   },
+   {
+    "point": "التعريف بالنفس في التلفون",
+    "explain_ar": "في التلفون ما تشوفش اللي قدامك، فعرّف بنفسك: «Anas Abdullah here» ولا «Anas Abdullah speaking». ما تستنّاش اللي قدامك يسألك شكون أنت."
+   },
+   {
+    "point": "I'd like to + مصدر",
+    "explain_ar": "«I'd like to make an appointment, please» — I'd like to تعني «نحبّ»، وهي أأدب من I want. بعد to الفعل في المصدر."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Speak up! by Sawsan Ayad, Grade 8",
+    "ar_ly": "مدوّنة اسمها Speak up! كتبتها سوسن أياد، صف ثامن.",
+    "label_ar": "العنوان"
+   },
+   {
+    "en": "Do introduce yourself. Always say who you are. / Don't wait for the other person to ask who you are. It is not polite.",
+    "ar_ly": "عرّف بنفسك، وقول دايماً شكون أنت. وما تستنّاش اللي قدامك يسألك شكون أنت، هالشي مش مؤدّب.",
+    "label_ar": "النصيحة 1 — عرّف بنفسك"
+   },
+   {
+    "en": "Do say why you are calling. / Don't start before the other person knows what your call is about.",
+    "ar_ly": "قول علاش تعيّط. وما تبداش تحكي قبل ما اللي قدامك يفهم على شنو المكالمة.",
+    "label_ar": "النصيحة 2 — قول علاش تعيّط"
+   },
+   {
+    "en": "Do think about what you want to say before you make the call. / Don't waste time trying to think of things as you speak.",
+    "ar_ly": "فكّر شنو تحبّ تقول قبل ما تعيّط. وما تضيّعش الوقت وأنت تفكّر وقت اللي قاعد تحكي.",
+    "label_ar": "النصيحة 3 — فكّر قبل"
+   },
+   {
+    "en": "Do speak slowly and clearly. Remember that the other person can't see you. / Don't speak too fast even if you are nervous.",
+    "ar_ly": "تكلّم بالشوية وبوضوح، وتفكّر إن اللي قدامك ما يشوفكش. وما تحكيش بسرعة حتى إذا كنت متوتّر.",
+    "label_ar": "النصيحة 4 — تكلّم بوضوح"
+   },
+   {
+    "en": "Some things you can say: Anas Abdullah here. / Anas Abdullah speaking. / I'd like to make an appointment, please. Some things you can hear: I'm sorry. Could you repeat that, please? / Can you spell that, please?",
+    "ar_ly": "عبارات تقولها: أنس عبد الله معاك، أنس عبد الله يتكلّم، نحبّ ناخذ موعد لو سمحت. وعبارات تسمعها: سامحني، تعاود لو سمحت؟ / تتهجّى الحروف لو سمحت؟",
+    "label_ar": "عبارات مفيدة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "64",
+    "audio_needed": false,
+    "instruction": "Talk about some of the things to do and not to do when you are making an important phone call.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Things to do: introduce yourself, say why you are calling, think about what you want to say, and speak slowly and clearly.",
+      "why_ar": "الأشياء اللي نديروها: نعرّفو بروحنا، نقولو علاش نتصّلوا، نفكّرو في اللي باش نقولو، ونتكلّمو ببطء ووضوح."
+     },
+     {
+      "n": 2,
+      "answer": "Things not to do: don't wait for the other person to ask who you are, don't start before they know what the call is about, don't waste time thinking while you speak, and don't speak too fast.",
+      "why_ar": "كل نصيحة في المدوّنة عندها النقيض متاعها: أربع Do وأربع Don't."
+     }
+    ],
+    "verify_note_ar": "تمرين نقاش قبل القراية؛ كتاب المعلّم ص103 يقول خلّي الطلبة يقولوا أفكارهم بالأول وبعدين يقارنوها بالمدوّنة.",
+    "why_ar": "المطلوب: تصنّف الأشياء اللي نديروها واللي ما نديروهاش في التلفون. الطريقة: نقرا المدوّنة ونقسّموها لقائمتين."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "64",
+    "audio_needed": false,
+    "instruction": "Now read these pieces of advice. How many did you talk about?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Four pieces of advice: 1 Say your name. 2 Say why you're calling. 3 Know what you want to say. 4 Speak slowly and clearly.",
+      "why_ar": "المدوّنة فيها أربع نصائح: قول اسمك، قول علاش تتصّل، عرف اللي باش تقولو، وتكلّم ببطء ووضوح."
+     }
+    ],
+    "verify_note_ar": "الجواب مطبوع في كتاب المعلّم ص103: أربع نقاط، كل وحدة عندها صيغة إيجابية وسلبية.",
+    "why_ar": "المطلوب: تقرا النصايح وتقول قدّاش تكلّمت عليهم. الطريقة: نقارنو النصايح باللي قلناه."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "64",
+    "audio_needed": true,
+    "instruction": "Anas has a stomach ache. He needs to see a doctor. He rings the medical centre to make an appointment. Listen to Anas on the phone and look at Sawsan's advice. What does he do wrong?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He didn't give his name.",
+      "why_ar": "أنس بدا بـ«Ahhh, my stomach» بلا ما يعرّف بروحو، والموظفة ما عرفتش شكون هو."
+     },
+     {
+      "n": 2,
+      "answer": "He didn't say why he was calling.",
+      "why_ar": "ما قالش إنو يحبّ موعد من الطبيب، فحتى هي ما فهمتش شنو يبي."
+     },
+     {
+      "n": 3,
+      "answer": "He didn't know what he wanted to say, for example when his stomach ache started or when he could come for an appointment.",
+      "why_ar": "قال «For days now. I can't remember»: ما كانش عارف شنو يقول بالضبط، وهذا يربك الموظفة."
+     },
+     {
+      "n": 4,
+      "answer": "He didn't speak slowly or clearly, so the receptionist couldn't hear his name.",
+      "why_ar": "اضطرت تقولو «I'm sorry. Could you repeat that?» لأنه ما تكلّمش ببطء ووضوح."
+     }
+    ],
+    "verify_note_ar": "الأربع نقط مطبوعة في كتاب المعلّم ص104، ونص السماع 31 كامل في ص103.",
+    "why_ar": "المطلوب: تلقى غلطات أنس في المكالمة. الطريقة: نقارنو مكالمتو بالنصايح الأربعة (الاسم، السبب، التحضير، الوضوح)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "64",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on page 59 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to C on page 59.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص59. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص59."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "59",
+    "lesson_code": "5.7",
+    "audio_needed": true,
+    "instruction": "Listen and answer the questions. Write notes. 1 What is Anas's family name? 2 What does he want to do? 3 What is wrong with him? 4 How long has he been ill? 5 When will he see a doctor?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Abdullah",
+      "why_ar": "«My name's Anas Abdullah»: اسم عايلة أنس هو Abdullah."
+     },
+     {
+      "n": 2,
+      "answer": "book an appointment",
+      "why_ar": "«I need to book an appointment»: يبي يحجز موعد."
+     },
+     {
+      "n": 3,
+      "answer": "a stomach ache",
+      "why_ar": "«I have a stomach ache»: وجع في البطن."
+     },
+     {
+      "n": 4,
+      "answer": "three days",
+      "why_ar": "«Um, around three days now»: ثلاثة أيام."
+     },
+     {
+      "n": 5,
+      "answer": "4.30",
+      "why_ar": "«I have an appointment at 4.30»: الساعة 4:30."
+     }
+    ],
+    "verify_note_ar": "الخمس أجوبة مطبوعة في كتاب المعلّم ص104 (Answers 1–5)، ونص السماع 32 كامل في نفس الصفحة.",
+    "why_ar": "المطلوب: تسمع وتكتب ملاحظات. الطريقة: الاسم الكامل، سبب المكالمة، المشكل، المدة، والوقت."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "59",
+    "lesson_code": "5.7",
+    "audio_needed": false,
+    "instruction": "Have a telephone conversation. Choose one of the topics below, or choose one of your own. 1 You saw a dress or a T-shirt in a shop. Find out if they still have it and how much it is. 2 You are interested in learning how to play tennis. Find out if your friend wants to learn, too. 3 You have found a wallet. It has an ID card inside. 4 You were not in school today. Find out if there is any English homework to do.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example conversation (topic: hiring a canoe): Receptionist: Treeford Boating Club. How can I help you? Matthew: Oh, hello there. I'd like to ask about hiring a canoe, please. Tomorrow afternoon, if possible. Receptionist: OK. Who's speaking, please? Matthew: My name is Matthew Gregory. Receptionist: Could you spell that, please? Matthew: Yes, of course. G-R-E-G-O-R-Y. Receptionist: Thank you. And what is your address? Matthew: 76 Riverside Gardens, TR4 4TK. Receptionist: And your phone number? Matthew: 07912 721033. Receptionist: OK, so you'd like a canoe tomorrow at 2 p.m. for two hours. Matthew: Yes, that's right. Thank you very much.",
+      "why_ar": "حوار محتمل مطبوع في كتاب المعلّم: تحية، سبب المكالمة، تفاصيل، وشكر في الآخر.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين حوار حرّ؛ كتاب المعلّم ص104–105 يعطي حوار محتمل واحد كمثال. الطالب يختار موضوع من الأربعة ولا موضوع من عندو ويتبع نصائح ص64.",
+    "why_ar": "المطلوب: تدير مكالمة. الطريقة: تحية، تعريف بالنفس، سبب المكالمة، والتفاصيل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "59",
+    "lesson_code": "5.7",
+    "audio_needed": false,
+    "instruction": "The lines in this text message are in the wrong order. Put them in the right order. a works in his father's shop then. If b will be able to come. c practice on Wednesdays because he d we can practise on Thursdays, he e Fareed says he can't come to team",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "e",
+      "why_ar": "«Fareed says he can't come t...»: أول رسالة تقول منو ما يجيش، وهي البداية."
+     },
+     {
+      "n": 2,
+      "answer": "c",
+      "why_ar": "بعدها السبب: «practice on Wednesdays beca...»، لأنه مرتبط باللي قبلها."
+     },
+     {
+      "n": 3,
+      "answer": "a",
+      "why_ar": "«works in his father's shop»: سبب زايد، يجي بعد السبب الأول."
+     },
+     {
+      "n": 4,
+      "answer": "d",
+      "why_ar": "«we can practise on Thursday»: الاقتراح بعد الأسباب."
+     },
+     {
+      "n": 5,
+      "answer": "b",
+      "why_ar": "«will be able to come»: آخر جزء، لأنه يجاوب على الاقتراح."
+     }
+    ],
+    "verify_note_ar": "الترتيب في كتاب المعلّم ص105: 1 e 2 c 3 a 4 d 5 b، والجملة الكاملة: Fareed says he can't come to team practice on Wednesdays because he works in his father's shop then. If we can practise on Thursdays, he will be able to come.",
+    "why_ar": "المطلوب: ترتّب رسالة نصية. الطريقة: نلقاو البداية (الخبر)، وبعدها الأسباب، وبعدها الاقتراح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l7-img1",
+    "path": "prep3/u5/images/prep3-u5-l7-img1.jpg",
+    "caption_ar": "صفحة 64 كاملة من كتاب الحصة: تمرين A، مدوّنة Speak up! بثماني نصائح، تمرين C وعبارات التلفون",
+    "w": 800,
+    "h": 1070,
+    "bytes": 90689
+   },
+   {
+    "id": "prep3-u5-l7-img3",
+    "path": "prep3/u5/images/prep3-u5-l7-img3.jpg",
+    "caption_ar": "مدوّنة Speak up! مكبّرة: أربع نصائح Do وأربع Don't مع الصور",
+    "w": 800,
+    "h": 496,
+    "bytes": 52216
+   },
+   {
+    "id": "prep3-u5-l7-img2",
+    "path": "prep3/u5/images/prep3-u5-l7-img2.jpg",
+    "caption_ar": "صفحة 59 من كتاب الواجب: تمرين A أسئلة السماع الخمسة، تمرين B مواضيع الحوار، وتمرين C ترتيب الرسالة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 71486
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "64",
+   "note_ar": "نص القراية هو مدوّنة Speak up! (أربع نصائح، كل وحدة بـDo وDon't). والصوت المطلوب: السماع 31 (مكالمة أنس الأولى) والسماع 32 (النسخة المحسّنة).",
+   "method_ar": "mp3 للمدوّنة + mp3 للسماع 31 و32، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Speak up! by Sawsan Ayad, Grade 8",
+    "Do introduce yourself. Always say who you are.",
+    "Don't wait for the other person to ask who you are. It is not polite.",
+    "Do say why you are calling.",
+    "Don't start before the other person knows what your call is about.",
+    "Do think about what you want to say before you make the call.",
+    "Don't waste time trying to think of things as you speak.",
+    "Do speak slowly and clearly. Remember that the other person can't see you.",
+    "Don't speak too fast even if you are nervous."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "How many pieces of advice are there in Sawsan's blog?",
+    "options": [
+     "Four",
+     "Two",
+     "Six"
+    ],
+    "answer": "Four",
+    "why_ar": "أربع نصائح، كل وحدة بـDo وDon't (كتاب المعلّم ص103)."
+   },
+   {
+    "q_en": "What should you do first in an important phone call?",
+    "options": [
+     "Introduce yourself",
+     "Ask for the price",
+     "Say goodbye"
+    ],
+    "answer": "Introduce yourself",
+    "why_ar": "«Do introduce yourself. Always say who you are»."
+   },
+   {
+    "q_en": "What did Anas do wrong at the start of the call?",
+    "options": [
+     "He didn't give his name.",
+     "He spoke too slowly.",
+     "He called the wrong number."
+    ],
+    "answer": "He didn't give his name.",
+    "why_ar": "الموظّف سألو «Who's speaking, please?» (كتاب المعلّم ص104)."
+   },
+   {
+    "q_en": "When is Anas's appointment?",
+    "options": [
+     "at 4.30",
+     "at 4.00",
+     "at 3.30"
+    ],
+    "answer": "at 4.30",
+    "why_ar": "«I have an appointment at 4.30» (السماع 32)."
+   },
+   {
+    "q_en": "'Do speak slowly and clearly.' The word do here ...",
+    "options": [
+     "makes the advice stronger",
+     "makes it a question",
+     "makes it negative"
+    ],
+    "answer": "makes the advice stronger",
+    "why_ar": "do في الأمر للتأكيد (كتاب المعلّم ص103)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "حوار تمرين الواجب B مثال واحد فقط من كتاب المعلّم ص104–105؛ الطالب يختار موضوعو.",
+    "نص السماع 31 و32 مأخوذين من كتاب المعلّم، والصوت نفسه ما سمعناهش.",
+    "نطق TR4 4TK و07912 721033 مكتوب كيما في المفتاح بلا تفصيل.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من مدوّنة ص64 ومن نصّي السماع.",
+   "شرح do للتأكيد من ملاحظة كتاب المعلّم ص103.",
+   "أمثلة المفردات من المدوّنة ومن نص السماع 31."
+  ]
+ }
+}

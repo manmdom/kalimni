@@ -1,0 +1,549 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.5 (London 2012). المصدر: كتاب الحصة ص40–41، كتاب الواجب ص36–37، ومفتاح كتاب المعلّم ص68–69. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l5",
+  "order": 5,
+  "code": "3.5",
+  "title_en": "London 2012",
+  "title_ar": "أولمبياد لندن 2012",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "40-41",
+    "pdf_page": "41-42"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "36-37",
+    "pdf_page": "37-38"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. خمسة نصوص قصيرة على الأولمبياد."
+  },
+  "objectives_ar": [
+   "يقرا خمسة نصوص قصيرة ويطلّع منها معلومات محدّدة بسرعة",
+   "يفهم كلمات الأولمبياد: medal، gold، silver، bronze، final، competitor، record",
+   "يجاوب على أسئلة فهم بالاختيار من متعدّد",
+   "يصنّف الرياضات حسب الفعل: hit / kick / throw / run / jump",
+   "يكتب أسئلة على النصوص ويسأل زميلو",
+   "يقرا السنين والأرقام العشرية والأوزان بالإنجليزي (9.63 = nine point six three)"
+  ],
+  "vocabulary": [
+   {
+    "en": "Olympic Games",
+    "ar_ly": "الألعاب الأولمبية",
+    "ipa": "/əˈlɪmpɪk ɡeɪmz/",
+    "example": "Every country sent a competitor to the Olympic Games.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boxing",
+    "ar_ly": "ملاكمة",
+    "ipa": "/ˈbɒksɪŋ/",
+    "example": "Women's boxing was included for the first time.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "competitor",
+    "ar_ly": "متبارّي / لاعب مشارك",
+    "ipa": "/kəmˈpetɪtə(r)/",
+    "example": "Every country sent a female competitor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "medal",
+    "ar_ly": "ميدالية",
+    "ipa": "/ˈmedl/",
+    "example": "They won four gold medals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "gold",
+    "ar_ly": "ذهبي / ذهبية",
+    "ipa": "/ɡəʊld/",
+    "example": "Usain Bolt won three of the four gold medals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "silver",
+    "ar_ly": "فضي / فضية",
+    "ipa": "/ˈsɪlvə(r)/",
+    "example": "Jamaica won five silver medals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bronze",
+    "ar_ly": "برونزي / برونزية",
+    "ipa": "/brɒnz/",
+    "example": "They also won three bronze medals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "final",
+    "ar_ly": "النهائي",
+    "ipa": "/ˈfaɪnl/",
+    "example": "Mexico beat Brazil in the final.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "record",
+    "ar_ly": "رقم قياسي",
+    "ipa": "/ˈrekɔːd/",
+    "example": "He broke two world records.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "performance",
+    "ar_ly": "أداء",
+    "ipa": "/pəˈfɔːməns/",
+    "example": "His performance in the final was very good.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "successful",
+    "ar_ly": "ناجح",
+    "ipa": "/səkˈsesfl/",
+    "example": "It was their most successful performance.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "score",
+    "ar_ly": "نتيجة / يسجّل",
+    "ipa": "/skɔː(r)/",
+    "example": "The score was 2-1.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "defeat",
+    "ar_ly": "يهزم / يغلب",
+    "ipa": "/dɪˈfiːt/",
+    "example": "The men's football team won after defeating Brazil.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take place",
+    "ar_ly": "يتقام / صار",
+    "ipa": "/teɪk pleɪs/",
+    "example": "The Olympic Games take place every four years.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "قراية السنين",
+    "explain_ar": "السنة اللي فيها أربع أرقام نقراوها زوز زوز: 1991 = nineteen ninety-one، و2012 = twenty twelve (أو two thousand and twelve). و2000 = two thousand."
+   },
+   {
+    "point": "قراية الأرقام العشرية",
+    "explain_ar": "النقطة تتقرا point وكل رقم لوحدو: 9.63 = nine point six three، و10.27 = ten point two seven، و68.05 = sixty-eight point zero five. ما نقولوش «nine point sixty-three»."
+   },
+   {
+    "point": "الأسئلة بWhich / What / Who / When",
+    "explain_ar": "Which country won the gold? / Who won the women's tennis singles? / When did Mike Powell set his record? / What nationality is the athlete? — كل سؤال يبدا بكلمة السؤال وبعدها الفعل المساعد."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The Olympic Games of 2012 took place in London, UK. Every country sent a female competitor. Women's boxing was included for the first time, so the 2012 Games became the first at which every sport had female competitors.",
+    "ar_ly": "أولمبياد 2012 كان في لندن. كل بلاد بعثت لاعبة. والملاكمة النسائية دخلت أول مرة، فصار أول أولمبياد كل رياضة فيه عندها لاعبات.",
+    "label_ar": "النص 1 — لندن 2012"
+   },
+   {
+    "en": "One of the greatest successes of London 2012 was the Jamaican team. It was their most successful performance with four gold, five silver and three bronze medals. The sprinter Usain Bolt won three of the four gold medals and broke two world records. He ran 100 metres in 9.63 seconds making him the fastest man in the world.",
+    "ar_ly": "من أكبر نجاحات لندن 2012 كان فريق جامايكا: أربع ذهبيات وخمس فضيات وثلاث برونزيات. العدّاء يوسين بولت ربح ثلاث ذهبيات وكسّر رقمين قياسيين عالميين، وجرى 100 متر في 9.63 ثانية، فصار أسرع راجل في العالم.",
+    "label_ar": "النص 2 — جامايكا ويوسين بولت"
+   },
+   {
+    "en": "In tennis, the American player Serena Williams defeated Maria Sharapova and won gold in the women's singles. In the men's singles, the British player Andy Murray won after defeating Roger Federer in the final.",
+    "ar_ly": "في التنس، الأمريكية سيرينا وليامز غلبت ماريا شارابوفا وربحت الذهب في الفردي النسائي. وفي الفردي الرجالي، البريطاني آندي موراي ربح بعد ما غلب روجر فيدرر في النهائي.",
+    "label_ar": "النص 3 — التنس"
+   },
+   {
+    "en": "The men's football team from Mexico won its first ever Olympic gold medal after defeating Brazil in the final. The score was 2-1. All the players were under 23 years old.",
+    "ar_ly": "فريق المكسيك لكرة القدم ربح أول ذهبية أولمبية في تاريخو بعد ما غلب البرازيل في النهائي، والنتيجة 2-1. وكل اللاعبين أعمارهم أقل من 23 سنة.",
+    "label_ar": "النص 4 — كرة القدم"
+   },
+   {
+    "en": "The gold medal for the men's long jump was won by Greg Rutherford from Britain. His 8.31 metre jump fell short of American Mike Powell's 8.95 metre record, set in 1991.",
+    "ar_ly": "ووثبتو 8.31 متر، أقل من الرقم القياسي متاع الأمريكي مايك باول 8.95 متر اللي سجّلو في 1991.",
+    "label_ar": "النص 5 — القفز الطويل"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "40-41",
+    "audio_needed": false,
+    "instruction": "Study the pictures. What do you think the texts are about? Read the texts quickly to check your answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Women at the 2012 Olympic Games.",
+      "why_ar": "النص 1 يحكي على الستات في أولمبياد 2012: كل بلاد بعثت لاعبة، والملاكمة النسائية دخلت أول مرة. الدليل كلمة women وfirst time."
+     },
+     {
+      "n": 2,
+      "answer": "The Jamaican team.",
+      "why_ar": "النص 2 يحكي على فريق جامايكا: بولت ورفاقو خذاو الذهب والنتايج القياسية. الدليل Jamaica وteam."
+     },
+     {
+      "n": 3,
+      "answer": "The gold medals for tennis.",
+      "why_ar": "النص 3 على ذهبيات التنس: سيرينا في الفردي وموراي وفيدرر في الزوجي. الدليل tennis وgold medal."
+     },
+     {
+      "n": 4,
+      "answer": "The Mexican men's football team.",
+      "why_ar": "النص 4 على فريق المكسيك للكورة: غلب البرازيل في النهائي 2-1. الدليل Mexico وfinal."
+     },
+     {
+      "n": 5,
+      "answer": "The gold medal for men's long jump.",
+      "why_ar": "النص 5 على ذهبية الوثب الطويل: جريج رذرفورد. الدليل long jump وrecord."
+     }
+    ],
+    "verify_note_ar": "المواضيع الخمسة من مفتاح كتاب المعلّم ص68 (Possible answers A: 1 Women at the 2012 Olympic Games ... 5 The gold medal for men's long jump).",
+    "why_ar": "المطلوب: تعرف موضوع كل نص من الصورة. الطريقة: نقرا أول سطر، ونشوفو الصورة، ونقول على شنو النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "41",
+    "audio_needed": false,
+    "instruction": "Who can answer these questions fastest?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Mexico.",
+      "why_ar": "النص 4: المكسيك غلبت البرازيل في نهائي الكورة، فالجواب Mexico."
+     },
+     {
+      "n": 2,
+      "answer": "American.",
+      "why_ar": "النص 5: الرقم القياسي متاع الأمريكي مايك باول، فالجواب American."
+     },
+     {
+      "n": 3,
+      "answer": "Serena Williams.",
+      "why_ar": "النص 3: سيرينا وليامز ربحت الفردي النسائي في التنس."
+     },
+     {
+      "n": 4,
+      "answer": "The 100 metres.",
+      "why_ar": "النص 2: بولت جرى 100 متر في 9.63 ثانية، فالمسافة هي 100 metres."
+     },
+     {
+      "n": 5,
+      "answer": "Great Britain.",
+      "why_ar": "النص 5: جريج رذرفورد بريطاني وربح ذهبية الوثب الطويل، فالجواب Great Britain."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص68 (Answers B: 1 Mexico. 2 American. 3 Serena Williams. 4 The 100 metres. 5 Great Britain).",
+    "why_ar": "المطلوب: تجاوب على أسئلة بسرعة. الطريقة: نقرا السؤال، ونقلّبو على المعلومة في النص مباشرة (scanning)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "41",
+    "audio_needed": false,
+    "instruction": "Work in pairs to list answers for these questions. Compare your answers with other answers in your class. In which sports do you hit something? throw something? kick something? run? jump?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "hit: you hit the other person in boxing and you hit balls with a racket in tennis.",
+      "why_ar": "hit نستعملوها مع الكرة في التنس والطائرة، ومع الخصم في الملاكمة. الفعل يتبعو المفعول اللي نتضربو."
+     },
+     {
+      "n": 2,
+      "answer": "throw: you throw a ball in volleyball, netball and basketball. You also throw in judo and you throw the hammer and discus in athletics.",
+      "why_ar": "throw يعني نرميو: في الطائرة والسلة وألعاب القوى (الرمي). الحاجة اللي تخرج من اليد."
+     },
+     {
+      "n": 3,
+      "answer": "kick: you kick a ball in football and you kick the other person in karate.",
+      "why_ar": "kick يعني نرفسو بالرجل: الكورة في كرة القدم، والخصم في الكاراتي."
+     },
+     {
+      "n": 4,
+      "answer": "run: you run races in athletics and you also run in football and in basketball.",
+      "why_ar": "run يعني نجريو: في ألعاب القوى والكورة والسلة."
+     },
+     {
+      "n": 5,
+      "answer": "jump: you jump in basketball and volleyball and you jump in the high jump and long jump.",
+      "why_ar": "jump يعني ننقزو: في السلة والطائرة والوثب العالي والطويل."
+     },
+     {
+      "n": 6,
+      "answer": "Example: In my class we found more sports for kick: football, karate and taekwondo.",
+      "why_ar": "السؤال مفتوح للنقاش: أي رياضة زايدة تلقاوها للفعل kick تنكتب، والمهم المشاركة في القسم."
+     }
+    ],
+    "verify_note_ar": "البنود 1-5 من مفتاح كتاب المعلّم ص68 (Possible answers C)؛ البند 6 مثال للكاتب.",
+    "why_ar": "المطلوب: تلقى الرياضات اللي فيها الفعل. الطريقة: hit/throw/kick/run/jump كل واحد يخصّ رياضات معيّنة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "41",
+    "audio_needed": false,
+    "instruction": "Now write three questions about the information in the texts. Then ask a classmate to find the answers. The Speaking tip will help you.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Which country won four gold, five silver and three bronze medals? (Jamaica.)",
+      "why_ar": "مثال على سؤال من النص 2: عدد الميداليات. السؤال يبدا بـWhich country."
+     },
+     {
+      "n": 2,
+      "answer": "Example: When did Mike Powell set his long jump record? (1991.)",
+      "why_ar": "مثال من النص 5: سنة الرقم القياسي 1991، والسؤال يبدا بـWhen."
+     },
+     {
+      "n": 3,
+      "answer": "Example: Who did Mexico beat in the final of the men's football? (Brazil.)",
+      "why_ar": "مثال من النص 4: المكسيك غلبت البرازيل، والسؤال يبدا بـWho."
+     }
+    ],
+    "verify_note_ar": "الأسئلة أمثلة من مفتاح كتاب المعلّم ص69؛ التلميذ يكتب أسئلتو.",
+    "why_ar": "المطلوب: تكتب ثلاثة أسئلة من النص. الطريقة: نختارو معلومة (بلاد، سنة، رقم) ونصيغو سؤال (Who, When, Which)."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "41",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 36 and 37 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (pages 36-37).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص36 و37. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص36 و37."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "36",
+    "lesson_code": "3.5",
+    "audio_needed": false,
+    "instruction": "Read the texts on pages 40 and 41 of your Course Book again and answer these questions. Tick the correct answer.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "c London",
+      "why_ar": "النص 1: الأولمبياد تقام في لندن، فالجواب c London."
+     },
+     {
+      "n": 2,
+      "answer": "a three",
+      "why_ar": "النص 2: بولت ربح ثلاث من الأربع ذهبيات متاع جامايكا، فالجواب a three."
+     },
+     {
+      "n": 3,
+      "answer": "b Roger Federer",
+      "why_ar": "النص 3: موراي غلب فيدرر في نهائي الفردي، فالجواب b Roger Federer."
+     },
+     {
+      "n": 4,
+      "answer": "c 8.95 metres",
+      "why_ar": "النص 5: رقم مايك باول 8.95 متر في 1991، فالجواب c 8.95 metres."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص69 (WB A Answers: 1 c, 2 a, 3 b, 4 c).",
+    "why_ar": "المطلوب: تجاوب على أسئلة اختيار من متعدد. الطريقة: نقرا النص ونقارنو كل اختيار بالمعلومة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "37",
+    "lesson_code": "3.5",
+    "audio_needed": false,
+    "instruction": "Practise saying these figures: Years, Times, Weights.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Years: a eighteen ninety-six, b nineteen thirty-six, c nineteen forty-eight, d nineteen eighty-eight, e two thousand, f two thousand and two, g two thousand and four, h twenty ten / two thousand and ten.",
+      "why_ar": "السنين تتقرا رقم رقم: 1896 تولّي eighteen ninety-six، و2012 تولّي twenty twelve. ما نقولوش ألفين واثناش."
+     },
+     {
+      "n": 2,
+      "answer": "Times: a ten point two seven seconds, b nineteen point three two seconds, c one minute, fifty-two point one one seconds, d three minutes, forty-three point one three seconds, e one hour, twenty-nine minutes, eighteen point zero eight seconds, f two hours, thirty-seven minutes, twenty-eight point five seven seconds.",
+      "why_ar": "الأوقات: النقطة تتقرا point، وكل رقم بعدها يتقرا لوحدو: ten point two seven seconds."
+     },
+     {
+      "n": 3,
+      "answer": "Weights: fifty-two kilograms, sixty-eight point zero five kilograms, one hundred and five kilograms, eighty-five kilograms, two point zero five kilograms, sixty point five four kilograms.",
+      "why_ar": "الأوزان: kg تتقرا kilograms، والنقطة point، والصفر zero: sixty-eight point zero five kilograms."
+     },
+     {
+      "n": 4,
+      "answer": "Example: I was born in two thousand and nine. I can run 100 metres in about twenty seconds. My school bag is about four kilograms.",
+      "why_ar": "أسئلة على روحك: تجاوب بسنتك وبوقتك، والأرقام تتقرا بنفس الطريقة (two thousand and nine)."
+     }
+    ],
+    "verify_note_ar": "البنود 1-3 مطابقة لمفتاح كتاب المعلّم ص69؛ البند 4 مثال للكاتب للأسئلة الشخصية.",
+    "why_ar": "المطلوب: تنطق الأرقام والسنين والأوقات. الطريقة: السنين تتقرا رقمين رقمين (nineteen ninety-six)، والنقطة point."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l5-img1",
+    "path": "prep3/u3/images/prep3-u3-l5-img1.jpg",
+    "caption_ar": "صفحة 40 كاملة: النصوص 1 و2 و3 (أولمبياد لندن 2012، فريق جامايكا ويوسين بولت، سيرينا وليامز) مع نطق الأسماء في الأسفل",
+    "w": 800,
+    "h": 1070,
+    "bytes": 100430
+   },
+   {
+    "id": "prep3-u3-l5-img2",
+    "path": "prep3/u3/images/prep3-u3-l5-img2.jpg",
+    "caption_ar": "النصّين 1 و2 مكبّرين: كل بلاد بعثت لاعبة، والملاكمة النسائية أول مرة، وفريق جامايكا وبولت",
+    "w": 800,
+    "h": 445,
+    "bytes": 42303
+   },
+   {
+    "id": "prep3-u3-l5-img3",
+    "path": "prep3/u3/images/prep3-u3-l5-img3.jpg",
+    "caption_ar": "صفحة 41 كاملة: النصّين 4 و5، الأسئلة B، تمرين C (hit/kick/throw/run/jump)، وتمرين D مع Speaking tip",
+    "w": 800,
+    "h": 1070,
+    "bytes": 93643
+   },
+   {
+    "id": "prep3-u3-l5-img4",
+    "path": "prep3/u3/images/prep3-u3-l5-img4.jpg",
+    "caption_ar": "النصّين 4 و5 مكبّرين: المكسيك والبرازيل في النهائي 2-1، وجريج رذرفورد والقفز الطويل 8.31 متر",
+    "w": 800,
+    "h": 303,
+    "bytes": 24133
+   },
+   {
+    "id": "prep3-u3-l5-img5",
+    "path": "prep3/u3/images/prep3-u3-l5-img5.jpg",
+    "caption_ar": "صفحة الواجب 36 كاملة: تمرين Lesson 5 A بأربعة أسئلة اختيار",
+    "w": 800,
+    "h": 1070,
+    "bytes": 48602
+   },
+   {
+    "id": "prep3-u3-l5-img6",
+    "path": "prep3/u3/images/prep3-u3-l5-img6.jpg",
+    "caption_ar": "تمرين الواجب A مكبّر: الأسئلة الأربعة واختياراتهم a/b/c",
+    "w": 800,
+    "h": 589,
+    "bytes": 33328
+   },
+   {
+    "id": "prep3-u3-l5-img7",
+    "path": "prep3/u3/images/prep3-u3-l5-img7.jpg",
+    "caption_ar": "صفحة الواجب 37 كاملة: تمرين B — قراية الأرقام (سنين، أوقات، أوزان)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 38562
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "40-41",
+   "note_ar": "خمسة نصوص قراءة قصيرة. الصوت: قارئ واحد بصوت واضح، ووقفة قصيرة بين كل نص واللي بعدو، والأسماء الأجنبية تتقرا كيما نطقها في أسفل ص40.",
+   "method_ar": "mp3 لكل نص + mp3 لكل النصوص كاملة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "The Olympic Games of 2012 took place in London, UK. Every country sent a female competitor. Women's boxing was included for the first time, so the 2012 Games became the first at which every sport had female competitors.",
+    "One of the greatest successes of London 2012 was the Jamaican team. It was their most successful performance with four gold, five silver and three bronze medals. The sprinter Usain Bolt won three of the four gold medals and broke two world records. He ran 100 metres in 9.63 seconds making him the fastest man in the world.",
+    "In tennis, the American player Serena Williams defeated Maria Sharapova and won gold in the women's singles. In the men's singles, the British player Andy Murray won after defeating Roger Federer in the final.",
+    "The men's football team from Mexico won its first ever Olympic gold medal after defeating Brazil in the final. The score was 2-1. All the players were under 23 years old.",
+    "The gold medal for the men's long jump was won by Greg Rutherford from Britain. His 8.31 metre jump fell short of American Mike Powell's 8.95 metre record, set in 1991."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Where were the Olympic Games of 2012?",
+    "options": [
+     "London",
+     "Jamaica",
+     "Brazil"
+    ],
+    "answer": "London",
+    "why_ar": "النص 1."
+   },
+   {
+    "q_en": "How many gold medals did Usain Bolt win in 2012?",
+    "options": [
+     "three",
+     "four",
+     "five"
+    ],
+    "answer": "three",
+    "why_ar": "ربح ثلاث من الأربع ذهبيات متاع جامايكا."
+   },
+   {
+    "q_en": "Who did Andy Murray beat in the final?",
+    "options": [
+     "Roger Federer",
+     "Serena Williams",
+     "Greg Rutherford"
+    ],
+    "answer": "Roger Federer",
+    "why_ar": "النص 3."
+   },
+   {
+    "q_en": "How do we say 9.63?",
+    "options": [
+     "nine point six three",
+     "nine point sixty-three",
+     "ninety-six three"
+    ],
+    "answer": "nine point six three",
+    "why_ar": "Speaking tip: النقطة point وكل رقم لوحدو."
+   },
+   {
+    "q_en": "The world record for the long jump is ...",
+    "options": [
+     "8.95 metres",
+     "8.31 metres",
+     "9.63 metres"
+    ],
+    "answer": "8.95 metres",
+    "why_ar": "رقم مايك باول 1991."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين C: لائحة الرياضات جواب محتمل من المفتاح، والقسم يزيد عليها.",
+    "تمرين D: الأسئلة أمثلة، والتلميذ يكتب أسئلتو.",
+    "تمرين الواجب B: البند 4 شخصي (مثال).",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من النصوص الخمسة.",
+   "شرح قراية السنين والأرقام العشرية وأسئلة Which/What/Who/When.",
+   "أمثلة المفردات من النصوص ومن تمرين الواجب B."
+  ]
+ }
+}

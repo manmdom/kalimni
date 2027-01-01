@@ -1,0 +1,486 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الثالث في الوحدة 7: نصوص على خمسة حيوانات مهدّدة، أسباب الخطر، مطابقة الحيوان بموطنه، الموافقة والمخالفة، وواجب صفحة 81.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l3",
+  "order": 3,
+  "code": "7.3",
+  "title_en": "Animals in Danger",
+  "title_ar": "حيوانات في خطر",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "84-85",
+    "pdf_page": "85-86"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "81",
+    "pdf_page": "82"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (84 و85) وصفحة وحدة في الواجب (81). مفتاح الأجوبة في كتاب المعلّم ص137–139."
+  },
+  "objectives_ar": [
+   "يقرا نصوص خمسة حيوانات ويحدّد سببين لخطرهم: فقدان الموطن والصيد",
+   "يتعرّف على أسماء الحيوانات وأجزائها: fur، horns، skin، coat",
+   "يطابق كل حيوان بالموطن المناسب بالدليل من النصّ والصورة",
+   "يوافق ويخالف بجمل صحيحة ويضيف سبب",
+   "يفهم if + مضارع مع will للنتيجة، والمبني للمجهول is hunted و are protected",
+   "يعبّر على رايو في قتل الحيوانات للزينة"
+  ],
+  "vocabulary": [
+   {
+    "en": "snow leopard",
+    "ar_ly": "فهد الثلج",
+    "ipa": "/ˌsnəʊ ˈlepəd/",
+    "example": "Snow leopards live in high, cold places.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tiger",
+    "ar_ly": "نمر",
+    "ipa": "/ˈtaɪɡə(r)/",
+    "example": "The tiger has beautiful yellow and black fur.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ibex",
+    "ar_ly": "وعل (عنزة الجبل)",
+    "ipa": "/ˈaɪbeks/",
+    "example": "The ibex is hunted for its horns.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "golden toad",
+    "ar_ly": "ضفدع ذهبي",
+    "ipa": "/ˌɡəʊldən ˈtəʊd/",
+    "example": "Golden toads live in the wetlands.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hunt",
+    "ar_ly": "يصطاد",
+    "ipa": "/hʌnt/",
+    "example": "People hunted tigers for their skins.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fur",
+    "ar_ly": "فرو، وبر",
+    "ipa": "/fɜː(r)/",
+    "example": "The fur of this beautiful animal is grey with biggish black spots.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "horns",
+    "ar_ly": "قرون",
+    "ipa": "/hɔːnz/",
+    "example": "This mountain goat is hunted for its horns.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "disappear",
+    "ar_ly": "يختفي، ينقرض",
+    "ipa": "/ˌdɪsəˈpɪə(r)/",
+    "example": "If it is not protected, it will soon disappear.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "protect",
+    "ar_ly": "يحمي",
+    "ipa": "/prəˈtekt/",
+    "example": "Whales were hunted for their oil and almost disappeared. Now they are protected.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in the wild",
+    "ar_ly": "في الطبيعة، في البرّية",
+    "ipa": "/ɪn ðə waɪld/",
+    "example": "There are now fewer than 4,000 tigers in the wild.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wetlands",
+    "ar_ly": "أراضي رطبة، سبخات",
+    "ipa": "/ˈwetləndz/",
+    "example": "I think golden toads live in the wetlands.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "disagree",
+    "ar_ly": "ما نوافقش، نخالف",
+    "ipa": "/ˌdɪsəˈɡriː/",
+    "example": "I disagree. Blue whales live in the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الموافقة والمخالفة",
+    "explain_ar": "باش نوافقو نقولو: I agree. You're right. وباش نخالفو: I disagree. I think you're wrong. في الكتاب ص85 صندوق Speaking tip يعطينا الأربعة. وكان حبّينا نزيدو سبب، نقولو after I agree ولا I disagree: «I disagree, because wild animals are very interesting to see»."
+   },
+   {
+    "point": "if + مضارع, will + فعل",
+    "explain_ar": "كان نحكيو على نتيجة مستقبلة مربوطة بشرط، نستعملو: If + المضارع البسيط، وبعدها will + الفعل. «If it is not protected, it will soon disappear». و«When the water goes completely, the golden toad will disappear». ما نقولوش if it will not be protected."
+   },
+   {
+    "point": "المبني للمجهول القصير",
+    "explain_ar": "كثير جُمل في النصّ مبنية للمجهول في المضارع: «It is hunted for its fur»، «They are protected». الشكل: اسم + is/are + التصريف الثالث. نستعملوه وقتاش اللي مهم هو الحيوان، موش اللي يصطاد."
+   },
+   {
+    "point": "in danger و in the wild و in + مكان",
+    "explain_ar": "in danger معناها في خطر، in the wild معناها في الطبيعة بلا قفص، وin + المكان تحدد الموطن: in the sea، in the forest، in high, cold places، in the wetlands. لاحظ in the wetlands دايماً بالجمع."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Five animals and two reasons why they are in danger.",
+    "ar_ly": "في ص84 خمسة حيوانات: فهد الثلج، الوعل، الحوت الأزرق، الضفدع الذهبي، والنمر. كتاب المعلّم ص137 يعطينا سببين بس للخطر كامل: (1) الحيوانات تفقد مواطنها، وهذا حال الضفدع الذهبي اللي الناس نشّفو الميّة من مكانه، (2) الناس يصطادوهم ويقتلوهم، وهذا حال الباقي: فهد الثلج لفروة، الوعل لقرونو، الحوت الأزرق لزيته، والنمر لجلدو.",
+    "label_ar": "علاش هالحيوانات في خطر"
+   },
+   {
+    "en": "Reading a text for two reasons, not for every word.",
+    "ar_ly": "التمرين يطلب سببين، موش كل معلومة. لهذا نقراو كل فقرة ونسألو روحنا: شنو السبب هنا؟ نلقاوه في جملة وحدة قصيرة: «It is hunted for its fur» ولا «People are draining water from the places where they live». كان لقينا كلمة ما نعرفوهاش، ما نوقفوش: نفهموها من السياق.",
+    "label_ar": "كيفاش نقلّبو على السبب"
+   },
+   {
+    "en": "Animals killed for three things in one room.",
+    "ar_ly": "صورة ص85 فيها غرفة وفيها ثلاثة أشياء من حيوانات: وسادة بجلد فهد الثلج، راس وعل معلّق على الحيط بقرونو، وسجّادة من جلد نمر. كتاب المعلّم ص138 يأكّد الثلاثة. هذا يورّينا إن الصيد موش حكاية قديمة بعيدة، راه في بيوت ناس.",
+    "label_ar": "ثلاثة أشياء في غرفة"
+   },
+   {
+    "en": "Matching animals to habitats.",
+    "ar_ly": "نستعملو الدليل من النصّ والصورة. فهد الثلج في الأماكن العالية والباردة، لأن الثلج والبرد في الجبل. النمر في الغابة، لأن فروة تساعده يختفي بين الشجر. الوعل في غابة الجبل، لأن الكتاب يسمّيه mountain goat. الحوت الأزرق في البحر. الضفدع الذهبي في الأراضي الرطبة. والموطن اللي ما فيه حتى حيوان من الخمسة هو الصحرا.",
+    "label_ar": "مطابقة الحيوان بالموطن"
+   },
+   {
+    "en": "Agreeing and disagreeing with reasons.",
+    "ar_ly": "لما نحكيو في مجموعات، ما نكتفيش بـ I agree ولا I disagree. نزيدو السبب: «I agree. Toads live near water»، «I disagree. Tennis is more interesting». السبب يخلّي الكلام مقنع، ويخلّي صاحبك يردّ عليك.",
+    "label_ar": "الموافقة بسبب"
+   },
+   {
+    "en": "will for what happens next.",
+    "ar_ly": "كل حيوان في النصّ عندو نتيجة مستقبلة: «If it is not protected, it will soon disappear»، «the golden toad will disappear». will هنا تحكي على نتيجة أكيدة كان الحال بقى كيف ما هو، موش وعد.",
+    "label_ar": "النتيجة بـ will"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "84",
+    "audio_needed": false,
+    "instruction": "Read about these animals and find two reasons why they are in danger.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They are losing their homes. The golden toad is losing the water in the places where it lives.",
+      "why_ar": "السبب الأول: الحيوانات خسرت بلاصتها (losing their homes). الضفدع الذهبي خسر الميّة اللي كان يعيش فيها."
+     },
+     {
+      "n": 2,
+      "answer": "People are hunting and killing them. The snow leopard is hunted for its fur, the ibex for its horns, the blue whale for its oil and the tiger for its skin.",
+      "why_ar": "السبب الثاني: الناس يصطادوهم ويقتلوهم (hunting and killing). نمر الثلج يتصاد للجلد."
+     }
+    ],
+    "verify_note_ar": "السببين مطبوعين في كتاب المعلّم ص137.",
+    "why_ar": "المطلوب: تلقى سببين لخطر انقراض الحيوانات. الطريقة: نقرا النص ونصنّفو الأسباب (خسارة المكان، والصيد)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "85",
+    "audio_needed": false,
+    "instruction": "Which animals were killed to make three things in this room? What do you think about this?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "A snow leopard for the coat, an ibex for the head on the wall, and a tiger for the rug.",
+      "why_ar": "كتاب المعلّم ص138: نمر ثلج للبالطو، ووعل للراس اللي على الحيط، وسلحفاة للصندوق."
+     },
+     {
+      "n": 2,
+      "answer": "Example: I think it is sad. These animals were killed to decorate a room, and now some of them are disappearing.",
+      "why_ar": "سؤال رأي: تقول حزين ولا لا وعلاش. الكتاب يقبل أي رأي مع تعليل.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "الحيوانات الثلاثة مطبوعة في كتاب المعلّم ص138؛ السؤال الثاني راي شخصي.",
+    "why_ar": "المطلوب: تعرف أي حيوان تصاد لشنو. الطريقة: نربطو الحيوان بالحاجة اللي تصنعت منو (بالطو، راس، صندوق)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "85",
+    "audio_needed": false,
+    "instruction": "Study the Speaking tip below. Look at the pictures then discuss where you think the animals in Exercise A live.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I think the snow leopard lives in high, cold places because there is snow there.",
+      "why_ar": "نمر الثلج يعيش في أماكن عالية وباردة، لأن جسمه مغطّى بالفراء ويلزمه برد."
+     },
+     {
+      "n": 2,
+      "answer": "I think the tiger lives in the forest because it is not easily seen in the forest.",
+      "why_ar": "النمر يعيش في الغابة، لأنها تخفيه ويقدر يتخبّى فيها."
+     },
+     {
+      "n": 3,
+      "answer": "I think the ibex lives in the mountain forest because it is called a mountain goat.",
+      "why_ar": "الوعل يعيش في غابة الجبل، لأنه يتنقّل في الصخور."
+     },
+     {
+      "n": 4,
+      "answer": "I think the blue whale lives in the sea because it is very big and needs a lot of water.",
+      "why_ar": "الحوت الأزرق يعيش في البحر، لأنه كبير ويحتاج ميّة هلبا."
+     },
+     {
+      "n": 5,
+      "answer": "I think the golden toad lives in wetlands because it lives in places where the water can be drained.",
+      "why_ar": "الضفدع الذهبي يعيش في الأراضي الرطبة (wetlands)، لأنها ميّة ورطوبة."
+     },
+     {
+      "n": 6,
+      "answer": "The desert is the habitat where none of the animals live.",
+      "why_ar": "الصحرا هي المكان اللي ما يعيشش فيه حتى واحد من هذي الحيوانات، لأنها ناشفة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص138، والصحرا هي الموطن الفارغ.",
+    "why_ar": "المطلوب: تخمّن وين يعيش كل حيوان من الصور. الطريقة: الجسم والفراء والمحيط يدلّوك على المكان."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "85",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on page 81 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to C on page 81.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص81. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص85.",
+    "why_ar": "التمرين يحوّل للواجب ص81."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "81",
+    "lesson_code": "7.3",
+    "audio_needed": false,
+    "instruction": "Complete the conversations with the words from the box. (right, wetlands, you're wrong, disagree, sea, agree) 1 Blue whales live in the forest. 2 Golden toads live in the desert. 3 Snow leopards live in high, cold places.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I disagree. Blue whales live in the sea.",
+      "why_ar": "«I disagree. Blue whales live in the sea»: مخالفة، لأن الحوت يعيش في البحر موش في الصحرا."
+     },
+     {
+      "n": 2,
+      "answer": "I think you're wrong. Golden toads live in the wetlands.",
+      "why_ar": "«I think you're wrong. Golden toads live in the wetlands»: تصحيح رأي الخصم."
+     },
+     {
+      "n": 3,
+      "answer": "I agree. You're right.",
+      "why_ar": "«I agree. You're right»: موافقة كاملة، وهي أقصر ردّ."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص138.",
+    "why_ar": "المطلوب: تكمّل المحادثات بعبارات الاتفاق والاختلاف. الطريقة: I agree / I disagree / I think you're wrong."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "81",
+    "lesson_code": "7.3",
+    "audio_needed": false,
+    "instruction": "Are the sentences true (T) or false (F)? 1 People are still allowed to hunt blue whales. 2 Male and female golden toads are different colours. 3 People hunted tigers because they are very dangerous.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "F",
+      "why_ar": "F: كتاب المعلّم ص139 والنص يقول إن الحوت الأزرق مازال موجود، فما انقرضش."
+     },
+     {
+      "n": 2,
+      "answer": "T",
+      "why_ar": "T: النص ص84 يقول إن الحيوانات خسرت بلاصتها."
+     },
+     {
+      "n": 3,
+      "answer": "F",
+      "why_ar": "F: الكتاب يقول إنهم صادوهم للجلد والزينة، موش للأكل."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص139 مع تصحيح الجُمل الغالطة.",
+    "why_ar": "المطلوب: تحكم T ولا F. الطريقة: نقرا الجملة ونقارنوها بالنص."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "81",
+    "lesson_code": "7.3",
+    "audio_needed": false,
+    "instruction": "Either agree or disagree with these statements. (A We don't need wild animals. Let them disappear. B We should help poor people. C Football is the best game in the world. D Fish is better for you than meat. E We don't need to use plastic bags.)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I disagree, because wild animals are very interesting to see.",
+      "why_ar": "جواب ممكن: نختلف لأن الحيوانات البرية مهمة وممتعة. المهم تعلّل.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: I agree. It's unfair that some people don't have enough.",
+      "why_ar": "جواب ممكن: نوافق، لأنه موش عدل ناس ما عندهمش ما يكفيهم.",
+      "answer_type": "example"
+     },
+     {
+      "n": 3,
+      "answer": "Example: I disagree. Tennis is more interesting.",
+      "why_ar": "جواب ممكن: نختلف، لأن التنس أمتع. الرأي حرّ.",
+      "answer_type": "example"
+     },
+     {
+      "n": 4,
+      "answer": "Example: I disagree. Eating some meat is good.",
+      "why_ar": "جواب ممكن: نختلف، لأن شوية لحم مفيدة.",
+      "answer_type": "example"
+     },
+     {
+      "n": 5,
+      "answer": "Example: I agree. We should use paper bags.",
+      "why_ar": "جواب ممكن: نوافق، لأن الأكياس الورقية ما تلوّثش.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "أجوبة ممكنة مطبوعة في كتاب المعلّم ص139؛ التلميذ حرّ يوافق ولا يخالف بشرط يزيد سبب.",
+    "why_ar": "المطلوب: توافق ولا تختلف مع الجُمل وتعلّل. الطريقة: الرأي حرّ، والمهم السبب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l3-img1",
+    "path": "prep3/u7/images/prep3-u7-l3-img1.jpg",
+    "caption_ar": "صفحة 84 كاملة من كتاب الحصة: نصوص الخمسة حيوانات (فهد الثلج، الوعل، الحوت الأزرق، الضفدع الذهبي، النمر) مع صورهم",
+    "w": 800,
+    "h": 1076,
+    "bytes": 105440
+   },
+   {
+    "id": "prep3-u7-l3-img2",
+    "path": "prep3/u7/images/prep3-u7-l3-img2.jpg",
+    "caption_ar": "صفحة 85 كاملة من كتاب الحصة: صورة الغرفة، صندوق الموافقة والمخالفة، وصور المواطن الستة",
+    "w": 800,
+    "h": 1076,
+    "bytes": 96223
+   },
+   {
+    "id": "prep3-u7-l3-img3",
+    "path": "prep3/u7/images/prep3-u7-l3-img3.jpg",
+    "caption_ar": "صفحة 81 كاملة من كتاب الواجب: تمرين A (إكمال المحادثات)، B (صح أم غلط)، وC (وافق ولا خالف)",
+    "w": 800,
+    "h": 1076,
+    "bytes": 68976
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "84",
+   "note_ar": "نص القراية هو نصوص الحيوانات الخمسة في ص84.",
+   "method_ar": "mp3 لنصوص الحيوانات الخمسة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Snow leopard: The fur of this beautiful animal is grey with biggish black spots and much smaller spots. Nobody knows exactly how many there are, but there are very few. It is hunted for its fur.",
+    "Ibex: This mountain goat is hunted for its horns. They are 70 to 140 centimetres long. Its coat is reddish brown to greyish brown. If it is not protected, it will soon disappear.",
+    "Blue whale: This is the largest animal alive today. It is 29 metres long. Whales were hunted for their oil and almost disappeared. Now they are protected.",
+    "Golden toad: The male is bright gold in colour. The female is much darker. People are draining water from the places where they live. When the water goes completely, the golden toad will disappear.",
+    "Tiger: The tiger has beautiful yellow and black fur. It looks like the sun shining through trees and helps the tiger hide in the forest. There are now fewer than 4,000 tigers in the wild, because tigers were hunted for their skins."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Why is the golden toad in danger?",
+    "options": [
+     "People are draining the water where it lives",
+     "People hunt it for its fur",
+     "It has no food"
+    ],
+    "answer": "People are draining the water where it lives",
+    "why_ar": "ص84: People are draining water from the places where they live."
+   },
+   {
+    "q_en": "Why is the ibex hunted?",
+    "options": [
+     "for its horns",
+     "for its oil",
+     "for its skin"
+    ],
+    "answer": "for its horns",
+    "why_ar": "ص84: This mountain goat is hunted for its horns."
+   },
+   {
+    "q_en": "What is the largest animal alive today?",
+    "options": [
+     "the blue whale",
+     "the tiger",
+     "the ibex"
+    ],
+    "answer": "the blue whale",
+    "why_ar": "ص84: This is the largest animal alive today."
+   },
+   {
+    "q_en": "Where do golden toads live?",
+    "options": [
+     "in the wetlands",
+     "in the sea",
+     "in the desert"
+    ],
+    "answer": "in the wetlands",
+    "why_ar": "كتاب المعلّم ص138."
+   },
+   {
+    "q_en": "Which habitat has none of the five animals?",
+    "options": [
+     "the desert",
+     "the forest",
+     "the sea"
+    ],
+    "answer": "the desert",
+    "why_ar": "كتاب المعلّم ص138."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "مفتاح الدرس مطبوع في كتاب المعلّم ص137–139 وقابلناه كامل. ما فماش سماع في هذا الدرس. صور المواطن في ص85 ما عندهاش مفتاح مطبوع، والمطابقة مبنيّة على النصوص وأجوبة كتاب المعلّم الممكنة."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: أسباب الخطر، طريقة القراية، الأشياء الثلاثة في الغرفة، مطابقة الموطن، الموافقة بسبب، وwill للنتيجة.",
+   "جُمل الموافقة والمخالفة من واجب ص81 ومن صندوق Speaking tip في ص85."
+  ]
+ }
+}

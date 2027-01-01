@@ -1,0 +1,394 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.5 (Danger!). المصدر: كتاب الحصة 80، وكتاب الواجب 79. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l5",
+  "order": 5,
+  "code": "7.5",
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 80,
+    "pdf_page": 81,
+    "page_range_ar": "80"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 79,
+    "pdf_page": 80,
+    "page_range_ar": "79"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "التلميذ يقرا محادثة فيها موقف خطر في الدار ويفهم شنو صار.",
+   "يكمّل محادثة بجمل من صندوق (a–g) حسب المعنى والترتيب المنطقي.",
+   "يفهم إن الما السخون في الحمّام خطر على الصغار.",
+   "يستعمل كلمات: bath, fill, hot water, sitting room, ago.",
+   "يفهم المضارع التام البسيط في المحادثة: I've filled, I've got her.",
+   "يستعمل will للقرار الفوري: I'll go and look."
+  ],
+  "vocabulary": [
+   {
+    "en": "danger",
+    "ar_ly": "خطر",
+    "ipa": "/ˈdeɪndʒə(r)/",
+    "example": "Danger! The bath is full of hot water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bath",
+    "ar_ly": "بانيو / حوض الحمّام",
+    "ipa": "/bɑːθ/",
+    "example": "I've filled the bath with very hot water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bathroom",
+    "ar_ly": "حمّام",
+    "ipa": "/ˈbɑːθruːm/",
+    "example": "Amal is in the bathroom.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fill",
+    "ar_ly": "يعمّر / يكبّ الما في حاجة",
+    "ipa": "/fɪl/",
+    "example": "She filled the bath with water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hot water",
+    "ar_ly": "ما سخون",
+    "ipa": "/ˌhɒt ˈwɔːtə(r)/",
+    "example": "Be careful — that is very hot water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sitting room",
+    "ar_ly": "صالون / بيت الضيوف",
+    "ipa": "/ˈsɪtɪŋ ruːm/",
+    "example": "She was in the sitting room two minutes ago.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "garden",
+    "ar_ly": "حديقة / جنينة الدار",
+    "ipa": "/ˈɡɑːdn/",
+    "example": "Did she go into the garden with you?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ago",
+    "ar_ly": "قبل (مع الماضي)",
+    "ipa": "/əˈɡəʊ/",
+    "example": "She was here two minutes ago.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "matter",
+    "ar_ly": "الموضوع / شنو صار (What's the matter?)",
+    "ipa": "/ˈmætə(r)/",
+    "example": "What's the matter, Mum?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "look",
+    "ar_ly": "يشوف / يدوّر",
+    "ipa": "/lʊk/",
+    "example": "I'll go and look.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "practise",
+    "ar_ly": "يتدرّب / يعاود",
+    "ipa": "/ˈpræktɪs/",
+    "example": "Practise the conversation with your partner.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "ago مع الماضي البسيط",
+    "explain_ar": "ago معناها «قبل» ونجيبوها بعد المدة، والفعل يكون في الماضي البسيط: She was in the sitting room two minutes ago. / He left ten minutes ago. ما نقولوش «two minutes before» في هذا المعنى."
+   },
+   {
+    "point": "المضارع التام البسيط في المحادثة: I've filled / I've got her",
+    "explain_ar": "I've = I have. الأم في المحادثة تقول «I've filled the bath with very hot water» — عملت حاجة وتأثيرها مازال موجود توا (البانيو معمّر). وسعيد يقول «I've got her, Mum» — لقاها وخلاّها معاه. الشكل: have/has + التصريف الثالث للفعل (filled, got)."
+   },
+   {
+    "point": "will للقرار الفوري",
+    "explain_ar": "لما نقرّرو نعملو حاجة توا على طول، نستعملو will: I'll go and look. / I'll help you. ما نستعملوش going to في هذا الموقف خاطر القرار جديد ومش مخطط ليه."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Danger!",
+    "ar_ly": "الدرس محادثة بين ماما وسعيد. ماما تسأل: وين أمل؟ سعيد ما يعرفش. يسألوها: شفتيها؟ يقول كانت في الصالون قبل دقيقتين. تسأل: مشت معاك للجنينة؟ يقول لا. ماما تقول «Oh, no!» خاطر تفكّر في حاجة، وتقول «The bathroom!» — البانيو معمّر بما سخون هلبا. سعيد يجري ويشوف، وفي الأخير يقول «I've got her, Mum. She's OK» — لقاها وهي مليحة."
+   },
+   {
+    "label_ar": "الخطر الحقيقي في القصة",
+    "en": "The real danger",
+    "ar_ly": "الخطر مش إن أمل ضاعت، الخطر إنها في الحمّام قدام بانيو معمّر بما سخون. ولد صغير يقدر يطيح في البانيو ويحرق روحه في ثواني. الدرس هذا يوريك إن الخطر مرات يكون في الدار، وإن التصرف السريع (Run! / I'll go and look) يقدر ينقذ حد."
+   },
+   {
+    "label_ar": "كيفاش نختارو الجملة الصحيحة",
+    "en": "Choosing the right sentence",
+    "ar_ly": "كل جملة من a–g تجي في مكان واحد، والاختيار يتم بالسؤال اللي قبلها. «Where's Amal?» > الجواب «I don't know». «Have you seen her?» > «She was in the sitting room two minutes ago». «Did she go into the garden?» > «No, she didn't». «Oh, no!» > «What's the matter, Mum?». «The bathroom!» > «What about the bathroom?». «I've filled the bath with very hot water» > «I'll go and look». «Run! Run!» > «I've got her, Mum. She's OK»."
+   },
+   {
+    "label_ar": "المفردات",
+    "en": "New words",
+    "ar_ly": "bath = بانيو، fill = يعمّر، hot water = ما سخون، sitting room = صالون، ago = قبل، look = يشوف/يدوّر، What's the matter? = شنو صار / شنو المشكل. هذي كلها كلمات المحادثة اللي لازم التلميذ يستعملها بعد في مواقف مشابهة."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 80,
+    "instruction": "Read and complete the conversation with sentences a to g.",
+    "answers_ar": [
+     "1 = e — I don't know. (ماما: وين أمل؟ / ما نعرفش)",
+     "2 = c — She was in the sitting room two minutes ago. (شفتيها؟ / كانت في الصالون قبل دقيقتين)",
+     "3 = g — No, she didn't. (مشت معاك للجنينة؟ / لا)",
+     "4 = a — What's the matter, Mum? (ماما: Oh, no! / شنو صار يا ماما؟)",
+     "5 = f — What about the bathroom? (ماما: The bathroom! / والحمّام؟)",
+     "6 = b — I'll go and look. (البانيو معمّر بما سخون / ح نمشي نشوف)",
+     "7 = d — I've got her, Mum. She's OK. (ماما: Run! Run! / لقيتها يا ماما، هي مليحة)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الحلول من كتاب المعلم ص130، وتحقّقت منها بالمعنى مع كل سؤال في المحادثة: كل جملة تجاوب السؤال اللي قبلها بالضبط.",
+    "why_ar": "الاختيار من السياق والزمن: السؤال في الماضي (did she…?) ياخذ جواب في الماضي (She was… / No, she didn't). اقرا السؤال قبل ما تختار."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 80,
+    "instruction": "Listen and check. Then practise the conversation.",
+    "answers_ar": [
+     "الاستماع للمقطع الرسمي رقم 42 باش التلميذ يتأكد من الأجوبة، وبعدها يعاود المحادثة في الثنائيات (ماما وسعيد) بصوت عالي وبتعبير.",
+     "نقترحو على التلميذ يبدّل الأدوار ويحاول يقول الجمل من ذاكرته."
+    ],
+    "audio_needed": true,
+    "audio_track": "42",
+    "verify_note_ar": "المقطع الرسمي رقم 42 حسب كتاب الحصة ص80 وكتاب المعلم ص130.",
+    "why_ar": "تحقّق سماعي: الصوت يأكد الترتيب، وبعدها تعاود المحادثة بصوت عالي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 80,
+    "instruction": "Now do Exercises A and B on page 79 of the Workbook.",
+    "answers_ar": [
+     "إحالة على كتاب الواجب ص79، والحل تحت في تمرين A وتمرين B."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمرين A و B ص79، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 79,
+    "lesson_code": "7.5",
+    "audio_needed": false,
+    "instruction": "Write sentences with if. Use the correct form of the verbs in brackets.",
+    "why_ar": "جمل شرطية على روحك: If I get hungry, I will cook. والقاعدة: الشرط في المضارع والنتيجة بـ will.",
+    "answers": [
+     {
+      "n": "1 (get hungry) (cook)",
+      "answer": "If I get hungry, I will cook a meal.",
+      "why_ar": "الشرط: I get hungry (مضارع)، النتيجة: I will cook."
+     },
+     {
+      "n": "2 (go to bed late) (be tired)",
+      "answer": "If you go to bed late, you will be tired.",
+      "why_ar": "you + الفعل بلا s في المضارع، والنتيجة will be."
+     },
+     {
+      "n": "3 (take a message) (be out)",
+      "answer": "My mother will take a message if I am out.",
+      "why_ar": "هنا النتيجة جايّة قبل الشرط، فما فيهاش فاصلة. am خاطر I."
+     },
+     {
+      "n": "4 (not hurry) (be late)",
+      "answer": "If we don't hurry, we will be late.",
+      "why_ar": "النفي في الشرط بـ don't + الفعل الأساسي."
+     },
+     {
+      "n": "5 (ask Raed) (phone me tonight)",
+      "answer": "I will ask Raed to come to the party if he phones me tonight.",
+      "why_ar": "he phones بالـ s خاطر he في المضارع البسيط."
+     }
+    ],
+    "verify_note_ar": "الحلول الخمسة من كتاب المعلم ص130، وطابقتها مع الصورة (خمس جمل، كل واحدة بفعلين بين قوسين)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 79,
+    "lesson_code": "7.5",
+    "audio_needed": false,
+    "instruction": "Complete the conversation with words from the box.",
+    "why_ar": "تكمّل الحوار بكلمات من الصندوق: will و won't. والقاعدة: النتيجة في الشرط تاخذ will.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "will",
+      "why_ar": "أول كلمة في الصندوق، وتدخل في النتيجة: I will …"
+     },
+     {
+      "n": "2",
+      "answer": "wet",
+      "why_ar": "إذا مشينا في المطر نحنا ح نولّيو مبلولين (wet)."
+     },
+     {
+      "n": "3",
+      "answer": "lost",
+      "why_ar": "get lost = يتيه، وهي من مفردات الدرس."
+     },
+     {
+      "n": "4",
+      "answer": "ask",
+      "why_ar": "نسألو حد على الطريق إذا تيهنا."
+     },
+     {
+      "n": "5",
+      "answer": "lend",
+      "why_ar": "lend = يسلّف؛ توم يسلّف جون حاجة."
+     },
+     {
+      "n": "6",
+      "answer": "too",
+      "why_ar": "too = كذلك / كذلك في آخر الجملة."
+     },
+     {
+      "n": "7",
+      "answer": "feet",
+      "why_ar": "feet جمع foot (الرجلين)."
+     },
+     {
+      "n": "8",
+      "answer": "want",
+      "why_ar": "want to + فعل = يبي يعمل حاجة."
+     },
+     {
+      "n": "9",
+      "answer": "do",
+      "why_ar": "فعل مساعد في السؤال ولا في النفي."
+     },
+     {
+      "n": "10",
+      "answer": "go",
+      "why_ar": "go بعد will ولا بعد to بلا تصريف."
+     }
+    ],
+    "verify_note_ar": "الترتيب من كتاب المعلم ص131 (will / wet / lost / ask / lend / too / feet / want / do / go)، والكلمات كلها من صندوق التمرين. الفراغات تجي بترتيب المحادثة من الأول للآخر."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l5-img1",
+    "path": "prep2/u7/images/l5_cb_conv1.jpg",
+    "caption_ar": "النصف الأول من المحادثة (كتاب الحصة ص80): ماما وسعيد يدوّرو على أمل، الفراغات 1–5 والرسمة",
+    "w": 800,
+    "h": 632,
+    "bytes": 58431
+   },
+   {
+    "id": "prep2-u7-l5-img2",
+    "path": "prep2/u7/images/l5_cb_conv2.jpg",
+    "caption_ar": "النصف الثاني: الفراغات 6 و7، وجمل a–g اللي نختارو منها («What did Saeed say?») — ص80",
+    "w": 800,
+    "h": 568,
+    "bytes": 48520
+   },
+   {
+    "id": "prep2-u7-l5-img3",
+    "path": "prep2/u7/images/l5_wb_a.jpg",
+    "caption_ar": "تمرين A: خمس جمل شرطية بفعلين بين قوسين نكتبوهم بالصيغة الصحيحة (كتاب الواجب ص79)",
+    "w": 800,
+    "h": 477,
+    "bytes": 33069
+   },
+   {
+    "id": "prep2-u7-l5-img4",
+    "path": "prep2/u7/images/l5_wb_b.jpg",
+    "caption_ar": "تمرين B: محادثة بين جون وتوم فيها عشرة فراغات وصندوق كلمات (ص79)",
+    "w": 800,
+    "h": 548,
+    "bytes": 33448
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "المحادثة في كتاب الحصة ص80 نص قراءة كامل (ماما وسعيد، 7 أدوار). لازم صوت: mp3 للمحادثة كاملة + mp3 لكل دور، والمقطع الرسمي رقم 42 موجود. ما نولّدوش الصوت توا.",
+   "method_ar": "mp3 للنص كامل + mp3 لكل فقرة/جملة، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Where was Amal two minutes ago?",
+    "options": [
+     "In the bathroom",
+     "In the sitting room",
+     "In the garden"
+    ],
+    "answer": 1,
+    "why_ar": "سعيد يقول: She was in the sitting room two minutes ago."
+   },
+   {
+    "q_en": "Why does the mother say «Oh, no!»?",
+    "options": [
+     "Because she is tired",
+     "Because the bath is full of very hot water",
+     "Because Amal is at school"
+    ],
+    "answer": 1,
+    "why_ar": "ماما تفكّر إن البانيو معمّر بما سخون هلبا وأمل في الحمّام — هذا هو الخطر."
+   },
+   {
+    "q_en": "What does Saeed say at the end?",
+    "options": [
+     "I don't know.",
+     "I'll go and look.",
+     "I've got her, Mum. She's OK."
+    ],
+    "answer": 2,
+    "why_ar": "آخر جملة في المحادثة: لقاها وهي مليحة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح الخطر الحقيقي في القصة (الما السخون في البانيو) خاطر التلميذ يقدر يفكّر إن المشكل غير ضياع الولد.",
+   "زدنا في الشرح كيفاش نختارو كل جملة من a–g بالسؤال اللي قبلها، باش التلميذ يفهم المنطق مش يحفظ الترتيب."
+  ]
+ }
+}

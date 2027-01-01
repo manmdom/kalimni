@@ -1,0 +1,334 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.6 (Where were you yesterday?). المصدر: كتاب الحصة ص42، وكتاب الواجب ص39. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l6",
+  "order": 6,
+  "code": "5.6",
+  "title_en": "Where were you yesterday?",
+  "title_ar": "وين كنتي البارح؟ — was / were والأماكن",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 42,
+    "pdf_page": 44
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "39–40",
+    "pdf_page": 40
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل Where were you yesterday? ويجاوب بـ was / were",
+   "يعرف الأماكن: at home / at school / in the shoe shop / in the café / in the supermarket",
+   "يستعمل حروف الجر الصح مع المكان: at / in",
+   "يقول الساعة: quarter past, half past, quarter to"
+  ],
+  "vocabulary": [
+   {
+    "en": "yesterday",
+    "ar_ly": "البارح",
+    "ipa": "/ˈjestədeɪ/",
+    "example": "Where were you yesterday?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "was / were",
+    "ar_ly": "كان / كانوا (ماضي)",
+    "ipa": "/wɒz/ /wɜː/",
+    "example": "I was at school. They were at home.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "at school",
+    "ar_ly": "في المدرسة",
+    "ipa": "/ət skuːl/",
+    "example": "I was at school at two o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "at home",
+    "ar_ly": "في الدار",
+    "ipa": "/ət həʊm/",
+    "example": "I was at home at four o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in the shoe shop",
+    "ar_ly": "في محل الصبابط",
+    "ipa": "/ɪn ðə ʃuː ʃɒp/",
+    "example": "I was in the shoe shop at quarter past five.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in the café",
+    "ar_ly": "في المقهى",
+    "ipa": "/ɪn ðə ˈkæfeɪ/",
+    "example": "I was in the café at quarter to six.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "supermarket",
+    "ar_ly": "سوق كبير (سوبر ماركت)",
+    "ipa": "/ˈsuːpəmɑːkɪt/",
+    "example": "I was in the supermarket at half past five.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "quarter past / half past / quarter to",
+    "ar_ly": "والربع / ونص / إلا ربع",
+    "ipa": "/ˈkwɔːtə pɑːst/ /hɑːf pɑːst/ /ˈkwɔːtə tuː/",
+    "example": "quarter past five = 5:15",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "was / were",
+    "explain_ar": "I / he / she / it → was. you / we / they → were. I was at home. They were at school. النفي: wasn't / weren't."
+   },
+   {
+    "point": "السؤال بـ was/were",
+    "explain_ar": "Where were you yesterday? — I was at school. السؤال يبدا بـ Where + was/were + الشخص."
+   },
+   {
+    "point": "at / in",
+    "explain_ar": "at home، at school، at the café؛ بس in the shoe shop، in the supermarket (مكان مسقّف كبير)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Where were you yesterday at four o'clock? — I was at home.",
+    "ar_ly": "وين كنتي البارح الساعة أربعة؟ — كنت في الدار.",
+    "label_ar": "نموذج من تمرين C (كتاب الحصة ص42)"
+   },
+   {
+    "en": "I was in the café at quarter to six. / I was at school at two o'clock.",
+    "ar_ly": "كنت في المقهى إلا ربع (5:45). / كنت في المدرسة الساعة ثنتين.",
+    "label_ar": "جمل من تمرين B (كتاب الحصة ص42)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 42,
+    "instruction": "Where can you buy these things?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "الأوشحة الحمرا والبنفسجية (scarves) — في محل الهدوم (clothes shop)",
+      "why_ar": "الأوشحة تتباع في محل الهدوم."
+     },
+     {
+      "n": 2,
+      "answer": "عصير الليمون (a glass of lemonade) — في المقهى (café)",
+      "why_ar": "العصير مشروب، يتباع في المقهى."
+     }
+    ],
+    "why_ar": "وين نشري الحوايج؟ الأوشحة في محل الهدوم، وعصير الليمون في المقهى. علاش؟ لأن كل حاجة تتباع في مكانها، وهذا اللي يفرق بين المحلات.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 42,
+    "instruction": "Match the sentences to the correct pictures.",
+    "answers": [
+     {
+      "n": "a",
+      "answer": "5 (café)",
+      "why_ar": "«I was in the café at quarter to six» — المقهى هو الصورة اللي فيها لافتة CAFE."
+     },
+     {
+      "n": "b",
+      "answer": "1 (school)",
+      "why_ar": "«I was at school at two o'clock» — المبنى الكبير اللي فيه علم = المدرسة."
+     },
+     {
+      "n": "c",
+      "answer": "2 (home)",
+      "why_ar": "«I was at home at four o'clock» — المبنى الصغير اللي فيه بابين = الدار."
+     },
+     {
+      "n": "d",
+      "answer": "3 (shoe shop)",
+      "why_ar": "«I was in the shoe shop at quarter past five» — الحانوت اللي فيه مظلّة = محل الصبابط."
+     },
+     {
+      "n": "e",
+      "answer": "4 (supermarket)",
+      "why_ar": "«I was in the supermarket at half past five» — اللافتة مكتوب عليها SUPERMARKET."
+     }
+    ],
+    "why_ar": "نطابقو الجمل بالصور: المقهى، المدرسة، الدار، محل الأحذية، السوبرماركت. علاش؟ لأن كل جملة تقول مكان، والصورة هي الدليل.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 42,
+    "instruction": "Ask and answer questions about yourselves. Where were you yesterday at 4 o'clock?",
+    "answers_ar": "أسئلة شخصية. نموذج: Where were you yesterday at four o'clock? — I was at home. / I was at school. / I was in the café.",
+    "audio_needed": false,
+    "why_ar": "was/were للماضي: Where were you yesterday at 4 o'clock? — I was at home. علاش was مع I؟ لأن I تاخذ was، وyou/we/they ياخدو were — وهذا الفرق المهم."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 39,
+    "lesson_code": "5.6",
+    "instruction": "Fill in the tables. (Where / was / I / yesterday? + was–were)",
+    "answers_ar": "جدول was/were: I was، you were، he was، she was، it was، we were، they were. والسؤال: Where was I? / Where were you? / Where was he? …",
+    "why_ar": "جدول was/were: I was، you were، he was، she was، it was، we were، they were. علاش was مرة وwere مرة؟ لأن was للمفرد (I/he/she/it)، وwere للجمع وyou."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 40,
+    "lesson_code": "5.6",
+    "instruction": "Write sentences. Where were they yesterday?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Yesterday, Aisha was at the supermarket.",
+      "why_ar": "Aisha مفردة → was؛ والصورة الأولى مبنى طويل منخفض بشريط شبابيك ومظلّة = السوق الكبير."
+     },
+     {
+      "n": 2,
+      "answer": "Yesterday, the boys were at school.",
+      "why_ar": "the boys جمع → were؛ والصورة الثانية مبنى كبير بعلم فوق السطح ودرج = المدرسة."
+     },
+     {
+      "n": 3,
+      "answer": "Yesterday, Mum was at home.",
+      "why_ar": "Mum مفردة → was؛ والصورة الثالثة بيت صغير أبيض ببابين = الدار."
+     }
+    ],
+    "why_ar": "نكتبو جمل بالماضي: Aisha was at the supermarket. علاش was مرة وwere مرة؟ لأن Aisha وحدة، وthe boys جمع ← were."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l6-img1",
+    "path": "prep1/u5/images/prep1-u5-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — وين نشري الأوشحة والعصير (كتاب الحصة ص42)",
+    "w": 800,
+    "h": 543,
+    "bytes": 42555
+   },
+   {
+    "id": "prep1-u5-l6-img2",
+    "path": "prep1/u5/images/prep1-u5-l6-cb-b.jpg",
+    "caption_ar": "تمرين B — وصّل الجمل بالصور (كتاب الحصة ص42)",
+    "w": 800,
+    "h": 907,
+    "bytes": 87270
+   },
+   {
+    "id": "prep1-u5-l6-img3",
+    "path": "prep1/u5/images/prep1-u5-l6-cb-c-look.jpg",
+    "caption_ar": "تمرين C + صندوق Look! at/in (كتاب الحصة ص42)",
+    "w": 800,
+    "h": 514,
+    "bytes": 40372
+   },
+   {
+    "id": "prep1-u5-l6-img4",
+    "path": "prep1/u5/images/prep1-u5-l6-wb-a.jpg",
+    "caption_ar": "جدول was/were — تمرين A (كتاب الواجب ص39)",
+    "w": 800,
+    "h": 500,
+    "bytes": 22895
+   },
+   {
+    "id": "prep1-u5-l6-img5",
+    "path": "prep1/u5/images/prep1-u5-l6-wb-b.jpg",
+    "caption_ar": "تمرين B — اكتب جمل was/were (كتاب الواجب ص40)",
+    "w": 800,
+    "h": 515,
+    "bytes": 23102
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "I ___ at school yesterday.",
+    "options": [
+     "was",
+     "were",
+     "am"
+    ],
+    "answer": "was",
+    "why_ar": "I → was."
+   },
+   {
+    "q_en": "They ___ at the beach yesterday.",
+    "options": [
+     "was",
+     "were",
+     "is"
+    ],
+    "answer": "were",
+    "why_ar": "They → were."
+   },
+   {
+    "q_en": "Where ___ you yesterday?",
+    "options": [
+     "was",
+     "were",
+     "are"
+    ],
+    "answer": "were",
+    "why_ar": "you → were."
+   },
+   {
+    "q_en": "half past five =",
+    "options": [
+     "5:30",
+     "5:15",
+     "4:45"
+    ],
+    "answer": "5:30",
+    "why_ar": "half past = ونص."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص42 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص39–40؛ صيغة الجدول was/were قياسية."
+  ]
+ }
+}

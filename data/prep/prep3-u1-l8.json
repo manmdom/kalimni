@@ -1,0 +1,532 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.8 (Bob and Bashir) + Round up الوحدة. المصدر: كتاب الحصة ص19–20 (الحكاية) وص21 (Round up)، وكتاب الواجب ص15 (A وB) وص16 (C وD). الأجوبة مقارنة بمفتاح كتاب المعلّم ص35–36 ونص السماع المطبوع في Transcripts ص103. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l8",
+  "order": 8,
+  "code": "1.8",
+  "title_en": "Bob and Bashir",
+  "title_ar": "بوب وبشير",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "19-21",
+    "pdf_page": "20-22"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "15-16",
+    "pdf_page": "16-17"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. Round up الوحدة في ص21 وهو جزء من الدرس 8 في كتاب المعلّم."
+  },
+  "objectives_ar": [
+   "يسمع ويقرا حكاية طويلة ويفهم أحداثها بالترتيب",
+   "يجاوب أسئلة فهم: منو يحكي؟ وين رايحين؟ قدّاش حاجة خايبة صارت لبوب؟",
+   "يطلّع معاني كلمات من السياق: flight attendant, passport, suitcase, customs officer, fewer",
+   "يفهم علامات الكلام (speech marks) ويستعملها في الحكاية",
+   "يعبّي information sheet على الحكاية (عنوان، شخصيات، موضوع، رأي، كلمات جديدة)",
+   "يعمل Round up للوحدة: يقترح، يحكي على اللي يحب وما يحب، يوصف الناس، يقول قدّاش صارلو، ويعطي رأيو"
+  ],
+  "vocabulary": [
+   {
+    "en": "flight attendant",
+    "ar_ly": "مضيفة الطيران",
+    "ipa": "/ˈflaɪt əˌtendənt/",
+    "example": "The flight attendant said, 'It doesn't matter.'",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "seat",
+    "ar_ly": "كرسي (في الطيارة)",
+    "ipa": "/siːt/",
+    "example": "There was orange juice on the seat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "asleep",
+    "ar_ly": "نايم، راقد",
+    "ipa": "/əˈsliːp/",
+    "example": "I was asleep when we landed.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "passport",
+    "ar_ly": "جواز السفر (باسبور)",
+    "ipa": "/ˈpɑːspɔːt/",
+    "example": "The man looked at our passports.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "appear",
+    "ar_ly": "يبان / يطلع",
+    "ipa": "/əˈpɪə(r)/",
+    "example": "The first suitcases appeared.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fewer",
+    "ar_ly": "أقل (في العدد)",
+    "ipa": "/ˈfjuːə(r)/",
+    "example": "There were fewer and fewer cases going round.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "customs officer",
+    "ar_ly": "موظف الجمارك",
+    "ipa": "/ˈkʌstəmz ˌɒfɪsə(r)/",
+    "example": "The customs officer asked Bob to open his suitcase.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "declare",
+    "ar_ly": "يصرّح (بالحوايج في الجمارك)",
+    "ipa": "/dɪˈkleə(r)/",
+    "example": "Do you have anything to declare?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "suitcase",
+    "ar_ly": "شنطة السفر",
+    "ipa": "/ˈsuːtkeɪs/",
+    "example": "He picked up the wrong suitcase.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Would you mind?",
+    "ar_ly": "تسمح لي ...؟ / ما عندكش مانع ...؟",
+    "ipa": "/wʊd juː ˈmaɪnd/",
+    "example": "Would you mind opening your suitcase, please?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "It doesn't matter",
+    "ar_ly": "ما فيها والو / ما يهمّش",
+    "ipa": "/ɪt ˈdʌznt ˈmætə(r)/",
+    "example": "'I'm sorry.' 'It doesn't matter.'",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "unlucky",
+    "ar_ly": "مش محظوظ",
+    "ipa": "/ʌnˈlʌki/",
+    "example": "Two unlucky things happen to Bob.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "علامات الكلام (Speech marks)",
+    "explain_ar": "لما ننقلو كلام واحد، نحطّوه بين علامتين: 'I'm sorry,' I said. وعلامة الترقيم (فاصلة ولا استفهام ولا تعجّب) تروح جوا العلامة: 'Where is your case?' asked Bashir. وكل كلام جديد يبدا بحرف كبير."
+   },
+   {
+    "point": "fewer وfewer and fewer",
+    "explain_ar": "fewer = أقل في العدد، وتتستعمل مع الأسماء اللي تتعدّد (cases, students). fewer and fewer = كل ما يمشي الوقت يقلّو: There were fewer and fewer cases going round."
+   },
+   {
+    "point": "طلب مؤدب: Would you mind ...?",
+    "explain_ar": "Would you mind opening your suitcase? = تسمح تفتح الشنطة؟ بعد would you mind يجي الفعل+ing. وهذي أرقى من Open your suitcase."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I was flying to Australia to the World Youth Camp. I met Bashir when he got on at Tripoli. Now we were flying to Brisbane.",
+    "ar_ly": "بوب كان طاير لأستراليا لمخيّم الشباب العالمي. قابل بشير لما طلع معاه في طرابلس، وتوا زوزهم طايرين لبريسبان.",
+    "label_ar": "البداية"
+   },
+   {
+    "en": "'I'm sorry,' I said. 'It doesn't matter,' said the flight attendant. 'I'll get you another one.' She tried to smile at me. There was orange juice everywhere - on the floor, on the seat and all over the flight attendant.",
+    "ar_ly": "أول حاجة خايبة: بوب كبّ عصير برتقال. قال «سامحيني»، المضيفة قالت «ما فيها والو، نجيبلك واحد آخر» وحاولت تبتسملو. العصير كان في كل مكان: في الأرض، في الكرسي، وعلى المضيفة روحها.",
+    "label_ar": "الحاجة الخايبة الأولى"
+   },
+   {
+    "en": "'Never mind,' said Bashir. 'Accidents can happen to anyone.' 'But why do they always happen to me?' I asked.",
+    "ar_ly": "بشير قالو «ما تخمّش، الغلط يصير لأي حد». وبوب جاوب «بس علاش دايمًا يصير لي أنا؟».",
+    "label_ar": "بشير يهدّي فيه"
+   },
+   {
+    "en": "I was asleep when we landed. 'We're here,' said Bashir. The man who looked at our passports was very friendly, but Bashir could not understand him. He spoke a different kind of English.",
+    "ar_ly": "بوب كان راقد لما هبطت الطيارة. موظف الباسبورات كان بشوش، بس بشير ما فهموش خاطر يحكي نوع إنجليزي مختلف (بلكنة أسترالية).",
+    "label_ar": "الوصول"
+   },
+   {
+    "en": "About twenty minutes later, the first suitcases appeared. 'Here's mine,' shouted Bashir. 'It's the first one!' 'And here's mine,' I said. 'The blue one. Can you get it, please, Bashir?' He picked up the blue case.",
+    "ar_ly": "بعد عشرين دقيقة بدات الشنط تطلع. بشير لقى شنطتو الأولى، وبوب قال «متاعي هي الزرقاء، هاتها يا بشير». بشير شال الشنطة الزرقاء.",
+    "label_ar": "الشنط"
+   },
+   {
+    "en": "'Thank you,' said a grey-haired old lady behind us. 'Thank you so much. How kind of you.' She took the case and left. 'It looked like my case,' I said.",
+    "ar_ly": "جات عجوزة شعرها أبيض وقالت «شكرًا، شكرًا هلبا، شنو هذا الكرم» وخدات الشنطة ومشات. وبوب قال «كانت تشبه شنطتي».",
+    "label_ar": "الحاجة الخايبة الثانية"
+   },
+   {
+    "en": "'Where is your case, then?' asked Bashir. Now there were fewer and fewer cases going round. 'It's not here. It's lost. What shall I do?' I shouted. 'Why do these things always happen to me? Why me?' I was worried.",
+    "ar_ly": "بشير سألو «وين شنطتك؟» والشنط ولّت تقلّ على الحزام. بوب عيّط «مافيهاش، ضاعت، شنو ندير؟ علاش دايمًا أنا؟» وكان قلقان.",
+    "label_ar": "الشنطة ضاعت"
+   },
+   {
+    "en": "'Don't worry,' said Bashir. 'Look, here it is. I knew it wasn't lost.'",
+    "ar_ly": "بشير قالو «ما تخمّش، ها هي، كنت عارف إنها ما ضاعتش».",
+    "label_ar": "لقاو شنطة"
+   },
+   {
+    "en": "We walked towards the customs desk. 'Do you have anything to declare?' asked the customs officer. 'No,' I said. 'We're going to the World Youth Camp.'",
+    "ar_ly": "مشيو لطاولة الجمارك. الموظف سأل «عندك حاجة تصرّح بيها؟» وبوب قال «لا، احنا رايحين لمخيّم الشباب العالمي».",
+    "label_ar": "الجمارك"
+   },
+   {
+    "en": "'That's nice,' said the customs officer. 'But would you mind opening your suitcase, please?'",
+    "ar_ly": "الموظف قال «زين»، وبعدها طلب منو بكل أدب «تسمح تفتح الشنطة؟».",
+    "label_ar": "طلب الموظف"
+   },
+   {
+    "en": "I opened my case and the customs officer looked inside. Then he looked at me. Bashir looked at me. I looked at the case. 'Oh, no! It's the old lady's. Now what shall I do? Oh, why me? Why do these things always happen to me?'",
+    "ar_ly": "بوب فتح الشنطة، والموظف طلّع راسو فيه، وبشير طلّع فيه، وبوب طلّع في الشنطة: يا ساتر! هذي شنطة العجوزة، مش متاعو.",
+    "label_ar": "النهاية"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "19",
+    "audio_needed": true,
+    "instruction": "Listen and read the story then answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bob.",
+      "why_ar": "الحكاية كلها بصيغة I: «I was flying to Australia»، واللي يحكي هو بوب. بشير شخصية ثانية يقابلها في الطيارة."
+     },
+     {
+      "n": 2,
+      "answer": "To the World Youth Camp in Australia.",
+      "why_ar": "أول جملة في الحكاية: «I was flying to Australia to the World Youth Camp»، فالمكان مخيّم الشباب العالمي في أستراليا."
+     },
+     {
+      "n": 3,
+      "answer": "Two unlucky things: he spilled his orange juice on the flight attendant, and he picked up the wrong suitcase (the old lady's).",
+      "why_ar": "حاجتين: كبّ عصير البرتقال على المضيفة، وخذا الشنطة الغلط من حزام الشنط. السؤال يقول two unlucky things، فتلزموك زوز."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص35–36 ونص السماع ص103.",
+    "why_ar": "المطلوب: تسمع وتقرا الحكاية وتجاوب. الطريقة: نقرا السؤال، ونقلّب على الجملة اللي فيها الجواب في الحكاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "20",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 15 and 16 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to D (pages 15-16).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص15 و16. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص15 و16."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "21",
+    "audio_needed": false,
+    "instruction": "Here are some of the things you practised in Unit 1. Discuss each item with a partner. Take it in turns to give another example.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "ask for and make suggestions: Why don't we start a magazine? / What sections shall we have? / Let's have articles about the school.",
+      "why_ar": "من درس 1.2: الاقتراح يجي بـWhy don't we + الفعل، ولا Let's + الفعل، والسؤال على القرار بـshall we."
+     },
+     {
+      "n": 2,
+      "answer": "talk about things you like or dislike: I love horse-riding. / I hate gardening.",
+      "why_ar": "أفعال الحب والكره (love, like, enjoy, hate) يتبعها الفعل + ing: I love horse-riding، I hate gardening."
+     },
+     {
+      "n": 3,
+      "answer": "describe people with adjectives and relative clauses: I like helpful people. / I like people who help others. / I hate noisy people. / I hate people who shout.",
+      "why_ar": "الوصف بالصفة مباشرة (helpful people) ولا بـwho + فعل (people who tell jokes). who ترجع للشخص."
+     },
+     {
+      "n": 4,
+      "answer": "say how long you have done something: I have known my friend for three years. / We have lived in our new house since September.",
+      "why_ar": "for + مدة (for three years)، وsince + نقطة بداية (since 2019). الفعل في المضارع التام."
+     },
+     {
+      "n": 5,
+      "answer": "ask for and give opinions: What do you think of Tareq's story? / Which story is the best? / I think that Khalid's story is the funniest. Let's choose his.",
+      "why_ar": "من درس 1.5: نسألو What do you think of...? وWhich story is the best? ونجاوبو بـI think لأنها رأي."
+     }
+    ],
+    "why_ar": "التمرين مراجعة الوحدة: كل بند يذكّرك بقاعدة من درس. المطلوب مثال جديد من عندك على كل بند."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "15",
+    "lesson_code": "1.8",
+    "audio_needed": false,
+    "instruction": "Read the story on pages 19 and 20 of your Course Book and complete the information sheet below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Title: Bob and Bashir.",
+      "why_ar": "العنوان هو عنوان الحكاية في الكتاب: Bob and Bashir."
+     },
+     {
+      "n": 2,
+      "answer": "Characters: Bob, Bashir, a flight attendant, an old lady, a customs officer.",
+      "why_ar": "الشخصيات الخمسة: بوب، بشير، المضيفة، العجوزة، وموظف الجمارك. كل واحد ظهر في الحكاية باسمه."
+     },
+     {
+      "n": 3,
+      "answer": "The story is about Bob flying to Australia to the World Youth Camp. He meets Bashir on the flight, and at the end he loses his suitcase!",
+      "why_ar": "ملخّص في جملتين: بوب طاير لأستراليا للمخيّم، يقابل بشير في الطيارة، وفي الآخر يطلع بشير هو اللي خذا شنطتو."
+     },
+     {
+      "n": 4,
+      "answer": "Example: I liked the story because the ending is funny. Bob is always unlucky and the last thing is the worst.",
+      "why_ar": "سؤال رأي: المهم تقول علاش عجبك، وهذا مثال ممكن."
+     },
+     {
+      "n": 5,
+      "answer": "New words: flight attendant, customs officer, declare, appear, fewer.",
+      "why_ar": "كلمات جديدة من الحكاية: flight attendant، customs officer، declare، appear، fewer. كل واحد يكتب اللي ما كانش يعرفو."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص36 (Possible answers 1–3). السؤالان 4 و5 شخصيين.",
+    "why_ar": "المطلوب: تعبّي ورقة معلومات على الحكاية. الطريقة: العنوان، الشخصيات، الملخّص، رأيك، والكلمات الجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "15",
+    "lesson_code": "1.8",
+    "audio_needed": false,
+    "instruction": "Read the definitions and match them to the words below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "passport = b) a special document which lets you visit other countries",
+      "why_ar": "passport = جواز السفر: ورقة رسمية تخليك تسافر لبلاد ثانية. الدليل special document."
+     },
+     {
+      "n": 2,
+      "answer": "suitcase = c) something to put your clothes in when you travel",
+      "why_ar": "suitcase = شنطة السفر: نحطّو فيها الحوايج وقت السفر. الدليل clothes in when you travel."
+     },
+     {
+      "n": 3,
+      "answer": "flight attendant = a) a person who brings food and drink on a plane",
+      "why_ar": "flight attendant = المضيفة: اللي تجيب الأكل والشرب في الطيارة. الدليل brings food and drink on a plane."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص36 (1 b, 2 c, 3 a).",
+    "why_ar": "المطلوب: توصّل كل تعريف بالكلمة. الطريقة: اقرا التعريف وقلّب على الكلمة اللي فيها نفس المعنى."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "16",
+    "lesson_code": "1.8",
+    "audio_needed": false,
+    "instruction": "Write these words in alphabetical order.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "photographer, pile, poetry, price, printer, probably, programme",
+      "why_ar": "الترتيب الأبجدي: نقارنو الحرف الأول، وكان تساوى نروحو للثاني. ph قبل pi قبل po قبل pr، وداخل pr: price قبل printer قبل probably قبل programme."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص36.",
+    "why_ar": "المطلوب: ترتّب الكلمات أبجدياً. الطريقة: نقارنو الحرف الأول، وكان تساوى نروحو للثاني."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "16",
+    "lesson_code": "1.8",
+    "audio_needed": false,
+    "instruction": "Write these sentences correctly.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "'Mum!' I shouted. 'Come here!'",
+      "why_ar": "علامة التعجّب جوّا التنصيص، حرف كبير في Mum وCome، ونقطة بعد الكلام المنقول."
+     },
+     {
+      "n": 2,
+      "answer": "'What's the matter?' she asked.",
+      "why_ar": "علامة الاستفهام جوّا التنصيص، وفاصلة عليا في What's (اختصار what is)، وبعدها she asked بحرف صغير."
+     },
+     {
+      "n": 3,
+      "answer": "'I've broken my brother's computer,' I answered.",
+      "why_ar": "I've فيها فاصلة عليا (I have)، وbrother's خاطر الكمبيوتر متاع خو، وفاصلة جوّا التنصيص قبل I answered."
+     },
+     {
+      "n": 4,
+      "answer": "'He won't be very happy about that,' she said.",
+      "why_ar": "won't = will not، وفاصلة جوّا التنصيص قبل she said، والتنصيص يقفل في آخر الجملة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص36.",
+    "why_ar": "المطلوب: تكتب الجُمل بترقيم صحيح. القاعدة: التنصيص حول الكلام، وعلامة التعجّب ولا الاستفهام جوّا التنصيص، وفاصلة قبل said."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l8-img1",
+    "path": "prep3/u1/images/prep3-u1-l8-img1.jpg",
+    "caption_ar": "صفحة 19 كاملة: بداية حكاية بوب وبشير مع الرسمات (المضيفة، خريطة الطيارة، شنطة العصير)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 107047
+   },
+   {
+    "id": "prep3-u1-l8-img2",
+    "path": "prep3/u1/images/prep3-u1-l8-img2.jpg",
+    "caption_ar": "صفحة 20 كاملة: تكميل الحكاية (العجوزة، الجمارك، الشنطة على الحزام) وتمرين B",
+    "w": 800,
+    "h": 1070,
+    "bytes": 104008
+   },
+   {
+    "id": "prep3-u1-l8-img3",
+    "path": "prep3/u1/images/prep3-u1-l8-img3.jpg",
+    "caption_ar": "صفحة 21 كاملة: Round up الوحدة 1 — Now you can ... / and you can ...",
+    "w": 800,
+    "h": 1070,
+    "bytes": 68562
+   },
+   {
+    "id": "prep3-u1-l8-img4",
+    "path": "prep3/u1/images/prep3-u1-l8-img4.jpg",
+    "caption_ar": "صفحة الواجب 15 كاملة: تمرين A (information sheet) وتمرين B (match the definitions)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 52590
+   },
+   {
+    "id": "prep3-u1-l8-img5",
+    "path": "prep3/u1/images/prep3-u1-l8-img5.jpg",
+    "caption_ar": "صفحة الواجب 16 كاملة: تمرين C (الترتيب الأبجدي) وتمرين D (تصحيح الجُمل وعلامات الكلام)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 40273
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "19-20",
+   "note_ar": "نص القراءة: الحكاية كاملة (بوب يحكي). الصوت: راوي شاب، سرعة 0.95، ونبرة متغيّرة في الكلام المنقول (المضيفة، بشير، العجوزة، موظف الجمارك) — الكتاب نفسه يطلب الانتباه للنبرة.",
+   "method_ar": "mp3 للحكاية كاملة + mp3 لكل مقطع، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "I was flying to Australia to the World Youth Camp. I met Bashir when he got on at Tripoli. Now we were flying to Brisbane.",
+    "'I'm sorry,' I said.",
+    "'It doesn't matter,' said the flight attendant. 'I'll get you another one.' She tried to smile at me. There was orange juice everywhere - on the floor, on the seat and all over the flight attendant.",
+    "'Never mind,' said Bashir. 'Accidents can happen to anyone.'",
+    "'But why do they always happen to me?' I asked.",
+    "I was asleep when we landed. 'We're here,' said Bashir. The man who looked at our passports was very friendly, but Bashir could not understand him. He spoke a different kind of English.",
+    "'I hope they don't all speak like that,' said Bashir. 'Let's go and get our suitcases.'",
+    "About twenty minutes later, the first suitcases appeared. 'Here's mine,' shouted Bashir. 'It's the first one!'",
+    "'And here's mine,' I said. 'The blue one. Can you get it, please, Bashir?' He picked up the blue case.",
+    "'Thank you,' said a grey-haired old lady behind us. 'Thank you so much. How kind of you.' She took the case and left.",
+    "'It looked like my case,' I said.",
+    "'Where is your case, then?' asked Bashir. Now there were fewer and fewer cases going round.",
+    "'It's not here. It's lost. What shall I do?' I shouted. 'Why do these things always happen to me? Why me?' I was worried.",
+    "'Don't worry,' said Bashir. 'Look, here it is. I knew it wasn't lost.'",
+    "We walked towards the customs desk. 'Do you have anything to declare?' asked the customs officer.",
+    "'No,' I said. 'We're going to the World Youth Camp.'",
+    "'That's nice,' said the customs officer. 'But would you mind opening your suitcase, please?'",
+    "I opened my case and the customs officer looked inside. Then he looked at me. Bashir looked at me. I looked at the case. 'Oh, no! It's the old lady's. Now what shall I do? Oh, why me? Why do these things always happen to me?'"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Who is telling the story?",
+    "options": [
+     "Bob",
+     "Bashir",
+     "The customs officer"
+    ],
+    "answer": "Bob",
+    "why_ar": "الحكاية بصيغة I، وبوب هو اللي كان طاير لأستراليا."
+   },
+   {
+    "q_en": "Where are the boys going?",
+    "options": [
+     "To the World Youth Camp in Australia",
+     "To a school in Tripoli",
+     "To a camp in Libya"
+    ],
+    "answer": "To the World Youth Camp in Australia",
+    "why_ar": "أول جملة في الحكاية."
+   },
+   {
+    "q_en": "What was the first unlucky thing?",
+    "options": [
+     "Bob spilled orange juice on the flight attendant.",
+     "Bob lost his passport.",
+     "Bob missed the plane."
+    ],
+    "answer": "Bob spilled orange juice on the flight attendant.",
+    "why_ar": "العصير كبّ في الأرض والكرسي وعلى المضيفة."
+   },
+   {
+    "q_en": "Whose suitcase did Bob take?",
+    "options": [
+     "An old lady's",
+     "Bashir's",
+     "The customs officer's"
+    ],
+    "answer": "An old lady's",
+    "why_ar": "العجوزة خدات الشنطة الزرقاء، وبوب شال وحدة تشبه لها."
+   },
+   {
+    "q_en": "What did the customs officer ask Bob?",
+    "options": [
+     "To open his suitcase",
+     "To show his ticket",
+     "To pay some money"
+    ],
+    "answer": "To open his suitcase",
+    "why_ar": "«Would you mind opening your suitcase, please?»"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين الواجب A السؤالان 4 و5 (رأي وكلمات جديدة) شخصيين — الأجوبة أمثلة.",
+    "Round up خدمة كلام في زوزات — الأجوبة أمثلة من الكتاب، والكتاب يقبل أمثلة أخرى.",
+    "الأجوبة 1–3 في تمرين A وB وC وD مقارنة بمفتاح كتاب المعلّم ص35–36."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من نص الحكاية.",
+   "شرح القواعد (علامات الكلام، fewer، Would you mind) من الكتاب ومن تمارين الواجب D.",
+   "Round up دخل مع الدرس 8 خاطر كتاب المعلّم يحسبو جزء من الدرس (Course Book pages 19–21)."
+  ]
+ }
+}

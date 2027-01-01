@@ -1,0 +1,338 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.8 (The teacher's letter). المصدر: كتاب الحصة ص36، وكتاب الواجب ص34. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l8",
+  "order": 8,
+  "code": "4.8",
+  "title_en": "The teacher's letter",
+  "title_ar": "جواب المعلّم — قصة وقراية",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 36,
+    "pdf_page": 38
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 34,
+    "pdf_page": 34
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا قصة قصيرة ويفهم أحداثها بالترتيب",
+   "يفهم أسئلة Do you …? ويجاوب Yes, I do / No, I don't",
+   "يختار النهاية الصح من القصة",
+   "يعرف الفرق بين أماكن المدينة وأجزاء البيت ووسايل النقل (odd one out)"
+  ],
+  "vocabulary": [
+   {
+    "en": "Do you walk home?",
+    "ar_ly": "تمشي لداركم على ساقيك؟",
+    "ipa": "/duː juː wɔːk həʊm/",
+    "example": "Do you walk home, Ali? — Yes, sir.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take",
+    "ar_ly": "ياخد / يوصّل",
+    "ipa": "/teɪk/",
+    "example": "Can you take this letter to the bank?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "letter",
+    "ar_ly": "رسالة / جواب",
+    "ipa": "/ˈletə/",
+    "example": "It's the teacher's letter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Don't forget. It's important.",
+    "ar_ly": "ما تنساش. مهمة.",
+    "ipa": "/dəʊnt fəˈɡet/",
+    "example": "Thank you. Don't forget. It's important.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Of course.",
+    "ar_ly": "أكيد / طبعاً",
+    "ipa": "/əv kɔːs/",
+    "example": "Yes, of course, sir.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ride a bike",
+    "ar_ly": "يركب الدرّاجة",
+    "ipa": "/raɪd ə baɪk/",
+    "example": "Do you want to ride it?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "It's time to go home.",
+    "ar_ly": "وقت نمشيو للدار",
+    "ipa": "/ɪts taɪm tə ɡəʊ həʊm/",
+    "example": "Yes, but I can't. It's time to go home.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "odd one out",
+    "ar_ly": "الكلمة اللي ما تنتميش للمجموعة",
+    "ipa": "/ɒd wʌn aʊt/",
+    "example": "Circle the odd one out.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Do you …?",
+    "explain_ar": "السؤال بـ Do you: Do you walk home? — Yes, I do. / No, I don't. الفعل يرجع في الجواب المختصر."
+   },
+   {
+    "point": "Can you …?",
+    "explain_ar": "Can you take this letter to the bank? — Yes, of course. can = يقدر. الجواب Yes, of course = أكيد."
+   },
+   {
+    "point": "أماكن / أجزاء البيت / وسايل نقل",
+    "explain_ar": "odd one out: نشرحو كل مجموعة: أماكن المدينة (cinema, bookshop, mall)، أجزاء البيت (window, floor, door)، اتجاهات (left, right, straight on)، وسايل نقل (car, bus, taxi)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Teacher: Do you walk home, Ali? — Ali: Yes, sir. / Teacher: Do you go past the bank? — Ali: Yes, I do.",
+    "ar_ly": "المعلّم: تمشي لداركم يا علي؟ — علي: اي يا أستاذ. / المعلّم: تعدّي على المصرف؟ — علي: اي، نعدّي.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   },
+   {
+    "en": "Can you take this letter to the bank, please? — Yes, of course, sir.",
+    "ar_ly": "تقدر توصل هالجواب للمصرف، لو سمحت؟ — أكيد يا أستاذ.",
+    "label_ar": "نص مطبوع في الكتاب"
+   },
+   {
+    "en": "Abdullah: Come and see my new bike, Ali. — Ali: OK. / Abdullah: Do you want to ride it? — Ali: Yes, but I can't. It's time to go home.",
+    "ar_ly": "عبدالله: تعال شوف الدرّاجة الجديدة يا علي. — علي: أوكي. / عبدالله: تحب تركبها؟ — علي: اي، بس ما نقدرش. وقت نمشيو للدار.",
+    "label_ar": "نص مطبوع في الكتاب"
+   },
+   {
+    "en": "Ali: Oh, there's the bank. Where's my teacher's letter? I know! It's …",
+    "ar_ly": "علي: آه، هذا المصرف. وين جواب الأستاذ؟ عرفت! هو …",
+    "label_ar": "نص مطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 36,
+    "instruction": "Listen and follow the story.",
+    "answers_ar": "القصة مطبوع كاملة (أربع صور + الحوار)، فما تحتاجش الصوت: الأستاذ يعطي علي جواب باش يوصّلو للمصرف، علي يعدّي على صاحبو عبدالله اللي عنده درّاجة جديدة، يتلهّى بيها وينحني يشوفها، والجواب يطيح على الأرض. بعدها يوصل للمصرف ويكتشف إن الجواب ضاع.",
+    "why_ar": "القصة مطبوعة كاملة: الأستاذ يعطي علي جواب للمصرف، وعلي يتلهّى بدراجة عبدالله وينسى، والجواب يطيح. علاش نقراها؟ لأن السؤال الجاي على نهاية القصة، والقصة هي الدليل.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 36,
+    "instruction": "Choose the best ending. Where is the letter? (a) At school. (b) At Abdullah's. (c) At the bank.",
+    "answers": [
+     {
+      "n": "(b)",
+      "answer": "At Abdullah's ✓",
+      "why_ar": "ظرف أبيض على الأرض حدا درّاجة عبدالله في الصورة الثالثة، وعلي وقتها كان منحني يشوف الدرّاجة."
+     },
+     {
+      "n": "(a)",
+      "answer": "At school ✗",
+      "why_ar": "علي خذا الجواب من المعلّم وطلع بيه من القسم."
+     },
+     {
+      "n": "(c)",
+      "answer": "At the bank ✗",
+      "why_ar": "في المصرف يقلّب جيوبو فاضية وكتبه مفرّقة على الأرض، وما لقى الجواب."
+     }
+    ],
+    "why_ar": "الجواب (b) At Abdullah's. علاش؟ لأن الجواب طاح وين كان واقف مع عبدالله، ووصل المصرف بلا جواب. والأدلة من القصة، مو من التخمين.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 34,
+    "lesson_code": "4.8",
+    "instruction": "Write directions to a place on the map in lesson 7. Use some of the words below.",
+    "answers_ar": "تمرين كتابة حرة. نموذج (للمصرف): Walk along this street. Turn left at the supermarket. Go past the café and cross over. Turn right and go straight on. The bank is on your right.",
+    "audio_needed": false,
+    "why_ar": "نكتبو اتجاهات لمكان على خريطة درس 7: Walk along ← Turn left at ← Go past ← Cross ← Turn right. علاش هذا الترتيب؟ لأنه ترتيب الخطوات في الخريطة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 34,
+    "lesson_code": "4.8",
+    "instruction": "Ask your partner to read the directions and find the place.",
+    "answers_ar": "حوار حر: واحد يقرا الاتجاهات والثاني يتبعهم على الخريطة ويقول المكان. ما فيهوش كتابة.",
+    "audio_needed": false,
+    "why_ar": "واحد يقرا والثاني يتّبع على الخريطة ويقول المكان. علاش؟ لأن الاتجاهات تتأكد بالتطبيق، مو بالحفظ."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 34,
+    "lesson_code": "4.8",
+    "instruction": "Circle the odd one out in each group.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "bus",
+      "why_ar": "bus وسيلة نقل، والباقي (cinema, bookshop, mall) أماكن."
+     },
+     {
+      "n": 2,
+      "answer": "bank",
+      "why_ar": "bank مبنى/مكان، والباقي (window, floor, door) أجزاء في البيت."
+     },
+     {
+      "n": 3,
+      "answer": "shelf",
+      "why_ar": "shelf حاجة في البيت، والباقي (left, right, straight on) اتجاهات."
+     },
+     {
+      "n": 4,
+      "answer": "car park",
+      "why_ar": "car park مكان، والباقي (car, bus, taxi) وسايل نقل."
+     },
+     {
+      "n": 5,
+      "answer": "kitchen",
+      "why_ar": "kitchen غرفة في البيت، والباقي (hospital, mosque, post office) أماكن في المدينة."
+     }
+    ],
+    "why_ar": "نختارو الكلمة الغريبة في كل مجموعة: bus (الباقي أماكن)، bank (الباقي حوايج)، shelf، car park، kitchen. علاش ندوّرو على الغريب؟ لأن السؤال يبي نعرفو الفئة، والغريب ما ينتميش ليها."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l8-img1",
+    "path": "prep1/u4/images/prep1-u4-l8-cb-a1.jpg",
+    "caption_ar": "تمرين A — القصة: المعلّم يعطي علي الجواب (كتاب الحصة ص36)",
+    "w": 800,
+    "h": 476,
+    "bytes": 55813
+   },
+   {
+    "id": "prep1-u4-l8-img2",
+    "path": "prep1/u4/images/prep1-u4-l8-cb-a2.jpg",
+    "caption_ar": "تمرين A — عبدالله والدرّاجة، والجواب يطيح على الأرض (كتاب الحصة ص36)",
+    "w": 800,
+    "h": 777,
+    "bytes": 110839
+   },
+   {
+    "id": "prep1-u4-l8-img3",
+    "path": "prep1/u4/images/prep1-u4-l8-cb-b.jpg",
+    "caption_ar": "تمرين B — اختار النهاية: وين الجواب؟ (كتاب الحصة ص36)",
+    "w": 800,
+    "h": 418,
+    "bytes": 52185
+   },
+   {
+    "id": "prep1-u4-l8-img4",
+    "path": "prep1/u4/images/prep1-u4-l8-wb-a-b.jpg",
+    "caption_ar": "تمرين A (اكتب اتجاهات) و B (حوار) (كتاب الواجب ص34)",
+    "w": 800,
+    "h": 616,
+    "bytes": 29571
+   },
+   {
+    "id": "prep1-u4-l8-img5",
+    "path": "prep1/u4/images/prep1-u4-l8-wb-c.jpg",
+    "caption_ar": "تمرين C — الكلمة الشاذة في كل مجموعة (كتاب الواجب ص34)",
+    "w": 800,
+    "h": 821,
+    "bytes": 39081
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Do you walk home? — Yes, I ___.",
+    "options": [
+     "do",
+     "am",
+     "walk"
+    ],
+    "answer": "do",
+    "why_ar": "الجواب المختصر على Do you: Yes, I do."
+   },
+   {
+    "q_en": "Can you take this letter ___ the bank?",
+    "options": [
+     "to",
+     "at",
+     "on"
+    ],
+    "answer": "to",
+    "why_ar": "take … to = يوصّل لـ."
+   },
+   {
+    "q_en": "Odd one out: cinema / bookshop / mall / ___",
+    "options": [
+     "bus",
+     "bank",
+     "park"
+    ],
+    "answer": "bus",
+    "why_ar": "bus وسيلة نقل، الباقي أماكن."
+   },
+   {
+    "q_en": "It's time ___ go home.",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": "to",
+    "why_ar": "It's time to + فعل."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي: تمرين A (القصة) مسجّل في الأصل — بس القصة مطبوعة كاملة فالحل كامل.",
+    "الجواب الصحيح للنهاية (At Abdullah's) مستنتج من الصورة الثالثة (الورقة على الأرض) — ما فيهاش مفتاح رسمي."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "course_book_answers — من قراءة ص36 كصورة (1 يناير 2027)؛ الحوار مطبوع والصور واضحة.",
+   "workbook_answers C — كل مجموعة متحققة من معاني الكلمات."
+  ]
+ }
+}

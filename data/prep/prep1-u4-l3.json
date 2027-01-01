@@ -1,0 +1,329 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.3 (Where are they?). المصدر: كتاب الحصة ص31، وكتاب الواجب ص29. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l3",
+  "order": 3,
+  "code": "4.3",
+  "title_en": "Where are they?",
+  "title_ar": "وينهم؟ — الأماكن في المدينة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 31,
+    "pdf_page": 33
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 29,
+    "pdf_page": 29
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي أماكن في المدينة: bookshop, toyshop, cinema, bank, café, supermarket, block of flats, car park",
+   "يوصف مكان محل بالنسبة لمحل ثاني: next to / opposite / between / behind / in front of",
+   "يقرا جملة ويصحّحها إذا كانت غلط حسب الصورة",
+   "يسأل Where's the …? ويجاوب It's next to …"
+  ],
+  "vocabulary": [
+   {
+    "en": "bookshop",
+    "ar_ly": "مكتبة (محل كتب)",
+    "ipa": "/ˈbʊkʃɒp/",
+    "example": "There's a bookshop next to the toyshop.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "toyshop",
+    "ar_ly": "محل ألعاب",
+    "ipa": "/ˈtɔɪʃɒp/",
+    "example": "The toyshop is opposite the bank.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cinema",
+    "ar_ly": "سينما",
+    "ipa": "/ˈsɪnəmə/",
+    "example": "The cinema is next to the toyshop.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "car park",
+    "ar_ly": "موقف سيارات",
+    "ipa": "/ˈkɑː pɑːk/",
+    "example": "There's a car park behind the cinema.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bank",
+    "ar_ly": "مصرف / بنك",
+    "ipa": "/bæŋk/",
+    "example": "The bank is next to the café.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "café",
+    "ar_ly": "مقهى",
+    "ipa": "/ˈkæfeɪ/",
+    "example": "There's a café next to the supermarket.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "supermarket",
+    "ar_ly": "سوق كبير (سوبر ماركت)",
+    "ipa": "/ˈsuːpəmɑːkɪt/",
+    "example": "The supermarket is under the cinema.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "block of flats",
+    "ar_ly": "عمارة سكنية",
+    "ipa": "/blɒk əv flæts/",
+    "example": "There's a block of flats behind the supermarket.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "There's + مكان",
+    "explain_ar": "نوصفو المدينة: There's a bank next to the café. There's = فيه. الحاجة الوحدة نستعملو ليها There's."
+   },
+   {
+    "point": "next to / opposite / between / behind / in front of",
+    "explain_ar": "next to = حدا (جنب)، opposite = قبالة (في الجهة المقابلة)، between = بين زوز، behind = ورا، in front of = قدّام."
+   },
+   {
+    "point": "التصحيح",
+    "explain_ar": "لما تكون الجملة غلط، نبدّلو الكلمة الغلط بس: There's a bank behind the supermarket ← There's a block of flats behind the supermarket."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Where's the café? — It's next to the bank. — That's right.",
+    "ar_ly": "وين المقهى؟ — حدا المصرف. — صحيح.",
+    "label_ar": "نص مطبوع في الكتاب (تمرين C)"
+   },
+   {
+    "en": "There's a café next to the supermarket.",
+    "ar_ly": "فيه مقهى حدا السوق الكبير.",
+    "label_ar": "جملة مطبوعة في تمرين A"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 31,
+    "instruction": "Look at the picture. Then read the sentences. Correct the three wrong sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "صحيحة",
+      "why_ar": "المقهى حدا السوق الكبير في نفس الصف."
+     },
+     {
+      "n": 2,
+      "answer": "غلط — والصح: There's a block of flats behind the supermarket.",
+      "why_ar": "المصرف في الصف التحتاني على اليسار، واللي ورا السوق الكبير عمارة سكنية."
+     },
+     {
+      "n": 3,
+      "answer": "صحيحة",
+      "why_ar": "المقهى بين المصرف والسوق الكبير."
+     },
+     {
+      "n": 4,
+      "answer": "صحيحة",
+      "why_ar": "العمارة ورا السوق، يعني السوق قدّامها."
+     },
+     {
+      "n": 5,
+      "answer": "غلط — والصح: There's a bookshop opposite the bank.",
+      "why_ar": "قبالة المصرف في الخريطة المكتبة (bookshop)، ومحل الألعاب قبالة المقهى."
+     },
+     {
+      "n": 6,
+      "answer": "غلط — والصح: There's a supermarket under the cinema.",
+      "why_ar": "تحت السينما فيه السوق الكبير، مش محل."
+     }
+    ],
+    "why_ar": "ثلاث جمل غلط، نلقاوهم ونصلحوهم من الصورة: block of flats ورا السوبرماركت، bookshop مقابل المصرف، supermarket تحت السينما. علاش؟ لأن الصورة هي المرجع، والجملة لازم تطابقها.",
+    "verify_note_ar": "الرسمة تخطيطية بالأبيض والأسود والخطوط تربط السوق بالعمارة؛ قريناها من السكان بدقة كافية (الصفوف والمربعات واضحة)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 31,
+    "instruction": "Look at the picture. Try to remember where things are.",
+    "answers_ar": "تمرين حفظ: الطالب يغطّي الصورة ويحاول يتذكّر أماكن المحلات. ما فيهوش كتابة.",
+    "audio_needed": false,
+    "why_ar": "تمرين حفظ: نغطيو الصورة ونتذكرو أماكن المحلات. علاش؟ لأن اللي يعرف الأماكن بلا ما يشوف، يقدر يسأل ويجاوب بسرعة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 31,
+    "instruction": "Work in pairs. Your partner's book is closed. Ask your partner questions.",
+    "answers_ar": "حوار. النموذج المطبوع: Where's the café? — It's next to the bank. — That's right. نماذج: Where's the cinema? — It's next to the toyshop. / Where's the supermarket? — It's between the café and the block of flats. / Where's the car park? — It's behind the cinema.",
+    "why_ar": "نسألو ونجاوبو: Where's the café? — It's next to the bank. علاش next to ومو near؟ لأن next to معناها ملاصق، وnear قريبة بس — والفرق يبان في الخريطة.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 29,
+    "lesson_code": "4.3",
+    "instruction": "Listen to Aisha talking about her new home. Tick the things she says about it.",
+    "answers_ar": "غير متوفر — تمرين سماع وما فيهاش صوت رسمي لأولى إعدادي.",
+    "verify_note_ar": "ما نخمّنوش علامات ✔. الحل يحتاج التسجيل الرسمي، وهو غير موجود (لا Teacher Book ولا Transcripts ولا audio لأولى إعدادي).",
+    "audio_needed": true,
+    "unverified": true,
+    "why_ar": "سماع: نسمع عايشة وشنو قالت على بيتها الجديد. علاش ما نخمّنوش؟ لأن الكلام في الصوت مش في الصفحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 29,
+    "lesson_code": "4.3",
+    "instruction": "Use your answers to complete Aisha's description.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والتكملة مبنية على علامات تمرين A — ما نكملوش بالتخمين.",
+    "verify_note_ar": "الفراغات (1)–(9) كلها من محتوى التسجيل. لو توفّر الصوت نكملوها فوراً. هيكل النص: Our new house is (1) … . There's a (2) … opposite our house. Our house has (3) … bedrooms. My bedroom is (4) … and it's got a (5) … window. There's a (6) … . I've got lots of books (7) … . I sit (8) … to read. I do my homework (9) … .",
+    "unverified": true,
+    "why_ar": "التكملة مبنية على علامات تمرين A. علاش ما نكملوش؟ لأن اللي ما سمعناهش ما نعرفوهش، والتخمين يغلّط الطالب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 29,
+    "lesson_code": "4.3",
+    "instruction": "Write about your home. Start like this: I live in a … / There's a … / Our house has …",
+    "answers_ar": "تمرين كتابة حرة. نموذج: I live in a flat in Tripoli. There's a small shop opposite our house. Our house has two bedrooms. I do my homework in the sitting room.",
+    "audio_needed": false,
+    "why_ar": "نكتبو على بيتنا بنفس القوالب: I live in a… / There's a… / Our house has… علاش نفس القوالب؟ لأنها قوالب نص عايشة، والدرس يبني على اللي قبله."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l3-img1",
+    "path": "prep1/u4/images/prep1-u4-l3-cb-a-map.jpg",
+    "caption_ar": "تمرين A — رسمة المحلات (مكتبة، محل ألعاب، سينما، مصرف، مقهى، سوق، عمارة) (كتاب الحصة ص31)",
+    "w": 800,
+    "h": 588,
+    "bytes": 35659
+   },
+   {
+    "id": "prep1-u4-l3-img2",
+    "path": "prep1/u4/images/prep1-u4-l3-cb-a-sentences.jpg",
+    "caption_ar": "تمرين A — الست جمل المطبوعة (ثلاثة منهم غلط) (كتاب الحصة ص31)",
+    "w": 800,
+    "h": 463,
+    "bytes": 42222
+   },
+   {
+    "id": "prep1-u4-l3-img3",
+    "path": "prep1/u4/images/prep1-u4-l3-cb-c.jpg",
+    "caption_ar": "تمرين C — حوار Where's the café? (كتاب الحصة ص31)",
+    "w": 800,
+    "h": 422,
+    "bytes": 33040
+   },
+   {
+    "id": "prep1-u4-l3-img4",
+    "path": "prep1/u4/images/prep1-u4-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — سماع عائشة: ✔ على اللي تقوله (كتاب الواجب ص29)",
+    "w": 800,
+    "h": 688,
+    "bytes": 47392
+   },
+   {
+    "id": "prep1-u4-l3-img5",
+    "path": "prep1/u4/images/prep1-u4-l3-wb-b-c.jpg",
+    "caption_ar": "تمرين B (تكملة وصف بيت عائشة) و C (اكتب على بيتك) (كتاب الواجب ص29)",
+    "w": 800,
+    "h": 777,
+    "bytes": 57084
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "There's a bank ___ the café. (حدا)",
+    "options": [
+     "next to",
+     "behind",
+     "under"
+    ],
+    "answer": "next to",
+    "why_ar": "حدا = next to."
+   },
+   {
+    "q_en": "The supermarket is ___ the café and the block of flats.",
+    "options": [
+     "between",
+     "opposite",
+     "under"
+    ],
+    "answer": "between",
+    "why_ar": "بين زوز = between."
+   },
+   {
+    "q_en": "The car park is ___ the cinema. (وراها)",
+    "options": [
+     "behind",
+     "in front of",
+     "between"
+    ],
+    "answer": "behind",
+    "why_ar": "ورا = behind."
+   },
+   {
+    "q_en": "There's a toyshop ___ the bank. (قبالته)",
+    "options": [
+     "opposite",
+     "under",
+     "next to"
+    ],
+    "answer": "opposite",
+    "why_ar": "قبالة = opposite (الجهة المقابلة)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A و B — تمرين سماع بلا صوت رسمي: ما انحلّوش، والتخمين ممنوع (قرار محمد).",
+    "ما فيهاش Transcripts ولا Teacher Book لأولى إعدادي، فحل A/B يتوقّف على توفير التسجيل."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "course_book_answers — من قراءة ص31 كصورة (1 يناير 2027)؛ الجمل الغلط 2 و5 و6 متحققة من الرسمة.",
+   "workbook B — حطّينا هيكل النص كامل بالفراغات باش يبان شنو ناقص بالضبط."
+  ]
+ }
+}

@@ -1,0 +1,495 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.1 (The Sports Centre). المصدر: كتاب الحصة ص36، كتاب الواجب ص32، ومفتاح كتاب المعلّم ص60–61 مع نص السماع 15. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l1",
+  "order": 1,
+  "code": "3.1",
+  "title_en": "The Sports Centre",
+  "title_ar": "مركز الرياضة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "36",
+    "pdf_page": "37"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "32",
+    "pdf_page": "33"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الإعلان هو السماع 15."
+  },
+  "objectives_ar": [
+   "يحكي على الرياضة ويسمّي رياضات يعرفها",
+   "يسمع إعلان راديو ويلقط أسماء الرياضات",
+   "يفرّق بين play وdo وgo مع الرياضات",
+   "يسأل ويجاوب على التفضيل: What sports would you like to do? — I'd like to play volleyball",
+   "يستعمل الأزمنة الصحيحة (الماضي المستمر، used to، المضارع التام) في جُمل عن الرياضة"
+  ],
+  "vocabulary": [
+   {
+    "en": "sports centre",
+    "ar_ly": "مركز رياضي",
+    "ipa": "/spɔːts ˈsentə(r)/",
+    "example": "Come to the sports centre and get fit!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "karate",
+    "ar_ly": "كاراتيه",
+    "ipa": "/kəˈrɑːti/",
+    "example": "From the beginning of this year, we can give you lessons in karate.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tennis",
+    "ar_ly": "تنس",
+    "ipa": "/ˈtenɪs/",
+    "example": "We play tennis with a racket and a net.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "athletics",
+    "ar_ly": "ألعاب القوى (جري، قفز، رمي)",
+    "ipa": "/æθˈletɪks/",
+    "example": "In athletics you run, jump and throw.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "gymnastics",
+    "ar_ly": "جمباز",
+    "ipa": "/dʒɪmˈnæstɪks/",
+    "example": "I'd like to do gymnastics.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "basketball",
+    "ar_ly": "كرة السلة",
+    "ipa": "/ˈbɑːskɪtbɔːl/",
+    "example": "Basketball is a game with a ball and two teams.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "football",
+    "ar_ly": "كرة القدم",
+    "ipa": "/ˈfʊtbɔːl/",
+    "example": "We play football with eleven players in each team.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "judo",
+    "ar_ly": "جودو",
+    "ipa": "/ˈdʒuːdəʊ/",
+    "example": "We do judo, karate, etc.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sailing",
+    "ar_ly": "شراع / رياضة القوارب الشراعية",
+    "ipa": "/ˈseɪlɪŋ/",
+    "example": "Sailing needs the sea, a boat and the wind.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "swimming",
+    "ar_ly": "سباحة",
+    "ipa": "/ˈswɪmɪŋ/",
+    "example": "We go swimming in the pool.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "volleyball",
+    "ar_ly": "كرة الطائرة",
+    "ipa": "/ˈvɒlibɔːl/",
+    "example": "I'd like to play volleyball.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "horse-riding",
+    "ar_ly": "ركوب الخيل",
+    "ipa": "/ˈhɔːs raɪdɪŋ/",
+    "example": "And I'd like to go horse-riding.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "information",
+    "ar_ly": "معلومات",
+    "ipa": "/ˌɪnfəˈmeɪʃn/",
+    "example": "Call us on 952841 for more information.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rule",
+    "ar_ly": "قاعدة",
+    "ipa": "/ruːl/",
+    "example": "Can you work out the rules?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "etcetera",
+    "ar_ly": "وغير ذلك (وما إلى ذلك)",
+    "ipa": "/etˈsetərə/",
+    "example": "We play football, tennis, etcetera.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "net",
+    "ar_ly": "شبكة",
+    "ipa": "/net/",
+    "example": "Tennis needs a ball, a net and a racket.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "racket",
+    "ar_ly": "مضرب",
+    "ipa": "/ˈrækɪt/",
+    "example": "You hit the ball with a racket.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "play + رياضة",
+    "explain_ar": "نستعملو play مع الرياضات اللي فيها منافسة ومباريات، يعني ألعاب: play football, play tennis, play volleyball, play basketball. (قاعدة من كتاب المعلّم ص61: play للرياضات التنافسية كالألعاب)"
+   },
+   {
+    "point": "go + فعل+ing",
+    "explain_ar": "نستعملو go مع رياضة الواحد يعملها للترفيه، وغالباً في الهواء الطلق: go swimming, go horse-riding, go sailing. ما نقولوش play swimming."
+   },
+   {
+    "point": "do + رياضة فردية",
+    "explain_ar": "نستعملو do مع الرياضات الفردية اللي الواحد يتدرّب فيها وحدو: do judo, do karate, do gymnastics. ملاحظة: الكتاب في التمرين يستعمل do في السؤال What sport would you like to do?"
+   },
+   {
+    "point": "مراجعة أزمنة في جُمل الرياضة",
+    "explain_ar": "في تمارين الواجب نستعملو: was playing (كنت نلعب — ماضي مستمر)، went (مشيت)، has done / has played (دار/لعب — مضارع تام)، used to go / used to do (كان يروح/يدير وبعد بطّل)، do / does (مضارع بسيط)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Ashby Sports Centre. Come to the sports centre and get fit!",
+    "ar_ly": "مركز أشبي الرياضي. تعالى للمركز الرياضي وتولّى لائق!",
+    "label_ar": "الإعلان — العنوان"
+   },
+   {
+    "en": "You can choose from last year's old favourites: volleyball, swimming, sailing, horse-riding, football, judo, basketball.",
+    "ar_ly": "تقدر تختار من رياضات السنة اللي فاتت اللي كانو محبوبين: كرة الطائرة، السباحة، الشراع، ركوب الخيل، كرة القدم، الجودو، كرة السلة.",
+    "label_ar": "الرياضات القديمة"
+   },
+   {
+    "en": "And, from the beginning of this year, we can give you lessons in these sports: karate, tennis, athletics, gymnastics.",
+    "ar_ly": "ومن بداية هذي السنة، نقدرو نعطيوكم دروس في هالرياضات: الكاراتيه، التنس، ألعاب القوى، الجمباز.",
+    "label_ar": "الرياضات الجديدة"
+   },
+   {
+    "en": "Call us on 952841 for more information.",
+    "ar_ly": "اتّصل بينا على 952841 باش تاخذ معلومات أكثر.",
+    "label_ar": "الرقم"
+   },
+   {
+    "en": "We play football, tennis, etc. We go swimming, horse-riding, etc. We do judo, karate, etc.",
+    "ar_ly": "نلعبو كرة القدم والتنس (play). ونروحو نسبحو ونركبو الخيل (go). ونديرو جودو وكاراتيه (do).",
+    "label_ar": "قاعدة play / go / do"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "36",
+    "audio_needed": true,
+    "instruction": "Listen and point to the pictures as you hear the names of the sports. Repeat the names.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Old favourites: volleyball, swimming, sailing, horse-riding, football, judo, basketball.",
+      "why_ar": "من السماع 15: «You can choose from last year's favourites» وبعدها يعدّد: volleyball, swimming, sailing, horse-riding, football, judo, basketball. كلمة favourites هي المفتاح للقديم."
+     },
+     {
+      "n": 2,
+      "answer": "New this year: karate, tennis, athletics, gymnastics.",
+      "why_ar": "«from the beginning of this year, we can also do...»: الجديد هو karate, tennis, athletics, gymnastics. كلمة also ومن بداية السنة تقول لك إنها جديدة."
+     }
+    ],
+    "verify_note_ar": "نص السماع 15 كامل في كتاب المعلّم ص60، والصور في ص36.",
+    "why_ar": "المطلوب: تسمع وتشير على الرياضات. الطريقة: نسمعو الاسم، ونفرّقو بين رياضات السنة اللي فاتت والجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "36",
+    "audio_needed": false,
+    "instruction": "Ask and answer.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What sports would you like to do? - I'd like to play volleyball.",
+      "why_ar": "سؤال على التفضيل: would like to + فعل. والفعل يتبدّل حسب الرياضة: play volleyball، do gymnastics، go horse-riding."
+     },
+     {
+      "n": 2,
+      "answer": "I'd like to do gymnastics. And I'd like to go horse-riding.",
+      "why_ar": "نفس التركيب: do مع الرياضات اللي تتدرّب (gymnastics)، وgo مع اللي تنتهي بـing (go horse-riding)."
+     }
+    ],
+    "verify_note_ar": "نموذج الحوار من ص36، وأجوبة محتملة في كتاب المعلّم ص61 (WB B possible answers).",
+    "why_ar": "المطلوب: تسأل وتجاوب على الرياضة اللي تحبها. القاعدة: I'd like to + الفعل (play/do/go)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "36",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on page 32 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to C (page 32).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص32. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص32."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "32",
+    "lesson_code": "3.1",
+    "audio_needed": false,
+    "instruction": "Which sports connect these words? Write the names of the sports.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "athletics",
+      "why_ar": "run, jump, throw = athletics، لأن ألعاب القوى تجمع الجري والقفز والرمي."
+     },
+     {
+      "n": 2,
+      "answer": "basketball",
+      "why_ar": "ball, basket, two teams = basketball: الكرة والسلة وزوز فرق."
+     },
+     {
+      "n": 3,
+      "answer": "sailing",
+      "why_ar": "sea, boat, wind = sailing: البحر والقارب والريح، والشراع يخدم بالريح."
+     },
+     {
+      "n": 4,
+      "answer": "tennis",
+      "why_ar": "ball, net, racket = tennis: الكرة والشبكة والمضرب."
+     },
+     {
+      "n": 5,
+      "answer": "swimming",
+      "why_ar": "swim, pool, race = swimming: نعوم في حوض ونسابقو."
+     },
+     {
+      "n": 6,
+      "answer": "football",
+      "why_ar": "ball, eleven players, goal = football: حداش لاعب وهدف."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص61 (Answers WB A 1–6).",
+    "why_ar": "المطلوب: تطلع اسم الرياضة من الكلمات. الطريقة: كل كلمة تدلّك على رياضة وحدة (sea, boat = sailing)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "32",
+    "lesson_code": "3.1",
+    "audio_needed": false,
+    "instruction": "Answer the question. Which sport(s) would you like to do?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I'd like to play basketball and tennis. I'd like to do sailing. I'd like to go swimming.",
+      "why_ar": "جواب على روحك بـI'd like to + فعل، والفعل يتبدّل حسب الرياضة (play, do, go)."
+     }
+    ],
+    "verify_note_ar": "أجوبة محتملة من كتاب المعلّم ص61 (Possible answers WB B) — والطالب يكتب رياضتو.",
+    "why_ar": "المطلوب: تجاوب على الرياضة اللي تحبها. الطريقة: جملة كاملة بـI'd like to، والفعل يتبع الرياضة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "32",
+    "lesson_code": "3.1",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the correct forms of the verbs from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "When you phoned the sports centre, I was playing tennis.",
+      "why_ar": "was playing: حدث كان مازال يمشي وقت صار حدث ثاني (phoned)، فالماضي المستمر. الماضي البسيط يحكي على حدث قصير، والمستمر على اللي كان مازال يمشي."
+     },
+     {
+      "n": 2,
+      "answer": "My brother and I went horse-riding last weekend.",
+      "why_ar": "last weekend وقت ماضي محدد، فالماضي البسيط went (ماضي go)."
+     },
+     {
+      "n": 3,
+      "answer": "Samir Salih has done judo for two years.",
+      "why_ar": "for two years ومازال يديرها، فالمضارع التام has done."
+     },
+     {
+      "n": 4,
+      "answer": "I used to go horse-riding a lot, but now I don't have a horse.",
+      "why_ar": "used to go: كان يديرها وبطّل، والدليل but now I don't have a horse."
+     },
+     {
+      "n": 5,
+      "answer": "I think we should do more gymnastics at school. It's good for us.",
+      "why_ar": "بعد should الفعل يجي مصدر بلا to: should do. ما نقولوش should to do."
+     },
+     {
+      "n": 6,
+      "answer": "Ahmed does judo every Tuesday evening.",
+      "why_ar": "every Tuesday evening عادة، والفاعل Ahmed مفرد، فالفعل ياخذ s: does."
+     },
+     {
+      "n": 7,
+      "answer": "Muna used to do gymnastics, but she hurt her back.",
+      "why_ar": "used to do: كانت تدير وبطّلت، والدليل but she hurt her back."
+     },
+     {
+      "n": 8,
+      "answer": "Bill has played football since he was five years old.",
+      "why_ar": "since he was five ومازال يلعب، فالمضارع التام has played."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص61 (Answers WB C 1–8).",
+    "why_ar": "المطلوب: تصرّف الأفعال. القاعدة: الماضي المستمر للحكاية اللي كانت ماشية، والمضارع التام مع for/since، وused to للحاجة اللي بطّلت."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l1-img1",
+    "path": "prep3/u3/images/prep3-u3-l1-img1.jpg",
+    "caption_ar": "صفحة 36 كاملة: إعلان مركز أشبي الرياضي (Ashby Sports Centre) مع صور الرياضات وتمارين A وB وC",
+    "w": 800,
+    "h": 1070,
+    "bytes": 96162
+   },
+   {
+    "id": "prep3-u3-l1-img2",
+    "path": "prep3/u3/images/prep3-u3-l1-img2.jpg",
+    "caption_ar": "إعلان مركز أشبي مكبّر: الرياضات القديمة (سباحة، فروسية، كرة طائرة، كرة سلة...) والجديدة (كاراتيه، تنس، ألعاب قوى، جمباز)",
+    "w": 800,
+    "h": 641,
+    "bytes": 61214
+   },
+   {
+    "id": "prep3-u3-l1-img3",
+    "path": "prep3/u3/images/prep3-u3-l1-img3.jpg",
+    "caption_ar": "صفحة الواجب 32 كاملة: تمرين A (اسم الرياضة من الكلمات) وB (سؤالك) وC (do/play/go بالزمن الصحيح)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 62035
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "36",
+   "note_ar": "الدرس سماعي (إعلان راديو 15) ما فيهش نص قراءة. الصوت المطلوب: إعلان بصوتين (Voice 1 وVoice 2) زي ما في كتاب المعلّم ص60.",
+   "method_ar": "mp3 للإعلان 15، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "Which verb goes with football?",
+    "options": [
+     "play",
+     "do",
+     "go"
+    ],
+    "answer": "play",
+    "why_ar": "play football — رياضة فيها مباريات ومنافسة."
+   },
+   {
+    "q_en": "Which verb goes with swimming?",
+    "options": [
+     "go",
+     "do",
+     "play"
+    ],
+    "answer": "go",
+    "why_ar": "go swimming — للترفيه وغالباً في الهواء الطلق."
+   },
+   {
+    "q_en": "Which verb goes with judo?",
+    "options": [
+     "do",
+     "play",
+     "go"
+    ],
+    "answer": "do",
+    "why_ar": "do judo — رياضة فردية."
+   },
+   {
+    "q_en": "In athletics you ...",
+    "options": [
+     "run, jump and throw",
+     "swim in a pool",
+     "ride a horse"
+    ],
+    "answer": "run, jump and throw",
+    "why_ar": "من تمرين الواجب A."
+   },
+   {
+    "q_en": "Sailing needs the sea, a boat and ...",
+    "options": [
+     "the wind",
+     "a racket",
+     "a net"
+    ],
+    "answer": "the wind",
+    "why_ar": "من تمرين الواجب A رقم 3."
+   },
+   {
+    "q_en": "Which sport is new at Ashby this year?",
+    "options": [
+     "gymnastics",
+     "football",
+     "volleyball"
+    ],
+    "answer": "gymnastics",
+    "why_ar": "الجديد: karate, tennis, athletics, gymnastics."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين B في الواجب جواب شخصي — الجواب مثال.",
+    "نص السماع 15 مأخوذ من كتاب المعلّم ص60، والتحقّق النهائي من الصوت نفسه ما صارش.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الإعلان.",
+   "شرح play/go/do من كتاب المعلّم ص61.",
+   "أمثلة المفردات من الإعلان ومن تمارين الواجب A وC."
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.1 (I'm Hasan.). المصدر: كتاب الحصة ص5، وكتاب الواجب ص5. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l1",
+  "order": 1,
+  "code": "1.1",
+  "title_en": "I'm Hasan.",
+  "title_ar": "أنا حسن — التعريف بالنفس والعمر",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 5,
+    "pdf_page": 7
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 5,
+    "pdf_page": 5
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم يعرّف بنفسه: I'm … / I'm from …",
+   "يتعلم يسأل ويجاوب: What's your name? / How old are you? / Where do you live?",
+   "يفرق بين my / her / his / our / their",
+   "يقرا الحوار ويطلع منه المعلومات (عمر حسن، عمر نسرين، وين يسكنو)"
+  ],
+  "vocabulary": [
+   {
+    "en": "twelve",
+    "ar_ly": "اطناش",
+    "ipa": "/twelv/",
+    "example": "I'm twelve.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sister",
+    "ar_ly": "أخت",
+    "ipa": "/ˈsɪstə(r)/",
+    "example": "That's my sister.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "brother",
+    "ar_ly": "أخ",
+    "ipa": "/ˈbrʌðə(r)/",
+    "example": "His brother Khalid is nine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "house",
+    "ar_ly": "بيت",
+    "ipa": "/haʊs/",
+    "example": "This is our house.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "friend",
+    "ar_ly": "صاحب",
+    "ipa": "/frend/",
+    "example": "These are my friends.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "opposite",
+    "ar_ly": "قبال / في الجهة المقابلة",
+    "ipa": "/ˈɒpəzɪt/",
+    "example": "Their house is opposite our house.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "my / her / his / our / their",
+    "explain_ar": "كل واحد يتبع صاحب الحاجة: my (حقي)، her (حقها)، his (حقه)، our (حقنا)، their (حقهم). نقولو Her name is Nisrin، مش His، خاطر نسرين بنت."
+   },
+   {
+    "point": "I'm / He's / She's + العمر",
+    "explain_ar": "نقولو I'm twelve (بلا years old في الحوار)، وShe's five. يعني العمر يجي مباشرة بعد verb be."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Hello. I'm Hasan. I'm twelve and I'm from Tripoli.",
+    "ar_ly": "أهلا. أنا حسن. عندي اطناش سنة وأنا من طرابلس.",
+    "label_ar": "ملخّص من الكاتب (مش نص مطبوع في الكتاب)"
+   },
+   {
+    "en": "The family: sister Nisrin (five), small house, friends Ali (eleven) and Khalid (nine) in a big house opposite.",
+    "ar_ly": "العايلة: أخته نسرين عندها خمس سنين، بيتهم صغير، وصحابه علي (11) وخالد (9) بيتهم كبير قبالهم.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 5,
+    "instruction": "Look at the pictures. How old are the children?",
+    "answers_ar": "حسن 12 — نسرين 5 — علي 11 — خالد 9. (الأعمار مكتوبة في بالونات الحوار في تمرين B، فالسؤال يتحل من نفس الصفحة.)",
+    "audio_needed": false,
+    "why_ar": "السؤال يبي أرقام، والأرقام مكتوبة في بالونات الحوار تحت الصور. نقرا البالونة وناخذ الرقم اللي فيها. علاش ما نخمّنوش؟ لأن الكتاب ما كتبش العمر فوق الصور، كتبه في الكلام. وزي ما في أول سطر: I'm twelve معناها عمري اثناش."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 5,
+    "instruction": "Listen and follow.",
+    "answers_ar": "أربع بالونات: (1) Hello. I'm Hasan. I'm twelve and I'm from Tripoli. (2) That's my sister. Her name is Nisrin and she's five. (3) This is our house. It's small, but we like it. (4) These are my friends. Ali is eleven and his brother Khalid is nine. Their house is big. It's opposite our house. وتحتها ثلاثة بالونات أسئلة بلا حرف تمرين مستقل (ما فيش تمرين C في الصفحة): What's your name? / How old are you? / Where do you live?",
+    "audio_needed": true,
+    "why_ar": "هذا أول حوار في الكتاب، ووظيفته إنك تعرّف روحك. القاعدة: I'm + اسمك، وI'm + عمرك، وI'm from + بلدك. علاش 'm؟ لأنها اختصار am، وam تجي مع I بس. وبعدها That's my sister للتعريف بوحدة، وThese are my friends للجمع."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 5,
+    "lesson_code": "1.1",
+    "instruction": "Fill the gaps in the sentences with words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "My / I",
+      "why_ar": "جملة عن نفسي: My name is Hasan. I am from Tripoli."
+     },
+     {
+      "n": 2,
+      "answer": "Her / She",
+      "why_ar": "نسرين بنت، فـ Her name و She is five."
+     },
+     {
+      "n": 3,
+      "answer": "our / we",
+      "why_ar": "البيت بيتنا احنا: our house، و we like it."
+     },
+     {
+      "n": 4,
+      "answer": "his / Their",
+      "why_ar": "brother حق علي = his brother. و Their house = بيتهم (علي وخالد)."
+     }
+    ],
+    "why_ar": "القاعدة: كل ضمير عندو كلمة ملكية. I ← my، she ← her، we ← our، he ← his، they ← their. نقرا الجملة ونشوف على شكون تحكي: نسرين بنت ← her، وعلي وخالد ← their. علاش ما نحطوش my في كل فراغ؟ لأن my حق المتكلم بس."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 5,
+    "lesson_code": "1.1",
+    "instruction": "Reorder the words to make questions. Then write the answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What is your name? — My name is …",
+      "why_ar": "السؤال يبدا بكلمة الاستفهام what، وبعدها is وبعدها your name."
+     },
+     {
+      "n": 2,
+      "answer": "Where do you live? — I live in …",
+      "why_ar": "where + do + you + live. الجواب بـ I live in + اسم المدينة."
+     },
+     {
+      "n": 3,
+      "answer": "How old are you? — I am … years old.",
+      "why_ar": "how old + are + you. الجواب I am twelve (years old)."
+     }
+    ],
+    "why_ar": "السؤال يبدا بكلمة استفهام: What (شنو)، Where (وين)، How old (قداش عمرك). علاش is في الأول وdo في الثاني؟ لأن is تجي مع الاسم والعمر (What is your name)، وdo تجي مع الفعل (Where do you live). والجواب: My name is… / I live in… / I am twelve.",
+    "verify_note_ar": "ترتيب الكلمات مقروء من صورة الصفحة بدقة 300dpi (1 يناير 2027)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l1-img1",
+    "path": "prep1/u1/images/prep1-u1-l1-cb-dialogue.jpg",
+    "caption_ar": "حوار حسن — التعريف بنفسه وعايلته (كتاب الحصة ص5)",
+    "w": 800,
+    "h": 925,
+    "bytes": 95924
+   },
+   {
+    "id": "prep1-u1-l1-img2",
+    "path": "prep1/u1/images/prep1-u1-l1-wb-a-b.jpg",
+    "caption_ar": "تمرين A و B — my/her/his/our/their وترتيب الأسئلة (كتاب الواجب ص5)",
+    "w": 800,
+    "h": 870,
+    "bytes": 61133
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "___ name is Nisrin. She is five.",
+    "options": [
+     "Her",
+     "His",
+     "Their"
+    ],
+    "answer": "Her",
+    "why_ar": "نسرين بنت، فـ Her."
+   },
+   {
+    "q_en": "Ali is eleven and ___ brother is nine.",
+    "options": [
+     "her",
+     "his",
+     "our"
+    ],
+    "answer": "his",
+    "why_ar": "brother حق علي، وعلي ولد → his."
+   },
+   {
+    "q_en": "___ old are you?",
+    "options": [
+     "How",
+     "What",
+     "Where"
+    ],
+    "answer": "How",
+    "why_ar": "السؤال على العمر يبدا بـ How old."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

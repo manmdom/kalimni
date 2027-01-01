@@ -1,0 +1,271 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 6 — الدرس 6.8 (Nature quiz). المصدر: كتاب الحصة ص52، وكتاب الواجب ص48–49. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u6",
+  "order": 6,
+  "title_en": "Animals and nature",
+  "title_ar": "الحيوانات والطبيعة",
+  "course_book_pages": [
+   45,
+   52
+  ],
+  "workbook_pages": [
+   42,
+   49
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u6-l8",
+  "order": 8,
+  "code": "6.8",
+  "title_en": "Nature quiz",
+  "title_ar": "كويز الطبيعة + فصول ليبيا",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 52,
+    "pdf_page": 54
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "48-49",
+    "pdf_page": [
+     48,
+     49
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يجاوب أسئلة كويز على الحيوانات والنبات من معلومات الوحدة",
+   "يعرف: الفراشة عندها ستة سقانين، الفهد أسرع، العنز تاكل الورق",
+   "يعرف إن النبات يبدا ينمو في الربيع والورق يبدّل لونه في الخريف",
+   "يعمّر جدول فصول ليبيا: الشهور والطقس واللي نشوفوه"
+  ],
+  "vocabulary": [
+   {
+    "en": "quiz",
+    "ar_ly": "كويز / أسئلة",
+    "ipa": "/kwɪz/",
+    "example": "It's a nature quiz.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "legs",
+    "ar_ly": "سقانين",
+    "ipa": "/leɡz/",
+    "example": "A butterfly has got six legs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cheetah",
+    "ar_ly": "فهد",
+    "ipa": "/ˈtʃiːtə/",
+    "example": "Cheetahs can run very fast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plants",
+    "ar_ly": "نبات",
+    "ipa": "/plɑːnts/",
+    "example": "Plants start growing in spring.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "change colour",
+    "ar_ly": "يبدّل لون",
+    "ipa": "/tʃeɪndʒ ˈkʌlə/",
+    "example": "Leaves change colour in autumn.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fruit and vegetables",
+    "ar_ly": "فواكه وخضرة",
+    "ipa": "/fruːt ænd ˈvedʒtəblz/",
+    "example": "Fruit and vegetables are ready in summer.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "مراجعة الوحدة",
+    "explain_ar": "الوحدة كلها: أعضاء الجسم، أسماء الحيوانات، وين يعيشو، الطقس، الفصول، والشهور."
+   },
+   {
+    "point": "When do …?",
+    "explain_ar": "When do plants start growing? — In spring. (امتى؟ → in + فصل)."
+   },
+   {
+    "point": "How many legs has it got?",
+    "explain_ar": "How many + جمع: How many legs has a butterfly got? — Six."
+   }
+  ],
+  "explain": [
+   {
+    "en": "How many legs has a butterfly got? / Which animals can run very fast? / Which animals sometimes eat paper?",
+    "ar_ly": "قدّاش عندها سقانين الفراشة؟ / أني حيوانات تجري بسرعة هلبا؟ / أني حيوانات مرات تاكل ورق؟",
+    "label_ar": "أسئلة الكويز المطبوعة (كتاب الحصة ص52)"
+   },
+   {
+    "en": "When do plants start growing? — In spring. / When do leaves change colour? — In autumn.",
+    "ar_ly": "امتى النبات يبدا ينمو؟ — في الربيع. / امتى الورق يبدّل لونه؟ — في الخريف.",
+    "label_ar": "أسئلة الكويز المطبوعة (كتاب الحصة ص52)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 52,
+    "instruction": "Read and choose answers to the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b) six",
+      "why_ar": "الفراشة حشرة، والحشرات عندها ستة سقانين."
+     },
+     {
+      "n": 2,
+      "answer": "a) cheetahs",
+      "why_ar": "الفهد أسرع حيوان في البرّ."
+     },
+     {
+      "n": 3,
+      "answer": "c) goats",
+      "why_ar": "العنز تاكل الورق (ومكتوبة في 6.3: paper and even clothes)."
+     },
+     {
+      "n": 4,
+      "answer": "a) snakes",
+      "why_ar": "الحية تعيش في أماكن حامية وناشفة (6.3)."
+     },
+     {
+      "n": 5,
+      "answer": "a) in spring",
+      "why_ar": "النبات يبدا ينمو في الربيع."
+     },
+     {
+      "n": 6,
+      "answer": "c) in autumn",
+      "why_ar": "الورق يبدّل لونه في الخريف."
+     }
+    ],
+    "why_ar": "نختارو الجواب الصح من معلومات الوحدة: six، cheetahs، goats. علاش؟ لأنها حقائق مذكورة في الصفحات اللي فاتت، والجواب من الوحدة مو من التخمين."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 52,
+    "instruction": "Compare your answers with a partner.",
+    "answers_ar": "مقارنة شفوية مع الزميل.",
+    "audio_needed": false,
+    "why_ar": "مقارنة شفوية: نقارنو أجوبتنا مع الزميل. علاش؟ لأن الاختلاف يورينا وين غلطنا."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 48,
+    "lesson_code": "6.8",
+    "instruction": "Complete the chart to describe the seasons in Libya. (Which months? / What's the weather like? / What do you see?)",
+    "answers_ar": "نموذج كامل: spring — March–May، warm and windy (محلول في الكتاب)، ورد وأعشاب خضرا. summer — June–August (محلول في الكتاب)، hot and dry، شمس وبحر. autumn — September–November، cooler and windy، ورق يبدّل لون. winter — December–February، cold and rainy، مطر وسحاب.",
+    "why_ar": "نعمّرو الجدول: spring March–May، summer June–August. علاش؟ لأن الجدول يجمع الشهور والطقس والمظاهر في مكان واحد، والفقرة الجاية تتبنو عليه."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 49,
+    "lesson_code": "6.8",
+    "instruction": "Now write about the seasons in Libya.",
+    "answers_ar": "نموذج: Spring is in March, April and May. The weather is warm and windy. In spring, there are green plants and flowers. / Summer is in June, July and August. The weather is very hot and dry. In summer, we go to the beach. / Autumn is in September, October and November. The weather is cooler and windy. In autumn, the leaves change colour. / Winter is in December, January and February. The weather is cold and rainy. In winter, there are clouds and rain.",
+    "why_ar": "نكتبو فقرة على كل فصل: Spring is in March, April and May. The weather is warm and windy. علاش نبداو بالشهور وبعدها الطقس؟ لأن نفس ترتيب الجدول اللي قبله."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u6-l8-img1",
+    "path": "prep1/u6/images/prep1-u6-l8-cb-a.jpg",
+    "caption_ar": "كويز الطبيعة — ستة أسئلة بصور (كتاب الحصة ص52)",
+    "w": 800,
+    "h": 1430,
+    "bytes": 122375
+   },
+   {
+    "id": "prep1-u6-l8-img2",
+    "path": "prep1/u6/images/prep1-u6-l8-wb-a.jpg",
+    "caption_ar": "تمرين A — جدول فصول ليبيا (كتاب الواجب ص48)",
+    "w": 800,
+    "h": 634,
+    "bytes": 35136
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "A butterfly has got ___ legs.",
+    "options": [
+     "six",
+     "four",
+     "eight"
+    ],
+    "answer": "six",
+    "why_ar": "الحشرات ستة سقانين."
+   },
+   {
+    "q_en": "___ can run very fast.",
+    "options": [
+     "Cheetahs",
+     "Rabbits",
+     "Goats"
+    ],
+    "answer": "Cheetahs",
+    "why_ar": "الفهد."
+   },
+   {
+    "q_en": "Leaves change colour in ___ .",
+    "options": [
+     "autumn",
+     "spring",
+     "summer"
+    ],
+    "answer": "autumn",
+    "why_ar": "الخريف."
+   },
+   {
+    "q_en": "Which animal sometimes eats paper?",
+    "options": [
+     "goats",
+     "fish",
+     "snakes"
+    ],
+    "answer": "goats",
+    "why_ar": "العنز."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "6.8 ما فيهاش صوت رسمي؛ الكويز مقروء والجواب من دروس الوحدة.",
+    "6.8 واجب A: جدول ليبيا جوابه نموذجي — الشهور والطقس يختلفو شوية من منطقة لمنطقة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص52 كصورة (1 يناير 2027)؛ الأجوبة مدعومة بدروس 6.1–6.7.",
+   "workbook_answers — ص48؛ الجدول نموذجي."
+  ]
+ }
+}

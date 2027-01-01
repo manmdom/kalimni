@@ -1,0 +1,424 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.6 (Road Safety). المصدر: كتاب الحصة 81، وكتاب الواجب 80. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l6",
+  "order": 6,
+  "code": "7.6",
+  "title_en": "Road Safety",
+  "title_ar": "سلامة الطريق",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 81,
+    "pdf_page": 82,
+    "page_range_ar": "81"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 80,
+    "pdf_page": 81,
+    "page_range_ar": "80"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يسمّي مخاطر الطريق بالإنجليزي: zebra crossing, pavement, seat belt, handlebars.",
+   "يوصف صورة فيها أخطاء: Two boys are riding on one bicycle.",
+   "يستعمل الحاضر المستمر لوصف اللي يصير في الصورة.",
+   "يستعمل الماضي المستمر was / were + ing.",
+   "يقارن قواعد الطريق في ليبيا وانجلترا (السواقة على اليسار).",
+   "يعمل بوستر «Staying Safe» فيه لافتات وقواعد."
+  ],
+  "vocabulary": [
+   {
+    "en": "road safety",
+    "ar_ly": "سلامة الطريق",
+    "ipa": "/ˌrəʊd ˈseɪfti/",
+    "example": "This lesson is about road safety.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "zebra crossing",
+    "ar_ly": "ممر الراجلين (المخطط بالأبيض والأسود)",
+    "ipa": "/ˌzebrə ˈkrɒsɪŋ/",
+    "example": "Cross the road at the zebra crossing.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pavement",
+    "ar_ly": "الرصيف / الطريق اللي يمشيو فيه الراجلين",
+    "ipa": "/ˈpeɪvmənt/",
+    "example": "Walk on the pavement, not in the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "seat belt",
+    "ar_ly": "حزام الأمان",
+    "ipa": "/ˈsiːt belt/",
+    "example": "Always wear a seat belt in the car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "handlebars",
+    "ar_ly": "مقود الدرّاجة",
+    "ipa": "/ˈhændlbɑːz/",
+    "example": "Nobody is holding the handlebars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cycle",
+    "ar_ly": "يسوق درّاجة",
+    "ipa": "/ˈsaɪkl/",
+    "example": "They are cycling on the wrong side of the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cross",
+    "ar_ly": "يقطع (الطريق)",
+    "ipa": "/krɒs/",
+    "example": "Look left and right before you cross the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "accident",
+    "ar_ly": "حادث",
+    "ipa": "/ˈæksɪdənt/",
+    "example": "They'll have an accident if they ride too fast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "careful",
+    "ar_ly": "محتاط / يراعي",
+    "ipa": "/ˈkeəfl/",
+    "example": "Be careful when you cross the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "traffic",
+    "ar_ly": "حركة المرور / الكراهب",
+    "ipa": "/ˈtræfɪk/",
+    "example": "There is a lot of traffic in the morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sign",
+    "ar_ly": "لافتة / إشارة",
+    "ipa": "/saɪn/",
+    "example": "Look at the road signs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wrong side",
+    "ar_ly": "الجهة الغالطة",
+    "ipa": "/ˌrɒŋ ˈsaɪd/",
+    "example": "They are cycling on the wrong side of the road.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الحاضر المستمر لوصف صورة",
+    "explain_ar": "باش نحكيو على اللي يصير في الصورة توا، نستعملو am/is/are + الفعل + ing: Two boys are riding on one bicycle. They are cycling on the wrong side. Nobody is holding the handlebars. الصورة نحكيو عليها كأنها تصير توا."
+   },
+   {
+    "point": "الماضي المستمر: was / were + ing",
+    "explain_ar": "نستعملوه لحاجة كانت تصير في وقت معيّن في الماضي: He was driving slowly. / They were playing football on the pavement. الفاعل المفرد ياخذ was، والجمع ياخذ were."
+   },
+   {
+    "point": "الجملة الشرطية في التحذير على الطريق",
+    "explain_ar": "نستعملو نفس قاعدة الدرس اللي قبل: If + مضارع، will + مصدر. If they ride their bikes too fast, they'll have an accident. وإذا بدينا بالنتيجة: They'll have an accident if they ride their bikes too fast."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Road Safety",
+    "ar_ly": "الدرس هذا على سلامة الطريق. كاين ثلاث صور: الأولى درّاجين، الثانية حزام الأمان في الكرهبة، الثالثة ممر الراجلين. نتعلّمو نوصفو الصورة ونلقاو الأخطاء فيها، ونقارنو بين ليبيا وانجلترا، ونعملو بوستر «Staying Safe»."
+   },
+   {
+    "label_ar": "علاش «zebra crossing»؟",
+    "en": "Zebra crossing",
+    "ar_ly": "الممر اللي يقطعو فيه الراجلين الطريق مخطط بخطوط بيضاء وكحلة كيف جلدة الحمار الوحشي (zebra)، علاش سموه zebra crossing. القاعدة: نقطعو من الممر، ونشوفو يسار ويمين قبل ما ننزلو للطريق."
+   },
+   {
+    "label_ar": "الأخطاء في الصور",
+    "en": "What is wrong",
+    "ar_ly": "الصورة 1: زوز صغار على درّاجة وحدة، يمشيو في الجهة الغالطة من الطريق، وما فماش حد ماسك المقود. الصورة 2: الكرهبة تسوق بسرعة، واللي فيها ما رابطش حزام الأمان، وولد واقف في الكرهبة. الصورة 3: مرا ما ماسكةش يد ولدها، وزوز صغار يلعبو كورة على الرصيف، وراجل يقطع مش من الممر، وبنت تجري في الطريق."
+   },
+   {
+    "label_ar": "ليبيا وانجلترا",
+    "en": "Libya and England",
+    "ar_ly": "في ليبيا الكراهب تمشي على اليمين، وفي انجلترا على اليسار. معناها: في انجلترا لازم تشوف يمين قبل يسار. وهذا يخلّي التلميذ يفهم إن قواعد الطريق تختلف من بلاد لبلاد، والمهم نتبعو قاعدة البلاد اللي نحنا فيها."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 81,
+    "instruction": "Look at the pictures and answer the questions: 1 Why is the crossing called a zebra crossing? 2 How many dangers can you see in the pictures?",
+    "answers_ar": [
+     "1. Because it has black and white lines, like the stripes of a zebra. (خاطر فيها خطوط بيضاء وكحلة كيف جلدة الحمار الوحشي)",
+     "2. الأخطاء كثيرة: في الصورة 1 زوز على درّاجة وحدة، يمشيو في الجهة الغالطة، وما فماش حد ماسك المقود. في الصورة 2 ما فماش حزام أمان، وسرعة، وولد واقف. في الصورة 3 ما فماش ماسك يد الولد، ولعب كورة على الرصيف، وقطع الطريق مش من الممر. الجواب المقبول: «I can see more than six dangers.»"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "السؤالان مفتوحان (كتاب المعلم ص132). عدد الأخطاء يختلف حسب ما يشوف التلميذ، فالجواب المقبول هو وصف الأخطاء مش رقم واحد.",
+    "why_ar": "الجواب من الصورة: الخطوط البيضا والكحلة كيف جلدة الحمار الوحشي. والاسم جا من الشكل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 81,
+    "instruction": "Read and answer the question: Which picture is this? — There are three things wrong. Two boys are riding on one bicycle. They are cycling on the wrong side of the road. Nobody is holding the handlebars.",
+    "answers_ar": [
+     "الصورة 1 (الدرّاجين). الأخطاء الثلاثة: 1 زوز صغار على درّاجة وحدة. 2 يمشيو في الجهة الغالطة من الطريق. 3 ما فماش حد ماسك المقود."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "النص محطوط في التمرين نفسه (ص81)، والجواب من وصف الصورة 1.",
+    "why_ar": "عدّ الأخطاء: زوز على درّاجة وحدة، والجهة الغالطة، وبلا مقود. وتجمع الأخطاء وتلقى الصورة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 81,
+    "instruction": "Now talk about the other two pictures in the same way.",
+    "answers_ar": [
+     "الصورة 2: There are three things wrong. The car is going too fast. The driver is not wearing a seat belt. A child is standing in the car. (نموذج من كتاب المعلم ص132)",
+     "الصورة 3: There are four things wrong. The woman is not holding her child's hand. Two boys are playing football on the pavement. A man is not using the zebra crossing. A girl is running across the road. (نموذج من كتاب المعلم ص132)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "النماذج من كتاب المعلم ص132 (possible answers). ما فيهاش جواب واحد، المهم التلميذ يوصف بنفس أسلوب التمرين B.",
+    "why_ar": "نفس الطريقة: تعدّ الأخطاء في كل صورة وتقولها بجملة كاملة (The car is going too fast…)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 81,
+    "instruction": "Talk about the differences between road rules in Libya and in England.",
+    "answers_ar": [
+     "في ليبيا: السواقة على اليمين، ولازم نشوفو يسار قبل ما نقطعو. في انجلترا: السواقة على اليسار، ولازم نشوفو يمين قبل ما نقطعو.",
+     "نقترحو جواب نموذجي: «In Libya, cars drive on the right, so we look left first. In England, cars drive on the left, so we look right first.»"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "نشاط نقاش. الفرق (السواقة على اليسار في انجلترا) معلومة عامة معروفة، ومكتوبة في كتاب المعلم ص132.",
+    "why_ar": "الفرق في جهة السواقة: ليبيا على اليمين فتشوف يسار، وانجلترا على اليسار فتشوف يمين. والقاعدة تتبع جهة السواقة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 81,
+    "instruction": "Make a «Staying Safe» poster with signs and rules.",
+    "answers_ar": [
+     "نشاط إنتاج: التلميذ يرسم لافتات الطريق (zebra crossing، pavement، no parking، stop) ويكتب قواعد قصيرة تحتها بـ Always / Never.",
+     "نماذج: Always use the zebra crossing. / Never play football in the street. / Always wear a seat belt. / Always look left and right before you cross."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "نشاط مفتوح ما فيهوش جواب رسمي. النماذج من عندنا بنفس أسلوب بوستر الوحدة.",
+    "why_ar": "نشاط إنتاج: ترسم لافتة وتكتب قواعد بـ Always / Never. ما فيه جواب ثابت، والتقييم على الوضوح."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 80,
+    "lesson_code": "7.6",
+    "audio_needed": false,
+    "instruction": "Make conversations. Use the phrases in the boxes.",
+    "why_ar": "حوار على الاحتياط: What will we do if we get lost? والجواب If we get lost, we'll use the map. والقاعدة: السؤال والجواب بنفس الشرط.",
+    "answers": [
+     {
+      "n": "get lost",
+      "answer": "A: What will we do if we get lost?  B: Don't worry. If we get lost, we'll use the compass.",
+      "why_ar": "get lost > use the compass: هذي الزوز مربوطة ببعضها في صندوق العبارات."
+     },
+     {
+      "n": "get sick",
+      "answer": "A: What will we do if we get sick?  B: Don't worry. If we get sick, we'll take some medicine.",
+      "why_ar": "get sick > take some medicine."
+     },
+     {
+      "n": "the motor stops",
+      "answer": "A: What will we do if the motor stops?  B: Don't worry. If the motor stops, we'll use the oars.",
+      "why_ar": "the motor stops > use the oars (نجدّفو)."
+     },
+     {
+      "n": "the boat sinks",
+      "answer": "A: What will we do if the boat sinks?  B: Don't worry. If the boat sinks, we'll swim.",
+      "why_ar": "the boat sinks > swim."
+     }
+    ],
+    "verify_note_ar": "التزاوج بين العبارات من صندوقي التمرين (كتاب الواجب ص80)، والصيغة من قاعدة الدرس 7.4."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 80,
+    "lesson_code": "7.6",
+    "audio_needed": false,
+    "instruction": "Write three questions and answers.",
+    "why_ar": "تكتب ثلاث أسئلة وأجوبة بنفس الشكل: What will we do if…? — If…, we'll….",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "A: What will we do if we see a car coming?  B: Don't worry. If we see a car coming, we'll wait on the pavement.",
+      "why_ar": "نموذج من عندنا: نستنّى على الرصيف حتى تعدّي الكرهبة."
+     },
+     {
+      "n": "2",
+      "answer": "A: What will we do if we want to cross the road?  B: Don't worry. If we want to cross the road, we'll use the zebra crossing and look left and right.",
+      "why_ar": "نموذج من عندنا: نقطعو من الممر ونشوفو يسار ويمين."
+     },
+     {
+      "n": "3",
+      "answer": "A: What will we do if we ride our bikes in the street?  B: Don't worry. If we ride our bikes in the street, we'll ride slowly and hold the handlebars.",
+      "why_ar": "نموذج من عندنا: نسوقو بالشوية ونمسكو المقود."
+     }
+    ],
+    "verify_note_ar": "النماذج الثلاثة من عندنا على إطار الكتاب المطبوع (What will we do if … ? / Don't worry. If …). كتاب المعلم ص133 يعطي نماذج مشابهة، والتمرين مفتوح."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 80,
+    "lesson_code": "7.6",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the correct ending.",
+    "why_ar": "تكمّل الجملة: الفاعل مفرد فياخذ gets (بـ s)، والنتيجة تاخذ will (she'll be very happy).",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "If Nadia gets a letter from her pen-friend, she'll be very happy.",
+      "why_ar": "gets بالـ s خاطر Nadia مفرد، والنتيجة she'll be."
+     },
+     {
+      "n": "2",
+      "answer": "If the boys lose the match, they won't like it.",
+      "why_ar": "النفي في النتيجة بـ won't، والفاعل they."
+     },
+     {
+      "n": "3",
+      "answer": "She'll burn herself if she falls into the bath.",
+      "why_ar": "النتيجة جايّة قبل الشرط فما فيهاش فاصلة، والضمير herself خاطر she."
+     },
+     {
+      "n": "4",
+      "answer": "If the motor stops, they'll use the oars.",
+      "why_ar": "نفس الجملة اللي في الدرس 7.4، والنتيجة they'll use."
+     },
+     {
+      "n": "5",
+      "answer": "They'll have an accident if they ride their bikes too fast.",
+      "why_ar": "النتيجة قبل الشرط، وride بلا s خاطر they."
+     }
+    ],
+    "verify_note_ar": "الحلول الخمسة من كتاب المعلم ص133، وطابقتها مع الصورة (خمس جمل)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l6-img1",
+    "path": "prep2/u7/images/l6_cb_pics.jpg",
+    "caption_ar": "الصور الثلاث: 1 الدرّاج على الطريق، 2 حزام الأمان في الكرهبة، 3 ممر الراجلين (zebra crossing) — كتاب الحصة ص81",
+    "w": 800,
+    "h": 638,
+    "bytes": 71498
+   },
+   {
+    "id": "prep2-u7-l6-img2",
+    "path": "prep2/u7/images/l6_cb_questions.jpg",
+    "caption_ar": "الأسئلة 1 و2، وتمرين B (Which picture is this?) وتمرين C (talk about the other two pictures) — ص81",
+    "w": 800,
+    "h": 421,
+    "bytes": 45837
+   },
+   {
+    "id": "prep2-u7-l6-img3",
+    "path": "prep2/u7/images/l6_wb_a.jpg",
+    "caption_ar": "تمرين A: صناديق عبارات نصنعو بيها محادثات شرطية (get lost / get sick / the motor stops / the boat sinks) — كتاب الواجب ص80",
+    "w": 800,
+    "h": 529,
+    "bytes": 38231
+   },
+   {
+    "id": "prep2-u7-l6-img4",
+    "path": "prep2/u7/images/l6_wb_b.jpg",
+    "caption_ar": "تمرين B: نكتبو ثلاث أسئلة وثلاثة أجوبة على سلامة الطريق (ص80)",
+    "w": 800,
+    "h": 449,
+    "bytes": 32105
+   },
+   {
+    "id": "prep2-u7-l6-img5",
+    "path": "prep2/u7/images/l6_wb_c.jpg",
+    "caption_ar": "تمرين C: خمس جمل نكمّلوها بالنهاية الصحيحة (1–5) — ص80",
+    "w": 800,
+    "h": 695,
+    "bytes": 42670
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس هذا صور وأسئلة وقواعد قصيرة، ما فيهوش نص قراءة طويل. ما يحتاجش ملف صوت نص.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "Where should you cross the road?",
+    "options": [
+     "Anywhere",
+     "At the zebra crossing",
+     "Between the cars"
+    ],
+    "answer": 1,
+    "why_ar": "نقطعو من ممر الراجلين، وبعد ما نشوفو يسار ويمين."
+   },
+   {
+    "q_en": "What must you wear in a car?",
+    "options": [
+     "A life jacket",
+     "A seat belt",
+     "A helmet"
+    ],
+    "answer": 1,
+    "why_ar": "حزام الأمان في الكرهبة. سترة النجاة للبحر والخوذة للدرّاجة."
+   },
+   {
+    "q_en": "In England, cars drive ____.",
+    "options": [
+     "on the right",
+     "on the left",
+     "in the middle"
+    ],
+    "answer": 1,
+    "why_ar": "في انجلترا السواقة على اليسار، عكس ليبيا."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا وصف الأخطاء في الصور الثلاث كامل بالإنجليزي مع الترجمة بالدارجة، خاطر التمارين B وC يطلبو نفس الأسلوب.",
+   "زدنا مقارنة ليبيا وانجلترا بجملة نموذجية واحدة، باش التلميذ يلقى الجواب جاهز في تمرين D."
+  ]
+ }
+}

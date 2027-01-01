@@ -1,0 +1,368 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.1 (Numbers). المصدر: كتاب الحصة ص21، وكتاب الواجب ص20. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l1",
+  "order": 1,
+  "code": "3.1",
+  "title_en": "Numbers",
+  "title_ar": "الأرقام من 10 لـ 100",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 21,
+    "pdf_page": 23
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 20,
+    "pdf_page": 20
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "ينطق الأرقام 10، 20، 30 … 100 صح",
+   "يقرا عملية جمع بالإنجليزي: fifteen plus seven equals twenty-two",
+   "يعرف العملية الصحيحة من الغلط ويصحّحها",
+   "يوصّل الرقم بالكلمة المكتوبة"
+  ],
+  "vocabulary": [
+   {
+    "en": "ten",
+    "ar_ly": "عشرة",
+    "ipa": "/ten/",
+    "example": "10 + 10 = 20",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "twenty",
+    "ar_ly": "عشرين",
+    "ipa": "/ˈtwenti/",
+    "example": "20 + 13 = 33",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "thirty",
+    "ar_ly": "ثلاثين",
+    "ipa": "/ˈθɜːti/",
+    "example": "30 + 26 = 56",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "forty",
+    "ar_ly": "أربعين",
+    "ipa": "/ˈfɔːti/",
+    "example": "40 + 27 = 67",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fifty",
+    "ar_ly": "خمسين",
+    "ipa": "/ˈfɪfti/",
+    "example": "50 + 39 = 89",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "a hundred",
+    "ar_ly": "مية",
+    "ipa": "/ə ˈhʌndrəd/",
+    "example": "60 + 40 = 100",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plus",
+    "ar_ly": "زايد",
+    "ipa": "/plʌs/",
+    "example": "Fifteen plus seven equals twenty-two.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "equals",
+    "ar_ly": "يساوي",
+    "ipa": "/ˈiːkwəlz/",
+    "example": "Forty plus thirty-eight equals seventy-eight.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأرقام 10 … 100",
+    "explain_ar": "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred. ملاحظة: forty بلا u (مش fourty)، و thirty فيها صوت th."
+   },
+   {
+    "point": "قراية الجمع: plus / equals",
+    "explain_ar": "15 + 7 = 22 تتقرا: Fifteen plus seven equals twenty-two. plus = زايد، equals = يساوي. و«That's right» = صحيح."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Fifteen plus seven equals twenty-two. — That's right.",
+    "ar_ly": "خمستاش زايد سبعة يساوي اثنين وعشرين. — صحيح.",
+    "label_ar": "نص مطبوع في الكتاب (صندوق الحوار)"
+   },
+   {
+    "en": "ten · twenty · thirty · forty · fifty · sixty · seventy · eighty · ninety · a hundred",
+    "ar_ly": "عشرة · عشرين · ثلاثين · أربعين · خمسين · ستين · سبعين · ثمانين · تسعين · مية",
+    "label_ar": "صندوق الكلمات المطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 21,
+    "instruction": "Say the numbers. Practise the correct pronunciation.",
+    "answers_ar": "صورة عدّاد سرعة فيه الأرقام 0، 10، 20 … 100. الطالب ينطقهم من الصندوق: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred.",
+    "audio_needed": true,
+    "why_ar": "العشرات كلها تنتهي بـ ty: twenty, thirty, forty, fifty. وعلاش forty بلا u؟ لأن four فيها u بس forty تنحذف منها — وهذا خطأ شائع في الكتابة. و100 = a hundred، وما نقولوش one hundred في الكلام العادي."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 21,
+    "instruction": "Look at these sums. Which are right and which are wrong?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "صحيحة (right)",
+      "why_ar": "15 + 7 = 22 فعلاً."
+     },
+     {
+      "n": 2,
+      "answer": "غلط (wrong) — والصح: 20 + 13 = 33 (thirty-three)",
+      "why_ar": "20 + 13 = 33، مش 35."
+     },
+     {
+      "n": 3,
+      "answer": "صحيحة (right)",
+      "why_ar": "21 + 23 = 44 فعلاً."
+     },
+     {
+      "n": 4,
+      "answer": "غلط (wrong) — والصح: 30 + 26 = 56 (fifty-six)",
+      "why_ar": "30 + 26 = 56، مش 29."
+     },
+     {
+      "n": 5,
+      "answer": "صحيحة (right)",
+      "why_ar": "40 + 27 = 67 فعلاً."
+     },
+     {
+      "n": 6,
+      "answer": "صحيحة (right)",
+      "why_ar": "40 + 38 = 78 فعلاً."
+     },
+     {
+      "n": 7,
+      "answer": "صحيحة (right)",
+      "why_ar": "50 + 39 = 89 فعلاً."
+     },
+     {
+      "n": 8,
+      "answer": "غلط (wrong) — والصح: 60 + 40 = 100 (a hundred)",
+      "why_ar": "60 + 40 = 100، مش 90."
+     }
+    ],
+    "why_ar": "نحسبو الجمع بالأرقام ونقارنو بالجواب المكتوب. اللي ما يطابقش نكتبوه غلط ونصححوه: 20 + 13 = 33 مش 23. علاش؟ لأن العشرات والآحاد تنجمعو منفصلين، والعشرات ما تتغيّرش."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 21,
+    "instruction": "Write more sums. Give them to a partner.",
+    "answers_ar": "تمرين كتابة شخصية. نموذج: 30 + 30 = 60 (sixty) / 25 + 15 = 40 (forty) / 45 + 55 = 100 (a hundred).",
+    "audio_needed": false,
+    "why_ar": "نصنعو جمع بروحنا: 30 + 30 = 60 (sixty). علاش نكتبو الحاصل بالكلمة؟ لأن التمرين يبي نتأكدو إنك تعرف تنطق الرقم، مو بس تكتبه."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 20,
+    "lesson_code": "3.1",
+    "instruction": "Match the numbers to the pictures. Write the numbers.",
+    "answers_ar": "توصيل الأرقام بالصور: 13→d، 14→g، 15→a، 16→h، 17→b، 18→f، 19→c، 20→e.",
+    "audio_needed": false,
+    "answers": [
+     {
+      "n": 13,
+      "answer": "d"
+     },
+     {
+      "n": 14,
+      "answer": "g"
+     },
+     {
+      "n": 15,
+      "answer": "a"
+     },
+     {
+      "n": 16,
+      "answer": "h"
+     },
+     {
+      "n": 17,
+      "answer": "b"
+     },
+     {
+      "n": 18,
+      "answer": "f"
+     },
+     {
+      "n": 19,
+      "answer": "c"
+     },
+     {
+      "n": 20,
+      "answer": "e"
+     }
+    ],
+    "why_ar": "نوصّلو كل رقم بالصورة اللي فيه، ونكتبو الرقم في المربع اللي تحتها. علاش نبداو من الرقم؟ لأن التمرين يبي تربط الرقم بالكلمة اللي تنطق زيها، والصور هي الدليل. والأرقام من 13 لين 20 هي اللي تتكرر بعدين في الأسعار والتواريخ."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 20,
+    "lesson_code": "3.1",
+    "instruction": "Match the numbers to the words.",
+    "answers": [
+     {
+      "n": 10,
+      "answer": "ten"
+     },
+     {
+      "n": 20,
+      "answer": "twenty"
+     },
+     {
+      "n": 30,
+      "answer": "thirty"
+     },
+     {
+      "n": 40,
+      "answer": "forty"
+     },
+     {
+      "n": 50,
+      "answer": "fifty"
+     },
+     {
+      "n": 60,
+      "answer": "sixty"
+     },
+     {
+      "n": 70,
+      "answer": "seventy"
+     },
+     {
+      "n": 80,
+      "answer": "eighty"
+     },
+     {
+      "n": 90,
+      "answer": "ninety"
+     },
+     {
+      "n": 100,
+      "answer": "one hundred"
+     }
+    ],
+    "why_ar": "نوصّلو الرقم بالكلمة. علاش؟ لأن الشكل المكتوب يختلف عن النطق (forty مش fourty)، والتمرين يثبّت الكتابة الصح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l1-img1",
+    "path": "prep1/u3/images/prep1-u3-l1-cb-a.jpg",
+    "caption_ar": "تمرين A — عدّاد الأرقام من 10 لـ 100 (كتاب الحصة ص21)",
+    "w": 800,
+    "h": 574,
+    "bytes": 42027
+   },
+   {
+    "id": "prep1-u3-l1-img2",
+    "path": "prep1/u3/images/prep1-u3-l1-cb-b.jpg",
+    "caption_ar": "تمرين B — ثمان عمليات جمع صح وغلط (كتاب الحصة ص21)",
+    "w": 800,
+    "h": 493,
+    "bytes": 56328
+   },
+   {
+    "id": "prep1-u3-l1-img3",
+    "path": "prep1/u3/images/prep1-u3-l1-wb-a-b.jpg",
+    "caption_ar": "تمرين A (عدّ النقاط) و B (الرقم والكلمة) (كتاب الواجب ص20)",
+    "w": 800,
+    "h": 1443,
+    "bytes": 66881
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "15 + 7 = 22 → Fifteen plus seven ___ twenty-two.",
+    "options": [
+     "equals",
+     "plus",
+     "is"
+    ],
+    "answer": "equals",
+    "why_ar": "equals = يساوي."
+   },
+   {
+    "q_en": "40 + 38 = 78 → ___ plus thirty-eight equals seventy-eight.",
+    "options": [
+     "Forty",
+     "Fourteen",
+     "Four"
+    ],
+    "answer": "Forty",
+    "why_ar": "40 = forty (بلا u)."
+   },
+   {
+    "q_en": "60 + 40 = ?",
+    "options": [
+     "a hundred",
+     "ninety",
+     "eighty"
+    ],
+    "answer": "a hundred",
+    "why_ar": "60 + 40 = 100 = a hundred."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A — عدّ النقاط ما انحلّش من السكان (غير واضح في المصدر)؛ التوصيل الكامل يحتاج عدّ من النسخة المطبوعة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers — الحلول من قراءة ص21 كصورة (1 يناير 2027)، والعمليات محسوبة ومتحققة."
+  ]
+ }
+}

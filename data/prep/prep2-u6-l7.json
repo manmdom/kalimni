@@ -1,0 +1,451 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 6 — الدرس 6.7 (Laws in the UK). المصدر: كتاب الحصة 71، وكتاب الواجب 71. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u6",
+  "order": 6,
+  "title_en": "Friends Abroad",
+  "title_ar": "أصدقاء في الخارج",
+  "course_book_pages": [
+   64,
+   73
+  ],
+  "workbook_pages": [
+   61,
+   70
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u6-l7",
+  "order": 7,
+  "code": "6.7",
+  "title_en": "Laws in the UK",
+  "title_ar": "القوانين في بريطانيا",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 71,
+    "pdf_page": 72,
+    "page_range_ar": "71"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 71,
+    "pdf_page": 72,
+    "page_range_ar": "71"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص64 = PDF 65، ص68 = PDF 69؛ الواجب ص61 = PDF 62، ص66 = PDF 67؛ المعلم ص104 = PDF 105."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يقرا بوستر ويستخرج معلومة محددة بسرعة (scanning).",
+   "يعرف العمر القانوني لحوايج كيفاش: ترك المدرسة، السواقة، التصويت، الزواج.",
+   "يستعمل can / can't باش يحكي على المسموح والممنوع.",
+   "يستعمل حروف الجر in / at / before / after / from / to في جمل صحيحة.",
+   "يقارن بين القوانين في ليبيا والقوانين في بريطانيا.",
+   "يتعلّم إنه القوانين تختلف من بلد لبلد، ويحترمها."
+  ],
+  "vocabulary": [
+   {
+    "en": "law",
+    "ar_ly": "قانون",
+    "ipa": "/lɔː/",
+    "example": "What can you do at your age in England, according to the law?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "moped",
+    "ar_ly": "موتورة صغيرة (سكوتر)",
+    "ipa": "/ˈməʊped/",
+    "example": "At 16 you can ride a moped.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vote",
+    "ar_ly": "ينتخب، يعطي صوتو",
+    "ipa": "/vəʊt/",
+    "example": "At 18 you can vote.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "get married",
+    "ar_ly": "يتزوّج",
+    "ipa": "/ɡet ˈmærid/",
+    "example": "At 18 you can marry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "part-time job",
+    "ar_ly": "خدمة بدوام جزئي، مش طول اليوم",
+    "ipa": "/pɑːt taɪm dʒɒb/",
+    "example": "At 13 you can get a part-time job.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "light work",
+    "ar_ly": "خدمة خفيفة",
+    "ipa": "/laɪt wɜːk/",
+    "example": "You can do light work, for example, deliver newspapers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stack shelves",
+    "ar_ly": "يرتّب الرفوف في الحانوت",
+    "ipa": "/stæk ʃelvz/",
+    "example": "Some children stack shelves.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pet",
+    "ar_ly": "حيوان يتربّى في الدار",
+    "ipa": "/pet/",
+    "example": "At 16 you can buy a pet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "credit card",
+    "ar_ly": "كارت بنكي للخلاص",
+    "ipa": "/ˈkredɪt kɑːd/",
+    "example": "At 18 you can have a credit card.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lorry",
+    "ar_ly": "شاحنة كبيرة",
+    "ipa": "/ˈlɒri/",
+    "example": "At 19 you can drive a lorry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "helicopter",
+    "ar_ly": "هليكوبتر، طيارة بمروحة",
+    "ipa": "/ˈhelɪkɒptə(r)/",
+    "example": "At 21 you can fly a helicopter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leave school",
+    "ar_ly": "يخلّي المدرسة، يكمل الدراسة",
+    "ipa": "/liːv skuːl/",
+    "example": "At 16 you can leave school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "according to",
+    "ar_ly": "حسب، على قولة",
+    "ipa": "/əˈkɔːdɪŋ tuː/",
+    "example": "According to the law, you can vote at 18.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "can / can't للمسموح والممنوع",
+    "explain_ar": "can نقولو بيها «مسموح» ولا «نقدر»: You can leave school at 16. وcan't (cannot) نقولو بيها «ممنوع» ولا «ما نقدرش»: You can't drive a car at 13. بعد can الفعل يجي بلا to وبلا s: She can swim، مش She cans swim. والسؤال: Can you vote at 18؟"
+   },
+   {
+    "point": "حروف الجر: in / at / before / after / from … to",
+    "explain_ar": "in للبلاد والمدن والشهور: in the UK, in Libya, in April. at للعمر والساعة: at 13, at 16, at seven o'clock. before = قبل، after = بعد: before seven in the morning، after seven in the evening. from … to = من … لـ: from Monday to Friday."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Laws in the UK",
+    "ar_ly": "الدرس هذا على القوانين في بريطانيا: شنو مسموح للتلميذ في كل عمر. البوستر Know the Law! يعطينا العمر وشنو يقدر يعمل فيه الواحد: من 13 (خدمة خفيفة) حتى 21 (طيران هليكوبتر). وبعدها نقارنو مع ليبيا."
+   },
+   {
+    "label_ar": "جدول الأعمار في البوستر",
+    "en": "The ages",
+    "ar_ly": "13: خدمة بدوام جزئي، خدمة خفيفة كيف توصيل الجرائد، وخدمة في مزرعة لسوايع قليلة. 14: خدمة في حانوت ولا سوبرماركت، كيف ترتيب الرفوف. 16: تخلّي المدرسة، تسوق موتورة صغيرة، وتشتري حيوان. 17: تسوق كرهبة. 18: تنتخب، تتزوّج، ويكون عندك كارت بنكي. 19: تسوق شاحنة. 21: تطيّر هليكوبتر."
+   },
+   {
+    "label_ar": "كيفاش نقارنو مع ليبيا؟",
+    "en": "Comparing with Libya",
+    "ar_ly": "في ليبيا، الواحد يخلّي المدرسة وينتخب ويسوق كرهبة في 18. يعني في بريطانيا يخلّي المدرسة في 16، وفي ليبيا في 18. والمقارنة تكون بجملة فيها but: In Libya at 13 we can't drive a car, but in the UK at 17 they can."
+   },
+   {
+    "label_ar": "ليش نتعلّمو القوانين؟",
+    "en": "Why laws matter",
+    "ar_ly": "القانون يقول شنو مسموح وشنو ممنوع، وكل بلد عندو قوانينو وأعمارو. معرفة القانون تحميك من الغلط، وتحترم حقوق الناس اللي معاك. مثلا: في بريطانيا السواقة من 17، وفي ليبيا من 18، واللي يسوق قبل العمر هذا يخالف القانون."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 71,
+    "instruction": "Answer the questions. When can you do these things in your country? 1 leave school 2 ride a moped 3 drive a car 4 get married",
+    "answers_ar": [
+     "الجواب الرسمي من كتاب المعلم: في ليبيا، تقدر تخلّي المدرسة وتنتخب وتسوق كرهبة في 18.",
+     "يعني: 1) leave school at 18 2) ride a moped: القانون الليبي يسمح بالسواقة في 18، فالموتورة كذلك من 18 3) drive a car at 18 4) get married: العمر القانوني للزواج في ليبيا 20 للراجل و20 للمرأة (قانون الزواج رقم 10 لسنة 1984)، والزواج قبل 20 ممكن بإذن المحكمة.",
+     "التمرين مفتوح على بلد التلميذ، والجواب الأساسي اللي في المفتاح هو جملة 18."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "جواب كتاب المعلم ص117: «In Libya, you can leave school, vote and drive a car at 18.» أما سن الزواج فما مذكورش في المفتاح، والملاحظة من القانون الليبي (قانون 10 لسنة 1984، المادة 6/ب: 20 سنة، وقبلها بإذن المحكمة).",
+    "why_ar": "الجواب من القانون الليبي: 18 للخروج من المدرسة والانتخاب والسواقة. والقاعدة: can + مصدر، و have to للالتزام."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 71,
+    "instruction": "Read 'Know the Law!' and answer the questions.",
+    "answers_ar": [
+     "1) What can you do in the UK at 16? في 16 تقدر تخلّي المدرسة، وتسوق موتورة صغيرة، وتشتري حيوان.",
+     "2) How old do you have to be to vote in the UK? لازم يكون عندك 18.",
+     "3) What can you do in the UK at 21? في 21 تقدر تطيّر هليكوبتر."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة الثلاثة من كتاب المعلم ص117.",
+    "why_ar": "كل جواب من البوستر: دوّر على العمر في العمود، واقرا اللي جنبو. والعمر هو المفتاح."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 71,
+    "instruction": "Answer the question. What can you do in the UK at your age?",
+    "answers_ar": [
+     "نموذج من كتاب المعلم: At 13 in the UK you can get a part-time job or do light work. For example, many children deliver newspapers or work on a farm.",
+     "كل تلميذ يدوّر عمرو في البوستر ويكتب اللي مسموح ليه."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص117 (Possible answer).",
+    "why_ar": "جواب شخصي على حسب عمرك: تدوّر عمرك في البوستر وتكتب اللي مسموح ليه. ما فيه جواب واحد للقسم."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 71,
+    "instruction": "Compare what you can do in your country with what you can do in the UK at the same age.",
+    "answers_ar": [
+     "نموذج من كتاب المعلم: In Libya at age 13 we can't drive a car, but in the UK they can get a part-time job.",
+     "نماذج زايدة: In Libya at 16 we can't leave school, but in the UK they can. / In Libya we can vote at 18, and in the UK they can vote at 18 too.",
+     "نستعملو but للمقارنة، وand إذا الحاجة نفسها في البلدين."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "النموذج من كتاب المعلم ص117.",
+    "why_ar": "المقارنة تحتاج جملتين: وحدة على ليبيا ووحدة على بريطانيا، وبينهم but، وعلى نفس العمر."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 71,
+    "instruction": "Complete the sentences with the prepositions in the box: to, after, in, before, from, at",
+    "answers_ar": [
+     "1) You can get a part-time job in the UK at 13.",
+     "2) You cannot work before seven in the morning or after seven in the evening.",
+     "3) Children go to school from Monday to Friday."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص117.",
+    "why_ar": "حروف الجر: at للعمر، و from…to… للمدة، و before/after للحدود. وكل حرف مع موضعو."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 71,
+    "instruction": "Now do Exercises A to C on page 71 of the Workbook.",
+    "answers_ar": [
+     "الحل تحت في تمارين كتاب الواجب A وB وC."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص118.",
+    "why_ar": "إحالة: تمارين A–C ص71، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 71,
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with information about yourself.",
+    "why_ar": "تكتب على روحك: I can… / I can't…. والتصحيح على الصيغة مش على المحتوى.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "I can ride a bicycle and work for my father. (نموذج)",
+      "why_ar": "من كتاب المعلم ص118 (Possible answers): الحوايج المسموحة في عمر التلميذ."
+     },
+     {
+      "n": "2",
+      "answer": "I can't leave school, drive a car, vote, marry or have a credit card. (نموذج)",
+      "why_ar": "نفس الصفحة: الحوايج الممنوعة على تلميذ في عمرو."
+     }
+    ],
+    "verify_note_ar": "الأجوبة «possible answers» من كتاب المعلم ص118، والتلميذ يكتب على روحه."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 71,
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Think and write. Complete the table with the age for each thing in the UK and the USA.",
+    "why_ar": "الجدول: العمر لكل حاجة في كل بلد. واللي ما فيهوش معلومة في المصدر يتكتب ? (ناقص).",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "work on a farm: UK 13 / USA ?*",
+      "why_ar": "البوستر: خدمة في مزرعة من 13. ما فيهش معلومة على أمريكا."
+     },
+     {
+      "n": "2",
+      "answer": "work in a shop: UK 14 / USA 14",
+      "why_ar": "UK من البوستر (14)، وUSA من نص التمرين C."
+     },
+     {
+      "n": "3",
+      "answer": "drive a car: UK 17 / USA 16",
+      "why_ar": "UK من البوستر (17)، وUSA من نص التمرين C (16)."
+     },
+     {
+      "n": "4",
+      "answer": "be a baby-sitter: UK ?* / USA 13",
+      "why_ar": "البوستر ما ذكرش البيبي سيتر، وأمريكا من النص (13)."
+     },
+     {
+      "n": "5",
+      "answer": "be an actor: UK ?* / USA 13",
+      "why_ar": "نفس الشي: ما فيهاش معلومة على UK."
+     },
+     {
+      "n": "6",
+      "answer": "vote: UK 18 / USA 18",
+      "why_ar": "البوستر (18) والنص الأمريكي (18)."
+     },
+     {
+      "n": "7",
+      "answer": "marry: UK 18 / USA 18",
+      "why_ar": "البوستر (18) والنص (18)."
+     },
+     {
+      "n": "8",
+      "answer": "leave school: UK 16 / USA ?*",
+      "why_ar": "UK: البوستر ص71 يقول في 16 تخلّي المدرسة (وفي 17 تسوق كرهبة). USA: النص الأمريكي ما ذكرش تخلّي المدرسة، فالعلامة *."
+     }
+    ],
+    "verify_note_ar": "الجدول من كتاب المعلم ص118، والعلامة * معناها «Answer not given in the texts». البند 8 في المفتاح مطبوع فيه UK 17، وهي غلطة مفتاح: البوستر ص71 والنص في ص71 وكويز الدرس كله يقول 16 — صحّحناها من الكتاب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 71,
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Read and find. Read the text about laws in the USA and complete the table, then answer.",
+    "why_ar": "المقارنة بين ليبيا وأمريكا: نفس الشي (التصويت في 18) والمختلف (سواقة الكرهبة). والدليل من النص.",
+    "answers": [
+     {
+      "n": "المقارنة",
+      "answer": "نفس الشي في البلدين: التصويت في 18، والخدمة في الحانوت في 14. المختلف: سواقة الكرهبة (16 في أمريكا و17 في بريطانيا)، وتخلّي المدرسة (16 في بريطانيا).",
+      "why_ar": "من الجدول في B والنصين في ص71، والجواب الرسمي في كتاب المعلم ص118."
+     },
+     {
+      "n": "استثناءات النص الأمريكي",
+      "answer": "18 هو العمر في معظم الولايات، بس فما استثناءات: في New Hampshire البنت تقدر تتزوج في 13 والولد في 14 إذا الوالدين قالوا «Yes»، وفي Mississippi الزواج في 21 حتى لو الوالدين قالوا «No».",
+      "why_ar": "النص الأمريكي في ص71 يقول هكذا بالحرف، والجدول حاطّ USA = 18 (العمر الغالب)، فالاستثناءات تتكتب معاه باش ما يبقاش تناقض للتلميذ."
+     }
+    ],
+    "verify_note_ar": "من كتاب المعلم ص118."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u6-l7-img1",
+    "path": "prep2/u6/images/cb71_knowlaw.jpg",
+    "caption_ar": "بوستر Know the Law! بالعمر وشنو مسموح في إنجلترا (كتاب الحصة ص71)",
+    "w": 632,
+    "h": 1178,
+    "bytes": 71458
+   },
+   {
+    "id": "prep2-u6-l7-img2",
+    "path": "prep2/u6/images/cb71_qab.jpg",
+    "caption_ar": "تمارين A وB: أسئلة على بلدك وأسئلة على البوستر (ص71)",
+    "w": 527,
+    "h": 928,
+    "bytes": 74191
+   },
+   {
+    "id": "prep2-u6-l7-img3",
+    "path": "prep2/u6/images/cb71_e.jpg",
+    "caption_ar": "تمرين E: حروف الجر to / after / in / before / from / at (ص71)",
+    "w": 800,
+    "h": 501,
+    "bytes": 45583
+   },
+   {
+    "id": "prep2-u6-l7-img4",
+    "path": "prep2/u6/images/wb_l7a.jpg",
+    "caption_ar": "تمرين A: جمل نكمّلوها بمعلومات على روحنا (كتاب الواجب ص71)",
+    "w": 800,
+    "h": 511,
+    "bytes": 35356
+   },
+   {
+    "id": "prep2-u6-l7-img5",
+    "path": "prep2/u6/images/wb_l7b.jpg",
+    "caption_ar": "تمرين B: جدول UK / USA بالعمر لكل حاجة (ص71)",
+    "w": 800,
+    "h": 430,
+    "bytes": 35611
+   },
+   {
+    "id": "prep2-u6-l7-img6",
+    "path": "prep2/u6/images/wb_l7c.jpg",
+    "caption_ar": "تمرين C: نص على القوانين في أمريكا ونجاوبو (ص71)",
+    "w": 800,
+    "h": 635,
+    "bytes": 64493
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس قراءة معلومات (بوستر Know the Law!) ونص على قوانين أمريكا، ما فيهوش تسجيل صوتي. المطلوب قراءة سريعة (scanning) لاستخراج العمر.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "In the UK, you can leave school at:",
+    "options": [
+     "14",
+     "16",
+     "18"
+    ],
+    "answer": 1,
+    "why_ar": "البوستر: At 16 you can leave school. وفي 14 تقدر تخدم في حانوت بس."
+   },
+   {
+    "q_en": "Choose the correct sentence:",
+    "options": [
+     "She cans vote at 18.",
+     "She can vote at 18.",
+     "She can to vote at 18."
+    ],
+    "answer": 1,
+    "why_ar": "بعد can الفعل يجي بلا to وبلا s."
+   },
+   {
+    "q_en": "You cannot work ___ seven in the morning or ___ seven in the evening.",
+    "options": [
+     "before / after",
+     "after / before",
+     "in / at"
+    ],
+    "answer": 0,
+    "why_ar": "قبل الساعة سبع صباحاً وبعد الساعة سبع ليلاً، يعني before … after."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا جدول الأعمار كامل بالدارجة (من 13 لـ21) باش التلميذ يلقى الجواب بسرعة بلا ما يعاود يقرا البوستر كامل.",
+   "زدنا شرح «ليش نتعلّمو القوانين» مع مثال السواقة في ليبيا وبريطانيا، خاطر الدرس هذا تربوي مش بس لغوي."
+  ]
+ }
+}

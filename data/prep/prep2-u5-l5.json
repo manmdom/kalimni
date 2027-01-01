@@ -1,0 +1,344 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.5 (Have you ever been to Indonesia?). المصدر: كتاب الحصة 57، وكتاب الواجب 53–54. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l5",
+  "order": 5,
+  "code": "5.5",
+  "title_en": "Have you ever been to Indonesia?",
+  "title_ar": "عمرك رحت إندونيسيا؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 57,
+    "pdf_page": 58,
+    "page_range_ar": "57"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 53,
+    "pdf_page": 54,
+    "page_range_ar": "53–54"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعرّف على مفردات جديدة من الصور: ape، pepper، rubber، volcano، temple، mosque، beaches، bird of paradise",
+   "يسمع إعلان إذاعي على إندونيسيا ويعدّ الصور بالترتيب اللي يسمعها فيه",
+   "يكمّل نص على إندونيسيا بالمعلومات اللي في الجدول (مساحة، سكان، طقس، زراعة، صناعة)",
+   "يكتب فقرتين على بلد يبي يزوره: معلومات عليه + علاش يبي يزوره"
+  ],
+  "vocabulary": [
+   {
+    "en": "Indonesia",
+    "ar_ly": "إندونيسيا",
+    "ipa": "/ˌɪndəˈniːʒə/",
+    "example": "Have you ever been to Indonesia?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "island",
+    "ar_ly": "جزيرة",
+    "ipa": "/ˈaɪlənd/",
+    "example": "Indonesia is the country of a thousand islands.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ape",
+    "ar_ly": "قرد كبير (بدون ذيل)",
+    "ipa": "/eɪp/",
+    "example": "The ape is the man of the woods.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pepper",
+    "ar_ly": "فلفل",
+    "ipa": "/ˈpepə/",
+    "example": "They grow pepper in Indonesia.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rubber",
+    "ar_ly": "مطاط",
+    "ipa": "/ˈrʌbə/",
+    "example": "Rubber trees grow in the forests.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rainforest",
+    "ar_ly": "غابة مطيرة",
+    "ipa": "/ˈreɪnfɒrɪst/",
+    "example": "The ape lives in the rainforests.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "volcano",
+    "ar_ly": "بركان",
+    "ipa": "/vɒlˈkeɪnəʊ/",
+    "example": "Indonesia is famous for its volcanoes.",
+    "vocabulary_type": "plural: volcanoes"
+   },
+   {
+    "en": "coast",
+    "ar_ly": "ساحل",
+    "ipa": "/kəʊst/",
+    "example": "Go swimming and sailing on the long, sandy coast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stay (n)",
+    "ar_ly": "إقامة",
+    "ipa": "/steɪ/",
+    "example": "Stay on farms where they grow coffee.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "temple",
+    "ar_ly": "معبد",
+    "ipa": "/ˈtempl/",
+    "example": "You can visit old temples in Indonesia.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mosque",
+    "ar_ly": "جامع",
+    "ipa": "/mɒsk/",
+    "example": "The Istiqlal Mosque is in Jakarta.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bird of paradise",
+    "ar_ly": "طير الجنة",
+    "ipa": "/bɜːd əv ˈpærədaɪs/",
+    "example": "You can see birds of paradise in the forests.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "population",
+    "ar_ly": "عدد السكان",
+    "ipa": "/ˌpɒpjuˈleɪʃn/",
+    "example": "Indonesia has a large population.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "agriculture",
+    "ar_ly": "الزراعة",
+    "ipa": "/ˈæɡrɪkʌltʃə/",
+    "example": "The warm, wet weather is good for agriculture.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Have you ever been to …?",
+    "explain_ar": "نسألو على تجربة في العمر كله: Have you ever been to Indonesia? الجواب: Yes, I have. / No, I haven't. و«been to» معناها زار المكان ورجع. لما نحكيو على تجربة في الماضي بلا وقت محدد، نستعملو المضارع التام (present perfect)."
+   },
+   {
+    "point": "the most + صفة (superlative)",
+    "explain_ar": "في نص إندونيسيا: the most beautiful beaches، the most famous volcano، one of the biggest mosques. ملاحظة: one of the + جمع < one of the biggest mosques (مش mosque)."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Have you ever been to Indonesia?",
+    "ar_ly": "درس على إندونيسيا، بلد فيه ألف جزيرة. نتعلّمو مفردات جديدة من الصور، نسمع إعلان إذاعي عليها، ونكمّلو نص بالمعلومات. وفي الآخر نكتبو فقرتين على بلد نحبو نزوروه."
+   },
+   {
+    "label_ar": "الصور الثمانية",
+    "en": "Pictures A–H",
+    "ar_ly": "A: قرد كبير = an ape، ويسموه the man of the woods. B: فلفل وقهوة ومطاط = pepper, coffee and rubber. C: شطوط رملية طويلة = long, sandy beaches. D: معابد قديمة = old temples. E: جامع الاستقلال في جاكارتا = the Istiqlal Mosque. F: خريطة البلد = the country of a thousand islands. G: بركان = a volcano. H: طير الجنة = bird of paradise."
+   },
+   {
+    "label_ar": "الإعلان الإذاعي (تراك 33)",
+    "en": "The radio advertisement",
+    "ar_ly": "الإعلان يرحّب بيك في إندونيسيا: الشطوط، البحر الدافي، الغابات وطير الجنة، الجبال والمعابد، المزارع اللي فيها فلفل وقهوة ومطاط، الجامع الكبير، والقرد. الترتيب اللي تسمعه فيه هو الترتيب اللي نرقّمو بيه الصور."
+   },
+   {
+    "label_ar": "نص إندونيسيا (الواجب A)",
+    "en": "Complete the description",
+    "ar_ly": "نستعملو المعلومات: المساحة 1,905,000 كم²، السكان 261,000,000، الطقس دافي ومبلول، الزراعة قهوة/شاي/سكر/رز/فلفل/مطاط، الصناعة نفط وغاز، والأماكن براكين وشطوط وغابات ومعابد وجوامع. ونحطّو الكلمات في بلايصها الصحيحة."
+   },
+   {
+    "label_ar": "كتابة فقرة على بلد",
+    "en": "Write about a country",
+    "ar_ly": "الفقرة الأولى: معلومات على البلد (وين هو، قدّاش كبير، قدّاش سكانه، شنو يزرعو، شنو يصنعو). الفقرة الثانية: علاش تبي تزوره وشنو تشوف فيه. نستعملو صفات ومقارنات: the most beautiful, bigger than …"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 57,
+    "instruction": "Talk about the pictures. Work out the meaning of the new words.",
+    "answers_ar": [
+     "A an ape — the man of the woods (قرد كبير)",
+     "B pepper, coffee and rubber (فلفل، قهوة، مطاط)",
+     "C long, sandy beaches (شطوط رملية طويلة)",
+     "D old temples (معابد قديمة)",
+     "E the Istiqlal Mosque, Jakarta (جامع الاستقلال في جاكارتا)",
+     "F the country of a thousand islands (بلد الألف جزيرة)",
+     "G one of our famous volcanoes (واحد من البراكين المشهورة)",
+     "H bird of paradise (طير الجنة)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الشرح من كتاب المعلم ص93: ape = a big monkey؛ والمفردات الجديدة: pepper, rubber, rainforest, volcano, coast, bird of paradise.",
+    "why_ar": "المعاني من الصور: كل صورة توري الحاجة (قرد، فلفل وقهوة، شطوط). والصورة معاها الكلمة، فهي التعريف."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 57,
+    "instruction": "Listen and number the pictures in the order you hear about them.",
+    "answers_ar": [
+     "1 F — the country of a thousand islands",
+     "2 C — the long, sandy beaches and the warm sea",
+     "3 H — the birds of paradise in the forests",
+     "4 D — the old temples in the mountains",
+     "5 B — the farms with pepper, coffee and rubber",
+     "6 E — the big mosque (fifty thousand people can pray there)",
+     "7 A — the ape, the man of the woods",
+     "8 G — the volcanoes (the most famous is Mount Rinjani)"
+    ],
+    "audio_needed": true,
+    "audio_track": "33",
+    "verify_note_ar": "الترتيب مأخوذ من نص التراك 33 في كتاب المعلم ص93–94، ومطابق للمفتاح المطبوع (1F, 2C, 3H, 4D, 5B, 6E, 7A, 8G) — الحرف الأول في المفتاح المطبوع طلع مش واضح في السكان لكن النص يأكّده.",
+    "why_ar": "الترتيب من الصوت: كل بلاد تنسمع تكتب رقمها، والوصف هو اللي يطابق الصورة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 57,
+    "instruction": "Now do Exercises A to B on pages 53 and 54 of the Workbook.",
+    "answers_ar": [
+     "إحالة لكتاب الواجب ص53–54 (تمرين A نص إندونيسيا، وتمرين B كتابة على بلد)."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "إحالة.",
+    "why_ar": "إحالة: تمرين A و B ص53–54، محلولين تحت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 53,
+    "lesson_code": "5.5",
+    "instruction": "Complete this description of Indonesia. Use the information below and do some research to find out more.",
+    "why_ar": "تكمّل وصف إندونيسيا من المعلومات: الحجم، والسكان، والطقس، والمحاصيل. وكل خانة من النص اللي قبلها.",
+    "answers": [
+     {
+      "n": "الفقرة 1",
+      "answer": "Indonesia is a huge country with a large population. The weather is warm and wet. This is good for agriculture and many people are farmers. They grow coffee, tea, sugar, rice, pepper and rubber trees. They also produce oil and gas.",
+      "why_ar": "من الجدول: Area 1,905,000 km² < huge؛ Population 261,000,000 < large؛ Weather warm and wet؛ Agriculture … < agriculture؛ Industry oil, gas < produce."
+     },
+     {
+      "n": "الفقرة 2",
+      "answer": "Indonesia is famous for its volcanoes. The most famous is Mount Rinjani. In the rainforests you can see beautiful birds of paradise and perhaps the ape, a big monkey with long, red hair. Indonesia's beaches are the most beautiful in the world. Go swimming and sailing there. You can visit old temples and pray at one of the biggest mosques in the world.",
+      "why_ar": "من الجدول: Places to visit volcanoes, beaches, rainforests, temples, mosques؛ والتفاصيل من نص التراك 33."
+     }
+    ],
+    "verify_note_ar": "الجواب الكامل من كتاب المعلم ص94 (Answers) — مطابق حرفياً."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 54,
+    "lesson_code": "5.5",
+    "instruction": "Write about a country that you would like to visit. First, make notes.",
+    "why_ar": "تكتب على بلد تحب تزورو: الحجم، والسكان، والطقس، وشنو مشهور بيه. نفس هيكل التمرين A.",
+    "answers": [
+     {
+      "n": "نموذج",
+      "answer": "Japan is a country in East Asia. It is not very big, but a lot of people live there. Farmers grow rice and vegetables, and factories make cars, computers and things for the home. I would like to visit Japan because I want to see the old temples and the beautiful gardens. I also want to go shopping in the big modern stores and eat Japanese food.",
+      "why_ar": "نموذج مبني على نص اليابان في ص56 + معلومات الدرس. كتاب المعلم يقول النموذج حر (students' own country)."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة حر؛ كتاب المعلم ص94 يعطي إرشادات فقط بلا نص جاهز، والنموذج من عندنا."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l5-img1",
+    "path": "prep2/u5/images/l5_pictures.jpg",
+    "caption_ar": "الصور الثمانية A–H مع الجمل تحتها (القرد، الفلفل والقهوة والمطاط، الشطوط، المعابد، جامع الاستقلال، الخريطة، البركان، طير الجنة) — كتاب الحصة ص57",
+    "w": 800,
+    "h": 832,
+    "bytes": 80932
+   },
+   {
+    "id": "prep2-u5-l5-img2",
+    "path": "prep2/u5/images/wb_l5a_indonesia.jpg",
+    "caption_ar": "تمرين A: نكمّلو وصف إندونيسيا بالمعلومات اللي فوق (المساحة، السكان، الطقس، الزراعة، الصناعة، الأماكن) — كتاب الواجب ص53",
+    "w": 800,
+    "h": 739,
+    "bytes": 54818
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "ما فيهش نص قراءة مستقل في هذا الدرس؛ فيه إعلان إذاعي (تراك 33) ونص نكمّله في الواجب.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "What is an ape?",
+    "options": [
+     "A big monkey",
+     "A big bird",
+     "A kind of tree"
+    ],
+    "answer": "A big monkey",
+    "why_ar": "كتاب المعلم: ape = a big monkey، والنص يقول the man of the woods."
+   },
+   {
+    "q_en": "Indonesia is famous for its …",
+    "options": [
+     "volcanoes",
+     "snow",
+     "deserts"
+    ],
+    "answer": "volcanoes",
+    "why_ar": "النص: Indonesia is famous for its volcanoes. The most famous is Mount Rinjani."
+   },
+   {
+    "q_en": "Choose the correct question.",
+    "options": [
+     "Have you ever been to Indonesia?",
+     "Have you ever go to Indonesia?",
+     "Did you ever been to Indonesia?"
+    ],
+    "answer": "Have you ever been to Indonesia?",
+    "why_ar": "بعد have نستعملو been (التصريف الثالث لـ be)، مش go ولا been مع did."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا معاني كل الصور الثمانية بالعربي في الشرح، باش التلميذ يحل تمرين A بسرعة.",
+   "زدنا تنبيه على one of the biggest mosques (بعد one of نستعملو الجمع)."
+  ]
+ }
+}

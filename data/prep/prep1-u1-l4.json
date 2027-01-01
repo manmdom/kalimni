@@ -1,0 +1,249 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.4 (My day). المصدر: كتاب الحصة ص8، وكتاب الواجب ص7. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l4",
+  "order": 4,
+  "code": "1.4",
+  "title_en": "My day",
+  "title_ar": "يومي — الساعات والروتين",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 8,
+    "pdf_page": 10
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 7,
+    "pdf_page": 7
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا الساعة بالإنجليزي ويقول الوقت: 7.30 = seven thirty / half past seven",
+   "يربط كل صورة بوقتها ويكتب جملة كاملة عن يوم عائشة",
+   "يستعمل get up / go to school / have lunch / have dinner / do homework مع الوقت",
+   "يوصف يومه هو بجمل بسيطة"
+  ],
+  "vocabulary": [
+   {
+    "en": "get up",
+    "ar_ly": "يقوم من النوم",
+    "ipa": "/ɡet ʌp/",
+    "example": "I get up at six o'clock.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "go home",
+    "ar_ly": "يمشي للدار",
+    "ipa": "/ɡəʊ həʊm/",
+    "example": "Aisha goes home at 1.15.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "have lunch",
+    "ar_ly": "يتغدا",
+    "ipa": "/hæv lʌntʃ/",
+    "example": "She has lunch at 1.30.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "have dinner",
+    "ar_ly": "يتعشا",
+    "ipa": "/hæv ˈdɪnə(r)/",
+    "example": "She has dinner at 7.45.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "start school",
+    "ar_ly": "يبدا المدرسة",
+    "ipa": "/stɑːt skuːl/",
+    "example": "Aisha starts school at 7.30.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "do homework",
+    "ar_ly": "يدير واجباته",
+    "ipa": "/duː ˈhəʊmwɜːk/",
+    "example": "She does her homework at 8.30.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "قول الوقت: 7.30 / 1.15 / 4.45",
+    "explain_ar": "الساعة الكاملة نقولو seven thirty ولا half past seven. والربع نقولو quarter past / quarter to. مثالين للربع: 1.15 = quarter past one، و 4.45 = quarter to five. في الكتاب مكتوبة بالأرقام (7.30) وهذا أسهل للطالب."
+   },
+   {
+    "point": "he/she + الفعل بـ s",
+    "explain_ar": "عائشة = she، فالفعل ياخذ s: she starts / she goes / she does. نقولو Aisha goes home، مش go."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Aisha starts school at 7.30. She goes home at 1.15. She listens to music at 3.15. She goes shopping at 4.45. She does her homework at 8.30.",
+    "ar_ly": "عائشة تبدا المدرسة 7.30. تمشي للدار 1.15. تسمع موسيقى 3.15. تمشي للسوق 4.45. تدير واجباتها 8.30.",
+    "label_ar": "الجمل المطبوعة في الكتاب (خمس صور من الثمانية)"
+   },
+   {
+    "en": "Three pictures have no sentence: the student writes them. The clocks show 1.30 (lunch), 6.15 (table tennis) and 7.45 (dinner): on the tennis clock the long hand is on 3 (a quarter) and the short hand is between 6 and 7, so it is 6.15, not 3.30.",
+    "ar_ly": "ثلاث صور بلا جملة مطبوعة — الطالب يكتبها بنفسه. الساعات فيها: 1.30 (الغدا)، 6.15 (تنس الطاولة)، 7.45 (العشا). في ساعة التنس العقرب الطويل على 3 (ربع) والقصير بين 6 و7، يعني 6.15 مش 3.30.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 8,
+    "instruction": "Read the sentences about Aisha's day. Make more sentences.",
+    "answers_ar": "1 Aisha starts school at 7.30. — 2 Aisha goes home at 1.15. — 3 (بلا جملة مطبوعة) Aisha has lunch at 1.30. — 4 Aisha listens to music at 3.15. — 5 Aisha goes shopping at 4.45. — 6 (بلا جملة) Aisha plays table tennis at 6.15. — 7 (بلا جملة) Aisha has dinner at 7.45. — 8 Aisha does her homework at 8.30.",
+    "audio_needed": false,
+    "verify_note_ar": "الوقت في الصور الثلاث الناقصة مقروء من الساعة نفسها بدقة 600dpi (1 يناير 2027): 1.30 و 6.15 و 7.45 (ساعة التنس اتعاودت بزاوية أعلى وقرار محمد 1 يناير 2027: 6.15). الجملة نفسها نموذج — الطالب يكتب فعله.",
+    "why_ar": "عائشة بنت، فهي she. والقاعدة: he/she/it + الفعل + s. لهذا starts، goes، has، listens، plays، does. علاش زدنا es في goes وdoes؟ لأن الفعل اللي ينتهي بـ o نزيدولو es. والوقت يتكتب زي ما هو مرسوم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 8,
+    "instruction": "Now talk about your day.",
+    "answers_ar": "تمرين كلام شخصي: I get up at … / I go to school at … / I have lunch at … / I do my homework at … . ما فيهوش جواب ثابت.",
+    "audio_needed": false,
+    "why_ar": "توا الدور عليك: I + الفعل بلا s + at + الساعة. علاش بلا s؟ لأن I مش he ولا she. وعلاش at؟ لأن at تحب الساعة بالتحديد، وin تحب الفترة (in the morning)."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 7,
+    "lesson_code": "1.4",
+    "instruction": "Work with a partner. Student A looks at page 81. Student B looks at page 82. Ask questions to complete your table.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Omar: goes home 1.30 — has dinner 7.15 — does his homework 7.45 p.m.",
+      "why_ar": "هذي معلومات عمر، اللي يلقاها Student B في ص82 ويسأل عليها Student A."
+     },
+     {
+      "n": 2,
+      "answer": "Mustafa: goes home 2.30 — has dinner 7.45 — does his homework 9.00 p.m.",
+      "why_ar": "هذي معلومات مصطفى، في ص81 عند Student A."
+     }
+    ],
+    "why_ar": "المعلومات موزّعة في آخر الكتاب: Student A عندو عمر (ص81)، وStudent B عندو مصطفى (ص82). كل واحد يسأل على اللي ناقص عندو ويكمّل. علاش ما نكملوش من راسنا؟ لأن المعلومات موجودة في الكتاب، بس موزّعة.",
+    "verify_note_ar": "مقروءة من الورق: ص7 (الجدول) وص81 و82 (المعلومات)، 1 يناير 2027."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 7,
+    "lesson_code": "1.4",
+    "instruction": "Make sentences about yourself.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I get up at six o'clock. (نموذج)",
+      "why_ar": "بعد at نحطو الوقت."
+     },
+     {
+      "n": 2,
+      "answer": "I go to school at seven thirty. (نموذج)",
+      "why_ar": "go to school + at + الوقت."
+     },
+     {
+      "n": 3,
+      "answer": "I have lunch at one thirty. / I do my homework at five o'clock. (نموذج)",
+      "why_ar": "الجملة الثالثة حرة: أي فعل من الدرس + الوقت."
+     }
+    ],
+    "why_ar": "ثلاث جمل على يومك بنفس القالب: I + فعل + at + الوقت. علاش القالب ثابت؟ لأن التمرين يبي يتأكد إنك ربطت الفعل بالوقت، مش يبي إبداع."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l4-img1",
+    "path": "prep1/u1/images/prep1-u1-l4-cb-a.jpg",
+    "caption_ar": "صور عائشة الثمانية بالساعات (كتاب الحصة ص8)",
+    "w": 800,
+    "h": 1078,
+    "bytes": 145609
+   },
+   {
+    "id": "prep1-u1-l4-img2",
+    "path": "prep1/u1/images/prep1-u1-l4-wb-a.jpg",
+    "caption_ar": "جدول العمل الثنائي — عمر ومصطفى (كتاب الواجب ص7)",
+    "w": 800,
+    "h": 465,
+    "bytes": 39098
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Aisha ___ home at 1.15.",
+    "options": [
+     "go",
+     "goes",
+     "going"
+    ],
+    "answer": "goes",
+    "why_ar": "عائشة = she، فالفعل ياخذ s."
+   },
+   {
+    "q_en": "She does her homework ___ 8.30.",
+    "options": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": "at",
+    "why_ar": "مع الساعة نستعملو at."
+   },
+   {
+    "q_en": "7.30 = ___",
+    "options": [
+     "seven thirteen",
+     "seven thirty",
+     "seven three"
+    ],
+    "answer": "seven thirty",
+    "why_ar": "الرقم بعد النقطة هو الدقايق: 30 = thirty."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

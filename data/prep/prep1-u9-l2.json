@@ -1,0 +1,324 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.2 (Hala's birthday). المصدر: كتاب الحصة ص70، وكتاب الواجب ص66-67. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l2",
+  "order": 2,
+  "code": "9.2",
+  "title_en": "Hala's birthday",
+  "title_ar": "عيد ميلاد هالة — الدعوة والأسئلة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 70,
+    "pdf_page": 72
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "66-67",
+    "pdf_page": [
+     66,
+     67
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا دعوة عيد ميلاد ويستخرج منها اليوم والساعة والمكان",
+   "يجاوب على أسئلة What day / What time / Where من النص",
+   "يستعمل to و on و at في مكانهم الصح: come to my party · at my house · on Thursday · at five o'clock",
+   "يرتّب كلمات مبعثرة ويكتب سؤال صحيح، ويكتب دعوة قصيرة بنفسه"
+  ],
+  "vocabulary": [
+   {
+    "en": "invitation",
+    "ar_ly": "دعوة",
+    "ipa": "/ˌɪnvɪˈteɪʃn/",
+    "example": "Fatima has got an invitation to Hala's party.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "party",
+    "ar_ly": "حفلة",
+    "ipa": "/ˈpɑːti/",
+    "example": "The party is on Sunday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "start",
+    "ar_ly": "يبدا",
+    "ipa": "/stɑːt/",
+    "example": "It starts at four o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "finish",
+    "ar_ly": "يخلّص",
+    "ipa": "/ˈfɪnɪʃ/",
+    "example": "It finishes at six o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "o'clock",
+    "ar_ly": "الساعة (بالضبط)",
+    "ipa": "/əˈklɒk/",
+    "example": "at five o'clock",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "next to",
+    "ar_ly": "حدا / جنب",
+    "ipa": "/nekst tuː/",
+    "example": "My house is next to the post office.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "post office",
+    "ar_ly": "البريد",
+    "ipa": "/ˈpəʊst ɒfɪs/",
+    "example": "next to the post office",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bring",
+    "ar_ly": "جيب معاك",
+    "ipa": "/brɪŋ/",
+    "example": "You can bring a friend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "friend",
+    "ar_ly": "صاحب",
+    "ipa": "/frend/",
+    "example": "You can bring a friend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Best wishes",
+    "ar_ly": "مع أطيب التمنيات",
+    "ipa": "/best ˈwɪʃɪz/",
+    "example": "Best wishes, Hala.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Would you like to …?",
+    "ar_ly": "تحب …؟",
+    "ipa": "/wʊd juː laɪk tuː/",
+    "example": "Would you like to come to my party?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "to / on / at",
+    "explain_ar": "come to my party (to للاتجاه) · at my house (at للمكان) · on Thursday / on the seventh (on لليوم والتاريخ) · at five o'clock (at للساعة)."
+   },
+   {
+    "point": "أسئلة الدعوة",
+    "explain_ar": "What day is the party? · What time does it start? · What time does it finish? · Where is your house?"
+   },
+   {
+    "point": "does في السؤال",
+    "explain_ar": "مع he/she/it نستعملو does والفعل بلا s: What time does it start? — It starts at four."
+   },
+   {
+    "point": "it في الحفلة",
+    "explain_ar": "الحفلة شي واحد، فنقولو عليها it: It starts… It finishes…"
+   }
+  ],
+  "explain": [
+   {
+    "en": "Would you like to come to my party?",
+    "ar_ly": "تحب تجي لحفلتي؟",
+    "label_ar": "من الدعوة (ص70)"
+   },
+   {
+    "en": "My birthday is on Saturday the sixth of May, but the party is on Sunday the seventh.",
+    "ar_ly": "عيد ميلادي السبت 6 مايو، بس الحفلة الأحد 7.",
+    "label_ar": "من الدعوة (ص70)"
+   },
+   {
+    "en": "It starts at four o'clock and it finishes at six o'clock.",
+    "ar_ly": "تبدا الساعة 4 وتخلّص الساعة 6.",
+    "label_ar": "من الدعوة (ص70)"
+   },
+   {
+    "en": "My house is next to the post office. You can bring a friend.",
+    "ar_ly": "بيتي حدا البريد. تقدر تجيب معاك صاحبك.",
+    "label_ar": "من الدعوة (ص70)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 70,
+    "instruction": "Look at the questions. Then read and answer.",
+    "answers_ar": "نقرا الأسئلة الأربعة قبل الدعوة، وبعدين نقرا ونطابق: كل سؤال جوابو في الدعوة.",
+    "why_ar": "نقرا الأسئلة الأربعة قبل الدعوة. علاش؟ لأن اللي يعرف شنو يدوّر عليه يلقى الجواب بسرعة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 70,
+    "instruction": "Read the letter. Then answer the questions.",
+    "answers_ar": "1. What day is the party? → Sunday the seventh (of May). · 2. What time does it start? → At four o'clock. · 3. What time does it finish? → At six o'clock. · 4. Where is Hala's house? → Next to the post office.",
+    "why_ar": "الأسئلة تنحل من الدعوة: Sunday the seventh، at four o'clock، next to the post office. علاش من الدعوة؟ لأنها هي المصدر، وما نخمّنوش.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 66,
+    "lesson_code": "9.2",
+    "instruction": "Read this invitation. Write to, on or at in the spaces.",
+    "answers_ar": "Would you like to come **to** my party? · The party is **at** my house. · My birthday is **on** Thursday, but the party is **on** Friday. · It starts **at** five o'clock. · It finishes **at** seven o'clock.",
+    "why_ar": "نكتبو to/on/at: come to my party، at my house، on Thursday، at five o'clock. علاش on للنهار وat للساعة؟ لأن on تحب الأيام والتواريخ، وat تحب الساعة والمكان الصغير.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 67,
+    "lesson_code": "9.2",
+    "instruction": "Write the questions correctly.",
+    "answers_ar": "1. What day is the party? · 2. What time does it start? · 3. What time does it finish? · 4. Where is your house?",
+    "why_ar": "نرتبو الكلمات باش نصنعو سؤال: What time does it start? علاش does؟ لأن الفاعل it (مفرد)، والفعل بعدها يرجع مجرد.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 67,
+    "lesson_code": "9.2",
+    "instruction": "Write a party invitation.",
+    "answers_ar": "نموذج: Salma is having a party on Saturday the third of June. It starts at four o'clock and finishes at six o'clock. Place: my house, next to the school. — Would you like to come to my party? Yes, thank you. What day is it?",
+    "why_ar": "نكتبو دعوة: on Saturday the third of June، starts at four o'clock. علاش نفس القوالب؟ لأنها نفس قوالب دعوة هالة اللي قبلها.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l2-img1",
+    "path": "prep1/u9/images/prep1-u9-l2-cb-ab.jpg",
+    "caption_ar": "تمرين A و B — دعوة عيد ميلاد هالة والأسئلة عليها (كتاب الحصة ص70)",
+    "w": 800,
+    "h": 1045,
+    "bytes": 84504
+   },
+   {
+    "id": "prep1-u9-l2-img2",
+    "path": "prep1/u9/images/prep1-u9-l2-wb-a1.jpg",
+    "caption_ar": "تمرين A — أول الدعوة: نكتب to / on / at (كتاب الواجب ص66)",
+    "w": 800,
+    "h": 245,
+    "bytes": 11389
+   },
+   {
+    "id": "prep1-u9-l2-img3",
+    "path": "prep1/u9/images/prep1-u9-l2-wb-a2.jpg",
+    "caption_ar": "تمرين A — نص الدعوة (بدون التوقيع) — ص67",
+    "w": 800,
+    "h": 404,
+    "bytes": 32296
+   },
+   {
+    "id": "prep1-u9-l2-img4",
+    "path": "prep1/u9/images/prep1-u9-l2-wb-b.jpg",
+    "caption_ar": "تمرين A — توقيع الدعوة: Best wishes, Mohammed (ص67)",
+    "w": 800,
+    "h": 925,
+    "bytes": 38448
+   },
+   {
+    "id": "prep1-u9-l2-img5",
+    "path": "prep1/u9/images/prep1-u9-l2-wb-c.jpg",
+    "caption_ar": "تمرين B و C — ص67",
+    "w": 800,
+    "h": 961,
+    "bytes": 63030
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Would you like to come ___ my party?",
+    "options": [
+     "to",
+     "at",
+     "on"
+    ],
+    "answer": "to",
+    "why_ar": "come to + المكان أو المناسبة."
+   },
+   {
+    "q_en": "My birthday is ___ Thursday.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "on",
+    "why_ar": "قبل اليوم نستعملو on."
+   },
+   {
+    "q_en": "It starts ___ five o'clock.",
+    "options": [
+     "at",
+     "on",
+     "to"
+    ],
+    "answer": "at",
+    "why_ar": "قبل الساعة نستعملو at."
+   },
+   {
+    "q_en": "What time ___ it start?",
+    "options": [
+     "do",
+     "does",
+     "is"
+    ],
+    "answer": "does",
+    "why_ar": "مع it نستعملو does والفعل بلا s."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.2 WB C — تمرين كتابة حرّة؛ النموذج اللي كتبناه اقتراح مش جواب الكتاب."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص70 كصورة (1 يناير 2027).",
+   "workbook_answers — ص66–67."
+  ]
+ }
+}

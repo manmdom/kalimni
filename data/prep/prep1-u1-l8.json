@@ -1,0 +1,299 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.8 (My life). المصدر: كتاب الحصة ص12، وكتاب الواجب ص[10, 11]. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l8",
+  "order": 8,
+  "code": "1.8",
+  "title_en": "My life",
+  "title_ar": "حياتي — قصة علي (قراءة)",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 12,
+    "pdf_page": 14
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": [
+     10,
+     11
+    ],
+    "pdf_page": [
+     10,
+     11
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا نص قصير (قصة علي) ويفهمه",
+   "يطلع من النص: العمر، المدينة، عدد الإخوة وأسماءهم، الوقت اللي يقوم فيه، الأيام اللي يلعب فيها",
+   "يستعمل أدوات السؤال: How old / How many / What / Where / When / What can",
+   "يكتب فقرة قصيرة عن حياته هو بنفس القالب"
+  ],
+  "vocabulary": [
+   {
+    "en": "years old",
+    "ar_ly": "سنة (في العمر)",
+    "ipa": "/jɪəz əʊld/",
+    "example": "I am twelve years old.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "near",
+    "ar_ly": "قريب من",
+    "ipa": "/nɪə(r)/",
+    "example": "We live in a big house near a park.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "park",
+    "ar_ly": "حديقة / منتزه",
+    "ipa": "/pɑːk/",
+    "example": "I go to the park on Fridays.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "family",
+    "ar_ly": "عايلة",
+    "ipa": "/ˈfæməli/",
+    "example": "I go with my family.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "quarter past six",
+    "ar_ly": "السادسة والربع",
+    "ipa": "/ˈkwɔːtə pɑːst sɪks/",
+    "example": "I get up at quarter past six.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "favourite",
+    "ar_ly": "المفضل",
+    "ipa": "/ˈfeɪvərɪt/",
+    "example": "Football is my favourite game.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "horse",
+    "ar_ly": "حصان",
+    "ipa": "/hɔːs/",
+    "example": "I can't ride a horse.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أدوات السؤال",
+    "explain_ar": "How old (قداش عمر) — How many (قداش عدد) — What (شنو) — Where (وين) — When (أمتى) — What can (شنو يقدر). كل واحدة تاخذ ترتيبها: أداة السؤال + فعل + فاعل."
+   },
+   {
+    "point": "but للتعارض",
+    "explain_ar": "I can ride a bike, but I can't ride a horse. — but تربط بين حاجة يقدر يديرها وحاجة ما يقدرش."
+   }
+  ],
+  "explain": [
+   {
+    "en": "My name is Ali. I am twelve years old and I live in Tripoli. I have two brothers. Their names are Khalid and Mustafa. Khalid is nine and Mustafa is fourteen. We live in a big house near a park. I like going to the park on Fridays with my family.",
+    "ar_ly": "اسمي علي. عندي 12 سنة ونسكن في طرابلس. عندي زوز إخوة، أسماهم خالد ومصطفى. خالد عنده 9 ومصطفى 14. نسكنو في بيت كبير قريب من حديقة. نحب نمشي للحديقة أيام الجمعة مع عايلتي.",
+    "label_ar": "نص مطبوع في الكتاب (قصة علي — فقرة 1)"
+   },
+   {
+    "en": "I get up at quarter past six every day. After breakfast, I go to school with my friend, Hasan. I play table tennis on Mondays and football on Wednesdays. Football is my favourite game. I like riding my bike, too. I can ride a bike, but I can't ride a horse.",
+    "ar_ly": "نقوم السادسة والربع كل يوم. بعد الفطور نمشي للمدرسة مع صاحبي حسن. نلعب تنس طاولة أيام الاثنين وكورة أيام الأربعاء. الكورة لعبتي المفضلة. نحب نركب البسكليتة حتى أنا. نقدر نركب بسكليتة، بس ما نقدرش نركب حصان.",
+    "label_ar": "نص مطبوع في الكتاب (قصة علي — فقرة 2)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 12,
+    "instruction": "Read Ali's story.",
+    "answers_ar": "النص كامل مقروء من الصفحة (فقرة 1 و2). ما فيهوش فراغات — قراية بس.",
+    "audio_needed": true,
+    "why_ar": "قصة علي: فقرتين مكتوبين كاملين. علاش ما فيهاش فراغات؟ لأنها تمرين قراية وفهم، مش تمرين قواعد نعمّرو فيه."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 12,
+    "instruction": "Ask and answer questions about Ali.",
+    "answers_ar": "How old is Ali? — Twelve. / How many brothers has he got? — Two. / What are their names? — Khalid and Mustafa. / Where does he live? — In Tripoli, in a big house near a park. / What does he do on Fridays? — He goes to the park with his family. / When does he get up? — At quarter past six. / What is his favourite game? — Football. / What can he do? — He can ride a bike (but he can't ride a horse).",
+    "audio_needed": false,
+    "why_ar": "كل سؤال يبدا بأداة من صندوق الأدوات: How old (قداش عمرو)، How many (قداش عددهم)، Where (وين)، When (وقتاش)، What (شنو)، Can (يقدر). والجواب جملة كاملة من النص. علاش he + s؟ لأن علي ولد، وزي ما خذينا في 1.4: he ياخذ s."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 10,
+    "lesson_code": "1.8",
+    "instruction": "Write questions. Practise asking and answering them with a partner.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Can you make cakes?",
+      "why_ar": "عمود البداية Can you + الفعل make + الاسم cakes."
+     },
+     {
+      "n": 2,
+      "answer": "When do you make cakes?",
+      "why_ar": "عمود البداية When do you + الفعل make + الاسم cakes."
+     },
+     {
+      "n": 3,
+      "answer": "Can you play tennis?",
+      "why_ar": "عمود البداية Can you + الفعل play + الاسم tennis."
+     },
+     {
+      "n": 4,
+      "answer": "When do you play tennis?",
+      "why_ar": "عمود البداية When do you + الفعل play + الاسم tennis."
+     },
+     {
+      "n": 5,
+      "answer": "Can you speak English?",
+      "why_ar": "عمود البداية Can you + الفعل speak + الاسم English."
+     },
+     {
+      "n": 6,
+      "answer": "When do you speak English?",
+      "why_ar": "عمود البداية When do you + الفعل speak + الاسم English."
+     },
+     {
+      "n": 7,
+      "answer": "Can you ride a bike?",
+      "why_ar": "عمود البداية Can you + الفعل ride + الاسم a bike."
+     },
+     {
+      "n": 8,
+      "answer": "When do you ride a bike?",
+      "why_ar": "عمود البداية When do you + الفعل ride + الاسم a bike."
+     }
+    ],
+    "why_ar": "الجدول يعطينا عمود بداية وعمود فعل وعمود اسم. نركّبو سؤالين لكل مجموعة: Can you + فعل؟ وWhen do you + فعل؟ علاش Can وWhen؟ لأن وحدة تسأل على القدرة والثانية على الوقت. والتركيب الغلط ما ينفعش: ما نقولوش speak tennis.",
+    "verify_note_ar": "الجدول مقروء من صورة الصفحة (200dpi، 1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 11,
+    "lesson_code": "1.8",
+    "instruction": "Write about yourself.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I am ___ years old and live in ___.",
+      "why_ar": "فراغ أول للاسم أو I، وفراغ للعمر، وفراغ للمدينة."
+     },
+     {
+      "n": 2,
+      "answer": "I get up at ___ every day.",
+      "why_ar": "at + الوقت."
+     },
+     {
+      "n": 3,
+      "answer": "I play / go ___ on ___ and play / go ___ on Wednesdays.",
+      "why_ar": "يختار play ولا go حسب النشاط (play football / go swimming)، ويكتب اليوم."
+     },
+     {
+      "n": 4,
+      "answer": "I ___ but I can't ___.",
+      "why_ar": "حاجة يقدر يديرها وحاجة ما يقدرش، زي قصة علي: I can ride a bike but I can't ride a horse."
+     }
+    ],
+    "why_ar": "كتابة على روحك، والقوالب من الدروس اللي فاتوا: I am … years old (1.1)، I get up at (1.4)، I play/go (1.5)، I can … but I can't (1.7). علاش القوالب؟ لأنها تربط الوحدة كاملة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l8-img1",
+    "path": "prep1/u1/images/prep1-u1-l8-cb-a.jpg",
+    "caption_ar": "قصة علي — نص القراءة (كتاب الحصة ص12)",
+    "w": 800,
+    "h": 1023,
+    "bytes": 87411
+   },
+   {
+    "id": "prep1-u1-l8-img2",
+    "path": "prep1/u1/images/prep1-u1-l8-wb-a-b.jpg",
+    "caption_ar": "تمرين A (تكوين الأسئلة) و B (اكتب عن نفسك) — كتاب الواجب ص10 و11",
+    "w": 800,
+    "h": 566,
+    "bytes": 30767
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة (قصة علي). يتسجّل صوت قراءة كامل + ملف لكل فقرة، سرعة 0.9–0.95. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "___ brothers has Ali got? — Two.",
+    "options": [
+     "How many",
+     "How old",
+     "How much"
+    ],
+    "answer": "How many",
+    "why_ar": "السؤال على العدد: How many."
+   },
+   {
+    "q_en": "He ___ up at quarter past six.",
+    "options": [
+     "get",
+     "gets",
+     "getting"
+    ],
+    "answer": "gets",
+    "why_ar": "he + الفعل بـ s."
+   },
+   {
+    "q_en": "I can ride a bike, ___ I can't ride a horse.",
+    "options": [
+     "but",
+     "and",
+     "or"
+    ],
+    "answer": "but",
+    "why_ar": "تعارض بين قدرة وعدم قدرة → but."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers B (ص11 — Write about yourself) — تمرين كتابة شخصية، ما فيهوش جواب ثابت؛ النماذج للتوضيح بس.",
+    "workbook_answers A — الجدول في ص10 كله فراغ، والأجوبة أمثلة مركّبة من الأعمدة مش أجوبة مطبوعة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.2 (Warnings to Children). المصدر: كتاب الحصة 77، وكتاب الواجب 76. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l2",
+  "order": 2,
+  "code": "7.2",
+  "title_en": "Warnings to Children",
+  "title_ar": "تحذيرات للصغار",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 77,
+    "pdf_page": 78,
+    "page_range_ar": "77"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 76,
+    "pdf_page": 77,
+    "page_range_ar": "76"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يسمّي ستة حوايج خطر في الدار بالإنجليزي: broken glass, matches, medicine, plastic bags, knives, pool.",
+   "يفهم معنى الكلمات الجديدة من الصور مش من الترجمة.",
+   "يفرّق بين اللي يمرّض (make sick)، اللي يجرح بشدة (hurt badly)، واللي يقتل (kill).",
+   "يستعمل الضمائر الانعكاسية (myself, yourself, himself, herself, ourselves, yourselves, themselves) صح.",
+   "يقرا تحذير ويطابقه مع الصورة اللي تخصه.",
+   "يصنع تحذير بجملتين: أمر منفي + نتيجة بـ will."
+  ],
+  "vocabulary": [
+   {
+    "en": "dangerous",
+    "ar_ly": "خطر / خطير",
+    "ipa": "/ˈdeɪndʒərəs/",
+    "example": "All these things can be dangerous for children.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "broken glass",
+    "ar_ly": "كأس ولا زجاج مكسور",
+    "ipa": "/ˌbrəʊkən ˈɡlɑːs/",
+    "example": "Broken glass can cut you.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "matches",
+    "ar_ly": "شقّاط / عودان الثقاب",
+    "ipa": "/ˈmætʃɪz/",
+    "example": "Don't play with matches!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "medicine",
+    "ar_ly": "دوا",
+    "ipa": "/ˈmedsn/",
+    "example": "Keep the medicine away from children.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plastic bags",
+    "ar_ly": "أكياس بلاستيك",
+    "ipa": "/ˌplæstɪk ˈbæɡz/",
+    "example": "Plastic bags can kill a small child.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "knives",
+    "ar_ly": "سكاكين (المفرد knife)",
+    "ipa": "/naɪvz/",
+    "example": "Don't touch those knives!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pool",
+    "ar_ly": "مسبح",
+    "ipa": "/puːl/",
+    "example": "Don't go to the pool alone!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cut",
+    "ar_ly": "يقطع / يجرح بالسكين ولا بالزجاج",
+    "ipa": "/kʌt/",
+    "example": "You'll cut yourself with that knife.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "burn",
+    "ar_ly": "يحرق",
+    "ipa": "/bɜːn/",
+    "example": "He burnt himself with a match.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drown",
+    "ar_ly": "يغرق",
+    "ipa": "/draʊn/",
+    "example": "Don't swim in deep water — you'll drown.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sick",
+    "ar_ly": "مريض / يمرّض",
+    "ipa": "/sɪk/",
+    "example": "Too much medicine can make you sick.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "kill",
+    "ar_ly": "يقتل",
+    "ipa": "/kɪl/",
+    "example": "Plastic bags can kill them.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hurt",
+    "ar_ly": "يأذي / يجرح",
+    "ipa": "/hɜːt/",
+    "example": "She hurt herself with a knife.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الضمائر الانعكاسية (Reflexive pronouns)",
+    "explain_ar": "نستعملوهم لما الفاعل والمفعول نفس الشخص: She hurt herself with a knife. / He burnt himself with a match. / I taught myself English. المفرد: myself, yourself, himself, herself, itself. الجمع: ourselves, yourselves, themselves. ما نقولوهمش بالعربي «نفسي» حرفياً، المعنى في الدارجة: جرحت روحها، حرق روحه، علّمت روحي."
+   },
+   {
+    "point": "شكل التحذير: أمر منفي + نتيجة",
+    "explain_ar": "التحذير في هذا الدرس يجي جملتين: الأولى أمر منفي بـ Don't، والثانية تقول شنو ح يصير: «Don't play with matches! You'll burn yourself.» You'll = you will. لازم الفعل في الجملة الثانية يجي في المستقبل، والضمير الانعكاسي يرجع على نفس الشخص اللي نحذّرو فيه."
+   },
+   {
+    "point": "الضمير الانعكاسي يرجع على الفاعل",
+    "explain_ar": "إذا الفاعل هو اللي يتحذّر (you) نستعملو yourself / yourselves. إذا نحكيو على الصغار (they) نستعملو themselves. مثال: Don't let them play with plastic bags — they'll kill themselves. الضمير لازم يطابق الفاعل في العدد، وإلا الجملة تولّي غالطة."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Warnings to Children",
+    "ar_ly": "الدرس هذا يحذّر على ستة حوايج موجودة في كل دار وكلها خطر على الصغار: كأس مكسور، شقّاط، دوا، أكياس بلاستيك، سكاكين، ومسبح. نتعلّمو نسمّيوهم بالإنجليزي، ونفرّقو بين اللي يمرّض، اللي يجرح بشدة، واللي يقتل، ونصنعو تحذير صحيح بجملتين."
+   },
+   {
+    "label_ar": "الصور الستة وعلاش خطر",
+    "en": "The six pictures",
+    "ar_ly": "1 broken glass: الزجاج المكسور يقطع، وخاصة إذا مشى عليه ولد حافي. 2 matches: الشقّاط يولّع النار ويحرق. 3 medicine: الدوا إذا كلا منه ولد هلبا يمرّضه ولا يقتله. 4 plastic bags: كيس البلاستيك إذا حطّه على راسه يخنقه ويقتله. 5 knives: السكين تقطع. 6 pool: المسبح يغرق، خاصة إذا نزل فيه ولد وحده بلا كبير."
+   },
+   {
+    "label_ar": "الضمائر الانعكاسية",
+    "en": "Reflexive pronouns",
+    "ar_ly": "myself (روحي)، yourself (روحك)، himself (روحه لولد)، herself (روحها لبنت)، itself (للحوايج)، ourselves (رواحنا)، yourselves (رواحكم)، themselves (رواحهم). نستعملوهم لما الشخص يعمل الحاجة في روحه: جرح روحه، حرق روحه، علّم روحه. لاحظ: myself ما تجيش مع he ولا she — كل ضمير يمشي مع فاعله."
+   },
+   {
+    "label_ar": "كيفاش نكتبو تحذير",
+    "en": "How to write a warning",
+    "ar_ly": "الخطوة الأولى: نسمّي الخطر ونقول ما تعملوش — Don't touch those! الخطوة الثانية: نقولو النتيجة — You'll cut yourself. الزوز مع بعض: Don't touch those! You'll cut yourself. لو كان الفاعل جمع، نبدّلو الضمير: Don't touch those! You'll cut yourselves."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 77,
+    "instruction": "Talk about the pictures and work out the meaning of the new words.",
+    "answers_ar": [
+     "الكلمات الستة مكتوبة تحت الصور في الكتاب نفسه: 1 broken glass، 2 matches، 3 medicine، 4 plastic bags، 5 knives، 6 pool.",
+     "المعاني: كأس/زجاج مكسور — شقّاط — دوا — أكياس بلاستيك — سكاكين — مسبح. التلميذ يطلّع المعنى من الصورة مش من القاموس.",
+     "نقترحو سؤال: أي واحدة من الستة تلقاها في مطبخ؟ (matches, knives, plastic bags, broken glass) وأي واحدة في الحمّام؟ (medicine) وأي واحدة برا الدار؟ (pool)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "أسماء الكلمات مطبوعة تحت الصور في كتاب الحصة ص77 — ما فيهاش تخمين.",
+    "why_ar": "المعاني من الصور: الكلمة مكتوبة تحت الصورة اللي توريها، فالصورة هي التعريف."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 77,
+    "instruction": "Now answer the questions: All the things in the pictures can be dangerous for children. Which ones ... can make them sick? ... can hurt them badly? ... can kill them?",
+    "answers_ar": [
+     "can make them sick: medicine (الدوا إذا كلا منه الولد هلبا)، وكذلك broken glass إذا بلع حتّة صغيرة.",
+     "can hurt them badly: broken glass, matches, knives (الزجاج والشقّاط والسكاكين يجرحو ويحرقو ويقطّعو).",
+     "can kill them: plastic bags (الاختناق)، pool (الغرق)، وmedicine إذا الكمية كبيرة.",
+     "ملاحظة مهمة: الحاجة الوحدة تقدر تكون في أكثر من خانة (medicine يمرّض ويقتل)، فالتلميذ يقدر يعطيها في زوز مواضع، وهذا مش غلط.",
+     "نقترحو جواب كامل: «Medicine can make them sick. Broken glass, matches and knives can hurt them badly. Plastic bags and pools can kill them.»"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأسئلة مفتوحة للتصنيف (كتاب المعلم ص127)، ما فيهاش قائمة أجوبة رسمية. التصنيف هنا مبني على معنى الكلمات وعلى شرح الكتاب نفسه.",
+    "why_ar": "التصنيف على نوع الخطر: sick من حاجة تدخل الجسم، و hurt من حاجة تجرح ولا تحرق. والتصنيف على الأثر."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 77,
+    "instruction": "Read these warnings and match them to the pictures in Exercise A.",
+    "answers_ar": [
+     "a = 1 (Put that down! You'll cut yourself. — كأس مكسور)",
+     "b = 3 (Don't drink that! You'll make yourself sick. — دوا)",
+     "c = 6 (Don't go to the pool alone! You'll drown yourself. — مسبح)",
+     "d = 2 (Don't play with matches! You'll burn yourself. — شقّاط)",
+     "e = 5 (Don't touch those! You'll cut yourself. — سكاكين)",
+     "f = 4 (Don't put that on your head! You'll kill yourself. — كيس بلاستيك)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الحلول من كتاب المعلم ص127، وطابقتها مع الصور الستة في ص77: a الزجاج، b الدوا، c المسبح، d الشقّاط، e السكاكين، f الكيس البلاستيك.",
+    "why_ar": "التحذير يطابق الصورة بالنتيجة: You'll cut yourself مع الزجاج، و You'll make yourself sick مع الدوا. والنتيجة هي اللي توصّلك."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 77,
+    "instruction": "Talk together and check your answers.",
+    "answers_ar": [
+     "التلاميذ يقارنو أجوبتهم في الثنائيات قبل ما يصحّح المعلم — الحل فوق في تمرين C."
+    ],
+    "audio_needed": false,
+    "why_ar": "مراجعة بين التلاميذ: تقارن التوصيل مع صاحبك قبل التصحيح. ما فيه حل جديد، والحل هو اللي في C."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 77,
+    "instruction": "Now do Exercises A and B on page 76 of the Workbook.",
+    "answers_ar": [
+     "إحالة على كتاب الواجب ص76، والحل تحت في تمرين A وتمرين B."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمرين A و B ص76، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 76,
+    "lesson_code": "7.2",
+    "audio_needed": false,
+    "instruction": "Complete the table. These words with self added are called reflexive pronouns.",
+    "why_ar": "الضمائر المنعكسة: my + self = myself، و him + self = himself. والقاعدة: الضمير ياخذ شكل الفاعل، و self تتبدل (self للمفرد، و selves للجمع).",
+    "answers": [
+     {
+      "n": "singular",
+      "answer": "my + self = myself | your + self = yourself | him + self = himself | her + self = herself",
+      "why_ar": "في المفرد نزيدو self، ونبدّلو my / your / him / her على الضمير المناسب."
+     },
+     {
+      "n": "plural",
+      "answer": "our + selves = ourselves | your + selves = yourselves | them + selves = themselves",
+      "why_ar": "في الجمع نزيدو selves (بالـ v)، وyour تتكرّر في المفرد والجمع لكن النهاية تفرّق بيناتهم: yourself / yourselves."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص127، وطابقتها مع جدول الصفحة نفسه."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 76,
+    "lesson_code": "7.2",
+    "audio_needed": false,
+    "instruction": "Why are the things in box 1 dangerous for children? Write sentences. Use the verbs in box 2.",
+    "why_ar": "تكتب علاش كل حاجة خطيرة: glass يقطع، و matches تحرق. والسبب يجي بعد can ولا will.",
+    "answers": [
+     {
+      "n": "1 glass",
+      "answer": "Glass can cut them.",
+      "why_ar": "الزجاج يقطع. المثال محطوط في الكتاب نفسه."
+     },
+     {
+      "n": "2 matches",
+      "answer": "Matches can burn them.",
+      "why_ar": "الشقّاط يحرق."
+     },
+     {
+      "n": "3 medicine",
+      "answer": "Medicine can make them sick.",
+      "why_ar": "الدوا بكمية كبيرة يمرّض."
+     },
+     {
+      "n": "4 knives",
+      "answer": "Knives can cut them.",
+      "why_ar": "السكاكين تقطع. (كتاب المعلم يكتبها «Knives and scissors can cut them» — نفس المعنى، والسكين هي اللي في الصورة.)"
+     },
+     {
+      "n": "5 pools",
+      "answer": "Pools can drown them.",
+      "why_ar": "المسبح يغرق."
+     },
+     {
+      "n": "6 plastic bags",
+      "answer": "Plastic bags can kill them.",
+      "why_ar": "الكيس البلاستيك يخنق ويقتل."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص127 (الستة كلهم موجودين). الترتيب هنا على ترتيب صندوق 1 في الكتاب (glass, matches, medicine, knives, pools, plastic bags) — كتاب المعلم يرتّبهم بشكل مختلف شوية، فالتلميذ يتبع ترتيب الصندوق اللي في كتابه. الترتيب ما يهمش أصلاً: الفراغات مرقّمة 1–6 والبند 1 معطى كامل في الكتاب (Glass can cut them.). وملاحظة: الفعل cut يجي مع glass وknives، فما فيهاش ستة أفعال مختلفة لست كلمات."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l2-img1",
+    "path": "prep2/u7/images/l2_cb_pics.jpg",
+    "caption_ar": "الصور الستة في التمرين A بأسمائهم: 1 broken glass، 2 matches، 3 medicine، 4 plastic bags، 5 knives، 6 pool (كتاب الحصة ص77)",
+    "w": 800,
+    "h": 646,
+    "bytes": 56685
+   },
+   {
+    "id": "prep2-u7-l2-img2",
+    "path": "prep2/u7/images/l2_cb_grammar.jpg",
+    "caption_ar": "أسئلة التمرين B (can make them sick / can hurt them badly / can kill them) وصندوق الضمائر الانعكاسية (Reflexive pronouns) — ص77",
+    "w": 800,
+    "h": 392,
+    "bytes": 37563
+   },
+   {
+    "id": "prep2-u7-l2-img3",
+    "path": "prep2/u7/images/l2_cb_warnings.jpg",
+    "caption_ar": "التحذيرات الستة a–f في التمرين C اللي نطابقوهم مع صور التمرين A (ص77)",
+    "w": 800,
+    "h": 425,
+    "bytes": 48055
+   },
+   {
+    "id": "prep2-u7-l2-img4",
+    "path": "prep2/u7/images/l2_wb_a.jpg",
+    "caption_ar": "تمرين A: جدول الضمائر الانعكاسية (مفرد وجمع) نكمّلو فيه (كتاب الواجب ص76)",
+    "w": 800,
+    "h": 517,
+    "bytes": 29764
+   },
+   {
+    "id": "prep2-u7-l2-img5",
+    "path": "prep2/u7/images/l2_wb_b.jpg",
+    "caption_ar": "تمرين B: صندوق 1 فيه ستة حوايج خطر وصندوق 2 فيه خمسة أفعال، ونكتبو ست جمل (ص76)",
+    "w": 800,
+    "h": 609,
+    "bytes": 28322
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس هذا ما فيهوش نص قراءة — صور وكلمات وتحذيرات قصيرة. ما يحتاجش ملف صوت نص.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "Complete: She hurt ____ with a knife.",
+    "options": [
+     "herself",
+     "himself",
+     "themselves"
+    ],
+    "answer": 0,
+    "why_ar": "الفاعل she (بنت) = الضمير الانعكاسي herself."
+   },
+   {
+    "q_en": "Which one can kill a small child?",
+    "options": [
+     "a plastic bag",
+     "a broken glass",
+     "a match"
+    ],
+    "answer": 0,
+    "why_ar": "الكيس البلاستيك يخنق الولد الصغير. الزجاج يقطع والشقّاط يحرق، لكن القتل هنا للكيس."
+   },
+   {
+    "q_en": "Which sentence is a correct warning?",
+    "options": [
+     "Don't play with matches! You'll burn yourself.",
+     "Don't play with matches! You'll burn yourselfs.",
+     "Don't play with matches! You burn yourself will."
+    ],
+    "answer": 0,
+    "why_ar": "الضمير الصحيح yourself، وترتيب الجملة: الفاعل + will + الفعل."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا تصنيف الحوايج الستة في ثلاث خانات (يمرّض / يجرح بشدة / يقتل) كجواب نموذجي على تمرين B، مع تنبيه إن الحاجة الوحدة تقدر تكون في زوز خانات (medicine).",
+   "زدنا شرح إن الضمير الانعكاسي لازم يطابق الفاعل في العدد (yourself / yourselves)، خاطر هذا الغلط اللي يتكرّر هلبا في الكتابة."
+  ]
+ }
+}

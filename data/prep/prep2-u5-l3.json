@@ -1,0 +1,447 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.3 (We've been everywhere!). المصدر: كتاب الحصة 54، وكتاب الواجب 49–51. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l3",
+  "order": 3,
+  "code": "5.3",
+  "title_en": "We've been everywhere!",
+  "title_ar": "رحنا لكل مكان!",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 54,
+    "pdf_page": 55,
+    "page_range_ar": "54"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 49,
+    "pdf_page": 50,
+    "page_range_ar": "49–51"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا أغنية ويطلّع منها البلدان والأماكن اللي راح لها فوزي وسارة",
+   "يجمع المفردات في مجموعات (word webs): بلدان، أماكن، وسائل سفر",
+   "يسأل ويجاوب على تجاربه: Have you ever …? — Yes, I have / No, I have never …",
+   "يفرّق بين المضارع التام (تجربة في العمر) والماضي البسيط (مرة بوقتها: last year)",
+   "يحفظ تصريف ستة أفعال شاذة: eat، ride، see، write، be، go"
+  ],
+  "vocabulary": [
+   {
+    "en": "everywhere",
+    "ar_ly": "في كل مكان",
+    "ipa": "/ˈevriweə/",
+    "example": "Fawzi and Sarah have been everywhere.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "journey",
+    "ar_ly": "رحلة / سفر",
+    "ipa": "/ˈdʒɜːni/",
+    "example": "They've written a song about their journeys.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rocket",
+    "ar_ly": "صاروخ",
+    "ipa": "/ˈrɒkɪt/",
+    "example": "I've been in a rocket.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "moon",
+    "ar_ly": "القمر",
+    "ipa": "/muːn/",
+    "example": "I've been to the moon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "I've been to the lake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sea",
+    "ar_ly": "بحر",
+    "ipa": "/siː/",
+    "example": "I've also been to the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beach",
+    "ar_ly": "شط / ساحل",
+    "ipa": "/biːtʃ/",
+    "example": "I'm going to the beach.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "farm",
+    "ar_ly": "مزرعة",
+    "ipa": "/fɑːm/",
+    "example": "I'm going to the farm.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountains",
+    "ar_ly": "جبال",
+    "ipa": "/ˈmaʊntənz/",
+    "example": "I've been to the mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "round the world",
+    "ar_ly": "حول العالم",
+    "ipa": "/raʊnd ðə wɜːld/",
+    "example": "I've been round the world.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plane",
+    "ar_ly": "طيارة",
+    "ipa": "/pleɪn/",
+    "example": "I've also been in a plane.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "been",
+    "ar_ly": "كان ورجع (التصريف الثالث لـ be)",
+    "ipa": "/biːn/",
+    "example": "Have you ever been to Lebanon?",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "ghost",
+    "ar_ly": "شبح / جني",
+    "ipa": "/ɡəʊst/",
+    "example": "Have you ever seen a ghost?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "poem",
+    "ar_ly": "قصيدة / شعر",
+    "ipa": "/ˈpəʊɪm/",
+    "example": "Have you ever written a poem?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Present perfect للتجارب: ever وnever",
+    "explain_ar": "نسألو: Have you ever been to Lebanon? — الجواب: Yes, I have. I went there last year. أو No, I haven't. I've never been there. ever في السؤال معناها «عمرك»، وnever في الجواب معناها «عمري ما». التركيب دايم: have/has + التصريف الثالث (been، eaten، seen، written، ridden، gone)."
+   },
+   {
+    "point": "المضارع التام ولا الماضي البسيط؟ (مربّع ص50)",
+    "explain_ar": "السؤال بالمضارع التام يحكي على أي وقت في الماضي بلا تحديد: Have you ever been to France? والجواب اللي فيه وقت محدّد يجي ماضي بسيط: Yes, I went there last year. يعني: تجربة بلا وقت > مضارع تام، وقت معيّن (last year، last month، yesterday) > ماضي بسيط."
+   },
+   {
+    "point": "حرف الجر في آخر السؤال",
+    "explain_ar": "في أسئلة زي Where do the apples come from? وWho was Khalid with? حرف الجر (from، with، for، about، at) يجي في آخر السؤال، مش في أوله. ما نقولوش From where do the apples come."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "We've been everywhere!",
+    "ar_ly": "الدرس أغنية. فوزي وسارة راحو لبلدان وأماكن هلبا، وكتبو أغنية على رحلاتهم. الأغنية تعاود نفس التركيب I've been to … / I've been in … باش تثبّت المضارع التام في وذنك، وفيها كذلك I'm going to … للمستقبل في آخر مقطع."
+   },
+   {
+    "label_ar": "نص الأغنية ومعناها",
+    "en": "The song",
+    "ar_ly": "المقطع الأول: إنجلترا، فرنسا، أستراليا، أمريكا، اليابان. الثاني: الهند، عُمان، إسبانيا، أفريقيا، ويلز، وبعدها But now I'm home again (توا رجعت لبلادي). الثالث: صاروخ، بوت، طيارة، حول العالم، القمر. الرابع: جبال، بحيرة، بحر، وبعدها مستقبل: I'm going to the beach and I'm going to the farm — Are you coming with me? (تيجي معايا؟)."
+   },
+   {
+    "label_ar": "التمرين B: شبكات الكلمات",
+    "en": "Put the vocabulary into word groups. Make word webs.",
+    "ar_ly": "نجمعو كلمات الأغنية في مجموعات: بلدان (England, France, Australia, America, Japan, India, Oman, Spain, Wales)؛ أماكن طبيعية (mountains, lake, sea, beach, farm, moon)؛ وسائل السفر (rocket, boat, plane). وكل مجموعة تتكتب في شكل شبكة: الكلمة الكبيرة في الوسط والفروع حواليها."
+   },
+   {
+    "label_ar": "التمرين C: مشروع",
+    "en": "Research and present: famous places.",
+    "ar_ly": "شغل بحث: كل تلميذ (ولا مجموعة) يختار مكان مشهور في بلد، يبحث عليه، ويقدّمه للقسم شفوي. أمثلة: الأهرامات في مصر، برج إيفل في فرنسا، سور الصين العظيم. يبدا تقديمه بـ This is … It is in … It is famous for …"
+   },
+   {
+    "label_ar": "تمرين الواجب C: جدول الأفعال",
+    "en": "Verb / Past tense / Past participle",
+    "ar_ly": "ستة أفعال شاذة لازم تحفظهم صمّ: eat–ate–eaten، ride–rode–ridden، see–saw–seen، write–wrote–written، be–was/were–been، go–went–gone. المضارع التام يحتاج العمود الثالث (eaten, ridden, seen, written, been, gone)، والماضي البسيط يحتاج الثاني."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 54,
+    "instruction": "Sing a song.",
+    "answers_ar": [
+     "نص الأغنية كامل موجود في الصفحة، والمقطع 32 فيه الصوت.",
+     "البلدان والأماكن المذكورة: England، France، Australia، America، Japan، India، Oman، Spain، Africa، Wales، the moon، the mountains، the lake، the sea، the beach، the farm."
+    ],
+    "audio_needed": true,
+    "audio_track": 32,
+    "verify_note_ar": "النص منقول حرفياً من الصفحة ص54؛ والمقطع 32 مذكور في دليل كتاب المعلم ص88 (Play 32 all the way through).",
+    "why_ar": "أغنية على البلاد والأماكن، للتدريب على النطق. والهدف تنطق أسماء البلاد مليح مع المقطع 32."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 54,
+    "instruction": "Read the song again. Put the vocabulary into word groups. Make word webs.",
+    "answers_ar": [
+     "بلدان: England، France، Australia، America، Japan، India، Oman، Spain، Wales.",
+     "قارات: Africa (أفريقيا قارة، مش بلد — فرق مهم لدرس 5.6).",
+     "أماكن طبيعية: mountains، lake، sea، beach، farm، moon.",
+     "وسائل السفر: rocket، boat، plane.",
+     "مافيش جواب واحد: المهم التقسيم يكون منطقي وكل كلمة في مجموعة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "تمرين مفتوح، ما فيه مفتاح في كتاب المعلم؛ التقسيم مبني على كلمات الأغنية نفسها.",
+    "why_ar": "التجميع على النوع: بلدان، وقارات، وأماكن طبيعية، ووسائل سفر. والفرق المهم: أفريقيا قارة مش بلد."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 54,
+    "instruction": "Research and present: famous places.",
+    "answers_ar": [
+     "مشروع بحث وتقديم شفوي، مافيش جواب ثابت.",
+     "نموذج للتقديم: This is the Eiffel Tower. It is in France. It is famous for …"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "شغل مشروع (21st Century Skills)، كتاب المعلم ما يعطيش مفتاح.",
+    "why_ar": "مشروع: تختار مكان مشهور وتقدّمو (This is… It is in… It is famous for…). ما فيه جواب ثابت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 49,
+    "lesson_code": "5.3",
+    "instruction": "Read and answer the questions about yourself. Tick for yes, cross for no. Now ask your partner.",
+    "why_ar": "الأسئلة على روحك بـ Have you ever…? والجواب ✓ ولا ✗. والفعل في التصريف الثالث (cooked، eaten).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Have you ever cooked dinner?",
+      "why_ar": "cooked = التصريف الثالث لـ cook (فعل عادي + ed)."
+     },
+     {
+      "n": 2,
+      "answer": "Have you ever washed a car?",
+      "why_ar": "washed = التصريف الثالث لـ wash."
+     },
+     {
+      "n": 3,
+      "answer": "Have you ever eaten food from Japan?",
+      "why_ar": "eaten = التصريف الثالث لـ eat (شاذ)."
+     },
+     {
+      "n": 4,
+      "answer": "Have you ever written a poem?",
+      "why_ar": "written = التصريف الثالث لـ write."
+     },
+     {
+      "n": 5,
+      "answer": "Have you ever seen a ghost?",
+      "why_ar": "seen = التصريف الثالث لـ see."
+     },
+     {
+      "n": 6,
+      "answer": "Have you ever been on a plane?",
+      "why_ar": "been on = ركبت طيارة (نستعملو on مع وسائل النقل الكبيرة)."
+     },
+     {
+      "n": 7,
+      "answer": "Have you ever been to England?",
+      "why_ar": "been to = رحت لبلد ورجعت."
+     }
+    ],
+    "verify_note_ar": "الأسئلة السبعة مطبوعة في الصفحة؛ الأجوبة على روح التلميذ فما فيش مفتاح."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 50,
+    "lesson_code": "5.3",
+    "instruction": "Make conversations.",
+    "why_ar": "حوارين: مسار Yes (I went there last year) ومسار No (I have never been). وكل مسار عندو أسئلتو.",
+    "answers": [
+     {
+      "n": "مسار Yes",
+      "answer": "Have you ever been to Lebanon? — Yes, I have. I went there last year. — What did you do there? — I went shopping and visited the museum.",
+      "why_ar": "السؤال مضارع تام، والجواب ماضي بسيط لأنه فيه last year."
+     },
+     {
+      "n": "مسار No",
+      "answer": "Have you ever been to Lebanon? — No, I haven't. I've never been there. — Would you like to go? — Yes, I'd love to. / No, I'd rather go to Japan.",
+      "why_ar": "never في الجواب، وWould you like to go? عرض مؤدب، والرد I'd love to (نحب هلبا) أو I'd rather (أفضل)."
+     },
+     {
+      "n": "بلدان البدل",
+      "answer": "نبدّلو الكلمة المسطّرة: England، Egypt، Tunisia، Algeria، America، Canada.",
+      "why_ar": "نفس الحوار يتعاود مع كل بلد من المربّع."
+     }
+    ],
+    "verify_note_ar": "الحوارات من شجرة الصفحة ص50 ومربّع Present perfect and past simple tenses؛ مافيش مفتاح ثابت في كتاب المعلم."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 50,
+    "lesson_code": "5.3",
+    "instruction": "Use the correct words from the boxes below to complete the table.",
+    "why_ar": "الجدول: مصدر، وماضي، وتصريف ثالث. المنتظم +ed، والشاذ يتبدل مرتين (eat – ate – eaten).",
+    "answers": [
+     {
+      "n": "eat",
+      "answer": "ate — eaten",
+      "why_ar": "شاذ: eat / ate / eaten."
+     },
+     {
+      "n": "ride",
+      "answer": "rode — ridden",
+      "why_ar": "شاذ: ride / rode / ridden."
+     },
+     {
+      "n": "see",
+      "answer": "saw — seen",
+      "why_ar": "شاذ: see / saw / seen."
+     },
+     {
+      "n": "write",
+      "answer": "wrote — written",
+      "why_ar": "شاذ: write / wrote / written."
+     },
+     {
+      "n": "be",
+      "answer": "was/were — been",
+      "why_ar": "be / was-were / been؛ والمضارع التام يحتاج been."
+     },
+     {
+      "n": "go",
+      "answer": "went — gone",
+      "why_ar": "go / went / gone؛ وbeen تجي كذلك مع go بمعنى راح ورجع."
+     }
+    ],
+    "verify_note_ar": "المربّعان في الصفحة نفسها فيهما كل الكلمات (rode, ate, wrote, went, saw, was/were / ridden, been, gone, written, eaten, seen)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 51,
+    "lesson_code": "5.3",
+    "instruction": "Talk with your friend. Talk about places you have never been to, things you have never done, things you have never eaten. Now write some sentences.",
+    "why_ar": "تتكلم على حوايج ما عملتهاش: I've never been to… / I've never eaten…. والقاعدة: never مع المضارع التام.",
+    "answers": [
+     {
+      "n": "نموذج",
+      "answer": "I've never been to South America. / I've never eaten Japanese food. / I've never seen a ghost. / I've never ridden a horse.",
+      "why_ar": "التركيب: I have never + التصريف الثالث، والمثال اللي في الصفحة: I've never been to South America."
+     }
+    ],
+    "verify_note_ar": "تمرين مفتوح (Talk with your friend)، والمثال مطبوع في الصفحة ص51."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l3-img1",
+    "path": "prep2/u5/images/l3_song.jpg",
+    "caption_ar": "التمرين A: أغنية We've been everywhere! كاملة بالصور (كرة أرضية، كنغر أستراليا، صاروخ، خريطة أفريقيا) — كتاب الحصة ص54",
+    "w": 800,
+    "h": 894,
+    "bytes": 78115
+   },
+   {
+    "id": "prep2-u5-l3-img2",
+    "path": "prep2/u5/images/wb_l3a_questionnaire.jpg",
+    "caption_ar": "تمرين A: استبيان Have you ever …? سبعة أسئلة بعمود You وعمود Your partner (كتاب الواجب ص49)",
+    "w": 800,
+    "h": 550,
+    "bytes": 27611
+   },
+   {
+    "id": "prep2-u5-l3-img3",
+    "path": "prep2/u5/images/wb_l3b_dialogue.jpg",
+    "caption_ar": "تمرين B: شجرة الحوار Have you ever been to Lebanon? مع مربّع الفرق بين المضارع التام والماضي البسيط (ص50)",
+    "w": 800,
+    "h": 802,
+    "bytes": 61397
+   },
+   {
+    "id": "prep2-u5-l3-img4",
+    "path": "prep2/u5/images/wb_l3c_verb_table.jpg",
+    "caption_ar": "تمرين C: جدول الأفعال الشاذة Verb / Past tense / Past participle مع المربّعين (ص50)",
+    "w": 800,
+    "h": 662,
+    "bytes": 49826
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "ما فيش نص قراءة؛ الدرس أغنية (المقطع 32) والاستماع هو الأساس.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Which place is NOT in the song?",
+    "options": [
+     "Wales",
+     "Spain",
+     "Brazil"
+    ],
+    "answer": "Brazil",
+    "why_ar": "الأغنية تذكر England, France, Australia, America, Japan, India, Oman, Spain, Africa, Wales — وBrazil ما ذكروش."
+   },
+   {
+    "q_en": "What does 'I've never been to South America' mean?",
+    "options": [
+     "I have not visited South America at any time in my life.",
+     "I went to South America last year.",
+     "I am going to South America now."
+    ],
+    "answer": "I have not visited South America at any time in my life.",
+    "why_ar": "never + المضارع التام = عمري ما، تجربة ما صارتش في أي وقت."
+   },
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "I have ever eaten Japanese food.",
+     "I have never eaten Japanese food.",
+     "I have never ate Japanese food."
+    ],
+    "answer": "I have never eaten Japanese food.",
+    "why_ar": "never تجي في الجملة المثبتة بمعنى النفي، وever في السؤال. وبعد have يجي التصريف الثالث eaten، مش ate."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شبكة الكلمات جاهزة في الشرح (بلدان / أماكن طبيعية / وسائل سفر) باش التلميذ يبدا منها في التمرين B.",
+   "زدنا جدول تصريف الأفعال الستة في الشرح مع توضيح أي عمود يحتاجه المضارع التام — أكثر غلط يتكرر هو استعمال الماضي البسيط بعد have."
+  ]
+ }
+}

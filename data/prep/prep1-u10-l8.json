@@ -1,0 +1,304 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.8 (Where were you yesterday? (2)). المصدر: كتاب الحصة ص84، وكتاب الواجب ص80. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l8",
+  "order": 8,
+  "code": "10.8",
+  "title_en": "Where were you yesterday? (2)",
+  "title_ar": "وين كنت أمس؟ — نسمعو ونوصّلو + الأصوات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": "83-84",
+    "pdf_page": 86
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "80-81",
+    "pdf_page": 80
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمع ستّ حوارات قصيرة ويوصّل كل واحد بالمكان الصح",
+   "يستعمل was/were في حوار على الأماكن",
+   "يسمّي حوايج علي المفضّلة: sport · fruit · meat · drink · activity · animal · day",
+   "يعرف صوت حرف a في are / cake / at، وصوت ea، وصوت er"
+  ],
+  "vocabulary": [
+   {
+    "en": "sport",
+    "ar_ly": "رياضة",
+    "ipa": "/spɔːt/",
+    "example": "What's Ali's favourite sport?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fruit",
+    "ar_ly": "فاكهة",
+    "ipa": "/fruːt/",
+    "example": "Apples and grapes are fruit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drink",
+    "ar_ly": "شراب",
+    "ipa": "/drɪŋk/",
+    "example": "milk is a drink",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "activity",
+    "ar_ly": "نشاط",
+    "ipa": "/ækˈtɪvəti/",
+    "example": "reading is an activity",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "favourite",
+    "ar_ly": "مفضّل",
+    "ipa": "/ˈfeɪvərɪt/",
+    "example": "Ali's favourite things",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "camel",
+    "ar_ly": "جمل",
+    "ipa": "/ˈkæml/",
+    "example": "a camel",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "borrow",
+    "ar_ly": "يستعير",
+    "ipa": "/ˈbɒrəʊ/",
+    "example": "Can I borrow your ruler?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hungry",
+    "ar_ly": "جيعان",
+    "ipa": "/ˈhʌŋɡri/",
+    "example": "You want to eat when you are hungry.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "التوصيل بالسماع",
+    "explain_ar": "نسمعو الحوار ونعرفو المكان من الكلمات المفتاحية: ruler → school · film → cinema · jumper → clothes shop · house → home · juice → cafe · temperature → doctor's."
+   },
+   {
+    "point": "صوت a",
+    "explain_ar": "a تنقرا بثلاث طرق: /ɑː/ في car · start · plant · glass — /eɪ/ في date · grape · make · table — /æ/ في bag · cat · flat · map."
+   },
+   {
+    "point": "صوت ea و er",
+    "explain_ar": "ea = /iː/: tea · eat · read · meat · speak · beach · please. و er في آخر الكلمة = /ə/: father · mother · brother · sister · driver."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Can I borrow your ruler? — Sorry, I'm using it.",
+    "ar_ly": "نستعير مسطرتك؟ — سامحني، نستعمل فيها.",
+    "label_ar": "الحوار 1 (ص84)"
+   },
+   {
+    "en": "What did you think of the film? — I liked it. It was very interesting.",
+    "ar_ly": "شنو رايك في الفيلم؟ — عجبني. كان مفرّج هلبا.",
+    "label_ar": "الحوار 2 (ص84)"
+   },
+   {
+    "en": "How much is this jumper? — It's fourteen dinars.",
+    "ar_ly": "قداش هذا البلوفور؟ — بأربعتاشر دينار.",
+    "label_ar": "الحوار 3 (ص84)"
+   },
+   {
+    "en": "Can you help me clean the house? — Yes, shall I sweep the floor?",
+    "ar_ly": "تعاونّي ننضّفو الدار؟ — إي، نكنس الأرضية؟",
+    "label_ar": "الحوار 4 (ص84)"
+   },
+   {
+    "en": "Can I have a glass of juice please? — Would you like orange juice or apple juice?",
+    "ar_ly": "ناخد كاس عصير لو سمحت؟ — تحب عصير برتقال ولا عصير تفاح؟",
+    "label_ar": "الحوار 5 (ص84)"
+   },
+   {
+    "en": "What's the matter Fatima? — I've got a temperature.",
+    "ar_ly": "شنو بيك فاطمة؟ — عندي سخونة.",
+    "label_ar": "الحوار 6 (ص84)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "B",
+    "printed_page": 84,
+    "instruction": "Listen to the conversations and match them with the pictures.",
+    "answers_ar": "1 → B at school · 2 → F at the cinema · 3 → E at the clothes shop · 4 → A at home · 5 → D at the cafe · 6 → C at the doctor's",
+    "why_ar": "نطابقو الحوار بالصورة: at school، at the cinema، at the clothes shop. علاش؟ لأن كل حوار يذكر مكان، والصورة هي الدليل.",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي مش متوفر معانا. الحوارات الستّ مطبوعة كاملة في نفس الصفحة، فالتوصيل يتقرا منها بلا تخمين."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 84,
+    "instruction": "Now practise the conversations.",
+    "answers_ar": "تدريب حرّ: نقولو الحوارات الستّة مع الزميل.",
+    "why_ar": "نقرا الحوارات الستة مع الزميل. علاش؟ لأن النبرة في السؤال تختلف على الجواب، والقراية تثبّت.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 80,
+    "lesson_code": "10.8",
+    "instruction": "Ask and answer questions about Ali's favourite things.",
+    "answers_ar": "sport: football · fruit: bananas · meat: meat (شيش كباب) · drink: milk · activity: reading · animal: camel · day: Friday (الجمعة محوّطة في التقويم)",
+    "why_ar": "نجاوبو على أفضليات علي من الصور: football، bananas، milk. علاش من الصورة؟ لأن الأجوبة موجودة في الرسم، وما نخمّنوش.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 80,
+    "lesson_code": "10.8",
+    "instruction": "Now ask questions about your partner's favourite things.",
+    "answers_ar": "تدريب حرّ: What's your favourite fruit? — Bananas.",
+    "why_ar": "نسألو صاحبنا: What's your favourite fruit? — Bananas. علاش What's؟ لأنها اختصار What is، والسؤال على حاجة وحدة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 81,
+    "lesson_code": "10.8",
+    "instruction": "Sound and spelling practice C — Letter a has different sounds. Say the words in the box and write them in the correct places.",
+    "answers_ar": "are /ɑː/: car · plant · glass · start — cake /eɪ/: date · grape · make · table — at /æ/: bag · cat · flat · map",
+    "why_ar": "حرف a عندو ثلاث أصوات: /ɑː/ في car، /eɪ/ في cake، /æ/ في bag. علاش؟ لأن النطق يتبع الكلمة مو الحرف.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "D",
+    "printed_page": 81,
+    "lesson_code": "10.8",
+    "instruction": "Make words with this sound: ea in teach.",
+    "answers_ar": "1 tea · 2 eat · 3 read · 4 meat · 5 speak · 6 beach · 7 please",
+    "why_ar": "ea تنطق /iː/ في teach، فنلقاو كلمات بنفس الصوت: tea، eat، read. علاش؟ لأن نفس الحروف تعطي نفس الصوت في الغالب.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "E",
+    "printed_page": 81,
+    "lesson_code": "10.8",
+    "instruction": "Make words with this sound: er in teacher.",
+    "answers_ar": "father · mother · brother · sister · driver",
+    "why_ar": "er في teacher تنطق /ə/، ونفس الصوت في father، mother، brother. علاش؟ لأن المقطع الأخير في أسماء العايلة ضعيف دايماً.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l8-img1",
+    "path": "prep1/u10/images/prep1-u10-l8-cb-b.jpg",
+    "caption_ar": "تمرين B و C — نسمعو ونوصّلو الحوارات بالصور (كتاب الحصة ص84)",
+    "w": 800,
+    "h": 1074,
+    "bytes": 67464
+   },
+   {
+    "id": "prep1-u10-l8-img2",
+    "path": "prep1/u10/images/prep1-u10-l8-wb-a.jpg",
+    "caption_ar": "تمرين 10.8 A — حوايج علي المفضّلة والتقويم (كتاب الواجب ص80)",
+    "w": 800,
+    "h": 850,
+    "bytes": 63984
+   },
+   {
+    "id": "prep1-u10-l8-img3",
+    "path": "prep1/u10/images/prep1-u10-l8-wb-c.jpg",
+    "caption_ar": "Sound and spelling practice C — صوت حرف a في ثلاث خانات (كتاب الواجب ص81)",
+    "w": 800,
+    "h": 544,
+    "bytes": 40151
+   },
+   {
+    "id": "prep1-u10-l8-img4",
+    "path": "prep1/u10/images/prep1-u10-l8-wb-de.jpg",
+    "caption_ar": "Sound and spelling practice D و E — صوت ea وصوت er (كتاب الواجب ص81)",
+    "w": 800,
+    "h": 439,
+    "bytes": 28845
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "You use these to write with.",
+    "options": "pens and pencils|shoes|colours",
+    "answer": "pens and pencils",
+    "why_ar": "الكتابة بالقم والمسطرة."
+   },
+   {
+    "q_en": "Green, yellow and brown are ___.",
+    "options": "colours|fruit|clothes",
+    "answer": "colours",
+    "why_ar": "هاذي ألوان."
+   },
+   {
+    "q_en": "An animal with a very long neck.",
+    "options": "a giraffe|a camel|a cat",
+    "answer": "a giraffe",
+    "why_ar": "الزرافة رقبتها طويلة."
+   },
+   {
+    "q_en": "Ali's favourite sport is ___.",
+    "options": "football|reading|milk",
+    "answer": "football",
+    "why_ar": "الكرة في صورة الرياضة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.8 CB B — تمرين سماع بلا صوت رسمي؛ الحل من الحوارات المطبوعة في ص84.",
+    "10.8 WB A — القراءة من الصور والتقويم المحوّط؛ ما فيهوش جواب مكتوب في الكتاب."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص84 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص80 و81.",
+   "صفحة Student A / Student B في آخر ص81 تخصّ وحدات أقدم، ما دخلناهاش في هذا الدرس."
+  ],
+  "lesson_id": "prep1-u10-l8"
+ }
+}

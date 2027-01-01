@@ -1,0 +1,492 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.5 (Embarrassing Moments). المصدر: كتاب الحصة ص14–15، وكتاب الواجب ص9–11. الحلول من مفتاح كتاب المعلّم (ص28–30) + نص السماع المطبوع (Transcripts ص102–103) + قراءة الصفحات كصور 300dpi.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l5",
+  "order": 5,
+  "code": "1.5",
+  "title_en": "Embarrassing Moments",
+  "title_ar": "لحظات محرجة — رتّب القصة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "14-15",
+    "pdf_page": "15-16"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "9-11",
+    "pdf_page": "10-12"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يفهم قصتين قصيرتين ويرتّب جُملهم بالترتيب الصح",
+   "يعرف معنى الضماير (he, she, it, we, they, there) وكيفاش يربط بيها الجُمل",
+   "يتعلم علامات الترقيم: الفاصلة العليا 's والـs' + علامات الكلام «»",
+   "يفهم تعبيرين مجازيين: I nearly died! وa black eye",
+   "يكتب قصة قصيرة في فقرة وحدة بترقيم صحيح"
+  ],
+  "vocabulary": [
+   {
+    "en": "moment",
+    "ar_ly": "لحظة",
+    "ipa": "/ˈməʊmənt/",
+    "example": "It was an embarrassing moment.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "embarrassing",
+    "ar_ly": "محرج (الحاجة نفسها)",
+    "ipa": "/ɪmˈbærəsɪŋ/",
+    "example": "That was an embarrassing story.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "embarrassed",
+    "ar_ly": "مكسوف / محرج (الإحساس اللي فيك)",
+    "ipa": "/ɪmˈbærəst/",
+    "example": "I felt embarrassed in front of the whole class.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pronoun",
+    "ar_ly": "ضمير (he, she, it, we, they)",
+    "ipa": "/ˈprəʊnaʊn/",
+    "example": "Pronouns are useful words.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "gift",
+    "ar_ly": "هدية",
+    "ipa": "/ɡɪft/",
+    "example": "We went to a gift shop.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mug",
+    "ar_ly": "كوب كبير (متاع شاي/قهوة)",
+    "ipa": "/mʌɡ/",
+    "example": "Mum saw a really nice mug on the shelf.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "price",
+    "ar_ly": "سعر / ثمن",
+    "ipa": "/praɪs/",
+    "example": "I picked it up to look at the price.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spill",
+    "ar_ly": "يكبّ (سائل)",
+    "ipa": "/spɪl/",
+    "example": "I spilled hot coffee all over my dress.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pick up",
+    "ar_ly": "يشيل / يرفع حاجة",
+    "ipa": "/ˌpɪk ˈʌp/",
+    "example": "She picked up the mug from the shelf.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mirror",
+    "ar_ly": "مراية",
+    "ipa": "/ˈmɪrə(r)/",
+    "example": "I ran into a big mirror.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "towards",
+    "ar_ly": "في اتجاه / نحو",
+    "ipa": "/təˈwɔːdz/",
+    "example": "I ran towards him.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "I nearly died",
+    "ar_ly": "شبه متّ (تعبير مجازي على الكسفة)",
+    "ipa": "/aɪ ˈnɪəli daɪd/",
+    "example": "I nearly died when I saw the price!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "black eye",
+    "ar_ly": "كدمة تحت العين (تعبير مجازي)",
+    "ipa": "/ˌblæk ˈaɪ/",
+    "example": "I still have a black eye.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "opinion",
+    "ar_ly": "رأي",
+    "ipa": "/əˈpɪnjən/",
+    "example": "In my opinion, the story is funny.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Making references — الضماير",
+    "explain_ar": "الضماير he, she, it, we, they, them وكلمة there تعوّضو على تكرار الاسم. الجملة اللي فيها ضمير تجي بعد الجملة اللي فيها الاسم: My father went to the shop. He bought a magazine there. «he» = الأب، «there» = في المحل. هكي تعرف ترتيب الجُمل المبعثرة."
+   },
+   {
+    "point": "Punctuation — الفاصلة العليا والـs",
+    "explain_ar": "الملكية: the teacher's table (طاولة أستاذ واحد) وthe teachers' room (غرفة الأساتذة كلهم). لما المالك يكون جمع، الشرطة العليا (') تجي بعد الـs. وفي القصص: lions' cage = قفص الأسود."
+   },
+   {
+    "point": "Speech marks — علامات الكلام",
+    "explain_ar": "لما تنقل كلام حد حرفيًا، تحطّه بين علامتين: 'I'm a good photographer,' Mike said. ولا 'Are you coming to the beach?' my brother asked. علامة الترقيم (فاصلة ولا علامة استفهام) تجي جوا العلامتين قبل said/asked، والسؤال ياخذ علامة استفهام قبل ما تسكّر العلامة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The magazine has two short stories about embarrassing moments. In each story the first and last sentences are in the right place, but the other sentences are in the wrong order.",
+    "ar_ly": "المجلة فيها زوز قصص قصيرة على لحظات محرجة. في كل قصة، أول جملة وآخر جملة في مكانهم الصح، والباقي مبعثرين — مهمتك ترتّبهم.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Story 1 (Liz): she and her mum were shopping for a present for her uncle. She picked up a mug, spilled hot coffee on her dress — and the mug was the shop assistant's own mug!",
+    "ar_ly": "القصة الأولى (ليز): كانت هي وأمها يشترو هدية لعمّها. شالت كوب، كبّت قهوة سخونة على فستانها — وطلع الكوب هو كوب متاع البايع روحه!",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Story 2 (Wendy): at the museum she turned round and her dad wasn't there. She shouted, ran towards him, and banged into a big mirror. She still has a black eye.",
+    "ar_ly": "القصة الثانية (ويندي): في المتحف لفّت وما لقاتش أبوها. عيّطت وجرت ناحيتو، وصدّمت في مراية كبيرة. مازال عندها كدمة في عينها.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "14",
+    "audio_needed": false,
+    "instruction": "Look at the pictures on page 15 and try to guess the stories.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Picture 1: a girl in a gift shop who has spilled coffee on her dress. Picture 2: a girl in a museum who has run into a mirror.",
+      "why_ar": "شوف الصور قبل ما تقرا: محل هدايا، بنت وفستانها مبقّع، ومطعم. من هذي نخمّنو القصة: بنت كبّت قهوة على فستانها في محل، وبنت ثانية صار ليها موقف في مطعم. هذا توقّع، والكتاب يقبل أي تخمين معقول."
+     }
+    ],
+    "why_ar": "المطلوب: تخمّن القصة من الصور. ما فماش جواب ثابت، والمهم تقول شنو شايف وتتوقّع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "14",
+    "audio_needed": false,
+    "instruction": "Now read the sentences and number them in order.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Story 1 (Liz): a, f, e, b, d, c, g",
+      "why_ar": "الترتيب يطلع من الروابط: a تبدا «كنا نشترو هدية»، f «دخلنا محل هدايا»، e «أمي شافت الكوب»، b «القهوة كبّت»، d «الناس طالعو فيّا»، c «خرجنا»، g «رجعنا». كل جملة تكمل اللي قبلها."
+     },
+     {
+      "n": 2,
+      "answer": "Story 2 (Wendy): a, g, b, e, c, d, f, h",
+      "why_ar": "نفس الطريقة في القصة الثانية: a بداية الزيارة، g كنا نطالعو في الكرهبة، b الحادثة، e ردّة الفعل، c وd التفاصيل، f وh النهاية. اقرا وأسأل روحك: شنو صار بعد هذي الجملة؟"
+     }
+    ],
+    "verify_note_ar": "الترتيب مطابق لمفتاح كتاب المعلّم ص29 ونص السماع ص102–103.",
+    "why_ar": "المطلوب: ترتّب جُمل القصة. الطريقة: نلقاو البداية، وبعدها كل جملة تكمل اللي قبلها بالروابط والزمن."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "14",
+    "audio_needed": true,
+    "instruction": "Listen and check your answers. Then listen to the complete stories.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Listening exercise - the answers are the correct order in Exercise B.",
+      "why_ar": "هذا تمرين سماع: تسمع وتشوف الترتيب صح ولا لا. الأجوبة هي نفس ترتيب B، والقصتين كاملين مطبوعين في ص15."
+     }
+    ],
+    "why_ar": "المطلوب: تسمع وتصحّح الترتيب. الأجوبة هي نفس ترتيب التمرين اللي قبلو."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "14",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to F on pages 9, 10 and 11 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to F (pages 9-11).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص9 و10 و11. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص9 و10 و11."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "9",
+    "lesson_code": "1.5",
+    "instruction": "Write the sentences in your notebook with the correct punctuation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "In our classroom the teacher's table is in front of the board.",
+      "why_ar": "الترقيم: حرف كبير في أول الجملة، ونقطة في الآخر، وفاصلة عليا قبل الـs في teacher's لأن الأستاذ واحد. لو كانوا أساتذة هلبا، الفاصلة تمشي بعد الـs."
+     },
+     {
+      "n": 2,
+      "answer": "Most teachers stay in the teachers' room in the break.",
+      "why_ar": "المالكين هلبا (الأساتذة): نحطّو الفاصلة العليا بعد الـs، teachers'. قارن: teacher's = متاع أستاذ واحد، teachers' = متاع أساتذة هلبا."
+     },
+     {
+      "n": 3,
+      "answer": "Yesterday four animals escaped from the lions' cage in the zoo.",
+      "why_ar": "أكثر من أسد في قفص واحد: lions' cage، فالفاصلة بعد الـs. والحرف الكبير في Yesterday، والنقطة في آخر الجملة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص29.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تكتب الجُمل بترقيم صحيح. القاعدة: حرف كبير في الأول، نقطة في الآخر، وفاصلة عليا للملكية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "9",
+    "lesson_code": "1.5",
+    "instruction": "Study the Writing tip. Write the question and answer below with the correct punctuation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "'Are you coming to the beach?' my brother asked.",
+      "why_ar": "الكلام المنقول: علامات التنصيص حول الكلام، وعلامة الاستفهام جوّا التنصيص، وبعدها my brother asked بحرف صغير لأن الجملة مازالت ما كمّلتش."
+     },
+     {
+      "n": 2,
+      "answer": "'I can't,' I answered. 'I have to write an article.'",
+      "why_ar": "جملتين من نفس المتكلّم: فاصلة جوّا التنصيص بعد I can't، وبعدها I answered، وبعدها تنصيص جديد للجملة الثانية. علاش؟ لأن كل جملة كلام منفصل."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص30.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: ترقّم السؤال والجواب. القاعدة: التنصيص حول الكلام، وعلامة الاستفهام جوّا التنصيص."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "9",
+    "lesson_code": "1.5",
+    "instruction": "Find these words in the stories on page 15 of your Course Book. Choose the correct meaning.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "embarrassed — b) to feel shy and silly",
+      "why_ar": "embarrassed = مكسوف ومحرج، موش تعبان ولا مريض. الدليل من القصة: البنت كبّت القهوة على فستانها قدام الناس."
+     },
+     {
+      "n": 2,
+      "answer": "spilled — b) made a liquid flow out",
+      "why_ar": "spilled = كبّ سائل وسال. الدليل: القهوة اللي مشت على الفستان."
+     },
+     {
+      "n": 3,
+      "answer": "mug — a) a big cup",
+      "why_ar": "mug = كوب كبير، عادة للشاي ولا القهوة. وهو اللي كان في يدها وقت الحادثة."
+     },
+     {
+      "n": 4,
+      "answer": "mirror — c) glass you can see yourself in",
+      "why_ar": "mirror = المراية: زجاج تشوف روحك فيه. الدليل إنها شافت روحها في المحل."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص30 (1b, 2b, 3a, 4c).",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تختار معنى الكلمة الصح. الطريقة: نقرا الجملة اللي في القصة، والمعنى يبان من السياق."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "10",
+    "lesson_code": "1.5",
+    "instruction": "Write one of the stories on page 15 of your Course Book. (Writing tip: paragraphs)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "One day last week, my mum and I were out shopping in town. We were looking for a present for my uncle, so we went to a gift shop. Mum saw a really nice mug on the shelf. 'That's nice,' she said. 'Your uncle will like that. He drinks lots of tea.' I picked it up to look at the price and spilled hot coffee all over my dress. It was the shop assistant's own mug! I was so embarrassed that I nearly died!",
+      "why_ar": "القصة في فقرة وحدة: ترتيب زمني، أفعال في الماضي (were shopping, saw, spilled)، وروابط زي then وsuddenly وso باش القصة تمشي."
+     }
+    ],
+    "why_ar": "المطلوب: تكتب القصة في فقرة. الطريقة: ترتيب زمني، أفعال في الماضي، وروابط (then, suddenly).",
+    "audio_needed": false
+   },
+   {
+    "exercise": "E",
+    "printed_page": "10",
+    "lesson_code": "1.5",
+    "audio_needed": false,
+    "instruction": "Write a paragraph about your most embarrassing moment.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Last summer I was at my cousin's wedding. I stood up to say hello to my uncle and I knocked a whole glass of juice over his white shirt. Everybody looked at me and I went red. I wanted to run out of the room!",
+      "why_ar": "كتابة على روحك: فقرة وحدة، ترتيب واضح، وإحساس. هذا مثال، والجواب يتبدّل من طالب لطالب."
+     }
+    ],
+    "why_ar": "المطلوب: تكتب على موقفك المحرج. الطريقة: فقرة وحدة، ترتيب واضح، وإحساس. هذا مثال."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "11",
+    "lesson_code": "1.5",
+    "audio_needed": false,
+    "instruction": "Read your stories aloud. Then choose the best to put in the school magazine. Use the language in the boxes.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: What do you think of Ali's story? - I think his story is the funniest. / Which story is the best? - I think Salma's story is the best, because it is very funny.",
+      "why_ar": "خدمة كلام جماعي: تقول رأيك بلغة الصناديق (I think, the funniest, I prefer)، وما فيهوش جواب كتابي واحد."
+     }
+    ],
+    "why_ar": "المطلوب: تقرا القصص بصوت عالي وتختار الأحسن. الطريقة: تستعمل لغة الصناديق في الرأي (I think, the funniest)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l5-img4",
+    "path": "prep3/u1/images/prep3-u1-l5-img4.jpg",
+    "caption_ar": "صفحة 14 كاملة: تمارين A (توقّع من الصور) وB (ترتيب الجُمل) وC (سماع) وD (إحالة للواجب)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 78684
+   },
+   {
+    "id": "prep3-u1-l5-img1",
+    "path": "prep3/u1/images/prep3-u1-l5-img1.jpg",
+    "caption_ar": "القصتين والجُمل المبعثرة (كتاب الحصة ص15)",
+    "w": 800,
+    "h": 973,
+    "bytes": 111753
+   },
+   {
+    "id": "prep3-u1-l5-img2",
+    "path": "prep3/u1/images/prep3-u1-l5-img2.jpg",
+    "caption_ar": "تمارين A وB وC — الترقيم ومعاني الكلمات (كتاب الواجب ص9)",
+    "w": 800,
+    "h": 962,
+    "bytes": 75836
+   },
+   {
+    "id": "prep3-u1-l5-img3",
+    "path": "prep3/u1/images/prep3-u1-l5-img3.jpg",
+    "caption_ar": "تمارين D وE — كتابة القصة كفقرة (كتاب الواجب ص10)",
+    "w": 800,
+    "h": 1000,
+    "bytes": 47185
+   },
+   {
+    "id": "prep3-u1-l5-img5",
+    "path": "prep3/u1/images/prep3-u1-l5-img5.jpg",
+    "caption_ar": "صفحة الواجب 11 كاملة: تمرين F (قراءة القصص بصوت عالي واختيار الأحسن للمجلة)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 63160
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "15",
+   "note_ar": "الصوت مهم هنا: القصتين كاملين بترتيبهم الصح، بسرعة 0.95–1.0، ونبرة متغيّرة (الكتاب نفسه ينصح بالنبرة في القصص).",
+   "method_ar": "mp3 لكل قصة + ملف للقصتين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Story 1 - Liz: One day last week, my mum and I were out shopping in town. We were looking for a present for my uncle, so we went to a gift shop. Mum saw a really nice mug on the shelf. 'That's nice,' she said. 'Your uncle will like that. He drinks lots of tea.' I picked it up to look at the price and spilled hot coffee all over my dress. It was the shop assistant's own mug! I was so embarrassed that I nearly died!",
+    "Story 2 - Wendy: Last week, my dad took my sister and me to the museum. We were looking at an old car and I wanted to ask Dad something. I turned round, but he wasn't there. 'Dad! Dad!' I shouted. I was worried. Suddenly I saw him and ran towards him. Bang! I ran into a big mirror. I still have a black eye. I feel embarrassed every time I go out."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "My father went to the shop. ___ bought a magazine there.",
+    "options": [
+     "He",
+     "She",
+     "It"
+    ],
+    "answer": "He",
+    "why_ar": "الأب ولد = he، وthere = في المحل."
+   },
+   {
+    "q_en": "The ___ room is for all the teachers.",
+    "options": [
+     "teachers'",
+     "teacher's",
+     "teachers"
+    ],
+    "answer": "teachers'",
+    "why_ar": "الأساتذة هلبا = الفاصلة بعد الـs."
+   },
+   {
+    "q_en": "'I nearly died!' means ___.",
+    "options": [
+     "I was very embarrassed",
+     "I was ill",
+     "I was very tired"
+    ],
+    "answer": "I was very embarrassed",
+    "why_ar": "تعبير مجازي، مش موت حقيقي."
+   },
+   {
+    "q_en": "A 'black eye' is ___.",
+    "options": [
+     "a dark bruise around the eye",
+     "a black glass eye",
+     "a small mirror"
+    ],
+    "answer": "a dark bruise around the eye",
+    "why_ar": "كدمة سودا حوالين العين، مش العين نفسها."
+   },
+   {
+    "q_en": "What happened to Wendy at the museum?",
+    "options": [
+     "She ran into a big mirror.",
+     "She spilled coffee on her dress.",
+     "She lost her dad for a whole day."
+    ],
+    "answer": "She ran into a big mirror.",
+    "why_ar": "القصة الثانية: ran into a big mirror، ومازال عندها كدمة (black eye)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين A في كتاب الحصة توقّع من الصور — ما فيهوش جواب ثابت.",
+    "تمرين الواجب E كتابة حرّة على روح الطالب — الجواب مثال.",
+    "تمرين الواجب F خدمة كلام جماعي — ما فيهوش جواب كتابي."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب.",
+   "الترتيب والأجوبة مطابقين لمفتاح كتاب المعلّم (ص29–30).",
+   "تمرينا D وE كتابة حرّة، فالجواب نموذج."
+  ]
+ }
+}

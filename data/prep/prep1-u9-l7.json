@@ -1,0 +1,325 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.7 (At the lake). المصدر: كتاب الحصة ص75، وكتاب الواجب ص72-73. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l7",
+  "order": 7,
+  "code": "9.7",
+  "title_en": "At the lake",
+  "title_ar": "في البحيرة — الماضي و so / but",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 75,
+    "pdf_page": 77
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "72-73",
+    "pdf_page": [
+     72,
+     73
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يحكي قصة بالماضي البسيط: walked, wanted, fell, hurt, found, stopped, drove",
+   "يعرف ماضي الأفعال الشاذة: fall→fell · hurt→hurt · go→went · can→could · drive→drove · come→came",
+   "يربط الجمل بـ so (نتيجة) و but (تناقض)",
+   "يرتّب أحداث القصة من الصور ويحكيها بجمل كاملة"
+  ],
+  "vocabulary": [
+   {
+    "en": "fell",
+    "ar_ly": "طاح",
+    "ipa": "/fel/",
+    "example": "Sam fell and hurt his foot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hurt",
+    "ar_ly": "وجّع / انجرح",
+    "ipa": "/hɜːt/",
+    "example": "He hurt his foot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "foot",
+    "ar_ly": "رجل (القدم)",
+    "ipa": "/fʊt/",
+    "example": "He hurt his foot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "couldn't",
+    "ar_ly": "ما قدرش",
+    "ipa": "/ˈkʊdnt/",
+    "example": "He couldn't walk.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "carry",
+    "ar_ly": "يشيل",
+    "ipa": "/ˈkæri/",
+    "example": "He couldn't carry Sam.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "truck",
+    "ar_ly": "شاحنة",
+    "ipa": "/trʌk/",
+    "example": "He stopped a truck.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "driver",
+    "ar_ly": "السوّاق",
+    "ipa": "/ˈdraɪvə/",
+    "example": "The driver went back to the lake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wood",
+    "ar_ly": "حطب",
+    "ipa": "/wʊd/",
+    "example": "Sam looked for some wood.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fire",
+    "ar_ly": "نار",
+    "ipa": "/ˈfaɪə/",
+    "example": "They wanted to make a fire.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "so",
+    "ar_ly": "فـ / علشان هكي",
+    "ipa": "/səʊ/",
+    "example": "Sam didn't come back, so Tom went to look for him.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "but",
+    "ar_ly": "بس / لكن",
+    "ipa": "/bʌt/",
+    "example": "Tom found Sam, but he couldn't walk.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط",
+    "explain_ar": "نحكيو حاجة صارت ونكمّلوها: walked, wanted, looked, stopped. الأفعال المنتظمة تاخد ed."
+   },
+   {
+    "point": "أفعال شاذة",
+    "explain_ar": "fall→fell · hurt→hurt · go→went · can→could · drive→drove · come→came · find→found. نحفظوهم."
+   },
+   {
+    "point": "couldn't",
+    "explain_ar": "couldn't = ما قدرش. وبعدها الفعل بلا to: He couldn't walk. He couldn't carry Sam."
+   },
+   {
+    "point": "so",
+    "explain_ar": "so تربط السبب بالنتيجة: Sam fell and hurt his foot, so he couldn't walk."
+   },
+   {
+    "point": "but",
+    "explain_ar": "but تربط حاجتين متعاكستين: Tom found Sam, but he couldn't walk."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Sam fell and hurt his foot, so he couldn't walk.",
+    "ar_ly": "سام طاح ووجّع رجلو، فما قدرش يمشي.",
+    "label_ar": "من صندوق Look! (كتاب الواجب ص72)"
+   },
+   {
+    "en": "Sam didn't come back, so Tom went to look for him.",
+    "ar_ly": "سام ما رجعش، فطوم راح يدوّر عليه.",
+    "label_ar": "من صندوق Look! (كتاب الواجب ص72)"
+   },
+   {
+    "en": "Tom found Sam, but he couldn't walk.",
+    "ar_ly": "طوم لقى سام، بس ما قدرش يمشي.",
+    "label_ar": "من صندوق Look! (كتاب الواجب ص72)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 75,
+    "instruction": "Talk about the pictures. What happened at the weekend?",
+    "answers_ar": "القصة بالترتيب من الصور: 1 سام وجو وتوم ماشيين للبحيرة · 2 حبو يعملو نار، وسام راح يدوّر على حطب · 3 سام طاح من الصخر · 4 جو وتوم يستنّو، سام ما رجعش · 5 طوم لقى سام مجروح ما يقدرش يمشي · 6 طوم ما قدرش يشيلو، فجو راح يجيب مساعدة · 7 وقّف شاحنة · 8 عاونو سام يطلع في الشاحنة والسوّاق رجّعهم.",
+    "why_ar": "نرتّبو القصة من الصور: ماشيين للبحيرة، سام يطيح، جو يجيب مساعدة. علاش بالترتيب؟ لأن كل صورة تكمل اللي قبلها.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 75,
+    "instruction": "Tell the story. Use these words.",
+    "answers_ar": "نموذج للسرد: Sam, Joe and Tom walked to the lake. They wanted to make a fire, so Sam looked for some wood. Sam fell and hurt his foot, so he couldn't walk. Sam didn't come back, so Tom went to look for him. Tom found him and tried to help. He couldn't carry Sam, so Joe went for help. He stopped a truck and the man drove the boys home. They helped Sam into the truck and the driver went back to the lake.",
+    "why_ar": "نسردو القصة بكلمات الربط: so، and، then. علاش so؟ لأنها تقول النتيجة: Sam fell, so he couldn't walk.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 72,
+    "lesson_code": "9.7",
+    "instruction": "Join the parts of the sentences. (CB page 75)",
+    "answers_ar": "1. Sam, Joe and Tom — walked to the lake. · 2. They wanted to make a fire, — so Sam looked for some wood. · 3. Sam fell and hurt his foot, — so he couldn't walk. · 4. Sam didn't come back, — so Tom went to look for him. · 5. He found Sam — and tried to help. · 6. He couldn't carry Sam, — so Joe went for help. · 7. He stopped a truck — and the man drove the boys home. · 8. They helped Sam into the truck — and the driver went back to the lake.",
+    "why_ar": "نوصلو أجزاء الجملة: Sam fell and hurt his foot، so he couldn't walk. علاش so؟ لأن الجزء الثاني نتيجة الأول.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 72,
+    "lesson_code": "9.7",
+    "instruction": "Now listen to your teacher and check your answers.",
+    "answers_ar": "تمرين سماع للتصحيح: الصوت مش متوفر معانا — التصحيح يبقى على الحل المكتوب في A.",
+    "verify_note_ar": "تمرين سماع بلا صوت رسمي؛ الحل في A انبنى من القصة في كتاب الحصة ص75.",
+    "audio_needed": true,
+    "why_ar": "سماع للتصحيح: التصحيح على الحل المكتوب في A، والصوت مش متوفر معانا."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 73,
+    "lesson_code": "9.7",
+    "instruction": "Complete the verb table.",
+    "answers_ar": "fall → fell · can → could · drive → drove · come → came · hurt → hurt · go → went · carry → carried · stop → stopped.",
+    "why_ar": "جدول الماضي: fall ← fell، can ← could، hurt ← hurt. علاش hurt ما تبدّلتش؟ لأن فيها أفعال شاذة ما تتغيّرش، ولازم تحفظهم.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l7-img1",
+    "path": "prep1/u9/images/prep1-u9-l7-cb-a.jpg",
+    "caption_ar": "تمرين A — صور قصة البحيرة (كتاب الحصة ص75)",
+    "w": 800,
+    "h": 914,
+    "bytes": 169301
+   },
+   {
+    "id": "prep1-u9-l7-img2",
+    "path": "prep1/u9/images/prep1-u9-l7-cb-b.jpg",
+    "caption_ar": "تمرين B — كلمات نسرد بيها القصة (كتاب الحصة ص75)",
+    "w": 800,
+    "h": 555,
+    "bytes": 75446
+   },
+   {
+    "id": "prep1-u9-l7-img3",
+    "path": "prep1/u9/images/prep1-u9-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — نوصّلو أجزاء الجمل (كتاب الواجب ص72)",
+    "w": 800,
+    "h": 629,
+    "bytes": 50992
+   },
+   {
+    "id": "prep1-u9-l7-img4",
+    "path": "prep1/u9/images/prep1-u9-l7-wb-b.jpg",
+    "caption_ar": "تمرين B وصندوق Look! — so و but (كتاب الواجب ص72)",
+    "w": 800,
+    "h": 376,
+    "bytes": 36716
+   },
+   {
+    "id": "prep1-u9-l7-img5",
+    "path": "prep1/u9/images/prep1-u9-l7-wb-c.jpg",
+    "caption_ar": "تمرين C — جدول الأفعال في الماضي (كتاب الواجب ص73)",
+    "w": 800,
+    "h": 476,
+    "bytes": 24310
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Sam fell and hurt his foot, ___ he couldn't walk.",
+    "options": [
+     "so",
+     "but",
+     "and"
+    ],
+    "answer": "so",
+    "why_ar": "الطيح كان سبب إنه ما يقدرش يمشي."
+   },
+   {
+    "q_en": "Tom found Sam, ___ he couldn't walk.",
+    "options": [
+     "but",
+     "so",
+     "because"
+    ],
+    "answer": "but",
+    "why_ar": "لقاه بس ما قدرش يمشي — تناقض، فـ but."
+   },
+   {
+    "q_en": "go → ___",
+    "options": [
+     "goed",
+     "went",
+     "gone"
+    ],
+    "answer": "went",
+    "why_ar": "go فعل شاذ، ماضيه went."
+   },
+   {
+    "q_en": "carry → ___",
+    "options": [
+     "carryed",
+     "carried",
+     "carrid"
+    ],
+    "answer": "carried",
+    "why_ar": "y تصير i قبل ed: carried."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.7 WB B — سماع بلا صوت رسمي؛ التصحيح على الحل المكتوب في A.",
+    "9.7 CB A — سرد القصة من الصور؛ الترتيب انقرا من الصفحة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص75 كصورة (1 يناير 2027).",
+   "workbook_answers — ص72–73؛ B مقيّد بغياب الصوت."
+  ]
+ }
+}

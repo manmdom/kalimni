@@ -1,0 +1,386 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.5 (Choosing clothes). المصدر: كتاب الحصة ص41، وكتاب الواجب ص39. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l5",
+  "order": 5,
+  "code": "5.5",
+  "title_en": "Choosing clothes",
+  "title_ar": "نختارو الهدوم — زوز صفات والاختيار",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 41,
+    "pdf_page": 43
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 39,
+    "pdf_page": 39
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يختار بين حاجتين: Do you want that long, blue dress? / What about the short, red one?",
+   "يستعمل can I have …? ويطلب بأدب",
+   "يستعمل too + صفة: too big / too small / too expensive",
+   "يرتّب زوز صفات: الحجم قبل اللون (a long, blue dress)",
+   "يفرّق بين this/these/that/those"
+  ],
+  "vocabulary": [
+   {
+    "en": "choose",
+    "ar_ly": "يختار",
+    "ipa": "/tʃuːz/",
+    "example": "I'm choosing a dress.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dress",
+    "ar_ly": "فستان",
+    "ipa": "/dres/",
+    "example": "Do you want that long, blue dress?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "too big",
+    "ar_ly": "كبيرة هلبا",
+    "ipa": "/tuː bɪɡ/",
+    "example": "No, thanks. It's too big.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "too small",
+    "ar_ly": "صغيرة هلبا",
+    "ipa": "/tuː smɔːl/",
+    "example": "They're too small for me.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "too expensive",
+    "ar_ly": "غالية هلبا",
+    "ipa": "/tuː ɪkˈspensɪv/",
+    "example": "No, Hasan. It's too expensive.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Can I have …?",
+    "ar_ly": "نقدر ناخد …؟",
+    "ipa": "/kən aɪ hæv/",
+    "example": "Can I have it? — All right.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What about …?",
+    "ar_ly": "وشنو رايك في …؟",
+    "ipa": "/wɒt əˈbaʊt/",
+    "example": "What about this game?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "this / these",
+    "ar_ly": "هذا / هذي (قريب)",
+    "ipa": "/ðɪs/ /ðiːz/",
+    "example": "I want these red ones.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "that / those",
+    "ar_ly": "هذاك / هذيك (بعيد)",
+    "ipa": "/ðæt/ /ðəʊz/",
+    "example": "I want those nice, white sandals.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "ترتيب الصفتين",
+    "explain_ar": "الحجم قبل اللون: a long, blue dress / a short, red one. وبينهم فاصلة."
+   },
+   {
+    "point": "too + صفة",
+    "explain_ar": "too = زيادة على اللازم: too big (كبيرة هلبا)، too small (صغيرة هلبا)، too expensive (غالية هلبا)."
+   },
+   {
+    "point": "this / these / that / those",
+    "explain_ar": "this حاجة قريبة، these جمع قريب، that حاجة بعيدة، those جمع بعيد. ومعاها one/ones: the red one / the red ones."
+   },
+   {
+    "point": "الطلب بأدب",
+    "explain_ar": "Can I have it, please? — All right / Yes, please. ما نقولوش «أعطيني» بلا please."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Do you want that long, blue dress? — No, thanks. It's too big. / What about the short, red one? — Yes, please. Can I have it?",
+    "ar_ly": "تحب ذاك الفستان الطويل الأزرق؟ — لا شكراً، كبير هلبا. / وشنو رايك في القصير الأحمر؟ — اي لو سمحت، نقدر ناخده؟",
+    "label_ar": "نص مطبوع في الكتاب (الحوار الأول)"
+   },
+   {
+    "en": "Can I have that big, red car, Dad? — No, Hasan. It's too expensive. / What about this game? — Oh, all right.",
+    "ar_ly": "نقدر ناخد ذيك العربية الكبيرة الحمرا يا بابا؟ — لا يا حسن، غالية هلبا. / وشنو رايك في هذي اللعبة؟ — أوه، ماشي.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار الثاني)"
+   },
+   {
+    "en": "I want those nice, white sandals. — They're nice, but they're too small for me. I want these red ones.",
+    "ar_ly": "نحب هذيك الصنادل البيضا الحلوة. — حلوين، بس صغار هلبا عليّا. أنا نحب هذوما الحمر.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار الثالث)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 41,
+    "instruction": "What can you see in the pictures?",
+    "answers_ar": "ثلاث صور: (1) فاطمة وأمها قدّام فساتين في محل، (2) حسن وأبوه قدّام عربيات ولعب، (3) عائشة ونسرين قدّام صنادل في الرفّ. حوار حر قبل السماع.",
+    "audio_needed": false,
+    "why_ar": "ثلاث صور في محل: فاطمة وأمها قدّام الفساتين، حسن وأبوه قدّام اللعب، عائشة ونسرين قدّام الصنادل. علاش نبداو بالصور؟ لأن الحوار الجاي على نفس الصور، ولازم نفهموهم قبل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 41,
+    "instruction": "Listen and follow the conversations and answer the questions.",
+    "answers": [
+     {
+      "n": "What does Fatima want?",
+      "answer": "الفستان القصير الأحمر (the short, red one)",
+      "why_ar": "رفضت الطويل الأزرق لأنه كبير، وطلبت القصير الأحمر."
+     },
+     {
+      "n": "What does she get?",
+      "answer": "الفستان القصير الأحمر",
+      "why_ar": "الأم قالت All right."
+     },
+     {
+      "n": "What does Hasan want?",
+      "answer": "العربية الكبيرة الحمرا (the big, red car)",
+      "why_ar": "طلبها من أبوه."
+     },
+     {
+      "n": "What does he get?",
+      "answer": "اللعبة (this game)",
+      "why_ar": "الأب قال «What about this game?» وحسن قال «Oh, all right» — يعني خذا اللعبة بدل العربية."
+     },
+     {
+      "n": "What does Aisha want?",
+      "answer": "الصنادل البيضا (those nice, white sandals)",
+      "why_ar": "قالتها صريح."
+     },
+     {
+      "n": "What does Nisrin want?",
+      "answer": "الصنادل الحمرا (these red ones)",
+      "why_ar": "قالت البيضا صغار عليها، ونحب الحمر."
+     },
+     {
+      "n": "What do the girls get?",
+      "answer": "ما مذكورش صراحةً في النص",
+      "why_ar": "الحوار ما يقولش شنو خذا كل واحد بالضبط. أقرب قراية: نسرين تاخد الحمرا (قالت البيضا صغار عليها) وعائشة تبقى بالبيضا — بس هذا ترجيح مش نص."
+     }
+    ],
+    "why_ar": "نجاوبو من الحوار: فاطمة تبي الفستان القصير الأحمر، حسن يبي العربية الكبيرة الحمرا، عائشة الصنادل البيضا. علاش نفس النوع؟ لأن كل طلب فيه حجم ولون: short, red — والصورة هي اللي تأكد.",
+    "verify_note_ar": "سؤال «What do the girls get?» ما عندوش جواب صريح في النص — كتبنا «ما مذكورش صراحةً» وأقرب قراية.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 41,
+    "instruction": "Practice similar conversations. I want … / Can I have …? / It's too big / small / expensive.",
+    "answers_ar": "حوارات حرّة بنفس النمط. نماذج: I want that blue jacket. Can I have it? — It's too big for you. What about this black one? — Yes, please. / Can I have those white trainers? — They're too expensive.",
+    "audio_needed": false,
+    "why_ar": "نفس الحوار: I want… / Can I have…? والرفض بسببه: It's too big / too expensive. علاش too؟ لأنها تقول إن الحاجة زايدة على اللازم، مو مجرد «كبيرة»."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "Look!",
+    "printed_page": 39,
+    "lesson_code": "5.5",
+    "instruction": "Two adjectives: a long, blue dress / a short, red dress. Where is the colour adjective? What comes between the adjectives?",
+    "answers_ar": "صفة اللون تجي بعد صفة الحجم (long, blue). واللي يجي بيناتهم فاصلة (comma).",
+    "why_ar": "صفة اللون تجي بعد صفة الحجم: a long, blue dress. علاش؟ لأن الإنجليزي يرتب الصفات: الحجم أول وبعدها اللون، والصفة اللي بيناتهم فاصلة."
+   },
+   {
+    "exercise": "A",
+    "printed_page": 39,
+    "lesson_code": "5.5",
+    "instruction": "Put the words in the correct order to make questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Do you want that long, blue dress?",
+      "why_ar": "Do + you + want + that + صفة الحجم + صفة اللون + الاسم."
+     },
+     {
+      "n": 2,
+      "answer": "What about the short, red one?",
+      "why_ar": "What about + the + short, red + one."
+     },
+     {
+      "n": 3,
+      "answer": "Can I have the big, green car?",
+      "why_ar": "Can + I + have + the + big, green + car."
+     }
+    ],
+    "why_ar": "نرتبو الكلمات باش نصنعو سؤال: Do you want that long, blue dress? علاش الترتيب؟ لأن السؤال يبدا بـ Do، وبعدها you، وبعدها الفعل، وبعدها الحاجة بصفاتها (حجم بعدها لون)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 39,
+    "lesson_code": "5.5",
+    "instruction": "Write answers to the questions below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "No, thanks. It's too big.",
+      "why_ar": "نرفضو بلطف ونعطيو السبب: too + صفة."
+     },
+     {
+      "n": 2,
+      "answer": "Yes, please. / No, thanks. It's too small.",
+      "why_ar": "جواب على What about the short, red one? — نقبل ولا نرفض بسباب."
+     },
+     {
+      "n": 3,
+      "answer": "All right. / Yes, here you are. / No, it's too expensive.",
+      "why_ar": "جواب على Can I have the big, green car?"
+     }
+    ],
+    "why_ar": "نجاوبو على الطلب: No, thanks. It's too big. علاش No, thanks؟ لأن الرفض في المحل يكون مؤدب، وعلاش too big؟ لأنها تعطي السبب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l5-img1",
+    "path": "prep1/u5/images/prep1-u5-l5-cb-conv1.jpg",
+    "caption_ar": "الحوار الأول — فاطمة وأمها والفساتين (كتاب الحصة ص41)",
+    "w": 800,
+    "h": 572,
+    "bytes": 63624
+   },
+   {
+    "id": "prep1-u5-l5-img2",
+    "path": "prep1/u5/images/prep1-u5-l5-cb-conv2.jpg",
+    "caption_ar": "الحوار الثاني — حسن وأبوه والعربيات (كتاب الحصة ص41)",
+    "w": 800,
+    "h": 443,
+    "bytes": 49666
+   },
+   {
+    "id": "prep1-u5-l5-img3",
+    "path": "prep1/u5/images/prep1-u5-l5-cb-conv3.jpg",
+    "caption_ar": "الحوار الثالث — عائشة ونسرين والصنادل (كتاب الحصة ص41)",
+    "w": 800,
+    "h": 388,
+    "bytes": 41810
+   },
+   {
+    "id": "prep1-u5-l5-img4",
+    "path": "prep1/u5/images/prep1-u5-l5-cb-c-look.jpg",
+    "caption_ar": "تمرين C + صندوق Look! this/these/that/those (كتاب الحصة ص41)",
+    "w": 800,
+    "h": 368,
+    "bytes": 28059
+   },
+   {
+    "id": "prep1-u5-l5-img5",
+    "path": "prep1/u5/images/prep1-u5-l5-wb-look-a.jpg",
+    "caption_ar": "صندوق Look! (زوز صفات) وتمرين A (رتّب السؤال) (كتاب الواجب ص39)",
+    "w": 800,
+    "h": 582,
+    "bytes": 40383
+   },
+   {
+    "id": "prep1-u5-l5-img6",
+    "path": "prep1/u5/images/prep1-u5-l5-wb-b.jpg",
+    "caption_ar": "تمرين B — اكتب الأجوبة (كتاب الواجب ص39)",
+    "w": 800,
+    "h": 645,
+    "bytes": 31175
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "I want ___ red ones. (قريب مني)",
+    "options": [
+     "these",
+     "this",
+     "those"
+    ],
+    "answer": "these",
+    "why_ar": "ones جمع + قريب → these."
+   },
+   {
+    "q_en": "It's ___ expensive. (غالية هلبا)",
+    "options": [
+     "too",
+     "very much",
+     "much"
+    ],
+    "answer": "too",
+    "why_ar": "too + صفة = زيادة على اللازم."
+   },
+   {
+    "q_en": "a long, ___ dress",
+    "options": [
+     "blue",
+     "a blue",
+     "the blue"
+    ],
+    "answer": "blue",
+    "why_ar": "اللون بلا a/the بعد الصفة الأولى."
+   },
+   {
+    "q_en": "___ I have it, please?",
+    "options": [
+     "Can",
+     "Do",
+     "Am"
+    ],
+    "answer": "Can",
+    "why_ar": "الطلب بأدب: Can I have …?"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "الحوارات مطبوعة في الكتاب فالحل كامل، بس سؤال «What do the girls get?» ما عندوش جواب صريح (مكتوب في verify_note_ar).",
+    "ما فيهاش صوت رسمي — الحوارات الثلاثة مسجّلة في الأصل."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "course_book_answers — من قراءة ص41 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص39؛ الترتيب والفواصل متحققة من صندوق Look!."
+  ]
+ }
+}

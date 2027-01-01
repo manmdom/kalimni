@@ -1,0 +1,307 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.2 (It's raining!). المصدر: كتاب الحصة ص78، وكتاب الواجب ص75. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l2",
+  "order": 2,
+  "code": "10.2",
+  "title_en": "It's raining!",
+  "title_ar": "الدنيا بتمطر! — الجو والاقتراحات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 78,
+    "pdf_page": 80
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "74-75",
+    "pdf_page": 75
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتكلّم على الجو: It's sunny / windy / cloudy / raining / cold / hot",
+   "يقترح بـ Let's + فعل و I'd like to + فعل",
+   "يرفض اقتراح ويعلّل: Birds aren't very interesting. It's too cold.",
+   "يستعمل too + صفة (too cold) و very + صفة (very windy)"
+  ],
+  "vocabulary": [
+   {
+    "en": "raining",
+    "ar_ly": "بتمطر",
+    "ipa": "/ˈreɪnɪŋ/",
+    "example": "Look, it's raining.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "windy",
+    "ar_ly": "فيه ريح",
+    "ipa": "/ˈwɪndi/",
+    "example": "It's very windy today.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sunny",
+    "ar_ly": "مشمّس",
+    "ipa": "/ˈsʌni/",
+    "example": "It's very sunny today.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cloudy",
+    "ar_ly": "مغيّم",
+    "ipa": "/ˈklaʊdi/",
+    "example": "It's cloudy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cold",
+    "ar_ly": "بارد",
+    "ipa": "/kəʊld/",
+    "example": "it's too cold.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hot",
+    "ar_ly": "سخون",
+    "ipa": "/hɒt/",
+    "example": "It's too hot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wet",
+    "ar_ly": "مبلول",
+    "ipa": "/wet/",
+    "example": "I don't want to get wet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "interesting",
+    "ar_ly": "مفرّج / فيه حاجة تشدّ",
+    "ipa": "/ˈɪntrəstɪŋ/",
+    "example": "Birds aren't very interesting.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "decide",
+    "ar_ly": "يقرّر",
+    "ipa": "/dɪˈsaɪd/",
+    "example": "Decide what to do.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rain",
+    "ar_ly": "مطر",
+    "ipa": "/reɪn/",
+    "example": "in the rain",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الاقتراح بـ Let's",
+    "explain_ar": "Let's go to the African bird safari. — Let's + الفعل بلا to. معناها «خلّينا»."
+   },
+   {
+    "point": "I'd like to",
+    "explain_ar": "I'd like to go to the kite festival = نفسي نمشي لمهرجان الطيّارات. I'd = I would."
+   },
+   {
+    "point": "الرفض مع السبب",
+    "explain_ar": "Oh no. Birds aren't very interesting, and it's too cold. — نرفضو ونقولو علاش."
+   },
+   {
+    "point": "too و very",
+    "explain_ar": "very = هلبا (حاجة مليحة). too = أكثر من اللازم (حاجة ما تمشيش): too cold = بارد أكثر من اللازم."
+   },
+   {
+    "point": "What shall we do today?",
+    "explain_ar": "سؤال على الخطة: What shall we do today? — Let's …"
+   }
+  ],
+  "explain": [
+   {
+    "en": "What shall we do today?",
+    "ar_ly": "شنو نديرو اليوم؟",
+    "label_ar": "الحوار (ص78)"
+   },
+   {
+    "en": "Let's go to the African bird safari.",
+    "ar_ly": "خلّينا نمشيو لسفاري الطيور الأفريقية.",
+    "label_ar": "الحوار (ص78)"
+   },
+   {
+    "en": "Birds aren't very interesting, and it's too cold.",
+    "ar_ly": "الطيور ما فيهمش حاجة تفرّج هلبا، والجو بارد أكثر من اللازم.",
+    "label_ar": "الحوار (ص78)"
+   },
+   {
+    "en": "It's very windy today. I'd like to go to the kite festival.",
+    "ar_ly": "الجو فيه ريح هلبا اليوم. نفسي نمشي لمهرجان الطيّارات.",
+    "label_ar": "الحوار (ص78)"
+   },
+   {
+    "en": "Oh no! Look, it's raining. I don't want to go to the kite festival in the rain.",
+    "ar_ly": "لا لا! شوف، الدنيا بتمطر. ما نبيش نمشي للمهرجان في المطر.",
+    "label_ar": "الحوار (ص78)"
+   },
+   {
+    "en": "It's very sunny today. Let's go to the beach.",
+    "ar_ly": "الجو مشمش هلبا اليوم. خلّينا نمشيو للبحر.",
+    "label_ar": "فقاعة المثال (ص78)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 78,
+    "instruction": "Listen and follow the conversation.",
+    "answers_ar": "الحوار مطبوع كامل في الصفحة، وما فيهوش فراغات: Jack يقترح معرض الديناصورات، Lucy تقترح سفاري الطيور، بعدها مهرجان الطيّارات، وفي الآخر المطر يخلّيهم يمشيو لمعرض الديناصورات.",
+    "why_ar": "الحوار مطبوع كامل: جاك يقترح الديناصورات، لوسي الطيور، وبعدها مهرجان الطيّارات، والمطر يغيّر القرار. علاش المطر غيّر القرار؟ لأن مهرجان الطيّارات يحتاج جو بلا مطر.",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي مش متوفر معانا. الحوار مطبوع كامل في نفس الصفحة، فما فيهوش تخمين."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 78,
+    "instruction": "Talk about the weather with a partner. Decide what to do.",
+    "answers_ar": "تدريب حرّ بالنموذج: It's very sunny today. — Let's go to the beach. · It's raining. — Let's stay at home. · It's very windy. — Let's go to the kite festival.",
+    "why_ar": "نحكيو على الطقس ونقرّرو: It's raining. — Let's stay at home. علاش Let's؟ لأنها اقتراح، وعلاش القرار يتبع الطقس؟ لأن كل نشاط يحتاج جو مناسب.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 75,
+    "lesson_code": "10.2",
+    "instruction": "Which sentences are true? Which are false? Write T or F. (CB page 78)",
+    "answers_ar": "1 F · 2 F · 3 F · 4 T",
+    "why_ar": "T/F على حوار 10.2: نرجعو للحوار. علاش؟ لأن الحكم يجي من الكلام، مو من الذاكرة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 75,
+    "lesson_code": "10.2",
+    "instruction": "Correct the false sentences.",
+    "answers_ar": "1 Lucy wants to go to the bird safari. · 2 Jack thinks birds aren't interesting. · 3 Windy days are good for flying kites. (ولا: Rainy days are not good for flying kites.)",
+    "why_ar": "نصححو الجمل الغلط: Lucy wants to go to the bird safari. علاش؟ لأن لوسي هي اللي اقترحت الطيور، وجاك قال ما يهمّوهش.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 75,
+    "lesson_code": "10.2",
+    "instruction": "Answer the questions.",
+    "answers_ar": "1 و 2 جواب حرّ: مثال — On sunny afternoons I play football outside. · On windy Fridays I fly my kite.",
+    "why_ar": "نجاوبو على أسئلتنا: On sunny afternoons I play football. علاش on؟ لأن on تجي مع الأيام والوصف اللي معاها.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l2-img1",
+    "path": "prep1/u10/images/prep1-u10-l2-cb-a.jpg",
+    "caption_ar": "تمرين A — الحوار: Jack و Lucy يقرّرو وين يمشيو (كتاب الحصة ص78)",
+    "w": 800,
+    "h": 1040,
+    "bytes": 123743
+   },
+   {
+    "id": "prep1-u10-l2-img2",
+    "path": "prep1/u10/images/prep1-u10-l2-cb-b.jpg",
+    "caption_ar": "تمرين B — نتكلّمو على الجو ونقرّرو وين نمشيو (كتاب الحصة ص78)",
+    "w": 800,
+    "h": 274,
+    "bytes": 24510
+   },
+   {
+    "id": "prep1-u10-l2-img3",
+    "path": "prep1/u10/images/prep1-u10-l2-wb-a.jpg",
+    "caption_ar": "تمرين A — صح ولا غلط T / F على الحوار (كتاب الواجب ص75)",
+    "w": 800,
+    "h": 285,
+    "bytes": 24675
+   },
+   {
+    "id": "prep1-u10-l2-img4",
+    "path": "prep1/u10/images/prep1-u10-l2-wb-bc.jpg",
+    "caption_ar": "تمرين B و C — نصلّحو الجمل الغلط ونجاوبو على الأسئلة (كتاب الواجب ص75)",
+    "w": 800,
+    "h": 829,
+    "bytes": 37150
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Birds aren't very interesting.",
+    "options": "Jack قالها|Lucy قالتها|المدرس قالها",
+    "answer": "Jack قالها",
+    "why_ar": "Jack هو اللي رفض سفاري الطيور."
+   },
+   {
+    "q_en": "It's ___ cold, so Jack doesn't want to go out.",
+    "options": "very|too|much",
+    "answer": "too",
+    "why_ar": "too + صفة = أكثر من اللازم."
+   },
+   {
+    "q_en": "Let's ___ to the dinosaur exhibition.",
+    "options": "going|go|to go",
+    "answer": "go",
+    "why_ar": "بعد Let's الفعل بلا to وبلا ing."
+   },
+   {
+    "q_en": "___ shall we do today?",
+    "options": "What|Where|Who",
+    "answer": "What",
+    "why_ar": "نسألو على الفعل بـ What."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.2 CB A وWB A/B — تمرين سماع بلا صوت رسمي؛ الحل من الحوار المطبوع في ص78 نفسه."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص78 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص75.",
+   "سؤال 3 في WB A يُقبل فيه الوجهين (Windy days are good… / Rainy days are not good…)."
+  ],
+  "lesson_id": "prep1-u10-l2"
+ }
+}

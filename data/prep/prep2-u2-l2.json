@@ -1,0 +1,453 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.2 (The Months of the Year). المصدر: كتاب الحصة 21، وكتاب الواجب 15–16. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l2",
+  "order": 2,
+  "code": "2.2",
+  "title_en": "The Months of the Year",
+  "title_ar": "شهور السنة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 21,
+    "pdf_page": 22,
+    "page_range_ar": "21"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 15,
+    "pdf_page": 16,
+    "page_range_ar": "15–16"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الشهور الاثناش بالترتيب وبالنطق الصح",
+   "يقرا شعر على الشهور ويفهم معناه",
+   "يوصف جو إنجلترا في كل شهر من جدول: It rains in April. / It is sunny in June.",
+   "يسأل ويجاوب على الجو في ليبيا بـ It is usually hot. / It often rains."
+  ],
+  "vocabulary": [
+   {
+    "en": "month",
+    "ar_ly": "شهر",
+    "ipa": "/mʌnθ/",
+    "example": "There are twelve months in a year.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "January",
+    "ar_ly": "يناير",
+    "ipa": "/ˈdʒænjuəri/",
+    "example": "January is the first month.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "February",
+    "ar_ly": "فبراير",
+    "ipa": "/ˈfebruəri/",
+    "example": "February is the shortest month.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "March",
+    "ar_ly": "مارس",
+    "ipa": "/mɑːtʃ/",
+    "example": "It is windy in March.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "April",
+    "ar_ly": "أبريل",
+    "ipa": "/ˈeɪprəl/",
+    "example": "It rains in April.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "May",
+    "ar_ly": "مايو",
+    "ipa": "/meɪ/",
+    "example": "May is the month when we all have fun.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "June",
+    "ar_ly": "يونيو",
+    "ipa": "/dʒuːn/",
+    "example": "In June it is very hot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "July",
+    "ar_ly": "يوليو",
+    "ipa": "/dʒʊˈlaɪ/",
+    "example": "July is the hottest month in England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "August",
+    "ar_ly": "أغسطس",
+    "ipa": "/ˈɔːɡəst/",
+    "example": "July and August are the worst of the lot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "September",
+    "ar_ly": "سبتمبر",
+    "ipa": "/sepˈtembə/",
+    "example": "September is getting cooler again.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "October",
+    "ar_ly": "أكتوبر",
+    "ipa": "/ɒkˈtəʊbə/",
+    "example": "It is cloudy in October.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "November",
+    "ar_ly": "نوفمبر",
+    "ipa": "/nəʊˈvembə/",
+    "example": "In Libya it rains in November.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "December",
+    "ar_ly": "ديسمبر",
+    "ipa": "/dɪˈsembə/",
+    "example": "Here comes the rain in December.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "forecast",
+    "ar_ly": "نشرة الجو",
+    "ipa": "/ˈfɔːkɑːst/",
+    "example": "Here is the weather forecast for tomorrow.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "temperature",
+    "ar_ly": "درجة الحرارة",
+    "ipa": "/ˈtemprətʃə/",
+    "example": "The temperature will be 18 degrees.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أسماء الشهور بحرف كبير",
+    "explain_ar": "أسماء الشهور تبدا بحرف كبير دايماً، حتى في وسط الجملة: April, July, December. ونفس الشي أيام الأسبوع: Saturday, Sunday."
+   },
+   {
+    "point": "It rains in + شهر",
+    "explain_ar": "على الجو في شهر معيّن: It rains in April (ياخذ in مش on). و It is sunny in June. وإذا حبّينا نقولو متى بالضبط: In April it rains. (الوقت يجي في الأول ولا في الآخر)."
+   },
+   {
+    "point": "will / won't للمستقبل",
+    "explain_ar": "التوقّع في المستقبل: It will be cloudy. / It will rain tomorrow. والنفي: It won't rain = It will not rain. و will ما تاخذش -s مع he/she/it."
+   },
+   {
+    "point": "الفواصل في القائمة",
+    "explain_ar": "لما نعدّو حوايج في قائمة نحطو فاصلة بينهم، و and قبل الأخير بلا فاصلة: April, May, July and December."
+   }
+  ],
+  "explain": [
+   {
+    "en": "January, February, the weather's cold, / But in March and April, ice cream is sold.",
+    "ar_ly": "يناير وفبراير الجو بارد، لكن في مارس وأبريل يبيعو المثلجات (الآيس كريم). الكتاب يسأل: Which country is this? — الشعر على ليبيا مش على إنجلترا.",
+    "label_ar": "الشعر ص21 — البيت الأول"
+   },
+   {
+    "en": "May is the month when we all have fun – / We can swim and play out in the sun.",
+    "ar_ly": "مايو هو الشهر اللي نلعبو فيه كامل — نعومو ونلعبو برّا في الشمس.",
+    "label_ar": "الشعر ص21 — البيت الثاني"
+   },
+   {
+    "en": "In June, of course, it's very hot, / July and August – the worst of the lot.",
+    "ar_ly": "في يونيو الجو حرّ هلبا، ويوليو وأغسطس أسوأ الشهور فيهم الكل (worst = الأسوأ).",
+    "label_ar": "الشعر ص21 — البيت الثالث"
+   },
+   {
+    "en": "September, October, getting cooler again. / November, December, here comes the rain.",
+    "ar_ly": "سبتمبر وأكتوبر الجو يبدا يعتدل، وفي نوفمبر وديسمبر يبدا المطر.",
+    "label_ar": "الشعر ص21 — البيت الرابع"
+   },
+   {
+    "en": "England weather table: January 3°c, February 5°c, March 9°c, April 12°c, May 15°c, June 23°c, July 26°c, August 25°c, September 15°c, October 8°c, November 8°c, December 5°c.",
+    "ar_ly": "الجدول يوري جو إنجلترا في الشهور: أبرد شهر يناير (3 درجات) وأحرّ شهر يوليو (26 درجة). الرموز تحت الجدول: sunny مشمس، cloudy مغيّم، rain مطر، windy ريح، snow ثلج.",
+    "label_ar": "جدول إنجلترا ص21"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 21,
+    "audio_needed": true,
+    "instruction": "Listen and repeat the names of the months. (Audio track 13)",
+    "answers_ar": "المقطع 13. الشهور بالترتيب: January, February, March, April, May, June, July, August, September, October, November, December.",
+    "why_ar": "الشهور حفظ بالترتيب، من January لـ December. علاش الترتيب؟ لأن التاريخ يمشي على تسلسل السنة، ولو ما عرفتش الترتيب ما تقدرش تقرا تاريخ."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 21,
+    "audio_needed": true,
+    "instruction": "Listen and read. Learn the poem. Which country is this? (Audio track 14)",
+    "answers_ar": "المقطع 14. الجواب: ليبيا. الشعر يحكي على بلد فيه المثلجات في مارس وأبريل والشمس في مايو، وهذا ما يصيرش في إنجلترا (كتاب المعلم ص38 يقول الشعر على ليبيا). ونص الشعر كامل في explain.",
+    "why_ar": "القصيدة توصف بلد فيه مثلجات في مارس وأبريل وشمس في مايو. علاش ليبيا؟ لأن الطقس هذا ما يصيرش في إنجلترا، فالبلد لازم يكون دافي في الربيع."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 21,
+    "audio_needed": false,
+    "instruction": "Look at the table and answer questions about England. 1 When does it snow? 2 When is it cloudy? 3 When is it windy? 4 Which is the coldest month? 5 Which is the hottest month?",
+    "answers_ar": "1 It snows in January and February. 2 It is cloudy in October. 3 It is windy in March and September. 4 The coldest month is January. 5 The hottest month is July.",
+    "why_ar": "كل جواب من الجدول: دوّر على الشهر اللي فيه الكلمة (snow، cloudy، windy). وسؤال coldest/hottest ياخذ أقل وأكثر درجة، مش أول شهر في الجدول."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 21,
+    "audio_needed": false,
+    "instruction": "Research and present: your favourite season.",
+    "answers_ar": "مشروع مفتوح: كل طالب يختار فصله المفضّل ويحكي علاش، ويقلّب على صور ومعلومات عليه. مافيش جواب كتابي.",
+    "why_ar": "مشروع: تختار فصلك المفضّل وتعلّل علاش. ما فيه جواب ثابت، والتقييم على السبب."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 21,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 15 and 16 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين A إلى D محلولين تحت في workbook_answers على صفحات 15 و 16.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين A–D ص15–16، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 15,
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Make sentences about the weather in Libya. Use words from each box.",
+    "why_ar": "تجمع من كل صندوق كلمة: It + ظرف + فعل (rains)، ولا It is + ظرف + صفة (sunny). القاعدة: الصفة تحتاج is، والفعل ما يحتاجش.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It usually rains in January.",
+      "why_ar": "It + usually + rains."
+     },
+     {
+      "n": 2,
+      "answer": "It is often sunny in July.",
+      "why_ar": "It is + often + sunny (صفة، فنجيبو is)."
+     },
+     {
+      "n": 3,
+      "answer": "It is sometimes cloudy in December.",
+      "why_ar": "نفس الشكل: is + sometimes + صفة."
+     }
+    ],
+    "verify_note_ar": "أجوبة ممكنة؛ التمرين مفتوح والطالب يبني جمعه هو من الصناديق."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 15,
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Write three sentences about the weather in Libya.",
+    "why_ar": "ثلاث جمل على طقس ليبيا، وكل وحدة بظرف مختلف (usually، often، sometimes). نفس القاعدة من التمرين اللي قبلو.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It is usually hot.",
+      "why_ar": "جواب من كتاب المعلم ص40."
+     },
+     {
+      "n": 2,
+      "answer": "It is often sunny.",
+      "why_ar": "جواب من كتاب المعلم ص40."
+     },
+     {
+      "n": 3,
+      "answer": "It is sometimes windy.",
+      "why_ar": "جواب من كتاب المعلم ص40."
+     }
+    ]
+   },
+   {
+    "exercise": "C",
+    "printed_page": 15,
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Now read the weather forecast on page 21 of your Course Book again and answer these questions about the weather in London tomorrow. 1 Will it be dry tomorrow morning? 2 Will it rain tomorrow afternoon? 3 Will it be warm tomorrow evening? 4 What will the temperature be tomorrow afternoon?",
+    "why_ar": "الجواب من النشرة: الصباح cloudy with rain، فما هوش dry. يعني تقرا النشرة وتقارنها بالسؤال، والجواب No لأن الوصف مختلف.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "No. Tomorrow morning it will be cloudy with some rain.",
+      "why_ar": "النشرة تقول cloudy with some rain in the morning، فما هوش dry."
+     },
+     {
+      "n": 2,
+      "answer": "No. It will be dry and sunny tomorrow afternoon.",
+      "why_ar": "بعد الظهر ينشف ويولي مشمس."
+     },
+     {
+      "n": 3,
+      "answer": "No. Tomorrow evening it will be cool.",
+      "why_ar": "It will be cooler in the evening."
+     },
+     {
+      "n": 4,
+      "answer": "The temperature will be 18 degrees tomorrow afternoon.",
+      "why_ar": "نفس الحرارة المذكورة في النشرة: 18 درجة."
+     }
+    ],
+    "verify_note_ar": "الكتاب يحيل لصفحة 21 من كتاب الحصة، والنشرة فعلاً في ص20 (الفرق وحدة في ترقيم الطبعة). الأسئلة محلولة من نص النشرة ص20."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 16,
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Write two sentences about the weather in your town at the weekend and about what you will or won't do.",
+    "why_ar": "جملتين: وحدة على الطقس ووحدة على اللي ح تعملو، وبينهم so. علاش so؟ لأنها تربط السبب بالنتيجة (الجو مشمس، فح نمشي للبحر).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "On Friday it will be sunny, so I will go to the beach.",
+      "why_ar": "جواب ممكن على نمط المثال في الصفحة."
+     },
+     {
+      "n": 2,
+      "answer": "On Saturday it will be windy, so I won't go fishing.",
+      "why_ar": "won't = will not، ونفس ترتيب المثال: On Thursday it will be windy, so I won't go to the park."
+     }
+    ],
+    "verify_note_ar": "التمرين مفتوح؛ الجوابين على نمط المثال المطبوع في الصفحة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 16,
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Write sentences about something you did … last night, last Friday, last year.",
+    "why_ar": "هنا الماضي: last night و last Friday يقولولك الزمن، فالفعل في الماضي (started، met). نفس قاعدة درس ١.١.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I started reading my new book last night.",
+      "why_ar": "جواب من كتاب المعلم ص40."
+     },
+     {
+      "n": 2,
+      "answer": "Last Friday I met my friends after going to the mosque.",
+      "why_ar": "جواب من كتاب المعلم ص40، والوقت في الأول."
+     },
+     {
+      "n": 3,
+      "answer": "We went on holiday to the UK last year.",
+      "why_ar": "جواب من كتاب المعلم ص40."
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l2-img1",
+    "path": "prep2/u2/images/prep2-u2-l2-cb-poem.jpg",
+    "caption_ar": "شعر الشهور الاثناش (كتاب الحصة ص21)",
+    "w": 800,
+    "h": 313,
+    "bytes": 29848
+   },
+   {
+    "id": "prep2-u2-l2-img2",
+    "path": "prep2/u2/images/prep2-u2-l2-cb-months-chart.jpg",
+    "caption_ar": "جدول جو إنجلترا في الشهور الاثناش + رموز الجو (كتاب الحصة ص21)",
+    "w": 800,
+    "h": 725,
+    "bytes": 75084
+   },
+   {
+    "id": "prep2-u2-l2-img3",
+    "path": "prep2/u2/images/prep2-u2-l2-cb-punctuation.jpg",
+    "caption_ar": "صندوق Punctuation: أسماء الشهور بحرف كبير (كتاب الحصة ص21)",
+    "w": 800,
+    "h": 165,
+    "bytes": 10977
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس فيه شعر (poem) بس مش نص قراءة طويل. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Which month comes after March?",
+    "options": [
+     "April",
+     "May",
+     "February"
+    ],
+    "answer": "April",
+    "why_ar": "الترتيب: March ثم April."
+   },
+   {
+    "q_en": "It ___ in April.",
+    "options": [
+     "rains",
+     "rain",
+     "raining"
+    ],
+    "answer": "rains",
+    "why_ar": "مع It الفعل ياخذ -s: It rains in April."
+   },
+   {
+    "q_en": "In England, which is the hottest month?",
+    "options": [
+     "July",
+     "January",
+     "December"
+    ],
+    "answer": "July",
+    "why_ar": "الجدول يوري يوليو 26 درجة، وهي الأعلى."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

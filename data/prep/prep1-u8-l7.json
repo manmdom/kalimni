@@ -1,0 +1,320 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.7 (Helping at home). المصدر: كتاب الحصة ص67، وكتاب الواجب ص63. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   65
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l7",
+  "order": 7,
+  "code": "8.7",
+  "title_en": "Helping at home",
+  "title_ar": "نعاونو في البيت — ظروف التكرار",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 67,
+    "pdf_page": 69
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "63-64",
+    "pdf_page": [
+     63,
+     64
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي شغل البيت: make lunch, tidy the bedroom, sweep the floor, clean the kitchen, water the plants, wash the dishes, answer the telephone, look after the baby",
+   "يستعمل ظروف التكرار: always, often, sometimes, hardly ever, never",
+   "يحطّ الظرف قبل الفعل العادي: I often look after the baby",
+   "يفرّق بين tidy و clean كصفة وكفعل"
+  ],
+  "vocabulary": [
+   {
+    "en": "tidy",
+    "ar_ly": "يرتّب",
+    "ipa": "/ˈtaɪdi/",
+    "example": "Tidy your bedroom.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sweep",
+    "ar_ly": "يكنس",
+    "ipa": "/swiːp/",
+    "example": "Sweep the floor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clean",
+    "ar_ly": "ينظّف",
+    "ipa": "/kliːn/",
+    "example": "Clean the kitchen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "water",
+    "ar_ly": "يسقي",
+    "ipa": "/ˈwɔːtə/",
+    "example": "Water the plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wash the dishes",
+    "ar_ly": "يغسل الصحون",
+    "ipa": "/wɒʃ ðə ˈdɪʃɪz/",
+    "example": "I wash the dishes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "look after",
+    "ar_ly": "يعتني بـ",
+    "ipa": "/lʊk ˈɑːftə/",
+    "example": "Look after the baby.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "always",
+    "ar_ly": "دايماً",
+    "ipa": "/ˈɔːlweɪz/",
+    "example": "She always helps.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "often",
+    "ar_ly": "غالباً / هلبا مرات",
+    "ipa": "/ˈɒfn/",
+    "example": "I often make lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sometimes",
+    "ar_ly": "بعض المرات",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "example": "Sometimes I sweep the floor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hardly ever",
+    "ar_ly": "تقريباً عمرو ما",
+    "ipa": "/ˈhɑːdli ˈevə/",
+    "example": "He hardly ever washes the dishes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "never",
+    "ar_ly": "عمرو ما",
+    "ipa": "/ˈnevə/",
+    "example": "I never make lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "ترتيب الظرف",
+    "explain_ar": "الظرف يجي قبل الفعل العادي: I often look after the baby. وبعد فعل الكون: She is always late."
+   },
+   {
+    "point": "السلم من الأكثر للأقل",
+    "explain_ar": "always ← often ← sometimes ← hardly ever ← never."
+   },
+   {
+    "point": "tidy و clean",
+    "explain_ar": "كفعل: tidy the bedroom / clean the kitchen. وكصفة: a tidy room / a clean kitchen."
+   },
+   {
+    "point": "الفعل + المفعول",
+    "explain_ar": "make lunch، answer the telephone، wash the dishes — الفعل مع الحاجة اللي يتعلّق بيها."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I often look after the baby, but I never make lunch.",
+    "ar_ly": "أنا غالباً نعتني بالبيبي، بس عمري ما نعمل الغدا.",
+    "label_ar": "جملة مطبوعة في الكتاب (ص67)"
+   },
+   {
+    "en": "sweep the floor / water the plants / answer the telephone",
+    "ar_ly": "اكنس الأرض / اسقي الزرع / ردّ على التلفون",
+    "label_ar": "من صور الدرس (ص67)"
+   },
+   {
+    "en": "a tidy room / a clean kitchen",
+    "ar_ly": "غرفة مرتّبة / مطبخ نظيف",
+    "label_ar": "صندوق Look! (كتاب الواجب ص63)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 67,
+    "instruction": "Look at the pictures. Say what they are doing.",
+    "answers_ar": "الصور الثمانية: make lunch · tidy the bedroom · sweep the floor · clean the kitchen · water the plants · wash the dishes · answer the telephone · look after the baby.",
+    "why_ar": "الأفعال: make lunch، tidy the bedroom، sweep the floor، water the plants، wash the dishes، answer the telephone، look after the baby. علاش كل فعل مع غرضو؟ لأن شغل الدار عندو أفعال ثابتة، وكل فعل ياخذ غرضو.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 67,
+    "instruction": "Look and say.",
+    "answers_ar": "مثال الكتاب: I often look after the baby, but I never make lunch. والطالب يبني جمل مثلها بظروف التكرار.",
+    "why_ar": "نبنيو جمل بظروف التكرار: I often look after the baby, but I never make lunch. علاش often وnever؟ لأنها تقول قداش نديرو الشغل، ومكانها قبل الفعل — زي ما خذينا في 2.6.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 63,
+    "lesson_code": "8.7",
+    "instruction": "Choose the best verbs to make phrases.",
+    "answers_ar": "1 sweep the floor · 2 tidy your bedroom · 3 wash the dishes · 4 answer the telephone · 5 water the plants · 6 clean the kitchen · 7 look after the baby · 8 make lunch.",
+    "why_ar": "نختارو الفعل الصح: sweep the floor، wash the dishes. علاش؟ لأن كل غرض عندو فعل واحد اللي يجي معاه في العادة.",
+    "audio_needed": false,
+    "verify_note_ar": "الكتاب مطبوع فيه «telephone» بلا the في بند 4؛ كتبنا الصيغة القياسية answer the telephone."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 64,
+    "lesson_code": "8.7",
+    "instruction": "Which verbs go with these words?",
+    "answers_ar": "clothes → wash · the house → clean · questions → answer · your hands → wash · your sister → look after · your desk → tidy.",
+    "why_ar": "نوصّلو الأفعال بالكلمات: clothes ← wash، questions ← answer. علاش؟ لأن نفس الفعل يخدم مع أكثر من غرض، بشرط يناسب المعنى.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 64,
+    "lesson_code": "8.7",
+    "instruction": "How often do you do these things?",
+    "answers_ar": "جدول فيه 5 صور: tidy the bedroom، make lunch، wash the dishes، answer the telephone، water the plants — والطالب يأشّر always/often/sometimes/hardly ever/never.",
+    "why_ar": "نأشّرو قداش نديرو كل شغل: always، often، sometimes، hardly ever، never. علاش خمسة؟ لأن التكرار درجات، مو نعم ولا لا.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l7-img1",
+    "path": "prep1/u8/images/prep1-u8-l7-cb-a.jpg",
+    "caption_ar": "تمرين A — 8 صور لشغل البيت (كتاب الحصة ص67)",
+    "w": 800,
+    "h": 1129,
+    "bytes": 135933
+   },
+   {
+    "id": "prep1-u8-l7-img2",
+    "path": "prep1/u8/images/prep1-u8-l7-cb-b.jpg",
+    "caption_ar": "تمرين B — ظروف التكرار (كتاب الحصة ص67)",
+    "w": 800,
+    "h": 668,
+    "bytes": 88142
+   },
+   {
+    "id": "prep1-u8-l7-img3",
+    "path": "prep1/u8/images/prep1-u8-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — اختار الفعل الصح (كتاب الواجب ص63)",
+    "w": 800,
+    "h": 539,
+    "bytes": 29078
+   },
+   {
+    "id": "prep1-u8-l7-img4",
+    "path": "prep1/u8/images/prep1-u8-l7-wb-b.jpg",
+    "caption_ar": "تمرين B و Look! — tidy و clean (كتاب الواجب ص63)",
+    "w": 800,
+    "h": 847,
+    "bytes": 63573
+   },
+   {
+    "id": "prep1-u8-l7-img5",
+    "path": "prep1/u8/images/prep1-u8-l7-wb-c.jpg",
+    "caption_ar": "تمرين C — جدول التكرار (كتاب الواجب ص63)",
+    "w": 800,
+    "h": 643,
+    "bytes": 77106
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "I ___ make lunch. I don't know how to cook.",
+    "options": [
+     "never",
+     "always",
+     "often"
+    ],
+    "answer": "never",
+    "why_ar": "اللي ما يعرفش يطبخ عمرو ما يعمل غدا."
+   },
+   {
+    "q_en": "She ___ helps her mother. Every day!",
+    "options": [
+     "always",
+     "sometimes",
+     "never"
+    ],
+    "answer": "always",
+    "why_ar": "كل يوم = دايماً."
+   },
+   {
+    "q_en": "___ the plants, please.",
+    "options": [
+     "Water",
+     "Wash",
+     "Sweep"
+    ],
+    "answer": "Water",
+    "why_ar": "الزرع يتسقى."
+   },
+   {
+    "q_en": "a ___ kitchen",
+    "options": [
+     "clean",
+     "sweep",
+     "wash"
+    ],
+    "answer": "clean",
+    "why_ar": "قبل الاسم نستعملو الصفة clean."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.7 WB C — الجدول جواب شخصي للطالب، ما انحلّش بجواب ثابت."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص67 كصورة (1 يناير 2027).",
+   "workbook_answers — ص63."
+  ]
+ }
+}

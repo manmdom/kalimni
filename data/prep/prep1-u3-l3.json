@@ -1,0 +1,296 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.3 (Can I have a cake?). المصدر: كتاب الحصة ص23، وكتاب الواجب ص22. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l3",
+  "order": 3,
+  "code": "3.3",
+  "title_en": "Can I have a cake?",
+  "title_ar": "نقدر ناخذ كيكة؟ — الشراء والبنس",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 23,
+    "pdf_page": 25
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 22,
+    "pdf_page": 22
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يعرف فلوس بريطانيا: penny / pence / pound",
+   "يشتري بحوار: Can I have …, please. — Here you are.",
+   "يسأل How much are …? ويجاوب They're … pence",
+   "يحسب كم يدفع في الآخر"
+  ],
+  "vocabulary": [
+   {
+    "en": "penny / pence",
+    "ar_ly": "بنس (فلوس بريطانيا)",
+    "ipa": "/ˈpeni/ /pens/",
+    "example": "They're eighty pence each.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pound",
+    "ar_ly": "جنيه إسترليني",
+    "ipa": "/paʊnd/",
+    "example": "1 pound = 100 pence",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bun",
+    "ar_ly": "كعكة صغيرة / خبزة حلوة",
+    "ipa": "/bʌn/",
+    "example": "How much are these buns?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Can I have …?",
+    "ar_ly": "نقدر ناخذ …؟",
+    "ipa": "/kən aɪ hæv/",
+    "example": "Can I have a chocolate bar and two apples, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Here you are.",
+    "ar_ly": "خوذ / هاك",
+    "ipa": "/hɪə juː ɑː/",
+    "example": "Here you are. That's …",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الفلوس البريطانية",
+    "explain_ar": "1 penny (بنس واحد)، 2 pence، 5 pence، 10 pence، 20 pence، 50 pence، و 1 pound = 100 pence. الاختصار: 40p = forty pence."
+   },
+   {
+    "point": "Can I have …? / Here you are.",
+    "explain_ar": "لما تشري: Can I have a chocolate bar and two apples, please. — Here you are. (خوذ). ونسألو على الثمن: How much are the buns? — They're eighty pence each."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Lucy: How much are these buns? — Shopkeeper: They're eighty pence each. / And what about the cakes? — They're ninety pence. / How much are the chocolate bars? — They're forty pence. / And the apples? — They're thirty pence. / Can I have a chocolate bar and two apples, please. — Here you are. That's …",
+    "ar_ly": "لوسي: بقدّاش هالكعكات؟ — البياع: ثمانين بنس الوحدة. / والكيك؟ — تسعين بنس. / والشوكولاتة؟ — أربعين بنس. / والتفاح؟ — ثلاثين بنس. / ناخذ شوكولاتة وتفاحتين، لو سمحت. — خوذ. المجموع …",
+    "label_ar": "نص مطبوع في الكتاب (حوار الدكان)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 23,
+    "instruction": "Look at the British coins and say the words.",
+    "answers_ar": "القطع: 1 penny، 2 pence، 5 pence، 10 pence، 20 pence، 50 pence، و 1 pound = 100 pence.",
+    "audio_needed": true,
+    "why_ar": "الفلوس البريطانية: 1 penny للوحدة، وبعدها pence للجمع (2 pence). و1 pound = 100 pence. علاش pence مش pennies؟ لأن pence هي اللي تنكتب على القطع وتستعمل في الأسعار."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 23,
+    "instruction": "Listen and follow. How much does Lucy pay?",
+    "answers_ar": "الحوار كامل: buns 80p، cakes 90p، chocolate bars 40p، apples 30p. لوسي خذت شوكولاتة وتفاحتين: 40 + 30 + 30 = 100 pence = 1 pound. يعني تدفع pound واحد (100 pence).",
+    "why_ar": "الحساب: شوكولاتة 40p + تفاحة 30p + تفاحة 30p = 100p = pound واحد. علاش جمعنا؟ لأن لوسي خذت ثلاث حوايج، والثمن الكلي مجموعهم.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 23,
+    "instruction": "Match the prices to the items.",
+    "answers": [
+     {
+      "price": "40p",
+      "answer": "الشوكولاتة (chocolate bars)",
+      "why_ar": "من الحوار: They're forty pence."
+     },
+     {
+      "price": "90p",
+      "answer": "الكيك (cakes)",
+      "why_ar": "من الحوار: They're ninety pence."
+     },
+     {
+      "price": "30p",
+      "answer": "التفاح (apples)",
+      "why_ar": "من الحوار: They're thirty pence."
+     },
+     {
+      "price": "80p",
+      "answer": "الكعكات (buns)",
+      "why_ar": "من الحوار: They're eighty pence each."
+     }
+    ],
+    "why_ar": "نوصلو كل ثمن بالحاجة اللي تعنيه من الحوار: 90p الكيك، 80p الكعكات، 40p الشوكولاتة، 30p التفاح. علاش من الحوار؟ لأن الأثمان انقالت في الكلام، مش مكتوبة تحت الصور."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 23,
+    "instruction": "Have similar conversations in pairs.",
+    "answers_ar": "تمرين كلام: الطالب يبدّل الأشياء والأثمان. نموذج: Can I have two buns, please. — Here you are. That's 160 pence (a pound sixty).",
+    "audio_needed": false,
+    "why_ar": "الطلب المؤدب: Can I have + الحاجة + please? والبيّاع يجاوب Here you are. علاش نقولو Can I؟ لأنها ألطف من I want، وفي المحل نستعملوها دايماً."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 22,
+    "lesson_code": "3.3",
+    "instruction": "Which vowel sound is different in each group?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "apple",
+      "why_ar": "apple فيها /æ/، والباقي (bun, hundred, number) فيها /ʌ/."
+     },
+     {
+      "n": 2,
+      "answer": "green",
+      "why_ar": "green فيها /iː/ طويلة، والباقي (pence, twenty, television) فيهم /e/."
+     },
+     {
+      "n": 3,
+      "answer": "camera",
+      "why_ar": "eight و cake و player فيهم /eɪ/، وcamera فيها /æ/."
+     },
+     {
+      "n": 4,
+      "answer": "sixty",
+      "why_ar": "sixty فيها /ɪ/ قصيرة، والباقي (bike, nine, five) فيهم /aɪ/."
+     },
+     {
+      "n": 5,
+      "answer": "forty",
+      "why_ar": "forty فيها /ɔː/، والباقي (chocolate, shop, watch) فيهم /ɒ/."
+     },
+     {
+      "n": 6,
+      "answer": "one",
+      "why_ar": "one فيها /ʌ/، والباقي (two, blue, computer) فيهم /uː/."
+     }
+    ],
+    "why_ar": "كل مجموعة فيها ثلاث كلمات، ووحدة منهم تنطق بصوت مختلف. نقرا الكلمات بصوت عالي وندوّر على اللي تختلف. علاش؟ لأن التمرين على الأصوات مش على المعنى، والنطق يجي بالسمع والتكرار."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 22,
+    "lesson_code": "3.3",
+    "instruction": "Listen and write the prices.",
+    "answers_ar": "أربع قطع ملابس (blue trousers, red trousers, green shirt, blue shirt) وفي كارتون فاضي لكل واحدة. التمرين سماع: الأثمان تتكتب من الصوت. ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "audio_needed": true,
+    "why_ar": "سماع: الأثمان تتكتب من الصوت. علاش ما نخمّنوش؟ لأن الأسعار ما هي مكتوبة في الصفحة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l3-img1",
+    "path": "prep1/u3/images/prep1-u3-l3-cb-a.jpg",
+    "caption_ar": "تمرين A — القطع النقدية البريطانية (كتاب الحصة ص23)",
+    "w": 800,
+    "h": 511,
+    "bytes": 61122
+   },
+   {
+    "id": "prep1-u3-l3-img2",
+    "path": "prep1/u3/images/prep1-u3-l3-cb-b.jpg",
+    "caption_ar": "تمرين B — حوار لوسي في الدكان (كتاب الحصة ص23)",
+    "w": 800,
+    "h": 873,
+    "bytes": 104498
+   },
+   {
+    "id": "prep1-u3-l3-img3",
+    "path": "prep1/u3/images/prep1-u3-l3-wb-a-b.jpg",
+    "caption_ar": "تمرين A (صوت الحرف المتحرك) و B (أسعار الملابس) (كتاب الواجب ص22)",
+    "w": 800,
+    "h": 707,
+    "bytes": 48305
+   },
+   {
+    "id": "prep1-u3-l3-img4",
+    "path": "prep1/u3/images/prep1-u3-l3-cb-cex.jpg",
+    "caption_ar": "تمرين C — بطاقات الأسعار (كتاب الحصة ص23)",
+    "w": 800,
+    "h": 162,
+    "bytes": 18104
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "1 pound = ___ pence.",
+    "options": [
+     "100",
+     "10",
+     "50"
+    ],
+    "answer": "100",
+    "why_ar": "الجنيه = 100 بنس."
+   },
+   {
+    "q_en": "Can I ___ a cake, please? — Here you are.",
+    "options": [
+     "have",
+     "has",
+     "having"
+    ],
+    "answer": "have",
+    "why_ar": "Can I have …? = نقدر ناخذ؟"
+   },
+   {
+    "q_en": "How much are the apples? — ___ thirty pence.",
+    "options": [
+     "They're",
+     "It's",
+     "There"
+    ],
+    "answer": "They're",
+    "why_ar": "apples جمع = They're."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers B (Listen and write the prices) — تمرين سماع بلا مفتاح ولا صوت.",
+    "course_book_answers A (Listen and follow) — الحوار مطبوع في الكتاب، والحل محسوب من أثمانه."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص23 و22 كصور (1 يناير 2027).",
+   "المجموعة 3 في WB A — الحل مبني على نطق CD، وهو الأقل وضوحاً في الصفحة."
+  ]
+ }
+}

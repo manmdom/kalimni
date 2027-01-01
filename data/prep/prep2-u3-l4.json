@@ -1,0 +1,364 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.4 (Mad Mack). المصدر: كتاب الحصة 35–36، وكتاب الواجب 33–34. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l4",
+  "order": 4,
+  "code": "3.4",
+  "title_en": "Mad Mack",
+  "title_ar": "ماد ماك المجنون",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 35,
+    "pdf_page": 36,
+    "page_range_ar": "35–36"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 33,
+    "pdf_page": 34,
+    "page_range_ar": "33–34"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا القصة المصوّرة على ماد ماك المخترع ويفهم شنو صار مع الروبو زيد",
+   "يستعمل المضارع التام للنتيجة: What has Zed done? — Zed has painted everything white.",
+   "يعرف كلمات الاختراع: inventor, invent, invention, shed, robot, wings",
+   "يحكي على اختراع عجبه ويقول كيفاش بدّل حياتنا"
+  ],
+  "vocabulary": [
+   {
+    "en": "inventor",
+    "ar_ly": "مخترع",
+    "ipa": "/ɪnˈventə/",
+    "example": "I invent things. I'm an inventor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "invent",
+    "ar_ly": "يخترع",
+    "ipa": "/ɪnˈvent/",
+    "example": "I invent things … new things.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "invention",
+    "ar_ly": "اختراع",
+    "ipa": "/ɪnˈvenʃn/",
+    "example": "The plane is a great invention.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shed",
+    "ar_ly": "كشك / ورشة صغيرة في الجنينة",
+    "ipa": "/ʃed/",
+    "example": "I work here. This is my shed.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "robot",
+    "ar_ly": "روبو",
+    "ipa": "/ˈrəʊbɒt/",
+    "example": "This is my robot, Zed.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wings",
+    "ar_ly": "أجنحة",
+    "ipa": "/wɪŋz/",
+    "example": "He has invented a bicycle with wings.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "paintbrush",
+    "ar_ly": "ريشة صبغة",
+    "ipa": "/ˈpeɪntbrʌʃ/",
+    "example": "Zed is holding a paintbrush and a can of paint.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ladder",
+    "ar_ly": "سلّم",
+    "ipa": "/ˈlædə/",
+    "example": "Zed is standing on a ladder.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "armchair",
+    "ar_ly": "كرسي مريح بمسندين",
+    "ipa": "/ˈɑːmtʃeə/",
+    "example": "He has painted the armchair.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "everything",
+    "ar_ly": "كل حاجة",
+    "ipa": "/ˈevriθɪŋ/",
+    "example": "Zed has painted everything white.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "change our lives",
+    "ar_ly": "يبدّل حياتنا",
+    "ipa": "/tʃeɪndʒ aʊə lɪvz/",
+    "example": "Talk about how it has changed our lives.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "research",
+    "ar_ly": "بحث / يبحث",
+    "ipa": "/rɪˈsɜːtʃ/",
+    "example": "Research and present information about an invention.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "machine",
+    "ar_ly": "ماكينة",
+    "ipa": "/məˈʃiːn/",
+    "example": "This machine is in the shed.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "present (v)",
+    "ar_ly": "يعرض / يقدّم",
+    "ipa": "/prɪˈzent/",
+    "example": "Present your information to the class.",
+    "vocabulary_type": "verb"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "What has Zed done? — المضارع التام للسؤال على النتيجة",
+    "explain_ar": "نسألو What has + الفاعل + done؟ على حاجة خلّصت ونتيجتها باينة. What has Zed done? — He has painted everything white. وفرقها على What is Zed doing? (مازال يعمل توا)."
+   },
+   {
+    "point": "المضارع المستمر مقابل المضارع التام",
+    "explain_ar": "Zed is painting the window = مازال يصبغ توا (شفت الصبغة في يده). Zed has painted the window = خلّص الصبغ (شفت النتيجة)."
+   },
+   {
+    "point": "السؤال الافتراضي: What would you invent?",
+    "explain_ar": "What would you invent if you were an inventor? = شنو كنت تخترع لو كنت مخترع؟ نستعملو would + الفعل، و were مع if."
+   }
+  ],
+  "explain": [
+   {
+    "en": "This is Mad Mack. Hello. I live there. I work here.",
+    "ar_ly": "هذا ماد ماك. «أهلا. أنا نسكن غادي، ونخدم هنا». (there = غادي بعيد، here = هنا وين هو واقف).",
+    "label_ar": "الصور 1–2 ص35"
+   },
+   {
+    "en": "I enjoy my job. I make things … new things. Like this … and this …",
+    "ar_ly": "«نحب شغلي. أنا نصنع حوايج… حوايج جديدة. كيما هذا… وهذا…». enjoy = يستمتع، make = يصنع.",
+    "label_ar": "الصور 3–4 ص35"
+   },
+   {
+    "en": "I invent things. I'm an inventor. — Zed has a paintbrush and a can of paint. In picture 7, Zed has painted everything white.",
+    "ar_ly": "«أنا نخترع حوايج. أنا مخترع». وفي آخر القصة الروبو زيد صبغ كل حاجة بيضا: الشباك، الكشك، الطاولة، الكرسي، الكرسي المريح، الزرع، والشجر. هذا هو المضارع التام: النتيجة باينة، والصبغة غطّت كل حاجة.",
+    "label_ar": "الخلاصة ص36"
+   },
+   {
+    "en": "What is Zed doing in picture 5? What has Zed done? What would you invent if you were an inventor?",
+    "ar_ly": "الأسئلة الثلاثة: 1 شنو يعمل زيد في الصورة 5؟ (مازال يعمل — مضارع مستمر). 2 شنو عمل زيد؟ (خلّص — مضارع تام). 3 شنو كنت تخترع لو كنت مخترع؟",
+    "label_ar": "الأسئلة ص36"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 36,
+    "audio_needed": false,
+    "instruction": "Read the story and answer the questions. (1 What is Zed doing in picture 5? 2 Look at picture 7. What has Zed done? 3 What would you invent if you were an inventor?)",
+    "answers_ar": "1 في الصورة 5، زيد ماسك ريشة صبغة وعلبة صبغة وهو قاعد يصبغ (Zed is holding a paintbrush and a can of paint). 2 في الصورة 7، زيد صبغ كل حاجة بيضا (Zed has painted everything white): الشباك، الكشك، الطاولة، الكرسي، الكرسي المريح، الزرع، والشجر. 3 نموذج: I would invent a pair of trainers with springs, so I can run very fast and jump over the wall. (ولا: صندوق يبرّد الماكلة بلا تلفون، ولا دراجة بأجنحة).",
+    "verify_note_ar": "الحل من كتاب المعلم ص62: 1 In picture 5, Zed is holding a paintbrush and a can of paint. 2 In picture 7, Zed has painted everything white. 3 Sample answer. القصة مقروءة من الصفحتين 35–36.",
+    "why_ar": "زيد يصبغ كل حاجة بيضا. سؤال 1 على اللي في الصورة (يمسك ريشة)، وسؤال 2 على النتيجة: has painted everything. والفرق بين الزوز: الأول ماشي في الوقت، والثاني نتيجة كاملة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 35,
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 33 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين A محلول تحت في workbook_answers على صفحة 33.",
+    "why_ar": "إحالة: تمرين A ص33، محلول تحت في تبويب الواجب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 36,
+    "audio_needed": false,
+    "instruction": "Research and present information about an invention that has changed our lives. Talk about how it has changed our lives.",
+    "answers_ar": "نموذج: The mobile phone. It has changed our lives because we can talk to our family in another city, we can send money, and we can read the news. Before the mobile phone, people used letters. الطالب يبحث على اختراع (التلفون، الكهرباء، الطيارة، الإنترنت) ويقدّمه شفوي.",
+    "verify_note_ar": "سؤال حر — النموذج من عندنا.",
+    "why_ar": "مشروع: تختار اختراع وتقول كيف بدّل حياتنا. استعمل has changed + قبل/بعد."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 36,
+    "audio_needed": false,
+    "instruction": "Now do Exercise B on page 34 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين B محلول تحت في workbook_answers على صفحة 34.",
+    "why_ar": "إحالة: تمرين B ص34، محلول تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 33,
+    "lesson_code": "3.4",
+    "audio_needed": false,
+    "instruction": "Write answers to these questions about Mad Mack. (1 Where does Mad Mack work? 2 What is his job? 3 What has he invented? 4 What has Zed done?)",
+    "why_ar": "كل جواب من القصة: وين يخدم (مكتوب على الكشك)، وشنو يعمل. اقرا السؤال ودوّر على الكلمة المفتاحية.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He works in a shed.",
+      "why_ar": "مكتوب على الكشك SHED، وهو قال I work here."
+     },
+     {
+      "n": 2,
+      "answer": "He is an inventor. (He invents things.)",
+      "why_ar": "قال بنفسه: I invent things. I'm an inventor."
+     },
+     {
+      "n": 3,
+      "answer": "He has invented a bicycle with wings and a robot (Zed).",
+      "why_ar": "في القصة دراجة بأجنحة وروبو اسمه زيد."
+     },
+     {
+      "n": 4,
+      "answer": "He has painted everything white: the window, the shed, the table, the chair, the armchair, the grass and some trees.",
+      "why_ar": "الصورة 7 تُظهر الصبغة البيضا على كل حاجة — والنتيجة نكتبوها بالمضارع التام."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص62."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 34,
+    "lesson_code": "3.4",
+    "audio_needed": false,
+    "instruction": "Write up your research. (1 Title 2 What is the name of the invention? 3 Who invented it? 4 How has it changed our lives?)",
+    "why_ar": "بحث مكتوب: عنوان، اسم الاختراع، شنو يعمل، وكيف بدّل الحياة. نفس هيكل التمرين C في كتاب الحصة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Title: The Mobile Phone (ولا: Electricity / The Aeroplane / The Internet)",
+      "why_ar": "العنوان اسم الاختراع اللي اخترته."
+     },
+     {
+      "n": 2,
+      "answer": "The mobile phone.",
+      "why_ar": "نفس الاختراع اللي في العنوان."
+     },
+     {
+      "n": 3,
+      "answer": "Martin Cooper invented the first mobile phone in 1973.",
+      "why_ar": "الاسم والسنة من بحث الطالب."
+     },
+     {
+      "n": 4,
+      "answer": "It has changed our lives because we can talk to anyone quickly, send money, and use the internet everywhere. Before it, people waited for letters for days.",
+      "why_ar": "الجواب يبي مقارنة قبل/بعد بالمضارع التام."
+     }
+    ],
+    "verify_note_ar": "استمارة بحث حرة — النموذج من عندنا (Martin Cooper, 1973 معلومة عامة)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l4-img1",
+    "path": "prep2/u3/images/prep2-u3-l4-cb-comic1.jpg",
+    "caption_ar": "القصة المصوّرة Mad Mack: الصور 1–4 (كتاب الحصة ص35)",
+    "w": 800,
+    "h": 1031,
+    "bytes": 148075
+   },
+   {
+    "id": "prep2-u3-l4-img2",
+    "path": "prep2/u3/images/prep2-u3-l4-cb-comic2.jpg",
+    "caption_ar": "تكملة القصة: الصور 5–7 والأسئلة الثلاثة (كتاب الحصة ص36)",
+    "w": 800,
+    "h": 1085,
+    "bytes": 130317
+   },
+   {
+    "id": "prep2-u3-l4-img3",
+    "path": "prep2/u3/images/prep2-u3-l4-wb-form.jpg",
+    "caption_ar": "تمرين B: استمارة البحث على اختراع (كتاب الواجب ص34)",
+    "w": 800,
+    "h": 602,
+    "bytes": 28269
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس قصة مصوّرة (Mad Mack، ص35–36) فيها نص كلام الشخصيات. الصوت ما تولّدش توا — الحقل جاهز للمرحلة الجاية.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "What is Mad Mack's job?",
+    "options": [
+     "He is an inventor.",
+     "He is a teacher.",
+     "He is a driver."
+    ],
+    "answer": "He is an inventor.",
+    "why_ar": "هو قال: I invent things. I'm an inventor."
+   },
+   {
+    "q_en": "What has Zed done in picture 7?",
+    "options": [
+     "He has painted everything white.",
+     "He has washed the car.",
+     "He has cooked the dinner."
+    ],
+    "answer": "He has painted everything white.",
+    "why_ar": "الصورة 7 كل حاجة فيها صبغة بيضا."
+   },
+   {
+    "q_en": "Zed ___ a paintbrush in picture 5.",
+    "options": [
+     "is holding",
+     "has held",
+     "holds"
+    ],
+    "answer": "is holding",
+    "why_ar": "في الصورة 5 مازال ماسك الريشة — مضارع مستمر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

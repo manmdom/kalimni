@@ -1,0 +1,274 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.8 (I'll sweep the floor). المصدر: كتاب الحصة ص68، وكتاب الواجب ص65. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   65
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l8",
+  "order": 8,
+  "code": "8.8",
+  "title_en": "I'll sweep the floor",
+  "title_ar": "أنا نكنس الأرض — الوعود بـ I'll",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 68,
+    "pdf_page": 70
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 65,
+    "pdf_page": 65
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يفهم حوار العائلة لما الأم مريضة والأب ماشي بيها للمستشفى",
+   "يستعمل I'll + فعل للوعد والمساعدة: I'll sweep the floor",
+   "يوزّع شغل البيت على أفراد العائلة",
+   "يستعمل Can someone …? ويردّ بـ I'll do it."
+  ],
+  "vocabulary": [
+   {
+    "en": "hospital",
+    "ar_ly": "مستشفى",
+    "ipa": "/ˈhɒspɪtl/",
+    "example": "Father is taking Mum to hospital.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "I'll",
+    "ar_ly": "أنا نعمل (وعد)",
+    "ipa": "/aɪl/",
+    "example": "I'll sweep the floor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "We'll",
+    "ar_ly": "احنا نعملو (وعد)",
+    "ipa": "/wiːl/",
+    "example": "We'll water the plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "phone",
+    "ar_ly": "تلفون",
+    "ipa": "/fəʊn/",
+    "example": "Can someone answer the phone?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "someone",
+    "ar_ly": "حد / واحد",
+    "ipa": "/ˈsʌmwʌn/",
+    "example": "Can someone help me?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tidy your bedroom",
+    "ar_ly": "رتّب غرفتك",
+    "ipa": "/ˈtaɪdi jɔː ˈbedruːm/",
+    "example": "Tidy your bedroom!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "do it",
+    "ar_ly": "نعملها",
+    "ipa": "/duː ɪt/",
+    "example": "I'll do it.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "I'll للوعد",
+    "explain_ar": "I'll = I will. نستعملوها وقت نقرّرو نعملو حاجة توا: I'll make lunch. / I'll answer the phone."
+   },
+   {
+    "point": "We'll للجمع",
+    "explain_ar": "We'll look after you. / We'll water the plants. — أكثر من واحد."
+   },
+   {
+    "point": "Can someone …?",
+    "explain_ar": "وقت نطلب حد يعمل حاجة: Can someone answer the phone? والجواب: I'll do it."
+   },
+   {
+    "point": "الأمر في البيت",
+    "explain_ar": "Tidy your bedroom! — أمر مباشر، بلا I'll."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I'll make lunch and clean the kitchen.",
+    "ar_ly": "أنا نعمل الغدا وننظّف المطبخ.",
+    "label_ar": "كلام سلوى (ص68)"
+   },
+   {
+    "en": "I'll look after you, Naser. We'll water the plants.",
+    "ar_ly": "أنا نعتني بيك يا ناصر. واحنا نسقيو الزرع.",
+    "label_ar": "من الحوار (ص68)"
+   },
+   {
+    "en": "— Can someone answer the phone? — I'll do it.",
+    "ar_ly": "— حد يرد على التلفون؟ — أنا نعملها.",
+    "label_ar": "من الحوار (ص68)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 68,
+    "instruction": "Read and listen.",
+    "answers_ar": "الحوار: الأب ماشي بالأم للمستشفى · سلوى: I'll make lunch and clean the kitchen · عائشة: I'll sweep the floor · ناصر يبي يمشي معاهم · سلوى تقول لناصر: I'll look after you, Naser. We'll water the plants · الأب: And tidy your bedroom! ويسأل: Can someone answer the phone? — عائشة تجاوب: I'll do it.",
+    "why_ar": "الحوار: سلوى تقول I'll make lunch، وعائشة I'll sweep the floor. علاش I'll؟ لأنها عرض إنك تدير حاجة توا: I will ← I'll، وتستعمل في المساعدة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 68,
+    "instruction": "Practise similar conversations in groups.",
+    "answers_ar": "تدريب في مجموعات بجمل مثل: Can you wash the dishes? — OK, and I'll clean the kitchen. / I'll look after the baby.",
+    "why_ar": "نفس الحوار في مجموعات: Can you wash the dishes? — OK, and I'll clean the kitchen. علاش can you وI'll؟ لأن السؤال طلب، والجواب عرض مساعدة.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 65,
+    "lesson_code": "8.8",
+    "instruction": "Write the past tense verb forms.",
+    "answers_ar": "clean → cleaned · look after → looked after · water → watered · answer → answered · make → made · sweep → swept · tidy → tidied.",
+    "why_ar": "الماضي: clean ← cleaned، sweep ← swept، tidy ← tidied. علاش مختلفة؟ لأن clean منتظم (ed)، وsweep شاذ (swept)، وtidy يحوّل y لـ i قبل ed.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 65,
+    "lesson_code": "8.8",
+    "instruction": "Answer the questions about the conversation. How did they help? Write sentences.",
+    "answers_ar": "1 What did Salwa do? — She made lunch and cleaned the kitchen. · 2 Who watered the plants? — Salwa and Naser. · 3 What did Aisha do? — She swept the floor and answered the phone.",
+    "why_ar": "نجاوبو من الحوار: She made lunch and cleaned the kitchen. علاش made وcleaned؟ لأن الجواب في الماضي، والفعل ياخذ شكله في الماضي.",
+    "audio_needed": false,
+    "verify_note_ar": "الواجب مطبوع فيه «Course Book page 72» والحوار في الصفحة المطبوعة 68 (فوتر cb-070: 68 · Unit 8 · Lesson 8) — غلطة مطبوعة في الكتاب نفسه، والموقع يحيل على 68."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l8-img1",
+    "path": "prep1/u8/images/prep1-u8-l8-cb-a.jpg",
+    "caption_ar": "تمرين A — حوار العائلة: I'll sweep the floor (كتاب الحصة ص68)",
+    "w": 800,
+    "h": 797,
+    "bytes": 90723
+   },
+   {
+    "id": "prep1-u8-l8-img2",
+    "path": "prep1/u8/images/prep1-u8-l8-cb-b.jpg",
+    "caption_ar": "تمرين B — تدريبوا على حوارات مثلها (كتاب الحصة ص68)",
+    "w": 800,
+    "h": 487,
+    "bytes": 39713
+   },
+   {
+    "id": "prep1-u8-l8-img3",
+    "path": "prep1/u8/images/prep1-u8-l8-wb-a.jpg",
+    "caption_ar": "تمرين A — أفعال الماضي (كتاب الواجب ص65)",
+    "w": 800,
+    "h": 524,
+    "bytes": 27730
+   },
+   {
+    "id": "prep1-u8-l8-img4",
+    "path": "prep1/u8/images/prep1-u8-l8-wb-b.jpg",
+    "caption_ar": "تمرين B — أسئلة على الحوار (كتاب الواجب ص65)",
+    "w": 800,
+    "h": 448,
+    "bytes": 24638
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ make lunch. Don't worry.",
+    "options": [
+     "I'll",
+     "I'm",
+     "I"
+    ],
+    "answer": "I'll",
+    "why_ar": "وعد بفعل مستقبل: I'll + فعل."
+   },
+   {
+    "q_en": "We ___ water the plants.",
+    "options": [
+     "'ll",
+     "'s",
+     "'re"
+    ],
+    "answer": "'ll",
+    "why_ar": "We'll = we will، وعد."
+   },
+   {
+    "q_en": "— Can someone answer the phone? — I'll ___ it.",
+    "options": [
+     "do",
+     "make",
+     "go"
+    ],
+    "answer": "do",
+    "why_ar": "نقولو I'll do it، مش make."
+   },
+   {
+    "q_en": "I'll ___ the floor.",
+    "options": [
+     "sweep",
+     "wash",
+     "water"
+    ],
+    "answer": "sweep",
+    "why_ar": "الأرض تتكنس (sweep)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.8 واجب A — tidy → tidied وmake → made انكتبو على القاعدة المعروفة، والكتاب عاطي sweep → swept كمثال بس.",
+    "8.8 — كتاب الواجب ص65 يحيل لـ«Course Book page 72»، والحوار في نسختنا ص68: فرق ترقيم بين الطبعات، ما نخمّنوش أي واحدة الصح."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص68 كصورة (1 يناير 2027).",
+   "workbook_answers — ص64.",
+   "تصحيح 1 يناير 2027: صفحة الواجب الخاصة بـ8.8 هي 65 (مش 64)، و8.7 واجب B و C في ص64."
+  ]
+ }
+}

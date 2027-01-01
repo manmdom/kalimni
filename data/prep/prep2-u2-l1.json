@@ -1,0 +1,454 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.1 (The Seasons of the Year). المصدر: كتاب الحصة 20، وكتاب الواجب 14. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l1",
+  "order": 1,
+  "code": "2.1",
+  "title_en": "The Seasons of the Year",
+  "title_ar": "فصول السنة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 20,
+    "pdf_page": 21,
+    "page_range_ar": "20"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 14,
+    "pdf_page": 15,
+    "page_range_ar": "14"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الفصول الأربعة بالإنجليزي: winter, spring, summer, autumn",
+   "يوصف الجو في كل فصل: cold, warm, hot, cool, sunny, windy, rainy, snowy",
+   "يفرّق بين الاسم والفعل والصفة: rain > it rains > rainy",
+   "يتكلم على الجو في إنجلترا وفي ليبيا بـ It is … و It rains …"
+  ],
+  "vocabulary": [
+   {
+    "en": "season",
+    "ar_ly": "فصل (موسم)",
+    "ipa": "/ˈsiːzn/",
+    "example": "There are four seasons in England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "weather",
+    "ar_ly": "الجو",
+    "ipa": "/ˈweðə/",
+    "example": "What's the weather like today?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "winter",
+    "ar_ly": "الشتا",
+    "ipa": "/ˈwɪntə/",
+    "example": "In winter it is cold.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spring",
+    "ar_ly": "الربيع",
+    "ipa": "/sprɪŋ/",
+    "example": "In spring it is warm.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "summer",
+    "ar_ly": "الصيف",
+    "ipa": "/ˈsʌmə/",
+    "example": "In summer it is hot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "autumn",
+    "ar_ly": "الخريف",
+    "ipa": "/ˈɔːtəm/",
+    "example": "In autumn it is cool and windy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cold",
+    "ar_ly": "بارد",
+    "ipa": "/kəʊld/",
+    "example": "It is cold in winter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "warm",
+    "ar_ly": "دافي",
+    "ipa": "/wɔːm/",
+    "example": "It is often warm in spring.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hot",
+    "ar_ly": "حرّ",
+    "ipa": "/hɒt/",
+    "example": "It is sometimes hot in summer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cool",
+    "ar_ly": "معتدل (لا بارد ولا حرّ)",
+    "ipa": "/kuːl/",
+    "example": "In autumn it is cool.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "snow",
+    "ar_ly": "ثلج / يثلج",
+    "ipa": "/snəʊ/",
+    "example": "It usually snows in winter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rain",
+    "ar_ly": "مطر / يطيح المطر",
+    "ipa": "/reɪn/",
+    "example": "It usually rains in spring.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sunny",
+    "ar_ly": "مشمس",
+    "ipa": "/ˈsʌni/",
+    "example": "It is usually sunny in summer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "windy",
+    "ar_ly": "فيه ريح",
+    "ipa": "/ˈwɪndi/",
+    "example": "It is often windy in autumn.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cloudy",
+    "ar_ly": "مغيّم",
+    "ipa": "/ˈklaʊdi/",
+    "example": "Tomorrow morning it will be cloudy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "degrees",
+    "ar_ly": "درجات (الحرارة)",
+    "ipa": "/dɪˈɡriːz/",
+    "example": "The temperature will be 18 degrees.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "It is + صفة / It + فعل",
+    "explain_ar": "على الجو نستعملو It is وبعدها صفة: It is cold. / It is hot. / It is sunny. وعلى المطر والثلج نستعملو فعل: It rains. / It snows. ما نقولوش It is rain ولا It is snow."
+   },
+   {
+    "point": "بناء الكلمة: اسم > فعل > صفة",
+    "explain_ar": "rain (اسم: مطر) > it rains (فعل) > rainy (صفة). و snow > it snows > snowy. و wind > windy، و sun > sunny. الصفة تاخذ -y في الأغلب."
+   },
+   {
+    "point": "usually / often / sometimes",
+    "explain_ar": "usually = عادةً، often = هلبا مرات، sometimes = مرات. الظرف يجي قبل الفعل العادي (It usually rains) وبعد It is (It is always cold)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "There are four seasons in England. They are called winter, spring, summer and autumn. In winter, it is always cold and it usually snows.",
+    "ar_ly": "في إنجلترا أربع فصول: الشتا، الربيع، الصيف، والخريف. في الشتا الجو دايماً بارد وعادةً يثلج. الدرجة في الصورة 0.",
+    "label_ar": "نص الكتاب ص20 — الشتا"
+   },
+   {
+    "en": "In spring, it is often warm and it usually rains.",
+    "ar_ly": "في الربيع الجو هلبا مرات دافي وعادةً يطيح المطر. الدرجة 15.",
+    "label_ar": "نص الكتاب ص20 — الربيع"
+   },
+   {
+    "en": "In summer, it is usually sunny and it is sometimes hot.",
+    "ar_ly": "في الصيف عادةً مشمس ومرات يولي حرّ. الدرجة 25.",
+    "label_ar": "نص الكتاب ص20 — الصيف"
+   },
+   {
+    "en": "In autumn, it is cool and it is often windy.",
+    "ar_ly": "في الخريف الجو معتدل وهلبا مرات فيه ريح. الدرجة 10.",
+    "label_ar": "نص الكتاب ص20 — الخريف"
+   },
+   {
+    "en": "London – Here is the weather forecast for tomorrow. It will be cloudy with some rain in the morning. In the afternoon it will be dry and sunny. The temperature will be 18 degrees. It will be cooler in the evening.",
+    "ar_ly": "نشرة جو لندن للغد: الصباح مغيّم وفيه شوية مطر. بعد الظهر الجو ينشف ويولي مشمس. الحرارة 18 درجة. وفي الليل الجو يبرد شوية. كلمة forecast = نشرة الجو، و dry = بلا مطر.",
+    "label_ar": "نشرة الجو ص20"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 20,
+    "audio_needed": true,
+    "instruction": "Listen and read. Then work out what these words mean: cold, snow, warm, rain, sunny, hot, cool, windy. (Audio track 11)",
+    "answers_ar": "المقطع 11. cold = بارد / snow = ثلج (ويتسعمل فعل: يثلج) / warm = دافي / rain = مطر (فعل: يطيح المطر) / sunny = مشمس / hot = حرّ / cool = معتدل / windy = فيه ريح. والصور توري الفصول بالدرجات: الشتا 0، الربيع 15، الصيف 25، الخريف 10.",
+    "why_ar": "درس اليوم على كلمات الطقس. كل كلمة تتفهم من الصورة والدرجة: 0 درجة = cold، و25 = hot. علاش الصورة؟ لأن الكلمة ما تتفهمش من الترجمة، تتفهم من الحالة اللي تشوفها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 20,
+    "audio_needed": false,
+    "instruction": "Ask and answer questions about the weather in England.",
+    "answers_ar": "نشاط كلام. النموذج اللي في الصفحة: What's the weather in England like in summer? والجواب: It is usually sunny and it is sometimes hot. ونفس الشكل لكل فصل: in winter > It is always cold and it usually snows. / in spring > It is often warm and it usually rains. / in autumn > It is cool and it is often windy.",
+    "why_ar": "تسأل وتجاوب على الطقس: What's the weather like in summer? والجواب It is usually sunny. وانتبه: الظرف يجي بعد is وقبل الفعل العادي (usually rains)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 20,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 14 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين A و B محلولين تحت في workbook_answers على صفحة 14.",
+    "verify_note_ar": "التمرين C في صفحة الحصة إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين A و B ص14، محلولين تحت في تبويب الواجب."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 20,
+    "audio_needed": true,
+    "instruction": "Listen and read. Then answer the question below. 1 What will the weather be like in London tomorrow? 2 Tom and Susan go to school in London. What do you think they will wear tomorrow morning? (Audio track 12)",
+    "answers_ar": "المقطع 12. 1 الصباح مغيّم مع شوية مطر، وبعد الظهر ينشف ويولي مشمس، والحرارة 18 درجة، والليل أبرد. 2 جواب مفتوح: كوّت ولا جاكيط ومظلّة، خاطر الصباح مطر وبرد.",
+    "why_ar": "التوقّع من المقطع: الصباح مطر وبعد الظهر شمس، والحرارة 18. والسؤال الثاني مفتوح: تختار اللبس من التوقّع نفسه، مش من مزاجك."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 20,
+    "audio_needed": false,
+    "instruction": "Now do Exercises C and D on page 14 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمرين C و D محلولين تحت في workbook_answers على صفحة 14.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمرين C و D ص14، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 14,
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Write these words in the correct places. (cool, hot, warm)",
+    "why_ar": "الدرجات ترتّب الكلمات: 30 = hot، و20 = warm، و10 = cool. علاش؟ لأن كل كلمة عندها درجة، والدرجة هي اللي تحدد.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "30° > hot",
+      "why_ar": "أعلى درجة: حرّ."
+     },
+     {
+      "n": 2,
+      "answer": "20° > warm",
+      "why_ar": "دافي، أقل من hot."
+     },
+     {
+      "n": 3,
+      "answer": "10° > cool",
+      "why_ar": "معتدل، أقل من warm."
+     },
+     {
+      "n": 4,
+      "answer": "0° > cold",
+      "why_ar": "مكتوبة في الصفحة، وهي الأبرد."
+     }
+    ],
+    "verify_note_ar": "الترتيب من الترمومتر في الصفحة، والكلمات من الصندوق."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 14,
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "What's the weather like in each season? Write the weather words next to the seasons.",
+    "why_ar": "كل فصل عندو طقسو: الشتا cold و snow، والربيع warm و rain. والقاعدة: كلمة الطقس تجي بعد It is كانها صفة، ولا كفعل (it snows).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "winter: cold, snow",
+      "why_ar": "الشتا: بارد ويثلج. الصندوق كاتب snow (الفعل المجرّد)، وفي الجملة يجي it snows."
+     },
+     {
+      "n": 2,
+      "answer": "spring: warm, rain",
+      "why_ar": "الربيع: دافي ويطيح المطر. وفي الجملة: it rains."
+     },
+     {
+      "n": 3,
+      "answer": "summer: hot, sunny",
+      "why_ar": "الصيف: حرّ ومشمس."
+     },
+     {
+      "n": 4,
+      "answer": "autumn: cool, windy",
+      "why_ar": "الخريف: معتدل وفيه ريح."
+     }
+    ],
+    "verify_note_ar": "التوزيع من وصف الفصول في كتاب الحصة ص20؛ بعض المعلمين يقبلو cold و windy مع الشتا، والكتاب ما يعطيش ترتيب صارم."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 14,
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Word-building. Complete this table. (noun / verb / adjective)",
+    "why_ar": "الجدول يفرّق بين الاسم والفعل والصفة: snow اسم، و snows فعل، و snowy صفة. علاش snowy بـ y؟ لأن الصفة من الاسم تاخذ y (rain > rainy، sun > sunny).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "snow — snows (في الجملة: it snows) — snowy",
+      "why_ar": "الصفحة مطبوعة فيها snow في خانة الفعل و snowy في خانة الصفة."
+     },
+     {
+      "n": 2,
+      "answer": "rain — rains (في الجملة: it rains) — rainy",
+      "why_ar": "الصفحة مطبوعة فيها rain في خانة الفعل؛ والصفة rainy."
+     },
+     {
+      "n": 3,
+      "answer": "wind — winds (في الجملة: it winds) — windy",
+      "why_ar": "إضافة من الكاتب: الصف الثالث فاضي في الكتاب، والكلمة من مفردات الدرس (windy)."
+     }
+    ],
+    "verify_note_ar": "الصف الأول والثاني مطبوعين في الصفحة (snow/snowy و rain). الصف الثالث فاضي في الكتاب، والكلمة wind إضافة من الكاتب مش من الكتاب."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 14,
+    "lesson_code": "2.1",
+    "audio_needed": false,
+    "instruction": "Make sentences like the first one.",
+    "why_ar": "النموذج: It rained. It was a rainy day. يعني جملتين: وحدة فعل في الماضي، ووحدة صفة مع was. ونفس الشكل مع كل كلمة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It rained. It was a rainy day.",
+      "why_ar": "النموذج المعطى في الصفحة."
+     },
+     {
+      "n": 2,
+      "answer": "It snowed. It was a snowy day.",
+      "why_ar": "snow > snowy، ونفس الشكل."
+     },
+     {
+      "n": 3,
+      "answer": "There was a wind. It was windy.",
+      "why_ar": "الجملة الأولى معطاة في الكتاب (There was a wind.)، واحنا نكمّلوها بالصفة: It was windy."
+     }
+    ],
+    "verify_note_ar": "الفراغ الثاني والثالث في التمرين مفتوحين؛ النموذج المعطى هو الأول: It rained. It was a rainy day."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l1-img1",
+    "path": "prep2/u2/images/prep2-u2-l1-cb-seasons.jpg",
+    "caption_ar": "صور الفصول الأربعة مع الدرجات والنص (كتاب الحصة ص20)",
+    "w": 800,
+    "h": 627,
+    "bytes": 67780
+   },
+   {
+    "id": "prep2-u2-l1-img2",
+    "path": "prep2/u2/images/prep2-u2-l1-cb-forecast.jpg",
+    "caption_ar": "نشرة الجو: London – Here is the weather forecast for tomorrow (كتاب الحصة ص20)",
+    "w": 800,
+    "h": 463,
+    "bytes": 48670
+   },
+   {
+    "id": "prep2-u2-l1-img3",
+    "path": "prep2/u2/images/prep2-u2-l1-wb-thermometer.jpg",
+    "caption_ar": "الترمومتر والكلمات cool / hot / warm / cold (كتاب الواجب ص14)",
+    "w": 800,
+    "h": 683,
+    "bytes": 35069
+   },
+   {
+    "id": "prep2-u2-l1-img4",
+    "path": "prep2/u2/images/prep2-u2-l1-wb-wordbuilding.jpg",
+    "caption_ar": "جدول بناء الكلمة: noun / verb / adjective (كتاب الواجب ص14)",
+    "w": 800,
+    "h": 548,
+    "bytes": 27924
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهش نص قراءة طويل: نصوص قصيرة على الفصول ونشرة جو. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "In winter, it ___ cold in England.",
+    "options": [
+     "is",
+     "are",
+     "be"
+    ],
+    "answer": "is",
+    "why_ar": "الجو مفرد، فنقولو It is cold."
+   },
+   {
+    "q_en": "It usually ___ in spring.",
+    "options": [
+     "rain",
+     "rains",
+     "raining"
+    ],
+    "answer": "rains",
+    "why_ar": "مع It الفعل ياخذ -s في المضارع البسيط: It rains."
+   },
+   {
+    "q_en": "Which word is the adjective from 'rain'?",
+    "options": [
+     "rainy",
+     "rains",
+     "rained"
+    ],
+    "answer": "rainy",
+    "why_ar": "الصفة تاخذ -y: rainy = مطير."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "الواجب C: الصف الثالث في جدول بناء الكلمة فاضي في الكتاب؛ الصف wind — winds — windy إضافة من الكاتب (معلّمة في verify_note_ar).",
+    "الواجب D: فراغ الجملة 3 مفتوح؛ الجواب It was windy مكمّل للنموذج المعطى (It rained. It was a rainy day.)."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

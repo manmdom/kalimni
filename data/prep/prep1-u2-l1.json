@@ -1,0 +1,334 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.1 (Have you got any sisters?). المصدر: كتاب الحصة ص13، وكتاب الواجب ص12. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l1",
+  "order": 1,
+  "code": "2.1",
+  "title_en": "Have you got any sisters?",
+  "title_ar": "عندك خوات؟ — have got و has got",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 13,
+    "pdf_page": 15
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 12,
+    "pdf_page": 12
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل على العايلة بـ Have you got …? ويجاوب Yes, I have / No, I haven't",
+   "يستعمل have got و has got في الإثبات والنفي والاختصار (I've got / She's got / hasn't got)",
+   "يفرق بين older sister و younger brother",
+   "يوصف عايلته هو بجمل قصيرة"
+  ],
+  "vocabulary": [
+   {
+    "en": "older",
+    "ar_ly": "أكبر (في السن)",
+    "ipa": "/ˈəʊldə(r)/",
+    "example": "I've got an older sister.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "younger",
+    "ar_ly": "أصغر (في السن)",
+    "ipa": "/ˈjʌŋɡə(r)/",
+    "example": "I've got one younger brother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grandparents",
+    "ar_ly": "الجد والجدة (الجدود)",
+    "ipa": "/ˈɡrænpeərənts/",
+    "example": "I haven't got any grandparents.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "flat",
+    "ar_ly": "شقة",
+    "ipa": "/flæt/",
+    "example": "We've got a big flat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bicycle",
+    "ar_ly": "بسكليتة",
+    "ipa": "/ˈbaɪsɪkl/",
+    "example": "Have you got a bicycle?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "backpack",
+    "ar_ly": "شنطة (كرموشة)",
+    "ipa": "/ˈbækpæk/",
+    "example": "Have you got a backpack?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "have got / has got",
+    "explain_ar": "مع I / you / we / they نقولو have got، ومع he / she / it نقولو has got. والاختصار: I have got = I've got، She has got = She's got، My father has got = My father's got. والنفي: I have not got = I haven't got، She has not got = She hasn't got."
+   },
+   {
+    "point": "السؤال بـ Have you got …? والجواب القصير",
+    "explain_ar": "السؤال يبدا بالفعل: Have you got any sisters? والجواب القصير: Yes, I have. / No, I haven't. ونستعملو any في السؤال والنفي (Have you got any brothers? / I haven't got any grandparents)، و one في الإثبات (I've got one younger brother)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Look at the picture: five people in Aisha's family — a young girl, a boy, an older girl, and a woman and a man (the mother and the father).",
+    "ar_ly": "شوف الصورة: خمسة أشخاص في عايلة عائشة — بنت صغيرة، ولد، بنت كبيرة، ومرا وراجل (الأم والأب). نوصفهم بجمل بسيطة: She's got long hair. He's got a green shirt.",
+    "label_ar": "ملخّص من الكاتب (الرسمة مطبوعة في ص13، والوصف بكلامنا)"
+   },
+   {
+    "en": "The conversation: Have you got any sisters? — Yes, I've got an older sister. She's fourteen. / What about brothers? — I've got one younger brother. He's ten. / Who else is in your family? — Just my mother and father. I haven't got any grandparents.",
+    "ar_ly": "الحوار: عندك خوات؟ — اي، عندي أخت كبيرة، عندها أربعطاش. / والخوت؟ — عندي خو صغير، عنده عشر سنين. / شكون غير في العايلة؟ — بس أمي وأبي، ما عنديش جدود.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   },
+   {
+    "en": "Then: Have you got a car? — Yes, we have. We've got two. My father's got a big car and my mother's got a small one. / Have you got a house? — No, we haven't. We've got a big flat.",
+    "ar_ly": "وبعدها: عندكم كرهبة؟ — اي، عندنا زوز. أبوي عنده كرهبة كبيرة وأمي عندها وحدة صغيرة. / عندكم دار؟ — لا، ما عندناش. عندنا شقة كبيرة.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 13,
+    "instruction": "Look at the picture. Describe Aisha's family.",
+    "answers_ar": "جواب مفتوح بجمل من عند الطالب، نماذج: This is Aisha's family. There are five people. Aisha's got an older sister. She's got a brother. Her mother's got a pink shirt. Her father's got a white shirt. (الرسمة فيها خمسة: بنت صغيرة، ولد، بنت كبيرة، أم، أب.)",
+    "audio_needed": false,
+    "verify_note_ar": "عدد الأشخاص والملابس مقروءين من صورة الصفحة (200dpi، 1 يناير 2027).",
+    "why_ar": "نوصفو الصورة بجمل بسيطة: This is Aisha's family. There are five people. علاش There are؟ لأن الناس جمع (خمسة). وبعدها Aisha's got an older sister = عائشة عندها أخت كبيرة، والـ 's اللاصقة بالاسم معناها «عندها»."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 13,
+    "instruction": "Listen and follow the conversation. Then practise with a partner.",
+    "answers_ar": "الحوار كامل: Have you got any sisters? / Yes, I've got an older sister. She's fourteen. // What about brothers? / I've got one younger brother. He's ten. // Who else is in your family? / Just my mother and father. I haven't got any grandparents. // Have you got a car? / Yes, we have. We've got two. My father's got a big car and my mother's got a small one. // Have you got a house? / No, we haven't. We've got a big flat. — وصندوق Look!: I have got = I've got · She has got = She's got · My father has got = My father's got · I have not got = I haven't got.",
+    "audio_needed": true,
+    "why_ar": "هذا درس have got. القاعدة: I've got، She's got، My father's got — كلها نفس المعنى «عندي/عندها». علاش 's في She's got؟ لأن أصلها has got والاختصار قصّرها. والنفي: haven't got وhasn't got. وعلاش ما نقولوش She've got؟ لأن she تاخذ has مش have."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 13,
+    "instruction": "Work in pairs. Ask and answer similar questions about yourselves.",
+    "answers_ar": "أربع صور في التمرين: computer / TV / bicycle / backpack. نماذج أسئلة وأجوبة: Have you got a computer? — Yes, I have. / No, I haven't. · Have you got a TV in your room? — Yes, I have. · Have you got a bicycle? — No, I haven't. · Have you got a red backpack? — Yes, I have. (الأسئلة على الصور الأربعة، والأجوبة شخصية.)",
+    "audio_needed": false,
+    "why_ar": "توا نسألو على روحنا: Have you got a computer? والجواب القصير Yes, I have. / No, I haven't. علاش ما نعيدوش got في الجواب القصير؟ لأن الإنجليزي يختصرو، وhave وحدها تكفي."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 12,
+    "lesson_code": "2.1",
+    "instruction": "Ask a partner these questions. Write short answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What's your name? — My name is …",
+      "why_ar": "سؤال شخصي، الجواب باسم الطالب."
+     },
+     {
+      "n": 2,
+      "answer": "How old are you? — I'm twelve. (نموذج)",
+      "why_ar": "العمر بـ I'm + الرقم."
+     },
+     {
+      "n": 3,
+      "answer": "Where do you live? — I live in Tripoli. (نموذج)",
+      "why_ar": "where + do + you + live، والجواب I live in + المدينة."
+     },
+     {
+      "n": 4,
+      "answer": "Have you got a house or a flat? — I've got a flat. (نموذج)",
+      "why_ar": "السؤال بـ Have you got، والجواب يبدا بـ I've got."
+     },
+     {
+      "n": 5,
+      "answer": "Have you got a car? — Yes, I have. / No, I haven't.",
+      "why_ar": "جواب قصير: Yes, I have ولا No, I haven't."
+     },
+     {
+      "n": 6,
+      "answer": "Have you got any brothers or sisters? — Yes, I've got one brother. (نموذج)",
+      "why_ar": "في السؤال any، وفي الجواب one ولا رقم."
+     },
+     {
+      "n": 7,
+      "answer": "How many brothers and sisters have you got? — I've got two brothers and one sister. (نموذج)",
+      "why_ar": "How many تسأل على العدد، والجواب برقم + الاسم."
+     },
+     {
+      "n": 8,
+      "answer": "Who else is in your family? — My mother, my father and my grandmother. (نموذج)",
+      "why_ar": "Who else = شكون غير. الجواب بذكر باقي أفراد العايلة."
+     }
+    ],
+    "why_ar": "ثمانية أسئلة، أولها تعريف بروحك وآخرها على العايلة. علاش بعضها I've got وبعضها I'm؟ لأن اللي «عندك» ياخذ have got (I've got a flat)، واللي إنت هو ياخذ be (I'm twelve)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 12,
+    "lesson_code": "2.1",
+    "instruction": "Write full words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I've got = I have got (محلول في الكتاب)",
+      "why_ar": "الاختصار يتحل للكلمات الكاملة."
+     },
+     {
+      "n": 2,
+      "answer": "I haven't got = I have not got",
+      "why_ar": "haven't = have not."
+     },
+     {
+      "n": 3,
+      "answer": "he's got = he has got",
+      "why_ar": "'s هنا معناها has، مش is — خاطر بعدها got."
+     },
+     {
+      "n": 4,
+      "answer": "he's ten = he is ten",
+      "why_ar": "هنا 's معناها is، خاطر بعدها رقم (عمر)."
+     },
+     {
+      "n": 5,
+      "answer": "I'm not English = I am not English",
+      "why_ar": "I'm = I am، والنفي not."
+     },
+     {
+      "n": 6,
+      "answer": "she hasn't got = she has not got",
+      "why_ar": "hasn't = has not."
+     },
+     {
+      "n": 7,
+      "answer": "they've got = they have got",
+      "why_ar": "they معاها have، مش has."
+     },
+     {
+      "n": 8,
+      "answer": "it's hot = it is hot",
+      "why_ar": "'s معناها is، خاطر بعدها صفة (hot)."
+     },
+     {
+      "n": 9,
+      "answer": "we're Libyan = we are Libyan",
+      "why_ar": "we're = we are."
+     }
+    ],
+    "why_ar": "تمرين اختصارات: نرجّع كل اختصار كلمتين كاملتين. I've = I have، he's got = he has got، he's ten = he is ten. علاش he's تنفع للزوز؟ لأن 's مرة معناها has ومرة is — نشوفو الكلمة اللي بعدها: got معناها has، ورقم معناها is."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l1-img1",
+    "path": "prep1/u2/images/prep1-u2-l1-cb-dialogue.jpg",
+    "caption_ar": "حوار 2.1 كامل — Have you got any sisters? (كتاب الحصة ص13)",
+    "w": 800,
+    "h": 910,
+    "bytes": 91190
+   },
+   {
+    "id": "prep1-u2-l1-img2",
+    "path": "prep1/u2/images/prep1-u2-l1-cb-look-c.jpg",
+    "caption_ar": "صندوق Look! وتمرين C بالصور الأربعة (كتاب الحصة ص13)",
+    "w": 800,
+    "h": 516,
+    "bytes": 43989
+   },
+   {
+    "id": "prep1-u2-l1-img3",
+    "path": "prep1/u2/images/prep1-u2-l1-wb-a-b.jpg",
+    "caption_ar": "تمرين A و B — أسئلة العايلة والاختصارات (كتاب الواجب ص12)",
+    "w": 800,
+    "h": 1300,
+    "bytes": 65203
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الحوار بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف للحوار كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "She ___ got two sisters.",
+    "options": [
+     "have",
+     "has",
+     "is"
+    ],
+    "answer": "has",
+    "why_ar": "she تاخذ has، مش have."
+   },
+   {
+    "q_en": "___ you got a bicycle?",
+    "options": [
+     "Have",
+     "Has",
+     "Are"
+    ],
+    "answer": "Have",
+    "why_ar": "السؤال مع you يبدا بـ Have you got."
+   },
+   {
+    "q_en": "I haven't got ___ brothers.",
+    "options": [
+     "some",
+     "any",
+     "a"
+    ],
+    "answer": "any",
+    "why_ar": "في النفي نستعملو any، مش some."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (200dpi، 1 يناير 2027).",
+   "vocabulary: older / younger / grandparents / flat / bicycle / backpack — كلها مطبوعة في ص13 (bicycle و backpack من صور تمرين C)."
+  ]
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.7 (Where were you yesterday?). المصدر: كتاب الحصة ص83، وكتاب الواجب ص79. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l7",
+  "order": 7,
+  "code": "10.7",
+  "title_en": "Where were you yesterday?",
+  "title_ar": "وين كنت أمس؟ — الأماكن",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 83,
+    "pdf_page": 85
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "79-80",
+    "pdf_page": 79
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي أماكن: at home · at school · at the doctor's · at the cafe · at the clothes shop · at the cinema",
+   "يسأل Where were you yesterday? ويجاوب I was at …",
+   "يوصف صورة بجمل كاملة",
+   "يقرا وصف ويكتب الكلمة اللي تناسبو"
+  ],
+  "vocabulary": [
+   {
+    "en": "yesterday",
+    "ar_ly": "أمس",
+    "ipa": "/ˈjestədeɪ/",
+    "example": "Where were you yesterday?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "at home",
+    "ar_ly": "في الدار",
+    "ipa": "/ət həʊm/",
+    "example": "I was at home.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "at school",
+    "ar_ly": "في المدرسة",
+    "ipa": "/ət skuːl/",
+    "example": "I was at school in the morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "doctor",
+    "ar_ly": "طبيب",
+    "ipa": "/ˈdɒktə/",
+    "example": "at the doctor's",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clothes shop",
+    "ar_ly": "محل هدوم",
+    "ipa": "/kləʊðz ʃɒp/",
+    "example": "at the clothes shop",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cinema",
+    "ar_ly": "سينما",
+    "ipa": "/ˈsɪnəmə/",
+    "example": "at the cinema",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "film",
+    "ar_ly": "فيلم",
+    "ipa": "/fɪlm/",
+    "example": "What did you think of the film?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jumper",
+    "ar_ly": "بلوفر / جاكيت صوف",
+    "ipa": "/ˈdʒʌmpə/",
+    "example": "How much is this jumper?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ruler",
+    "ar_ly": "مسطرة",
+    "ipa": "/ˈruːlə/",
+    "example": "Can I borrow your ruler?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "temperature",
+    "ar_ly": "حرارة / سخونة",
+    "ipa": "/ˈtemprətʃə/",
+    "example": "I've got a temperature.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "was / were",
+    "explain_ar": "I / he / she / it → was · you / we / they → were. Where were you yesterday? — I was at home."
+   },
+   {
+    "point": "at + مكان",
+    "explain_ar": "at home · at school · at the cafe · at the cinema · at the doctor's. وat the clothes shop."
+   },
+   {
+    "point": "أسماء المحلات بـ 's",
+    "explain_ar": "at the doctor's · at the chemist's — الـ 's معناها محل تاع الطبيب."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Where were you yesterday?",
+    "ar_ly": "وين كنت أمس؟",
+    "label_ar": "تعليمة التمرين (ص83)"
+   },
+   {
+    "en": "I was at school in the morning.",
+    "ar_ly": "كنت في المدرسة الصبح.",
+    "label_ar": "فقاعة المثال (ص84)"
+   },
+   {
+    "en": "What did you think of the film?",
+    "ar_ly": "شنو رايك في الفيلم؟",
+    "label_ar": "الحوار 2 (ص84)"
+   },
+   {
+    "en": "How much is this jumper? — It's fourteen dinars.",
+    "ar_ly": "قداش هذا البلوفور؟ — بأربعتاشر دينار.",
+    "label_ar": "الحوار 3 (ص84)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 83,
+    "instruction": "Where were you yesterday? Talk about the places.",
+    "answers_ar": "تدريب حرّ على ستّ صور: at home · at school · at the doctor's · at the cafe · at the clothes shop · at the cinema. نموذج: Where were you yesterday? — I was at the cafe with my brother.",
+    "why_ar": "نحكيو على أمس: Where were you yesterday? — I was at the cafe. علاش was؟ لأن yesterday ماضي، والفعل be في الماضي was/were.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 79,
+    "lesson_code": "10.7",
+    "instruction": "Describe Ali's photograph. (CB page 82) Write about Mustafa, Khalid, Omar, Hasan and the man.",
+    "answers_ar": "نموذج: This is a photo of me on the beach with my brothers and friends. Mustafa is wearing a yellow T-shirt and blue shorts. He is playing football. Omar is running next to him. Khalid is on the beach with them. The man is swimming in the sea. Hasan is sitting on the sand and he is drinking orange juice. A girl is sitting next to him. A woman is sitting next to her and she is reading a magazine.",
+    "why_ar": "نوصفو صورة علي بجمل كاملة: Mustafa is wearing… He is playing… علاش نبداو بالاسم؟ لأن كل واحد في الصورة عندو اسم، والوصف يتبع الاسم.",
+    "audio_needed": false,
+    "verify_note_ar": "الكتاب طلب الخمسة بالاسم بس ما حدّدش منو هو منو في الصورة. الصورة فيها ولدين + راجل عايم + بنت + ست؛ التوزيع في النموذج مقبول ومش مؤكَّد."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 79,
+    "lesson_code": "10.7",
+    "instruction": "Read and write the words. What are they?",
+    "answers_ar": "1 pens and pencils · 2 colours · 3 coats / jumpers · 4 a giraffe · 5 fruit · 6 shoes · 7 a zoo · 8 hungry · 9 dinosaurs · 10 the doctor's / hospital",
+    "why_ar": "نكتبو الكلمات من الوصف: pens and pencils، colours، a zoo. علاش؟ لأن كل تعريف يوصف حاجة، والكلمة هي الجواب.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l7-img1",
+    "path": "prep1/u10/images/prep1-u10-l7-cb-a.jpg",
+    "caption_ar": "تمرين A — ستّ صور: at home · at school · at the doctor's · at the cafe · at the clothes shop · at the cinema (كتاب الحصة ص83)",
+    "w": 800,
+    "h": 1160,
+    "bytes": 139721
+   },
+   {
+    "id": "prep1-u10-l7-img2",
+    "path": "prep1/u10/images/prep1-u10-l7-wb-a.jpg",
+    "caption_ar": "تمرين 10.7 A — نوصفو صورة علي بالكلمات اللي عندنا (كتاب الواجب ص79)",
+    "w": 800,
+    "h": 696,
+    "bytes": 35207
+   },
+   {
+    "id": "prep1-u10-l7-img3",
+    "path": "prep1/u10/images/prep1-u10-l7-wb-b.jpg",
+    "caption_ar": "تمرين 10.7 B — نكتبو الكلمة من الوصف، بنود 1–3 (كتاب الواجب ص79)",
+    "w": 800,
+    "h": 479,
+    "bytes": 27869
+   },
+   {
+    "id": "prep1-u10-l7-img4",
+    "path": "prep1/u10/images/prep1-u10-l7-wb-b2.jpg",
+    "caption_ar": "تمرين 10.7 B — بنود 4–10 و«Compare your answers» (كتاب الواجب ص80)",
+    "w": 800,
+    "h": 738,
+    "bytes": 47050
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Where ___ you yesterday?",
+    "options": "was|were|are",
+    "answer": "were",
+    "why_ar": "مع you نستعملو were."
+   },
+   {
+    "q_en": "I ___ at home yesterday.",
+    "options": "was|were|am",
+    "answer": "was",
+    "why_ar": "مع I نستعملو was."
+   },
+   {
+    "q_en": "She's ill. She's at the ___.",
+    "options": "doctor's|cafe|cinema",
+    "answer": "doctor's",
+    "why_ar": "اللي مريض يمشي للطبيب."
+   },
+   {
+    "q_en": "We watched a film at the ___.",
+    "options": "cinema|shop|school",
+    "answer": "cinema",
+    "why_ar": "الفيلم في السينما."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.7 CB A وWB A — تدريب حرّ؛ الجواب نموذج مش جواب وحيد."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص83 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص79 و80."
+  ],
+  "lesson_id": "prep1-u10-l7"
+ }
+}

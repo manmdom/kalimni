@@ -1,0 +1,421 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.2 (The Timetable). المصدر: كتاب الحصة ص37، كتاب الواجب ص33 (تمرين A)، ومفتاح كتاب المعلّم ص62–63 مع نص السماعين 16 و17. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l2",
+  "order": 2,
+  "code": "3.2",
+  "title_en": "The Timetable",
+  "title_ar": "الجدول الزمني",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "37",
+    "pdf_page": "38"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "33",
+    "pdf_page": "34"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الرسالة = السماع 16، والكلمات = السماع 17."
+  },
+  "objectives_ar": [
+   "يسمع رسالة على التليفون ويلقط المعلومة المطلوبة",
+   "يقرا ليفليت (ورقة إعلان) ويستخرج منّو الأيام والأوقات والرياضات",
+   "يفرّق بين beginners وadvanced وteam practice",
+   "يسأل ويجاوب على الجدول: When is the volleyball beginners' class? — On Monday and Tuesday from seven to nine",
+   "يسأل على المستوى: How good are you at ...؟ ويجاوب بـquite good / I've never played",
+   "يستعمل 's للملكية مع الجمع (men's, women's, children's)"
+  ],
+  "vocabulary": [
+   {
+    "en": "timetable",
+    "ar_ly": "جدول زمني / جدول الحصص",
+    "ipa": "/ˈtaɪmteɪbl/",
+    "example": "Look at the timetable on page 33 of the Workbook.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beginners",
+    "ar_ly": "مبتدئين",
+    "ipa": "/bɪˈɡɪnəz/",
+    "example": "The beginners' class for girls is on Wednesday at seven o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "advanced",
+    "ar_ly": "متقدّمين",
+    "ipa": "/ədˈvɑːnst/",
+    "example": "Our advanced lessons are on Saturdays at ten in the morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "team practice",
+    "ar_ly": "تدريب الفريق",
+    "ipa": "/tiːm ˈpræktɪs/",
+    "example": "Team practice is on Thursday at seven o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "message",
+    "ar_ly": "رسالة",
+    "ipa": "/ˈmesɪdʒ/",
+    "example": "Dave phoned the sports centre and heard a message.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leaflet",
+    "ar_ly": "ورقة إعلانية / مطوية",
+    "ipa": "/ˈliːflət/",
+    "example": "The sports centre sent Dave this leaflet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "good at",
+    "ar_ly": "شاطر في",
+    "ipa": "/ɡʊd æt/",
+    "example": "I'm good at volleyball.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "quite",
+    "ar_ly": "شويّة / إلى حدّ ما",
+    "ipa": "/kwaɪt/",
+    "example": "I'm quite good at swimming.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "practise",
+    "ar_ly": "يتدرّب",
+    "ipa": "/ˈpræktɪs/",
+    "example": "I'm quite good at volleyball, but I want to practise.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "practice",
+    "ar_ly": "تدريب (اسم)",
+    "ipa": "/ˈpræktɪs/",
+    "example": "Volleyball practice is on Friday at five o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "'s للملكية مع الجمع",
+    "explain_ar": "نستعملو 's باش نقولو إن الحاجة تخصّ شخص: the man's favourite sport (الرياضة المفضّلة متاع الراجل). مع المفرد نزيدو 's في آخر الاسم، ومع الجمع اللي ينتهي بـs نحطّو الشرطة العليا بس: the boys' school."
+   },
+   {
+    "point": "How good are you at ...؟",
+    "explain_ar": "نسألو على المستوى: How good are you at swimming? والجواب: I'm quite good at swimming / I'm very good at it / I'm not very good at it. وبعد at يجي اسم ولا فعل+ing."
+   },
+   {
+    "point": "أسماء الأيام والأوقات",
+    "explain_ar": "When is the class? — On Monday and Tuesday from seven o'clock to nine o'clock. نستعملو on مع الأيام، وfrom ... to ... للوقت."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Men's and boys' lessons: Tuesday, Thursday and Saturday. Women's and girls' lessons: Monday, Wednesday and Friday.",
+    "ar_ly": "دروس الرجال والصبيان: الثلاثاء والخميس والسبت. ودروس النساء والبنات: الاثنين والأربعاء والجمعة.",
+    "label_ar": "الليفليت — التقسيم"
+   },
+   {
+    "en": "Tennis: Beginners Mon 5-7. Team practice Mon 7-9.",
+    "ar_ly": "التنس: مبتدئين الاثنين من 5 لـ7. وتدريب الفريق الاثنين من 7 لـ9.",
+    "label_ar": "التنس"
+   },
+   {
+    "en": "Volleyball: Beginners Mon and Tue 7-9. Advanced Fri 5-7 and Sat 3-5.",
+    "ar_ly": "كرة الطائرة: مبتدئين الاثنين والثلاثاء من 7 لـ9. ومتقدّمين الجمعة من 5 لـ7 والسبت من 3 لـ5.",
+    "label_ar": "كرة الطائرة"
+   },
+   {
+    "en": "Athletics: Start now! Wed and Thur 5-7.",
+    "ar_ly": "ألعاب القوى: ابدا توا! الأربعاء والخميس من 5 لـ7.",
+    "label_ar": "ألعاب القوى"
+   },
+   {
+    "en": "Gymnastics: Beginners Tue and Wed 7-9. Advanced Thur and Fri 7-9.",
+    "ar_ly": "الجمباز: مبتدئين الثلاثاء والأربعاء من 7 لـ9. ومتقدّمين الخميس والجمعة من 7 لـ9.",
+    "label_ar": "الجمباز"
+   },
+   {
+    "en": "Basketball: Beginners Tue 5-7. Team practice Sat 3-5. Karate: Learn a new sport! Mon 5-7, Thur 5-7.",
+    "ar_ly": "كرة السلة: مبتدئين الثلاثاء من 5 لـ7، وتدريب الفريق السبت من 3 لـ5. الكاراتيه: تعلّم رياضة جديدة! الاثنين والخميس من 5 لـ7.",
+    "label_ar": "كرة السلة والكاراتيه"
+   },
+   {
+    "en": "When is the volleyball beginners' class? - On Monday and Tuesday from seven o'clock to nine o'clock.",
+    "ar_ly": "وقتاش حصة المبتدئين في كرة الطائرة؟ — الاثنين والثلاثاء من الساعة سبعة للساعة تسعة.",
+    "label_ar": "سؤال وجواب على الجدول"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "37",
+    "audio_needed": true,
+    "instruction": "Dave phoned the sports centre and heard a message. Listen to the message. What information does Dave have to leave?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Dave has to leave his name and address.",
+      "why_ar": "من السماع 16: الرسالة تقول «Please leave your name and address»، فديف لازم يخلّي اسمه وعنوانه."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص62 (Answer: Dave has to leave his name and address). نص السماع 16 في ص62.",
+    "why_ar": "المطلوب: تسمع رسالة وتقول شنو لازم يدير ديف. الطريقة: نسمعو الطلب (leave your name and address)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "37",
+    "audio_needed": true,
+    "instruction": "Listen and repeat these words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "beginners",
+      "why_ar": "من السماع 17: beginners النبرة على أول مقطع، والحرف n في النهاية خفيف."
+     },
+     {
+      "n": 2,
+      "answer": "advanced",
+      "why_ar": "advanced: النبرة على المقطع الثاني van، والحرف a الأول يخرج خفيف."
+     },
+     {
+      "n": 3,
+      "answer": "team practice",
+      "why_ar": "team practice: زوز كلمات، النبرة على team وعلى prac، والـs في practice تخرج /s/."
+     }
+    ],
+    "verify_note_ar": "نص السماع 17 في كتاب المعلّم ص62، والكلمات في ص37.",
+    "why_ar": "المطلوب: تسمع وتعيد الكلمات. الطريقة: نركّزو على النطق والنبرة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "37",
+    "audio_needed": false,
+    "instruction": "The sports centre sent Dave this leaflet. Ask and answer questions about it.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "When is the volleyball beginners' class? - On Monday and Tuesday from seven o'clock to nine o'clock.",
+      "why_ar": "من الليفليت: Volleyball Beginners يوم الاثنين والثلاثاء من 7 لـ9، فالجواب ياخذ اليوم والوقت مع بعضهم."
+     },
+     {
+      "n": 2,
+      "answer": "When is the tennis team practice? - On Monday from seven o'clock to nine o'clock.",
+      "why_ar": "Tennis Team practice يوم الاثنين من 7 لـ9. الفرق بين team practice وbeginners يبان في سطر الجدول."
+     },
+     {
+      "n": 3,
+      "answer": "When are the gymnastics advanced lessons? - On Thursday and Friday from seven o'clock to nine o'clock.",
+      "why_ar": "Gymnastics Advanced يوم الخميس والجمعة من 7 لـ9، وكلمة Advanced تعني متقدّم."
+     },
+     {
+      "n": 4,
+      "answer": "When is the karate class? - On Monday and Thursday from five o'clock to seven o'clock.",
+      "why_ar": "Karate يوم الاثنين والخميس من 5 لـ7، ووقتها مختلف على الباقي."
+     }
+    ],
+    "verify_note_ar": "كل الأجوبة مقروءة من الليفليت في ص37 — والطالب يخترع أسئلة أخرى بنفس الشكل.",
+    "why_ar": "المطلوب: تسأل وتجاوب على الجدول. القاعدة: When is...؟ والجواب ياخذ اليوم والوقت من الليفليت."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "37",
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 33 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A (page 33).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص33. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص33."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "37",
+    "audio_needed": false,
+    "instruction": "Ask and answer questions. What sports do you want to do?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "How good are you at volleyball? - I'm quite good at volleyball, but I want to practise.",
+      "why_ar": "النموذج: quite good at + الرياضة، وبعدها want to practise أكثر، فالجواب يربط مستواك برغبتك."
+     },
+     {
+      "n": 2,
+      "answer": "I've never played volleyball. I'd like to learn how to play it.",
+      "why_ar": "I've never played + التصريف الثالث، وبعدها I'd like to learn how to... التركيب يجمع التجربة والرغبة في التعلم."
+     }
+    ],
+    "verify_note_ar": "النماذج من ص37، وطريقة إدارة الحوار في كتاب المعلّم ص63 (E).",
+    "why_ar": "المطلوب: تسأل وتجاوب على مستواك في الرياضة. القاعدة: How good are you at...؟ والجواب quite good / not very good."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "33",
+    "lesson_code": "3.2",
+    "audio_needed": false,
+    "instruction": "Answer these questions about the leaflet on page 37 of your Course Book. Write short answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "10 (2 volleyball, 2 athletics, 1 tennis, 2 gymnastics, 1 basketball, 2 karate)",
+      "why_ar": "نعدّو دروس المبتدئين من الليفليت: 2 طائرة، 2 ألعاب قوى، 1 تنس، 2 جمباز، 1 سلة، 2 كاراتيه، والمجموع 10."
+     },
+     {
+      "n": 2,
+      "answer": "4 (2 volleyball, 2 gymnastics)",
+      "why_ar": "دروس المتقدّمين: 2 طائرة و2 جمباز، والمجموع 4."
+     },
+     {
+      "n": 3,
+      "answer": "4 (1 tennis, 2 swimming, 1 basketball)",
+      "why_ar": "تدريب الفرق: 1 تنس، 2 سباحة، 1 سلة، والمجموع 4. الفرق بين الفريق والدروس في كلمة Team practice."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص63 (Answers WB A 1–3). «Start now!» و«Learn a new sport!» زوزهم دروس مبتدئين.",
+    "why_ar": "المطلوب: تجاوب على أسئلة على الليفليت. الطريقة: نعدّو الدروس من الجدول ونقسّموهم للمبتدئين والمتقدّمين والفرق."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l2-img1",
+    "path": "prep3/u3/images/prep3-u3-l2-img1.jpg",
+    "caption_ar": "صفحة 37 كاملة: تمرين A (رسالة المركز)، B (كلمات جديدة)، C (الجدول)، D، E (How good are you at ...؟) وVocabulary tip",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98533
+   },
+   {
+    "id": "prep3-u3-l2-img2",
+    "path": "prep3/u3/images/prep3-u3-l2-img2.jpg",
+    "caption_ar": "ورقة مركز أشبي (الليفليت) مكبّرة: دروس المبتدئين والمتقدّمين وتدريب الفريق بالأيام والأوقات",
+    "w": 800,
+    "h": 411,
+    "bytes": 43266
+   },
+   {
+    "id": "prep3-u3-l2-img3",
+    "path": "prep3/u3/images/prep3-u3-l2-img3.jpg",
+    "caption_ar": "صفحة الواجب 33 — الجزء العلوي: تمرين A متاع الدرس 2 (كم درس مبتدئين ومتقدّمين وتدريب فريق)",
+    "w": 800,
+    "h": 369,
+    "bytes": 20682
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "37",
+   "note_ar": "الدرس سماعي (رسالة 16 وكلمات 17) ما فيهش نص قراءة طويل. الليفليت نص مقروء ومصوّر في الصور.",
+   "method_ar": "mp3 للسماعين 16 و17، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "Dave has to leave his ...",
+    "options": [
+     "name and address",
+     "age and school",
+     "phone number only"
+    ],
+    "answer": "name and address",
+    "why_ar": "من السماع 16."
+   },
+   {
+    "q_en": "When is the volleyball beginners' class?",
+    "options": [
+     "Monday and Tuesday 7-9",
+     "Friday 5-7",
+     "Saturday 3-5"
+    ],
+    "answer": "Monday and Tuesday 7-9",
+    "why_ar": "من الليفليت."
+   },
+   {
+    "q_en": "The women's and girls' lessons are on ...",
+    "options": [
+     "Monday, Wednesday and Friday",
+     "Tuesday, Thursday and Saturday",
+     "only Saturday"
+    ],
+    "answer": "Monday, Wednesday and Friday",
+    "why_ar": "من الليفليت: Women's and girls': Monday, Wednesday and Friday."
+   },
+   {
+    "q_en": "How many beginners' lessons are there?",
+    "options": [
+     "10",
+     "4",
+     "6"
+    ],
+    "answer": "10",
+    "why_ar": "تمرين الواجب A رقم 1."
+   },
+   {
+    "q_en": "Which is correct?",
+    "options": [
+     "the men's favourite sport",
+     "the mens' favourite sport",
+     "the mens's favourite sport"
+    ],
+    "answer": "the men's favourite sport",
+    "why_ar": "men جمع شاذ، فنجيبو 's بعدو."
+   },
+   {
+    "q_en": "I'm quite good ... volleyball.",
+    "options": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": "at",
+    "why_ar": "good at + رياضة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين E في كتاب الحصة حوار شخصي — النماذج من الصفحة.",
+    "السماعان 16 و17 مأخوذان من نص كتاب المعلّم ص62.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الليفليت.",
+   "شرح 's للملكية وHow good are you at من كتاب المعلّم ص63.",
+   "أمثلة المفردات من الليفليت ومن السماعين."
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.7 (Places and directions 2). المصدر: كتاب الحصة ص35، وكتاب الواجب ص33. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l7",
+  "order": 7,
+  "code": "4.7",
+  "title_en": "Places and directions 2",
+  "title_ar": "أماكن واتجاهات (2) — نسأل على الطريق",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 35,
+    "pdf_page": 37
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 33,
+    "pdf_page": 33
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل على الطريق بأدب: Excuse me. Can you tell me the way to …?",
+   "يفهم وصف الطريق ويتبعو على الخريطة",
+   "يستعمل: walk along, turn left/right, go past, cross the road, go straight on, on your left/right",
+   "يعطي الاتجاهات بنفسو باستعمال خريطة"
+  ],
+  "vocabulary": [
+   {
+    "en": "Excuse me.",
+    "ar_ly": "لو سمحت / عذراً",
+    "ipa": "/ɪkˈskjuːz miː/",
+    "example": "Excuse me. Can you tell me the way to the post office?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Can you tell me the way to …?",
+    "ar_ly": "تقدر تقوللي الطريق لـ …؟",
+    "ipa": "/kən juː tel miː ðə weɪ tuː/",
+    "example": "Can you tell me the way to the bank?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "It's not far.",
+    "ar_ly": "ماهيش بعيدة",
+    "ipa": "/ɪts nɒt fɑː/",
+    "example": "It's not far. Walk along this street.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "go past",
+    "ar_ly": "عدّي على (خلّيها وراك)",
+    "ipa": "/ɡəʊ pɑːst/",
+    "example": "Go past the café.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cross the road",
+    "ar_ly": "اقطع الطريق",
+    "ipa": "/krɒs ðə rəʊd/",
+    "example": "Cross the road and turn right.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "on your left / on your right",
+    "ar_ly": "على يسارك / على يمينك",
+    "ipa": "/ɒn jɔː left/",
+    "example": "The post office is on the left.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "the way to",
+    "ar_ly": "الطريق لـ",
+    "ipa": "/ðə weɪ tuː/",
+    "example": "Tell me the way to the mall.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "السؤال بأدب",
+    "explain_ar": "Excuse me. Can you tell me the way to the post office? = لو سمحت، تقدر تقوللي وين مكتب البريد؟ نبداو دايماً بـ Excuse me."
+   },
+   {
+    "point": "ترتيب الاتجاهات",
+    "explain_ar": "Walk along this street. → Turn left at the supermarket. → Go past the café. → Cross the road. → Turn right. → Go straight on. → It's on the left. كل خطوة تجي بعد اللي قبلها."
+   },
+   {
+    "point": "at / past / on",
+    "explain_ar": "Turn left at the supermarket (عند السوق). Go past the café (عدّي عليها). It's on the left (على اليسار)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Excuse me. Can you tell me the way to the post office?",
+    "ar_ly": "لو سمحت، تقدر تقوللي الطريق لمكتب البريد؟",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   },
+   {
+    "en": "Oh, yes. It's not far. Walk along this street. Turn left at the supermarket. Go past the café and then cross the road. Turn right and go straight on. The post office is on the left.",
+    "ar_ly": "اي، ماهيش بعيدة. امشِ على طول هالشارع. لِفّ يسار عند السوق الكبير. عدّي على المقهى واقطع الطريق. لِفّ يمين وكمّل دغري. مكتب البريد على اليسار.",
+    "label_ar": "نص مطبوع في الكتاب (جواب المرأة)"
+   },
+   {
+    "en": "Fatima wants to visit her friend, Salwa, but she can't find her house. Salwa's house is next to the post office.",
+    "ar_ly": "فاطمة تحب تزور صاحبتها سلوى، بس ما لقاتش دارها. دار سلوى حدا مكتب البريد.",
+    "label_ar": "نص القراءة المطبوع (A)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 35,
+    "instruction": "Read about Fatima.",
+    "answers_ar": "نص قراءة قصير: فاطمة تدوّر على دار صاحبتها سلوى اللي حدا مكتب البريد، وتسأل وحدة على الطريق. ما فيهوش أسئلة — تمهيد للحوار اللي بعده.",
+    "audio_needed": true,
+    "why_ar": "نص قراية قصير: فاطمة تدوّر على دار سلوى اللي حدا مكتب البريد. علاش هذا النص؟ لأنه يمهد للحوار الجاي: نسألو على الطريق ونستعملو next to وturn left."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 35,
+    "instruction": "Listen and follow the directions on the map.",
+    "answers_ar": "الحوار مطبوع تحت الخريطة، فالحل كامل من غير صوت: البداية من الشارع اللي فيه السهم (تحت المواقف)، نمشيو على طول، نلفّو يسار عند السوق الكبير (ندخلو الممر اللي بين المقهى/السوق والمصرف/محل الكتب)، نعدّيو على المقهى (على اليسار)، نقطعو الطريق، نلفّو يمين (شرق)، ونكمّلو دغري — مكتب البريد يبان على اليسار في الصف الفوقاني.",
+    "why_ar": "نتّبعو الاتجاهات على الخريطة خطوة خطوة: walk along، turn left، go past، cross، turn right. علاش بالترتيب؟ لأن كل خطوة تعتمد على اللي قبلها، ولو بدّلنا الترتيب نضيعو.",
+    "verify_note_ar": "الحوار مطبوع في الكتاب (مش سماع فعلي) — الحل مبني على النص المطبوع والخريطة.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 35,
+    "instruction": "Now look at the map. Tell your partner the way to these places: the bank, the mall, the bookshop, the park.",
+    "answers_ar": "تمرين حر على الخريطة. نماذج: The bank: Walk along this street, turn left at the supermarket, go past the café, turn right and cross the road. The bank is on your right. / The mall: Go straight on and turn right at the post office. It's on your right. / The bookshop: It's next to the bank, opposite the café. / The park: Walk along this street and turn right at the car park. The park is on your left.",
+    "why_ar": "نعطيو الاتجاهات بنفس الخطوات: نمشيو على طول، نلفّو، نعدّيو، نقطعو. علاش نفس الكلمات؟ لأنها الكلمات اللي في الكتاب، والطالب يبني عليها.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 33,
+    "lesson_code": "4.7",
+    "instruction": "Read and match. (ثلاث وصفات طريق مقابل ثلاث خرائط A/B/C)",
+    "answers_ar": "التوصيل: 1 → خريطة A، 2 → خريطة C (مؤكد)، 3 → خريطة B. (الزوز A وB نفس المسار، فترتيب 1 و3 بينهم ما يفرقش.)",
+    "verify_note_ar": "الخرايط تنقرا: الخطوط المنقّطة مرسومة في الثلاثة. 2→C مؤكد: تمشي شمال حدا Park، تقطع الشارع الفوقاني وتلف يمين، تعدّي Mall، والمكان على يسارك = Bookshop، والسهم في الخريطة يشير عليه. أما 1 و3: خريطة A وخريطة B في الكتاب نفس المسار بالضبط (نفس الثلاثة أضلاع ونفس الشوارع)، فما يتفصلوش — العيب في الكتاب نفسه ماشي في القراية. الحل: 1→A و3→B (ولا العكس).",
+    "answer_status": "resolved_with_book_defect",
+    "why_ar": "نطابقو كل وصف طريق بالخريطة: نتبعو الخطوات ونشوفو وين نوصلو. علاش؟ لأن الوصف الطويل ما ينحلش بالحفظ، ينحل بالتتبع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 33,
+    "lesson_code": "4.7",
+    "instruction": "Ask for and give directions to the places in the box: bank, mosque, post office.",
+    "answers_ar": "حوار حر. النموذج المطبوع: Excuse me. Can you tell me the way to the …? نماذج: The bank is next to the bookshop, opposite the café. / The mosque is at the top of the street, next to the bookshop. / Walk along this street, turn left at the supermarket, go past the café, cross the road, turn right — the post office is on your left.",
+    "audio_needed": false,
+    "why_ar": "نطلب الاتجاهات بأدب: Excuse me. Can you tell me the way to…? والجواب فيه next to، opposite، turn left. علاش Excuse me؟ لأنها تبدا الكلام بأدب قبل ما تسأل غريب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l7-img1",
+    "path": "prep1/u4/images/prep1-u4-l7-cb-a-b.jpg",
+    "caption_ar": "تمرين A و B — نص فاطمة وخريطة المدينة (كتاب الحصة ص35)",
+    "w": 800,
+    "h": 773,
+    "bytes": 60253
+   },
+   {
+    "id": "prep1-u4-l7-img2",
+    "path": "prep1/u4/images/prep1-u4-l7-cb-dialogue.jpg",
+    "caption_ar": "حوار الطريق: Excuse me. Can you tell me the way to the post office? (كتاب الحصة ص35)",
+    "w": 800,
+    "h": 418,
+    "bytes": 46922
+   },
+   {
+    "id": "prep1-u4-l7-img3",
+    "path": "prep1/u4/images/prep1-u4-l7-cb-c.jpg",
+    "caption_ar": "تمرين C — قول الطريق للمصرف والمال والكتب والحديقة (كتاب الحصة ص35)",
+    "w": 800,
+    "h": 372,
+    "bytes": 59311
+   },
+   {
+    "id": "prep1-u4-l7-img4",
+    "path": "prep1/u4/images/prep1-u4-l7-wb-a1.jpg",
+    "caption_ar": "تمرين A — خريطتين والوصفتين 1 و2 (كتاب الواجب ص33)",
+    "w": 800,
+    "h": 961,
+    "bytes": 84201
+   },
+   {
+    "id": "prep1-u4-l7-img5",
+    "path": "prep1/u4/images/prep1-u4-l7-wb-a2-b.jpg",
+    "caption_ar": "تمرين A — الخريطة C والوصفة 3، وتمرين B (كتاب الواجب ص33)",
+    "w": 800,
+    "h": 490,
+    "bytes": 44927
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ me. Can you tell me the way to the bank?",
+    "options": [
+     "Excuse",
+     "Sorry",
+     "Please"
+    ],
+    "answer": "Excuse",
+    "why_ar": "نبداو بـ Excuse me."
+   },
+   {
+    "q_en": "Turn left ___ the supermarket.",
+    "options": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": "at",
+    "why_ar": "at = عند المكان."
+   },
+   {
+    "q_en": "Go ___ the café and cross the road.",
+    "options": [
+     "past",
+     "along",
+     "on"
+    ],
+    "answer": "past",
+    "why_ar": "past = عدّي عليها وخلّيها وراك."
+   },
+   {
+    "q_en": "The post office is ___ the left.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why_ar": "on the left = على اليسار."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A — التوصيل بالخرائط الثلاث ما انحسمش (الخطوط المنقّطة غير واضحة في السكان): «غير واضح في المصدر».",
+    "ما فيهاش صوت رسمي: تمرين B في كتاب الحصة مسجّل في الأصل، بس الحوار مطبوع فالحل كامل."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "course_book_answers B — الحل من الحوار المطبوع تحت الخريطة (مش من الصوت).",
+   "vocabulary — زدنا the way to و It's not far من الحوار."
+  ]
+ }
+}

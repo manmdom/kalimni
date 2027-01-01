@@ -1,0 +1,279 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.8 (The yellow shirt (2)). المصدر: كتاب الحصة ص44، وكتاب الواجب ص41. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l8",
+  "order": 8,
+  "code": "5.8",
+  "title_en": "The yellow shirt (2)",
+  "title_ar": "القميص الأصفر — الجزء الثاني والنهاية",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 44,
+    "pdf_page": 46
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 41,
+    "pdf_page": 41
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يكمّل الحكاية ويحل T/F من النص",
+   "يستعمل Have you got …? — Yes, I've got a yellow one",
+   "يفهم الغلطة في الحكاية: It's too big. I've got that man's shirt",
+   "يمثّل الحكاية بصوته"
+  ],
+  "vocabulary": [
+   {
+    "en": "Have you got …?",
+    "ar_ly": "عندك …؟",
+    "ipa": "/hæv juː ɡɒt/",
+    "example": "Have you got a new shirt?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "I've got",
+    "ar_ly": "عندي",
+    "ipa": "/aɪv ɡɒt/",
+    "example": "Yes, I've got a yellow one.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "six dinars",
+    "ar_ly": "ستة دينار",
+    "ipa": "/sɪks ˈdiːnɑːz/",
+    "example": "Here's one. It's six dinars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Of course.",
+    "ar_ly": "أكيد / بالطبع",
+    "ipa": "/əv kɔːs/",
+    "example": "Can I have this shirt, please? — Yes, of course.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "really",
+    "ar_ly": "بالصح / هلبا",
+    "ipa": "/ˈrɪəli/",
+    "example": "Yes, I really like it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "the wrong shirt",
+    "ar_ly": "القميص الغلط",
+    "ipa": "/ðə rɒŋ ʃɜːt/",
+    "example": "He's got the wrong shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Have got",
+    "explain_ar": "Have you got a new shirt? — Yes, I've got a yellow one. (عندك قميص جديد؟ — اي، عندي واحد أصفر). one بدل الكلمة اللي تفهم من قبل."
+   },
+   {
+    "point": "too big / too small",
+    "explain_ar": "It's too big (كبير هلبا) — هنا الغلطة: عمر خذا قميص راجل كبير، مش قميصه."
+   },
+   {
+    "point": "ترتيب الحكاية",
+    "explain_ar": "شري القميص الأصفر بستة دينار → رجع للدار وفرحان → لبسه ولقاه كبير هلبا → فهم إنه خذا قميص راجل آخر."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Here's one. It's six dinars. That's OK. / Can I have this shirt, please? — Yes, of course.",
+    "ar_ly": "هذا واحد. بستة دينار. ماشي. / نقدر ناخد هذا القميص لو سمحت؟ — اي، أكيد.",
+    "label_ar": "نص مطبوع في الكتاب (ص44)"
+   },
+   {
+    "en": "Have you got a new shirt? — Yes, I've got a yellow one. — Oh, that's nice! — Yes, I really like it.",
+    "ar_ly": "عندك قميص جديد؟ — اي، عندي واحد أصفر. — أوه، حلو! — اي، عجبني هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص44)"
+   },
+   {
+    "en": "Oh no! Look, Ahmed! It's too big. I've got that man's shirt. — And that man's got your shirt!",
+    "ar_ly": "لا لا! شوف يا أحمد! كبير هلبا. أنا خذيت قميص ذاك الراجل. — وذاك الراجل خذا قميصك!",
+    "label_ar": "نص مطبوع في الكتاب (ص44)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "C",
+    "printed_page": 44,
+    "instruction": "Act out the story.",
+    "answers_ar": "تمثيل الحكاية بأدوار: عمر، أحمد، البيّاع، الأم. الجمل من الصفحتين 43 و44. اللوحات الستة اللي في ص44 هي تكملة قصة ص43 (A وB مطبوعين في ص43 بس، وص44 فيها C فقط).",
+    "audio_needed": false,
+    "why_ar": "نمثّلو الحكاية بأدوار: عمر، أحمد، البيّاع، الأم. علاش؟ لأن التمثيل يثبّت الجمل، والجمل من ص43 و44."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 41,
+    "lesson_code": "5.8",
+    "instruction": "Read these sentences about the story on pages 43–44. Write T (true) or F (false).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "T",
+      "why_ar": "الصبيان ما مشاوش للبحر اليوم — قالو «كنا في البحر البارح» ومشاو يتسوّقو."
+     },
+     {
+      "n": 2,
+      "answer": "F",
+      "why_ar": "عمر قال «نحب نشري قميص» مش بنطلون."
+     },
+     {
+      "n": 3,
+      "answer": "T",
+      "why_ar": "قال على القميص الوردي: «ما عجبنيش اللون»."
+     },
+     {
+      "n": 4,
+      "answer": "F",
+      "why_ar": "على القميص الثاني قال «لا، ما عجبنيش» — مهما كان لونه."
+     },
+     {
+      "n": 5,
+      "answer": "T",
+      "why_ar": "قميص العشرين دينار (اللبناني/الأزرق) قال عليه «غالية هلبا»."
+     },
+     {
+      "n": 6,
+      "answer": "T",
+      "why_ar": "شرا القميص الأصفر بستة دينار."
+     },
+     {
+      "n": 7,
+      "answer": "F",
+      "why_ar": "بستة دينار مش سبعة."
+     },
+     {
+      "n": 8,
+      "answer": "F",
+      "why_ar": "رجع للدار والقميص طلع كبير هلبا (too big) مش صغير."
+     },
+     {
+      "n": 9,
+      "answer": "T",
+      "why_ar": "«I've got that man's shirt» — خذا القميص الغلط."
+     }
+    ],
+    "why_ar": "تسع جمل T/F على الحكاية: نرجعو للصفحتين ونقارنو. علاش؟ لأن الحكم على الجملة يجي من القصة، مو من الذاكرة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l8-img1",
+    "path": "prep1/u5/images/prep1-u5-l8-cb-story1.jpg",
+    "caption_ar": "لوحات 1 و2 — ستة دينار والشراء (كتاب الحصة ص44)",
+    "w": 800,
+    "h": 751,
+    "bytes": 113669
+   },
+   {
+    "id": "prep1-u5-l8-img2",
+    "path": "prep1/u5/images/prep1-u5-l8-cb-story2.jpg",
+    "caption_ar": "لوحات 3 و4 — الأم والقميص الجديد (كتاب الحصة ص44)",
+    "w": 800,
+    "h": 658,
+    "bytes": 93658
+   },
+   {
+    "id": "prep1-u5-l8-img3",
+    "path": "prep1/u5/images/prep1-u5-l8-cb-story3.jpg",
+    "caption_ar": "لوحات 5 و6 — كبير هلبا والقميص الغلط (كتاب الحصة ص44)",
+    "w": 800,
+    "h": 377,
+    "bytes": 44334
+   },
+   {
+    "id": "prep1-u5-l8-img4",
+    "path": "prep1/u5/images/prep1-u5-l8-wb-a.jpg",
+    "caption_ar": "تمرين A — صح/غلط على الحكاية (كتاب الواجب ص41)",
+    "w": 800,
+    "h": 557,
+    "bytes": 38548
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "It's six ___ .",
+    "options": [
+     "dinars",
+     "dinar",
+     "a dinar"
+    ],
+    "answer": "dinars",
+    "why_ar": "بعد الأرقام الكبيرة (6) الاسم جمع."
+   },
+   {
+    "q_en": "Have you got a new shirt? — Yes, I've got a ___ one.",
+    "options": [
+     "yellow",
+     "yellows",
+     "yellowing"
+    ],
+    "answer": "yellow",
+    "why_ar": "صفة قبل one بلا s."
+   },
+   {
+    "q_en": "His shirt is too ___ . (كبير هلبا)",
+    "options": [
+     "big",
+     "small",
+     "new"
+    ],
+    "answer": "big",
+    "why_ar": "too big = كبير هلبا."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "5.8 ما فيهاش صوت رسمي؛ الحكاية مطبوعة كاملة فالحل من النص.",
+    "5.8 WB A بند 4: القميص المرفوض في اللوحة 4 نبيتي غامق (ماشي أخضر) — F مؤكّد من الصورة، ماشي بالاستبعاد."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص44 كصورة (1 يناير 2027).",
+   "workbook_answers — T/F من الحكاية ص43–44."
+  ]
+ }
+}

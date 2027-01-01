@@ -1,0 +1,313 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.3 (Are there any sandwiches?). المصدر: كتاب الحصة ص63، وكتاب الواجب ص59. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   64
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l3",
+  "order": 3,
+  "code": "8.3",
+  "title_en": "Are there any sandwiches?",
+  "title_ar": "فيه سندويشات؟ — some و any",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 63,
+    "pdf_page": 65
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 59,
+    "pdf_page": 59
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل بـ Are there any …? و Is there any …? ويجاوب No, there aren't. / Yes, there are.",
+   "يستعمل some في الإثبات و any في السؤال والنفي",
+   "يسمّي أكل الرحلة: cheese, biscuits, fruit, grapes, apples, water",
+   "يبني حوار قصير عن اللي في الشنطة واللي في المنيو"
+  ],
+  "vocabulary": [
+   {
+    "en": "sandwiches",
+    "ar_ly": "سندويشات",
+    "ipa": "/ˈsænwɪdʒɪz/",
+    "example": "Are there any sandwiches?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grapes",
+    "ar_ly": "عنب",
+    "ipa": "/ɡreɪps/",
+    "example": "A bunch of grapes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bunch",
+    "ar_ly": "عنقود",
+    "ipa": "/bʌntʃ/",
+    "example": "a bunch of grapes",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fruit",
+    "ar_ly": "فاكهة",
+    "ipa": "/fruːt/",
+    "example": "There's some fruit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hungry",
+    "ar_ly": "جيعان",
+    "ipa": "/ˈhʌŋɡri/",
+    "example": "I'm hungry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bag",
+    "ar_ly": "شنطة",
+    "ipa": "/bæɡ/",
+    "example": "What's in the bag?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "any",
+    "ar_ly": "أي / شي",
+    "ipa": "/ˈeni/",
+    "example": "Are there any sandwiches?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "some",
+    "ar_ly": "شوية",
+    "ipa": "/sʌm/",
+    "example": "There are some apples.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "some في الإثبات",
+    "explain_ar": "There are some apples. There's some cheese. — الجملة مثبتة، فنستعملو some."
+   },
+   {
+    "point": "any في السؤال والنفي",
+    "explain_ar": "Are there any sandwiches? — No, there aren't any. / There isn't any juice."
+   },
+   {
+    "point": "Is there / Are there",
+    "explain_ar": "Is there للمفرد والكمية: Is there any juice? · Are there للجمع: Are there any sandwiches?"
+   },
+   {
+    "point": "الجواب المختصر",
+    "explain_ar": "Yes, there is. / No, there isn't. · Yes, there are. / No, there aren't."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Let's stop, Jack. I'm hungry.",
+    "ar_ly": "خلّينا نقف يا جاك. أنا جيعان.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص63)"
+   },
+   {
+    "en": "Are there any sandwiches? — No, there aren't, but there is a packet of biscuits.",
+    "ar_ly": "فيه سندويشات؟ — لا، ما فيش، بس فيه باكت بسكوت.",
+    "label_ar": "من الحوار (ص63)"
+   },
+   {
+    "en": "Is there any juice? — No, but there's some fruit: a bunch of grapes and two apples.",
+    "ar_ly": "فيه عصير؟ — لا، بس فيه فاكهة: عنقود عنب وتفاحتين.",
+    "label_ar": "من الحوار (ص63)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 63,
+    "instruction": "Look and say.",
+    "answers_ar": "الولاد واقفين بالدراجات: Let's stop, Jack. I'm hungry. / What's in the bag?",
+    "why_ar": "الصور توري ولاد بالدراجات: Let's stop, Jack. I'm hungry. علاش Let's؟ لأنها اقتراح — نفس اللي خذيناه في 3.7.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 63,
+    "instruction": "Read and listen.",
+    "answers_ar": "الحوار: some cheese · a bottle of water · any sandwiches؟ → No, there aren't, but there is a packet of biscuits · any juice؟ → No, but there's some fruit, a bunch of grapes and two apples.",
+    "why_ar": "الحوار: some cheese، a bottle of water، وأسئلة any sandwiches? / any juice? علاش some في الموجب وany في السؤال؟ لأن some في الجملة الموجبة، وany في السؤال والنفي.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 63,
+    "instruction": "Ask and answer in pairs.",
+    "answers_ar": "أسئلة مفتوحة: Is there any cheese? / Are there any apples? والجواب Yes, there is. أو No, there aren't.",
+    "why_ar": "نسألو: Is there any cheese? / Are there any apples? والجواب Yes, there is / No, there aren't. علاش is مرة وare مرة؟ لأن cheese غير معدود ← is، وapples جمع ← are.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 59,
+    "lesson_code": "8.3",
+    "instruction": "Listen and tick the food they want.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا — ما نخمّنوش. المنيو فيه 8 حاجات: tomato soup، chicken، fish، rice، salad، vegetables، fruit، ice-cream، والاسمين حسن وعائشة.",
+    "audio_needed": true,
+    "why_ar": "سماع: نسمع حسن وعائشة وشنو يبغو من المنيو. علاش ما نخمّنوش؟ لأن الطلب في الصوت مش في الصفحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 59,
+    "lesson_code": "8.3",
+    "instruction": "Write about Aisha and Hasan.",
+    "answers_ar": "1 Aisha doesn't want any soup. · 2 Is there any chocolate ice-cream? · 3 Hasan wants fish, then rice with salad and vegetables. · 4 Are there any grapes? · 5 The waiter says: No, sorry. There aren't any grapes today.",
+    "why_ar": "نكتبو على عائشة وحسن: Aisha doesn't want any soup. علاش any في النفي؟ لأن النفي ياخذ any مو some.",
+    "verify_note_ar": "الكتاب المطبوع في المنيو: ice-cream (بلا cake)؛ كتبنا chocolate ice-cream حسب المنيو ونصّ السماع.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 59,
+    "lesson_code": "What do you want from the menu?",
+    "instruction": "جواب حرّ: I'd like some chicken and rice, please. / Can I have some fruit, please?",
+    "answers_ar": "الطالب يختار من المنيو ويكتب طلبو.",
+    "audio_needed": false,
+    "why_ar": "الطلب المؤدب: I'd like some chicken and rice، ولا Can I have some fruit? علاش I'd like؟ لأنها ألطف من I want في المطعم."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l3-img1",
+    "path": "prep1/u8/images/prep1-u8-l3-cb-a.jpg",
+    "caption_ar": "تمرين A — الولاد والدراجات: I'm hungry (كتاب الحصة ص63)",
+    "w": 800,
+    "h": 551,
+    "bytes": 69025
+   },
+   {
+    "id": "prep1-u8-l3-img2",
+    "path": "prep1/u8/images/prep1-u8-l3-cb-b.jpg",
+    "caption_ar": "تمرين B — الحوار: Are there any sandwiches? (كتاب الحصة ص63)",
+    "w": 800,
+    "h": 663,
+    "bytes": 80838
+   },
+   {
+    "id": "prep1-u8-l3-img3",
+    "path": "prep1/u8/images/prep1-u8-l3-cb-c.jpg",
+    "caption_ar": "تمرين C و Look! — some و any (كتاب الحصة ص63)",
+    "w": 800,
+    "h": 544,
+    "bytes": 45718
+   },
+   {
+    "id": "prep1-u8-l3-img4",
+    "path": "prep1/u8/images/prep1-u8-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — سماع وتأشير من المنيو (كتاب الواجب ص59)",
+    "w": 800,
+    "h": 1182,
+    "bytes": 58955
+   },
+   {
+    "id": "prep1-u8-l3-img5",
+    "path": "prep1/u8/images/prep1-u8-l3-wb-b.jpg",
+    "caption_ar": "تمرين B — اكتب عن عائشة وحسن (كتاب الواجب ص59)",
+    "w": 800,
+    "h": 581,
+    "bytes": 31463
+   },
+   {
+    "id": "prep1-u8-l3-img6",
+    "path": "prep1/u8/images/prep1-u8-l3-wb-c.jpg",
+    "caption_ar": "تمرين C — شنو تبي من المنيو (كتاب الواجب ص59)",
+    "w": 800,
+    "h": 340,
+    "bytes": 18598
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "There are ___ apples in the bag.",
+    "options": [
+     "any",
+     "some",
+     "a"
+    ],
+    "answer": "some",
+    "why_ar": "جملة مثبتة، فنستعملو some."
+   },
+   {
+    "q_en": "Are there ___ biscuits?",
+    "options": [
+     "some",
+     "any",
+     "a"
+    ],
+    "answer": "any",
+    "why_ar": "في السؤال نستعملو any."
+   },
+   {
+    "q_en": "— Are there any sandwiches? — No, there ___.",
+    "options": [
+     "aren't",
+     "isn't",
+     "not"
+    ],
+    "answer": "aren't",
+    "why_ar": "sandwiches جمع، فالجواب aren't."
+   },
+   {
+    "q_en": "___ there any juice?",
+    "options": [
+     "Is",
+     "Are",
+     "Am"
+    ],
+    "answer": "Is",
+    "why_ar": "juice كمية ما نعدّوهاش، فنسألو بـ Is there."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.3 WB A — سماع بلا صوت رسمي، ما انحلّش.",
+    "8.3 WB B — بند 3 (طلب حسن) يتبع قائمة السماع اللي بلا صوت؛ كتبناه كاحتمال موافق للمنيو، ما نجزمش."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص63 كصورة (1 يناير 2027).",
+   "workbook_answers — ص59؛ A مقيّد بغياب الصوت."
+  ]
+ }
+}

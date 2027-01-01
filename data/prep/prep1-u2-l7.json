@@ -1,0 +1,280 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.7 (Ali is ill.). المصدر: كتاب الحصة ص19، وكتاب الواجب ص18. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l7",
+  "order": 7,
+  "code": "2.7",
+  "title_en": "Ali is ill.",
+  "title_ar": "علي مريض — الشكوى والمرض",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 19,
+    "pdf_page": 21
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 18,
+    "pdf_page": 18
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الأمراض: headache / stomachache / temperature",
+   "يسأل What's the matter? و Have you got …?",
+   "يجاوب Yes, I have. / No, I haven't.",
+   "يكتب الحوار كامل بالكلمات المعطاة"
+  ],
+  "vocabulary": [
+   {
+    "en": "ill",
+    "ar_ly": "مريض",
+    "ipa": "/ɪl/",
+    "example": "Ali's in bed today. He's ill.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "headache",
+    "ar_ly": "صداع / وجيعة في الراس",
+    "ipa": "/ˈhedeɪk/",
+    "example": "Have you got a headache?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stomachache",
+    "ar_ly": "وجيعة في الكرش",
+    "ipa": "/ˈstʌməkeɪk/",
+    "example": "Have you got a stomachache?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "temperature",
+    "ar_ly": "سخانة / حرارة",
+    "ipa": "/ˈtemprətʃə(r)/",
+    "example": "Are you hot? Have you got a temperature?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What's the matter?",
+    "ar_ly": "مالك؟ / شن صايرلك؟",
+    "ipa": "/wɒts ðə ˈmætə(r)/",
+    "example": "What's the matter, Ali?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Have you got a …? — Yes, I have. / No, I haven't.",
+    "explain_ar": "السؤال على المرض: Have you got a headache? الجواب القصير: Yes, I have. ولا No, I haven't. (ما نقولوش Yes, I do)."
+   },
+   {
+    "point": "I feel ill.",
+    "explain_ar": "كيف نحكي على روحنا: I feel ill (حاسس روحي مريض). وما نقولوش I am ill بس — الاثنين صح، بس الكتاب يستعمل feel."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Ali's in bed today. He's ill. What's the matter, Ali? — I feel ill. Have you got a headache? — No, I haven't. Have you got a stomachache? — No, I haven't. Are you hot? Have you got a temperature? — Yes, I think so.",
+    "ar_ly": "علي في السرير اليوم، مريض. مالك يا علي؟ — حاسس روحي مريض. عندك صداع؟ — لا. عندك وجيعة في الكرش؟ — لا. حاسس بالحرارة؟ عندك سخانة؟ — اي، أظن.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 19,
+    "instruction": "Say the words.",
+    "answers_ar": "الكلمات الثلاثة: headache (صداع)، stomachache (وجيعة في الكرش)، temperature (سخانة). ومعاها الجملة: Ali's in bed today. He's ill.",
+    "audio_needed": true,
+    "why_ar": "ثلاث كلمات للأعراض: headache (صداع)، stomachache (وجيعة كرش)، temperature (سخانة). علاش كلهم فيهم ache؟ لأن ache معناها وجيعة: head = راس، stomach = كرش."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 19,
+    "instruction": "Listen and follow.",
+    "answers_ar": "الحوار كامل: What's the matter, Ali? / I feel ill. / Have you got a headache? / No, I haven't. / Have you got a stomachache? / No, I haven't. / Are you hot? Have you got a temperature? / Yes, I think so. — اللي يسأل هو أم علي، وعلي جاوب: ما عندوش صداع ولا وجيعة كرش، بس عنده سخانة.",
+    "audio_needed": true,
+    "why_ar": "السؤال What's the matter? (شنو بيك؟) والجواب I feel ill. وبعدها نسألو على العَرَض: Have you got a headache? — No, I haven't. وعلاش السخانة بسؤال Are you hot? لأنها حالة في الجسم مو حاجة «عندك»."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 19,
+    "instruction": "Make more conversations.",
+    "answers_ar": "تمرين كلام. نموذج: What's the matter? — I feel ill. / Have you got a headache? — Yes, I have. / Have you got a temperature? — No, I haven't. — الطالب يبدّل بين الأمراض الثلاثة وبين Yes, I have و No, I haven't.",
+    "audio_needed": false,
+    "why_ar": "نبدّلو العَرَض في كل حوار: headache، stomachache، temperature، والجواب Yes, I have / No, I haven't. علاش نفس القالب؟ لأن الأسئلة كلها Have you got، فالجواب يتبع have."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 18,
+    "lesson_code": "2.7",
+    "instruction": "Write the missing vowels and match the words to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "temperature — الصورة b",
+      "why_ar": "t_mp_r_t_r_ فيها الحروف t,m,p,r,t,r والباقي حروف علة: t-e-m-p-e-r-a-t-u-r-e. والصورة b ولد حاطط ميزان حرارة في فمه ويعرق."
+     },
+     {
+      "n": 2,
+      "answer": "headache — الصورة a",
+      "why_ar": "h__d__ch_ = h-e-a-d-a-c-h-e. والصورة a ولد حاطط إيده على راسه."
+     },
+     {
+      "n": 3,
+      "answer": "stomachache — الصورة c",
+      "why_ar": "st_m_ch_che = s-t-o-m-a-c-h-a-c-h-e. والصورة c إيد على الكرش."
+     }
+    ],
+    "why_ar": "نكمّل الحروف الناقصة ونوصّلو بالصورة: temperature فيها e-a-u-e، وheadache فيها e-a-a-e. علاش الصورة تعاونا؟ لأن الرسمة توري السخانة (ترمومتر) والصداع (إيد على الراس).",
+    "verify_note_ar": "الصفحة مقروءة من ص18 بدقة عالية (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 18,
+    "lesson_code": "2.7",
+    "instruction": "Complete the conversation. Practise it with a partner.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What's the matter, Jack?"
+     },
+     {
+      "n": 2,
+      "answer": "I feel ill."
+     },
+     {
+      "n": 3,
+      "answer": "Have you got a temperature?"
+     },
+     {
+      "n": 4,
+      "answer": "No, I haven't."
+     },
+     {
+      "n": 5,
+      "answer": "Have you got a headache?"
+     },
+     {
+      "n": 6,
+      "answer": "No, I haven't."
+     },
+     {
+      "n": 7,
+      "answer": "Have you got a stomachache?"
+     },
+     {
+      "n": 8,
+      "answer": "Yes, I have."
+     }
+    ],
+    "why_ar": "نكمّلو الحوار بترتيب: شنو بيك ← العَرَض ← الجواب. علاش السؤال الأول What's the matter؟ لأن الحوار يبدا بالسؤال عن الحالة قبل التفاصيل.",
+    "verify_note_ar": "الجواب الأخير معطى في الكتاب (Yes)؛ والصورة اللي فيها إيد على الكرش هي c في تمرين A ص18."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l7-img1",
+    "path": "prep1/u2/images/prep1-u2-l7-cb-a.jpg",
+    "caption_ar": "مفردات 2.7 — headache / stomachache / temperature (كتاب الحصة ص19)",
+    "w": 800,
+    "h": 417,
+    "bytes": 27209
+   },
+   {
+    "id": "prep1-u2-l7-img2",
+    "path": "prep1/u2/images/prep1-u2-l7-cb-b.jpg",
+    "caption_ar": "حوار 2.7 — What's the matter, Ali? (كتاب الحصة ص19)",
+    "w": 800,
+    "h": 922,
+    "bytes": 65460
+   },
+   {
+    "id": "prep1-u2-l7-img3",
+    "path": "prep1/u2/images/prep1-u2-l7-wb-a-b.jpg",
+    "caption_ar": "تمرين A (حروف العلة) و B (إكمال الحوار) (كتاب الواجب ص18)",
+    "w": 800,
+    "h": 1326,
+    "bytes": 57621
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الحوار والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "What's the ___ , Ali? — I feel ill.",
+    "options": [
+     "matter",
+     "madder",
+     "mother"
+    ],
+    "answer": "matter",
+    "why_ar": "What's the matter? = مالك؟"
+   },
+   {
+    "q_en": "Have you got a ___? — Yes, I have. I'm hot.",
+    "options": [
+     "temperature",
+     "headache",
+     "stomachache"
+    ],
+    "answer": "temperature",
+    "why_ar": "حاسس بالحرارة = temperature."
+   },
+   {
+    "q_en": "Have you got a headache? — No, I ___.",
+    "options": [
+     "haven't",
+     "haven't got",
+     "don't"
+    ],
+    "answer": "haven't",
+    "why_ar": "الجواب القصير لـ Have you got: No, I haven't."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (1 يناير 2027).",
+   "تمرين A ص19 (Say the words) و B (Listen and follow) يحتاجون الصوت الرسمي، وهو غير متوفر — الحل مكتوب من النص المطبوع في الكتاب نفسه."
+  ]
+ }
+}

@@ -1,0 +1,538 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 6 — الدرس 6.4 (Fawzi Meets Yuki). المصدر: كتاب الحصة 67، وكتاب الواجب 67-68. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u6",
+  "order": 6,
+  "title_en": "Friends Abroad",
+  "title_ar": "أصدقاء في الخارج",
+  "course_book_pages": [
+   64,
+   73
+  ],
+  "workbook_pages": [
+   61,
+   70
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u6-l4",
+  "order": 4,
+  "code": "6.4",
+  "title_en": "Fawzi Meets Yuki",
+  "title_ar": "فوزي يلاقي يوكي",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 67,
+    "pdf_page": 68,
+    "page_range_ar": "67"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 67,
+    "pdf_page": 68,
+    "page_range_ar": "67-68"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص64 = PDF 65، ص68 = PDF 69؛ الواجب ص61 = PDF 62، ص66 = PDF 67؛ المعلم ص104 = PDF 105."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يعمل تعارف رسمي بالإنجليزي: How do you do? / Welcome / sir.",
+   "يخمّن معنى كلمة جديدة من السياق بلا قاموس.",
+   "يقرا نص من فقرتين ويعرف موضوع كل فقرة.",
+   "يستخرج معلومات محددة من النص: أول حاجة غريبة، أسماء الناس، صفاتهم.",
+   "يقارن بين الناس بالصفات: comparative و superlative.",
+   "يكتب وصف لروحه في مشروع صغير مع القسم."
+  ],
+  "vocabulary": [
+   {
+    "en": "introduce",
+    "ar_ly": "يعرّف حد على حد",
+    "ipa": "/ˌɪntrəˈdjuːs/",
+    "example": "Yuki introduced Fawzi to his parents.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "introduction",
+    "ar_ly": "تعريف، كلام التعارف",
+    "ipa": "/ˌɪntrəˈdʌkʃn/",
+    "example": "Listen to the introductions at the airport.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sir",
+    "ar_ly": "سيدي، كلمة احترام للراجل",
+    "ipa": "/sɜː(r)/",
+    "example": "How do you do, sir?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "madam",
+    "ar_ly": "سيدتي، كلمة احترام للمرأة",
+    "ipa": "/ˈmædəm/",
+    "example": "Good morning, madam. Welcome to Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "welcome",
+    "ar_ly": "مرحبا بك، أهل وسهل",
+    "ipa": "/ˈwelkəm/",
+    "example": "You are very welcome.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "on the way",
+    "ar_ly": "في الطريق، وهم ماشيين",
+    "ipa": "/ɒn ðə weɪ/",
+    "example": "On the way, Fawzi noticed many other strange things.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "notice",
+    "ar_ly": "يلاحظ، يشوف حاجة ويهتم بيها",
+    "ipa": "/ˈnəʊtɪs/",
+    "example": "Fawzi noticed that his father drove on the left.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "strange",
+    "ar_ly": "غريب، غير متعارف عليه",
+    "ipa": "/streɪndʒ/",
+    "example": "Some people were wearing traditional clothes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "understand",
+    "ar_ly": "يفهم",
+    "ipa": "/ˌʌndəˈstænd/",
+    "example": "Fawzi could not understand a word.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shake hands with",
+    "ar_ly": "يسلّم باليد على حد",
+    "ipa": "/ʃeɪk hændz wɪð/",
+    "example": "He shook hands with Mr Ono.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "while",
+    "ar_ly": "بينما، في نفس الوقت اللي",
+    "ipa": "/waɪl/",
+    "example": "While they were driving to the house, Fawzi looked out of the window.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "meaning",
+    "ar_ly": "المعنى",
+    "ipa": "/ˈmiːnɪŋ/",
+    "example": "Find words that mean the following.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "label",
+    "ar_ly": "يعلّم، يكتب اسم على حاجة",
+    "ipa": "/ˈleɪbl/",
+    "example": "Label the pictures with the names in the box.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plump",
+    "ar_ly": "ممتلي شوية، كلمة مؤدبة مش «سمين»",
+    "ipa": "/plʌmp/",
+    "example": "Mrs Ono is shorter and plumper than Mr Ono.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المقارنة: comparative و superlative",
+    "explain_ar": "لما نقارنو زوز: نزيدو er على الصفة القصيرة + than: taller than, shorter than, younger than, older than, plumper than. الصفة اللي تنتهي بـ y تصير ier: happy تصير happier. والصفة الطويلة نستعملو قبلها more: more interesting than. ولما نقارنو واحد مع الكل نستعملو the + est: the tallest, the smallest، ولا the most + الصفة الطويلة: the most interesting. الصفات الشاذة: good تصير better وبعدها the best، وbad تصير worse وبعدها the worst."
+   },
+   {
+    "point": "مضاعفة الحرف الأخير: big تصير bigger",
+    "explain_ar": "الصفة القصيرة اللي فيها حرف علة واحد وحرف ساكن في الآخر نضاعفو الحرف الساكن: big تصير bigger وبعدها the biggest، وhot تصير hotter، وthin تصير thinner. وplump تصير plumper، وshort تصير shorter بلا مضاعفة."
+   },
+   {
+    "point": "التعارف الرسمي (Formal introductions)",
+    "explain_ar": "لما نعرّفو حد على حد نقولو: This is my father. / Dad, this is Mr Salim and this is Fawzi. والجواب الرسمي: How do you do? (مش سؤال على الصحة، هي تحية)، وبعدها: Nice to meet you. / You are very welcome. مع الراجل نقولو sir ومع المرأة madam."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Fawzi Meets Yuki",
+    "ar_ly": "الدرس هذا فيه زوز حوايج: محادثة التعارف في المطار (يوكي يعرّف فوزي على بوه وأمه)، ونص على الطريق من المطار لدار عمّ يوكي. من المحادثة نتعلّمو كلام التعارف الرسمي، ومن النص نتعلّمو الصفات والمقارنة بين الناس."
+   },
+   {
+    "label_ar": "المحادثة 37: ثلاث تعارف",
+    "en": "Track 37: three introductions",
+    "ar_ly": "الجزء الأول: يوكي وفوزي يتلاقاو، يوكي يسأل «Hello, are you Fawzi?» وفوزي يجاوب «Yes. And you must be Yuki.» الجزء الثاني: يوكي يعرّف فوزي على بوه: «This is my father. Dad, this is Mr Salim and this is Fawzi.» وبوه يقول «How do you do? You are very welcome.» وبعدها يعرّفو على أمه: «And this is my mother.» وأمه تقول «How do you do? Welcome to Japan.»"
+   },
+   {
+    "label_ar": "نص الطريق لدار العمّ",
+    "en": "At Yuki's uncle's house",
+    "ar_ly": "الفوزي وبوه مشاو بالكرهبة لدار عمّ يوكي، وبوه كان يسوق على اليسار. في الطريق فوزي لاحظ حوايج غريبة: ناس لابسين لبسة تقليدية، ولوحات الحوانت باليابانية. فوزي ما فهمش كلمة، بصح الرحلة كانت مثيرة للاهتمام. في الدار تعرّف على بقية العايلة: عمّ يوكي راجل ضخم، في الأول فوزي خاف منو شوية، بصح السيد Mitsubishi كان طيّب وهلبا ودود. خوه Giro عمرو ستاش، طويل ورقيق وهادي هلبا. وأخته Reiko العكس: عمرها سبع سنين وتحب تحكي هلبا، وحكات مع فوزي باليابانية خاطر ما تعرفش إنجليزي، وتضحك هلبا. الكل كانو ودودين."
+   },
+   {
+    "label_ar": "كيفاش نقارنو؟",
+    "en": "Comparatives and superlatives",
+    "ar_ly": "باش نقولو يوكي أصغر من Giro: Yuki is younger than Giro. وباش نقولو Reiko أصغر واحد في العايلة: Reiko is the youngest person in the family. القاعدة: زوز = er + than، والواحد اللي فوق الكل = the + est. والصفات الطويلة كيف interesting نستعملو more / the most."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 67,
+    "instruction": "Listen and read. Then practise the introductions.",
+    "answers_ar": [
+     "نسمعو المحادثة 37 (ثلاث أجزاء) ونقراوها، بعدها نعملوها في مجموعات.",
+     "الجزء 1: Yuki: Hello, are you Fawzi? / Fawzi: Yes. And you must be Yuki. Hello. / Yuki: How do you do? Come and meet my parents.",
+     "الجزء 2: Yuki: This is my father. Dad, this is Mr Salim and this is Fawzi. / Fawzi: How do you do, sir? / Mr Ono: How do you do? You are very welcome.",
+     "الجزء 3: Yuki: And this is my mother. / Fawzi: How do you do? It's nice to meet you. / Mrs Ono: How do you do? Welcome to Japan.",
+     "بعدها نعاودوها بأسماء عايلات أخرى، كل واحد ياخد دور (الأب، الأم، الولد، صاحب الولد)."
+    ],
+    "audio_needed": true,
+    "audio_track": "37",
+    "verify_note_ar": "نص المحادثة 37 كامل في كتاب المعلم ص111، والجواب من نفس الصفحة.",
+    "why_ar": "نشاط شفوي: تسمع المحادثة 37 وتعملها. ما فيه حل كتابي، والتصحيح على النطق والتعريف (How do you do?)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 67,
+    "instruction": "Underline the words in the text that describe people.",
+    "answers_ar": [
+     "الصفات اللي توصف الناس في النص: huge (عمّ يوكي)، kind و friendly (السيد Mitsubishi)، tall و thin و quiet (Giro)، (she is) seven، (she talks) a lot، friendly (الكل).",
+     "وفي الوصف: my father is very tall و my mother is shorter. (الطول ما تكلّمش عليه في المحادثة، الكلام عليه في النص.)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص112: «Ask students to look for adjectives in the text which specifically describe people, for example huge».",
+    "why_ar": "الصفة توصف الشخص (tall، kind، quiet)، والفعل يبقى فعل. والقاعدة: الصفة قبل الاسم ولا بعد be."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 67,
+    "instruction": "Circle the words in the text that describe things.",
+    "answers_ar": [
+     "الصفات اللي توصف الحوايج: strange (things)، traditional (clothes)، Japanese (signs)، interesting (journey).",
+     "زيد في الوصف: a dark suit، grey hair، a green jacket، a kimono."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص112: «look for adjectives used which describe objects, for example, a very interesting journey».",
+    "why_ar": "نفس القاعدة على الحوايج (traditional clothes، interesting journey). نفس موضع الصفة، والمختلف هو الموصوف."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 67,
+    "instruction": "Now do Exercises A to D on pages 67 and 68 of the Workbook.",
+    "answers_ar": [
+     "الحل كامل تحت في تمارين كتاب الواجب A وB وC وD."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "من كتاب المعلم ص112.",
+    "why_ar": "إحالة: تمارين A–D ص67–68، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 67,
+    "lesson_code": "6.4",
+    "audio_needed": false,
+    "instruction": "Read page 67 of your Course Book and find words that mean the following:",
+    "why_ar": "المرادف من النص: while they were driving = on the way. والمرادف ياخذ معناه من الجملة كاملة.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "while they were driving to the house = on the way",
+      "why_ar": "«On the way, Fawzi noticed…» يعني وهم ماشيين في الطريق."
+     },
+     {
+      "n": "2",
+      "answer": "saw = noticed",
+      "why_ar": "noticed معناها لاحظ، شاف حاجة واهتم بيها."
+     },
+     {
+      "n": "3",
+      "answer": "new to him = strange",
+      "why_ar": "«many other strange things» يعني حوايج غريبة عليه، جديدة."
+     },
+     {
+      "n": "4",
+      "answer": "the opposite of 'modern' = traditional",
+      "why_ar": "«traditional clothes» هي عكس اللبسة العصرية."
+     },
+     {
+      "n": "5",
+      "answer": "names and notices = signs",
+      "why_ar": "«The signs above the shops» هي اللوحات اللي فيها الأسماء والإعلانات."
+     },
+     {
+      "n": "6",
+      "answer": "did not know the meaning of = could not understand a word",
+      "why_ar": "«Fawzi could not understand a word» يعني ما فهمش ولا كلمة."
+     },
+     {
+      "n": "7",
+      "answer": "the other people (in Yuki's family) = the rest of Yuki's family",
+      "why_ar": "«the rest» يعني الباقي من العايلة."
+     },
+     {
+      "n": "8",
+      "answer": "was frightened of = was afraid of",
+      "why_ar": "«Fawzi was a little afraid of him» يعني خاف منو شوية."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص112. البند الثامن مقطوع في الصورة اللي عندنا، والجواب مأخوذ من مفتاح كتاب المعلم: afraid of."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 67,
+    "lesson_code": "6.4",
+    "audio_needed": false,
+    "instruction": "Answer these questions about the text on page 67 of your Course Book.",
+    "why_ar": "الجواب من النص: «drove the car on the left». وأول جملة توصف الفرق، وهي الدليل.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Cars drive on the left.",
+      "why_ar": "«Yuki's father drove the car on the left.» هذي أول حاجة غريبة لاحظها فوزي."
+     },
+     {
+      "n": "2a",
+      "answer": "Mr Mitsubishi is Yuki's uncle.",
+      "why_ar": "«Yuki's uncle is a huge man… but Mr Mitsubishi was very kind and friendly.»"
+     },
+     {
+      "n": "2b",
+      "answer": "Giro is Yuki's brother.",
+      "why_ar": "«Yuki's brother, Giro, is sixteen.»"
+     },
+     {
+      "n": "2c",
+      "answer": "Reiko is Yuki's sister.",
+      "why_ar": "«His sister, Reiko, is the opposite.»"
+     },
+     {
+      "n": "3a",
+      "answer": "Mr Mitsubishi - ننطقوها /ˌmɪtsʊˈbiːʃi/ (وكذلك /mɪtsʊˈbɪʃi/)",
+      "why_ar": "الاسم ياباني، والنطق اللي في كتاب المعلم ص112 هو /mɪtsʊˈbɪʃi/، والنطق الإنجليزي المعتاد /ˌmɪtsʊˈbiːʃi/ (البي طويلة) — حطّينا الزوز."
+     },
+     {
+      "n": "3b",
+      "answer": "Reiko - ننطقوها /ˈreɪkəʊ/",
+      "why_ar": "النطق من كتاب المعلم ص112."
+     },
+     {
+      "n": "إضافة",
+      "answer": "الحوايج الغريبة اللي لاحظها فوزي ثلاث: بوه ساق على اليسار، ناس لابسين لبسة يابانية تقليدية (كيمونو)، ولوحات الحوانت باليابانية.",
+      "why_ar": "من كتاب المعلم ص112: elicit the answer, three."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص112. صياغة السؤال 3 مقطوعة في الصورة اللي عندنا (السطر تحت 2c)، والمفتاح يعطي النطق الصحيح للاسمين، فحلّيناه على هذا الأساس."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 67,
+    "lesson_code": "6.4",
+    "audio_needed": false,
+    "instruction": "Read the texts on page 67 of your Course Book again. Label the pictures.",
+    "why_ar": "تسمية الأشخاص من الوصف: الراجل الضخم = Mr Mitsubishi، والطويل النحيف = Giro. والوصف هو المفتاح.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Mr Mitsubishi",
+      "why_ar": "الراجل الضخم اللي في الصورة الأولى."
+     },
+     {
+      "n": "2",
+      "answer": "Reiko",
+      "why_ar": "البنت الصغيرة، عمرها سبع سنين."
+     },
+     {
+      "n": "3",
+      "answer": "Giro",
+      "why_ar": "الشاب الطويل الرقيق، عمره ستاش."
+     },
+     {
+      "n": "4",
+      "answer": "Mr Ono",
+      "why_ar": "بوه، لابس نظارة وبذلة غامقة."
+     },
+     {
+      "n": "5",
+      "answer": "Mrs Ono",
+      "why_ar": "أمه، لابسة كيمونو وشعرها رمادي."
+     },
+     {
+      "n": "6",
+      "answer": "Yuki",
+      "why_ar": "مكتوب Yuki في الكتاب حدا الصورة السادسة، وهو الولد اللي في الوسط."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص112 و114."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 68,
+    "lesson_code": "6.4",
+    "audio_needed": false,
+    "instruction": "Compare the people in Yuki's family. Use the correct forms of these adjectives to complete the sentences: young, tall, plump, big, short, old",
+    "why_ar": "المقارنة: younger than و older than. والقاعدة: -er + than للصفة القصيرة.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Yuki is younger than Giro, but older than Reiko.",
+      "why_ar": "يوكي عمره 13، Giro 16، Reiko 7."
+     },
+     {
+      "n": "2",
+      "answer": "Mrs Ono is shorter and plumper than Mr Ono.",
+      "why_ar": "النص: «My mother is shorter than my father» وplump = ممتلي شوية."
+     },
+     {
+      "n": "3",
+      "answer": "Mr Mitsubishi is bigger than Mr Ono.",
+      "why_ar": "العمّ راجل ضخم: «a huge man»."
+     },
+     {
+      "n": "4",
+      "answer": "Reiko is the youngest person in the family and Mr Mitsubishi is the tallest.",
+      "why_ar": "الواحد اللي فوق الكل: the + est. من صندوق الصفات في التمرين: young تصير the youngest، وtall تصير the tallest. (المفتاح ص114 مكتوب فيه «the smallest»، بس small مش في الصندوق، فالصح من الصندوق the youngest.)"
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص114 حرفياً، والفراغ الثاني «the tallest» مؤكد من المفتاح. في التمرين ست صفات والجمل أربعة، فمش كل صفة تتستعمل. المفتاح يستعمل smallest وهي مش في صندوق الصفات، فحطّينا the youngest وزدنا ملاحظة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 68,
+    "lesson_code": "6.4",
+    "audio_needed": false,
+    "instruction": "Write a description. Imagine your pen-friend is coming to visit you. You and your parents are going to meet him or her at the airport. Write a description so that your friend will recognize you.",
+    "why_ar": "نفس تمرين E في كتاب الحصة (وصف النفس في المطار): will be wearing. والهدف تعاود القاعدة بجمل من عندك.",
+    "answers": [
+     {
+      "n": "نموذج",
+      "answer": "I will be wearing a red T-shirt and long black jeans. I will also be wearing a blue baseball cap. It says 'Boston Red Sox' on it. My mother will be at the airport with me. She will be wearing a long, blue summer dress with yellow flowers on it.",
+      "why_ar": "نفس النموذج الرسمي من كتاب المعلم ص111، والتلميذ يكتب على روحه."
+     }
+    ],
+    "verify_note_ar": "النموذج من كتاب المعلم ص111."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u6-l4-img1",
+    "path": "prep2/u6/images/cb67_dialogue.jpg",
+    "caption_ar": "محادثة التعريف في المطار: يوكي يعرّف فوزي على بوه وأمه (كتاب الحصة ص67)",
+    "w": 800,
+    "h": 644,
+    "bytes": 70031
+   },
+   {
+    "id": "prep2-u6-l4-img2",
+    "path": "prep2/u6/images/cb67_uncle.jpg",
+    "caption_ar": "نص «At Yuki's uncle's house»: الطريق للدار، الحاجات الغريبة، وأهل يوكي (ص67)",
+    "w": 800,
+    "h": 486,
+    "bytes": 57351
+   },
+   {
+    "id": "prep2-u6-l4-img3",
+    "path": "prep2/u6/images/wb_l4a.jpg",
+    "caption_ar": "تمرين A: نلقاو في نص ص67 كلمات بمعنى ثمانية تعريفات (كتاب الواجب ص67)",
+    "w": 800,
+    "h": 426,
+    "bytes": 29474
+   },
+   {
+    "id": "prep2-u6-l4-img4",
+    "path": "prep2/u6/images/wb_l4b.jpg",
+    "caption_ar": "تمرين B: أسئلة على نص ص67: أول حاجة غريبة، ومنو هالناس (ص67)",
+    "w": 800,
+    "h": 507,
+    "bytes": 25826
+   },
+   {
+    "id": "prep2-u6-l4-img5",
+    "path": "prep2/u6/images/wb_l4c.jpg",
+    "caption_ar": "تمرين C: نعلّمو أسماء الناس على الصور الستة (ص67)",
+    "w": 800,
+    "h": 614,
+    "bytes": 42011
+   },
+   {
+    "id": "prep2-u6-l4-img6",
+    "path": "prep2/u6/images/wb_l4d.jpg",
+    "caption_ar": "تمرين D: المقارنة بين أهل يوكي بالصفات young / tall / plump / big / short / old (ص68)",
+    "w": 800,
+    "h": 495,
+    "bytes": 35921
+   },
+   {
+    "id": "prep2-u6-l4-img7",
+    "path": "prep2/u6/images/wb_l4e.jpg",
+    "caption_ar": "تمرين E: نكتبو وصف لروحنا باش صاحبنا يعرفنا في المطار (ص68)",
+    "w": 800,
+    "h": 190,
+    "bytes": 11595
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس فيه نص قراءة (ص67) ومحادثة (37). الصوت المطلوب للمحادثة 37 بس، وهو في كتاب المعلم ص111. نص القراءة يقراه التلميذ بنفسه.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "Reiko is the smallest person in the family. This sentence uses:",
+    "options": [
+     "a comparative",
+     "a superlative",
+     "the future continuous"
+    ],
+    "answer": 1,
+    "why_ar": "the smallest = الواحد اللي فوق الكل، يعني superlative. المقارنة بين زوز تكون smaller than."
+   },
+   {
+    "q_en": "What did Fawzi notice first on the way?",
+    "options": [
+     "The people were wearing kimonos",
+     "His father drove on the left",
+     "The signs were in Japanese"
+    ],
+    "answer": 1,
+    "why_ar": "النص يبدا بـ «Yuki's father drove the car on the left. On the way, Fawzi noticed many other strange things»."
+   },
+   {
+    "q_en": "Yuki says 'Dad, this is Fawzi.' What is Fawzi's answer?",
+    "options": [
+     "How do you do, sir?",
+     "Nice day, sir?",
+     "How are you doing, sir?"
+    ],
+    "answer": 0,
+    "why_ar": "في التعارف الرسمي الجواب يكون How do you do?، وهي تحية مش سؤال على الصحة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح النص فقرة بفقرة بالدارجة، وربطناه بالصفات اللي في التمارين، باش التلميذ يلقى الجواب بسرعة وقت المراجعة.",
+   "زدنا قاعدة مضاعفة الحرف الساكن (big تصير bigger) خاطرها ما مذكورة في الكتاب، والتلميذ يحتاجها في تمرين المقارنة."
+  ]
+ }
+}

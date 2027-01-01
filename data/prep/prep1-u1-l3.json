@@ -1,0 +1,291 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.3 (What do you do in the morning?). المصدر: كتاب الحصة ص7، وكتاب الواجب ص6. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l3",
+  "order": 3,
+  "code": "1.3",
+  "title_en": "What do you do in the morning?",
+  "title_ar": "شنو تدير في الصباح؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 7,
+    "pdf_page": 9
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 6,
+    "pdf_page": 6
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم 8 أنشطة يومية بالإنجليزي: go swimming, cycle, listen to music, watch TV, play table tennis, go shopping, read, do homework",
+   "يقدر يحكي شنو يدير في الصبح/العصر/الليل باستعمال in the morning / in the afternoon / in the evening",
+   "يتعلم الفعل في الحاضر مع I (I cycle, I play, I read) بلا s",
+   "يفهم جمل Jack و Lucy ويطلع منها شنو يدير كل واحد"
+  ],
+  "vocabulary": [
+   {
+    "en": "go swimming",
+    "ar_ly": "يمشي يعوم",
+    "ipa": "/ɡəʊ ˈswɪmɪŋ/",
+    "example": "I go swimming in the afternoon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cycle",
+    "ar_ly": "يركب بسكليتة",
+    "ipa": "/ˈsaɪkl/",
+    "example": "I cycle to school every morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "listen to music",
+    "ar_ly": "يسمع موسيقى",
+    "ipa": "/ˈlɪsn tə ˈmjuːzɪk/",
+    "example": "I listen to music in the evening.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "watch TV",
+    "ar_ly": "يتفرج تلفزة",
+    "ipa": "/wɒtʃ ˌtiːˈviː/",
+    "example": "I watch TV in the evening.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "play table tennis",
+    "ar_ly": "يلعب تنس طاولة",
+    "ipa": "/pleɪ ˈteɪbl ˈtenɪs/",
+    "example": "I play table tennis at school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "go shopping",
+    "ar_ly": "يمشي للسوق / يشري",
+    "ipa": "/ɡəʊ ˈʃɒpɪŋ/",
+    "example": "I go shopping on Fridays.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "read",
+    "ar_ly": "يقرا",
+    "ipa": "/riːd/",
+    "example": "I read books in the afternoon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "do homework",
+    "ar_ly": "يدير واجباته",
+    "ipa": "/duː ˈhəʊmwɜːk/",
+    "example": "I do my homework late in the evening.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "I + فعل (بلا s)",
+    "explain_ar": "مع I الفعل يجي زي ما هو: I play / I read / I cycle. ما نزيدوش s لأنها لـ he/she/it بس."
+   },
+   {
+    "point": "in the morning / in the afternoon / in the evening",
+    "explain_ar": "كل الأوقات هذي بـ in، إلا الليل at night (زي ما خذيناها في 1.2)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Jack: I cycle to school every morning. I play table tennis or go swimming in the afternoon. I do my homework late in the evening.",
+    "ar_ly": "جاك: نركب البسكليتة للمدرسة كل صباح. نلعب تنس طاولة ولا نمشي نعوم في العصر. ندير واجباتي في المسا متأخر.",
+    "label_ar": "نص مطبوع في الكتاب (بالونة جاك)"
+   },
+   {
+    "en": "Lucy: I read books in the afternoon and sometimes I go shopping. I listen to music or watch TV in the evening.",
+    "ar_ly": "لوسي: نقرا كتب في العصر ومرات نمشي للسوق. نسمع موسيقى ولا نتفرج تلفزة في المسا.",
+    "label_ar": "نص مطبوع في الكتاب (بالونة لوسي)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 7,
+    "instruction": "Look at the pictures and read the words.",
+    "answers_ar": "8 صور بالكلمات: 1 go swimming — 2 cycle — 3 listen to music — 4 watch TV — 5 play table tennis — 6 go shopping — 7 read — 8 do homework.",
+    "audio_needed": true,
+    "why_ar": "ثمانية أنشطة، والقاعدة فيهم وحدة: بعد go الفعل ياخذ ing (go swimming)، وبعد play اسم اللعبة يجي عادي (play table tennis). علاش الفرق؟ لأن go تحب الحركة، وplay تحب اسم اللعبة زي ما هو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 7,
+    "instruction": "Who goes swimming?",
+    "answers_ar": "جاك. هو اللي قال «I play table tennis or go swimming in the afternoon» في بالونته في تمرين C. لوسي ما ذكرتش العوم.",
+    "audio_needed": false,
+    "why_ar": "السؤال Who goes swimming? يبي اسم واحد. نقرا البالونات ونلقى اللي قال swimming. جاك قال: I play table tennis or go swimming، ولوسي ما ذكرتش العوم. علاش نجاوبو من البالون؟ لأن الصوت مش متوفر والكتاب كتب الكلام."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 7,
+    "instruction": "Listen to Jack and Lucy. What does Jack do? What does Lucy do? Read and check your answers.",
+    "answers_ar": "جاك: يركب بسكليتة للمدرسة كل صباح، يلعب تنس طاولة ولا يعوم في العصر، يدير واجباته في المسا متأخر. لوسي: تقرا في العصر ومرات تمشي للسوق، وتسمع موسيقى ولا تتفرج تلفزة في المسا.",
+    "audio_needed": true,
+    "verify_note_ar": "البالونتان مطبوعتان في الصفحة، فالمحتوى مقروء من الصورة مش من الصوت.",
+    "why_ar": "نقرا كلام جاك ولوسي ونرتّبو. جاك: يركب بسكليتة للصبح، تنس ولا عوم في العصر، وواجبات في المسا. لوسي: قراية وسوق في العصر، وموسيقى ولا تلفزة في المسا. علاش بدينا بجاك؟ لأن السؤال الأول عليه، وبعدها نقارنو بلوسي."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 6,
+    "lesson_code": "1.3",
+    "instruction": "Write the missing vowels. Then match the words to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "go shopping — الحروف الناقصة: o, o, i",
+      "why_ar": "g_o sh_o_pp_i_ng. الصورة الوسط يسار (مرا ماسكة حوايج في إيدها)."
+     },
+     {
+      "n": 2,
+      "answer": "cycle — الحرف الناقص: e",
+      "why_ar": "cycl_e. الصورة فوق يسار (بسكليتة)."
+     },
+     {
+      "n": 3,
+      "answer": "play table tennis — الحروف الناقصة: a, a, e, i",
+      "why_ar": "pl_a_y t_a_bl_e t_e_nn_i_s. الصورة تحت يسار (لاعب ماسك مضرب وكرة على طاولة)."
+     },
+     {
+      "n": 4,
+      "answer": "do homework — الحروف الناقصة: o, o, e, o",
+      "why_ar": "d_o_ h_o_m_e_w_o_rk. الصورة فوق يمين (ولد يكتب على مكتب)."
+     },
+     {
+      "n": 5,
+      "answer": "watch TV — الحرف الناقص: a",
+      "why_ar": "w_a_tch TV. الصورة وسط يمين (تلفزة)."
+     },
+     {
+      "n": 6,
+      "answer": "read — الحروف الناقصة: e, a",
+      "why_ar": "r_e_a_d. الصورة تحت يمين (كمبيوتر/لاب توب)."
+     }
+    ],
+    "why_ar": "نكمّل الحروف الناقصة (a, e, i, o, u) ونوصّل الكلمة بالصورة. علاش نوصّلو بالصورة مش بالترتيب؟ لأن الصور مبعثرة: البسكليتة فوق يسار، والتلفزة وسط يمين. فالمعنى هو اللي يوصّل.",
+    "verify_note_ar": "الصور مقروءة من الصفحة بدقة 500dpi (1 يناير 2027). الزوج الوحيد اللي يحتاج نظرة: go shopping (الوسط يسار) و read (تحت يمين) — الصورتين مش واضحين 100%، والترجيح من السياق."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 6,
+    "lesson_code": "1.3",
+    "instruction": "Answer the questions. Write sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I cycle to school in the morning. / I go to school in the morning. (جواب شخصي)",
+      "why_ar": "السؤال What do you do in the morning? — الجواب يبدا بـ I + فعل + in the morning."
+     },
+     {
+      "n": 2,
+      "answer": "I play table tennis in the afternoon. / I do my homework in the afternoon. (جواب شخصي)",
+      "why_ar": "نفس القالب: I + فعل + in the afternoon."
+     },
+     {
+      "n": 3,
+      "answer": "I watch TV in the evening. / I listen to music in the evening. (جواب شخصي)",
+      "why_ar": "I + فعل + in the evening."
+     }
+    ],
+    "why_ar": "الأسئلة على حياتك إنت: What do you do in the morning? والجواب يبدا بـ I + الفعل + in the morning. علاش I بلا s؟ لأن s تجي مع he/she/it بس، وI ما تاخذهاش — وهذا اللي باش نبنيو عليه في 1.6."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l3-img1",
+    "path": "prep1/u1/images/prep1-u1-l3-cb-a.jpg",
+    "caption_ar": "الأنشطة الثمانية بالصور والكلمات (كتاب الحصة ص7)",
+    "w": 800,
+    "h": 622,
+    "bytes": 77641
+   },
+   {
+    "id": "prep1-u1-l3-img2",
+    "path": "prep1/u1/images/prep1-u1-l3-wb-a-b.jpg",
+    "caption_ar": "تمرين A (الحروف الناقصة والتوصيل) و B (أسئلة الصبح/العصر/المسا) — كتاب الواجب ص6",
+    "w": 800,
+    "h": 825,
+    "bytes": 52841
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "I ___ to school every morning.",
+    "options": [
+     "cycle",
+     "cycles",
+     "cycling"
+    ],
+    "answer": "cycle",
+    "why_ar": "مع I الفعل بلا s."
+   },
+   {
+    "q_en": "I listen to music ___ the evening.",
+    "options": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": "in",
+    "why_ar": "المسا بـ in (إلا at night)."
+   },
+   {
+    "q_en": "___ goes swimming? — Jack.",
+    "options": [
+     "Who",
+     "What",
+     "Where"
+    ],
+    "answer": "Who",
+    "why_ar": "السؤال على شخص، فـ Who."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

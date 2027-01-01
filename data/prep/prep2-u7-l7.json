@@ -1,0 +1,729 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.7 (Stay Safe and Healthy). المصدر: كتاب الحصة 82، وكتاب الواجب 81–84. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l7",
+  "order": 7,
+  "code": "7.7",
+  "title_en": "Stay Safe and Healthy",
+  "title_ar": "ابقى سالم وصحّي",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 82,
+    "pdf_page": 83,
+    "page_range_ar": "82"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 81,
+    "pdf_page": 82,
+    "page_range_ar": "81–84"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يطابق ست قواعد صحية مع صورهم.",
+   "يفرّق بين must (لازم) وmustn't (ممنوع) وshould / ought to (يستحسن) وdon't have to (مش لازم).",
+   "يعرف إن mustn't = ممنوع، وdon't have to = ما تحتاجش (مش نفس المعنى).",
+   "يكتب تحذيرات على صور فيها أطفال في مواقف خطر.",
+   "يستعمل Never / Always في التحذير.",
+   "يكمّل الجمل بالضمير الانعكاسي الصحيح.",
+   "يفهم استماع قصير على سلامة الطريق ويجاوب عليه."
+  ],
+  "vocabulary": [
+   {
+    "en": "healthy",
+    "ar_ly": "صحّي / فيه صحة",
+    "ipa": "/ˈhelθi/",
+    "example": "Stay safe and healthy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "brush your teeth",
+    "ar_ly": "تفرّش سنانك",
+    "ipa": "/ˌbrʌʃ jɔː ˈtiːθ/",
+    "example": "Brush your teeth twice a day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hair",
+    "ar_ly": "شعر / شعر الراس",
+    "ipa": "/heə(r)/",
+    "example": "Keep your hair clean.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clean",
+    "ar_ly": "نظيف",
+    "ipa": "/kliːn/",
+    "example": "Keep your hands clean.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cough",
+    "ar_ly": "يكحّ / كحّة",
+    "ipa": "/kɒf/",
+    "example": "Cover your mouth when you cough.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sneeze",
+    "ar_ly": "يعطس",
+    "ipa": "/sniːz/",
+    "example": "Cover your mouth when you sneeze.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shower",
+    "ar_ly": "دوش / يستحمّ",
+    "ipa": "/ˈʃaʊə(r)/",
+    "example": "Bath or shower every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dry",
+    "ar_ly": "ناشف / يجفّف",
+    "ipa": "/draɪ/",
+    "example": "Keep your feet clean and dry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "twice",
+    "ar_ly": "مرّتين",
+    "ipa": "/twaɪs/",
+    "example": "Brush your teeth twice a day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "often",
+    "ar_ly": "هلبا مرات / غالباً",
+    "ipa": "/ˈɒfn/",
+    "example": "Wash your hands often.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ought to",
+    "ar_ly": "يستحسن / خيرلك",
+    "ipa": "/ˈɔːt tu/",
+    "example": "You ought to shower every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "seat belt",
+    "ar_ly": "حزام الأمان",
+    "ipa": "/ˈsiːt belt/",
+    "example": "Always wear a seat belt in a car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "picnic",
+    "ar_ly": "رحلة / فسحة في الخلا",
+    "ipa": "/ˈpɪknɪk/",
+    "example": "We always enjoy ourselves on a picnic.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "must / mustn't — الإلزام والمنع",
+    "explain_ar": "must = لازم، إلزام قوي: You must wash your hands before you eat. mustn't (must not) = ممنوع، ما لازمش تعمل: You mustn't brush your hair in the kitchen. بعد الزوز الفعل يجي بلا to وبلا ing."
+   },
+   {
+    "point": "should / ought to / don't have to",
+    "explain_ar": "should وought to = نصيحة، يستحسن: You should shower every day. / You ought to shower every day. (نفس المعنى تقريباً). don't have to = مش لازم، ما تحتاجش، لكن مسموح: You don't have to wash your feet every hour. مهم: don't have to vs mustn't. الأولى تقول «ما تحتاجش»، والثانية تقول «ممنوع»."
+   },
+   {
+    "point": "الضمائر الانعكاسية بعد الأفعال",
+    "explain_ar": "أفعال كيف enjoy, hurt, buy, make sick تجي مع ضمير انعكاسي لما الفاعل والمفعول نفس الشخص: We always enjoy ourselves on a picnic. / I hurt myself. / She bought herself a CD player. / You will make yourself sick."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Stay Safe and Healthy",
+    "ar_ly": "الدرس هذا يجمع بين السلامة والصحة. كاين ست قواعد على النظافة: الشعر النظيف، الاستحمام كل يوم، غسل اليدين هلبا مرات، الرجلين ناشفين ونظاف، تفريش الأسنان مرتين في اليوم، تغطية الفم عند الكحّة والعطسة. وبعدها نتعلّمو الأفعال الناقصة (must / should / ought to / don't have to / mustn't) اللي تعطينا درجة الإلزام."
+   },
+   {
+    "label_ar": "القواعد الستة",
+    "en": "The six rules",
+    "ar_ly": "1 Keep your hair clean — شعرك نظيف. 2 Bath or shower every day — استحمّ كل يوم. 3 Wash your hands often — اغسل يديك هلبا مرات. 4 Keep your feet clean and dry — رجليك نظاف وناشفين (خاطر الرطوبة تجيب الفطريات). 5 Brush your teeth twice a day — فرّش سنانك مرتين في اليوم. 6 Cover your mouth when you cough or sneeze — غطّي فمك لما تكحّ ولا تعطس (باش ما تعدّيش الجراثيم)."
+   },
+   {
+    "label_ar": "درجات الإلزام",
+    "en": "must / should / don't have to",
+    "ar_ly": "صندوق القاعدة يعطي أربع درجات: must ✓✓✓ (لازم، قوي هلبا)، should وought to ✓✓ (يستحسن، نصيحة)، don't have to ✗ (مش لازم، مسموح لكن مش مطلوب)، mustn't ✗✗✗ (ممنوع تماماً). أهم فرق يغلطو فيه التلاميذ: mustn't vs don't have to."
+   },
+   {
+    "label_ar": "الأفعال مع الضمير الانعكاسي",
+    "en": "Verbs with -self",
+    "ar_ly": "أفعال كيف enjoy, hurt, buy, make sick تحتاج ضمير انعكاسي إذا الفاعل هو اللي يتأذّى ولا يستفيد: We enjoy ourselves. / I hurt myself. / She bought herself a CD player. / You will make yourself sick. الضمير يتبع الفاعل في العدد والجنس."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 82,
+    "instruction": "Read the rules and match them to the pictures.",
+    "answers_ar": [
+     "1 Keep your hair clean. = c (الولد يغسل شعره في الدوش)",
+     "2 Bath or shower every day. = e (البانيو والدوش)",
+     "3 Wash your hands often. = a (زوز يدين يتغسّلو بالصابون)",
+     "4 Keep your feet clean and dry. = f (الرجلين والفوطة)",
+     "5 Brush your teeth twice a day. = b (الفرشة والمعجون)",
+     "6 Cover your mouth when you cough or sneeze. = d (الولد يعطس ويغطّي فمه)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الحلول من كتاب المعلم ص133، وتحقّقت منها بالصور الستة وحدة وحدة (كل صورة تمثّل القاعدة اللي قبلها مباشرة).",
+    "why_ar": "التوصيل من الفعل في القاعدة: keep clean و wash و bath كلهم على النظافة. ابدا بالقاعدة اللي فيها اسم الحاجة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 82,
+    "instruction": "Tick the correct sentences.",
+    "answers_ar": [
+     "الصحيحتين هوما 2 و3: «You must wash your hands before you eat.» و«You ought to shower every day.»",
+     "1 غالطة: «You mustn't brush your hair» معناها ممنوع تفرّش شعرك — ما عندها معنى.",
+     "4 غالطة: «You don't have to wash your feet» معناها مش لازم تغسل رجليك — مش نصيحة صحية صحيحة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الحل من كتاب المعلم ص134: الجملتين الصحيحتين هوما 2 و3.",
+    "why_ar": "الفرق بين must (لازم) و mustn't (ممنوع) و don't have to (مش لازم). والجملة الغالطة هي اللي معناها مقلوب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 82,
+    "instruction": "Complete the sentences with your own ideas.",
+    "answers_ar": [
+     "1 You must … — نموذج من كتاب المعلم ص134: You must clean your teeth every morning.",
+     "2 You don't have to … — نموذج من كتاب المعلم ص134: You don't have to wash your hair every day.",
+     "أي جملة صحيحة المعنى ومطابقة للقاعدة مقبولة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "النماذج من كتاب المعلم ص134 ومكتوبة كـ possible answers، فالتمرين مفتوح.",
+    "why_ar": "القاعدة: must + مصدر، و don't have to + مصدر. والجملة على حاجة حقيقية في حياتك."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 82,
+    "instruction": "Now do Exercises A to I on pages 81 to 84 of the Workbook.",
+    "answers_ar": [
+     "إحالة على كتاب الواجب ص81–84، والحل تحت في التمارين A إلى I."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمارين A–I ص81–84، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 81,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Work in pairs. Student A: Read each line from the first table. Student B: Respond using the second table.",
+    "why_ar": "حوار على الخبر: I've heard that… — Yes, he has. والجواب القصير يتبع المساعد (has).",
+    "answers": [
+     {
+      "n": "1 و2",
+      "answer": "A: I've heard that Rashid has had an accident.  B: Yes, he has.  (أو: A: I've heard that Rashid hurt himself.  B: Yes, he did.)",
+      "why_ar": "السطر 1 فيه «I've heard that Rashid» والسطر 2 يجاوب بـ Yes + الفعل المساعد اللي في السؤال (has / did)."
+     },
+     {
+      "n": "3 و4",
+      "answer": "A: Is he badly hurt?  B: No, he isn't.  (أو: A: Is he OK?  B: Not too bad.)",
+      "why_ar": "سؤال بـ Is he، والجواب القصير No, he isn't — ولا جواب مخفّف Not too bad."
+     },
+     {
+      "n": "5 و6",
+      "answer": "A: What happened?  B: He cut himself with a knife.  (أو: A: What did he do?  B: He burned himself.)",
+      "why_ar": "هنا الضمير الانعكاسي: cut himself / burned himself، خاطر رشيد هو اللي جرح روحه."
+     },
+     {
+      "n": "7 و8",
+      "answer": "A: Where did this happen?  B: In the kitchen. He was cutting meat.  (أو: A: How did this happen?  B: He was taking a bath. The water was too hot.)",
+      "why_ar": "الجواب فيه الماضي المستمر: was cutting / was taking — الحدث كان صاير لما جرح روحه."
+     },
+     {
+      "n": "9 و10",
+      "answer": "A: Where is Rashid now?  B: He's at home.  (أو: A: Did he go to hospital?  B: Yes. They kept him in hospital overnight.)",
+      "why_ar": "سؤال على الحالة الحالية، والجواب القصير كافي."
+     }
+    ],
+    "verify_note_ar": "الجدولان في ص81، والتزاوج بالأرقام (فردي مع زوجي). التمرين شفهي، والنماذج من عندنا — ما فيهوش جواب مكتوب في كتاب المعلم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 82,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Look at the pictures and write warnings.",
+    "why_ar": "تحذير من الصورة: Don't + فعل + النتيجة (You'll hurt yourselves). والقاعدة: النتيجة تجي بـ will.",
+    "answers": [
+     {
+      "n": "1 children playing in the kitchen",
+      "answer": "Don't play in the kitchen. You'll hurt yourselves.",
+      "why_ar": "نموذج من كتاب المعلم ص134 (possible answers). المطبخ فيه نار وسكاكين."
+     },
+     {
+      "n": "2 plastic bags and children",
+      "answer": "Never play with plastic bags. You'll kill yourselves.",
+      "why_ar": "نموذج من كتاب المعلم ص134. الكيس البلاستيك يخنق."
+     },
+     {
+      "n": "3 matches and children",
+      "answer": "Never play with matches. You'll burn yourself.",
+      "why_ar": "نموذج من كتاب المعلم ص134. الشقّاط يحرق."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص134، ومكتوبة كـ possible answers (إنتاج شبه حر)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 82,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Match the warnings with the pictures on page 81 of your Course Book.",
+    "why_ar": "التوصيل: كل تحذير مع الصورة اللي توري نفس الخطر (حزام الأمان، النار).",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Picture 2 (حزام الأمان)",
+      "why_ar": "التحذير الأول على الكرهبة وحزام الأمان."
+     },
+     {
+      "n": "2",
+      "answer": "Picture 1 (الدرّاجين)",
+      "why_ar": "التحذير الثاني على الدرّاجة والمقود."
+     },
+     {
+      "n": "3",
+      "answer": "Picture 3 (ممر الراجلين)",
+      "why_ar": "التحذير الثالث على قطع الطريق من الممر."
+     },
+     {
+      "n": "4",
+      "answer": "Picture 1 (الدرّاجين)",
+      "why_ar": "التحذير الرابع على الدرّاجة."
+     },
+     {
+      "n": "5",
+      "answer": "Picture 3 (ممر الراجلين)",
+      "why_ar": "التحذير الخامس على الراجلين والطريق."
+     },
+     {
+      "n": "6",
+      "answer": "Picture 1 (الدرّاجين)",
+      "why_ar": "التحذير السادس على الدرّاجة."
+     },
+     {
+      "n": "7",
+      "answer": "Picture 2 (حزام الأمان)",
+      "why_ar": "التحذير السابع على الكرهبة."
+     },
+     {
+      "n": "8",
+      "answer": "Picture 3 (ممر الراجلين)",
+      "why_ar": "التحذير الثامن على الراجلين."
+     },
+     {
+      "n": "9",
+      "answer": "Picture 2 (حزام الأمان)",
+      "why_ar": "التحذير التاسع على الكرهبة."
+     },
+     {
+      "n": "10",
+      "answer": "Picture 3 (ممر الراجلين)",
+      "why_ar": "التحذير العاشر على الراجلين."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص135 (1–2، 2–1، 3–3، 4–1، 5–3، 6–1، 7–2، 8–3، 9–2، 10–3) — كتبتها هنا بأسماء الصور بدل أرقامها باش تكون أوضح للتلميذ."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 82,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Write a paragraph about one of the pictures on page 81 of your Course Book.",
+    "why_ar": "فقرة على صورة: توصف شنو صاير، وشنو غالط، وشنو لازم يتعمل. والزمن: المضارع المستمر للوصف.",
+    "answers": [
+     {
+      "n": "نموذج (Picture 2)",
+      "answer": "In this picture, a man is driving a car. He is driving too fast and he is not wearing a seat belt. A small child is standing in the car. This is very dangerous. You must always wear a seat belt, and children must sit down.",
+      "why_ar": "نموذج من عندنا بنفس أسلوب نماذج كتاب المعلم ص135."
+     },
+     {
+      "n": "نموذج (Picture 3)",
+      "answer": "In this picture, a woman and her child want to cross the road. The woman is not holding the child's hand, and two boys are playing football on the pavement. A man is crossing the road, but he is not using the zebra crossing. They must be more careful.",
+      "why_ar": "نموذج من عندنا بنفس الأسلوب."
+     }
+    ],
+    "verify_note_ar": "كتاب المعلم ص135 يعطي نماذج على الصورتين 2 و3؛ النماذج هنا مكتوبة من عندنا بنفس الأسلوب. التمرين إنتاج حر."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 83,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Complete these sentences.",
+    "why_ar": "قواعد السلامة: Always / Never + فعل. والجملة تجي على حاجة حقيقية في الشارع.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Always look left and right when you cross the road. (ولا: Always use a zebra crossing when you cross the road.)",
+      "why_ar": "نموذج من كتاب المعلم ص135."
+     },
+     {
+      "n": "2",
+      "answer": "Always wear a seat belt when you are in a car.",
+      "why_ar": "نموذج من كتاب المعلم ص135."
+     },
+     {
+      "n": "3",
+      "answer": "Never play with a ball in the street.",
+      "why_ar": "نموذج من كتاب المعلم ص135."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص135."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 83,
+    "lesson_code": "7.7",
+    "audio_needed": true,
+    "instruction": "Listen to the conversation and complete the sentences. (Track 43)",
+    "why_ar": "من السماع: الظرف من الجملة (very fast، carefully). والظرف يوصف كيف صار الفعل.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "very fast",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "2",
+      "answer": "carefully",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "3",
+      "answer": "an accident",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "4",
+      "answer": "seat belt",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "5",
+      "answer": "wrong",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "6",
+      "answer": "zebra crossing",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "7",
+      "answer": "on the pavement",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     },
+     {
+      "n": "8",
+      "answer": "lunch",
+      "why_ar": "الحل من كتاب المعلم ص136."
+     }
+    ],
+    "audio_track": "43",
+    "verify_note_ar": "الحلول الثمانية من كتاب المعلم ص136، ونص المقطع مطبوع كامل في كتاب المعلم ص135–136."
+   },
+   {
+    "exercise": "G",
+    "printed_page": 83,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Write words that mean the same as the expressions below.",
+    "why_ar": "تعريف الكلمة من الوصف: Things you light a fire with = matches. والوصف هو التعريف.",
+    "answers": [
+     {
+      "n": "1 Things you light a fire with.",
+      "answer": "matches",
+      "why_ar": "الشقّاط هو اللي نولّعو بيه النار."
+     },
+     {
+      "n": "2 By yourself with nobody there.",
+      "answer": "alone",
+      "why_ar": "alone = وحده بلا حد."
+     },
+     {
+      "n": "3 You can row a boat with these.",
+      "answer": "oars",
+      "why_ar": "المجاذيف (oars)."
+     },
+     {
+      "n": "4 You get it from a doctor when you are sick.",
+      "answer": "medicine",
+      "why_ar": "الدوا."
+     },
+     {
+      "n": "5 Always wear this in a car.",
+      "answer": "seat belt",
+      "why_ar": "حزام الأمان."
+     },
+     {
+      "n": "6 You can use it when you are lost.",
+      "answer": "compass",
+      "why_ar": "البوصلة توريك الاتجاه."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص136، وطابقتها مع التعريفات الستة في الصفحة نفسها."
+   },
+   {
+    "exercise": "H",
+    "printed_page": 84,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Complete the sentences using the correct form of self.",
+    "why_ar": "الضمير المنعكسي: we > ourselves، و they > themselves. والقاعدة من درس ٧.٢: الضمير يتبع الفاعل.",
+    "answers": [
+     {
+      "n": "1 We always enjoy ____ when we go on a picnic.",
+      "answer": "ourselves",
+      "why_ar": "الفاعل we > ourselves."
+     },
+     {
+      "n": "2 I fell down the stairs and hurt ____.",
+      "answer": "myself",
+      "why_ar": "الفاعل I > myself."
+     },
+     {
+      "n": "3 Nadia had some money, so she bought ____ a CD player.",
+      "answer": "herself",
+      "why_ar": "الفاعل she (Nadia) > herself."
+     },
+     {
+      "n": "4 You will make ____ sick if you eat all those sweets.",
+      "answer": "yourself",
+      "why_ar": "الفاعل you > yourself."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص136، وطابقتها مع الجمل الأربعة في الصفحة."
+   },
+   {
+    "exercise": "I",
+    "printed_page": 84,
+    "lesson_code": "7.7",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with Never or Always.",
+    "why_ar": "Never ولا Always: الجملة اللي فيها خطر تاخذ Never، واللي فيها نصيحة تاخذ Always. والمعنى هو اللي يحدد.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Never",
+      "why_ar": "الحل من كتاب المعلم ص136 — الجملة تحذّر من خطر."
+     },
+     {
+      "n": "2",
+      "answer": "Always",
+      "why_ar": "الحل من كتاب المعلم ص136 — نصيحة بحاجة مفيدة."
+     },
+     {
+      "n": "3",
+      "answer": "Always",
+      "why_ar": "الحل من كتاب المعلم ص136 — نصيحة بحاجة مفيدة."
+     },
+     {
+      "n": "4",
+      "answer": "Never",
+      "why_ar": "الحل من كتاب المعلم ص136 — تحذير من خطر."
+     }
+    ],
+    "verify_note_ar": "الحلول الأربعة من كتاب المعلم ص136."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l7-img1",
+    "path": "prep2/u7/images/l7_cb_rules.jpg",
+    "caption_ar": "القواعد الستة للنظافة والصحة (1–6) نطابقوهم مع الصور (كتاب الحصة ص82)",
+    "w": 800,
+    "h": 437,
+    "bytes": 34509
+   },
+   {
+    "id": "prep2-u7-l7-img2",
+    "path": "prep2/u7/images/l7_cb_pics.jpg",
+    "caption_ar": "الصور الستة a–f: غسل اليدين، تفريش الأسنان، غسل الشعر، الكحّة، الاستحمام، الرجلين (ص82)",
+    "w": 800,
+    "h": 421,
+    "bytes": 33219
+   },
+   {
+    "id": "prep2-u7-l7-img3",
+    "path": "prep2/u7/images/l7_cb_modals.jpg",
+    "caption_ar": "صندوق القاعدة: الأفعال الناقصة must / should / ought to / don't have to / mustn't — ص82",
+    "w": 800,
+    "h": 373,
+    "bytes": 29607
+   },
+   {
+    "id": "prep2-u7-l7-img4",
+    "path": "prep2/u7/images/l7_cb_bc.jpg",
+    "caption_ar": "تمرين B (صحّح الجمل الأربع) وتمرين C (كمّل بفكرتك) وتمرين D (إحالة على كتاب الواجب) — ص82",
+    "w": 800,
+    "h": 561,
+    "bytes": 38139
+   },
+   {
+    "id": "prep2-u7-l7-img5",
+    "path": "prep2/u7/images/l7_wb_a.jpg",
+    "caption_ar": "تمرين A: جدول المحادثة للطالب A في الثنائيات (كتاب الواجب ص81)",
+    "w": 800,
+    "h": 607,
+    "bytes": 35939
+   },
+   {
+    "id": "prep2-u7-l7-img6",
+    "path": "prep2/u7/images/l7_wb_b.jpg",
+    "caption_ar": "تمرين A: جدول المحادثة للطالب B (ص81)",
+    "w": 800,
+    "h": 523,
+    "bytes": 29619
+   },
+   {
+    "id": "prep2-u7-l7-img7",
+    "path": "prep2/u7/images/l7_wb_c.jpg",
+    "caption_ar": "تمرين B: ثلاث صور نكتبو عليهم تحذيرات (مطبخ، أكياس بلاستيك، شقّاط) — ص82",
+    "w": 800,
+    "h": 558,
+    "bytes": 31471
+   },
+   {
+    "id": "prep2-u7-l7-img8",
+    "path": "prep2/u7/images/l7_wb_d.jpg",
+    "caption_ar": "تمرين C: عشر تحذيرات نطابقوهم مع صور كتاب الحصة ص81 (ص82)",
+    "w": 800,
+    "h": 510,
+    "bytes": 32965
+   },
+   {
+    "id": "prep2-u7-l7-img9",
+    "path": "prep2/u7/images/l7_wb_e.jpg",
+    "caption_ar": "تمرين D: نكتبو فقرة على صورة وحدة من صور ص81 (ص82)",
+    "w": 800,
+    "h": 243,
+    "bytes": 9716
+   },
+   {
+    "id": "prep2-u7-l7-img10",
+    "path": "prep2/u7/images/l7_wb_f.jpg",
+    "caption_ar": "تمرين E: نكمّلو ثلاث جمل على سلامة الطريق (ص83)",
+    "w": 800,
+    "h": 188,
+    "bytes": 9847
+   },
+   {
+    "id": "prep2-u7-l7-img11",
+    "path": "prep2/u7/images/l7_wb_g.jpg",
+    "caption_ar": "تمرين F: الاستماع 43 — ثمانية فراغات (ص83)",
+    "w": 800,
+    "h": 489,
+    "bytes": 33471
+   },
+   {
+    "id": "prep2-u7-l7-img12",
+    "path": "prep2/u7/images/l7_wb_h.jpg",
+    "caption_ar": "تمرين G: ستّ تعريفات نكتبو الكلمة اللي معناها نفس التعبير (ص83)",
+    "w": 800,
+    "h": 528,
+    "bytes": 31259
+   },
+   {
+    "id": "prep2-u7-l7-img13",
+    "path": "prep2/u7/images/l7_wb_i.jpg",
+    "caption_ar": "تمرين H: نكمّلو الجمل بالصيغة الصحيحة لـ self (ص84)",
+    "w": 800,
+    "h": 256,
+    "bytes": 15411
+   },
+   {
+    "id": "prep2-u7-l7-img14",
+    "path": "prep2/u7/images/l7_wb_j.jpg",
+    "caption_ar": "تمرين I: نختارو Never ولا Always في كل جملة (ص84)",
+    "w": 800,
+    "h": 431,
+    "bytes": 26979
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس هذا قواعد وصور وتمارين قصيرة، ما فيهوش نص قراءة طويل. ما يحتاجش ملف صوت نص. (كاين استماع رقم 43 في كتاب الواجب ص83.)",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "Which one means «it is forbidden»?",
+    "options": [
+     "You don't have to",
+     "You mustn't",
+     "You should"
+    ],
+    "answer": 1,
+    "why_ar": "mustn't = ممنوع. don't have to = مش لازم لكن مسموح."
+   },
+   {
+    "q_en": "Complete: We always enjoy ____ on a picnic.",
+    "options": [
+     "ourselves",
+     "ourself",
+     "themselves"
+    ],
+    "answer": 0,
+    "why_ar": "الفاعل we، والضمير الانعكاسي الصحيح ourselves."
+   },
+   {
+    "q_en": "How often should you brush your teeth?",
+    "options": [
+     "Once a week",
+     "Twice a day",
+     "Every hour"
+    ],
+    "answer": 1,
+    "why_ar": "القاعدة في الكتاب: Brush your teeth twice a day."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح الفرق بين mustn't وdon't have to بالدارجة، خاطر هذا أكثر غلط يتكرّر عند التلاميذ وفي نفس الدرس.",
+   "زدنا نموذج فقرة كامل على صورتين من صور ص81 في تمرين D، خاطر التمرين إنتاج حر وما عندوش جواب في الكتاب."
+  ]
+ }
+}

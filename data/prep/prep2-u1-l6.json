@@ -1,0 +1,304 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.6 (Make Your Own Scrapbook). المصدر: كتاب الحصة 14، وكتاب الواجب 10. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l6",
+  "order": 6,
+  "code": "1.6",
+  "title_en": "Make Your Own Scrapbook",
+  "title_ar": "اعمل سكرابوك بيدك",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 14,
+    "pdf_page": 15,
+    "page_range_ar": "14"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 10,
+    "pdf_page": 11,
+    "page_range_ar": "10"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا تعليمات مرتّبة ويتبع الخطوات: What you need / What you do",
+   "يتعلم كلمات الأدوات: cardboard, punch, ribbon, string, glue, sheet",
+   "يفهم صيغة الأمر (imperative) في التعليمات",
+   "يكتب عشر جمل على روتينه بظروف التكرار"
+  ],
+  "vocabulary": [
+   {
+    "en": "cardboard",
+    "ar_ly": "كرتون",
+    "ipa": "/ˈkɑːdbɔːd/",
+    "example": "Two pieces of cardboard for the covers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "thick paper",
+    "ar_ly": "ورق ثخين",
+    "ipa": "/θɪk ˈpeɪpə/",
+    "example": "Two pieces of thick paper for the covers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cover",
+    "ar_ly": "غلاف",
+    "ipa": "/ˈkʌvə/",
+    "example": "Two pieces of cardboard for the covers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sheet (of paper)",
+    "ar_ly": "ورقة",
+    "ipa": "/ʃiːt/",
+    "example": "Lots of sheets of paper of the same size.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "punch",
+    "ar_ly": "خرّامة",
+    "ipa": "/pʌntʃ/",
+    "example": "A punch to make holes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ribbon",
+    "ar_ly": "شريط",
+    "ipa": "/ˈrɪbən/",
+    "example": "Some ribbon or string.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "string",
+    "ar_ly": "خيط",
+    "ipa": "/strɪŋ/",
+    "example": "Some ribbon or string.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "glue",
+    "ar_ly": "لاصق",
+    "ipa": "/ɡluː/",
+    "example": "Some glue.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hole",
+    "ar_ly": "ثقب",
+    "ipa": "/həʊl/",
+    "example": "Make holes with the punch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stick",
+    "ar_ly": "يلصق",
+    "ipa": "/stɪk/",
+    "example": "Use glue to stick your pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Imperative (صيغة الأمر)",
+    "explain_ar": "التعليمات تبدأ بالفعل بلا فاعل: Make holes with the punch. Put the paper between the two covers. Use glue to stick your pictures. ما نقولوش You make holes."
+   },
+   {
+    "point": "with / through / between",
+    "explain_ar": "with = بـ (بالخرّامة)، through = من داخل (من الثقوب)، between = بين (بين الغلافين)."
+   },
+   {
+    "point": "same size",
+    "explain_ar": "same size = نفس القياس. والأوراق لازم يكونو كلهم نفس القياس باش السكرابوك يطلع مزبوط."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What you need: two pieces of cardboard or thick paper for the covers; lots of sheets of paper of the same size; a punch to make holes; some ribbon or string; some glue.",
+    "ar_ly": "شنو تحتاج: زوز قطع كرتون ولا ورق ثخين للأغلفة؛ هلبا ورق بنفس القياس؛ خرّامة تعمل بيها الثقوب؛ شريط ولا خيط؛ ولاصق.",
+    "label_ar": "نص مطبوع في الكتاب ص14"
+   },
+   {
+    "en": "What you do: 1 Make holes with the punch in the two covers. 2 Make holes in the paper in the same place. 3 Put the paper between the two covers. 4 Put the string or ribbon through the holes. 5 Use glue to stick your pictures or photos into your scrapbook.",
+    "ar_ly": "شنو تعمل: 1 اعمل ثقوب بالخرّامة في الغلافين. 2 اعمل ثقوب في الورق في نفس المكان. 3 حطّ الورق بين الغلافين. 4 دخّل الخيط ولا الشريط من الثقوب. 5 استعمل اللاصق تلزق بيه الصور في السكرابوك.",
+    "label_ar": "نص مطبوع في الكتاب ص14"
+   },
+   {
+    "en": "The order matters: the holes must be in the same place in the covers and in the paper, otherwise the ribbon will not go through.",
+    "ar_ly": "الترتيب مهم: الثقوب لازم يكونو في نفس المكان في الغلافين وفي الورق، وإلا الشريط ما يدخلش.",
+    "label_ar": "شرح الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 14,
+    "instruction": "Listen and read.",
+    "answers_ar": "المواد: two pieces of cardboard or thick paper for the covers / lots of sheets of paper of the same size / a punch to make holes / some ribbon or string / some glue. والخطوات الخمس 1–5 زي ما هي في الصفحة (شوف explain).",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "هذا نص تعليمات مش تمرين: المواد والخطوات. علاش الترتيب مهم؟ لأن كل خطوة تحتاج اللي قبلها: تعمل الثقب قبل ما تربط الشريط."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 14,
+    "instruction": "Talk about what the new words mean.",
+    "answers_ar": "الكلمات الجديدة حسب كتاب المعلم: cardboard (كرتون)، thick (ثخين)، cover (غلاف)، sheet of paper (ورقة)، punch (خرّامة)، ribbon (شريط)، glue (لاصق). وكلمات زايدة في الصور: hole (ثقب)، string (خيط).",
+    "audio_needed": false,
+    "why_ar": "الكلمات الجديدة تتفهم من الصورة والخطوة: punch هي الأداة اللي تعمل الثقب، و cover هو الغلاف. اربط الكلمة بالحاجة اللي في الصورة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 14,
+    "instruction": "Research and present: My spare time.",
+    "answers_ar": "مشروع مفتوح: كل طالب يبدا سكرابوك على وقت فراغه. مافيش جواب كتابي، والتقييم على المشاركة والعرض.",
+    "audio_needed": false,
+    "why_ar": "مشروع: تحضّر سكرابوك على وقت فراغك وتوصفو للفصل. ما فيه جواب كتابي، والتقييم على العرض."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 10,
+    "lesson_code": "1.6",
+    "instruction": "Write ten sentences to describe activities and hobbies you may do in your spare time.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I always play football on Friday nights.",
+      "why_ar": "always + الفعل بين الفاعل والفعل."
+     },
+     {
+      "n": 2,
+      "answer": "I always go cycling when it's sunny.",
+      "why_ar": "always."
+     },
+     {
+      "n": 3,
+      "answer": "I usually go to the supermarket with my mum.",
+      "why_ar": "usually."
+     },
+     {
+      "n": 4,
+      "answer": "I usually write in my diary before I go to sleep at night.",
+      "why_ar": "usually."
+     },
+     {
+      "n": 5,
+      "answer": "I never go to the cinema.",
+      "why_ar": "never."
+     },
+     {
+      "n": 6,
+      "answer": "I never dance with my sister.",
+      "why_ar": "never."
+     },
+     {
+      "n": 7,
+      "answer": "I often play chess with my friends.",
+      "why_ar": "often = هلبا مرات، وهو واحد من الظروف الخمسة اللي في الدرس."
+     },
+     {
+      "n": 8,
+      "answer": "I sometimes go to the café with my classmates.",
+      "why_ar": "sometimes."
+     },
+     {
+      "n": 9,
+      "answer": "I sometimes play video games.",
+      "why_ar": "sometimes = مرات، من الظروف الخمسة اللي في الدرس."
+     },
+     {
+      "n": 10,
+      "answer": "I never use social media.",
+      "why_ar": "never = عمّرك، وهو خامس ظرف في الدرس."
+     }
+    ],
+    "why_ar": "تكتب عشر جمل على حوايج تعملها في وقت فراغك. القاعدة من درس ١.٤: الظرف بعد الفاعل (I always play…). والهدف تعاود نفس القاعدة بجمل من عندك.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص29. دليل الصفحة: الفوتر المطبوع ص10 شفناه على PDF 11."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l6-img1",
+    "path": "prep2/u1/images/prep2-u1-l6-cb-instructions.jpg",
+    "caption_ar": "المواد والخطوات الخمس لصناعة السكرابوك (كتاب الحصة ص14)",
+    "w": 800,
+    "h": 984,
+    "bytes": 105045
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "___ holes with the punch.",
+    "options": [
+     "You make",
+     "Make",
+     "Making"
+    ],
+    "answer": "Make",
+    "why_ar": "التعليمات تبدأ بالفعل بلا فاعل: imperative."
+   },
+   {
+    "q_en": "Put the paper ___ the two covers.",
+    "options": [
+     "between",
+     "through",
+     "with"
+    ],
+    "answer": "between",
+    "why_ar": "بين الغلافين = between."
+   },
+   {
+    "q_en": "We need lots of ___ of paper.",
+    "options": [
+     "sheet",
+     "sheets",
+     "sheeting"
+    ],
+    "answer": "sheets",
+    "why_ar": "lots of + جمع: sheets."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

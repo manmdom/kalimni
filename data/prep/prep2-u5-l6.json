@@ -1,0 +1,515 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.6 (Countries of the World). المصدر: كتاب الحصة 58، وكتاب الواجب 54–55. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l6",
+  "order": 6,
+  "code": "5.6",
+  "title_en": "Countries of the World",
+  "title_ar": "بلدان العالم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 58,
+    "pdf_page": 59,
+    "page_range_ar": "58"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 54,
+    "pdf_page": 55,
+    "page_range_ar": "54–55"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يعرف البلدان على الخريطة من وصف الموقع (north of, southwest of, northeast of)",
+   "يستعمل جهات البوصلة: north, south, east, west, northeast, northwest, southeast, southwest",
+   "يميّز بين كلمات المجموعات: top/centre/right/left، mountains/rivers/islands/lakes، towns/cities/villages",
+   "يراجع المقارنة والتفضيل للصفات القصيرة ويكمّل الجدول",
+   "يقرا فقرة ويستنتج البلد اللي تحكي عليه"
+  ],
+  "vocabulary": [
+   {
+    "en": "north",
+    "ar_ly": "شمال",
+    "ipa": "/nɔːθ/",
+    "example": "Italy is north of Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "south",
+    "ar_ly": "جنوب",
+    "ipa": "/saʊθ/",
+    "example": "South Africa is south of Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "east",
+    "ar_ly": "شرق",
+    "ipa": "/iːst/",
+    "example": "China is east of Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "west",
+    "ar_ly": "غرب",
+    "ipa": "/west/",
+    "example": "Mexico is west of Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "northeast",
+    "ar_ly": "شمال شرق",
+    "ipa": "/ˌnɔːθˈiːst/",
+    "example": "China is northeast of South Africa.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "southwest",
+    "ar_ly": "جنوب غرب",
+    "ipa": "/ˌsaʊθˈwest/",
+    "example": "Mexico is southwest of Italy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "centre",
+    "ar_ly": "وسط",
+    "ipa": "/ˈsentə/",
+    "example": "There are mountains in the centre of the country.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coast",
+    "ar_ly": "ساحل",
+    "ipa": "/kəʊst/",
+    "example": "They flow to the coast in the east.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "capital",
+    "ar_ly": "العاصمة",
+    "ipa": "/ˈkæpɪtl/",
+    "example": "The capital of Italy is Rome.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "desert",
+    "ar_ly": "صحرا",
+    "ipa": "/ˈdezət/",
+    "example": "A lot of the land is desert.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "island",
+    "ar_ly": "جزيرة",
+    "ipa": "/ˈaɪlənd/",
+    "example": "Australia is a very large island.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountain",
+    "ar_ly": "جبل",
+    "ipa": "/ˈmaʊntən/",
+    "example": "There are mountains in the north.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "There is a lake in the centre of the country.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "river",
+    "ar_ly": "نهر",
+    "ipa": "/ˈrɪvə/",
+    "example": "Two very long rivers start in the mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Stating where a place is",
+    "explain_ar": "نقولو: Italy is north of Libya. (بلا the). وإذا حبّينا نحدّدو أكثر: It is in the north of the country. (بـ the + of). ونزيدو: in the centre, on the coast, in the southeast."
+   },
+   {
+    "point": "Comparative & superlative — الصفات القصيرة",
+    "explain_ar": "صفة قصيرة + er/est: cold > colder > coldest. إذا الصفة تنتهي بحرف ساكن واحد بعد حرف صوتي واحد، نضاعفو الساكن: hot > hotter > hottest، big > bigger > biggest، wet > wetter > wettest. وإذا تنتهي بـ e نزيدو r/st بس: large > larger > largest، nice > nicer > nicest. وإذا تنتهي بـ y نحولوها i: dry > drier > driest، sunny > sunnier > sunniest."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Countries of the World",
+    "ar_ly": "نتعلّمو نوصفو وين البلدان على الخريطة بجهات البوصلة، ونستعملو خريطة العالم في الكتاب (ليبيا ملوّنة فيها). وبعد نقراو فقرات ونستنتجو البلد من الوصف، ونراجعو المقارنة والتفضيل."
+   },
+   {
+    "label_ar": "جهات البوصلة",
+    "en": "Compass points",
+    "ar_ly": "الأربعة الأساسية: north (شمال)، south (جنوب)، east (شرق)، west (غرب). والزوايا: northeast (شمال شرق)، northwest (شمال غرب)، southeast (جنوب شرق)، southwest (جنوب غرب). وملاحظة: على الخريطة north دايم فوق."
+   },
+   {
+    "label_ar": "north of / in the north of",
+    "en": "Two patterns",
+    "ar_ly": "Italy is north of Libya = إيطاليا شمال ليبيا (نقارنو بلدين). Italy is in the north of Africa? لا — نقولو: The mountains are in the north of the country = الجبال في شمال البلد (نحكيو على داخل البلد نفسه)."
+   },
+   {
+    "label_ar": "الفقرات A–F",
+    "en": "Which country?",
+    "ar_ly": "كل فقرة توصف بلد: جزيرة كبيرة < أستراليا؛ جبال في الوسط والشمال وبحيرتين < إيطاليا؛ جبال في الغرب وبحيرة في الجنوب الغربي < جنوب أفريقيا؛ بلد كبير أغلب أرضه صحرا وثلاث مناطق جبلية < ليبيا؛ زوز أنهار طوال يبداو في الوسط ويمشيو للساحل الشرقي < الصين؛ جبال في الجنوب الشرقي ونهر يبدا في الجبال ويمشي للساحل الغربي < المكسيك."
+   },
+   {
+    "label_ar": "تمرين الصين (الواجب A)",
+    "en": "China: tick or cross",
+    "ar_ly": "13 جملة على الصين، نختارو ✓ ولا ✗ ونصححو الغلط: الصين بلد كبير هلبا (مش صغير)، عاصمتها بكين، وهي في شمال شرق البلد، قريبة من الساحل، فيها بحيرة في الوسط اسمها تشينغهاي، جبال عالية في الوسط والجنوب الغربي اسمها الهيمالايا، زوز أنهار كبار يجريو من الهيمالايا للساحل الشرقي، وهما اليانغتسي والنهر الأصفر، واليانغتسي جنوب النهر الأصفر، وشنغهاي على نهر اليانغتسي (مش الأصفر)."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 58,
+    "instruction": "Read the words in each row and add another word to each group from the box.",
+    "answers_ar": [
+     "1 west (أو left) — north ؛ south ؛ east ؛ west.",
+     "2 left — top ؛ centre ؛ right ؛ left.",
+     "3 lakes — mountains ؛ rivers ؛ islands ؛ lakes.",
+     "4 villages — towns ؛ cities ؛ villages.",
+     "الكلمات اللي في المربّع: left ؛ lakes ؛ villages ؛ west — كل كلمة تنحط في مجموعة وحدة بس."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص95 — مطابقة.",
+    "why_ar": "كل سطر مجموعة من نفس النوع: الاتجاهات، ومواضع الخريطة، والتضاريس، وأنواع السكن. فالكلمة الزايدة من نفس النوع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 58,
+    "instruction": "Read the sentences. Label the map with the country names.",
+    "answers_ar": [
+     "1 Italy is north of Libya. < Italy",
+     "2 Mexico is southwest of Italy. < Mexico",
+     "3 South Africa is south of Libya. < South Africa",
+     "4 China is northeast of South Africa. < China",
+     "5 Australia is southeast of China. < Australia"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "كتاب المعلم ص96 يعطي خريطة الحل: من اليسار لليمين، من فوق لتحت: Mexico, Italy, Libya, South Africa, China and Australia.",
+    "why_ar": "القاعدة: north/south/east/west + of + بلد تحدد الموضع. ابدا بالبلد اللي تعرفو، والباقي بالاتجاه."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 58,
+    "instruction": "Read paragraphs A–F. Decide together which country each paragraph is about.",
+    "answers_ar": [
+     "A Australia — بلد جزيرة كبيرة هلبا",
+     "B Italy — جبال في الوسط والشمال، زوز أنهار كبار، بحيرتين",
+     "C South Africa — جبال في الغرب، بحيرة كبيرة في الجنوب الغربي",
+     "D Libya — بلد كبير أغلب أرضه صحرا، وثلاث مناطق جبلية",
+     "E China — زوز أنهار طوال يبداو في الوسط ويمشيو للساحل الشرقي",
+     "F Mexico — جبال في الجنوب الشرقي، ونهر يبدا في الجبال ويمشي للساحل الغربي"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "المفتاح في كتاب المعلم ص96: A Australia, B Italy, C South Africa, D Libya, E China, F Mexico.",
+    "why_ar": "كل وصف فيه علامة: جزيرة كبيرة = أستراليا، وجبال في الوسط ونهرين = إيطاليا، وصحرا = ليبيا. ابدا بالعلامة الواضحة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 58,
+    "instruction": "Now do Exercises A to C on pages 54 and 55 of the Workbook.",
+    "answers_ar": [
+     "إحالة لكتاب الواجب ص54–55."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "إحالة.",
+    "why_ar": "إحالة: تمارين A–C ص54–55، محلولين تحت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 54,
+    "lesson_code": "5.6",
+    "instruction": "Look and read. Tick (✓) or cross (✗) the sentences. Correct the incorrect sentences.",
+    "why_ar": "صحّح الجملة الغالطة: كل جملة تقارنها بالخريطة، ولو غالطة تكتبها صح (China is a very large country).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "✗ China is a very large country.",
+      "why_ar": "الصين كبيرة، مش صغيرة."
+     },
+     {
+      "n": 2,
+      "answer": "✓",
+      "why_ar": "بكين هي العاصمة."
+     },
+     {
+      "n": 3,
+      "answer": "✗ It is in the northeast of the country.",
+      "why_ar": "بكين في الشمال الشرقي، مش الشمال الغربي."
+     },
+     {
+      "n": 4,
+      "answer": "✗ It is near the coast.",
+      "why_ar": "بكين قريبة من الساحل، مش من بحيرة."
+     },
+     {
+      "n": 5,
+      "answer": "✓",
+      "why_ar": "فيها بحيرة في وسط البلد."
+     },
+     {
+      "n": 6,
+      "answer": "✓",
+      "why_ar": "اسمها تشينغهاي."
+     },
+     {
+      "n": 7,
+      "answer": "✗ There are many high mountains in the centre and the southwest of the country.",
+      "why_ar": "الجبال في الوسط والجنوب الغربي، مش الشمال الشرقي."
+     },
+     {
+      "n": 8,
+      "answer": "✗ They are called the Himalayas.",
+      "why_ar": "اسمها الهيمالايا (بلا everest)."
+     },
+     {
+      "n": 9,
+      "answer": "✓",
+      "why_ar": "فيه زوز أنهار كبار."
+     },
+     {
+      "n": 10,
+      "answer": "✗ They flow from the Himalayas to the coast in the east.",
+      "why_ar": "يجريو للساحل الشرقي، مش الجنوبي."
+     },
+     {
+      "n": 11,
+      "answer": "✗ — الصح: They are the Yangtze and the Yellow River.",
+      "why_ar": "الصفحة تقول the Yangtze and the Red River — غلط، النهر التاني هو الأصفر (the Yellow River) مش الأحمر."
+     },
+     {
+      "n": 12,
+      "answer": "✗ The Yangtze is south of the Yellow River.",
+      "why_ar": "اليانغتسي جنوب النهر الأصفر، مش شماله."
+     },
+     {
+      "n": 13,
+      "answer": "✗ — الصح: The city of Shanghai is on the Yangtze.",
+      "why_ar": "الصفحة تقول Shanghai is on the Yellow River — غلط، شنغهاي على نهر اليانغتسي مش الأصفر."
+     }
+    ],
+    "verify_note_ar": "تنبيه: المفتاح المطبوع (ص96) فيه غلطتين في 11 و13: حاطّ ✓ في محل ✗. الصح مكتوب فوق، وشرح الدرس نفسه (explain) كان يقول الصح."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 54,
+    "lesson_code": "5.6",
+    "instruction": "Read and match.",
+    "why_ar": "التوصيل: البلد، والعاصمة، والقارة. وكل حاجة عندها نوعها، والنوع هو اللي يحدد الجواب.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "China — f a country",
+      "why_ar": "الصين بلد."
+     },
+     {
+      "n": 2,
+      "answer": "Beijing — b the capital city",
+      "why_ar": "بكين عاصمة الصين."
+     },
+     {
+      "n": 3,
+      "answer": "The Himalayas — d mountains",
+      "why_ar": "الهيمالايا جبال."
+     },
+     {
+      "n": 4,
+      "answer": "The Yangtze — a a river",
+      "why_ar": "اليانغتسي نهر."
+     },
+     {
+      "n": 5,
+      "answer": "Shanghai — c a city",
+      "why_ar": "شنغهاي مدينة."
+     },
+     {
+      "n": 6,
+      "answer": "Qinghai — e a lake",
+      "why_ar": "تشينغهاي بحيرة."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص97: 1f, 2b, 3d, 4a, 5c, 6e."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 55,
+    "lesson_code": "5.6",
+    "instruction": "Complete this table.",
+    "why_ar": "الجدول: صفة، ومقارنة، وتفضيل. والقصيرة +er/+est (colder)، والطويلة more/most.",
+    "answers": [
+     {
+      "n": "cold",
+      "answer": "colder — coldest",
+      "why_ar": "صفة عادية."
+     },
+     {
+      "n": "warm",
+      "answer": "warmer — warmest",
+      "why_ar": "صفة عادية."
+     },
+     {
+      "n": "small",
+      "answer": "smaller — smallest",
+      "why_ar": "صفة عادية."
+     },
+     {
+      "n": "big",
+      "answer": "bigger — biggest",
+      "why_ar": "نضاعفو g."
+     },
+     {
+      "n": "hot",
+      "answer": "hotter — hottest",
+      "why_ar": "نضاعفو t."
+     },
+     {
+      "n": "wet",
+      "answer": "wetter — wettest",
+      "why_ar": "نضاعفو t."
+     },
+     {
+      "n": "large",
+      "answer": "larger — largest",
+      "why_ar": "تنتهي بـ e < نزيدو r/st بس."
+     },
+     {
+      "n": "nice",
+      "answer": "nicer — nicest",
+      "why_ar": "تنتهي بـ e < r/st بس."
+     },
+     {
+      "n": "dry",
+      "answer": "drier — driest",
+      "why_ar": "y تولّي i."
+     },
+     {
+      "n": "sunny",
+      "answer": "sunnier — sunniest",
+      "why_ar": "y تولّي i."
+     },
+     {
+      "n": "rainy",
+      "answer": "rainier — rainiest",
+      "why_ar": "y تولّي i."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص98 — مطابق حرفياً."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l6-img1",
+    "path": "prep2/u5/images/l6_world_map.jpg",
+    "caption_ar": "خريطة العالم في الدرس 6 مع بوصلة N/S/E/W وليبيا ملوّنة — كتاب الحصة ص58",
+    "w": 800,
+    "h": 580,
+    "bytes": 43732
+   },
+   {
+    "id": "prep2-u5-l6-img2",
+    "path": "prep2/u5/images/l6_c_paragraphs.jpg",
+    "caption_ar": "الفقرات الست A–F اللي نطابقوها مع البلدان — ص58",
+    "w": 800,
+    "h": 251,
+    "bytes": 29368
+   },
+   {
+    "id": "prep2-u5-l6-img3",
+    "path": "prep2/u5/images/wb_l6a_china.jpg",
+    "caption_ar": "تمرين A: 13 جملة على الصين، صح/غلط مع التصحيح — كتاب الواجب ص54",
+    "w": 800,
+    "h": 798,
+    "bytes": 61318
+   },
+   {
+    "id": "prep2-u5-l6-img4",
+    "path": "prep2/u5/images/wb_l6c_table.jpg",
+    "caption_ar": "تمرين C: جدول المقارنة والتفضيل (cold/colder/coldest …) — كتاب الواجب ص55",
+    "w": 800,
+    "h": 702,
+    "bytes": 31957
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه فقرات قراءة (A–F) وجمل الخريطة. الصوت مطلوب حسب قاعدة القراءة، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Mexico is … of Italy.",
+    "options": [
+     "southwest",
+     "northeast",
+     "east"
+    ],
+    "answer": "southwest",
+    "why_ar": "من جملة الدرس: Mexico is southwest of Italy."
+   },
+   {
+    "q_en": "There are mountains in the … of Italy.",
+    "options": [
+     "centre",
+     "coast",
+     "desert"
+    ],
+    "answer": "centre",
+    "why_ar": "الفقرة B: There are mountains in the centre of the country."
+   },
+   {
+    "q_en": "Choose the correct superlative.",
+    "options": [
+     "hotter / hottest",
+     "hoter / hotest",
+     "more hot / most hot"
+    ],
+    "answer": "hotter / hottest",
+    "why_ar": "hot تنتهي بحرف ساكن بعد حرف صوتي واحد < نضاعفو t."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح بالعربي لكل فقرة A–F مع الدليل من النص، باش التلميذ يفهم علاش هذا البلد مش غيره.",
+   "زدنا قاعدة north of مقابل in the north of، لأنها تخلط على التلاميذ."
+  ]
+ }
+}

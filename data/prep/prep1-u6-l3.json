@@ -1,0 +1,456 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 6 — الدرس 6.3 (Where do they live?). المصدر: كتاب الحصة ص47، وكتاب الواجب ص44. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u6",
+  "order": 6,
+  "title_en": "Animals and nature",
+  "title_ar": "الحيوانات والطبيعة",
+  "course_book_pages": [
+   45,
+   52
+  ],
+  "workbook_pages": [
+   42,
+   49
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u6-l3",
+  "order": 3,
+  "code": "6.3",
+  "title_en": "Where do they live?",
+  "title_ar": "وين يعيشو؟ — الأماكن وظروف التكرار",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 47,
+    "pdf_page": 49
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 44,
+    "pdf_page": 44
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يوصّل الحيوان بمكان عيشه: hot dry places / mountains / jungles / water",
+   "يستعمل ظروف التكرار: always, usually, often, sometimes, never",
+   "يكتب عكس الكلمة: east↔west، dry↔wet، hot↔cold، old↔young، big↔small، up↔down، early↔late، finish↔start، nasty↔nice",
+   "يجمّع كلمات بنفس الصوت"
+  ],
+  "vocabulary": [
+   {
+    "en": "live",
+    "ar_ly": "يعيش",
+    "ipa": "/lɪv/",
+    "example": "Camels live in hot, dry places.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dry / wet",
+    "ar_ly": "ناشف / مبلول",
+    "ipa": "/draɪ/ /wet/",
+    "example": "hot, dry places / hot, wet jungles",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jungle",
+    "ar_ly": "غابة استوائية",
+    "ipa": "/ˈdʒʌŋɡl/",
+    "example": "Monkeys live in jungles.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountain",
+    "ar_ly": "جبل",
+    "ipa": "/ˈmaʊntən/",
+    "example": "Goats can live on mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "always",
+    "ar_ly": "دايماً",
+    "ipa": "/ˈɔːlweɪz/",
+    "example": "They always live in water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "usually",
+    "ar_ly": "عادةً",
+    "ipa": "/ˈjuːʒuəli/",
+    "example": "They usually live in trees.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "often",
+    "ar_ly": "مرات هلبا",
+    "ipa": "/ˈɒfn/",
+    "example": "They often live in hot, wet jungles.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sometimes",
+    "ar_ly": "مرات",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "example": "They sometimes eat paper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "never",
+    "ar_ly": "عمره / أبداً",
+    "ipa": "/ˈnevə/",
+    "example": "They never live in cold places.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "ظروف التكرار",
+    "explain_ar": "always (دايماً) → usually (عادةً) → often (مرات هلبا) → sometimes (مرات) → never (عمره). تجي قبل الفعل: They usually live in trees."
+   },
+   {
+    "point": "They + فعل جمع",
+    "explain_ar": "They live / They eat / They can live — الجمع بلا s على الفعل."
+   },
+   {
+    "point": "العكس (opposites)",
+    "explain_ar": "east↔west، dry↔wet، hot↔cold، old↔young، big↔small، up↔down، early↔late، finish↔start، nasty↔nice."
+   }
+  ],
+  "explain": [
+   {
+    "en": "They can live in very hot, dry places. / They drink lots of water.",
+    "ar_ly": "يقدرو يعيشو في أماكن حامية وناشفة هلبا. / يشربو ماء هلبا.",
+    "label_ar": "جمل من تمرين A (كتاب الحصة ص47)"
+   },
+   {
+    "en": "They can live on mountains or in cold places. / They eat plants, grass, paper and even clothes!",
+    "ar_ly": "يقدرو يعيشو في الجبال ولا في أماكن باردة. / ياكلو نبات وعشب وورق وحتى هدوم!",
+    "label_ar": "جمل من تمرين A (كتاب الحصة ص47)"
+   },
+   {
+    "en": "They often live in hot, wet jungles. / They usually live in trees and eat fruit and nuts.",
+    "ar_ly": "مرات هلبا يعيشو في غابات استوائية حامية ومبلولة. / عادةً يعيشو في الشجر وياكلو فواكه ومكسرات.",
+    "label_ar": "جمل من تمرين A (كتاب الحصة ص47)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 47,
+    "instruction": "Read the sentences and match them to the correct picture.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "الجمال (camels)",
+      "why_ar": "«hot, dry places» — الجمل يعيش في الصحرا."
+     },
+     {
+      "n": 2,
+      "answer": "العنز/التيس (goats)",
+      "why_ar": "«on mountains or in cold places» — العنز تطلع في الجبال."
+     },
+     {
+      "n": 3,
+      "answer": "القردة (monkeys)",
+      "why_ar": "«hot, wet jungles» — القرود في الغابة الاستوائية."
+     },
+     {
+      "n": 4,
+      "answer": "العنز (goats)",
+      "why_ar": "العنز تاكل أي حاجة: نبات، عشب، ورق، وحتى هدوم."
+     },
+     {
+      "n": 5,
+      "answer": "القردة (monkeys)",
+      "why_ar": "يعيشو في الشجر وياكلو فواكه ومكسرات."
+     },
+     {
+      "n": 6,
+      "answer": "الجمال (camels)",
+      "why_ar": "الجمل يشرب ماء هلبا مرة وحدة."
+     }
+    ],
+    "why_ar": "نطابقو الجمل بالصور: camels في الصحرا، goats في الجبل، monkeys في الشجر. علاش؟ لأن كل جملة تقول وين يعيش الحيوان، والصورة هي الدليل.",
+    "verify_note_ar": "الجملة 4 (ورق وهدوم) تنطبق على العنز؛ ما فيهاش حيوان ثاني في الصور ياكل ورق.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 47,
+    "instruction": "Talk about other animals from the unit.",
+    "answers_ar": "حوار حر: Snakes sometimes live in hot, dry places. / Fish always live in water. / Tigers usually live in jungles.",
+    "audio_needed": false,
+    "why_ar": "نحكيو على حيوانات ثانية: Snakes sometimes live in hot, dry places. علاش sometimes وalways؟ لأنها تقول قداش يتكرر، ومكانها قبل الفعل — نفس قاعدة 2.6."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 44,
+    "lesson_code": "6.3",
+    "instruction": "Read the sentences. Which animals are these?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "monkeys",
+      "why_ar": "«They can climb trees» — القرود."
+     },
+     {
+      "n": 2,
+      "answer": "fish",
+      "why_ar": "«They always live in water» — الحوت."
+     },
+     {
+      "n": 3,
+      "answer": "goats",
+      "why_ar": "«We sometimes get milk from these animals» — لبن العنز."
+     },
+     {
+      "n": 4,
+      "answer": "camels",
+      "why_ar": "«hot, dry countries» — الجمل."
+     },
+     {
+      "n": 5,
+      "answer": "horses",
+      "why_ar": "«You can ride them» — الحصان. (والجمل موجود في الصور، ويتركب كذلك — جواب ثاني محتمل، بس الحصان أليق.)"
+     },
+     {
+      "n": 6,
+      "answer": "goats",
+      "why_ar": "«They sometimes eat paper» — العنز تاكل الورق."
+     },
+     {
+      "n": 7,
+      "answer": "monkeys",
+      "why_ar": "«They eat fruit and nuts» — القرود."
+     },
+     {
+      "n": 8,
+      "answer": "غير واضح في المصدر",
+      "why_ar": "«They usually live in hot, wet jungles» — تنطبق على النمر وعلى القرد الزوز. حجّة القرد: نفس الجملة موجودة في 6.3 CB A بند 3 وجوابها القرود. حجّة النمر: الحية مستبعدة لأن الكتاب يحطّها في أماكن حامية وناشفة (6.8 CB بند 4)، والنمر هو الحيوان الوحيد في الصور اللي ما استعملش (الصور: عنز، جمل، حصان، حوت، قرد، حية، نمر)، والتكرار عادي في التمرين (العنز في 3 و6، القرد في 1 و7). التمرين ما فيهوش صندوق كلمات يحسم، فما نأكدوش."
+     }
+    ],
+    "why_ar": "نقرا الوصف ونعرف الحيوان: monkeys، fish، goats، camels. علاش؟ لأن الوصف يذكر المكان والصفة، وكل حيوان عندو مكان. والبند 8 ما ينقراش في المصدر فما نخمّنوش.",
+    "verify_note_ar": "كل البنود انحسمت من النصوص المطبوعة في 6.3."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 44,
+    "lesson_code": "6.3",
+    "instruction": "Write opposites. Choose words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "east – west",
+      "why_ar": "المثال المحلول في الكتاب."
+     },
+     {
+      "n": 2,
+      "answer": "dry – wet",
+      "why_ar": "ناشف × مبلول."
+     },
+     {
+      "n": 3,
+      "answer": "hot – cold",
+      "why_ar": "حامي × بارد."
+     },
+     {
+      "n": 4,
+      "answer": "old – young",
+      "why_ar": "كبير في العمر × صغير."
+     },
+     {
+      "n": 5,
+      "answer": "big – small",
+      "why_ar": "كبير × صغير."
+     },
+     {
+      "n": 6,
+      "answer": "up – down",
+      "why_ar": "فوق × تحت."
+     },
+     {
+      "n": 7,
+      "answer": "early – late",
+      "why_ar": "بكري × متأخر."
+     },
+     {
+      "n": 8,
+      "answer": "finish – start",
+      "why_ar": "يكمّل × يبدا."
+     },
+     {
+      "n": 9,
+      "answer": "nasty – nice",
+      "why_ar": "بشع/وحش × حلو/لطيف."
+     }
+    ],
+    "why_ar": "نكتبو الأضداد: east–west، dry–wet، hot–cold. علاش الأضداد مهمة؟ لأنها تعطينا كلمة نصّفو بيها بلا ما نكررو نفس الكلمة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 44,
+    "lesson_code": "6.3",
+    "instruction": "Find pairs of words with the same sound.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "walk – talk",
+      "why_ar": "الزوز فيهم /ɔː/ (المثال المحلول)."
+     },
+     {
+      "n": 2,
+      "answer": "dry – fly",
+      "why_ar": "/aɪ/."
+     },
+     {
+      "n": 3,
+      "answer": "nut – but",
+      "why_ar": "/ʌ/."
+     },
+     {
+      "n": 4,
+      "answer": "head – bed",
+      "why_ar": "/e/."
+     },
+     {
+      "n": 5,
+      "answer": "tree – we",
+      "why_ar": "/iː/."
+     },
+     {
+      "n": 6,
+      "answer": "wet – get",
+      "why_ar": "/e/."
+     },
+     {
+      "n": 7,
+      "answer": "boat – goat",
+      "why_ar": "/əʊ/."
+     },
+     {
+      "n": 8,
+      "answer": "near – ear",
+      "why_ar": "/ɪə/."
+     }
+    ],
+    "why_ar": "نلقاو أزواج الكلمات اللي تنطق بنفس الصوت: walk–talk، dry–fly. علاش؟ لأن القافية تعاون على الحفظ والنطق الصح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u6-l3-img1",
+    "path": "prep1/u6/images/prep1-u6-l3-cb-pics.jpg",
+    "caption_ar": "صور القرود والعنز والجمال (كتاب الحصة ص47)",
+    "w": 800,
+    "h": 664,
+    "bytes": 74396
+   },
+   {
+    "id": "prep1-u6-l3-img2",
+    "path": "prep1/u6/images/prep1-u6-l3-cb-a-look.jpg",
+    "caption_ar": "تمرين A + صندوق Look! ظروف التكرار (كتاب الحصة ص47)",
+    "w": 800,
+    "h": 590,
+    "bytes": 44218
+   },
+   {
+    "id": "prep1-u6-l3-img3",
+    "path": "prep1/u6/images/prep1-u6-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — أي حيوان؟ (كتاب الواجب ص44)",
+    "w": 800,
+    "h": 626,
+    "bytes": 56941
+   },
+   {
+    "id": "prep1-u6-l3-img4",
+    "path": "prep1/u6/images/prep1-u6-l3-wb-b.jpg",
+    "caption_ar": "تمرين B — الأضداد (كتاب الواجب ص44)",
+    "w": 800,
+    "h": 395,
+    "bytes": 29298
+   },
+   {
+    "id": "prep1-u6-l3-img5",
+    "path": "prep1/u6/images/prep1-u6-l3-wb-c.jpg",
+    "caption_ar": "تمرين C — كلمات بنفس الصوت (كتاب الواجب ص44)",
+    "w": 800,
+    "h": 436,
+    "bytes": 23295
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "They ___ live in water. (دايماً)",
+    "options": [
+     "always",
+     "never",
+     "sometimes"
+    ],
+    "answer": "always",
+    "why_ar": "always = دايماً."
+   },
+   {
+    "q_en": "The opposite of 'dry' is ___ .",
+    "options": [
+     "wet",
+     "hot",
+     "cold"
+    ],
+    "answer": "wet",
+    "why_ar": "dry × wet."
+   },
+   {
+    "q_en": "Camels live in hot, ___ places.",
+    "options": [
+     "dry",
+     "wet",
+     "cold"
+    ],
+    "answer": "dry",
+    "why_ar": "الصحرا ناشفة."
+   },
+   {
+    "q_en": "___ live in trees and eat fruit.",
+    "options": [
+     "Monkeys",
+     "Fish",
+     "Camels"
+    ],
+    "answer": "Monkeys",
+    "why_ar": "القرود في الشجر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "6.3 واجب A بند 8 — «hot, wet jungles»: التمرين ما فيهوش صندوق كلمات، والصور فيها نمر وحية ما استعملوش. حجّة monkeys: نفس الجملة في 6.3 CB A بند 3 جوابها القرود. حجّة tigers: الحية مستبعدة (6.8 CB بند 4 تحطّها في الأماكن الحامية الناشفة)، والنمر بلا استعمال في التمرين. ما انحسمش."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص47 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص44؛ الأضداد والأصوات محسومة من الصناديق."
+  ]
+ }
+}

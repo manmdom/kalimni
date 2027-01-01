@@ -1,0 +1,339 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.4 (Whose is this?). المصدر: كتاب الحصة ص16، وكتاب الواجب ص15. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l4",
+  "order": 4,
+  "code": "2.4",
+  "title_en": "Whose is this?",
+  "title_ar": "حق شكون هذا؟ — الملكية بـ 's",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 16,
+    "pdf_page": 18
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 15,
+    "pdf_page": 15
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يعاود الثمان وظايف من 2.3 على وجوه جديدة الترتيب",
+   "يسأل Whose is this? ويجاوب It's the doctor's",
+   "يتعلم إن 's في آخر الاسم تعني «حق …»",
+   "يوصّل كل أداة بصاحبها"
+  ],
+  "vocabulary": [
+   {
+    "en": "whose",
+    "ar_ly": "حق شكون",
+    "ipa": "/huːz/",
+    "example": "Whose is this?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stethoscope",
+    "ar_ly": "سماعة الطبيب",
+    "ipa": "/ˈsteθəskəʊp/",
+    "example": "It's the doctor's stethoscope.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "thermometer",
+    "ar_ly": "ترمومتر (مقياس الحرارة)",
+    "ipa": "/θəˈmɒmɪtə(r)/",
+    "example": "It's the nurse's thermometer.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "scales",
+    "ar_ly": "ميزان",
+    "ipa": "/skeɪlz/",
+    "example": "It's the shopkeeper's scales.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "tractor",
+    "ar_ly": "تراكتور",
+    "ipa": "/ˈtræktə(r)/",
+    "example": "It's the farmer's tractor.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "hose",
+    "ar_ly": "خرطوم المطافي",
+    "ipa": "/həʊz/",
+    "example": "It's the fireman's hose.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "'s للملكية",
+    "explain_ar": "نزيدو 's على اسم صاحب الحاجة: the teacher's pen = القلم حق الأستاذ. و Aisha's pencil = قلم عائشة. الـ's تجي بعد الاسم وقبل الحاجة."
+   },
+   {
+    "point": "Whose …?",
+    "explain_ar": "السؤال على صاحب الحاجة: Whose is this? والجواب: It's the teacher's. (نقصدو It's the teacher's pen، ونحذفو الحاجة خاطر معروفة.)"
+   }
+  ],
+  "explain": [
+   {
+    "en": "The eight faces on this page are the same eight jobs from 2.3, but in a different order: 1 doctor, 2 nurse, 3 fireman, 4 teacher, 5 farmer, 6 shopkeeper, 7 student, 8 policeman.",
+    "ar_ly": "الثمان وجوه في الصفحة هذي هوما نفس الثمان وظايف اللي في 2.3، بس بترتيب مختلف: 1 طبيب، 2 ممرضة، 3 رجل مطافي، 4 أستاذة، 5 فلاح، 6 صاحب دكان، 7 طالبة، 8 شرطي.",
+    "label_ar": "ملخّص من الكاتب (بمقارنة الصورتين ص15 وص16)"
+   },
+   {
+    "en": "Whose things? The beret is the policeman's, the stethoscope is the doctor's, the thermometer is the nurse's, the scales are the shopkeeper's, the bag of books is the student's, the pen is the teacher's, the tractor is the farmer's and the hose is the fireman's.",
+    "ar_ly": "حق شكون؟ القبعة حق الشرطي، والسماعة حق الطبيب، والترمومتر حق الممرضة، والميزان حق صاحب الدكان، والشنطة بالكتب حق الطالب، والقلم حق الأستاذة، والتراكتور حق الفلاح، والخرطوم حق رجل المطافي.",
+    "label_ar": "ملخّص من الكاتب (تمرين B)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 16,
+    "instruction": "Say the jobs. Match the words to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "doctor",
+      "why_ar": "راجل بالبدلة البيضا والسماعة = طبيب."
+     },
+     {
+      "n": 2,
+      "answer": "nurse",
+      "why_ar": "مرا بقبعة بيضا وياقة زرقا = ممرضة."
+     },
+     {
+      "n": 3,
+      "answer": "fireman",
+      "why_ar": "خوذة المطافي."
+     },
+     {
+      "n": 4,
+      "answer": "teacher",
+      "why_ar": "شخص بالنظارة ماسك كرّاسة/ملف = طالب (نفس الوجه اللي في 2.3 صورة F)."
+     },
+     {
+      "n": 5,
+      "answer": "farmer",
+      "why_ar": "راجل كبير بقبعة بيضا ومريول = صاحب دكان (نفس الوجه اللي في 2.3 صورة A)."
+     },
+     {
+      "n": 6,
+      "answer": "shopkeeper",
+      "why_ar": "القبعة الحمرا والنظارة = فلاح."
+     },
+     {
+      "n": 7,
+      "answer": "student",
+      "why_ar": "مرا شعرها طويل لابسة أزرق = أستاذة (نفس 2.3 صورة H)."
+     },
+     {
+      "n": 8,
+      "answer": "policeman",
+      "why_ar": "قبعة سودا ولباس أزرق بشارة = شرطي."
+     }
+    ],
+    "why_ar": "هذا تمرين تثبيت: نفس المهن الثمانية، نقراوها ونوصّلوها بالصور. علاش نعاودوهم؟ لأن المهنة تتكرر في كل تمرين جاي، والحفظ يجي بالتكرار.",
+    "verify_note_ar": "الصور مقروءة من ص16 بدقة 500dpi ومقارنة بص15 (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 16,
+    "instruction": "Whose things? Ask and answer in pairs.",
+    "answers": [
+     {
+      "n": "a",
+      "answer": "It's the policeman's. (القبعة السودا)",
+      "why_ar": "قبعة الشرطي."
+     },
+     {
+      "n": "b",
+      "answer": "It's the doctor's. (السماعة)",
+      "why_ar": "stethoscope = سماعة الطبيب."
+     },
+     {
+      "n": "c",
+      "answer": "It's the nurse's. (الترمومتر)",
+      "why_ar": "مقياس الحرارة نستعمله الممرضة."
+     },
+     {
+      "n": "d",
+      "answer": "They're the shopkeeper's. (الميزان)",
+      "why_ar": "الميزان في الدكان = صاحب الدكان. (الميزان جمع scales، فالجواب They're مقبول، و It's the shopkeeper's كمان.)"
+     },
+     {
+      "n": "e",
+      "answer": "It's the student's. (الشنطة بالكتب)",
+      "why_ar": "شنطة الكتب = الطالب."
+     },
+     {
+      "n": "f",
+      "answer": "It's the teacher's. (القلم)",
+      "why_ar": "القلم = الأستاذة."
+     },
+     {
+      "n": "g",
+      "answer": "It's the farmer's. (التراكتور)",
+      "why_ar": "التراكتور = الفلاح."
+     },
+     {
+      "n": "h",
+      "answer": "It's the fireman's. (الخرطوم)",
+      "why_ar": "خرطوم الماي = رجل المطافي."
+     }
+    ],
+    "why_ar": "السؤال Whose things? (حق شكون هذي الحوايج). والجواب It's the policeman's — نزيدو 's على اسم صاحب الحاجة. علاش ما نقولوش It's the policeman وخلاص؟ لأن 's هي اللي تقول «حق»، وبلاها الملكية ما تبانش."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 15,
+    "lesson_code": "2.4",
+    "instruction": "Listen and tick the things that the girls talk about.",
+    "answers_ar": "ما ينحلش من الصفحة: التمرين كله سماع (tick على الحوايج اللي يتكلمو عليها البنات). الحوايج المرسومة: pencil, ruler, book, pen, papers, bag, notepad. ما عندناش التسجيل في المصدر، فما نعطيوش تخمين — يحتاج الصوت الأصلي.",
+    "audio_needed": true,
+    "verified": false,
+    "why_ar": "سماع: نسمع البنات وشنو ذكرو. الحوايج المرسومة بس ما تنفعش تخمين — لازم الصوت، والصوت مش متوفر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 15,
+    "lesson_code": "2.4",
+    "instruction": "Write sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It's Aisha's pencil. (محلول في الكتاب)",
+      "why_ar": "Aisha + قلم رصاص → 's على اسم صاحبة الحاجة."
+     },
+     {
+      "n": 2,
+      "answer": "It's Aisha's pen.",
+      "why_ar": "نفس القالب: Aisha + قلم جاف."
+     },
+     {
+      "n": 3,
+      "answer": "They're the man's papers.",
+      "why_ar": "papers جمع، فـ They're مش It's. راجل في الصورة + أوراق. ما عندناش اسمه في الكتاب، فما نخترعوش اسم — نقولو the man's."
+     },
+     {
+      "n": 4,
+      "answer": "It's the policeman's notepad.",
+      "why_ar": "قبعة سودا ولباس بشارة = شرطي، والدفتر = notepad."
+     }
+    ],
+    "why_ar": "نكتبو جمل الملكية: It's Aisha's pencil. علاش It's للقلم وThey're للأوراق؟ لأن القلم وحدة والأوراق جمع. وعلاش 's على الاسم؟ نفس قاعدة 2.4 B."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l4-img1",
+    "path": "prep1/u2/images/prep1-u2-l4-cb-a.jpg",
+    "caption_ar": "تمرين A — ثمان وجوه وثمان وظايف (كتاب الحصة ص16)",
+    "w": 800,
+    "h": 770,
+    "bytes": 84690
+   },
+   {
+    "id": "prep1-u2-l4-img2",
+    "path": "prep1/u2/images/prep1-u2-l4-cb-b.jpg",
+    "caption_ar": "تمرين B — Whose things? (كتاب الحصة ص16)",
+    "w": 800,
+    "h": 556,
+    "bytes": 49256
+   },
+   {
+    "id": "prep1-u2-l4-img3",
+    "path": "prep1/u2/images/prep1-u2-l4-wb-a-b.jpg",
+    "caption_ar": "تمرين A (سماع) و B — جمل الملكية (كتاب الواجب ص15)",
+    "w": 800,
+    "h": 1119,
+    "bytes": 55489
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة. الصوت اختياري: أسئلة وأجوبة التمرين B بصوت واضح.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Whose is this pen? — It's ___ pen.",
+    "options": [
+     "the teacher's",
+     "the teacher",
+     "teacher"
+    ],
+    "answer": "the teacher's",
+    "why_ar": "الملكية بـ 's على اسم صاحب الحاجة."
+   },
+   {
+    "q_en": "It's Aisha ___ bag.",
+    "options": [
+     "'s",
+     "s'",
+     "of"
+    ],
+    "answer": "'s",
+    "why_ar": "اسم مفرد + 's."
+   },
+   {
+    "q_en": "___ is this? — It's the doctor's.",
+    "options": [
+     "Whose",
+     "Who",
+     "What"
+    ],
+    "answer": "Whose",
+    "why_ar": "السؤال على صاحب الحاجة يبدا بـ Whose."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "workbook_answers A (Listen and tick) — تمرين سماع كامل، ما عندناش التسجيل في المصدر، فالحل موقوف على الصوت.",
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (500dpi، 1 يناير 2027).",
+   "stethoscope / thermometer / scales / tractor / hose — أسماء الحوايج في تمرين B من الكاتب (الكتاب يعرض الصور بلا كلمات).",
+   "جواب البند d (الميزان): الكتاب يكتب scales بالجمع، فالجواب They're… مقبول ولا حتى."
+  ]
+ }
+}

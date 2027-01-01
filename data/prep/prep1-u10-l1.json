@@ -1,0 +1,300 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.1 (A day out). المصدر: كتاب الحصة ص77، وكتاب الواجب ص74. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l1",
+  "order": 1,
+  "code": "10.1",
+  "title_en": "A day out",
+  "title_ar": "يوم في الخارج — البوسترات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 77,
+    "pdf_page": 79
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 74,
+    "pdf_page": 74
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا بوستر ويعرف منه التاريخ والوقت والسعر",
+   "يفهم free entry و under fives go free",
+   "يجاوب أسئلة Where can you see …? و Which one …?",
+   "يوصّل وقت مكتوب (from quarter to twelve · half past nine – half past five) بالحدث"
+  ],
+  "vocabulary": [
+   {
+    "en": "exhibition",
+    "ar_ly": "معرض",
+    "ipa": "/ˌeksɪˈbɪʃn/",
+    "example": "DINOSAUR EXHIBITION",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "poster",
+    "ar_ly": "بوستر / إعلان",
+    "ipa": "/ˈpəʊstə/",
+    "example": "Read the posters.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "at the Science Museum",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "zoo",
+    "ar_ly": "حديقة الحيوان",
+    "ipa": "/zuː/",
+    "example": "African birds at the zoo",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "kite",
+    "ar_ly": "طيّارة ورقية",
+    "ipa": "/kaɪt/",
+    "example": "See kites from different countries.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "festival",
+    "ar_ly": "مهرجان",
+    "ipa": "/ˈfestɪvl/",
+    "example": "Kite Festival at Windy Hill Park",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "free",
+    "ar_ly": "مجاني",
+    "ipa": "/friː/",
+    "example": "FREE ENTRY",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "entry",
+    "ar_ly": "دخول",
+    "ipa": "/ˈentri/",
+    "example": "FREE ENTRY",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "competition",
+    "ar_ly": "مسابقة",
+    "ipa": "/ˌkɒmpəˈtɪʃn/",
+    "example": "Competitions, music, food tent",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "food tent",
+    "ar_ly": "خيمة الأكل",
+    "ipa": "/fuːd tent/",
+    "example": "Competitions, music, food tent",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "safari",
+    "ar_ly": "سفاري (رحلة تشوف حيوانات)",
+    "ipa": "/səˈfɑːri/",
+    "example": "Bird Safari",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dinosaur",
+    "ar_ly": "ديناصور",
+    "ipa": "/ˈdaɪnəsɔː/",
+    "example": "DINOSAUR EXHIBITION",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Where can you see …?",
+    "explain_ar": "السؤال: Where can you see dinosaurs? — الجواب: At the Science Museum. نبداو بـ At + المكان."
+   },
+   {
+    "point": "Which one …?",
+    "explain_ar": "Which one is not free? — Bird Safari. نختارو واحد من الثلاثة ونعلّلو من البوستر."
+   },
+   {
+    "point": "أوقات",
+    "explain_ar": "half past nine = 9.30 · quarter to twelve = 11.45 · from … to … = من … لـ …"
+   },
+   {
+    "point": "الجمع بلا the",
+    "explain_ar": "Under fives go free = اللي عمرهم أقل من خمس سنين يدخلو مجاناً. five هنا جمع بلا the."
+   }
+  ],
+  "explain": [
+   {
+    "en": "15th March – 30th June at the Science Museum",
+    "ar_ly": "من 15 مارس لـ 30 يونيو في متحف العلوم",
+    "label_ar": "بوستر معرض الديناصورات (ص77)"
+   },
+   {
+    "en": "Open 9.30 – 5.30 Monday – Saturday",
+    "ar_ly": "مفتوح من 9:30 لـ 5:30 من الاثنين للسبت",
+    "label_ar": "بوستر معرض الديناصورات (ص77)"
+   },
+   {
+    "en": "FREE ENTRY",
+    "ar_ly": "الدخول مجاني",
+    "label_ar": "بوستر مهرجان الطيّارات (ص77)"
+   },
+   {
+    "en": "See kites from different countries",
+    "ar_ly": "شوف طيّارات ورقية من بلدان مختلفة",
+    "label_ar": "بوستر مهرجان الطيّارات (ص77)"
+   },
+   {
+    "en": "Competitions, music, food tent",
+    "ar_ly": "مسابقات، موسيقى، وخيمة أكل",
+    "label_ar": "بوستر مهرجان الطيّارات (ص77)"
+   },
+   {
+    "en": "Under fives go free every day during spring and summer",
+    "ar_ly": "اللي تحت خمس سنين يدخلو مجاناً كل يوم في الربيع والصيف",
+    "label_ar": "بوستر سفاري الطيور (ص77)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 77,
+    "instruction": "Read the posters and answer the questions in your Workbook.",
+    "answers_ar": "الأسئلة في كتاب الواجب ص74 (تمرين A) — الجواب كامل تحت في workbook_answers.",
+    "why_ar": "الأسئلة على البوسترات في كتاب الحصة، والجواب من كل بوستر: المكان والوقت. علاش من البوستر؟ لأنه هو المصدر، وما نخمّنوش.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 74,
+    "lesson_code": "10.1",
+    "instruction": "Write short answers to these questions. (CB page 77)",
+    "answers_ar": "1 At the Science Museum. · 2 At the zoo. · 3 At Windy Hill Park. · 4 The Bird Safari — مكتوب «تحت خمس سنين مجانيين» بس، يعني الباقي يدفع. · 5 At the Kite Festival (فيه food tent). · 6 from quarter to twelve → Kite Festival (11.45) · half past nine – half past five → Dinosaur Exhibition (9.30–5.30) · ten o'clock – seven o'clock → Bird Safari (10.00–7.00).",
+    "why_ar": "نجاوبو من البوسترات: المتحف العلمي، حديقة الحيوان، Windy Hill Park. علاش من البوستر؟ لأن كل بوستر فيه المكان والوقت، وهو المصدر.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 74,
+    "lesson_code": "10.1",
+    "instruction": "Where can these people go? Read and choose. (CB page 77)",
+    "answers_ar": "1 He can go to the Bird Safari (مفتوح من 31 مارس في الربيع والصيف). · 2 They can go to the Dinosaur Exhibition (15 مارس – 30 يونيو، وما فيهوش طيور). · 3 She can not go on Sunday — المتحف مفتوح Monday – Saturday.",
+    "why_ar": "نختارو المكان حسب الشخص: اللي يحب الطيور ← Bird Safari، واللي ما يحبش الطيور ← Dinosaur Exhibition، والأحد ما يمشيش للمتحف لأنه مسكّر. علاش؟ لأن الجواب يجي من شروط كل مكان.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 74,
+    "lesson_code": "10.1",
+    "instruction": "Which one would you like to go to? Why?",
+    "answers_ar": "جواب حرّ: مثال — I'd like to go to the Kite Festival because it's free and I like kites.",
+    "why_ar": "نقولو وين نبيو نمشيو وعلاش: I'd like to go to the Kite Festival because it's free. علاش because؟ لأن السؤال يسأل Why، والجواب لازم سبب.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l1-img1",
+    "path": "prep1/u10/images/prep1-u10-l1-cb-a.jpg",
+    "caption_ar": "تمرين A — البوسترات الثلاثة: معرض الديناصورات · مهرجان الطيّارات الورقية · سفاري الطيور (كتاب الحصة ص77)",
+    "w": 800,
+    "h": 1058,
+    "bytes": 146184
+   },
+   {
+    "id": "prep1-u10-l1-img2",
+    "path": "prep1/u10/images/prep1-u10-l1-wb-a.jpg",
+    "caption_ar": "تمرين A — نجوابو على أسئلة البوسترات ونوصّلو الأوقات (كتاب الواجب ص74)",
+    "w": 800,
+    "h": 696,
+    "bytes": 53837
+   },
+   {
+    "id": "prep1-u10-l1-img3",
+    "path": "prep1/u10/images/prep1-u10-l1-wb-bc.jpg",
+    "caption_ar": "تمرين B و C — وين يمشيو هالناس؟ وإنت وين تحبّ تمشي؟ (كتاب الواجب ص74)",
+    "w": 800,
+    "h": 599,
+    "bytes": 40889
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Where can you see African birds?",
+    "options": "At the Science Museum|At the zoo|At Windy Hill Park",
+    "answer": "At the zoo",
+    "why_ar": "البوستر يقول African birds at the zoo."
+   },
+   {
+    "q_en": "Which one is free?",
+    "options": "the Bird Safari|the Dinosaur Exhibition|the Kite Festival",
+    "answer": "the Kite Festival",
+    "why_ar": "مكتوب على بوستر المهرجان FREE ENTRY."
+   },
+   {
+    "q_en": "The Science Museum opens ___ 9.30.",
+    "options": "in|on|at",
+    "answer": "at",
+    "why_ar": "الساعة نستعملو معاها at: at 9.30."
+   },
+   {
+    "q_en": "The dinosaur exhibition is ___ 15th March ___ 30th June.",
+    "options": "from / to|at / in|on / at",
+    "answer": "from / to",
+    "why_ar": "المدة من تاريخ لتاريخ: from 15th March to 30th June."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.1 WB A س4 «Which one is not free?» — بوستر معرض الديناصورات ما فيهوش سعر مطبوع، فالجواب مبني على إن سفاري الطيور وحدو اللي مكتوب فيه «تحت خمس سنين مجانيين» (يعني الباقي يدفع)."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص77 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص74.",
+   "البوسترات الثلاثة مطبوعة كاملة في الصفحة، فالحلول تتقرا منها مباشرة بلا صوت."
+  ],
+  "lesson_id": "prep1-u10-l1"
+ }
+}

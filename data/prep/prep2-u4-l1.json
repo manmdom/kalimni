@@ -1,0 +1,411 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 4 — الدرس 4.1 (Lazy Len's Day). المصدر: كتاب الحصة 44، وكتاب الواجب 41–42. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "مرح مع الإنجليزي 1",
+  "course_book_pages": [
+   42,
+   48
+  ],
+  "workbook_pages": [
+   41,
+   46
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u4-l1",
+  "order": 1,
+  "code": "4.1",
+  "title_en": "Lazy Len's Day",
+  "title_ar": "يوم لين الكسول",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 44,
+    "pdf_page": 45,
+    "page_range_ar": "44"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 41,
+    "pdf_page": 42,
+    "page_range_ar": "41–42"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص44 = PDF 45، ص47 = PDF 48؛ الواجب ص41 = PDF 42، ص46 = PDF 47."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يستعمل ظروف الحال (adverbs of manner) باش يوصف كيفاش صار الشغل: quickly، slowly، carefully، badly",
+   "يعرف إنو ظرف الحال نزيد عليه -ly في الغالب، ويتعلّم الشواذ: well، fast، hard",
+   "يحطّ ظرف الحال في المكان الصح في الجملة (بعد الفعل أو بعد المفعول)",
+   "يفرّق بين ظرف الحال وظرف التكرار (always، usually، sometimes، never) ويعرف مكان كل واحد",
+   "يحكي على يومه بالدارجة وبالإنجليزي: نقوم بكري، ناكل بسرعة، نقرا بهدوء"
+  ],
+  "vocabulary": [
+   {
+    "en": "quickly",
+    "ar_ly": "بسرعة",
+    "ipa": "/ˈkwɪkli/",
+    "example": "He eats his breakfast quickly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "slowly",
+    "ar_ly": "بالشوي",
+    "ipa": "/ˈsləʊli/",
+    "example": "Len walks to school slowly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "carefully",
+    "ar_ly": "بعناية وبالعقل",
+    "ipa": "/ˈkeəfəli/",
+    "example": "She does her homework carefully.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "badly",
+    "ar_ly": "بشكل خايب",
+    "ipa": "/ˈbædli/",
+    "example": "He plays football badly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "easily",
+    "ar_ly": "بسهولة",
+    "ipa": "/ˈiːzəli/",
+    "example": "She finishes the exercise easily.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "loudly",
+    "ar_ly": "بصوت عالي",
+    "ipa": "/ˈlaʊdli/",
+    "example": "The boys talk loudly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "noisily",
+    "ar_ly": "بدوشة وكلام عالي",
+    "ipa": "/ˈnɔɪzɪli/",
+    "example": "The class comes in noisily.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "quietly",
+    "ar_ly": "بهدوء",
+    "ipa": "/ˈkwaɪətli/",
+    "example": "Len closes the door quietly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "politely",
+    "ar_ly": "بأدب",
+    "ipa": "/pəˈlaɪtli/",
+    "example": "He asks the teacher politely.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beautifully",
+    "ar_ly": "بشكل حلو ومزيان",
+    "ipa": "/ˈbjuːtɪfli/",
+    "example": "She sings beautifully.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "angrily",
+    "ar_ly": "بالغضب",
+    "ipa": "/ˈæŋgrəli/",
+    "example": "The teacher looks at him angrily.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "well",
+    "ar_ly": "مزيان (شاذ)",
+    "ipa": "/wel/",
+    "example": "He speaks English well.",
+    "vocabulary_type": "irregular_adverb"
+   },
+   {
+    "en": "fast",
+    "ar_ly": "بسرعة (ما ياخذش -ly)",
+    "ipa": "/fɑːst/",
+    "example": "He runs fast.",
+    "vocabulary_type": "irregular_adverb"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Adverbs of manner — ظروف الحال",
+    "explain_ar": "ظرف الحال يجاوب على سؤال كيفاش؟ (How?). في الغالب نزيد -ly على الصفة: quick > quickly، slow > slowly، careful > carefully. وإذا الصفة تنتهي بـ y نقلبوها i: easy > easily، noisy > noisily. الظرف ما يتبدّلش لا بالجنس لا بالعدد: He runs quickly / She runs quickly."
+   },
+   {
+    "point": "المكان في الجملة",
+    "explain_ar": "ظرف الحال يجي بعد الفعل: He walks slowly. وإذا في مفعول، يجي بعد المفعول: He reads the book slowly. وما نحطّوهش بين الفعل والمفعول: ما نقولوش He reads slowly the book."
+   },
+   {
+    "point": "Adverbs of frequency — ظروف التكرار",
+    "explain_ar": "always (ديما)، usually (غالباً)، often (مرات هلبا)، sometimes (بعض المرات)، never (عمرو ما). مكانهم قبل الفعل العادي: I always get up early. وبعد فعل be: He is always late."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Lazy Len's Day",
+    "ar_ly": "الدرس يحكي على لين، تلميذ كسول، ويومه كامل من الصباح للمسا. الهدف مش القصة في حد ذاتها، الهدف إنك تتعلّم توصف كيفاش الناس يعملو الحوايج: بسرعة، بالشوي، بعناية، بدوشة."
+   },
+   {
+    "label_ar": "التمرين A: الصور",
+    "en": "Look at the pictures and say what Len does.",
+    "ar_ly": "في الكتاب ثماني صور على يوم لين. نختارو من مربّع الظروف الإحدى عشر ظرف يناسب كل صورة. الصور الثمانية بالترتيب وأقرب ظرف لكل واحدة: 1 He sang badly (غنّى في القسم)؛ 2 He laughed noisily (ضحك والمعلم يزعّف)؛ 3 He played music loudly (شغّل الموسيقى بصوت عالي)؛ 4 He walked upstairs quietly (طلع السلّم بهدوء)؛ 5 He washed his face carefully (غسل وجهه بحذر)؛ 6 He ate breakfast quickly (كلا فطوره بالسريع)؛ 7 He walked to school slowly (مشى للمدرسة بالشوي)؛ 8 He spoke to the teacher politely (هدر مع المعلم بأدب). ما فيش جواب واحد صحيح لكل صورة، المهم الظرف يناسب الصورة ويكون في المكان الصح."
+   },
+   {
+    "label_ar": "التمرين B: سلسلة الكلمات",
+    "en": "Word chain game",
+    "ar_ly": "لعبة: التلميذ الأول يقول جملة بظرف، والتالي يعيدها ويزيد ظرف آخر. الهدف إنهم يسمعو الظرف ويستعملوه. مثال من كتاب المعلم: He walks slowly. > He walks slowly and quietly. > He walks slowly and quietly and carefully. ما فيش جواب ثابت، التمرين شفوي في القسم."
+   },
+   {
+    "label_ar": "قاعدة -ly",
+    "en": "adjective + -ly",
+    "ar_ly": "الصفة توصف الاسم: a quick boy. الظرف يوصف الفعل: He runs quickly. زيد -ly على الصفة وولّى ظرف. لكن: good > well، و fast تبقى fast، و hard تبقى hard. هذي الشواذ لازم تحفظهم."
+   },
+   {
+    "label_ar": "فخّ شائع",
+    "en": "hardly vs hard",
+    "ar_ly": "hard معناها بشدّة وبجهد: He works hard. أما hardly معناها بالكاد، تقريباً ما: He hardly works. الفرق كبير، وما تخلطش بينهم."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 44,
+    "instruction": "Look at the pictures. Talk about Lazy Len's day. Use the adverbs in the box.",
+    "answers_ar": [
+     "1) Len sang badly. (غنّى بشكل خايب)",
+     "2) Len laughed noisily. (ضحك بدوشة)",
+     "3) He played music loudly. (سمّع الموسيقى بصوت عالي)",
+     "4) He walked upstairs quietly. (طلع السلم بهدوء)",
+     "5) He washed his face carefully. (غسل وجهه بعناية)",
+     "6) He ate breakfast quickly. (فطر بسرعة)",
+     "7) He walked to school slowly. (مشى للدرسة بالشوي)",
+     "8) He spoke to the teacher politely. (كلّم المعلم بأدب)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص74 (Possible answers). الترتيب يتبع الصور الثمانية في الصفحة؛ أي ترتيب آخر مقبول إذا الظرف يناسب الصورة.",
+    "why_ar": "درس اليوم على ظرف الحال: كيف صار الفعل؟ sang badly، و laughed noisily. والقاعدة: الظرف يجي بعد الفعل ولا بعد المفعول، ويجاوب على سؤال how?"
+   },
+   {
+    "exercise": "B",
+    "printed_page": 44,
+    "instruction": "Play this game. Word chains: one student says a word, for example breakfast, and each student thinks of a word that goes with the one before. Example chain: 1 breakfast 2 morning 3 alarm 4 fire. You can use these words to start the game: beach, park, trainers, dinner.",
+    "answers_ar": [
+     "مثال كتاب المعلم ص74: breakfast، morning، alarm، fire، hot، summer، holiday، sea، fish، chips — والسلسلة مفتوحة، كل واحد يزيد كلمة مرتبطة باللي قبلها.",
+     "كلمات البداية اللي في الصفحة ص44: beach، park، trainers، dinner. والقائمة اللي فوق (breakfast > morning > alarm > fire) هي المثال اللي في نفس الصفحة، مش بديل عنها."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الصفحة ص44 فيها المثال (breakfast > morning > alarm > fire) وكلمات البداية (beach, park, trainers, dinner) في نفس الوقت، مافيش تعارض. وسلسلة كتاب المعلم ص74 تكمل: hot، summer، holiday، sea، fish، chips.",
+    "why_ar": "لعبة سلاسل الكلمات: كل كلمة مرتبطة باللي قبلها (breakfast > morning > alarm). ما فيه جواب صح أو غلط، المهم الربط يبان."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 41,
+    "lesson_code": "4.1",
+    "audio_needed": false,
+    "instruction": "Rewrite the sentences. Put the adverbs in the correct place.",
+    "why_ar": "موضع الظرف: ظرف التكرار (always) قبل الفعل العادي وبعد be، وظرف الحال (well) بعد المفعول. والجملة لازم ترجع صحيحة بعد ما تنقل الظرف.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Gwen always does her homework well.",
+      "why_ar": "always قبل الفعل العادي does، و well بعد المفعول her homework."
+     },
+     {
+      "n": 2,
+      "answer": "She usually walks to school quickly.",
+      "why_ar": "usually قبل الفعل walks، و quickly بعد الفعل."
+     },
+     {
+      "n": 3,
+      "answer": "She is never noisy.",
+      "why_ar": "never تجي بعد فعل be: she is never."
+     },
+     {
+      "n": 4,
+      "answer": "She often sings beautifully.",
+      "why_ar": "often قبل الفعل sings، و beautifully بعد الفعل."
+     },
+     {
+      "n": 5,
+      "answer": "She sometimes speaks to Len angrily. / Sometimes she speaks to Len angrily.",
+      "why_ar": "sometimes يجوز قبل الفعل أو في أول الجملة، و angrily في آخر الجملة."
+     },
+     {
+      "n": 6,
+      "answer": "She always does the washing-up carefully.",
+      "why_ar": "always قبل الفعل، و carefully بعد المفعول the washing-up."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص74 (WB A answers) ومطابقة للجمل في كتاب الواجب ص41."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 41,
+    "lesson_code": "4.1",
+    "audio_needed": false,
+    "instruction": "Put the words from the box in the correct column: Weather / School / The calendar / Animals.",
+    "why_ar": "تصنيف: كلمات الطقس، والمدرسة، وغيرهم. وكل كلمة تنتمي لمجموعة وحدة، فما تحطّهاش في زوز.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Weather: cloudy، forecast، rain، snow، windy",
+      "why_ar": "كلمات الجو والطقس."
+     },
+     {
+      "n": 2,
+      "answer": "School: half-term، holiday، homework، semester، term",
+      "why_ar": "كلمات الدراسة والعطلة المدرسية."
+     },
+     {
+      "n": 3,
+      "answer": "The calendar: autumn، January، month، Ramadan، September",
+      "why_ar": "فصول وشهور وأسماء وقت."
+     },
+     {
+      "n": 4,
+      "answer": "Animals: crocodile، fox، ox، sheep، wolf",
+      "why_ar": "أسماء حيوانات."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص74 (WB B answers): عشرين كلمة، خمسة في كل عمود. وRamadan موجودة في المفتاح في عمود The calendar — الصورة كانت مقطوعة من فوق فما بانتش في الزوم."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 42,
+    "lesson_code": "4.1",
+    "audio_needed": false,
+    "instruction": "Write three important dates for you.",
+    "why_ar": "تكتب ثلاث تواريخ مهمة عندك. والقاعدة من درس ٢.٣: التاريخ يقرا the + ترتيبي + of + شهر.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب شخصي، مثال: My birthday is on the twelfth of September.",
+      "why_ar": "التاريخ المهم الأول؛ التصحيح على الترتيب: اليوم ثم الشهر (the twelfth of September)."
+     },
+     {
+      "n": 2,
+      "answer": "مثال: The first day of school is on the fifteenth of September.",
+      "why_ar": "تاريخ مهم ثاني بنفس الصيغة."
+     },
+     {
+      "n": 3,
+      "answer": "مثال: Ramadan starts in February this year.",
+      "why_ar": "تاريخ مهم ثالث؛ لو ما نعرفوش الشهر بالضبط نكتبو اللي نعرفوه."
+     }
+    ],
+    "verify_note_ar": "كتاب المعلم يقول own answers؛ الأمثلة من عندنا للتوضيح فقط."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 42,
+    "lesson_code": "4.1",
+    "audio_needed": false,
+    "instruction": "Game: think of words that begin with 'w', colours, buildings, words that rhyme, opposites, verbs of movement.",
+    "why_ar": "لعبة كلمات: كل حاجة تبدأ بحرف. ما فيه جواب واحد، والتقييم على السرعة والصحّة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب مفتوح. أمثلة: تبدأ بـ w > window, water, winter؛ ألوان > red, blue, green؛ مبانٍ > school, hospital, mosque؛ كلمات تتناغم > cat/hat؛ أضداد > big/small؛ أفعال حركة > run, jump, walk.",
+      "why_ar": "ما فيش مفتاح في كتاب المعلم (no key)؛ التصحيح على عدد الكلمات وصحّة تصنيفها."
+     }
+    ],
+    "verify_note_ar": "تمرين لعبة، ما ينحلّش في الكرّاسة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u4-l1-img1",
+    "path": "prep2/u4/images/l1_adverb_box.jpg",
+    "caption_ar": "مربّع الظروف الإحدى عشر اللي نستعملوهم في التمرين A (كتاب الحصة ص44)",
+    "w": 800,
+    "h": 454,
+    "bytes": 48411
+   },
+   {
+    "id": "prep2-u4-l1-img2",
+    "path": "prep2/u4/images/l1_len_pictures.jpg",
+    "caption_ar": "الثماني صور على يوم لين الكسول: كل صورة نحكي عليها بجملة وظرف (ص44)",
+    "w": 800,
+    "h": 558,
+    "bytes": 59391
+   },
+   {
+    "id": "prep2-u4-l1-img3",
+    "path": "prep2/u4/images/wb_l1b_word_table.jpg",
+    "caption_ar": "تمرين B: الجدول بأربع خانات Weather / School / The calendar / Animals والكلمات اللي نوزّعوها (كتاب الواجب ص41)",
+    "w": 800,
+    "h": 630,
+    "bytes": 36060
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهش نص قراءة طويل؛ القصة في الصور وفي الحوار. ما نحتاجوش صوت قراءة هنا.",
+   "method_ar": "لا يوجد نص قراءة في هذا الدرس."
+  },
+  "quiz": [
+   {
+    "q_en": "Choose the correct adverb: She is a careful driver. She drives ____.",
+    "options": [
+     "careful",
+     "carefully",
+     "care"
+    ],
+    "answer": "carefully",
+    "why_ar": "بعد الفعل drives نحتاجو ظرف، والصفة careful تولّي carefully."
+   },
+   {
+    "q_en": "Where does the adverb go? 'He reads the book ____ (slow).'",
+    "options": [
+     "He slowly reads the book.",
+     "He reads the book slowly.",
+     "He reads slowly the book."
+    ],
+    "answer": "He reads the book slowly.",
+    "why_ar": "الظرف يجي بعد المفعول، مش بين الفعل والمفعول."
+   },
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "He speaks English good.",
+     "He speaks English well.",
+     "He speaks English goodly."
+    ],
+    "answer": "He speaks English well.",
+    "why_ar": "ظرف good هو well، وهي شاذة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "تمرين زايد: نكتبو ست جمل على يومنا بظرف حال وظرف تكرار في كل جملة.",
+   "جدول سريع في الكرّاسة: الصفة > الظرف (quick/quickly، easy/easily، good/well، fast/fast، hard/hard)."
+  ]
+ }
+}

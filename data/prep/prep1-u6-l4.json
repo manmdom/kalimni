@@ -1,0 +1,316 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 6 — الدرس 6.4 (In the desert). المصدر: كتاب الحصة ص48، وكتاب الواجب ص45. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u6",
+  "order": 6,
+  "title_en": "Animals and nature",
+  "title_ar": "الحيوانات والطبيعة",
+  "course_book_pages": [
+   45,
+   52
+  ],
+  "workbook_pages": [
+   42,
+   49
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u6-l4",
+  "order": 4,
+  "code": "6.4",
+  "title_en": "In the desert",
+  "title_ar": "في الصحرا — الحاضر المستمر والمضارع البسيط",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 48,
+    "pdf_page": 50
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 45,
+    "pdf_page": 45
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يفرّق بين What do camels do? (عادة) و What are the camels doing? (في الصورة)",
+   "يستعمل الحاضر المستمر: are drinking / is eating / is wearing / is riding",
+   "يقرا وصف ويصحّح جمل غلط عليه",
+   "يوصف صورة بكلمات: under a tree, next to, behind"
+  ],
+  "vocabulary": [
+   {
+    "en": "desert",
+    "ar_ly": "صحرا",
+    "ipa": "/ˈdezət/",
+    "example": "Camels live in the desert.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "camel",
+    "ar_ly": "جمل",
+    "ipa": "/ˈkæməl/",
+    "example": "There are three camels.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drink / drinking",
+    "ar_ly": "يشرب / قاعد يشرب",
+    "ipa": "/drɪŋk/ /ˈdrɪŋkɪŋ/",
+    "example": "Two camels are drinking water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "eat / eating",
+    "ar_ly": "ياكل / قاعد ياكل",
+    "ipa": "/iːt/ /ˈiːtɪŋ/",
+    "example": "One camel is eating a plant.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wear / wearing",
+    "ar_ly": "يلبس / لابس",
+    "ipa": "/weə/ /ˈweərɪŋ/",
+    "example": "She is wearing a green dress.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ride / riding",
+    "ar_ly": "يركب / راكب",
+    "ipa": "/raɪd/ /ˈraɪdɪŋ/",
+    "example": "The girl's brother is riding the horse.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "under",
+    "ar_ly": "تحت",
+    "ipa": "/ˈʌndə/",
+    "example": "They are sitting under a tree.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "next to",
+    "ar_ly": "حدا / جنب",
+    "ipa": "/nekst tuː/",
+    "example": "He is standing next to a horse.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المضارع البسيط للسؤال عن العادة",
+    "explain_ar": "What do camels do? — Camels drink water. (شنو يعملو الجمال عادة؟)"
+   },
+   {
+    "point": "الحاضر المستمر للصورة",
+    "explain_ar": "What are the camels doing? — Two camels are drinking water. (شنو قاعدين يعملو توا في الصورة؟) الصيغة: am/is/are + فعل+ing."
+   },
+   {
+    "point": "is / are",
+    "explain_ar": "he/she/it → is: She is wearing… / they → are: Two camels are drinking…"
+   }
+  ],
+  "explain": [
+   {
+    "en": "There are three camels. Two camels are drinking water. One camel is eating a plant.",
+    "ar_ly": "فما تلاتة جمال. جملين قاعدين يشربو ماء. وجمل واحد قاعد ياكل نبتة.",
+    "label_ar": "نص مطبوع في الكتاب (ص48)"
+   },
+   {
+    "en": "There are two men. They are standing under a tree. There is a girl. She is wearing a green dress. The girl is talking to her mother. She is wearing a blue dress. They are sitting under a tree.",
+    "ar_ly": "فما زوز رجال واقفين تحت شجرة. فما بنت لابسة فستان أخضر، قاعدة تحكي مع أمها اللي لابسة فستان أزرق، وقاعدين تحت شجرة.",
+    "label_ar": "نص مطبوع في الكتاب (ص48)"
+   },
+   {
+    "en": "There is a horse. The girl's brother is riding the horse.",
+    "ar_ly": "فما حصان، وخو البنت راكب الحصان.",
+    "label_ar": "نص مطبوع في الكتاب (ص48)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 48,
+    "instruction": "Read the description and answer the questions about the picture.",
+    "answers_ar": "تمرين A سماع: الأسئلة تجيك من الصوت، والوصف المطبوع يعاونك تجاوب.\nالوصف مطبوع كامل فوق الصورة، والأسئلة المرقّمة ما هيش مطبوعة في الصفحة — تتسمع من الصوت. نموذج للأسئلة اللي تتجاوب من الوصف: شنو قاعدين يعملو الجمال؟ / وين واقفين الرجال؟ / شنو لابسة البنت؟ / شكون راكب الحصان؟",
+    "why_ar": "الوصف مطبوع، والأسئلة المرقّمة تتسمع من الصوت. علاش؟ لأن الأسئلة ما هي مطبوعة في الصفحة، والوصف هو اللي يعطينا الجواب.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 48,
+    "instruction": "Now, answer questions about the picture.",
+    "answers_ar": "الأسئلة في B ما هيش مطبوعة: نمطها من صندوق Look! — سؤال عادة بـ do (What do camels do?) وسؤال صورة بـ are … doing (What are the camels doing?).\nالأسئلة نفسها ما هيش مطبوعة في الصفحة (الصفحة فيها صندوق Look! بس). النمط من الصندوق: What do camels do? — They drink water. / What are the camels doing? — Two camels are drinking water. وجواب الصورة: One camel is eating a plant. The two men are standing under a tree. The girl is wearing a green dress and her mother is wearing a blue dress. They are sitting under a tree. The girl's brother is riding the horse.",
+    "why_ar": "الأسئلة على نمط صندوق Look!: سؤال عادة بـ do (What do camels do?) وسؤال صورة بـ are… doing (What are the camels doing?). علاش الفرق؟ لأن do تسأل على العادة، وare doing تسأل على اللحظة.",
+    "verify_note_ar": "الأسئلة المرقّمة لتمرين B ما هيش ظاهرة في الصفحة المطبوعة — الكاتب جاوب من نمط Look! ومن الوصف.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 45,
+    "lesson_code": "6.4",
+    "instruction": "These sentences about the picture on Course Book page 52 are not true. Correct them.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "There are three camels.",
+      "why_ar": "المثال المحلول في الكتاب — الصورة فيها تلاتة مش أربعة."
+     },
+     {
+      "n": 2,
+      "answer": "Two men are standing under a tree.",
+      "why_ar": "الرجال واقفين، مش يشربو."
+     },
+     {
+      "n": 3,
+      "answer": "A girl and her mother are sitting under a tree.",
+      "why_ar": "قاعدين مش واقفين."
+     },
+     {
+      "n": 4,
+      "answer": "The girl is wearing a green dress.",
+      "why_ar": "الفستان الأخضر للبنت، والأزرق لأمها."
+     },
+     {
+      "n": 5,
+      "answer": "One camel is eating a plant.",
+      "why_ar": "جمل واحد ياكل، والزوز الباقيين يشربو."
+     },
+     {
+      "n": 6,
+      "answer": "A boy is riding the horse.",
+      "why_ar": "خو البنت راكب الحصان مش واقف حذاه."
+     }
+    ],
+    "why_ar": "نصلحو الجمل الغلط من الصورة: الجمال زوز مو ثلاثة، والبنت لابسة فستان أخضر. علاش؟ لأن الجملة لازم تطابق الصورة، والتصحيح يجي من الصورة مو من التخمين. وملاحظة: الكتاب يقول ص52 والصورة الحقيقية في ص48.",
+    "verify_note_ar": "الواجب يقول «الصورة في صفحة 52 من كتاب الحصة»، والصورة نفسها موجودة في صفحة 48 (درس 6.4). نفس الوصف بالضبط، فالترقيم في الواجب مختلف.",
+    "answers_ar": "تنبيه: الكتاب يقول «the picture on Course Book page 52»، والصورة الحقيقية في صفحة 48.\n"
+   },
+   {
+    "exercise": "B",
+    "printed_page": 45,
+    "lesson_code": "6.4",
+    "instruction": "Answer the questions. (Where are you? / What are you doing? / Who is sitting behind you?)",
+    "answers_ar": "أسئلة شخصية. نماذج: I'm in the classroom. / I'm writing in my book. / Ali is sitting behind me.",
+    "why_ar": "أسئلة على روحك: Where are you? — I'm in the classroom. علاش I'm؟ لأن الجواب عن نفسك، والفعل be ياخذ am مع I."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u6-l4-img1",
+    "path": "prep1/u6/images/prep1-u6-l4-cb-a.jpg",
+    "caption_ar": "الوصف المطبوع عن الصورة (كتاب الحصة ص48)",
+    "w": 800,
+    "h": 780,
+    "bytes": 124487
+   },
+   {
+    "id": "prep1-u6-l4-img2",
+    "path": "prep1/u6/images/prep1-u6-l4-cb-pic.jpg",
+    "caption_ar": "صورة الصحرا: جمال ورجال وبنت وأمها وحصان (كتاب الحصة ص48)",
+    "w": 800,
+    "h": 848,
+    "bytes": 133606
+   },
+   {
+    "id": "prep1-u6-l4-img3",
+    "path": "prep1/u6/images/prep1-u6-l4-cb-b-look.jpg",
+    "caption_ar": "صندوق Look! — do/doing (كتاب الحصة ص48)",
+    "w": 800,
+    "h": 388,
+    "bytes": 32687
+   },
+   {
+    "id": "prep1-u6-l4-img4",
+    "path": "prep1/u6/images/prep1-u6-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — صحّح الجمل (كتاب الواجب ص45)",
+    "w": 800,
+    "h": 740,
+    "bytes": 43006
+   },
+   {
+    "id": "prep1-u6-l4-img5",
+    "path": "prep1/u6/images/prep1-u6-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — أسئلة شخصية (كتاب الواجب ص45)",
+    "w": 800,
+    "h": 844,
+    "bytes": 31420
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "What ___ the camels doing?",
+    "options": [
+     "are",
+     "do",
+     "is"
+    ],
+    "answer": "are",
+    "why_ar": "الجمع + الحاضر المستمر → are."
+   },
+   {
+    "q_en": "She is ___ a green dress.",
+    "options": [
+     "wearing",
+     "wear",
+     "wears"
+    ],
+    "answer": "wearing",
+    "why_ar": "بعد is نجيبو فعل+ing."
+   },
+   {
+    "q_en": "They are sitting ___ a tree.",
+    "options": [
+     "under",
+     "on",
+     "in"
+    ],
+    "answer": "under",
+    "why_ar": "تحت الشجرة = under."
+   },
+   {
+    "q_en": "What do camels ___? — They drink water.",
+    "options": [
+     "do",
+     "doing",
+     "does"
+    ],
+    "answer": "do",
+    "why_ar": "سؤال العادة بـ do."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "6.4 CB A معلّم سماع (audio_needed=true) رغم إن الوصف مطبوع — الأسئلة نفسها من الصوت.",
+    "6.4 CB B: الأسئلة المرقّمة ما هيش مطبوعة في الصفحة — انجاوب من نمط Look! ومن الوصف.",
+    "6.4 WB A: الواجب يشير لصفحة 52 وكتاب الحصة فيه نفس الصورة في ص48."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص48 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص45؛ التصحيح مقارنة مع الوصف المطبوع."
+  ]
+ }
+}

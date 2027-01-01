@@ -1,0 +1,630 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.8 (Where Have You Been?). المصدر: كتاب الحصة 60، وكتاب الواجب 57–60. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l8",
+  "order": 8,
+  "code": "5.8",
+  "title_en": "Where Have You Been?",
+  "title_ar": "وين كنت؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 60,
+    "pdf_page": 61,
+    "page_range_ar": "60"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 57,
+    "pdf_page": 58,
+    "page_range_ar": "57–60"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا قصة ممتعة ويفهم أحداثها بالترتيب",
+   "يستعمل المضارع التام مع ever: Have you ever been to ...? والجواب I have / I haven't",
+   "يعرف التصريف الثالث للأفعال الشاذة: swept, eaten, taken, ridden, lost, written, heard, seen",
+   "يرتّب أسماء البلدان أبجدياً",
+   "يكوّن أسئلة صحيحة، بما فيها الأسئلة اللي تنتهي بحرف جر (What are you thinking about?)",
+   "يستعمل المقارنة والتفضيل مع الصفات الطويلة (more important, most beautiful)"
+  ],
+  "vocabulary": [
+   {
+    "en": "take off",
+    "ar_ly": "تقلع (الطيارة)",
+    "ipa": "/ˌteɪk ˈɒf/",
+    "example": "The plane took off from Tripoli.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "land",
+    "ar_ly": "تهبط (الطيارة)",
+    "ipa": "/lænd/",
+    "example": "The plane landed on the moon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mouse",
+    "ar_ly": "فارة الكمبيوتر",
+    "ipa": "/maʊs/",
+    "example": "Click on the mouse.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "keyboard",
+    "ar_ly": "لوحة المفاتيح",
+    "ipa": "/ˈkiːbɔːd/",
+    "example": "Use the keyboard to type.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "disk",
+    "ar_ly": "قرص",
+    "ipa": "/dɪsk/",
+    "example": "She put the disk into the computer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "click",
+    "ar_ly": "ينقر",
+    "ipa": "/klɪk/",
+    "example": "Click on the mouse to answer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Earth",
+    "ar_ly": "الأرض",
+    "ipa": "/ɜːθ/",
+    "example": "Sarah saw Earth from the moon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "meteor",
+    "ar_ly": "نيزك",
+    "ipa": "/ˈmiːtiə/",
+    "example": "Danger right! A meteor!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "volcano",
+    "ar_ly": "بركان",
+    "ipa": "/vɒlˈkeɪnəʊ/",
+    "example": "There were dead volcanoes on the moon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "desert",
+    "ar_ly": "صحرا",
+    "ipa": "/ˈdezət/",
+    "example": "There were huge deserts on the moon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "congratulations",
+    "ar_ly": "مبروك",
+    "ipa": "/kənˌɡrætʃuˈleɪʃnz/",
+    "example": "Congratulations! You can land on the moon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "miss",
+    "ar_ly": "يفوّت / يشتاق",
+    "ipa": "/mɪs/",
+    "example": "You've missed your favourite programme.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "planet",
+    "ar_ly": "كوكب",
+    "ipa": "/ˈplænɪt/",
+    "example": "Which is the biggest planet?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "programme",
+    "ar_ly": "برنامج",
+    "ipa": "/ˈprəʊɡræm/",
+    "example": "Her favourite programme is on TV at 8 o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Present perfect: Have you ever ...?",
+    "explain_ar": "نسألو على تجربة في العمر كله: Have you ever been to Lebanon? الجواب: Yes, I have. / No, I haven't. ولا نستعملو الماضي البسيط (Did you ever go?) لما نحكيو على تجربة في العمر."
+   },
+   {
+    "point": "Past participles — التصريف الثالث",
+    "explain_ar": "بعد have/has نستعملو التصريف الثالث: I have eaten, she has written. أفعال شاذة لازم نحفظوها: sweep>swept، eat>eaten، take>taken، ride>ridden، lose>lost، write>written، hear>heard، see>seen."
+   },
+   {
+    "point": "Questions with a preposition",
+    "explain_ar": "في الإنجليزية حرف الجر يجي في آخر السؤال: What are you thinking about? Where do lions and elephants come from? How many restaurants have you eaten in? ما نبداوش السؤال بحرف الجر."
+   },
+   {
+    "point": "Comparatives and superlatives — مراجعة",
+    "explain_ar": "صفة قصيرة: important>more important>most important (3 مقاطع، نستعملو more/most). beautiful>more beautiful>most beautiful. sad>sadder>saddest، happy>happier>happiest، big>bigger>biggest."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو القصة؟",
+    "en": "Where have you been?",
+    "ar_ly": "سارة كانت تخدم على الكمبيوتر في غرفتها. أمها نادتها من الصالة: «شنو تديري؟ برنامجك المفضل في التلفزة الساعة 8». قالت سارة: «ندير في واجبي، خلّصت تقريباً». خلّصت الواجب وحطّت القرص (disk) في الكمبيوتر وبس تدخل لعبة اسمها Moon Rocket — لعبة على الفضاء، لازم تطير للقمر في صاروخ."
+   },
+   {
+    "label_ar": "اللعبة",
+    "en": "The game",
+    "ar_ly": "الصاروخ قلع (took off) وطلع للفضاء. تطلع رسالة: Danger left! A monster! تنقر على الفارة (mouse). بعدين Danger right! A meteor! تستعمل لوحة المفاتيح (keyboard). وبعدين يطلع سؤال على الشاشة: Which is the biggest planet? A Earth B Jupiter C Saturn — تنقر على B، وبعد مونسترات ونيزك وأسئلة أكثر تطلع كلمة Congratulations! You can land on the moon."
+   },
+   {
+    "label_ar": "آخر القصة",
+    "en": "The end of the story",
+    "ar_ly": "الصاروخ هبط على القمر بشوية، وسارة شافت على الشاشة براكين ميتة وصحاري كبيرة، وبعيد هلبا شافت الأرض — بلادنا. قالت: «كانت ممتعة» وطفت الكمبيوتر ونزلت للصالة. أبوها قال: «وين كنت؟ الساعة 10، فوّتّي برنامجك المفضل». قالت: «مافيش مشكل يا بابا، أنا كنت على القمر بدل التلفزة»."
+   },
+   {
+    "label_ar": "كلمات القصة",
+    "en": "Story words",
+    "ar_ly": "take off = تقلع، land = تهبط، mouse = فارة الكمبيوتر، keyboard = لوحة المفاتيح، disk = قرص، click = ينقر، Earth = الأرض، meteor = نيزك، volcano = بركان، desert = صحرا، congratulations = مبروك، miss = تفوّت."
+   },
+   {
+    "label_ar": "Have you ever ...?",
+    "en": "Present perfect",
+    "ar_ly": "Have you ever been to Lebanon? = عمرك رحت لبنان؟ Yes, I have. / No, I haven't. وI've been to the moon instead = أنا كنت على القمر بدلها. ملاحظة: have/has + التصريف الثالث، مش الماضي البسيط."
+   },
+   {
+    "label_ar": "أسئلة بحرف جر في الآخر",
+    "en": "Questions with a preposition",
+    "ar_ly": "What are you thinking about? — Where do lions and elephants come from? — How many restaurants have you eaten in? حرف الجر (about, from, in) يجي في آخر السؤال، مش في أوله."
+   },
+   {
+    "label_ar": "أسماء البلدان أبجدياً",
+    "en": "Alphabetical order",
+    "ar_ly": "نرتّبو حسب أول حرف، وإذا أول حرف واحد نشوفو الثاني: Canada, China, France, Libya, Russia, Saudi Arabia, Scotland, Spain, UAE, USA, Yemen. لاحظ Saudi Arabia قبل Scotland لأن Sau تجي قبل Sco."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 60,
+    "instruction": "Listen, read and answer the questions.",
+    "answers_ar": [
+     "1 Over two hours. — لعبت تقريباً ساعتين وأكثر (من 8 لـ10).",
+     "2 She described it as 'fun'. — قالت عنها «ممتعة» (That was fun).",
+     "3 Her favourite programme. — فوّتت برنامجها المفضل في التلفزة."
+    ],
+    "audio_needed": true,
+    "audio_track": "34",
+    "verify_note_ar": "المفتاح من كتاب المعلم ص99؛ الصوت رقم 34 = قصة صفحة 60، والنص مكتوب في صفحة 60 نفسها.",
+    "why_ar": "كل جواب من النص: المدة من الوقت (من 8 لـ10)، والوصف من كلمة fun، والبرنامج من missed. دوّر على الكلمة المفتاحية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 60,
+    "instruction": "Now do Exercises A to J on pages 57 to 60 of the Workbook.",
+    "answers_ar": [
+     "إحالة لكتاب الواجب ص57–60 (التمارين A–J تحت)."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "إحالة.",
+    "why_ar": "إحالة: تمارين A–J ص57–60، محلولين تحت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 57,
+    "lesson_code": "5.8",
+    "instruction": "Complete the information sheet below.",
+    "why_ar": "ورقة معلومات: العنوان، والشخصيات، والملخّص. نفس تمرين ١.٨ A.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Title: Where have you been?",
+      "why_ar": "عنوان القصة في أعلى الصفحة."
+     },
+     {
+      "n": 2,
+      "answer": "Characters: Sarah, her mum and dad",
+      "why_ar": "سارة وأمها وأبوها."
+     },
+     {
+      "n": 3,
+      "answer": "What is it about?: The story is about Sarah playing a fun video game about space.",
+      "why_ar": "سارة تلعب لعبة فيديو على الفضاء في الكمبيوتر."
+     },
+     {
+      "n": 4,
+      "answer": "Why I liked/didn't like the story: I liked the story because it was exciting. I also liked it because I love playing video games after I have finished my homework.",
+      "why_ar": "نموذج كتاب المعلم؛ التلميذ يقدر يكتب رأيه هو."
+     },
+     {
+      "n": 5,
+      "answer": "New words: take off, land, mouse, keyboard, disk, click, Earth, meteor, volcano, congratulations",
+      "why_ar": "الكلمات الجديدة اللي في القصة وفي صندوق المفردات."
+     }
+    ],
+    "verify_note_ar": "نموذج الإجابة حرفياً من كتاب المعلم ص99."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 57,
+    "lesson_code": "5.8",
+    "instruction": "Find the odd one out. Circle the word.",
+    "why_ar": "الكلمة الغريبة: بلد في قارة ثانية، ولا حاجة ما تنبتش. والسبب لازم يتقال.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "India",
+      "why_ar": "هي في آسيا، والباقي (Germany, France, Scotland) في أوروبا."
+     },
+     {
+      "n": 2,
+      "answer": "oil",
+      "why_ar": "الزيت ما ينبتش؛ pepper وcotton وvegetables محاصيل."
+     },
+     {
+      "n": 3,
+      "answer": "rubber",
+      "why_ar": "المطاط مش وسيلة نقل؛ rocket وcar وplane وسائل نقل."
+     },
+     {
+      "n": 4,
+      "answer": "volcano",
+      "why_ar": "البركان مش بناء؛ fort وtemple وshed بنايات."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص99 و100 (مع التعليل من ص100)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 57,
+    "lesson_code": "5.8",
+    "instruction": "Talk about your answers. Does your partner agree?",
+    "why_ar": "مناقشة: كل واحد يشرح علاش اختار، والمهم المناقشة مش الجواب الواحد.",
+    "answers": [
+     {
+      "n": "المناقشة",
+      "answer": "مافيش جواب واحد ثابت؛ كل واحد يشرح علاش اختار الكلمة. مثال: India في آسيا، والباقي أوروبا.",
+      "why_ar": "كتاب المعلم ص100 يقول ممكن يكون في أسباب أخرى مقبولة، والمهم المناقشة."
+     }
+    ],
+    "verify_note_ar": "تمرين شفوي؛ كتاب المعلم ص100 يعطي نفس التعليلات."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 58,
+    "lesson_code": "5.8",
+    "instruction": "Write the past participles of the verbs in the word tree.",
+    "why_ar": "التصريف الثالث: sweep > swept، و eat > eaten. والشاذ يتبدل، والمنتظم +ed.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "sweep > SWEPT",
+      "why_ar": "فعل شاذ: sweep-swept-swept."
+     },
+     {
+      "n": 2,
+      "answer": "eat > EATEN",
+      "why_ar": "eat-ate-eaten."
+     },
+     {
+      "n": 3,
+      "answer": "take > TAKEN",
+      "why_ar": "take-took-taken."
+     },
+     {
+      "n": 4,
+      "answer": "ride > RIDDEN",
+      "why_ar": "ride-rode-ridden (حرفين d)."
+     },
+     {
+      "n": 5,
+      "answer": "lose > LOST",
+      "why_ar": "lose-lost-lost."
+     },
+     {
+      "n": 6,
+      "answer": "write > WRITTEN",
+      "why_ar": "write-wrote-written (حرفين t)."
+     },
+     {
+      "n": 7,
+      "answer": "hear > HEARD",
+      "why_ar": "hear-heard-heard."
+     },
+     {
+      "n": 8,
+      "answer": "see > SEEN",
+      "why_ar": "see-saw-seen."
+     },
+     {
+      "n": "البلد المخبّى",
+      "answer": "Pakistan — باكستان (P-A-K-I-S-T-A-N من العمود الملوّن)",
+      "why_ar": "الحروف اللي في العمود الملوّن بالترتيب تطلّع اسم البلد، والسؤال تحت الشجرة: Have you ever been to this country?"
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص100: SWEPT, EATEN, TAKEN, RIDDEN, LOST, WRITTEN, HEARD, SEEN، والبلد المخبّى Pakistan."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 58,
+    "lesson_code": "5.8",
+    "instruction": "Answer these questions about yourself.",
+    "why_ar": "أسئلة على روحك بـ Have you ever…? والجواب Yes, I have + تفصيل، ولا No, I haven't.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Have you ever cooked a meal? — Yes, I have. I've cooked pasta many times. / No, I haven't.",
+      "why_ar": "نموذج؛ التلميذ يجاوب على روحه."
+     },
+     {
+      "n": 2,
+      "answer": "Have you ever been to Lebanon? — No, I haven't. I've never been to Lebanon.",
+      "why_ar": "نموذج."
+     },
+     {
+      "n": 3,
+      "answer": "Have you ever lost your purse? — Yes, I have. I lost it last year. / No, I haven't.",
+      "why_ar": "نموذج."
+     },
+     {
+      "n": 4,
+      "answer": "Have you ever written to a friend in England? — No, I haven't, but I've written to a friend in Egypt.",
+      "why_ar": "نموذج."
+     }
+    ],
+    "verify_note_ar": "كتاب المعلم ص100: Students' own answers — الأجوبة نماذج من عندنا."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 59,
+    "lesson_code": "5.8",
+    "instruction": "Write the names of these countries in alphabetical order.",
+    "why_ar": "الترتيب الأبجدي: قارن الحرف الأول، ولو نفس الحرف شوف الثاني. والحرف الأول هو اللي يبدأ الترتيب.",
+    "answers": [
+     {
+      "n": "الترتيب",
+      "answer": "1 Canada ؛ 2 China ؛ 3 France ؛ 4 Libya ؛ 5 Russia ؛ 6 Saudi Arabia ؛ 7 Scotland ؛ 8 Spain ؛ 9 UAE ؛ 10 USA ؛ 11 Yemen",
+      "why_ar": "Saudi Arabia تجي قبل Scotland (Sau < Sco)، وUAE قبل USA (UA < US)."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص100 بالحروف نفسها."
+   },
+   {
+    "exercise": "G",
+    "printed_page": 59,
+    "lesson_code": "5.8",
+    "instruction": "Reorder the words to make correct questions.",
+    "why_ar": "ترتيب السؤال: أداة + مساعد + فاعل + فعل + حرف جر (What are you thinking about?).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What are you thinking about?",
+      "why_ar": "thinking you what about are > What + are + you + thinking + about."
+     },
+     {
+      "n": 2,
+      "answer": "Where do lions and elephants come from?",
+      "why_ar": "lions come and where do from elephants > Where + do + lions and elephants + come + from."
+     },
+     {
+      "n": 3,
+      "answer": "How many restaurants have you eaten in?",
+      "why_ar": "restaurants have in how many eaten you > How many restaurants + have + you + eaten + in."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص100."
+   },
+   {
+    "exercise": "H",
+    "printed_page": 59,
+    "lesson_code": "5.8",
+    "instruction": "Write the correct form of the adjectives.",
+    "why_ar": "المقارنة: الصفة الطويلة تاخذ more (more important)، والقصيرة تاخذ -er. والطول هو اللي يحدد.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "more important",
+      "why_ar": "في «than» = مقارنة، وimportant صفة طويلة فنستعملو more."
+     },
+     {
+      "n": 2,
+      "answer": "most beautiful",
+      "why_ar": "في «the» = تفضيل، وbeautiful صفة طويلة فنستعملو most."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص100."
+   },
+   {
+    "exercise": "I",
+    "printed_page": 60,
+    "lesson_code": "5.8",
+    "instruction": "Match. Answer the question. Jamil and Rana are shopping in a big food store. They have to find food from other countries for homework. Where does the food come from?",
+    "why_ar": "المطابقة من المعرفة العامة: الأرز من الهند، والمياه المعدنية من فرنسا. والسبب يتقال مع كل مطابقة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "water — d France",
+      "why_ar": "المياه المعدنية المشهورة من فرنسا."
+     },
+     {
+      "n": 2,
+      "answer": "chicken — g Libya",
+      "why_ar": "حسب مفتاح كتاب المعلم."
+     },
+     {
+      "n": 3,
+      "answer": "rice — f India",
+      "why_ar": "الهند مشهورة بالأرز."
+     },
+     {
+      "n": 4,
+      "answer": "pepper — c Spain",
+      "why_ar": "حسب مفتاح كتاب المعلم."
+     },
+     {
+      "n": 5,
+      "answer": "sugar — a Indonesia",
+      "why_ar": "إندونيسيا من أكبر منتجي السكر."
+     },
+     {
+      "n": 6,
+      "answer": "coffee — h South America",
+      "why_ar": "البرازيل وكولومبيا في أمريكا الجنوبية."
+     },
+     {
+      "n": 7,
+      "answer": "dates — e The UAE",
+      "why_ar": "الإمارات مشهورة بتمرها."
+     },
+     {
+      "n": 8,
+      "answer": "salt — b North America",
+      "why_ar": "حسب مفتاح كتاب المعلم."
+     }
+    ],
+    "verify_note_ar": "الجدول منقول على مفتاح كتاب المعلم حرفياً (1d 2g 3f 4c 5a 6h 7e 8b). water = France و salt = North America هما الغريبين، والباقي واضح؛ ما بدّلناش حاجة."
+   },
+   {
+    "exercise": "J",
+    "printed_page": 60,
+    "lesson_code": "5.8",
+    "instruction": "Complete this table.",
+    "why_ar": "التفضيل: القصيرة اللي تنتهي بحرف ساكن نضاعفو ونزيدو -er/-est (sad > sadder > saddest).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "sad — sadder — saddest",
+      "why_ar": "صفة قصيرة تنتهي بحرف ساكن: نضاعفو الحرف ونزيدو -er/-est."
+     },
+     {
+      "n": 2,
+      "answer": "happy — happier — happiest",
+      "why_ar": "y تتحول لـi ونزيدو -er/-est."
+     },
+     {
+      "n": 3,
+      "answer": "exciting — more exciting — most exciting",
+      "why_ar": "صفة طويلة (3 مقاطع) فنستعملو more/most."
+     }
+    ],
+    "verify_note_ar": "المفتاح المطبوع (ص100) مكتوب فيه excited / more excited / most excited — غلطة مطبعية: الصفة في الكتاب exciting، والحاجة exciting والإحساس excited. فالصواب more exciting / most exciting."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l8-img1",
+    "path": "prep2/u5/images/l8_vocab_pictures.jpg",
+    "caption_ar": "صور المفردات الجديدة في القصة: to take off، to land، keyboard، to click، mouse، disk، Earth — كتاب الحصة ص60",
+    "w": 800,
+    "h": 491,
+    "bytes": 53896
+   },
+   {
+    "id": "prep2-u5-l8-img2",
+    "path": "prep2/u5/images/l8_story.jpg",
+    "caption_ar": "قصة Sarah الكاملة «Where have you been?» مع سؤال «Which is the biggest planet?» — ص60",
+    "w": 800,
+    "h": 896,
+    "bytes": 113437
+   },
+   {
+    "id": "prep2-u5-l8-img3",
+    "path": "prep2/u5/images/wb_l8a_info_sheet.jpg",
+    "caption_ar": "تمرين A: بطاقة المعلومات الخمسة على القصة (العنوان، الشخصيات، الموضوع، الرأي، الكلمات الجديدة) — كتاب الواجب ص57",
+    "w": 800,
+    "h": 764,
+    "bytes": 42261
+   },
+   {
+    "id": "prep2-u5-l8-img4",
+    "path": "prep2/u5/images/wb_l8d_word_tree.jpg",
+    "caption_ar": "تمرين D: شجرة الكلمات — نصارفو التصريف الثالث للأفعال ونطلّعو البلد المخبّى — كتاب الواجب ص58",
+    "w": 731,
+    "h": 858,
+    "bytes": 43888
+   },
+   {
+    "id": "prep2-u5-l8-img5",
+    "path": "prep2/u5/images/wb_l8i_match.jpg",
+    "caption_ar": "تمرين I: نطابقو الأكل مع البلد اللي يجي منه — كتاب الواجب ص60",
+    "w": 800,
+    "h": 707,
+    "bytes": 34701
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه قصة قراءة كاملة (صفحة 60) والصوت رقم 34. حقل الصوت مطلوب حسب قاعدة دروس القراءة، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "How long did Sarah play the computer game?",
+    "options": [
+     "Over two hours",
+     "Half an hour",
+     "Ten minutes"
+    ],
+    "answer": "Over two hours",
+    "why_ar": "بدأت الساعة 8 ووقّفت الساعة 10، يعني أكثر من ساعتين."
+   },
+   {
+    "q_en": "What is the past participle of 'write'?",
+    "options": [
+     "wrote",
+     "written",
+     "writing"
+    ],
+    "answer": "written",
+    "why_ar": "write - wrote - written؛ بعد have نستعملو written."
+   },
+   {
+    "q_en": "Which question is correct?",
+    "options": [
+     "What are you thinking about?",
+     "About what are you thinking?",
+     "What about are you thinking?"
+    ],
+    "answer": "What are you thinking about?",
+    "why_ar": "حرف الجر يجي في آخر السؤال في الإنجليزية."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا ترتيب الأسماء الأبجدية كامل في سطر واحد، وعلاش Saudi Arabia قبل Scotland.",
+   "زدنا شرح طريقة تطلّع البلد المخبّى من العمود الملوّن في شجرة الكلمات (Pakistan)."
+  ]
+ }
+}

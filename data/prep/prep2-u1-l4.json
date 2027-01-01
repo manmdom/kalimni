@@ -1,0 +1,329 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.4 (How often?). المصدر: كتاب الحصة 12، وكتاب الواجب 8–9. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l4",
+  "order": 4,
+  "code": "1.4",
+  "title_en": "How often?",
+  "title_ar": "قدّاش من مرة؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 12,
+    "pdf_page": 13,
+    "page_range_ar": "12"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 8,
+    "pdf_page": 9,
+    "page_range_ar": "8–9"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم ظروف التكرار: always, usually, often, sometimes, never",
+   "يعرف وين تحل في الجملة: بعد verb be وقبل الفعل العادي",
+   "يفرّق بين المضارع البسيط (عادة) والماضي البسيط (حاجة كملت)",
+   "يسأل صحابه How often …؟ ويعمل استبيان على وقت الفراغ"
+  ],
+  "vocabulary": [
+   {
+    "en": "always",
+    "ar_ly": "دايماً (100%)",
+    "ipa": "/ˈɔːlweɪz/",
+    "example": "My father always has a rest after lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "usually",
+    "ar_ly": "عادةً",
+    "ipa": "/ˈjuːʒuəli/",
+    "example": "I usually do my homework after lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "often",
+    "ar_ly": "هلبا مرات",
+    "ipa": "/ˈɒfn/",
+    "example": "I often watch television for an hour.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sometimes",
+    "ar_ly": "مرات",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "example": "Sometimes my brother and I play a game.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "never",
+    "ar_ly": "عمّرك (0%)",
+    "ipa": "/ˈnevə/",
+    "example": "I never have a rest in the afternoon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "have a rest",
+    "ar_ly": "ياخذ راحة",
+    "ipa": "/hæv ə rest/",
+    "example": "My father has a rest after lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "homework",
+    "ar_ly": "واجب",
+    "ipa": "/ˈhəʊmwɜːk/",
+    "example": "I usually do my homework after lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Friday prayers",
+    "ar_ly": "صلاة الجمعة",
+    "ipa": "/ˈfraɪdeɪ preəz/",
+    "example": "We usually go to Friday prayers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grandparents",
+    "ar_ly": "الجدود",
+    "ipa": "/ˈɡrænpeərənts/",
+    "example": "We always go to our grandparents' house.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Adverbs of frequency: المكان في الجملة",
+    "explain_ar": "مع verb be تحل بعد be: We are never at home. ومع الأفعال العادية تحل بين الفاعل والفعل: I usually do my homework. و sometimes تقدر تجي في أول الجملة: Sometimes my brother and I play a game."
+   },
+   {
+    "point": "present simple vs past simple",
+    "explain_ar": "I play = نلعب كل يوم (عادة). I played = لعبت البارح (كملت). He plays / He played، و I read / I read (نفس الكتابة، النطق يتبدل)."
+   },
+   {
+    "point": "الترتيب على الخط",
+    "explain_ar": "always 100% > usually > often > sometimes > never 0%. يعني always أكثر من usually، و never معناها عمّرك."
+   }
+  ],
+  "explain": [
+   {
+    "en": "My father always has a rest after lunch. I usually do my homework after lunch. I never have a rest in the afternoon. I often watch television for an hour. Then my brother and I sometimes play a game.",
+    "ar_ly": "بابا دايماً ياخذ راحة بعد الغدا. أنا عادةً نعمل واجبي بعد الغدا. أنا عمّري ما ناخذ راحة بعد الظهر. هلبا مرات نشوف التلفزة ساعة. وبعدها أنا وأخوي مرات نلعبو لعبة.",
+    "label_ar": "نص مطبوع في الكتاب ص12 (المقطع 5)"
+   },
+   {
+    "en": "Of course, Fridays are different. We are never at home. We usually go to Friday prayers. We always go to our grandparents' house.",
+    "ar_ly": "أكيد الجمعة غير. احنا عمّرنا ما نكونو في البيت. عادةً نروحو لصلاة الجمعة. ودايماً نروحو لبيت جدودنا.",
+    "label_ar": "نص مطبوع في الكتاب ص12 (المقطع 5)"
+   },
+   {
+    "en": "The rule: Put them after the verb be. With other verbs, put them between the subject and the verb.",
+    "ar_ly": "القاعدة: مع verb be تحل بعدو. ومع الأفعال الأخرى تحل بين الفاعل والفعل.",
+    "label_ar": "نص مطبوع في الكتاب ص12"
+   },
+   {
+    "en": "How often …? is the question we use to ask about frequency: How often do you play football? I play football every Friday.",
+    "ar_ly": "How often …؟ هو السؤال على التكرار: قدّاش من مرة تلعب كورة؟ نلعب كل جمعة. والجواب يقدر يكون بظرف (always, usually) ولا بوقت (every Friday).",
+    "label_ar": "شرح الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 12,
+    "instruction": "Listen and repeat the words.",
+    "answers_ar": "الخمس كلمات على الخط من اليسار لليمين: always (100%)، usually، often، sometimes، never (0%).",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "الظروف على خط واحد من 100% لـ 0%: always دايم، usually غالباً، often مرات هلبا، sometimes مرات، never أبداً. رتّبهم على حسب التكرار مش على حسب الحروف."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 12,
+    "instruction": "Listen and read what Nader is saying and complete the rule.",
+    "answers_ar": "الفراغ الأول: after (بعد verb be). الفراغ الثاني: between (بين الفاعل والفعل). والجملة الزايدة: Sometimes we put this word at the beginning of a sentence. ونص نادر كامل: My father always has a rest after lunch. / I usually do my homework after lunch. / I never have a rest in the afternoon. / I often watch television for an hour. / Then my brother and I sometimes play a game. / Of course, Fridays are different. / We are never at home. / We usually go to Friday prayers. / We always go to our grandparents' house.",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "القاعدة الجديدة: الظرف وين يمشي؟ بعد الفعل be (He is always late)، وقبل الفعل العادي (He always comes late). يعني الظرف ما يجيش قبل الفاعل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 12,
+    "instruction": "Now do Exercises A to C on pages 8 and 9 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: التمارين A و B و C محلولة تحت في workbook_answers على صفحات 8 و 9.",
+    "audio_needed": false,
+    "verify_note_ar": "التمرين C في صفحة الحصة هو إحالة لكتاب الواجب، مش تمرين جديد؛ أضفناه باش عدد التمارين يطابق الصفحة.",
+    "why_ar": "إحالة: التمارين اللي في كتاب الواجب ص8–9، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 8,
+    "lesson_code": "1.4",
+    "instruction": "Read and answer these questions. Circle the right letter.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "أجوبة شخصية: A = Yes, always / B = Yes, usually / C = Yes, often / D = Yes, sometimes / E = No, never",
+      "why_ar": "الثمانية أسئلة: go camping at the weekend? / go horse-riding at the weekend? / go to mosque on Fridays? / phone your friends in the evening? / visit your friends at the weekend? / write letters to your friends? / watch English TV programmes? / listen to English radio programmes?"
+     },
+     {
+      "n": 2,
+      "answer": "كل سؤال ياخذ حرف واحد من A إلى E حسب جواب الطالب",
+      "why_ar": "مافيش جواب واحد صح، والغرض إن الطالب يعرف يقيس التكرار."
+     }
+    ],
+    "why_ar": "هذا استبيان على عاداتك: تقرا كل سؤال وتختار A–E على حسب التكرار الحقيقي عندك. ما فيه جواب صح أو غلط، والتصحيح على الاختيار المناسب.",
+    "verify_note_ar": "الأسئلة والحروف مقروءة من صورة الصفحة بدقة 300dpi. دليل الصفحة: الفوتر المطبوع ص8 شفناه على PDF 9."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 9,
+    "lesson_code": "1.4",
+    "instruction": "Play a game. Try to guess what your partner does like this.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "مافيش جواب ثابت. الطالب يخمّن: You usually phone your friends at the weekend. وصاحبه يرد: No, sometimes. / Yes, always. / No, never.",
+      "why_ar": "نقطة لكل تخمين صح. والجواب دايماً يبدا بـ Yes ولا No وبعده الظرف."
+     }
+    ],
+    "why_ar": "لعبة: تخمّن شنو يعمل صاحبك. والجواب لازم يبدا بـ Yes ولا No وبعده الظرف، مثل: No, sometimes."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 9,
+    "lesson_code": "1.4",
+    "instruction": "Write five sentences about yourself saying how often you do things. Use five different adverbs.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I sometimes phone my friends in the evening.",
+      "why_ar": "sometimes + الفعل بين الفاعل والفعل."
+     },
+     {
+      "n": 2,
+      "answer": "I never listen to English radio programmes.",
+      "why_ar": "never بعد الفاعل مباشرة."
+     },
+     {
+      "n": 3,
+      "answer": "I always go to the mosque on Fridays.",
+      "why_ar": "always بعد الفاعل."
+     },
+     {
+      "n": 4,
+      "answer": "I often watch English TV programmes.",
+      "why_ar": "often بعد الفاعل."
+     },
+     {
+      "n": 5,
+      "answer": "I usually go horse-riding at the weekend.",
+      "why_ar": "usually بعد الفاعل."
+     }
+    ],
+    "why_ar": "تكتب خمس جمل على روحك، وكل جملة بظرف مختلف. القاعدة من التمرين B: الظرف بين الفاعل والفعل (I always go…)، وبعد be (I am never late).",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص26."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l4-img1",
+    "path": "prep2/u1/images/prep2-u1-l4-cb-timeline.jpg",
+    "caption_ar": "خط التكرار: always, usually, often, sometimes, never (كتاب الحصة ص12)",
+    "w": 800,
+    "h": 389,
+    "bytes": 33361
+   },
+   {
+    "id": "prep2-u1-l4-img2",
+    "path": "prep2/u1/images/prep2-u1-l4-cb-nader.jpg",
+    "caption_ar": "نص نادر مع ظروف التكرار (كتاب الحصة ص12)",
+    "w": 800,
+    "h": 511,
+    "bytes": 49592
+   },
+   {
+    "id": "prep2-u1-l4-img3",
+    "path": "prep2/u1/images/prep2-u1-l4-cb-rule.jpg",
+    "caption_ar": "صندوق القاعدة: مكان الظرف في الجملة (كتاب الحصة ص12)",
+    "w": 800,
+    "h": 154,
+    "bytes": 13530
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "My father ___ has a rest after lunch.",
+    "options": [
+     "always",
+     "never",
+     "sometimes not"
+    ],
+    "answer": "always",
+    "why_ar": "الجملة في الكتاب: My father always has a rest after lunch."
+   },
+   {
+    "q_en": "We ___ never at home on Fridays.",
+    "options": [
+     "is",
+     "are",
+     "do"
+    ],
+    "answer": "are",
+    "why_ar": "مع verb be: We are never at home. الظرف بعد be."
+   },
+   {
+    "q_en": "I ___ football every Friday.",
+    "options": [
+     "played",
+     "play",
+     "playing"
+    ],
+    "answer": "play",
+    "why_ar": "every Friday = عادة، فالمضارع البسيط."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.3 (Warnings to Parents). المصدر: كتاب الحصة 78، وكتاب الواجب 77. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l3",
+  "order": 3,
+  "code": "7.3",
+  "title_en": "Warnings to Parents",
+  "title_ar": "تحذيرات للوالدين",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 78,
+    "pdf_page": 79,
+    "page_range_ar": "78"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 77,
+    "pdf_page": 78,
+    "page_range_ar": "77"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يفهم بوستر تحذيري ويعرف الغرض منو (نمنعو الحوادث في الدار).",
+   "يعرف إن أكثر الحوادث تصير في الدار مش في الشارع ولا في المدرسة.",
+   "يفرّق بين التحذير الإيجابي (always) والتحذير السلبي (never).",
+   "يفهم ويستعمل تعبيرات: out of the reach of, away from, alone, let.",
+   "يكمّل محادثة تحذير: القاعدة + علاش + النتيجة بالضمير الانعكاسي.",
+   "يعمل بوستر «stay safe» بكلمات من عندو."
+  ],
+  "vocabulary": [
+   {
+    "en": "accident",
+    "ar_ly": "حادث / حاجة تخطر بلا ما تستنّى وتأذي",
+    "ipa": "/ˈæksɪdənt/",
+    "example": "Most accidents happen at home.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "happen",
+    "ar_ly": "يصير / يوقع",
+    "ipa": "/ˈhæpən/",
+    "example": "Where do most accidents happen?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "reach",
+    "ar_ly": "متناول / اللي توصله يدك",
+    "ipa": "/riːtʃ/",
+    "example": "Keep the medicine out of the reach of children.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "out of the reach of",
+    "ar_ly": "بعيد على متناول / في مكان ما توصلهاش يد الصغار",
+    "ipa": "/ˌaʊt əv ðə ˈriːtʃ əv/",
+    "example": "Always keep medicines out of the reach of children.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "away from",
+    "ar_ly": "بعيد على",
+    "ipa": "/əˈweɪ frəm/",
+    "example": "Always keep knives away from children.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "kitchen",
+    "ar_ly": "مطبخ / كوزينة",
+    "ipa": "/ˈkɪtʃɪn/",
+    "example": "Never let children play in the kitchen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "alone",
+    "ar_ly": "وحده / بلا كبير معاه",
+    "ipa": "/əˈləʊn/",
+    "example": "Never let children play in pools alone.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "let",
+    "ar_ly": "يخلّي / يسمح",
+    "ipa": "/let/",
+    "example": "Never let children play with matches.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "keep",
+    "ar_ly": "يخلّي / يحطّ حاجة في مكان",
+    "ipa": "/kiːp/",
+    "example": "Always keep plastic bags out of the reach of children.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "poster",
+    "ar_ly": "بوستر / لافتة كبيرة فيها كلام وصور",
+    "ipa": "/ˈpəʊstə(r)/",
+    "example": "Read the poster about accidents at home.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "positive",
+    "ar_ly": "إيجابي (التحذير اللي يقول اعمل)",
+    "ipa": "/ˈpɒzətɪv/",
+    "example": "«Always keep knives away from children» is a positive warning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "negative",
+    "ar_ly": "سلبي (التحذير اللي يقول ما تعملش)",
+    "ipa": "/ˈneɡətɪv/",
+    "example": "«Never let children play with matches» is a negative warning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "parent",
+    "ar_ly": "والد / أب ولا أم (الجمع parents)",
+    "ipa": "/ˈpeərənt/",
+    "example": "This lesson gives warnings to parents.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "التحذير الإيجابي والسلبي: always / never",
+    "explain_ar": "التحذير الإيجابي يقولك شنو تعمل، ويبدا بـ Always: Always keep medicines out of the reach of children. التحذير السلبي يقولك شنو ما تعملش، ويبدا بـ Never: Never let children play with matches. الفعل بعد الزوز يجي في شكله الأساسي بلا to."
+   },
+   {
+    "point": "keep / let + مفعول + تكملة",
+    "explain_ar": "keep معناها خلّي حاجة في مكان معيّن: keep + الحاجة + away from / out of the reach of + الشخص. let معناها سمح ولا خلّي حد يعمل حاجة: let + الشخص + الفعل الأساسي بلا to (Never let children play…). ما نقولوش «let children to play»."
+   },
+   {
+    "point": "السبب بعد التحذير",
+    "explain_ar": "كل تحذير في هذا الدرس يجي معاه السبب: القاعدة، وبعدها Why? ولا Why not?، وبعدها النتيجة بـ will: Never let children play with matches. Why not? They'll burn themselves. الضمير themselves يرجع على children (جمع)، ولو كان الحالة على ولد واحد نقولو himself."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Warnings to Parents",
+    "ar_ly": "الدرس هذا موجّه للوالدين مش للصغار: كيفاش يمنعو الحوادث في الدار. نقراو بوستر كبير يسأل: وين تصير أكثر الحوادث؟ في الشارع؟ في البحر؟ في المدرسة؟ والجواب: NO! أكثرها تصير في الدار. وبعدها ست قواعد بصور، كل قاعدة تحذير للوالدين."
+   },
+   {
+    "label_ar": "فكرة البوستر",
+    "en": "The poster",
+    "ar_ly": "البوستر يبدا بسؤال يخلّيك تفكّر إن الخطر برا الدار، وبعدها يقلب الفكرة: «Most accidents happen at home». علاش؟ خاطر الدار فيها دوا وسكاكين وشقّاط ومسبح وأكياس بلاستيك، والصغار يلعبو فيهم بلا ما يفهمو الخطر. الجملة الكبيرة «DON'T LET ACCIDENTS HAPPEN IN YOUR HOME!» هي الهدف: امنع الحادث قبل ما يصير."
+   },
+   {
+    "label_ar": "القواعد الستة",
+    "en": "The six rules",
+    "ar_ly": "1 Always keep medicines out of the reach of children: الدوا بعيد على يد الصغار. 2 Never let children play in the kitchen: المطبخ فيه نار وما سخون، ممنوع اللعب فيه. 3 Always keep knives away from children: السكاكين بعيدة. 4 Never let children play in pools alone: المسبح ممنوع بلا كبير. 5 Never let children play with matches: الشقّاط ممنوع. 6 Always keep plastic bags out of the reach of children: الأكياس البلاستيك بعيدة على الصغار."
+   },
+   {
+    "label_ar": "always ولا never؟",
+    "en": "always / never",
+    "ar_ly": "شوف الفعل: إذا القاعدة تقول «خلّي الحاجة بعيدة» نبداو بـ Always. وإذا تقول «ما تخلّيش الولد يعمل» نبداو بـ Never. في كتاب الواجب كل تحذير يجي معاه سؤال Why? ولا Why not? والجواب يبدا بـ They'll (they will) + الفعل + themselves، خاطر الصغار هوما اللي يتأذّو."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 78,
+    "instruction": "Read the posters and try to work out the meaning of any new words.",
+    "answers_ar": [
+     "سؤال البوستر: Where do most accidents happen? — الجواب في البوستر نفسه: NO! Most accidents happen at home. (أكثر الحوادث تصير في الدار، مش في الشارع ولا في البحر ولا في المدرسة)",
+     "الجملة الكبيرة: DON'T LET ACCIDENTS HAPPEN IN YOUR HOME! = ما تخلّيش الحوادث تصير في دارك.",
+     "الكلمات الجديدة اللي لازم التلميذ يطلّع معناها من الصور: accidents (حوادث)، out of the reach of (بعيد على متناول)، let (يخلّي/يسمح)، alone (وحده)، away from (بعيد على).",
+     "القواعد الستة بمعناها: 1 الدوا بعيد على الصغار. 2 ما تخلّيش الصغار يلعبو في المطبخ. 3 السكاكين بعيدة على الصغار. 4 ما تخلّيش الصغار يلعبو في المسبح وحدهم. 5 ما تخلّيش الصغار يلعبو بالشقّاط. 6 الأكياس البلاستيك بعيدة على الصغار."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "قريت البوستر والقواعد الستة على ص78 حرف بحرف، وطابقت الصور بأرقامها (1 الدوا، 2 المطبخ، 3 السكاكين، 4 المسبح، 5 الشقّاط، 6 الأكياس).",
+    "why_ar": "الجواب مكتوب في البوستر: Most accidents happen at home. والمعاني الجديدة تتفهم من الصورة (طفل يمسك سكينة، دوا، مسبح)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 78,
+    "instruction": "Now do Exercises A and B on page 77 of the Workbook.",
+    "answers_ar": [
+     "إحالة على كتاب الواجب ص77، والحل تحت في تمرين A وتمرين B."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمرين A و B ص77، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 77,
+    "lesson_code": "7.3",
+    "audio_needed": false,
+    "instruction": "Complete these conversations about the posters on page 78 of your Course Book.",
+    "why_ar": "حوار على البوستر: السؤال Why not? والجواب بـ will + النتيجة (They'll burn themselves). والقاعدة: التحذير يجي بأمر ولا نهي + النتيجة.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Never let children play with matches. — Why not? — They'll burn themselves.",
+      "why_ar": "المثال معطى في الكتاب كامل. الشقّاط يحرق > burn themselves."
+     },
+     {
+      "n": "2",
+      "answer": "Always keep medicine out of the reach of children. — Why? — They'll make themselves sick.",
+      "why_ar": "الدوا بعيد على الصغار، والسبب: يمرّضو رواحهم > make themselves sick."
+     },
+     {
+      "n": "3",
+      "answer": "Always keep knives away from children. — Why? — They'll cut themselves.",
+      "why_ar": "السكاكين بعيدة، والسبب: يقطعو رواحهم > cut themselves."
+     },
+     {
+      "n": "4",
+      "answer": "Never let children play in the kitchen. — Why not? — They'll hurt themselves.",
+      "why_ar": "المطبخ خطر (نار، سخون، سكاكين)، والسبب: يجرحو رواحهم > hurt themselves."
+     },
+     {
+      "n": "5",
+      "answer": "Never let children play in pools alone. — Why not? — They'll drown themselves.",
+      "why_ar": "المسبح بلا كبير، والسبب: يغرقو > drown themselves."
+     },
+     {
+      "n": "6",
+      "answer": "Always keep plastic bags out of the reach of children. — Why? — They'll kill themselves.",
+      "why_ar": "الأكياس البلاستيك بعيدة، والسبب: يقتلو رواحهم بالاختناق > kill themselves."
+     }
+    ],
+    "verify_note_ar": "الحلول الستة من كتاب المعلم ص127، وطابقتها مع الخطوط في كتاب الواجب ص77 (كل محادثة فيها نفس عدد الفراغات)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 77,
+    "lesson_code": "7.3",
+    "audio_needed": false,
+    "instruction": "Now make your own 'stay safe' poster. List rules and warnings.",
+    "why_ar": "بوستر من عندك: قواعد بـ Always / Never. ما فيه جواب ثابت، والتقييم على الوضوح.",
+    "answers": [
+     {
+      "n": "نموذج",
+      "answer": "STAY SAFE AT HOME!\n\nAlways keep medicines away from children.\nNever leave a hot pan near the edge of the table.\nAlways put knives in a drawer.\nNever let children play near the stairs.\nAlways keep the floor dry.\nNever leave a small child alone in the bath.\n\nDON'T LET ACCIDENTS HAPPEN IN YOUR HOME!",
+      "why_ar": "نموذج من عندنا بنفس أسلوب بوستر الكتاب: ست قواعد، نصفها Always ونصفها Never، وكلها على الدار. ما فيهوش جواب رسمي في كتاب المعلم، فالتلميذ يقدر يكتب قواعد غيرها."
+     }
+    ],
+    "verify_note_ar": "ما فيهش جواب في كتاب المعلم — إنتاج حر. كتاب المعلم ص128 ينصح بالورق A3، ألوان واضحة، حروف كبيرة، وعلامات تعجب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l3-img1",
+    "path": "prep2/u7/images/l3_cb_poster.jpg",
+    "caption_ar": "بوستر الدرس كامل: Where do most accidents happen? … NO! Most accidents happen at home. DON'T LET ACCIDENTS HAPPEN IN YOUR HOME! (كتاب الحصة ص78)",
+    "w": 800,
+    "h": 565,
+    "bytes": 61387
+   },
+   {
+    "id": "prep2-u7-l3-img2",
+    "path": "prep2/u7/images/l3_cb_rules.jpg",
+    "caption_ar": "القواعد الستة على البوستر بصورهم: 1 الدوا، 2 المطبخ، 3 السكاكين، 4 المسبح، 5 الشقّاط، 6 الأكياس البلاستيك (ص78)",
+    "w": 800,
+    "h": 686,
+    "bytes": 78475
+   },
+   {
+    "id": "prep2-u7-l3-img3",
+    "path": "prep2/u7/images/l3_wb_a.jpg",
+    "caption_ar": "تمرين A: ست محادثات نكمّلو فيها التحذير والسبب، مع صندوق Vocabulary tip على always وnever (كتاب الواجب ص77)",
+    "w": 800,
+    "h": 579,
+    "bytes": 30170
+   },
+   {
+    "id": "prep2-u7-l3-img4",
+    "path": "prep2/u7/images/l3_wb_b.jpg",
+    "caption_ar": "تمرين B: نعملو بوستر «stay safe» متاعنا ونكتبو فيه قواعد وتحذيرات (ص77)",
+    "w": 800,
+    "h": 315,
+    "bytes": 10424
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس هذا بوستر وقواعد قصيرة، ما فيهوش نص قراءة طويل. ما يحتاجش ملف صوت نص.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "Where do most accidents happen?",
+    "options": [
+     "In the street",
+     "At home",
+     "At school"
+    ],
+    "answer": 1,
+    "why_ar": "البوستر يقول بوضوح: Most accidents happen at home."
+   },
+   {
+    "q_en": "Complete: Always keep medicines ____ the reach of children.",
+    "options": [
+     "out of",
+     "away",
+     "in"
+    ],
+    "answer": 0,
+    "why_ar": "التعبير الثابت هو out of the reach of: بعيد على متناول."
+   },
+   {
+    "q_en": "Which one is a negative warning?",
+    "options": [
+     "Always keep knives away from children.",
+     "Never let children play with matches.",
+     "Keep the medicine in a box."
+    ],
+    "answer": 1,
+    "why_ar": "التحذير السلبي يبدا بـ Never ويقول شنو ما نعملوش."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح الفرق بين التحذير الإيجابي (Always) والسلبي (Never) بكلمات بسيطة، خاطر التلميذ لازم يفهمو باش يكمّل تمرين A في كتاب الواجب.",
+   "زدنا نموذج بوستر كامل بالدارجة في الحل، مع تنبيه إنه إنتاج حر ما فيهوش جواب رسمي في كتاب المعلم."
+  ]
+ }
+}

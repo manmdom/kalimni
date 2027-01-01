@@ -1,0 +1,477 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.3 (What's the matter?). المصدر: كتاب الحصة 34، وكتاب الواجب 31–33. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l3",
+  "order": 3,
+  "code": "3.3",
+  "title_en": "What's the matter?",
+  "title_ar": "شنو صارلك؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 34,
+    "pdf_page": 35,
+    "page_range_ar": "34"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 31,
+    "pdf_page": 32,
+    "page_range_ar": "31–33"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل على حالة الناس: What's the matter? / What's wrong? / What is it? ويفهم الجواب",
+   "يعرف كلمات المشاعر: happy, sad, angry, upset, frightened, excited, worried, sick",
+   "يفهم السبب بالمضارع التام: I've just read a ghost story. / Somebody has drunk all the lemonade.",
+   "يحكي على موقفين صارولو وكيف خلّوه يحس"
+  ],
+  "vocabulary": [
+   {
+    "en": "What's the matter?",
+    "ar_ly": "شنو صارلك؟ / شنو فيه؟",
+    "ipa": "/wɒts ðə ˈmætə/",
+    "example": "What's the matter, Yassir?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What's wrong?",
+    "ar_ly": "شنو الغلط؟ / شنو صار؟",
+    "ipa": "/wɒts rɒŋ/",
+    "example": "What's wrong, Jamil? Why are you angry?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "upset",
+    "ar_ly": "متضايق / زعفان",
+    "ipa": "/ʌpˈset/",
+    "example": "Hala, why are you upset?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "frightened",
+    "ar_ly": "خايف / مرعوب",
+    "ipa": "/ˈfraɪtnd/",
+    "example": "Why are you frightened?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "excited",
+    "ar_ly": "متحمّس / فرحان هلبا",
+    "ipa": "/ɪkˈsaɪtɪd/",
+    "example": "Why are you so excited?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "worried",
+    "ar_ly": "قلقان",
+    "ipa": "/ˈwʌrid/",
+    "example": "Why are you worried?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sick",
+    "ar_ly": "مريض / حاسس بالغثيان",
+    "ipa": "/sɪk/",
+    "example": "I feel sick.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ghost story",
+    "ar_ly": "قصة جني / حكاية مرعبة",
+    "ipa": "/ɡəʊst ˈstɔːri/",
+    "example": "I've just read a ghost story.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lemonade",
+    "ar_ly": "ليموناضة",
+    "ipa": "/ˌleməˈneɪd/",
+    "example": "Somebody has drunk all the lemonade.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chocolate",
+    "ar_ly": "شوكولاتة",
+    "ipa": "/ˈtʃɒklət/",
+    "example": "I've eaten too much chocolate.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "present",
+    "ar_ly": "هدية",
+    "ipa": "/ˈpreznt/",
+    "example": "Daddy has given me a present.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "elephant",
+    "ar_ly": "فيل",
+    "ipa": "/ˈelɪfənt/",
+    "example": "Somebody has taken my elephant.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "somebody",
+    "ar_ly": "حد / واحد",
+    "ipa": "/ˈsʌmbədi/",
+    "example": "Somebody has taken my elephant.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "just",
+    "ar_ly": "توا / حالاً",
+    "ipa": "/dʒʌst/",
+    "example": "I've just read a ghost story.",
+    "vocabulary_type": "adverb"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "السؤال على الحالة والسبب",
+    "explain_ar": "What's the matter? / What's wrong? / What is it? — كلهم بمعنى «شنو صارلك؟». والسؤال على السبب: Why are you angry / upset / frightened? والجواب يبدا بـ because."
+   },
+   {
+    "point": "المضارع التام للسبب: just / already",
+    "explain_ar": "I've just read a ghost story. = توا قريت قصة جني (just بين have والتصريف الثالث). Somebody has drunk all the lemonade. = حد شرب الليموناضة كلها. الحدث صار والنتيجة باينة توا."
+   },
+   {
+    "point": "somebody + has + التصريف الثالث",
+    "explain_ar": "لما ما نعرفوش حق من عمل الحاجة نقولو somebody: Somebody has taken my elephant. somebody مفرد، فدايماً معاها has."
+   }
+  ],
+  "explain": [
+   {
+    "en": "1 I've just read a ghost story. 2 Ahmad has gone to the beach without me. 3 I feel sick. I've eaten too much chocolate. 4 Somebody has taken my elephant.",
+    "ar_ly": "1 توا قريت قصة جني. 2 أحمد راح للبحر بلا بيا. 3 حاسس بالغثيان، كليت شوكولاتة هلبا. 4 حد خذا فيلي. كلهم في المضارع التام: الحدث صار والنتيجة (الخوف، الزعاف، الغثيان، الفيل اللي مشى) مازالت باينة توا.",
+    "label_ar": "الجمل 1–4 ص34"
+   },
+   {
+    "en": "5 I've forgotten my English books. 6 Somebody has drunk all the lemonade. 7 Dad phoned. He's bought me a new computer. 8 Daddy has given me a present.",
+    "ar_ly": "5 نسيت كتب الإنجليزي. 6 حد شرب الليموناضة كلها. 7 بابا تلفن، شرى لي كمبيوتر جديد (He's = He has). 8 بابا عطاني هدية. لاحظ: buy > bought، give > given، forget > forgotten.",
+    "label_ar": "الجمل 5–8 ص34"
+   },
+   {
+    "en": "What's the matter, Yassir? / What's wrong, Jamil? Why are you angry? / Hala, why are you upset? / Why are you so happy, Muna? / What is it, Zaynab? Why are you so excited? / Salman, what's the matter? Why are you frightened? / Noora, what's the matter? Why are you sad? / What's the matter, Jack? Why are you worried?",
+    "ar_ly": "الثمانية أسئلة اللي في الفقاعات: «شنو صارلك يا ياسر؟»، «شنو الغلط يا جميل؟ علاش زعفان؟»، «هالة، علاش متضايقة؟»، «علاش فرحانة هلبا يا منى؟»، «شنو فيه يا زينب؟ علاش متحمّسة هلبا؟»، «سلمان، شنو صارلك؟ علاش خايف؟»، «نورة، شنو صارلك؟ علاش حزينة؟»، «شنو صارلك يا جاك؟ علاش قلقان؟».",
+    "label_ar": "أسئلة الصور A–H ص34"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 34,
+    "audio_needed": false,
+    "instruction": "Read and match. (Match pictures A–H with sentences 1–8.)",
+    "answers_ar": "A–3، B–2، C–5، D–8، E–7، F–1، G–6، H–4. A ياسر حاطط يدّه على راسه وأمه تسأل > 3 «حاسس بالغثيان، كليت شوكولاتة هلبا». B جميل زعفان > 2 «أحمد راح للبحر بلا بيا». C هالة متضايقة وشنطتها > 5 «نسيت كتب الإنجليزي». D منى فرحانة بعلبة هدية > 8 «بابا عطاني هدية». E زينب متحمّسة > 7 «بابا تلفن وشرى لي كمبيوتر جديد». F سلمان خايف > 1 «توا قريت قصة جني». G نورة حزينة عند الثلاجة > 6 «حد شرب الليموناضة كلها». H جاك قلقان عند قفص الفيل > 4 «حد خذا فيلي».",
+    "verify_note_ar": "الحل من كتاب المعلم ص60: A3; B2; C5; D8; E7; F1; G6; H4. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "why_ar": "توصيل: كل صورة توري إحساس (غثيان، زعف، فرح)، والجملة اللي فيها نفس الإحساس هي الجواب. وكل جملة فيها have/has + تصريف ثالث تشرح علاش الإحساس هذا."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 34,
+    "audio_needed": true,
+    "instruction": "Now listen and check your answers.",
+    "answers_ar": "الطالب يسمع المقطع ويتأكد من التوصيل. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "audio_track": 24,
+    "why_ar": "تسمع وتتأكد. لو غلطت، المشكل في قراية الإحساس من الصورة، مش في القاعدة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 34,
+    "audio_needed": false,
+    "instruction": "Talk about two incidents in your life. How did they make you feel?",
+    "answers_ar": "نموذج: Last week I lost my phone in the market. I was very worried because my father gave it to me. Then a man phoned my mother and said, 'I've found a phone.' I was so happy. وموقف ثاني: مرة قريت قصة مرعبة في الليل وحدي، وخلّتني خايف وما نمتش.",
+    "verify_note_ar": "سؤال حر — الجواب نموذج من عندنا.",
+    "why_ar": "تحكي موقفين من حياتك: واحد خلّاك خايف وواحد فرحان. استعمل الماضي (I lost) والمضارع التام (I've found)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 34,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 31, 32 and 33 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C و D محلولين تحت في workbook_answers على الصفحات 31 و 32 و 33.",
+    "why_ar": "إحالة: تمارين A–D ص31–33، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 31,
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Look at page 34 of your Course Book. Find the verbs and complete the table. (Verb / Past participle: go, eat, drink, take, buy, read, forgot, give)",
+    "why_ar": "من صفحة 34: كل جملة فيها فعل في المضارع التام، تطلّع منّها المصدر والتصريف الثالث (go – gone). الجملة هي المصدر حقك.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "go – gone",
+      "why_ar": "من الجملة 2: Ahmad has gone to the beach."
+     },
+     {
+      "n": 2,
+      "answer": "eat – eaten",
+      "why_ar": "من الجملة 3: I've eaten too much chocolate."
+     },
+     {
+      "n": 3,
+      "answer": "drink – drunk",
+      "why_ar": "من الجملة 6: Somebody has drunk all the lemonade."
+     },
+     {
+      "n": 4,
+      "answer": "take – taken",
+      "why_ar": "من الجملة 4: Somebody has taken my elephant."
+     },
+     {
+      "n": 5,
+      "answer": "buy – bought",
+      "why_ar": "من الجملة 7: He's bought me a new computer."
+     },
+     {
+      "n": 6,
+      "answer": "read – read",
+      "why_ar": "من الجملة 1: I've just read a ghost story. التصريف الثالث نفس الشكل، بس النطق يتغيّر /red/."
+     },
+     {
+      "n": 7,
+      "answer": "forget – forgotten",
+      "why_ar": "من الجملة 5: I've forgotten my English books. (الكتاب كتب في عمود الفعل «forgot» بالغلط، والأصل forget)."
+     },
+     {
+      "n": 8,
+      "answer": "give – given",
+      "why_ar": "من الجملة 8: Daddy has given me a present."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص60، والجمل من صفحة 34 نفسها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 31,
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Now complete these questions and answers about the people on page 34 of the Course Book. (1 Has Ahmad gone to the park? No, he … . He … 2 Has Tamara forgotten her pen? No, … 3 Why is Zaynab excited? 4 Why is Salman frightened?)",
+    "why_ar": "الجواب القصير يتبع المساعد: hasn't للفاعل المفرد، و haven't للجمع. وبعدها الجملة الصح من الصورة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "No, he hasn't. He has gone to the beach.",
+      "why_ar": "الجواب القصير hasn't، وبعدها الجملة الصح: راح للبحر مش للحديقة."
+     },
+     {
+      "n": 2,
+      "answer": "No, she hasn't. She has forgotten her English books.",
+      "why_ar": "الجملة 5 في صفحة 34: نسات كتب الإنجليزي مش القلم. (الكتاب سمّاها Tamara، والجملة في الكتاب على هالة — نفس الفكرة)."
+     },
+     {
+      "n": 3,
+      "answer": "Her father has bought her a new computer.",
+      "why_ar": "الجملة 7: باباها شرى ليها كمبيوتر جديد."
+     },
+     {
+      "n": 4,
+      "answer": "He has just read a ghost story.",
+      "why_ar": "الجملة 1: توا قرا قصة جني."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص60–61."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 32,
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Find 11 words to describe feelings. Read from left to right and from top to bottom.",
+    "why_ar": "كلمات الإحساس مخبّية في الشبكة: اقرا من اليسار لليمين ومن فوق لتحت. ابدا بالكلمات اللي تعرفها.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "أفقي: sad",
+      "why_ar": "السطر الأول، من العمود 4 لـ 6."
+     },
+     {
+      "n": 2,
+      "answer": "أفقي: sick",
+      "why_ar": "السطر الثاني، من العمود 1 لـ 4."
+     },
+     {
+      "n": 3,
+      "answer": "أفقي: frightened",
+      "why_ar": "السطر الثالث، من العمود 2 لـ 11."
+     },
+     {
+      "n": 4,
+      "answer": "أفقي: happy",
+      "why_ar": "السطر الخامس، من العمود 1 لـ 5."
+     },
+     {
+      "n": 5,
+      "answer": "أفقي: excited",
+      "why_ar": "السطر السابع، من العمود 3 لـ 9."
+     },
+     {
+      "n": 6,
+      "answer": "أفقي: great",
+      "why_ar": "السطر الثامن، من العمود 5 لـ 9."
+     },
+     {
+      "n": 7,
+      "answer": "عمودي: thirsty",
+      "why_ar": "العمود الأول، من السطر الرابع للعاشر."
+     },
+     {
+      "n": 8,
+      "answer": "عمودي: upset",
+      "why_ar": "العمود الثالث، من السطر الرابع للثامن."
+     },
+     {
+      "n": 9,
+      "answer": "عمودي: hungry",
+      "why_ar": "العمود التاسع، من السطر الأول للسادس."
+     },
+     {
+      "n": 10,
+      "answer": "عمودي: tired",
+      "why_ar": "العمود السادس، من السطر السادس للعاشر."
+     },
+     {
+      "n": 11,
+      "answer": "عمودي: angry",
+      "why_ar": "العمود الخامس، من السطر الأول للخامس."
+     }
+    ],
+    "verify_note_ar": "الحل مستخرج من شبكة الصفحة نفسها (11 كلمة: sad, sick, frightened, happy, excited, great, thirsty, upset, hungry, tired, angry)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 33,
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Write about these four people. How do they feel? Why?",
+    "why_ar": "تكتب على كل واحد: كيف يحس وعلاش، والسبب في المضارع التام (has drunk too much). السبب هو اللي يخلي الجملة كاملة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Muna feels sick because she has drunk too much lemonade.",
+      "why_ar": "منى ماسكة كاس في فمها وطبق قدامها — شربت ليموناضة هلبا فحسّت بالغثيان. ومفتاح كتاب المعلم ص60 يقول: has drunk too much lemonade."
+     },
+     {
+      "n": 2,
+      "answer": "Mrs Salman is happy because Hamed has brought her some flowers.",
+      "why_ar": "الولد جاب ليها ورد — حامد جاب ورد فأم سالم فرحانة."
+     },
+     {
+      "n": 3,
+      "answer": "The teacher is angry because Jalal hasn't brought his books.",
+      "why_ar": "المعلم زعفان والولد جا بلا كتب — جلال ما جابش كتُبُه."
+     },
+     {
+      "n": 4,
+      "answer": "Noora is upset because Ahmed has gone out without her.",
+      "why_ar": "نورة متضايقة، والفقاعة اللي فوق راسها توري أحمد راقد ومرتاح (لافتة REST) وهي قاعدة في الدار — والجملة 2 في الكتاب تقول Ahmed has gone out without me، يعني أحمد خرج بلا بيها."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص60–61."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l3-img1",
+    "path": "prep2/u3/images/prep2-u3-l3-cb-match.jpg",
+    "caption_ar": "تمرين A: ثماني صور مع الجمل الثمانية نوصلو كل صورة بجملتها (كتاب الحصة ص34)",
+    "w": 800,
+    "h": 914,
+    "bytes": 103878
+   },
+   {
+    "id": "prep2-u3-l3-img2",
+    "path": "prep2/u3/images/prep2-u3-l3-wb-feelings.jpg",
+    "caption_ar": "تمارين A و B: جدول التصريف الثالث وأربعة أسئلة على ناس الكتاب (كتاب الواجب ص31)",
+    "w": 800,
+    "h": 680,
+    "bytes": 41253
+   },
+   {
+    "id": "prep2-u3-l3-img3",
+    "path": "prep2/u3/images/prep2-u3-l3-wb-wordsearch.jpg",
+    "caption_ar": "تمرين C: كلمات المشاعر الإحدى عشر في الشبكة (كتاب الواجب ص32)",
+    "w": 800,
+    "h": 781,
+    "bytes": 56426
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس توصيل صور بجمل + حوارات قصيرة، مش نص قراءة طويل. المقطع الصوتي فيه الجمل منطوقة المقطع الرسمي رقم 24. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Hala is upset because she has ___ her English books.",
+    "options": [
+     "forgot",
+     "forgotten",
+     "forget"
+    ],
+    "answer": "forgotten",
+    "why_ar": "بعد has يجي التصريف الثالث: forgotten."
+   },
+   {
+    "q_en": "What do you say when you see that your friend is sad?",
+    "options": [
+     "What's the matter?",
+     "How old are you?",
+     "What's your name?"
+    ],
+    "answer": "What's the matter?",
+    "why_ar": "نسألو على الحالة بـ What's the matter? ولا What's wrong?"
+   },
+   {
+    "q_en": "Somebody ___ taken my elephant.",
+    "options": [
+     "have",
+     "has",
+     "is"
+    ],
+    "answer": "has",
+    "why_ar": "somebody مفرد، فمعاها has."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

@@ -1,0 +1,473 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.4 (The Basketball Game). المصدر: كتاب الحصة ص39، كتاب الواجب ص35–36، ومفتاح كتاب المعلّم ص66–67 مع نص السماعين 20 و21. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l4",
+  "order": 4,
+  "code": "3.4",
+  "title_en": "The Basketball Game",
+  "title_ar": "مباراة كرة السلة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "39",
+    "pdf_page": "40"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "35-36",
+    "pdf_page": "36-37"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الحوار = السماعان 20 و21."
+  },
+  "objectives_ar": [
+   "يقرا نتيجة مباراة ويفهم won / lost / beat / lost to",
+   "يكمّل حوار بالجُمل المناسبة من صندوق",
+   "يقرا الحوار بصوت عالي ويحكي على إحساس الشخصيات",
+   "يقول الأرقام العشرية بالإنجليزي (12.5 = twelve point five)",
+   "يحكي حكاية مسابقة من صور متسلسلة ويكتبها",
+   "يستعمل المقارنة: fitter, faster, higher, slower"
+  ],
+  "vocabulary": [
+   {
+    "en": "result",
+    "ar_ly": "نتيجة",
+    "ipa": "/rɪˈzʌlt/",
+    "example": "This is the result of a basketball game.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "won",
+    "ar_ly": "ربح / فاز",
+    "ipa": "/wʌn/",
+    "example": "Al-Afriqi won the game.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lost",
+    "ar_ly": "خسر",
+    "ipa": "/lɒst/",
+    "example": "Al-Ahly lost the game.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beat",
+    "ar_ly": "غلبه / فاز عليه",
+    "ipa": "/biːt/",
+    "example": "Al-Afriqi beat Al-Ahly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lost to",
+    "ar_ly": "خسر من / انغلب من",
+    "ipa": "/lɒst tuː/",
+    "example": "Al-Ahly lost to Al-Afriqi.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "awful",
+    "ar_ly": "مزرّي / فظيع",
+    "ipa": "/ˈɔːfl/",
+    "example": "Samir. That was awful! How did we lose?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "point",
+    "ar_ly": "نقطة",
+    "ipa": "/pɔɪnt/",
+    "example": "At least you won a few points.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "at least",
+    "ar_ly": "على الأقل",
+    "ipa": "/ət liːst/",
+    "example": "At least we weren't last.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Let's face it",
+    "ar_ly": "خلّينا نعترفو بالحقيقة",
+    "ipa": "/lets feɪs ɪt/",
+    "example": "Let's face it. We're not very fit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "against",
+    "ar_ly": "ضدّ",
+    "ipa": "/əˈɡenst/",
+    "example": "Let's have a competition. Just you against me.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "race",
+    "ar_ly": "سباق",
+    "ipa": "/reɪs/",
+    "example": "We'll have a 100-metre race.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "high jump",
+    "ar_ly": "الوثب العالي",
+    "ipa": "/ˈhaɪ dʒʌmp/",
+    "example": "He won the high jump.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "competition",
+    "ar_ly": "مسابقة",
+    "ipa": "/ˌkɒmpəˈtɪʃn/",
+    "example": "Let's have a competition.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "conversation",
+    "ar_ly": "حوار / محادثة",
+    "ipa": "/ˌkɒnvəˈseɪʃn/",
+    "example": "Read and work out this conversation.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "decimal point",
+    "ar_ly": "الفاصلة العشرية / النقطة في الأرقام",
+    "ipa": "/ˈdesɪml pɔɪnt/",
+    "example": "We use a decimal point and say twelve point five.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fitter",
+    "ar_ly": "أكثر لياقة",
+    "ipa": "/ˈfɪtə(r)/",
+    "example": "Other people are fitter than us.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "higher",
+    "ar_ly": "أعلى",
+    "ipa": "/ˈhaɪə(r)/",
+    "example": "I jumped higher than you last week.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المقارنة (comparative)",
+    "explain_ar": "الصفة القصيرة نزيدولها er + than: fit تصير fitter، fast تصير faster، high تصير higher، slow تصير slower. والصفتين الطويلة نستعملو قبلها more: more successful. ونلاحظو: good تصير better، bad تصير worse."
+   },
+   {
+    "point": "won / lost / beat / lost to",
+    "explain_ar": "الفريق الفايز: Al-Afriqi won. والخاسر: Al-Ahly lost. واللي غلب الآخر: Al-Afriqi beat Al-Ahly. والخاسر ضدّ الفايز: Al-Ahly lost to Al-Afriqi. ما نقولوش «Al-Afriqi won Al-Ahly»."
+   },
+   {
+    "point": "قول الأرقام العشرية",
+    "explain_ar": "النقطة في الرقم نسمّيوها point ونقراوها رقم رقم: 12.5 = twelve point five، و1.45 = one point four five. وفي الوقت: 60 seconds in a minute، و100 centimetres in a metre."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Al-Afriqi 60 Al-Ahly 54. Al-Afriqi won the game. Al-Ahly lost the game. Al-Afriqi beat Al-Ahly. Al-Ahly lost to Al-Afriqi.",
+    "ar_ly": "الأفريقي 60 والأهلي 54. الأفريقي ربح المباراة، والأهلي خسر. الأفريقي غلب الأهلي، والأهلي خسر من الأفريقي.",
+    "label_ar": "نتيجة المباراة"
+   },
+   {
+    "en": "Hasan: Samir. That was awful! How did we lose? - Samir: It was my fault, Hasan. I was terrible!",
+    "ar_ly": "حسن: سامر، هذي مزرّية! كيفاش خسرنا؟ — سامر: الغلط غلطي يا حسن، كنت فظيع!",
+    "label_ar": "بداية الحوار"
+   },
+   {
+    "en": "Samir: What? You won more points than I did. You always do. Let's face it. We're not very fit. - Hasan: I know. Other people are fitter than us. And they can run faster. They can beat us at anything.",
+    "ar_ly": "سامر: شنو؟ إنت ربحت نقاط أكثر مني، ودائماً هكي. خلّينا نعترفو، احنا موش في اللياقة. — حسن: نعرف، الناس أكثر لياقة منّا، ويجرو أسرع منّا، ويقدرو يغلبونا في أي حاجة.",
+    "label_ar": "الحوار — الاعتراف"
+   },
+   {
+    "en": "Samir: What can we do? We have to get fitter. - Hasan: Let's have a competition. Just you against me.",
+    "ar_ly": "سامر: شنو نديرو؟ لازم نولّيو أكثر لياقة. — حسن: خلّينا نديرو مسابقة، إنت وأنا بس.",
+    "label_ar": "الحل"
+   },
+   {
+    "en": "Samir: Good idea! We'll have a 100-metre race, a swimming race and we'll do the high jump.",
+    "ar_ly": "سامر: فكرة مليحة! نديرو سباق 100 متر، وسباق سباحة، والوثب العالي.",
+    "label_ar": "المسابقة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "39",
+    "audio_needed": false,
+    "instruction": "Read the results of a basketball game. Guess the meaning of the words in red.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "won = came first / got more points (ربح)",
+      "why_ar": "won يعني ربح: الأفريقي جاب نقاط أكثر من الأهلي."
+     },
+     {
+      "n": 2,
+      "answer": "lost = did not win (خسر)",
+      "why_ar": "lost يعني خسر، وهو عكس won بالضبط."
+     },
+     {
+      "n": 3,
+      "answer": "beat = won against (غلب)",
+      "why_ar": "beat يعني غلب: الأفريقي غلب الأهلي، والفاعل هو اللي ربح."
+     },
+     {
+      "n": 4,
+      "answer": "lost to = was beaten by (خسر ضدّ)",
+      "why_ar": "lost to يعني خسر من: الأهلي خسر من الأفريقي، والفاعل هو اللي خسر. قارن: beat للرابح، وlost to للخاسر."
+     }
+    ],
+    "verify_note_ar": "الكلمات الحمراء في ص39، والمعاني من السياق (كتاب المعلّم ص66: the four sentences show the result using different words).",
+    "why_ar": "المطلوب: تطلّع معنى الكلمات الملوّنة من الجملة. الطريقة: won/lost/beat/lost to تفرّقهم بالفاعل: الرابح ولا الخاسر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "39",
+    "audio_needed": true,
+    "instruction": "Read and work out this conversation then listen and check. Listen to the complete conversation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "f) It was my fault, Hasan. I was terrible!",
+      "why_ar": "حسن سأل كيفاش خسرو، فسامر لوم روحو وقال «It was my fault»، فالجواب f."
+     },
+     {
+      "n": 2,
+      "answer": "c) What? You won more points than I did. You always do. Let's face it. We're not very fit.",
+      "why_ar": "حسن رد عليه إنو ربح نقاط أكثر، فالجواب c، لأن الرد يجاوب على اللوم."
+     },
+     {
+      "n": 3,
+      "answer": "a) What can we do? We have to get fitter.",
+      "why_ar": "بعد ما اتفقو إنهم موش في اللياقة، السؤال «What can we do?» يجي في مكانو، فالجواب a."
+     },
+     {
+      "n": 4,
+      "answer": "d) Good idea! We'll have a 100-metre race, a swimming race and we'll do the high jump.",
+      "why_ar": "حسن قال «Good idea»، فالجواب d اللي فيه الاقتراح."
+     },
+     {
+      "n": 5,
+      "answer": "b) That wasn't in a competition. When shall we have it?",
+      "why_ar": "حسن قال إن الوثب ما كانش في مسابقة، وسأل وقتاش نديروها، فالجواب b."
+     },
+     {
+      "n": 6,
+      "answer": "e) OK. I'll see you next weekend at the sports centre.",
+      "why_ar": "آخر جملة: اتفقو على السيمانة الجاية في المركز، فالجواب e."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص66 (Answers 20: 1f, 2c, 3a, 4d, 5b, 6e). نص السماع 21 = الحوار الكامل في ص39.",
+    "why_ar": "المطلوب: ترتّب الحوار. الطريقة: نلقاو السؤال، وبعدها الرد اللي يجاوب عليه، وآخر جملة الاتفاق."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "39",
+    "audio_needed": false,
+    "instruction": "Read the conversation aloud. Discuss how the students feel. Friendly? Angry? Happy? Sad?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "At the beginning they are a bit angry and upset because they lost. At the end they are friendly and they make a plan together.",
+      "why_ar": "في البداية زعلانين وغضبانين لأنهم خسرو، وفي الآخر يرتاحو ويخططو للتدريب، فالإحساس يتبدّل من الغضب للتعاون."
+     }
+    ],
+    "verify_note_ar": "ملاحظة المعلّم ص66 (C): في البداية زعف، وفي الآخر صداقة — والإجابة قابلة للنقاش.",
+    "why_ar": "المطلوب: تقرا الحوار وتحكم على الإحساس. الطريقة: نتابعو كلامهم من الغضب للتعاون."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "39",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 35 and 36 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (pages 35-36).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص35 و36. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص35 و36."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "35",
+    "lesson_code": "3.4",
+    "audio_needed": false,
+    "instruction": "Study the Speaking tip then look at the pictures below and tell the story of the competition.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "First, the girls ran 100 metres. Mary lost. She was slower than Jane. Mary ran the race in 13.2 seconds, but Jane ran it in 12.5 seconds. Then, they did the high jump. Mary beat Jane. She jumped higher than Jane. She jumped 1.45 metres and Jane jumped 1.4 metres. Next, they went to the beach for the swimming race. Suddenly they saw a boy in the water. He was shouting 'Help!' because he was drowning. The two girls jumped into the water and swam to the boy. They saved his life. Later Mary said to Jane, 'Well done, Jane! You were fantastic.'",
+      "why_ar": "الحكاية من الصور السبع: الجري، الوثب العالي، البحر. نستعملو الماضي البسيط والمقارنة (slower than)."
+     }
+    ],
+    "verify_note_ar": "مطابق لجواب كتاب المعلّم ص67 (Possible answer WB A) — الحكاية ممكن تتقال بكلمات قريبة، بس الأرقام لازم تكون صح.",
+    "why_ar": "المطلوب: تحكي حكاية الصور السبع. الطريقة: كل صورة جملة في الماضي، والمقارنة (slower than) توصّف الفرق."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "36",
+    "lesson_code": "3.4",
+    "audio_needed": false,
+    "instruction": "Now write the story.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Same story as Exercise A, written in full sentences with correct punctuation.",
+      "why_ar": "نفس الحكاية بجُمل كاملة وترقيم صحيح، وكل صورة تولّي جملة مربوطة باللي قبلها."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة — الجواب هو نفس حكاية A مكتوبة (كتاب المعلّم ص67: write a final version).",
+    "why_ar": "المطلوب: تكتب نفس الحكاية بجُمل كاملة وترقيم صحيح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l4-img1",
+    "path": "prep3/u3/images/prep3-u3-l4-img1.jpg",
+    "caption_ar": "صفحة 39 كاملة: نتيجة مباراة كرة السلة، حوار حسن وسامر بالفراغات، وصندوق «What did Samir say?»",
+    "w": 800,
+    "h": 1070,
+    "bytes": 97165
+   },
+   {
+    "id": "prep3-u3-l4-img2",
+    "path": "prep3/u3/images/prep3-u3-l4-img2.jpg",
+    "caption_ar": "نتيجة المباراة مكبّرة: Al-Afriqi 60 — Al-Ahly 54 مع won / lost / beat / lost to",
+    "w": 800,
+    "h": 330,
+    "bytes": 30045
+   },
+   {
+    "id": "prep3-u3-l4-img3",
+    "path": "prep3/u3/images/prep3-u3-l4-img3.jpg",
+    "caption_ar": "صفحة الواجب 35 كاملة: Speaking tip (الأرقام العشرية) وسبع صور متسلسلة لحكاية المسابقة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 105036
+   },
+   {
+    "id": "prep3-u3-l4-img4",
+    "path": "prep3/u3/images/prep3-u3-l4-img4.jpg",
+    "caption_ar": "الصور السبع مكبّرة: الجري، الوثب العالي، البحر، الولد الغريق، السباحة، والإنقاذ",
+    "w": 800,
+    "h": 904,
+    "bytes": 103036
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "39",
+   "note_ar": "نص القراءة: حوار حسن وسامر كامل. الصوت: صوتين شباب، بسرعة طبيعية، ونبرة زعف في البداية وصداقة في الآخر (الكتاب يطلب الانتباه للإحساس).",
+   "method_ar": "mp3 للحوار الكامل + mp3 لكل دور، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Hasan: Samir. That was awful! How did we lose?",
+    "Samir: It was my fault, Hasan. I was terrible!",
+    "Hasan: You? At least you won a few points.",
+    "Samir: What? You won more points than I did. You always do. Let's face it. We're not very fit.",
+    "Hasan: I know. Other people are fitter than us. And they can run faster. They can beat us at anything.",
+    "Samir: What can we do? We have to get fitter.",
+    "Hasan: Let's have a competition. Just you against me.",
+    "Samir: Good idea! We'll have a 100-metre race, a swimming race and we'll do the high jump.",
+    "Hasan: High jump! But I jumped higher than you last week.",
+    "Samir: That wasn't in a competition. When shall we have it?",
+    "Hasan: Next weekend. Swimming, running and high jump. OK?",
+    "Samir: OK. I'll see you next weekend at the sports centre."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Al-Afriqi 60, Al-Ahly 54. Which sentence is correct?",
+    "options": [
+     "Al-Afriqi beat Al-Ahly.",
+     "Al-Afriqi lost to Al-Ahly.",
+     "Al-Ahly won the game."
+    ],
+    "answer": "Al-Afriqi beat Al-Ahly.",
+    "why_ar": "الفايز 60 غلب الخاسر 54."
+   },
+   {
+    "q_en": "How do we say 12.5?",
+    "options": [
+     "twelve point five",
+     "twelve and five",
+     "one two five"
+    ],
+    "answer": "twelve point five",
+    "why_ar": "Speaking tip: النقطة تتقرا point."
+   },
+   {
+    "q_en": "Mary ran 13.2 seconds and Jane ran 12.5 seconds. Who was faster?",
+    "options": [
+     "Jane",
+     "Mary",
+     "They were the same"
+    ],
+    "answer": "Jane",
+    "why_ar": "12.5 أقل من 13.2، فجين أسرع."
+   },
+   {
+    "q_en": "Who jumped higher?",
+    "options": [
+     "Mary (1.45 metres)",
+     "Jane (1.4 metres)",
+     "Nobody"
+    ],
+    "answer": "Mary (1.45 metres)",
+    "why_ar": "1.45 أعلى من 1.4."
+   },
+   {
+    "q_en": "Other people are ... than us.",
+    "options": [
+     "fitter",
+     "fit",
+     "fittest"
+    ],
+    "answer": "fitter",
+    "why_ar": "مقارنة: fit + er + than."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "الحوار الكامل (السماعان 20 و21) ما تحقّقش من الصوت نفسه — مبني على ص39 ومفتاح ص66.",
+    "تمرين C في كتاب الحصة: إحساس الشخصيات — الإجابة قابلة للنقاش.",
+    "تمرين الواجب A/B: الحكاية جواب محتمل من المفتاح، والصياغة تتغيّر.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من نتيجة المباراة والحوار.",
+   "شرح المقارنة وwon/lost/beat/lost to والأرقام العشرية.",
+   "أمثلة المفردات من الحوار ومن تمرين الواجب A."
+  ]
+ }
+}

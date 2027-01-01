@@ -1,0 +1,296 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.6 (Photo album). المصدر: كتاب الحصة ص82، وكتاب الواجب ص78. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l6",
+  "order": 6,
+  "code": "10.6",
+  "title_en": "Photo album",
+  "title_ar": "ألبوم الصور — نوصفو صورة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 82,
+    "pdf_page": 84
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "78-79",
+    "pdf_page": 78
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يوصف صورة: This is me on the beach with …",
+   "يستعمل المضارع المستمر: is wearing · is playing · is swimming",
+   "يسمّي الهدوم والألوان: a yellow T-shirt · blue shorts",
+   "يسمع/يقرا على فاطمة ويسأل: What happened when Fatima was three?"
+  ],
+  "vocabulary": [
+   {
+    "en": "photo",
+    "ar_ly": "صورة",
+    "ipa": "/ˈfəʊtəʊ/",
+    "example": "This is me on the beach.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "photograph",
+    "ar_ly": "صورة (فصيحة)",
+    "ipa": "/ˈfəʊtəɡrɑːf/",
+    "example": "Describe Ali's photograph.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beach",
+    "ar_ly": "شاطئ",
+    "ipa": "/biːtʃ/",
+    "example": "on the beach",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sand",
+    "ar_ly": "رملة",
+    "ipa": "/sænd/",
+    "example": "sitting on the sand",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sea",
+    "ar_ly": "بحر",
+    "ipa": "/siː/",
+    "example": "swimming in the sea",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wear",
+    "ar_ly": "يلبس",
+    "ipa": "/weə/",
+    "example": "He is wearing a yellow T-shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "T-shirt",
+    "ar_ly": "تي شيرت",
+    "ipa": "/ˈtiː ʃɜːt/",
+    "example": "a yellow T-shirt",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shorts",
+    "ar_ly": "شورت",
+    "ipa": "/ʃɔːts/",
+    "example": "blue shorts",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "magazine",
+    "ar_ly": "مجلة",
+    "ipa": "/ˌmæɡəˈziːn/",
+    "example": "reading a magazine",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "juice",
+    "ar_ly": "عصير",
+    "ipa": "/dʒuːs/",
+    "example": "drinking orange juice",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المضارع المستمر",
+    "explain_ar": "is wearing · is playing · is swimming = am/is/are + فعل + ing. نستعملوه للصور: شنو قاعد يصير توا."
+   },
+   {
+    "point": "وصف الصورة",
+    "explain_ar": "This is me on the beach with my brothers and friends. — نبداو بـ This is + المكان + with + الناس."
+   },
+   {
+    "point": "الهدوم والألوان",
+    "explain_ar": "Mustafa is wearing a yellow T-shirt. — wear + اللبسة، واللون قبل الاسم: a yellow T-shirt."
+   }
+  ],
+  "explain": [
+   {
+    "en": "This is me on the beach with my brothers and friends.",
+    "ar_ly": "هذا أنا على الشاطئ مع خوتي وصحابي.",
+    "label_ar": "النص (ص82)"
+   },
+   {
+    "en": "I'm playing football with Ahmed.",
+    "ar_ly": "نلعب كورة مع أحمد.",
+    "label_ar": "النص (ص82)"
+   },
+   {
+    "en": "What are Ali's friends doing?",
+    "ar_ly": "شنو قاعدين يديرو صحاب علي؟",
+    "label_ar": "تعليمة التمرين (ص82)"
+   },
+   {
+    "en": "Mustafa is wearing a yellow T-shirt.",
+    "ar_ly": "مصطفى لابس تي شيرت أصفر.",
+    "label_ar": "فقاعة المثال (ص82)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 82,
+    "instruction": "Read about Ali.",
+    "answers_ar": "نص قصير مطبوع: علي يتفرّج على صوره ويقول «This is me on the beach with my brothers and friends. I'm playing football with Ahmed.»",
+    "why_ar": "نص قصير: علي يتفرّج على صوره ويوصفها. علاش الحاضر المستمر؟ لأن الصورة توري لحظة، فنوصفوها بـ is playing.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 82,
+    "instruction": "What are Ali's friends doing? Talk about the photograph.",
+    "answers_ar": "تدريب حرّ بالنموذج: Two boys are playing football. · A man is swimming in the sea. · A girl is sitting on the sand and drinking orange juice. · A woman is sitting next to her and reading a magazine.",
+    "why_ar": "نوصفو الصورة: Two boys are playing football. علاش are؟ لأن two boys جمع ← are + ing.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 82,
+    "instruction": "Cover the text. Talk about what clothes the boys are wearing in the picture.",
+    "answers_ar": "Mustafa is wearing a yellow T-shirt and blue shorts. · The other boy is wearing a white T-shirt with a purple top and purple trousers.",
+    "why_ar": "نوصفو الهدوم: Mustafa is wearing a yellow T-shirt. علاش is wearing؟ لأن اللبس في اللحظة، وزي ما خذينا في 5.2.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 78,
+    "lesson_code": "10.6",
+    "instruction": "Look back at Exercise B in the last lesson. Ask and answer questions about Fatima.",
+    "answers_ar": "What happened when Fatima was three? — Her sister was born. · When she was four? — She moved to a flat. · When she was six? — Her youngest brother was born, and she started school. · When she was seven? — She moved to this house. · When she was nine? — She got her first camera.",
+    "why_ar": "نسألو على فاطمة: What happened when Fatima was three? علاش was؟ لأن السؤال على الماضي، والعمر ياخذ was.",
+    "audio_needed": false,
+    "verify_note_ar": "مبني على أعمار 10.5 WB B، وهي مؤكدة من التابسكريبت: كتاب الواجب — Tapescript، Cassette section 55، ص89."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 79,
+    "lesson_code": "10.6",
+    "instruction": "Now write about your life.",
+    "answers_ar": "نموذج: When I was two, my family moved to a new house. I started school when I was six. When I was eight, I got a bike. When I was ten, I fell off my bike and hurt my leg.",
+    "why_ar": "نكتبو على حياتنا: When I was two, my family moved to a new house. علاش moved؟ لأن الحدث صار في الماضي.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l6-img1",
+    "path": "prep1/u10/images/prep1-u10-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — علي يتفرّج على صوره: This is me on the beach… (كتاب الحصة ص82)",
+    "w": 800,
+    "h": 880,
+    "bytes": 93900
+   },
+   {
+    "id": "prep1-u10-l6-cb-b",
+    "path": "prep1/u10/images/prep1-u10-l6-cb-b.jpg",
+    "caption_ar": "تمرين B — الصورة: واش يديرو صحاب علي؟ (كتاب الحصة ص82)",
+    "w": 800,
+    "h": 851,
+    "bytes": 93805
+   },
+   {
+    "id": "prep1-u10-l6-img2",
+    "path": "prep1/u10/images/prep1-u10-l6-cb-c.jpg",
+    "caption_ar": "تمرين C — نتكلّمو على هدوم الولاد في الصورة (كتاب الحصة ص82)",
+    "w": 800,
+    "h": 942,
+    "bytes": 84250
+   },
+   {
+    "id": "prep1-u10-l6-img3",
+    "path": "prep1/u10/images/prep1-u10-l6-wb-a.jpg",
+    "caption_ar": "تمرين 10.6 A — نسألو ونجاوبو على فاطمة (كتاب الواجب ص78)",
+    "w": 800,
+    "h": 494,
+    "bytes": 29046
+   },
+   {
+    "id": "prep1-u10-l6-img4",
+    "path": "prep1/u10/images/prep1-u10-l6-wb-b.jpg",
+    "caption_ar": "تمرين 10.6 B — نكتبو على حياتنا (كتاب الواجب ص79)",
+    "w": 800,
+    "h": 920,
+    "bytes": 19277
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Mustafa ___ a yellow T-shirt.",
+    "options": "is wearing|wear|wears",
+    "answer": "is wearing",
+    "why_ar": "في وصف الصورة نستعملو المضارع المستمر."
+   },
+   {
+    "q_en": "This is me ___ the beach.",
+    "options": "on|in|at",
+    "answer": "on",
+    "why_ar": "on the beach = على الشاطئ."
+   },
+   {
+    "q_en": "He is ___ in the sea.",
+    "options": "swim|swimming|swims",
+    "answer": "swimming",
+    "why_ar": "بعد is الفعل ياخد ing."
+   },
+   {
+    "q_en": "___ happened when Fatima was three?",
+    "options": "What|Where|Who",
+    "answer": "What",
+    "why_ar": "نسألو على الحدث بـ What happened."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.6 CB B/C — تدريب حرّ على الصورة، والجواب نموذج مش جواب وحيد.",
+    "10.6 WB B — كتابة حرّة على حياة الطالب."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص82 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص78 و79."
+  ],
+  "lesson_id": "prep1-u10-l6"
+ }
+}

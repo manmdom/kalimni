@@ -1,0 +1,342 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.7 (Eid Alfitr). المصدر: كتاب الحصة 26، وكتاب الواجب 24. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l7",
+  "order": 7,
+  "code": "2.7",
+  "title_en": "Eid Alfitr",
+  "title_ar": "عيد الفطر",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 26,
+    "pdf_page": 27,
+    "page_range_ar": "26"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 24,
+    "pdf_page": 25,
+    "page_range_ar": "24"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص26 = PDF 27، ص27 = PDF 28؛ الواجب ص24 = PDF 25، ص25 = PDF 26، ص26 = PDF 27، ص27 = PDF 28."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمع حوار بين سايمون وأبو ياسر على عيد الفطر ويفهم الفكرة العامة",
+   "يستنتج معنى الكلمات من السياق: festival, fast, dawn, dusk, sunset, pray",
+   "يحكي على عيد الفطر لإنجليزي بجمل مرتّبة وواضحة",
+   "يكتب فقرتين: وحدة تشرح العيد ووحدة تحكي على آخر عيد عنده"
+  ],
+  "vocabulary": [
+   {
+    "en": "festival",
+    "ar_ly": "عيد / مهرجان",
+    "ipa": "/ˈfestɪvl/",
+    "example": "Eid Alfitr is a festival at the end of Ramadan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fast",
+    "ar_ly": "يصوم",
+    "ipa": "/fɑːst/",
+    "example": "Muslims fast from dawn to dusk.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dawn",
+    "ar_ly": "الفجر / وقت ما تطلع الشمس",
+    "ipa": "/dɔːn/",
+    "example": "We fast from dawn when the sun rises.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dusk",
+    "ar_ly": "المغرب / وقت ما تغيب الشمس",
+    "ipa": "/dʌsk/",
+    "example": "We fast until dusk when the sun sets.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sunset",
+    "ar_ly": "غروب الشمس",
+    "ipa": "/ˈsʌnset/",
+    "example": "We break our fast after sunset.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sunrise",
+    "ar_ly": "شروق الشمس",
+    "ipa": "/ˈsʌnraɪz/",
+    "example": "We start fasting at sunrise.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "break our fast",
+    "ar_ly": "نفطرو",
+    "ipa": "/breɪk aʊə fɑːst/",
+    "example": "We break our fast after sunset.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pray",
+    "ar_ly": "نصلّيو",
+    "ipa": "/preɪ/",
+    "example": "First we pray.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take place",
+    "ar_ly": "يصير / يتدار",
+    "ipa": "/teɪk pleɪs/",
+    "example": "It takes place at the end of Ramadan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "relatives",
+    "ar_ly": "الأقارب",
+    "ipa": "/ˈrelətɪvz/",
+    "example": "We visit friends and our relatives.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "poor",
+    "ar_ly": "فقير / مسكين",
+    "ipa": "/pɔː/",
+    "example": "We give money or presents to poor people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Ramadan",
+    "ar_ly": "رمضان",
+    "ipa": "/ˌræməˈdɑːn/",
+    "example": "Do you know about the holy month of Ramadan?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Muslim",
+    "ar_ly": "مسلم",
+    "ipa": "/ˈmʊzlɪm/",
+    "example": "All Muslims are happy to fast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Eid mubarak",
+    "ar_ly": "عيد مبارك",
+    "ipa": "/iːd ˈmʊbɑːræk/",
+    "example": "We say 'Eid mubarak'.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "حروف الجر الزمنية: at / in / from … to / until",
+    "explain_ar": "at the end of Ramadan (في آخر رمضان)، at the beginning of the day، in the daytime (في النهار)، from dawn to dusk (من الفجر للمغرب)، until dusk (لحد المغرب)، after sunset (بعد الغروب)."
+   },
+   {
+    "point": "المضارع البسيط للحقائق والعادات",
+    "explain_ar": "نتكلمو على حاجة دايماً تصير: Muslims fast. We break our fast after sunset. We usually go out and give money to poor people. الفعل ياخذ s مع he/she/it: he fasts."
+   },
+   {
+    "point": "How do you do? — تحية رسمية",
+    "explain_ar": "How do you do? تحية رسمية أول مرة نتقابلو، والجواب نفس العبارة: How do you do? وهي مختلفة على How are you? اللي جوابها Fine, thanks."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What's Eid Alfitr? — My father will tell you. Come and meet him. Dad, this is Simon. From England. — How do you do? — How do you do? — Simon wants to know about Eid Alfitr, Dad.",
+    "ar_ly": "سايمون يسأل: شنو عيد الفطر؟ ياسر يقول: بابا يفسّرلك، تعال قابلوا. بابا، هذا سايمون من إنجلترا. الأب: أهلا (How do you do؟). سايمون: أهلا. ياسر: سايمون يبي يعرف على عيد الفطر يا بابا.",
+    "label_ar": "بداية الحوار ص26"
+   },
+   {
+    "en": "Ramadan is the name of the month when Muslims fast. We don't eat or drink anything in the daytime. We fast from dawn when the sun rises until dusk when the sun sets. Even the restaurants are closed. No cafés. Nothing.",
+    "ar_ly": "رمضان هو الشهر اللي يصومو فيه المسلمين. ما ناكلوش ولا نشربو حتى حاجة في النهار. نصومو من الفجر وقت ما تطلع الشمس، للمغرب وقت ما تغيب. حتى المطاعم مسكّرة، ولا قهاوي، ولا حاجة.",
+    "label_ar": "شرح رمضان ص26"
+   },
+   {
+    "en": "Eid Alfitr is a festival at the end of Ramadan. It is when we can break our fast and eat and drink again in the daytime. First, we pray. Then we usually go out and give money or presents to poor people. We visit friends and our relatives. We say 'Eid mubarak'.",
+    "ar_ly": "عيد الفطر عيد في آخر رمضان، وقتها نفطرو ونرجعو ناكلو ونشربو في النهار. أول حاجة نصلّيو، وبعدها عادةً نطلعو ونعطيو فلوس ولا هدايا للفقراء، ونزورو الصحاب والأقارب، ونقولو «عيد مبارك».",
+    "label_ar": "شرح عيد الفطر ص26"
+   },
+   {
+    "en": "But I remember once I was in England during Ramadan. And it was summer when the days are very long in England. We had to fast for a long time – from five o'clock in the morning until half past nine at night.",
+    "ar_ly": "الأب يحكي: مرة كنت في إنجلترا في رمضان، وكان صيف والأيام طويلة هلبا. صمنا وقت طويل: من خمسة الصبح لحد تسعة ونص بالليل. (وهذا يوضّح علاش الصيام يتبدّل وقتو).",
+    "label_ar": "حكاية الأب ص26"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 26,
+    "audio_needed": false,
+    "instruction": "Talk about the pictures. Read aloud and work out what Yassir's father says.",
+    "answers_ar": "الصور اللي فيها كلام ناقص (من كتاب المعلم ص48): الصورة 4: Even the restaurants are closed. No cafés. Nothing. الصورة 5: سؤال سايمون، ومفتاح كتاب المعلم ص48 يقبل الاثنين: Isn't that difficult? ولا Don't you eat at all? (والمقطع 20 فيه الجملتين). الصورة 9: Then we usually go out and give money or presents to poor people. باقي الصور كلامها مطبوع: How do you do? / It's a festival at the end of Ramadan. / What's Ramadan? / In Ramadan, we fast during the day, from dawn to dusk. / We break our fast after sunset. / What's Eid Alfitr? / First we pray. / Eid mubarak!",
+    "verify_note_ar": "الأجوبة من مفتاح كتاب المعلم ص48 (Answers: pictures 4, 5, 9). فقاعة الصورة 5 في كتاب الحصة مطبوعة «…؟» بلا نص، والمفتاح يعطي الجملتين كبديلين.",
+    "why_ar": "الجمل الناقصة من السياق: اللي قبلها واللي بعدها يحددو المعنى. والصوت يأكد، وكتاب المعلم يقبل أكثر من صيغة للسؤال."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 26,
+    "audio_needed": true,
+    "instruction": "Listen and look at the pictures. Work out the meaning of these words: festival, fast, dawn, dusk, break our fast, sunset, pray.",
+    "answers_ar": "festival = عيد / مناسبة تتحتفل كل سنة. fast (v) = يصوم، ما ياكلش ولا يشرب. dawn = الفجر، وقت طلوع الشمس. dusk = المغرب، وقت غياب الشمس. break our fast = نفطرو، نبداو ناكلو من جديد (وbreakfast = فطور، يعني كسر الصيام). sunset = غروب الشمس. pray = يصلّي. والمعاني تنفهم من الصور ومن الحوار قبل ما نترجمو.",
+    "verify_note_ar": "المعاني من كتاب المعلم ص48 (الشرح تحت Answers) ونص المقطع 20. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "why_ar": "كلمات العيد والصيام: festival و fast و dawn و dusk. علاش dawn و dusk؟ لأن الصيام من الفجر للمغرب، والزوز طرفي النهار."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 26,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on page 24 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على صفحة 24.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين A–C ص24، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 24,
+    "lesson_code": "2.7",
+    "audio_needed": true,
+    "instruction": "Write short answers to these questions. Then listen to the conversation again and correct or add to your notes.",
+    "why_ar": "جواب قصير من المحادثة: شنو رمضان؟ شهر يصومو فيه المسلمين من الفجر للمغرب. الجواب من كلام الأب.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "A month when Muslims fast from dawn to dusk.",
+      "why_ar": "من كلام الأب على رمضان."
+     },
+     {
+      "n": 2,
+      "answer": "A festival.",
+      "why_ar": "Eid Alfitr is a festival at the end of Ramadan."
+     },
+     {
+      "n": 3,
+      "answer": "At the end of Ramadan.",
+      "why_ar": "It takes place at the end of Ramadan."
+     },
+     {
+      "n": 4,
+      "answer": "Give money to poor people, visit relatives and friends, give presents, pray.",
+      "why_ar": "First we pray. Then we go out and give money or presents to poor people. We visit friends and our relatives."
+     }
+    ],
+    "verify_note_ar": "الأجوبة المحتملة من كتاب المعلم ص49. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 24,
+    "lesson_code": "2.7",
+    "audio_needed": false,
+    "instruction": "Student A: Imagine you are English. Ask your friend to tell you about Eid Alfitr. Student B: Answer your friend. (Speaking tip: put your ideas in the right order, use words the listener can understand, speak clearly, answer questions.)",
+    "why_ar": "تشرح عيد الفطر لإنجليزي: تبدا بتعريف (It is a festival)، وبعدها الوقت، وبعدها شنو يعملو الناس.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "نموذج شرح من كتاب المعلم ص49: Eid Alfitr is a festival. It takes place at the end of Ramadan. Ramadan is the month when Muslims fast from dawn to dusk. At Eid Alfitr, Muslims give money to the poor and they visit their family and friends.",
+      "why_ar": "الشرح مرتب: شنو هو > وقتاش > شنو يعملو الناس."
+     }
+    ],
+    "verify_note_ar": "نموذج الشرح من كتاب المعلم ص49."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 24,
+    "lesson_code": "2.7",
+    "audio_needed": false,
+    "instruction": "Write to an English friend about Eid Alfitr. Write two paragraphs. Paragraph 1: Explain Eid Alfitr. Paragraph 2: Write about the last Eid (What did you and your family do?).",
+    "why_ar": "إيميل لصاحب إنجليزي: فقرة أولى تعريف العيد، وثانية شنو تعمل انت. والزمن مضارع لأن العيد يتعاود كل سنة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "نموذج من كتاب المعلم ص49–50: Eid Alfitr is a big celebration that happens every year at the end of Ramadan. It lasts for three days. Family and friends eat together after fasting for a month. Everyone gets together to listen to a special prayer and give out food for charity. Last year my two aunts, my uncle and all my cousins came from Benghazi to stay with us for Eid Alfitr. The house was very busy and cheerful. It was fun to celebrate the end of Ramadan together.",
+      "why_ar": "الفقرة الأولى تعريف بالعيد، والثانية حكاية على آخر عيد بالفعل الماضي (came, was, was)."
+     }
+    ],
+    "verify_note_ar": "النموذج من كتاب المعلم ص49 (آخر الصفحة) وص50 (أول الصفحة)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l7-img1",
+    "path": "prep2/u2/images/prep2-u2-l7-cb-eid-pictures.jpg",
+    "caption_ar": "الصور العشر للحديث عن عيد الفطر مع كلام الأب (كتاب الحصة ص26)",
+    "w": 800,
+    "h": 1053,
+    "bytes": 107819
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس حوار سماع (20) وتمارين كلام وكتابة، مافيهش نص قراءة. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "We fast from dawn ___ dusk.",
+    "options": [
+     "to",
+     "at",
+     "in"
+    ],
+    "answer": "to",
+    "why_ar": "from … to … = من … لـ …"
+   },
+   {
+    "q_en": "We break our fast after ___.",
+    "options": [
+     "sunset",
+     "sunrise",
+     "dawn"
+    ],
+    "answer": "sunset",
+    "why_ar": "الفطور يكون بعد غروب الشمس."
+   },
+   {
+    "q_en": "Eid Alfitr is a ___ at the end of Ramadan.",
+    "options": [
+     "festival",
+     "fortnight",
+     "forecast"
+    ],
+    "answer": "festival",
+    "why_ar": "عيد الفطر عيد، والكلمة في الحوار festival."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

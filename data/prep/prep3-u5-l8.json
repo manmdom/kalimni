@@ -1,0 +1,629 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.8 (Bob and Bashir - The Ants) + Round up الوحدة. المصدر: كتاب الحصة ص65–67، كتاب الواجب ص60–62، ومفتاح كتاب المعلّم ص106–108 مع نصّ السماع 34. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l8",
+  "order": 8,
+  "code": "5.8",
+  "title_en": "Bob and Bashir - The Ants",
+  "title_ar": "بوب وبشير — النمل",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "65–67",
+    "pdf_page": "66-68"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "60-62",
+    "pdf_page": "61-63"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. القصة في صفحتين (65 و66)، وRound up الوحدة في ص67. الواجب ثلاث صفحات (60 للقصة، 61 و62 لسماع نادية وسارة وقصة نبيل)."
+  },
+  "objectives_ar": [
+   "يقرا قصة Bob and Bashir - The Ants ويجاوب على أسئلة الفهم",
+   "يعرف مفردات القصة: guide، comfortable، yawn، dusty، stream، rock، ant، anthill، penfriend",
+   "يستعمل had to + مصدر وso did we في الحكاية",
+   "يسمع حوار نادية وسارة ويحكم صح ولا غلط",
+   "يقرا قصة نبيل والكمبيوتر ويجاوب بإجابات قصيرة",
+   "يعاود على الوحدة كاملة: اختصارات القاموس، المبني للمجهول، وآداب التلفون (Round up ص67)"
+  ],
+  "vocabulary": [
+   {
+    "en": "guide",
+    "ar_ly": "مرشد، دليل",
+    "ipa": "/ɡaɪd/",
+    "example": "Jim was our guide.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "comfortable",
+    "ar_ly": "مرتاح، مريّح",
+    "ipa": "/ˈkʌmftəbl/",
+    "example": "It's nearly two hours' drive, so make yourselves comfortable.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "yawn",
+    "ar_ly": "يتناوب، يفتح فمّو من النعاس",
+    "ipa": "/jɔːn/",
+    "example": "I yawned.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dusty",
+    "ar_ly": "مغبّر",
+    "ipa": "/ˈdʌsti/",
+    "example": "The bus stopped at the end of a dusty road.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stream",
+    "ar_ly": "ساقية، جدول ماء",
+    "ipa": "/striːm/",
+    "example": "We crossed streams and climbed over rocks.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rock",
+    "ar_ly": "صخرة، حجرة كبيرة",
+    "ipa": "/rɒk/",
+    "example": "I sat down on a rock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ant",
+    "ar_ly": "نملة",
+    "ipa": "/ænt/",
+    "example": "The ants finished lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "anthill",
+    "ar_ly": "قرية نمل، كومة النمل",
+    "ipa": "/ˈænthɪl/",
+    "example": "You're on an anthill.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "so did we",
+    "ar_ly": "وحتى حنا عملنا كيفهم",
+    "ipa": "/səʊ dɪd wiː/",
+    "example": "The ants finished lunch. So did we.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "penfriend",
+    "ar_ly": "صاحب بالقلم، صديق مراسلة",
+    "ipa": "/ˈpenfrend/",
+    "example": "Helga is Nadia's penfriend in Germany.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "abbreviation",
+    "ar_ly": "اختصار",
+    "ipa": "/əˌbriːviˈeɪʃ(ə)n/",
+    "example": "(n.) is an abbreviation for noun.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "either",
+    "ar_ly": "يا ... يا، ولا ... ولا",
+    "ipa": "/ˈaɪðə ... ɔː/",
+    "example": "Either give me another new computer, or give me my money back.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "had to + مصدر",
+    "explain_ar": "«We had to get up early» — had to تعني «كان لازم»، وبعدها الفعل في المصدر. الماضي من have to."
+   },
+   {
+    "point": "so did we",
+    "explain_ar": "«The ants finished lunch. So did we» — so + الفعل المساعد + الضمير تعني «وحتى حنا». لما تكون الجملة مثبتة. في النفي نقولو neither did we."
+   },
+   {
+    "point": "المضارع التام في الحكاية",
+    "explain_ar": "«Something has bitten me!» — has/have + التصريف الثالث، لأن العضّة صارت توا وأثرها مازال ظاهر."
+   },
+   {
+    "point": "المبني للمجهول (مراجعة)",
+    "explain_ar": "«It was covered with little animals» — was + التصريف الثالث، وما قلناش شكون غطّاها. نفس القاعدة اللي خذيناها في الدرس 5.4."
+   },
+   {
+    "point": "make yourselves comfortable",
+    "explain_ar": "«make yourselves comfortable» — فعل + ضمير انعكاسي (myself، yourself، yourselves). هنا جمع، فاستعملنا yourselves."
+   }
+  ],
+  "explain": [
+   {
+    "en": "'Right, boys. Wake up. It's nearly five o'clock,' Jim Cooper shouted.",
+    "ar_ly": "«يالله يا ولد، فيقوا. قريب الساعة خمسة» صاح جيم كوبر.",
+    "label_ar": "البداية — الرحلة"
+   },
+   {
+    "en": "We had to get up early because today we were going for a walk in the mountains. Jim was our guide.",
+    "ar_ly": "كان لازم نفيقو بكري، حيت اليوم رايحين نمشيو في الجبال. جيم كان المرشد متاعنا.",
+    "label_ar": "علاش فيقوا بكري"
+   },
+   {
+    "en": "We got into the camp bus. 'Right, boys,' said Jim. 'It's nearly two hours' drive, so make yourselves comfortable.'",
+    "ar_ly": "طلعنا في بصّ المخيّم. «يالله يا ولد» قال جيم، «قريب ساعتين طريق، فارتاحوا».",
+    "label_ar": "في البصّ"
+   },
+   {
+    "en": "'Let's sing,' said Hans. 'Let's go back to sleep,' said Bashir. I yawned. Paul, Chuck and Aziz were already asleep.",
+    "ar_ly": "«خلّينا نغنّيو» قال هانس. «خلّينا نرجعو نرقدو» قال بشير. أنا تناوبت. بول وتشاك وعزيز كانوا رقدوا من قبل.",
+    "label_ar": "في الطريق"
+   },
+   {
+    "en": "The bus stopped at the end of a dusty road. 'We're here,' said Jim. 'Everyone out!'",
+    "ar_ly": "البصّ وقف في آخر طريق مغبّر. «وصلنا» قال جيم، «انزلوا كلكم!».",
+    "label_ar": "الوصول"
+   },
+   {
+    "en": "We walked for quite a long time along a path through a forest. We crossed streams and climbed over rocks. We saw flowers and birds of every colour.",
+    "ar_ly": "مشينا وقت طويل في دَرْب وسط غابة. قطعنا سواقي وطلعنا فوق صخور. شفنا ورود وطيور بكل لون.",
+    "label_ar": "المشي في الغابة"
+   },
+   {
+    "en": "'They're beautiful. Really beautiful,' said Bashir. 'I've never seen colours like that,' said Paul. 'I have,' said Aziz. 'Gee,' said Chuck.",
+    "ar_ly": "«شباب حلّو، حلّو بزّاف» قال بشير. «عمري ما شفت ألوان كيما هكي» قال بول. «أنا شفت» قال عزيز. «يا سلااام» قال تشاك.",
+    "label_ar": "جمال الطبيعة"
+   },
+   {
+    "en": "'Right, boys. Time for lunch,' said Rod. Everybody sat down and took out their sandwiches. Cheese and tomato.",
+    "ar_ly": "«يالله يا ولد، وقت الغدا» قال رود. الكل قعدو وخرّجو سندويتشاتهم. جبنة وطماطم. ملاحظة: في الكتاب المطبوع مكتوب said Rod، والمقصود جيم المرشد — غلطة مطبعية في الكتاب. الدليل: تمرين الواجب ص60 رقم 2 (Rod Border was the guide = F).",
+    "label_ar": "وقت الغدا"
+   },
+   {
+    "en": "I sat down on a rock. I picked up a sandwich. It was covered with little animals. 'Ouch!' I screamed. 'Something has bitten me! Ouch! Ouch! Ouch!' More bites.",
+    "ar_ly": "قعدت فوق صخرة. خذيت سندويتش. لقيتو مغطّي بحواييش صغار. «أوووخ!» صرخت. «حاجة عضّتني! أوخ! أوخ! أوخ!» وعضّات زايدة.",
+    "label_ar": "العضّات"
+   },
+   {
+    "en": "'You're on an anthill,' said Bashir. 'Move!' I moved quickly. 'Why me? Why do these things ... ,' I said. '... always happen to me?' said the others.",
+    "ar_ly": "«أنت قاعد فوق قرية نمل» قال بشير، «تحرّك!». تحرّكت بسرعة. «علاش أنا؟ علاش هالحواييش...» قلت. «... تصير دايماً ليا؟» قالوا الباقي.",
+    "label_ar": "قرية النمل"
+   },
+   {
+    "en": "'I didn't know that ants liked cheese and tomato,' said Bashir. The ants finished lunch. So did we. We started climbing.",
+    "ar_ly": "«ما كنتش عارف إن النمل يحبّ الجبنة والطماطم» قال بشير. النمل كمّل الغدا، وحتى حنا كمّلنا. وبدينا نطلعو.",
+    "label_ar": "النهاية"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "65",
+    "audio_needed": false,
+    "instruction": "Do you remember what happened to Bob in the last story?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Open discussion: students retell the last story (Unit 4) in their own words.",
+      "why_ar": "تمرين تذكير قبل القراية: كل واحد يعاود يحكي حكاية بوب في الوحدة 4 بكلماتو. ما فيهوش جواب واحد.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين نقاش شفوي بلا جواب مطبوع في كتاب المعلّم ص106؛ القصة السابقة في الوحدة 4.",
+    "why_ar": "المطلوب: تتذكّر حكاية بوب اللي قبل. تمرين تذكير، وكل واحد يحكي بكلماتو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "65",
+    "audio_needed": true,
+    "instruction": "Listen and read the story then answer the questions. 1 Where were the boys going? 2 How do you know Bob was still tired? 3 What did Bob sit on?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "for a walk in the mountains",
+      "why_ar": "«today we were going for a walk in the mountains» (كتاب الحصة ص65، والجواب في كتاب المعلّم ص106)."
+     },
+     {
+      "n": 2,
+      "answer": "He yawned.",
+      "why_ar": "«I yawned» مكتوبة في النص وفي التعليق تحت الصورة «Bob yawned. Paul was asleep»، وبعدها قال «Let's go back to sleep» (ص65)."
+     },
+     {
+      "n": 3,
+      "answer": "an anthill",
+      "why_ar": "«You're on an anthill» — قعد فوق قرية نمل فوق الصخرة (ص66)."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الثلاثة في كتاب المعلّم ص106؛ النص كامل في كتاب الحصة ص65–66.",
+    "why_ar": "المطلوب: تسمع وتقرا الحكاية وتجاوب. الطريقة: نقرا السؤال ونقلّبو على الجملة في الحكاية."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "66",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 60, 61 and 62 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to D on pages 60, 61 and 62.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص60 و61 و62. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص60 و61 و62."
+   },
+   {
+    "exercise": "A",
+    "printed_page": "67",
+    "audio_needed": false,
+    "label_ar": "Round up الوحدة",
+    "instruction": "Round up. Here are some of the things you practised in Unit 5. Discuss each item with a partner. Take it in turns to give another example. Now you can: use the abbreviations in a dictionary entry; do you remember what these grammatical abbreviations mean? (v.) (n.) (adj.) (adv.) (prep.) (pron.) (conj.); form and use the passive: a Present passive is/are + past participle, b Past passive was/were + past participle, c Present passive with can: can + be + past participle; make telephone calls properly: always say who you are, say why you are calling, speak slowly and clearly; the other person can ask: Can you spell that, please? I'm sorry. Could you repeat that, please?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "(v.) verb, (n.) noun, (adj.) adjective, (adv.) adverb, (prep.) preposition, (pron.) pronoun, (conj.) conjunction.",
+      "why_ar": "اختصارات القاموس من درس 5.3: (v.) فعل، (n.) اسم، (adj.) صفة، (adv.) حال، (prep.) حرف جر، (pron.) ضمير، (conj.) حرف ربط."
+     },
+     {
+      "n": 2,
+      "answer": "Present passive example: Rice is grown in many parts of China.",
+      "why_ar": "المبني للمجهول في المضارع: is/are + التصريف الثالث. Rice is grown يعني الرز يزرعوه الناس."
+     },
+     {
+      "n": 3,
+      "answer": "Past passive example: The radio was invented by Marconi.",
+      "why_ar": "المبني للمجهول في الماضي: was/were + التصريف الثالث، والفاعل يجي في الآخر بـby."
+     },
+     {
+      "n": 4,
+      "answer": "Present passive with can example: Many famous buildings can be seen in India.",
+      "why_ar": "can + be + التصريف الثالث: can be seen يعني ممكن يتشاف، وهذا للمقدرة."
+     },
+     {
+      "n": 5,
+      "answer": "Telephone example: Layla Ahmed here. I'm calling about tomorrow's flight to Bahrain.",
+      "why_ar": "مكالمة تلفون: نعرّف بروحنا (Layla Ahmed here) ونقولو علاش نتصّلوا (I'm calling about...)."
+     },
+     {
+      "n": 6,
+      "answer": "Example of asking the other person: I'm sorry. Could you repeat that, please? / Can you spell that, please?",
+      "why_ar": "عبارات اللي يستنّى: Could you repeat that? وCould you spell that? باش ما يغلطش في الاسم ولا الرقم.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "Round up ص67 تمرين نقاش زوجي؛ كتاب المعلّم ص108 يعطي أمثلة المبني للمجهول (Rice is grown... / Many famous buildings can be seen...). باقي البنود الطلبة يعطيو أمثلة من عندهم.",
+    "why_ar": "التمرين مراجعة الوحدة: اختصارات القاموس، المبني للمجهول، ومكالمة التلفون. المطلوب مثال على كل بند."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "60",
+    "lesson_code": "5.8",
+    "audio_needed": false,
+    "instruction": "Read the story on pages 65 and 66 of your Course Book and complete the information sheet below. 1 Title 2 Characters 3 What is it about? 4 Why I liked/didn't like the story 5 New words",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bob and Bashir - The Ants",
+      "why_ar": "العنوان مطبوع فوق القصة في ص65: Bob and Bashir – The Ants."
+     },
+     {
+      "n": 2,
+      "answer": "Bob, Bashir, Jim Cooper (the guide), Hans, Paul, Chuck, Aziz",
+      "why_ar": "كل الأسماء اللي تكلّمو في القصة: بوب، بشير، جيم كوبر (المرشد)، هانز، بول، تشاك، عزيز."
+     },
+     {
+      "n": 3,
+      "answer": "Example: The boys go for a walk in the mountains. At lunch Bob sits on an anthill and the ants bite him.",
+      "why_ar": "الملخّص: الولاد مشاو يتمشّو في الجبال، وبوب قعد على قرية نمل والنمل عضّه."
+     },
+     {
+      "n": 4,
+      "answer": "Example: I liked the story because it is funny when the ants bite Bob and the other boys laugh.",
+      "why_ar": "رأي شخصي: المهم تقول علاش عجبتك، وهذا مثال.",
+      "answer_type": "example"
+     },
+     {
+      "n": 5,
+      "answer": "Example: guide, dusty, stream, rock, yawn, anthill",
+      "why_ar": "كلمات جديدة من القصة: guide, dusty, stream, rock, yawn, anthill.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "ورقة معلومات مفتوحة؛ كتاب المعلّم ص106 يعطي نموذج للأجوبة (العنوان والشخصيات والملخّص).",
+    "why_ar": "المطلوب: تعبّي ورقة معلومات على الحكاية. الطريقة: العنوان، الشخصيات، الملخّص، رأيك، والكلمات الجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "60",
+    "lesson_code": "5.8",
+    "audio_needed": false,
+    "instruction": "Are the sentences true (T) or false (F)? 1 The boys had to wake up before five o'clock. 2 Rod Border was the guide. 3 Everyone sang on the bus. 4 Everyone had cheese and tomato sandwiches for breakfast. 5 Bob was bitten by ants. 6 Bob never complains when bad things happen to him. 7 The other boys find it funny when bad things happen to Bob.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "T",
+      "why_ar": "T: «It's nearly five o'clock»: لازموا يفيقو بكري."
+     },
+     {
+      "n": 2,
+      "answer": "F",
+      "why_ar": "F: المرشد هو جيم كوبر، موش رود بورد."
+     },
+     {
+      "n": 3,
+      "answer": "F",
+      "why_ar": "F: هانز قال «Let's sing» لكن بشير ما حبّش."
+     },
+     {
+      "n": 4,
+      "answer": "F",
+      "why_ar": "F: السندويتشات جبنة وطماطم، موش دجاج."
+     },
+     {
+      "n": 5,
+      "answer": "T",
+      "why_ar": "T: «Something has bitten me!»: حاجة عضّتو، وهو النمل."
+     },
+     {
+      "n": 6,
+      "answer": "F",
+      "why_ar": "F: هو يشكي دايماً «Why me?» بس ما قالش إنو ما يحبّش الجبال."
+     },
+     {
+      "n": 7,
+      "answer": "T",
+      "why_ar": "T: الباقي كمّلو الجملة متاعو يضحكو، وهذا يبان في النص."
+     }
+    ],
+    "verify_note_ar": "الأجوبة السبعة مطبوعة في كتاب المعلّم ص106: 1 T 2 F 3 F 4 F 5 T 6 F 7 T.",
+    "why_ar": "المطلوب: تحكم T ولا F. الطريقة: نقرا الجملة ونقارنوها بالحكاية."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "61",
+    "lesson_code": "5.8",
+    "audio_needed": true,
+    "instruction": "Read the sentences. Then listen to Nadia and Sarah and write true (T) or false (F). 1 Nadia is going to a restaurant. 2 She wants to browse the internet. 3 A telephone call is cheaper than an email. 4 Nadia has a penfriend in Germany. 5 Nadia will meet Helga in the holiday. 6 Nadia and Helga have met before.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "F",
+      "why_ar": "F: نادية رايحة لمقهى الأنترنت باش تبعت إيميل، موش للعب."
+     },
+     {
+      "n": 2,
+      "answer": "F",
+      "why_ar": "F: هي رايحة تبعت إيميل لصاحبتها، والدليل النص."
+     },
+     {
+      "n": 3,
+      "answer": "F",
+      "why_ar": "F: الإيميل أرخص من مكالمة التلفون، والنص يقول العكس."
+     },
+     {
+      "n": 4,
+      "answer": "T",
+      "why_ar": "T: هيلغا صاحبة نادية تعرّفت عليها بالقلم (pen friend)."
+     },
+     {
+      "n": 5,
+      "answer": "T",
+      "why_ar": "T: نادية باش تقابل هيلغا في العطلة."
+     },
+     {
+      "n": 6,
+      "answer": "F",
+      "why_ar": "F: عمرهم ما تقابلو، يتعرفو غير بالكتابة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة في كتاب المعلّم ص108: 1 F 2 F 3 F 4 T 5 T 6 F، ونص السماع 34 كامل في نفس الصفحة.",
+    "why_ar": "المطلوب: تسمع نادية وسارة وتحكم T ولا F. الطريقة: نسمعو التفاصيل ونقارنو."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "61–62",
+    "lesson_code": "5.8",
+    "audio_needed": false,
+    "instruction": "Read this story and answer the questions. Write short answers. (Story: Nabeel decided to buy a computer...)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "to send emails and use social networking sites",
+      "why_ar": "«He wanted to send emails and use social networking sites»: هذا اللي كان يبي يدير بيه الكمبيوتر."
+     },
+     {
+      "n": 2,
+      "answer": "an hour",
+      "why_ar": "«They spent an hour looking...»: قعدو ساعة كاملة يقلّبو."
+     },
+     {
+      "n": 3,
+      "answer": "it didn't work",
+      "why_ar": "«He took it home and switched it on»: ما خدمش، فالمشكلة في الجهاز."
+     },
+     {
+      "n": 4,
+      "answer": "not pleased",
+      "why_ar": "«Nabeel was not pleased»: ما عجبوش الحال."
+     },
+     {
+      "n": 5,
+      "answer": "no",
+      "why_ar": "المساعد قال «I'm sorry. There...»: ما عندهمش حل، فالجواب no."
+     },
+     {
+      "n": 6,
+      "answer": "another new computer, or give me my money back.",
+      "why_ar": "«Either give me another new... or give me my money back»: يبي جهاز جديد ولا فلوسو."
+     },
+     {
+      "n": 7,
+      "answer": "a new computer",
+      "why_ar": "«He tried the new computer a...»: في الآخر خذا جهاز جديد."
+     }
+    ],
+    "verify_note_ar": "الأجوبة السبعة مطبوعة في كتاب المعلّم ص108 (1 to send emails and use social networking sites، 2 an hour، 3 it didn't work، 4 not pleased، 5 no، 6 another new computer or give me my money back، 7 a new computer).",
+    "why_ar": "المطلوب: تقرا حكاية وتجاوب بأجوبة قصيرة. الطريقة: نقرا السؤال ونقلّبو على الجملة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l8-img1",
+    "path": "prep3/u5/images/prep3-u5-l8-img1.jpg",
+    "caption_ar": "صفحة 65 من كتاب الحصة: تمرين A، وبداية قصة Bob and Bashir مع أسئلة الفهم الثلاثة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 107769
+   },
+   {
+    "id": "prep3-u5-l8-img2",
+    "path": "prep3/u5/images/prep3-u5-l8-img2.jpg",
+    "caption_ar": "صفحة 66 من كتاب الحصة: تكملة القصة، قرية النمل، وتمرين C",
+    "w": 800,
+    "h": 1070,
+    "bytes": 82685
+   },
+   {
+    "id": "prep3-u5-l8-img3",
+    "path": "prep3/u5/images/prep3-u5-l8-img3.jpg",
+    "caption_ar": "صفحة 67 من كتاب الحصة: Round up الوحدة 5 — اختصارات القاموس، المبني للمجهول، وآداب التلفون",
+    "w": 800,
+    "h": 1070,
+    "bytes": 84344
+   },
+   {
+    "id": "prep3-u5-l8-img4",
+    "path": "prep3/u5/images/prep3-u5-l8-img4.jpg",
+    "caption_ar": "صفحة 60 من كتاب الواجب: ورقة معلومات القصة وتمرين B صح/غلط",
+    "w": 800,
+    "h": 1070,
+    "bytes": 61012
+   },
+   {
+    "id": "prep3-u5-l8-img5",
+    "path": "prep3/u5/images/prep3-u5-l8-img5.jpg",
+    "caption_ar": "صفحة 61 من كتاب الواجب: تمرين C سماع نادية وسارة، وتمرين D قصة نبيل",
+    "w": 800,
+    "h": 1070,
+    "bytes": 94680
+   },
+   {
+    "id": "prep3-u5-l8-img6",
+    "path": "prep3/u5/images/prep3-u5-l8-img6.jpg",
+    "caption_ar": "صفحة 62 من كتاب الواجب: أسئلة تمرين D السبعة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 34770
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "65-66",
+   "note_ar": "نص القراية هو قصة Bob and Bashir - The Ants كاملة (ص65–66). والصوت المطلوب: mp3 للقصة، والسماع 34 (نادية وسارة).",
+   "method_ar": "mp3 للقصة + mp3 للسماع 34، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Bob and Bashir - The Ants",
+    "'Right, boys. Wake up. It's nearly five o'clock,' Jim Cooper shouted.",
+    "We had to get up early because today we were going for a walk in the mountains. Jim was our guide.",
+    "We got into the camp bus. 'Right, boys,' said Jim. 'It's nearly two hours' drive, so make yourselves comfortable.'",
+    "'Let's sing,' said Hans. 'Let's go back to sleep,' said Bashir. I yawned. Paul, Chuck and Aziz were already asleep.",
+    "The bus stopped at the end of a dusty road. 'We're here,' said Jim. 'Everyone out!'",
+    "We walked for quite a long time along a path through a forest. We crossed streams and climbed over rocks. We saw flowers and birds of every colour.",
+    "'They're beautiful. Really beautiful,' said Bashir. 'I've never seen colours like that,' said Paul. 'I have,' said Aziz. 'Gee,' said Chuck.",
+    "'Right, boys. Time for lunch,' said Rod. Everybody sat down and took out their sandwiches. Cheese and tomato.",
+    "I sat down on a rock. I picked up a sandwich. It was covered with little animals. 'Ouch!' I screamed. 'Something has bitten me! Ouch! Ouch! Ouch!' More bites.",
+    "'You're on an anthill,' said Bashir. 'Move!' I moved quickly. 'Why me? Why do these things ... ,' I said. '... always happen to me?' said the others.",
+    "'I didn't know that ants liked cheese and tomato,' said Bashir. The ants finished lunch. So did we. We started climbing."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Who was the guide?",
+    "options": [
+     "Jim Cooper",
+     "Rod Border",
+     "Bashir"
+    ],
+    "answer": "Jim Cooper",
+    "why_ar": "«Jim was our guide» (ص65، كتاب المعلّم ص106)."
+   },
+   {
+    "q_en": "Why did Bob scream at lunch?",
+    "options": [
+     "Ants bit him.",
+     "He lost his sandwich.",
+     "He saw a snake."
+    ],
+    "answer": "Ants bit him.",
+    "why_ar": "قعد فوق قرية نمل والعضّات بدت (ص66)."
+   },
+   {
+    "q_en": "What is an anthill?",
+    "options": [
+     "a home for ants",
+     "a kind of sandwich",
+     "a mountain road"
+    ],
+    "answer": "a home for ants",
+    "why_ar": "قرية النمل — التعليق تحت الصورة في ص66."
+   },
+   {
+    "q_en": "What did Nabeel want the computer for?",
+    "options": [
+     "to send emails and use social networking sites",
+     "to play games",
+     "to write a book"
+    ],
+    "answer": "to send emails and use social networking sites",
+    "why_ar": "أول سطرين من قصة نبيل ص61 (كتاب المعلّم ص108)."
+   },
+   {
+    "q_en": "(conj.) is the abbreviation for ...",
+    "options": [
+     "conjunction",
+     "correction",
+     "connection"
+    ],
+    "answer": "conjunction",
+    "why_ar": "اختصارات القاموس في Round up ص67."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "صفحة 66 فيها «said Rod» بينما المرشد في ص65 هو Jim Cooper؛ كتبناها كيما هي في المصدر وما صحّحناهاش.",
+    "نص السماع 34 وقصة نبيل مأخوذين من كتاب المعلّم والواجب، والصوت نفسه ما سمعناهش.",
+    "Round up تمرين نقاش؛ الأمثلة اللي عندنا من كتاب المعلّم ص108 فقط.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من القصة ومن Round up ص67.",
+   "ملخّص القصة في explain مقسّم على أحداثها بالترتيب باش الطالب يتبع.",
+   "أمثلة المفردات من نص القصة ومن قصة نبيل."
+  ]
+ }
+}

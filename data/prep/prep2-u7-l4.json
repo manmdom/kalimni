@@ -1,0 +1,387 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.4 (Going Fishing). المصدر: كتاب الحصة 79، وكتاب الواجب 78. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l4",
+  "order": 4,
+  "code": "7.4",
+  "title_en": "Going Fishing",
+  "title_ar": "نمشيو نصيدو",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 79,
+    "pdf_page": 80,
+    "page_range_ar": "79"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 78,
+    "pdf_page": 79,
+    "page_range_ar": "78"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "التلميذ يقرا محادثة في محل عدّة الصيد ويفهم الفكرة العامة.",
+   "يستخرج تفاصيل: علاش يبغيو يكريو قارب، شنو يقدر يصير، شنو يحتاجو، وقداش يخلصو.",
+   "يفهم مفردات جديدة: hire, sink, life jacket, compass, oars, motor, row, get lost.",
+   "يفهم الجملة الشرطية من النوع الأول: If + مضارع، will + مصدر.",
+   "يصنع جمل شرطية من كلمات معطاة بلا ما يرجع للنص.",
+   "يستعمل الجمل الشرطية في كلامه على المخاطر في الصيد والبحر."
+  ],
+  "vocabulary": [
+   {
+    "en": "hire",
+    "ar_ly": "يكري (ياخذ حاجة بفلوس لمدة وبعدها يرجّعها)",
+    "ipa": "/ˈhaɪə(r)/",
+    "example": "We'd like to hire a boat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boat",
+    "ar_ly": "قارب / فلوكة",
+    "ipa": "/bəʊt/",
+    "example": "The boat is near the beach.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sink",
+    "ar_ly": "يغرق / يهبط تحت الما",
+    "ipa": "/sɪŋk/",
+    "example": "What will you do if the boat sinks?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "life jacket",
+    "ar_ly": "سترة نجاة (اللي تخلّيك تعوم)",
+    "ipa": "/ˈlaɪf dʒækɪt/",
+    "example": "You'll need these life jackets.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "compass",
+    "ar_ly": "بوصلة (بها تعرف الاتجاهات)",
+    "ipa": "/ˈkʌmpəs/",
+    "example": "If we get lost, we'll use a compass.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "oars",
+    "ar_ly": "مجاذيف (أخشاب الجديف)",
+    "ipa": "/ɔːz/",
+    "example": "We'll row with the oars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "motor",
+    "ar_ly": "ماتور / محرّك",
+    "ipa": "/ˈməʊtə(r)/",
+    "example": "What will you do if the motor stops?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "row",
+    "ar_ly": "يجدّف",
+    "ipa": "/rəʊ/",
+    "example": "If the motor stops, we'll row.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "get lost",
+    "ar_ly": "يتيه / يضيع الطريق",
+    "ipa": "/ˌɡet ˈlɒst/",
+    "example": "If we get lost, we'll use a compass.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dangerous",
+    "ar_ly": "خطر / خطير",
+    "ipa": "/ˈdeɪndʒərəs/",
+    "example": "Fishing is dangerous.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "free",
+    "ar_ly": "بلاش / بلا فلوس",
+    "ipa": "/friː/",
+    "example": "I'll give you everything free.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "everything",
+    "ar_ly": "كل شي / الحوايج الكل",
+    "ipa": "/ˈevriθɪŋ/",
+    "example": "Have you got everything?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الجملة الشرطية من النوع الأول (First conditional)",
+    "explain_ar": "الجملة عندها زوز أجزاء: شرط (if clause) ونتيجة (result clause). القاعدة: If + الفعل في المضارع البسيط، والنتيجة will + الفعل الأساسي. مثال من المحادثة: If the boat sinks, we will swim. معناها: إذا صار كذا، ح يصير كذا. النتيجة ما تكونش في المضارع ولا في الماضي."
+   },
+   {
+    "point": "ترتيب الجملة والفواصل",
+    "explain_ar": "إذا بدينا بالشرط، نحطّو فاصلة (,) قبل النتيجة: If we get lost, we'll use a compass. وإذا بدينا بالنتيجة، ما نحطّوش فاصلة: We'll use a compass if we get lost. المعنى واحد، غير الترتيب."
+   },
+   {
+    "point": "الاختصار will / 'll",
+    "explain_ar": "في الكلام العادي نستعملو 'll: we'll, you'll, I'll, they'll. في الكتابة الرسمية نكتبو will كاملة. الزوز صحيحين: we will swim = we'll swim. ونفيها won't: If we don't hurry, we won't catch the bus."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Going Fishing",
+    "ar_ly": "الدرس محادثة بين مازن صاحب محل عدّة الصيد في طبرق، وخالد وأحمد اللي يبغيو يمشيو يصيدو. المحل يبيع ويكري كل شي يحتاجه الصياد. الصغار يبغيو يكريو قارب، ومازن ينبّههم إن الصيد خطر ويسألهم شنو ح يعملو إذا غرق القارب ولا تيهو ولا وقف الماتور. في الأخير يفرحهم: إذا خذوه معاه في الصيد، يعطيهم كل شي بلاش."
+   },
+   {
+    "label_ar": "المخاطر الثلاثة في المحادثة",
+    "en": "Three dangers",
+    "ar_ly": "مازن يسأل على ثلاث حالات خطر: 1 إذا غرق القارب (if the boat sinks) > يعومو (we'll swim) ويحتاجو سترات النجاة (life jackets). 2 إذا تيهو (if we get lost) > يستعملو البوصلة (a compass). 3 إذا وقف الماتور (if the motor stops) > يجدّفو بالمجاذيف (we'll row). كل جواب بنفس القاعدة: If + مضارع، will + فعل."
+   },
+   {
+    "label_ar": "المفردات الجديدة",
+    "en": "New words",
+    "ar_ly": "hire = يكري (مش يشري). sink = يغرق. life jacket = سترة نجاة. compass = بوصلة. oars = مجاذيف. motor = ماتور. row = يجدّف. get lost = يتيه. free = بلاش. كلمة hire مهمة خاطر مازن يكري القوارب، مش يبيعهم — وهذا هو سؤال التمرين الأول في كتاب الواجب."
+   },
+   {
+    "label_ar": "كيفاش نبنيو الجملة الشرطية",
+    "en": "Building the sentence",
+    "ar_ly": "خُذ الفعل في الشرط وحطّه في المضارع البسيط (sinks, get, stops)، وخُذ النتيجة وحطّ قبلها will (we'll swim, we'll use, we'll row). ما تقولش «If the boat will sink» ولا «we swim tomorrow». وإذا بديت بالشرط حطّ فاصلة، وإذا بديت بالنتيجة لا."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 79,
+    "instruction": "Listen and read. (Track 41)",
+    "answers_ar": [
+     "النص التمهيدي: Mazin has a shop near the sea in Tobruk. When people want to go fishing, they can buy or hire everything they need in his shop. Khalid and Ahmad are going fishing. They are in Mazin's shop.",
+     "الحوار يبدا: «Hi, Mazin! We'd like to hire a boat.» / «OK. But fishing is dangerous. Have you got everything?» / «I think so.»",
+     "المحادثة كلها موجودة في الصورة المرفقة (l4_cb_dialogue) — التلميذ يقراها بصوت عالي بعد ما يسمع المقطع."
+    ],
+    "audio_needed": true,
+    "audio_track": "41",
+    "verify_note_ar": "المقطع الرسمي رقم 41. كتاب المعلم ص128 يقول: Track 41 is the text on page 79 of the Course Book — يعني المقطع يقرا نفس المحادثة، ما فيهوش كلام زايد.",
+    "why_ar": "نص تمهيدي مش تمرين: يقدّم المكان (دكان مازن في طبرق) والأشخاص. والمطلوب تفهم السياق قبل المحادثة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 79,
+    "instruction": "Read the conversation aloud. Then answer the questions.",
+    "answers_ar": [
+     "1. What do Khalid and Ahmad want to do at the shop? — They want to hire a boat. (يبغيو يكريو قارب، مش يشروه)",
+     "2. What will the boys use if they get lost? — They will use a compass. (إذا تيهو يستعملو البوصلة)",
+     "3. How much do the boys pay Mazin? — Nothing. He gives them everything free. (ما يخلصوش شي — مازن يعطيهم كل شي بلاش خاطر ياخذهم معاه في الصيد)"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة الثلاثة من كتاب المعلم ص128: Hire a boat / A compass / Nothing.",
+    "why_ar": "كل جواب من المحادثة: hire معناها يكري مش يشري، و compass الأداة اللي تستعمل إذا تاهو. دوّر على الكلمة المفتاحية."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 79,
+    "instruction": "Now try to make other conditional sentences.",
+    "answers_ar": [
+     "نشاط إنتاج: التلميذ يصنع جمل شرطية جديدة بنفس القاعدة. نماذج ممكنة: If it rains, we'll stay at home. / If I finish my homework, I'll watch TV. / If you don't wear a life jacket, you'll be in danger. / If we leave early, we'll arrive before dark."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "نشاط مفتوح ما فيهوش جواب رسمي. النماذج من عندنا بنفس القاعدة اللي في الصندوق.",
+    "why_ar": "القاعدة: If + مضارع، والجواب بـ will + مصدر. والشرط على حاجة ممكنة في المستقبل، مش على الماضي."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 79,
+    "instruction": "Now do Exercises A and B on page 78 of the Workbook.",
+    "answers_ar": [
+     "إحالة على كتاب الواجب ص78، والحل تحت في تمرين A وتمرين B."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمرين A و B ص78، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 78,
+    "lesson_code": "7.4",
+    "audio_needed": false,
+    "instruction": "Answer these questions about the conversation on page 79 of your Course Book.",
+    "why_ar": "الجواب من أول جملة في المحادثة: hire مش buy. وكل جواب قصير يكفي.",
+    "answers": [
+     {
+      "n": "1 Do Ahmad and Khalid want to buy a boat?",
+      "answer": "No, they want to hire one.",
+      "why_ar": "أول جملة في المحادثة: «We'd like to hire a boat» — hire يعني يكري، مش يشري."
+     },
+     {
+      "n": "2 Mazin says fishing is dangerous. What does he say can happen? a / b / c",
+      "answer": "a The boat can sink. / b They can get lost. / c The motor can stop.",
+      "why_ar": "مازن يسأل على الثلاثة واحد واحد: if the boat sinks / if you get lost / if the motor stops."
+     },
+     {
+      "n": "3 What does Mazin say the boys need?",
+      "answer": "Life jackets, a compass and oars.",
+      "why_ar": "مازن يعطيهم سترات النجاة، وبعدها بوصلة، وبعدها مجاذيف: «Yes, but you'll need these life jackets» و«One compass» و«One pair of oars»."
+     },
+     {
+      "n": "4 How much do they pay Mazin?",
+      "answer": "Nothing. He gives them everything free.",
+      "why_ar": "«Well, if you take me fishing, I'll give you everything free» — بلاش، بشرط ياخذوه معاهم."
+     }
+    ],
+    "verify_note_ar": "الحلول الأربعة من كتاب المعلم ص129."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 78,
+    "lesson_code": "7.4",
+    "audio_needed": false,
+    "instruction": "Write three 'If sentences with these words from the conversation on page 79 of your Course Book. Don't look at the page!",
+    "why_ar": "جمل شرطية: If + مضارع + will. والمثال معطى في الكتاب، فعاود نفس الشكل بكلمات جديدة.",
+    "answers": [
+     {
+      "n": "1 boat sinks, swim",
+      "answer": "If the boat sinks, we'll swim.",
+      "why_ar": "المثال معطى في الكتاب. sinks في الشرط، we'll swim في النتيجة."
+     },
+     {
+      "n": "2 get lost, use compass",
+      "answer": "If we get lost, we'll use a compass.",
+      "why_ar": "get في الشرط (جمع we)، وwe'll use + a compass في النتيجة."
+     },
+     {
+      "n": "3 motor stops, row",
+      "answer": "If the motor stops, we'll row.",
+      "why_ar": "stops خاطر the motor مفرد، وwe'll row في النتيجة."
+     },
+     {
+      "n": "4 take me, give everything free",
+      "answer": "If you take me, I'll give you everything free.",
+      "why_ar": "الفاعل يتبدّل: you في الشرط وI في النتيجة. take بلا s خاطر you."
+     },
+     {
+      "n": "قاعدة الصندوق",
+      "answer": "With if sentences, we use the present tense in the if clause and will + infinitive in the result clause.",
+      "why_ar": "هذا الفراغ اللي في صندوق القاعدة تحت التمرين: الزمن المضارع في جملة if، وwill + المصدر في جملة النتيجة. والسؤال اللي بعدو (What difference can you see?): إذا بدينا بالنتيجة نحطّو الفاصلة قبل if، وإذا بدينا بالشرط نحطّو الفاصلة قبل النتيجة — المعنى ما يتبدّلش."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص129، وقاعدة الصندوق مكمّلة من صندوق القاعدة نفسه في كتاب الواجب ص78."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l4-img1",
+    "path": "prep2/u7/images/l4_cb_intro.jpg",
+    "caption_ar": "النص التمهيدي: محل مازن قريب من البحر في طبرق، والناس تشري ولا تكرّي اللي تحتاجه للصيد (كتاب الحصة ص79)",
+    "w": 800,
+    "h": 556,
+    "bytes": 67263
+   },
+   {
+    "id": "prep2-u7-l4-img2",
+    "path": "prep2/u7/images/l4_cb_dialogue.jpg",
+    "caption_ar": "محادثة مازن وخالد وأحمد كاملة بجمل if — ص79",
+    "w": 800,
+    "h": 510,
+    "bytes": 63469
+   },
+   {
+    "id": "prep2-u7-l4-img3",
+    "path": "prep2/u7/images/l4_cb_grammar.jpg",
+    "caption_ar": "صندوق القاعدة: Describing conditional situations — First conditional (If the boat sinks, we will swim) — ص79",
+    "w": 800,
+    "h": 266,
+    "bytes": 18956
+   },
+   {
+    "id": "prep2-u7-l4-img4",
+    "path": "prep2/u7/images/l4_wb_a.jpg",
+    "caption_ar": "تمرين A: أربعة أسئلة على المحادثة (1 هل يبغيو يشرو قارب؟ 2 شنو يقدر يصير؟ 3 شنو يحتاجو؟ 4 قداش يخلصو؟) — كتاب الواجب ص78",
+    "w": 800,
+    "h": 595,
+    "bytes": 42088
+   },
+   {
+    "id": "prep2-u7-l4-img5",
+    "path": "prep2/u7/images/l4_wb_grammar.jpg",
+    "caption_ar": "تمرين B وصندوق القاعدة: نكتبو جمل if، ونكمّلو قاعدة الزمن في جملة if والنتيجة بـ will + infinitive (ص78)",
+    "w": 800,
+    "h": 479,
+    "bytes": 42483
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "المحادثة في كتاب الحصة ص79 نص قراءة كامل (مازن، خالد، أحمد). لازم صوت: mp3 للمحادثة كاملة + mp3 لكل دور على حدة، والمقطع الرسمي رقم 41 موجود في الكتاب. ما نولّدوش الصوت توا — الحقل حاضر والرابط يتحط لاحقاً.",
+   "method_ar": "mp3 للنص كامل + mp3 لكل فقرة/جملة، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "What do Khalid and Ahmad want to do?",
+    "options": [
+     "Buy a boat",
+     "Hire a boat",
+     "Sell a boat"
+    ],
+    "answer": 1,
+    "why_ar": "«We'd like to hire a boat» — يكريو، مش يشرو."
+   },
+   {
+    "q_en": "What will they use if they get lost?",
+    "options": [
+     "A motor",
+     "A compass",
+     "A life jacket"
+    ],
+    "answer": 1,
+    "why_ar": "If we get lost, we'll use a compass."
+   },
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "If the boat will sink, we swim.",
+     "If the boat sinks, we'll swim.",
+     "If the boat sink, we will swims."
+    ],
+    "answer": 1,
+    "why_ar": "الشرط في المضارع البسيط (sinks) والنتيجة will + الفعل الأساسي (we'll swim)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح ثلاث مخاطر المحادثة (غرق القارب / التيه / وقف الماتور) بنفس ترتيب الكتاب، خاطر تمرين A في كتاب الواجب يطلبهم بالحرف.",
+   "زدنا الفرق بين hire وbuy بالدارجة، خاطر هذا أول سؤال في كتاب الواجب وغلطة التلميذ فيه تخلّي الجواب كامل غالط."
+  ]
+ }
+}

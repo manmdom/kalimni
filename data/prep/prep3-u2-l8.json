@@ -1,0 +1,746 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.8 (Bob and Bashir – The Eggs) مع مراجعة الوحدة 2. المصدر: كتاب الحصة ص31–32 والمراجعة ص33، كتاب الواجب ص29–31، ومفتاح كتاب المعلّم ص55–57 مع نص السماعين 13 و14. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l8",
+  "order": 8,
+  "code": "2.8",
+  "title_en": "Bob and Bashir – The Eggs",
+  "title_ar": "بوب وبشير — البيض",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "31-33",
+    "pdf_page": "32-34"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "29-31",
+    "pdf_page": "30-32"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. نص الحكاية هو السماع 13."
+  },
+  "objectives_ar": [
+   "يقرا حكاية بوب وبشير ويتّبع الأحداث بالترتيب",
+   "يفهم الحكاية ويجاوب أسئلة الفهم بجُمل كاملة",
+   "يملا بطاقة معلومات عن الحكاية (العنوان، الشخصيات، الموضوع، الكلمات الجديدة)",
+   "يستعمل borrowed / told / offered في مكانهم",
+   "يصحّح فقرة ويربط الجُمل ويحطّ الترقيم",
+   "يستعمل had to للواجب في الماضي ويحكي بالـpast simple"
+  ],
+  "vocabulary": [
+   {
+    "en": "Algeria",
+    "ar_ly": "الجزائر",
+    "ipa": "/ælˈdʒɪəriə/",
+    "example": "Aziz is from Algeria.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wake up",
+    "ar_ly": "يفيق / يصحّي",
+    "ipa": "/weɪk ʌp/",
+    "example": "I wake up early every morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "whole",
+    "ar_ly": "كامل / الكل",
+    "ipa": "/həʊl/",
+    "example": "We had to cook breakfast for the whole camp.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "scrambled eggs",
+    "ar_ly": "بيض مقلي مخلّط",
+    "ipa": "/ˈskræmbld eɡz/",
+    "example": "Scrambled eggs for fifty, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pan",
+    "ar_ly": "مقلاة / طاسة",
+    "ipa": "/pæn/",
+    "example": "I put butter into a pan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "perfect",
+    "ar_ly": "ممتاز / كامل",
+    "ipa": "/ˈpɜːfɪkt/",
+    "example": "They were delicious. Perfect.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "proud of",
+    "ar_ly": "فخور بـ",
+    "ipa": "/praʊd əv/",
+    "example": "I was proud of Bashir's eggs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pick up",
+    "ar_ly": "يرفع / يشيل",
+    "ipa": "/pɪk ʌp/",
+    "example": "I picked up the pan and started walking.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wallaby",
+    "ar_ly": "ولّابي — حيوان يشبه الكنغارو الصغير",
+    "ipa": "/ˈwɒləbi/",
+    "example": "A wallaby is a small animal from Australia.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "race through",
+    "ar_ly": "يجري بسرعة وسط حاجة",
+    "ipa": "/reɪs θruː/",
+    "example": "A small wallaby raced through our kitchen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bush",
+    "ar_ly": "شجرة / غابة صغيرة",
+    "ipa": "/bʊʃ/",
+    "example": "I landed in a bush.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wipe",
+    "ar_ly": "يمسح",
+    "ipa": "/waɪp/",
+    "example": "Wipe your face with a clean cloth.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plate",
+    "ar_ly": "صحن",
+    "ipa": "/pleɪt/",
+    "example": "'You missed the plates,' said a third boy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "borrow",
+    "ar_ly": "يستلف",
+    "ipa": "/ˈbɒrəʊ/",
+    "example": "Bob borrowed clothes from the other boys.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "offer",
+    "ar_ly": "يعرض / يقدّم",
+    "ipa": "/ˈɒfə(r)/",
+    "example": "Hans offered to carry the eggs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "unfit",
+    "ar_ly": "موش في اللياقة / ضعيف الصحة",
+    "ipa": "/ʌnˈfɪt/",
+    "example": "If you don't take exercise, you will be unfit.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "grilled",
+    "ar_ly": "مشوي على النار مباشرة",
+    "ipa": "/ɡrɪld/",
+    "example": "Grilled meat is cooked under strong heat.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "baked",
+    "ar_ly": "مطبوخ في الفرن",
+    "ipa": "/beɪkt/",
+    "example": "Bread is baked in an oven.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "menu",
+    "ar_ly": "قائمة الأكل / المنيو",
+    "ipa": "/ˈmenjuː/",
+    "example": "A menu is a list of food in a restaurant.",
+    "vocabulary_type": "review_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "had to — الواجب في الماضي",
+    "explain_ar": "had to = كان لازم. We had to cook breakfast = كان لازم نطيّبو الفطور. والنفي didn't have to = ما كانش لازم. ما نستعملوش must في الماضي، نستعملو had to."
+   },
+   {
+    "point": "الحكي في الماضي (past simple)",
+    "explain_ar": "الحكاية كلها في الماضي: woke up, put on, told, gave, broke, added, began, flew, landed. الأفعال الشاذة نحفظوها: break تولّي broke، وfly تولّي flew، وgive تولّي gave، وwake تولّي woke."
+   },
+   {
+    "point": "too + صفة",
+    "explain_ar": "too big = كبير هلبا (أكثر من اللازم)، وtoo small = صغير هلبا. الفرق بين very big (كبير هلبا وعادي) وtoo big (كبير ومش مريح)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Bob and Bashir are going to the World Youth Camp in Australia. They met on the plane in Tripoli.",
+    "ar_ly": "بوب وبشير رايحين لمخيّم الشباب العالمي في أستراليا، وتعرّفو في الطيارة في طرابلس.",
+    "label_ar": "البداية"
+   },
+   {
+    "en": "Bob lost his suitcase, so the other boys gave him clothes. The trousers were too big and the sweater was too small.",
+    "ar_ly": "بوب ضيّع شنطتو، فالعيالة عطوه حوايج. السروال كان كبير هلبا والفلّوزة صغيرة هلبا.",
+    "label_ar": "الشنطة الضايعة"
+   },
+   {
+    "en": "They had to cook scrambled eggs for fifty people. Bashir cooked them slowly with butter, milk, salt and pepper. They were perfect.",
+    "ar_ly": "كان لازم يطيّبو بيض لخمسين واحد. بشير طيّبو بالشوية بالزبدة والحليب والملح والفلفل، وطلعو ممتازين.",
+    "label_ar": "البيض"
+   },
+   {
+    "en": "A wallaby raced through the kitchen, knocked Bob over, and the eggs flew into the air.",
+    "ar_ly": "ولّابي جرى وسط المطبخ، كبّ بوب، والبيض طار في الهواء.",
+    "label_ar": "الكارثة"
+   },
+   {
+    "en": "The eggs landed on the boys. Everybody laughed and nobody was angry.",
+    "ar_ly": "البيض طاح على العيالة. الكل ضحك وحتّى واحد ما زعف.",
+    "label_ar": "الضحك"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "31",
+    "audio_needed": true,
+    "instruction": "Listen and read the story then answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They are two boys going to the World Youth Camp.",
+      "why_ar": "الحكاية تقول إنهم زوز ولاد رايحين لمخيّم الشباب العالمي: «Bob and I were going to the World Youth Camp»."
+     },
+     {
+      "n": 2,
+      "answer": "They met on the plane in Tripoli.",
+      "why_ar": "«I met Bashir when he got on at Tripoli»: تقابلو في الطيارة في طرابلس."
+     },
+     {
+      "n": 3,
+      "answer": "They are in Australia (at the World Youth Camp).",
+      "why_ar": "الحكاية تكمل بوصلتهم أستراليا ودخولهم المخيّم، فالمكان هو المخيّم في أستراليا."
+     },
+     {
+      "n": 4,
+      "answer": "He lost his suitcase.",
+      "why_ar": "شنطة بوب ضاعت في الحزام، ولهذا لبس حوايج العيالة. الدليل: «I lost my suitcase»."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص55 (Answers A 1–4). السماع 13 = الحكاية ص31–32.",
+    "why_ar": "المطلوب: تسمع وتقرا الحكاية وتجاوب. الطريقة: نقرا السؤال ونقلّبو على الجملة اللي تجاوب في الحكاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "31",
+    "audio_needed": false,
+    "instruction": "Read the story again and answer these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They have to cook scrambled eggs for breakfast.",
+      "why_ar": "«Scrambled eggs for fifty, please»: المطلوب بيض مقلي لخمسين واحد، فهموما اللي يطيّبو الفطور."
+     },
+     {
+      "n": 2,
+      "answer": "You cook eggs slowly with butter, milk, salt and pepper.",
+      "why_ar": "الحكاية تشرح الطريقة: زبدة في المقلاة، بيض، حليب، ملح وفلفل، وعلى نار هادية."
+     },
+     {
+      "n": 3,
+      "answer": "They fly into the air when a wallaby knocks Bob over.",
+      "why_ar": "الولّابي كبّ بوب، والطاسة طارت والبيض في الهوا. الدليل: wallaby وknocked him over."
+     }
+    ],
+    "verify_note_ar": "الأجوبة المحتملة من مفتاح كتاب المعلّم ص55 (Possible answers B 1–3) — الصياغة تقدر تختلف شوي.",
+    "why_ar": "المطلوب: تقرا الحكاية مرة ثانية وتجاوب على أسئلة التفاصيل. الطريقة: نقرا الجزء اللي فيه الجواب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "32",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to G on pages 29, 30 and 31 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to G (pages 29-31).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص29 و30 و31. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص29 و30 و31."
+   },
+   {
+    "exercise": "A",
+    "printed_page": "33",
+    "audio_needed": false,
+    "instruction": "Here are some of the things you practised in Unit 2. Discuss each item with a partner. Take it in turns to give another example.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "give advice: You should get fit and keep fit. / You shouldn't watch TV all the time.",
+      "why_ar": "من درس 2.1: النصيحة بـshould، والنفي بـshouldn't، وبعدهم الفعل بلا to."
+     },
+     {
+      "n": 2,
+      "answer": "say how often you do things: I play chess twice a week. / I take exercise regularly. / I go walking three times a week.",
+      "why_ar": "من درس 2.1: عبارات التكرار (twice a week, regularly) تجاوب على سؤال How often."
+     },
+     {
+      "n": 3,
+      "answer": "use words to show amounts: A little salt on your food is all right. / Too much sugar is bad for your teeth. / A few biscuits are OK. / Too many chips will make you fat.",
+      "why_ar": "من درس 2.2: a little وa few للقلّة، وtoo much وtoo many للزيادة، والفرق بين المعدود وغير المعدود."
+     },
+     {
+      "n": 4,
+      "answer": "say what is wrong when you are ill: I don't feel well. / I've got a headache. / I have a pain in my stomach. / My arm hurts.",
+      "why_ar": "من درس 2.4: نعبّرو على المرض بـI've got a headache ولا I have an earache، والفعل ache يوصّف الوجع."
+     },
+     {
+      "n": 5,
+      "answer": "say how you feel in different situations: I feel frightened. / I feel excited.",
+      "why_ar": "من درس 2.7: صفات الإحساس (frightened, excited, worried) تجاوب على How do you feel."
+     },
+     {
+      "n": 6,
+      "answer": "use want + pronoun + to + infinitive: Your father wants you to help him in his shop. / My mother wants me to eat more vegetables and fruit.",
+      "why_ar": "من درس 2.5: want + المفعول + to + الفعل: wants you to help."
+     },
+     {
+      "n": 7,
+      "answer": "order food from a menu (Lesson 2.3); give advice to friends who feel sick (2.1/2.4); learn about healthy food (2.2); read texts quickly then more carefully (2.2/2.5); use notes to complete a paragraph (2.5); improve your writing (2.6); make a Get well card (2.6); write a limerick (2.7).",
+      "why_ar": "هذي قائمة «and you can» في المراجعة: كل بند يجمع مهارة من درس، والمطلوب مثال جديد على كل وحدة."
+     }
+    ],
+    "verify_note_ar": "المراجعة ص33: كل بند مع أمثلته من الصفحة، والأمثلة الزايدة من تعليقات كتاب المعلّم ص57.",
+    "label_ar": "Round up الوحدة",
+    "why_ar": "التمرين مراجعة الوحدة: كل بند قاعدة من درس، والمطلوب مثال جديد من عندك."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "29",
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Read the story on pages 31 and 32 of your Course Book and complete the information sheet below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Title: Bob and Bashir – The Eggs",
+      "why_ar": "العنوان هو عنوان الحكاية في الكتاب: Bob and Bashir – The Eggs."
+     },
+     {
+      "n": 2,
+      "answer": "Characters: Bob, Bashir, Paul, Chuck, Hans, Aziz, Rod Border",
+      "why_ar": "الشخصيات: بوب، بشير، بول، تشاك، هانز، عزيز، ورود بورد. كل واحد ظهر باسمه في الحكاية."
+     },
+     {
+      "n": 3,
+      "answer": "What is it about? The story is about Bob and Bashir's first morning at the World Youth Camp. They cook scrambled eggs for breakfast, but a wallaby knocks Bob over when he is carrying the eggs.",
+      "why_ar": "الملخّص: أول صباح في المخيّم، طلبو منهم بيض لخمسين واحد، والولّابي خرب كلشي."
+     },
+     {
+      "n": 4,
+      "answer": "Example: Why I liked/didn't like the story: I liked the story because it is very funny and Bob is unlucky again. I thought Bob and Bashir would burn the eggs, but the accident is a surprise!",
+      "why_ar": "رأي شخصي: المهم تقول علاش عجبتك ولا لا. هذا مثال من المفتاح."
+     },
+     {
+      "n": 5,
+      "answer": "New words: scrambled eggs, perfect, wallaby, bush",
+      "why_ar": "كلمات جديدة من الحكاية: scrambled eggs, perfect, wallaby, bush."
+     }
+    ],
+    "verify_note_ar": "أجوبة محتملة من مفتاح كتاب المعلّم ص56 (Possible answers WB A) — البند 4 رأي شخصي.",
+    "why_ar": "المطلوب: تعبّي ورقة معلومات على الحكاية. الطريقة: العنوان، الشخصيات، الملخّص، رأيك، والكلمات الجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "29",
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bob borrowed clothes from the other boys.",
+      "why_ar": "borrowed يعني استلف: بوب خذا حوايج من الولاد الآخرين، لأن شنطتو ضاعت."
+     },
+     {
+      "n": 2,
+      "answer": "Rod told Bob and Bashir to make scrambled eggs.",
+      "why_ar": "told يعني قاللهم: رود أمرهم يطيّبو البيض، فالفعل told يجي مع المفعول والفعل."
+     },
+     {
+      "n": 3,
+      "answer": "Hans offered to carry the eggs.",
+      "why_ar": "offered يعني عرض: هانز عرض يشيل الطاسة، والفعل offer يجي مع to + الفعل."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص56 (Answers WB B 1–3).",
+    "why_ar": "المطلوب: تكمّل الجُمل بكلمات من الصندوق. الطريقة: نقرا الجملة ونشوفو الفعل اللي يعطي المعنى (borrowed, told, offered)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "30",
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Correct this paragraph and make it better by joining sentences and using punctuation marks.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Khalid was watching TV when the phone rang. It was for his mother. 'I'll take it in the kitchen,' she said. 'Take care of your little brother.' 'I will,' he answered. Five minutes later, Khalid looked for his brother, but he wasn't there. Khalid ran into the garden and saw his brother up a tree. 'Stay there!' he shouted. 'Don't move!' Just then, his brother fell. Khalid ran over. His brother was lying on the ground. He was crying, but he wasn't hurt. He was just frightened.",
+      "why_ar": "نربطو الجُمل بـwhen وbut وand، ونزيدو النقاط وعلامات التنصيص، ونصلّحو الأفعال (was watching, rang)."
+     }
+    ],
+    "verify_note_ar": "مطابق لجواب كتاب المعلّم ص56 (Possible answer WB C) — ممكن صياغة قريبة بنفس الربط والترقيم.",
+    "why_ar": "المطلوب: تصحّح فقرة وتحسّنها. الطريقة: نربطو الجُمل بـwhen وbut وand، ونزيدو الترقيم."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "30",
+    "lesson_code": "2.8",
+    "audio_needed": true,
+    "instruction": "Listen and answer the questions. Write short answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Huda.",
+      "why_ar": "من السماع 14: المريضة اسمها هدى، والدليل إن الطبيب يناديها باسمها."
+     },
+     {
+      "n": 2,
+      "answer": "A stomach ache.",
+      "why_ar": "«I've got a stomach ache»: وجع في البطن."
+     },
+     {
+      "n": 3,
+      "answer": "Yesterday morning.",
+      "why_ar": "«Since yesterday morning»: الوجع بدا البارح الصبح، فالجواب وقت البداية."
+     },
+     {
+      "n": 4,
+      "answer": "A salad.",
+      "why_ar": "«Lamb and rice with a salad»: هذا اللي كلاتو قبل ما يوجعها بطنها."
+     },
+     {
+      "n": 5,
+      "answer": "All over.",
+      "why_ar": "«It hurts all over»: الوجع في كل مكان، موش في ناحية وحدة."
+     },
+     {
+      "n": 6,
+      "answer": "Medicine.",
+      "why_ar": "«I'll give you some medicine»: الطبيب عطاها دوا."
+     },
+     {
+      "n": 7,
+      "answer": "Three times a day.",
+      "why_ar": "«Take it three times a day»: ثلاث مرات في النهار."
+     },
+     {
+      "n": 8,
+      "answer": "Come and see the doctor again.",
+      "why_ar": "«come and see me again tomorrow»: لازم ترجع للطبيب غدوة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص57 (Answers WB D 1–8) ونص السماع 14 ص56–57.",
+    "why_ar": "المطلوب: تسمع وتجاوب بأجوبة قصيرة. الطريقة: نكتبو كلمة ولا جملة قصيرة من النص."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "31",
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Write the opposite of these words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "unfit",
+      "why_ar": "عكس fit هو unfit، واللاحقة un- تعطي النفي."
+     },
+     {
+      "n": 2,
+      "answer": "always",
+      "why_ar": "عكس never هو always. never ما تصيرش أبداً، وalways تصير دايماً."
+     },
+     {
+      "n": 3,
+      "answer": "unusual",
+      "why_ar": "عكس usual هو unusual، بنفس لاحقة un-."
+     },
+     {
+      "n": 4,
+      "answer": "a lot",
+      "why_ar": "عكس a little هو a lot: شوية ضد هلبا."
+     },
+     {
+      "n": 5,
+      "answer": "unhealthy",
+      "why_ar": "عكس healthy هو unhealthy، لأن un- تنفي الصفة."
+     },
+     {
+      "n": 6,
+      "answer": "interesting",
+      "why_ar": "عكس boring هو interesting: ممل ضد مثير للاهتمام."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص57 (Answers WB E 1–6).",
+    "why_ar": "المطلوب: تكتب عكس الكلمات. الطريقة: نستعملو un- ولا كلمة معاكسة (fit/unfit، never/always)."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "31",
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Write words that match these definitions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "lamb",
+      "why_ar": "لحم الغنم الصغير = lamb، وهو من المنيو في درس 2.3."
+     },
+     {
+      "n": 2,
+      "answer": "baked",
+      "why_ar": "مطبوخ في الفرن = baked، من الفعل bake."
+     },
+     {
+      "n": 3,
+      "answer": "grilled",
+      "why_ar": "مشوي على نار قوية = grilled."
+     },
+     {
+      "n": 4,
+      "answer": "menu",
+      "why_ar": "قائمة الأكل في المطعم = menu."
+     },
+     {
+      "n": 5,
+      "answer": "dentist",
+      "why_ar": "اللي تروحلو لما يوجعك سنّك = dentist، من درس 2.4."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص57 (Answers WB F 1–5).",
+    "why_ar": "المطلوب: تلقى الكلمة من التعريف. الطريقة: نقرا التعريف ونقلّبو على الكلمة اللي في الوحدة."
+   },
+   {
+    "exercise": "G",
+    "printed_page": "31",
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Give these people advice. Give a reason each time.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "You should wear your glasses every day. If you don't, you will get headaches.",
+      "why_ar": "النصيحة بـshould + الفعل، والسبب في جملة ثانية بـIf you don't: كان ما لبستش النضارات، ح يجيك صداع."
+     },
+     {
+      "n": 2,
+      "answer": "You should take exercise regularly. If you don't, you will be unfit.",
+      "why_ar": "should + take exercise regularly، والسبب: كان ما عملتش، تولّي unfit."
+     },
+     {
+      "n": 3,
+      "answer": "You should eat lots of fruit and vegetables every day. If you don't, you will be unhealthy.",
+      "why_ar": "should + eat lots of fruit and vegetables، والسبب: كان ما كلتش، تولّي unhealthy."
+     }
+    ],
+    "verify_note_ar": "أجوبة محتملة من مفتاح كتاب المعلّم ص57 (Possible answers WB G 1–3) — النصيحة والسبب مطلوبين.",
+    "why_ar": "المطلوب: تعطي نصيحة وسبب. القاعدة: should + الفعل، والسبب بـIf you don't."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l8-img1",
+    "path": "prep3/u2/images/prep3-u2-l8-img1.jpg",
+    "caption_ar": "صفحة 31 كاملة: بداية حكاية بوب وبشير في مخيّم الشباب العالمي بأستراليا (الخيمة والصورة الجماعية)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98894
+   },
+   {
+    "id": "prep3-u2-l8-img2",
+    "path": "prep3/u2/images/prep3-u2-l8-img2.jpg",
+    "caption_ar": "صفحة 32 كاملة: تكملة الحكاية — البيض المسلوق والولّابي اللي يقلب كل شيء",
+    "w": 800,
+    "h": 1070,
+    "bytes": 109265
+   },
+   {
+    "id": "prep3-u2-l8-img3",
+    "path": "prep3/u2/images/prep3-u2-l8-img3.jpg",
+    "caption_ar": "رسمة الولّابي في المطبخ: البيض يطير والولّابي يجري — تمرين A/B",
+    "w": 800,
+    "h": 438,
+    "bytes": 41843
+   },
+   {
+    "id": "prep3-u2-l8-img4",
+    "path": "prep3/u2/images/prep3-u2-l8-img4.jpg",
+    "caption_ar": "صفحة الواجب 29 كاملة: تمرين A (بطاقة معلومات عن الحكاية) وB (borrowed / told / offered)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 50290
+   },
+   {
+    "id": "prep3-u2-l8-img5",
+    "path": "prep3/u2/images/prep3-u2-l8-img5.jpg",
+    "caption_ar": "صفحة الواجب 30 كاملة: تمرين C (تصحيح فقرة خالد) وD (سماع 14 — أسئلة قصيرة)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 63002
+   },
+   {
+    "id": "prep3-u2-l8-img6",
+    "path": "prep3/u2/images/prep3-u2-l8-img6.jpg",
+    "caption_ar": "صفحة الواجب 31 كاملة: تمرين E (الأضداد) وF (التعاريف) وG (نصيحة + سبب)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 47033
+   },
+   {
+    "id": "prep3-u2-l8-img7",
+    "path": "prep3/u2/images/prep3-u2-l8-img7.jpg",
+    "caption_ar": "صفحة 33: مراجعة الوحدة 2 (Round up) — ملخّص كل اللي اتعلمناه في الوحدة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 74634
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "31-32",
+   "note_ar": "نص القراءة: الحكاية كاملة (بوب يحكي). الصوت: راوي شاب، سرعة 0.95، ونبرة متغيّرة في الكلام المنقول (بشير، رود بوردر، العيالة).",
+   "method_ar": "mp3 للحكاية كاملة + mp3 لكل صفحة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "'Hello,' we said. There were four other boys in our tent - Paul from France, Chuck from America, Hans from Germany and Aziz from Algeria. I told them about my suitcase. They were all very kind and gave me everything that I needed.",
+    "On our first morning in the camp, we woke up early. I put on French trousers, a Libyan shirt and an Algerian sweater. The trousers were too big and the sweater was too small.",
+    "'Never mind,' said Bashir, laughing. 'Your suitcase will be here soon.' 'I hope so,' I said.",
+    "We had to cook breakfast for the whole camp. Hans and Aziz had to make the fire and Paul had to make the tea. Chuck had to do the washing-up.",
+    "'Bashir and Bob, you're the cooks,' said Rod Border. 'Scrambled eggs for fifty, please.'",
+    "'What are scrambled eggs?' asked Bashir.",
+    "'Read this. Page twenty-three,' said Rod. He gave Bashir a book - Camp Cooking. 'Don't burn them,' said Rod and went away.",
+    "'Leave it to me,' said Bashir. I put butter into a pan. Bashir broke seventy-five eggs into the pan and then I added milk, salt and pepper. Bashir began to cook the scrambled eggs - slowly. He didn't burn them. They were delicious. Perfect.",
+    "All the other boys were sitting in the dining-tent, waiting for breakfast. 'Give me the pan,' said Hans. 'I'll carry it over to the table.'",
+    "'No, no,' I said. 'I'll do it.' I was proud of Bashir's eggs. I picked up the pan and started walking.",
+    "Then it happened.",
+    "'Bob! Look out!' shouted Bashir. 'A wallaby!'",
+    "'A what-a-be?' I asked. I did not hear the answer.",
+    "A small wallaby raced through our kitchen. It hopped over the fire and knocked over the tea. Then it knocked me over. Bashir's perfect eggs flew into the air. The pan landed on a table. The eggs landed on the boys. I landed in a bush.",
+    "'I didn't know eggs could fly,' said one boy.",
+    "'Delicious,' said another, wiping some scrambled egg from his face.",
+    "'You missed the plates,' said a third boy.",
+    "Everybody laughed. They weren't angry.",
+    "'Are you all right?' asked Bashir.",
+    "'Yes, thanks,' I said from my bush. 'But why? Why do these things always happen to me?'"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Where did Bob and Bashir meet?",
+    "options": [
+     "On the plane in Tripoli",
+     "At the camp in Australia",
+     "In a restaurant"
+    ],
+    "answer": "On the plane in Tripoli",
+    "why_ar": "«I met Bashir when he got on at Tripoli»."
+   },
+   {
+    "q_en": "Why did the other boys give Bob clothes?",
+    "options": [
+     "He lost his suitcase",
+     "He was cold",
+     "He wanted new clothes"
+    ],
+    "answer": "He lost his suitcase",
+    "why_ar": "شنطتو ضاعت."
+   },
+   {
+    "q_en": "How many eggs did Bashir break into the pan?",
+    "options": [
+     "Seventy-five",
+     "Fifty",
+     "Twenty-three"
+    ],
+    "answer": "Seventy-five",
+    "why_ar": "«Bashir broke seventy-five eggs into the pan» — خمسة وسبعين بيضة لخمسين واحد."
+   },
+   {
+    "q_en": "What knocked Bob over?",
+    "options": [
+     "A wallaby",
+     "A boy",
+     "The pan"
+    ],
+    "answer": "A wallaby",
+    "why_ar": "«A small wallaby raced through our kitchen... Then it knocked me over»."
+   },
+   {
+    "q_en": "What is the opposite of 'healthy'?",
+    "options": [
+     "unhealthy",
+     "fit",
+     "boring"
+    ],
+    "answer": "unhealthy",
+    "why_ar": "un + healthy = unhealthy (تمرين الواجب E)."
+   },
+   {
+    "q_en": "Give advice: Noora doesn't take any exercise.",
+    "options": [
+     "You should take exercise regularly. If you don't, you will be unfit.",
+     "You shouldn't take exercise.",
+     "You must eat more chips."
+    ],
+    "answer": "You should take exercise regularly. If you don't, you will be unfit.",
+    "why_ar": "should + سبب بـIf you don't (تمرين الواجب G)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين الواجب A — بطاقة معلومات، البند 4 رأي شخصي والجواب مثال.",
+    "تمرين الواجب C — جواب محتمل، والصياغة تقدر تختلف شوي.",
+    "تمرين الواجب G — أجوبة محتملة، النصيحة والسبب مطلوبين.",
+    "تمرين الواجب D سماع — الجواب من نص السماع 14 في كتاب المعلّم."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني.",
+   "quiz_note_ar": "quiz فيه 6 أسئلة بدل 5: الدرس فيه الحكاية + مراجعة الوحدة، فالسؤال الزايد على الأضداد من تمرين الواجب E."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الحكاية.",
+   "شرح had to وtoo + صفة والـpast simple.",
+   "أمثلة المفردات من الحكاية ومن تمارين الواجب E وF."
+  ]
+ }
+}

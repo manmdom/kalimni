@@ -1,0 +1,437 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.4 (Four Countries). المصدر: كتاب الحصة 55–56، وكتاب الواجب 51–53. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l4",
+  "order": 4,
+  "code": "5.4",
+  "title_en": "Four Countries",
+  "title_ar": "أربع بلدان",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 55,
+    "pdf_page": 56,
+    "page_range_ar": "55–56"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 51,
+    "pdf_page": 52,
+    "page_range_ar": "51–53"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا أربع نصوص قصيرة على الهند وعُمان واليابان وفرنسا ويطلّع منها: الحجم، عدد السكان، شنو يزرعو، وشنو يصنعو",
+   "يقارن بين بلدين ويجاوب على أسئلة القراءة من النص نفسه",
+   "يستعمل صيغة التفضيل (superlative): the most beautiful، the biggest",
+   "يفرّق بين الصفة القصيرة (big > bigger > biggest) والصفة الطويلة (beautiful > more beautiful > most beautiful)",
+   "يكتب فقرة قصيرة على بلد بالاستعانة بملاحظاته"
+  ],
+  "vocabulary": [
+   {
+    "en": "population",
+    "ar_ly": "عدد السكان",
+    "ipa": "/ˌpɒpjuˈleɪʃn/",
+    "example": "India has a huge population.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "agriculture",
+    "ar_ly": "الزراعة",
+    "ipa": "/ˈæɡrɪkʌltʃə/",
+    "example": "Agriculture is the most important part of the economy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "economy",
+    "ar_ly": "الاقتصاد",
+    "ipa": "/ɪˈkɒnəmi/",
+    "example": "Oil is important for the economy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "industry",
+    "ar_ly": "الصناعة",
+    "ipa": "/ˈɪndəstri/",
+    "example": "There is also quite a lot of industry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grow",
+    "ar_ly": "يزرع / ينمّي",
+    "ipa": "/ɡrəʊ/",
+    "example": "They grow rice, tea and cotton.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "cotton",
+    "ar_ly": "قطن",
+    "ipa": "/ˈkɒtn/",
+    "example": "Farmers in India grow cotton.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "farmer",
+    "ar_ly": "فلاح / مزارع",
+    "ipa": "/ˈfɑːmə/",
+    "example": "Most people are farmers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fisherman",
+    "ar_ly": "صياد سمك",
+    "ipa": "/ˈfɪʃəmən/",
+    "example": "Many people work as fishermen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jewellery",
+    "ar_ly": "حلي / مصوغات",
+    "ipa": "/ˈdʒuːəlri/",
+    "example": "Visitors can buy jewellery in Oman.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fort",
+    "ar_ly": "حصن / قلعة",
+    "ipa": "/fɔːt/",
+    "example": "They visit interesting old forts.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "temple",
+    "ar_ly": "معبد",
+    "ipa": "/ˈtempl/",
+    "example": "You can see old temples in Japan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wild animals",
+    "ar_ly": "حيوانات برية",
+    "ipa": "/waɪld ˈænɪmlz/",
+    "example": "They look at wild animals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "million",
+    "ar_ly": "مليون",
+    "ipa": "/ˈmɪljən/",
+    "example": "About one thousand million people live there.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beautiful",
+    "ar_ly": "حلو / مزيان",
+    "ipa": "/ˈbjuːtɪfl/",
+    "example": "France is the most beautiful country in Europe.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Superlative — صيغة التفضيل",
+    "explain_ar": "لما نقولو إنه حاجة هي الأحسن/الأكبر في مجموعة، نستعملو the + التفضيل: Libya is the most beautiful country in the world. الصفة القصيرة تاخذ -est: big > the biggest، old > the oldest. الصفة الطويلة (ثلاثة مقاطع ولا أكثر) تاخذ most: beautiful > the most beautiful، important > the most important."
+   },
+   {
+    "point": "Comparative — المقارنة بين زوز",
+    "explain_ar": "بين زوز حوايج نستعملو -er ولا more + than: India is bigger than Oman. Climbing mountains is more dangerous than swimming. وما نقولوش more bigger."
+   },
+   {
+    "point": "is famous for",
+    "explain_ar": "famous for + اسم/فعل بـ ing: France is famous for its shops and restaurants. Japan is famous for its temples. ما نقولوش famous of ولا famous about."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Four Countries",
+    "ar_ly": "أربع نصوص صغار على أربع بلدان: الهند، عُمان، اليابان، فرنسا. كل نص يعطيك نفس المعلومات: البلد كبير ولا صغير، عدد السكان، شنو يزرعو، وشنو يصنعو، وشنو يشوف الزائر. من هنا نتعلّمو نقارنو بين البلدان بالإنجليزي."
+   },
+   {
+    "label_ar": "الهند",
+    "en": "India",
+    "ar_ly": "الهند بلد كبير وعدد سكانها ضخم: حوالي ألف مليون (one thousand million). الزراعة أهم جزء في الاقتصاد، وأغلب الناس فلاحين يزرعو الرز والشاي والقطن. وفيه كذلك صناعة: يصنعو كراهب وباصات وحوايج. الزائر يقدر يركب فيلة، يشوف حيوانات برية، ويطلع جبال."
+   },
+   {
+    "label_ar": "عُمان",
+    "en": "Oman",
+    "ar_ly": "عُمان مش كبيرة هلبا وعدد سكانها قليل. الصناعة الأهم هي النفط، لكن الزراعة أهم منّها: أغلب الناس فلاحين وصيادين، ويزرعو فواكه وخضرة. الزائر يقدر يشري حلي ويزور حصون قديمة، ويسبح ويطلع الجبال بالمركب."
+   },
+   {
+    "label_ar": "اليابان وفرنسا",
+    "en": "Japan and France",
+    "ar_ly": "اليابان مش كبيرة بس عدد سكانها كبير. الصناعة مهمة هلبا: تصنع كراهب وكومبيوترات وحوايج للدار. الفلاحين يزرعو الرز والخضرة. الزائر يشوف معابد قديمة وجناين حلوة، ويتسوّق في دكاكين كبيرة حديثة. فرنسا كبيرة بس سكانها قليل، وفيها صناعة وزراعة: تصنع كراهب وطيارة وتزرع فواكه وخضرة هلبا. ومشهورة بدكاكينها ومطاعمها ومتاحفها ومبانيها القديمة."
+   },
+   {
+    "label_ar": "الأسئلة 1–7",
+    "en": "Answer the questions",
+    "ar_ly": "كل جواب موجود في النص: الهند أكبر من عُمان؛ الهند تزرع رز وشاي وقطن؛ الزائر في عُمان يشري حلي؛ اليابان سكانها أكثر من فرنسا؛ الزائر في اليابان يشوف معابد وجناين ودكاكين كبيرة؛ فرنسا مشهورة بدكاكينها ومطاعمها."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A (Q1–Q4)",
+    "printed_page": 55,
+    "instruction": "Read about these countries and answer the questions.",
+    "answers_ar": [
+     "1 India — لأن النص يقول India is a big country، وعُمان Oman is not very big.",
+     "2 Rice, tea and cotton (and many other things).",
+     "3 Jewellery (and they can visit interesting old forts).",
+     "4 سؤال شخصي: نختارو بلد وندلّلو من النص. مثال: I would prefer to visit India because I like wild animals and I want to ride an elephant."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة كلها من النصين في الصفحة ص55 نفسها؛ السؤال 4 مفتوح.",
+    "why_ar": "كل جواب من النص: الأول مقارنة حجم (big / not very big)، والباقي المحاصيل والصناعة. دوّر على الكلمة المفتاحية في السؤال."
+   },
+   {
+    "exercise": "A (Q5–Q7)",
+    "printed_page": 56,
+    "instruction": "Answer the questions.",
+    "answers_ar": [
+     "5 Japan — النص يقول Japan … has a large population، وفرنسا population is quite small.",
+     "6 Old temples, beautiful gardens and big modern stores (shopping).",
+     "7 France is famous for its shops and restaurants (and its museums and old buildings)."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة من نصي اليابان وفرنسا في الصفحة ص56.",
+    "why_ar": "نفس الطريقة: population من كلمة large/small population، و famous من قائمة اللي تشتهر بيه البلاد."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 56,
+    "instruction": "Now do Exercise A on pages 51, 52 and 53 of the Workbook.",
+    "answers_ar": [
+     "التمرين في كتاب الواجب: نعمرّو جدول بأربع بلدان (الهند، عُمان، اليابان، فرنسا) وستة أعمدة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "التعليمة في ص56 حرفياً: «Now do Exercise A on pages 51, 52 and 53 of the Workbook» — مش «Exercises A to D». والصفحات فيها A (ص51) وB وC (ص52) وD (ص53)، فحلّلنا الأربعة كلهم في workbook_answers باش التلميذ يلقى كل تمرين في هذي الصفحات.",
+    "why_ar": "إحالة: تمرين A ص51–53، محلول تحت (جدول بأربع بلدان وستة أعمدة)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 56,
+    "instruction": "Choose another country to share information about. Use adjectives to describe it.",
+    "answers_ar": [
+     "شغل حر: نختارو بلد (مثال: ليبيا، مصر، تونس) ونوصفو بصفات: big، small، beautiful، modern، famous for …",
+     "نموذج: Libya is a big country in North Africa. It is famous for its old buildings and its beautiful beaches."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "تمرين مفتوح (21st Century Skills)، ما فيه مفتاح.",
+    "why_ar": "شغل حر: تختار بلد وتوصفو بصفات (big، modern، famous for). ما فيه جواب ثابت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 51,
+    "lesson_code": "5.4",
+    "instruction": "Read pages 55 and 56 of your Course Book and write notes.",
+    "why_ar": "تاخذ ملاحظات من النص: الحجم، وعدد السكان، وشنو يزرعو، وشنو يصنعو. كل معلومة تحت عنوانها.",
+    "answers": [
+     {
+      "n": "India",
+      "answer": "Size: big country. Population: huge (about one thousand million). Grows: rice, tea, cotton. Makes/produces: cars, buses, clothes.",
+      "why_ar": "من نص الهند ص55."
+     },
+     {
+      "n": "Oman",
+      "answer": "Size: not very big. Population: quite small. Grows: fruit and vegetables. Makes/produces: oil (industry), jewellery.",
+      "why_ar": "من نص عُمان ص55: oil industry is important، farmers grow fruit and vegetables، visitors buy jewellery."
+     },
+     {
+      "n": "Japan",
+      "answer": "Size: not very big. Population: large. Grows: rice and vegetables. Makes/produces: cars, computers, things for the home.",
+      "why_ar": "من نص اليابان ص56."
+     },
+     {
+      "n": "France",
+      "answer": "Size: big country. Population: quite small. Grows: a lot of fruit and vegetables. Makes/produces: cars and planes.",
+      "why_ar": "من نص فرنسا ص56."
+     }
+    ],
+    "verify_note_ar": "كل خانة مأخوذة من نص الكتاب ص55–56؛ كتاب المعلم يعطي نفس الملاحظات."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 52,
+    "lesson_code": "5.4",
+    "instruction": "Use your notes in Exercise A to write about the four countries.",
+    "why_ar": "تحوّل الملاحظات لجمل: كل سطر من الجدول يجي جملة كاملة، والصفة تجي قبل الاسم (a big country).",
+    "answers": [
+     {
+      "n": "نموذج",
+      "answer": "India is a big country with a huge population. Farmers grow rice, tea and cotton. Industry makes cars, buses and clothes. Oman is not very big and has a small population. It produces oil, and farmers grow fruit and vegetables. Japan is not very big but it has a large population. It makes cars and computers. France is a big country with a small population. It makes cars and planes and grows a lot of fruit and vegetables.",
+      "why_ar": "نفس المعلومات اللي في الجدول، بس في جمل كاملة."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة حر؛ النموذج مبني على نصوص الكتاب ص55–56."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 52,
+    "lesson_code": "5.4",
+    "instruction": "Read and answer. Read about Adel and Noora. Which countries on pages 55 and 56 of your Course Book would they like to visit?",
+    "why_ar": "تختار لعادل ونورة من الاهتمامات: عادل يحب الحيوانات والجبال، ونورة تحب المباني القديمة. الاهتمام هو الدليل.",
+    "answers": [
+     {
+      "n": "Adel",
+      "answer": "He would like to visit India.",
+      "why_ar": "عادل يحب الحيوانات وطلوع الجبال، وما يحبش المباني القديمة ولا التسوّق. والهند فيها wild animals وclimb mountains."
+     },
+     {
+      "n": "Noora",
+      "answer": "She would like to visit France.",
+      "why_ar": "نورا تحب التسوّق والمباني القديمة والأكل المزيان، وما تحبش الجناين ولا الرياضة. وفرنسا مشهورة بدكاكينها ومطاعمها ومبانيها القديمة."
+     },
+     {
+      "n": "And you?",
+      "answer": "I like … and … . I do not like … or … .",
+      "why_ar": "جواب شخصي بنفس التركيب اللي في الصفحة."
+     }
+    ],
+    "verify_note_ar": "عادل < الهند ونورا < فرنسا (كتاب المعلم ص90)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 53,
+    "lesson_code": "5.4",
+    "instruction": "Read about adjectives, then read and complete the sentences.",
+    "why_ar": "المقارنة: الصفة القصيرة تاخذ -er/-est (bigger)، والطويلة تاخذ more/most (the most interesting). والطول هو اللي يحدد.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The most interesting building in Libya is the … (اسم المكان).",
+      "why_ar": "interesting صفة طويلة < the most interesting."
+     },
+     {
+      "n": 2,
+      "answer": "The most important industry in Libya is the oil industry.",
+      "why_ar": "important طويلة < the most important؛ وليبيا صناعتها الأهم النفط."
+     },
+     {
+      "n": 3,
+      "answer": "At home I am more helpful than my … (brother/sister).",
+      "why_ar": "helpful تاخذ more، وبعدها than للمقارنة."
+     },
+     {
+      "n": 4,
+      "answer": "Climbing mountains is more dangerous than … (swimming / playing football).",
+      "why_ar": "dangerous طويلة < more dangerous + than."
+     },
+     {
+      "n": 5,
+      "answer": "The most beautiful buildings in Libya are in … (اسم المدينة، مثال: Tripoli / Ghadames).",
+      "why_ar": "beautiful طويلة < the most beautiful."
+     }
+    ],
+    "verify_note_ar": "الأجوبة 1 و3 و5 و4 مفتوحة جزئياً (اسم المكان/الشخص حر)؛ القاعدة والمثال من مربّع الصفحة ص52، والأجوبة 2 من معلومة معروفة. تحتاج تأكيد من المودل الثاني إذا كتاب المعلم يعطي أسماء محدّدة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l4-img1",
+    "path": "prep2/u5/images/l4_india_text.jpg",
+    "caption_ar": "نص الهند كامل مع الصور (جامعين الشاي، النمر) وأسئلة 1–4 — كتاب الحصة ص55",
+    "w": 800,
+    "h": 707,
+    "bytes": 80366
+   },
+   {
+    "id": "prep2-u5-l4-img2",
+    "path": "prep2/u5/images/l4_oman_text.jpg",
+    "caption_ar": "نص عُمان كامل مع صور سوق السمك والحصن — ص55",
+    "w": 800,
+    "h": 663,
+    "bytes": 79595
+   },
+   {
+    "id": "prep2-u5-l4-img3",
+    "path": "prep2/u5/images/l4_japan_france_texts.jpg",
+    "caption_ar": "نصا اليابان وفرنسا مع الصور وأسئلة 5–7 — ص56",
+    "w": 800,
+    "h": 770,
+    "bytes": 76396
+   },
+   {
+    "id": "prep2-u5-l4-img4",
+    "path": "prep2/u5/images/wb_l4c_adel_noora.jpg",
+    "caption_ar": "تمرين C: عادل ونورا وشنو يحبو وشنو ما يحبوش، والبلدان اللي يبيو يزوروها (كتاب الواجب ص52)",
+    "w": 800,
+    "h": 657,
+    "bytes": 44518
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه أربعة نصوص قراءة (الهند، عُمان، اليابان، فرنسا). الصوت مطلوب حسب قاعدة القراءة، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Which country has the biggest population?",
+    "options": [
+     "India",
+     "Oman",
+     "France"
+    ],
+    "answer": "India",
+    "why_ar": "الهند فيها حوالي ألف مليون نسمة، وعُمان population quite small، وفرنسا كذلك قليل."
+   },
+   {
+    "q_en": "What is France famous for?",
+    "options": [
+     "Its shops and restaurants",
+     "Its volcanoes",
+     "Its elephants"
+    ],
+    "answer": "Its shops and restaurants",
+    "why_ar": "من النص: France is famous for its shops and restaurants."
+   },
+   {
+    "q_en": "Choose the correct sentence.",
+    "options": [
+     "Libya is the most beautiful country in the world.",
+     "Libya is the more beautiful country in the world.",
+     "Libya is most beautiful country in the world."
+    ],
+    "answer": "Libya is the most beautiful country in the world.",
+    "why_ar": "صيغة التفضيل = the most + صفة طويلة، وthe لازم تكون موجودة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا جدول مقارنة سريع في الشرح (كبير/صغير، سكان، زراعة، صناعة) لكل بلد، باش التلميذ يعمر تمرين الواجب A بسرعة.",
+   "زدنا تنبيه على الخطأ الشائع more bigger، وعلى famous for (مش famous of)."
+  ]
+ }
+}

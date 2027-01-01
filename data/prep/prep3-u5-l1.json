@@ -1,0 +1,443 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.1 (Old Ways of Sending Information). المصدر: كتاب الحصة ص56–57، كتاب الواجب ص51، ومفتاح كتاب المعلّم ص90–91. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l1",
+  "order": 1,
+  "code": "5.1",
+  "title_en": "Old Ways of Sending Information",
+  "title_ar": "طرق قديمة في إرسال المعلومات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "56–57",
+    "pdf_page": "57–58"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "51",
+    "pdf_page": "52"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الوحدة 5 تبدا من صفحة افتتاح 54–55، والدروس من 56. الدرس 5.1 في كتاب الحصة صفحتين، وفي الواجب صفحة وحدة."
+  },
+  "objectives_ar": [
+   "يقرا نصوص قصيرة تعرّفه على موضوع الوحدة: الطرق القديمة في إرسال الأخبار",
+   "يفهم معنى الكلمة من الصورة ومن الجملة اللي حولها",
+   "يقارن بين الطرق القديمة والطرق الحديثة في إرسال المعلومات",
+   "يستعمل used to + فعل باش يحكي على عادة كانت في الماضي",
+   "يكتب فقرة على موضوع الوحدة بمخطّط: مقدمة وثلاث فقرات"
+  ],
+  "vocabulary": [
+   {
+    "en": "lighthouse",
+    "ar_ly": "منارة (برج ضو على البحر يحذّر البواخر)",
+    "ipa": "/ˈlaɪthaʊs/",
+    "example": "People used to build lighthouses near the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "horse",
+    "ar_ly": "حصان",
+    "ipa": "/hɔːs/",
+    "example": "When one horse was tired, they got another one.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "messenger service",
+    "ar_ly": "خدمة نقل الرسائل (ناس يوصّلو الرسائل)",
+    "ipa": "/ˈmesɪndʒə ˈsɜːvɪs/",
+    "example": "This messenger service started in 670.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drum",
+    "ar_ly": "طبلة (تندقّ باليد ولا بالعصا)",
+    "ipa": "/drʌm/",
+    "example": "In Africa, people used drums to send messages.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "flag",
+    "ar_ly": "علم، بيرق",
+    "ipa": "/flæɡ/",
+    "example": "People used to send messages using flags.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "smoke",
+    "ar_ly": "دخان",
+    "ipa": "/sməʊk/",
+    "example": "Americans used smoke signals on the tops of mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "signal",
+    "ar_ly": "إشارة (حركة ولا ضو ولا صوت يوصل رسالة)",
+    "ipa": "/ˈsɪɡnəl/",
+    "example": "A smoke signal can carry a message a long way.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pigeon",
+    "ar_ly": "حمامة زاجل (تنقل الرسائل وترجع لدارها)",
+    "ipa": "/ˈpɪdʒɪn/",
+    "example": "A good pigeon could fly from Cairo to Damascus without stopping.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "information",
+    "ar_ly": "معلومات، أخبار",
+    "ipa": "/ˌɪnfəˈmeɪʃ(ə)n/",
+    "example": "Old ways of sending information were slow.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "message",
+    "ar_ly": "رسالة، خبر",
+    "ipa": "/ˈmesɪdʒ/",
+    "example": "In Africa, people used to use drums to send messages.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "used to + المصدر (عادة في الماضي)",
+    "explain_ar": "باش تحكي على حاجة كانو الناس يديروها بصفة عادية في الماضي وما بقاتش، تقول used to + فعل في المصدر: «People used to send messages using flags» يعني كانو يبعتو الرسائل بالأعلام. ما تقولش used to sent، الفعل بعد used to يبقى في المصدر."
+   },
+   {
+    "point": "النفي والسؤال متاع used to",
+    "explain_ar": "النفي بـdidn't use to: «They didn't use to have mobile phones». والسؤال بـDid ... use to: «Did people use to use drums?» ترجع use بلا d، والفعل اللي بعدها في المصدر."
+   },
+   {
+    "point": "used to مقابل المضارع",
+    "explain_ar": "«Men used to ride for hours carrying messages» حكاية على الماضي، و«Now it is easy» حكاية على توا. used to ما تتركّبش مع الوقت الحاضر، وإذا حبيت تحكي على عادة في الحاضر تقول usually ولا every day."
+   },
+   {
+    "point": "could = الماضي متاع can",
+    "explain_ar": "«A good pigeon could fly from Cairo to Damascus without stopping» يعني كان يقدر يطير. و«How many modern ways can you think of?» can للحاضر. could تتعني حتى «كان ممكن»."
+   }
+  ],
+  "explain": [
+   {
+    "en": "In the Arab world, men used to ride for hours carrying messages. When one horse was tired, they got another one. This messenger service started in 670. It was called Albaird.",
+    "ar_ly": "في بلاد العرب كانو الرجال يركبو الخيل سوايع طويلة وهم حاملين الرسائل. ولما يحصل الحصان تعب، ياخذو حصان آخر. والخدمة هذي بدات سنة 670 وتسمّات البريد.",
+    "label_ar": "الصورة 1 — الخيل"
+   },
+   {
+    "en": "People used to build lighthouses near the sea. The lighthouses warned ships of danger.",
+    "ar_ly": "الناس كانو يبنيو منارات قريبة من البحر. المنارة ضوّها يحذّر البواخر من الخطر، وخاصة في الليل ولا في الضباب.",
+    "label_ar": "الصورة 2 — المنارة"
+   },
+   {
+    "en": "People used to send messages using flags.",
+    "ar_ly": "الناس كانو يبعتو الرسائل بالأعلام. العسكري يرفع العلم ويحرّكو باش يوصل حروف وكلمات للبعيد.",
+    "label_ar": "الصورة 3 — الأعلام"
+   },
+   {
+    "en": "In Africa, people used to use drums to send messages.",
+    "ar_ly": "في إفريقيا كانو يستعملو الطبول باش يبعتو الرسائل. صوت الطبلة يوصل للقرى اللي بعيدة، وكل دقّة عندها معنى.",
+    "label_ar": "الصورة 4 — الطبول"
+   },
+   {
+    "en": "Americans used to light fires on the tops of mountains and send messages using smoke signals.",
+    "ar_ly": "في أمريكا كانو يشعلو النار فوق قمم الجبال ويبعتو الرسائل بالدخان. الدخان يطلع في السما، والناس اللي في جبل آخر يشوفوه ويفهمو الإشارة.",
+    "label_ar": "الصورة 5 — إشارات الدخان"
+   },
+   {
+    "en": "People used to use pigeons to carry messages from Egypt to Syria. A good pigeon could fly from Cairo to Damascus without stopping.",
+    "ar_ly": "الناس كانو يستعملو الحمام الزاجل باش ينقلو الرسائل من مصر لسوريا. الحمامة القوية تقدر تطير من القاهرة لدمشق بلا ما توقف.",
+    "label_ar": "الصورة 6 — الحمام الزاجل"
+   },
+   {
+    "en": "Unit 5: Communication and Sharing Information",
+    "ar_ly": "الوحدة كلها على التواصل وتبادل المعلومات: كيفاش كانو الناس يبعتو الأخبار بكري، وكيفاش يبعتوها توا بالتلفون والإنترنت.",
+    "label_ar": "فكرة الوحدة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "56",
+    "audio_needed": false,
+    "instruction": "Read and use the pictures to work out the meaning of these words: horse, lighthouse, flag, drum, smoke, signal, pigeon.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "horse (picture 1) - a large animal that people rode to carry messages",
+      "why_ar": "horse: الصورة 1 فيها راجل يركب حصان ويوصّل رسالة. الكلمة تطلع من الصورة، موش من القاموس."
+     },
+     {
+      "n": 2,
+      "answer": "lighthouse (picture 2) - a tall tower with a light that warns ships",
+      "why_ar": "lighthouse: برج طويل فيه ضو ينبّه السفن. الصورة 2 تورّي البرج والضو."
+     },
+     {
+      "n": 3,
+      "answer": "flag (picture 3) - a piece of cloth that is used to send a signal",
+      "why_ar": "flag: قطعة قماش تتبعث بيها إشارة. الصورة 3 فيها عسكري يلوّح بعلم."
+     },
+     {
+      "n": 4,
+      "answer": "drum (picture 4) - an instrument that you hit with your hands or with sticks",
+      "why_ar": "drum: طبلة يدقّو عليها باليد ولا بالعصا، والصوت يوصل بعيد. الصورة 4 تورّي الراجل يدقّ."
+     },
+     {
+      "n": 5,
+      "answer": "smoke (picture 5) - the grey cloud that comes up from a fire",
+      "why_ar": "smoke: الدخانة الرمادية اللي تطلع من النار. الصورة 5 تورّيها طالعة."
+     },
+     {
+      "n": 6,
+      "answer": "signal - a sign that carries a message; the pictures show flag signals and smoke signals",
+      "why_ar": "signal: إشارة تحمل رسالة. الصور تورّي إشارات بالعلم وبالدخان، فالإشارة هي الحاجة اللي تنقل الخبر."
+     },
+     {
+      "n": 7,
+      "answer": "pigeon (picture 6) - a bird that carries a small message and flies home",
+      "why_ar": "pigeon: حمامة زاجل تحمل ورقة صغيرة وترجع لبرجها. الصورة 6 تورّيها."
+     }
+    ],
+    "verify_note_ar": "الكلمات السبع مطبوعة فوق الصور في ص56، والصورة تعطي المعنى. كتاب المعلّم ص90 يثبّت معنى signal بسؤال تمثيلي.",
+    "why_ar": "المطلوب: تطلّع معنى الكلمات من الصور. الطريقة: الكلمة والرقم، ونشوفو الصورة، والمعنى يبان من الرسم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "57",
+    "audio_needed": false,
+    "instruction": "Discuss these questions. 1 When was the best time to use lighthouses - day or night? Why? 2 How did pigeons know where to take their messages? 3 Which of these methods was the fastest? the slowest? the safest? 4 How many modern ways of sending information can you think of?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Night, because the light is clearer at night.",
+      "why_ar": "بالليل، لأن ضو المنارة يبان أكثر في الظلام. علاش موش النهار؟ لأن الشمس تغلب الضو."
+     },
+     {
+      "n": 2,
+      "answer": "The pigeons were only sent with messages to their homes, so they could always find their way.",
+      "why_ar": "الحمامة تروح كان لبرجها، فكانو ياخذوها معاهم في القفص ويربطو الرسالة في رجلها ويسرّحوها ترجع للدار."
+     },
+     {
+      "n": 3,
+      "answer": "Example: the pigeon was the fastest over long distances, the drums were the slowest because the sound stops after a few kilometres, and the pigeon was also the safest because nobody could stop it.",
+      "why_ar": "سؤال رأي: أي طريقة كانت أسرع وعلاش. هذا مثال، والجواب يتبدّل، والمهم التعليل."
+     },
+     {
+      "n": 4,
+      "answer": "Example: text messages, WhatsApp and other app messages, email, the telephone, letters by post, radio, television.",
+      "why_ar": "طرق حديثة: رسائل التليفون، واتساب، الإيميل، والتلفون. كلها توصل في ثواني."
+     }
+    ],
+    "verify_note_ar": "أجوبة محتملة من كتاب المعلّم ص90. التمرين نقاش، فالأجوبة مفتوحة.",
+    "why_ar": "المطلوب: تناقش أربعة أسئلة على الطرق القديمة. الطريقة: نستعملو معلومات النص، وكل جواب يعلّل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "57",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 51 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B on page 51.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص51. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص51."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "51",
+    "lesson_code": "5.1",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the words from the box: lighthouses, drums, pigeons, Damascus.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "drums",
+      "why_ar": "«In Africa, people used to use ___»: الطبول، لأنها تسمع بعيد وتوصل الخبر."
+     },
+     {
+      "n": 2,
+      "answer": "Damascus",
+      "why_ar": "دمشق عاصمة سوريا، والكلمة مكتوبة في الجملة نفسها."
+     },
+     {
+      "n": 3,
+      "answer": "Lighthouses",
+      "why_ar": "«Lighthouses warn ships of danger»: المنارات هي اللي تنبّه السفن، فالجواب lighthouses."
+     },
+     {
+      "n": 4,
+      "answer": "Pigeons",
+      "why_ar": "«Pigeons can fly from Cairo to...»: الحمام هو اللي يطير ويوصل الرسالة."
+     }
+    ],
+    "verify_note_ar": "حلول التمرين في كتاب المعلّم ص91: 1 drums 2 Damascus 3 Lighthouses 4 Pigeons، وهي نفس جمل نصوص ص56–57.",
+    "why_ar": "المطلوب: تكمّل الجُمل بكلمات من الصندوق. الطريقة: نقرا الجملة ونشوفو الكلمة اللي تعطي معنى (drums, lighthouses, pigeons)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "51",
+    "lesson_code": "5.1",
+    "audio_needed": false,
+    "instruction": "Write about getting and sending messages and information. Follow the plan.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "In the past, it was difficult to get and send messages and information. Now it is easy.",
+      "why_ar": "المقدمة جاهزة في المخطّط: في الماضي كان صعيب، وتوا ساهل. نكملوها بجملة تقول الفرق."
+     },
+     {
+      "n": 2,
+      "answer": "It is easy to find out what is happening in your country and in other countries. You can go to a news website and read the news. Or you can watch the news on television.",
+      "why_ar": "الفقرة 1 تجاوب على How وWhat: كيفاش تعرف شنو صاير في بلادك وفي البلاد الأخرى."
+     },
+     {
+      "n": 3,
+      "answer": "It is also easy to get special information, for example about a famous person. You can watch a celebrity news channel on television. Or you can buy a magazine in a shop.",
+      "why_ar": "الفقرة 2 تجاوب على Where: وين تلقى معلومة خاصة على شخص مشهور ولا مكان."
+     },
+     {
+      "n": 4,
+      "answer": "Most people like to know what their friends are doing, even if they live in another country. This is easy now. You can just send a message on WhatsApp.",
+      "why_ar": "الفقرة 3 تجاوب على How can the internet help: كيفاش الإنترنت يساعد الناس اللي بعيد على بعضهم."
+     }
+    ],
+    "verify_note_ar": "الجواب المحتمل مطبوع في كتاب المعلّم ص91 (Possible answer) بنفس المخطّط. الطالب يقدر يكتب بأسلوبو.",
+    "why_ar": "المطلوب: تكتب فقرة على إرسال المعلومات في الماضي والحاضر. الطريقة: نتبعو المخطّط، وكل فقرة تجاوب على سؤال (How, Where)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l1-img1",
+    "path": "prep3/u5/images/prep3-u5-l1-img1.jpg",
+    "caption_ar": "صفحة 56 كاملة من كتاب الحصة: تمرين A والصور 1 و2 و3 (الخيل، المنارة، الأعلام) مع النصوص تحتهم",
+    "w": 800,
+    "h": 1070,
+    "bytes": 76211
+   },
+   {
+    "id": "prep3-u5-l1-img2",
+    "path": "prep3/u5/images/prep3-u5-l1-img2.jpg",
+    "caption_ar": "صفحة 57 كاملة: الصور 4 و5 و6 (الطبول، إشارات الدخان، الحمام الزاجل) وأسئلة النقاش B وإحالة C",
+    "w": 800,
+    "h": 1070,
+    "bytes": 82897
+   },
+   {
+    "id": "prep3-u5-l1-img3",
+    "path": "prep3/u5/images/prep3-u5-l1-img3.jpg",
+    "caption_ar": "صفحة 51 من كتاب الواجب: تمرين A بأربع فراغات، وتمرين B مخطّط الكتابة بثلاث فقرات",
+    "w": 800,
+    "h": 1070,
+    "bytes": 73022
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "56–57",
+   "note_ar": "الدرس فيه ستة نصوص قصيرة تحت الصور. الصوت: قارئ واحد بصوت واضح، ووقفة قصيرة بين كل نص واللي بعده.",
+   "method_ar": "mp3 لكل نص + mp3 للنصوص الستة كاملة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "In the Arab world, men used to ride for hours carrying messages. When one horse was tired, they got another one. This messenger service started in 670. It was called Albaird.",
+    "People used to build lighthouses near the sea. The lighthouses warned ships of danger.",
+    "People used to send messages using flags.",
+    "In Africa, people used to use drums to send messages.",
+    "Americans used to light fires on the tops of mountains and send messages using smoke signals.",
+    "People used to use pigeons to carry messages from Egypt to Syria. A good pigeon could fly from Cairo to Damascus without stopping."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "In the Arab world, the messenger service that started in 670 was called ...",
+    "options": [
+     "Albarid",
+     "Alhambra",
+     "Damascus"
+    ],
+    "answer": "Albarid",
+    "why_ar": "من نص ص56: «It was called Albarid»."
+   },
+   {
+    "q_en": "Why did people build lighthouses near the sea?",
+    "options": [
+     "to warn ships of danger",
+     "to send messages to Africa",
+     "to carry letters"
+    ],
+    "answer": "to warn ships of danger",
+    "why_ar": "«The lighthouses warned ships of danger» (ص56)."
+   },
+   {
+    "q_en": "How did Americans send messages from the tops of mountains?",
+    "options": [
+     "with smoke signals",
+     "with drums",
+     "with flags"
+    ],
+    "answer": "with smoke signals",
+    "why_ar": "«send messages using smoke signals» (ص57)."
+   },
+   {
+    "q_en": "A good pigeon could fly from Cairo to ... without stopping.",
+    "options": [
+     "Damascus",
+     "Tripoli",
+     "Alexandria"
+    ],
+    "answer": "Damascus",
+    "why_ar": "من نص ص57: «from Cairo to Damascus»."
+   },
+   {
+    "q_en": "Which sentence talks about a habit in the past?",
+    "options": [
+     "People used to send messages using flags.",
+     "People send messages using flags.",
+     "People are sending messages using flags."
+    ],
+    "answer": "People used to send messages using flags.",
+    "why_ar": "used to + مصدر = عادة كانت في الماضي."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "أجوبة النقاش B مأخوذة من كتاب المعلّم ص90؛ التمرين مفتوح وما فيهوش جواب واحد صحيح.",
+    "تمرين الواجب B كتابة حرّة؛ الأمثلة من الكاتب وماهيش جواب رسمي.",
+    "تسمية البريد (Albarid) مكتوبة كيما في الكتاب، وما لقيناش تفصيل زيادة عليها في كتاب المعلّم.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصوص ص56–57.",
+   "أمثلة المفردات كلها من نصوص الصور الستة.",
+   "شرح used to وcould من الجمل نفسها اللي في الدرس."
+  ]
+ }
+}

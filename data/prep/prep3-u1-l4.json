@@ -1,0 +1,447 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.4 (Problems). المصدر: كتاب الحصة ص12–13، وكتاب الواجب ص7 (A–C) وص8 (D). كل الأجوبة مقارنة بمفتاح كتاب المعلّم ص26–28 (فيه الأجوبة المحتملة لتمارين الواجب)، والصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l4",
+  "order": 4,
+  "code": "1.4",
+  "title_en": "Problems",
+  "title_ar": "صفحة المشاكل — نصايح عمّة سالي",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "12-13",
+    "pdf_page": "13-14"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "7-8",
+    "pdf_page": "8-9"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا رسالة مشكلة وجوابها ويفهم المشكلة والحل",
+   "يطلع معاني كلمات من السياق: afraid, stammer, confident",
+   "يفهم الملاحظات المختصرة (notes) والاختصارات: etc. / h.w. / e.g. / v.",
+   "يكتب نصيحة بجُمل أمر (Imperatives): Say hello. Don't hurry."
+  ],
+  "vocabulary": [
+   {
+    "en": "shy",
+    "ar_ly": "خجول / يستحي",
+    "ipa": "/ʃaɪ/",
+    "example": "I am very, very shy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "afraid",
+    "ar_ly": "خايف",
+    "ipa": "/əˈfreɪd/",
+    "example": "I am afraid to speak to the other students.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "confident",
+    "ar_ly": "واثق في روحو",
+    "ipa": "/ˈkɒnfɪdənt/",
+    "example": "You can learn to be confident.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stammer",
+    "ar_ly": "يتعتع في الكلام (يتلخبط)",
+    "ipa": "/ˈstæmə(r)/",
+    "example": "I stammer and can't say the answer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "advice",
+    "ar_ly": "نصيحة",
+    "ipa": "/ədˈvaɪs/",
+    "example": "What do you think of Aunt Sally's advice?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tip",
+    "ar_ly": "نصيحة صغيرة عملية",
+    "ipa": "/tɪp/",
+    "example": "Here are some tips to help you.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "notes",
+    "ar_ly": "ملاحظات (كلمات مختصرة، مش جُمل كاملة)",
+    "ipa": "/nəʊts/",
+    "example": "Sally has made some notes on the problems.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "embarrassed",
+    "ar_ly": "مكسوف / محرج",
+    "ipa": "/ɪmˈbærəst/",
+    "example": "I feel very embarrassed.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "h.w.",
+    "ar_ly": "اختصار homework = الواجب",
+    "ipa": "/ˈhəʊmwɜːk/",
+    "example": "Don't give her your h.w.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "e.g.",
+    "ar_ly": "اختصار for example = مثلاً",
+    "ipa": "/ˌiː ˈdʒiː/",
+    "example": "e.g. you can't copy in exams",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "v.",
+    "ar_ly": "اختصار very = هلبا",
+    "ipa": "/ˈveri/",
+    "example": "v. unhelpful",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Imperatives — جُمل الأمر للنصيحة",
+    "explain_ar": "لما ننصحو واحد، نبداو بالفعل بلا فاعل: Say hello. Talk to your teacher. Ask her for help. وفي النفي: Don't hurry. Don't give her your homework. الفاعل (you) موجود في المعنى بس ما ينكتبش."
+   },
+   {
+    "point": "Notes والاختصارات",
+    "explain_ar": "الملاحظات تكون كلمات قصيرة مش جُمل: «work hard all semester — don't work too hard before exams — bed early». الاختصارات: etc. = وغيرها، h.w. = homework، e.g. = مثلاً، v. = very. لما تكتب نصيحة من الملاحظات، تحوّلهم لجُمل كاملة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Jill is fifteen. She has just arrived in a new school. She is very shy and she is afraid to speak to the other students.",
+    "ar_ly": "جِل عندها خمسطاش سنة، توا وصلت لمدرسة جديدة. تستحي هلبا وتخاف تحكي مع الطلبة الآخرين.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "When the teacher asks her a question, she goes red and stammers, and the other students laugh at her.",
+    "ar_ly": "لما يسألها الأستاذ، تحمّر وتتعتع، والطلبة يضحكو عليها.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Aunt Sally says: a lot of people are shy, but you can learn to be confident. It takes time.",
+    "ar_ly": "عمّة سالي قالت: ناس هلبا يستحو، بس تتعلم تكون واثق في روحك. تحتاج وقت، ما تستعجلش.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Her tips: tell yourself you will speak to somebody today; be friendly and say hello; count to five before you speak; ask your teacher for a little time to answer.",
+    "ar_ly": "نصايحها: قول لروحك «توا نحكي مع حد اليوم»؛ كون بشوش وقول «أهلا»؛ عدّ لخمسة قبل ما تحكي؛ واطلب من الأستاذ شوية وقت باش تجاوب.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "12",
+    "audio_needed": false,
+    "instruction": "Look at an online magazine problem page. Do Exercises A and B on page 7 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (page 7).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص7. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص7. المطلوب تطبّق مهارة قراية صفحة المشاكل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "12",
+    "audio_needed": false,
+    "instruction": "What do you think of each piece of advice Aunt Sally gave Jill? Is it ... very good? ... good? ... not very good? Is there any other advice you would give Jill? Explain why.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Tip 3 (count to five) is very good, because it gives Jill time to think about what she wants to say. Other advice: practise at home in front of a mirror, or talk to one friend first before speaking in front of the whole class.",
+      "why_ar": "سؤال رأي: ما فيهوش جواب واحد صح. اختار نصيحة وحدة، قول مليحة ولا موش مليحة، وعلّل بكلام من الرسالة. هذا مثال."
+     }
+    ],
+    "why_ar": "المطلوب: تعطي رأيك في نصايح سالي. الطريقة: تختار نصيحة، تقول مليحة ولا لا، وتعلّل بكلام من الرسالة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "13",
+    "audio_needed": false,
+    "instruction": "Read these problems. What do you think Aunt Sally will say to the people who sent them?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "To the student who cannot sleep before exams: work hard all semester, not only in the last days; at exam time try not to worry; before bed read a story or listen to music and go to bed early.",
+      "why_ar": "باش تتوقّع نصيحة سالي، ارجع لملاحظاتها: «work hard all semester» و«don't work too hard before exams» و«try not to worry». النصيحة تتبع نفس الأفكار."
+     },
+     {
+      "n": 2,
+      "answer": "To the girl who gives her homework to her friend: I agree it is not right. Don't give her your homework, because you are not helping her — she won't learn anything and she can't copy in exams. Explain this to her.",
+      "why_ar": "نفس الملاحظات: not right، don't give her your h.w.، not helping her، she won't learn. رتّبهم كيما جايّين في الملاحظات."
+     }
+    ],
+    "why_ar": "المطلوب: تتوقّع نصيحة سالي للمشاكل الجديدة. الطريقة: نستعملو نفس أفكار ملاحظاتها، موش نخترعو."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "13",
+    "audio_needed": false,
+    "instruction": "Sally has made some notes on the problems. Read the notes and answer these questions: 1 What do these mean: etc. / h.w. / e.g. / v.? 2 How are notes different from sentences and paragraphs?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "etc. = et cetera (and so on) - وغيرها؛ h.w. = homework - الواجب؛ e.g. = for example - مثلاً؛ v. = very - هلبا.",
+      "why_ar": "اختصارات الكتابة السريعة: etc. من et cetera يعني وغيرها، h.w. = homework، e.g. = for example، v. = verb. تلقاهم في الملاحظات وفي القاموس."
+     },
+     {
+      "n": 2,
+      "answer": "Notes don't have full sentences. Words are missing and there isn't correct punctuation.",
+      "why_ar": "الملاحظات مش جُمل: كلمات مختصرة، شرطات بدل الترقيم، وبلا فاعل وفعل كاملين. علاش؟ لأنها للاستعمال السريع وقت ما تكتب لنفسك."
+     }
+    ],
+    "why_ar": "المطلوب: تفهم اختصارات الملاحظات. الطريقة: كل اختصار يتفتح لكلمة كاملة، والملاحظة مش جملة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "13",
+    "audio_needed": false,
+    "instruction": "Now do Exercises C and D on pages 7 and 8 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises C and D (pages 7-8).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص7 و8. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص7 و8. المطلوب تكتب النصيحة من الملاحظات."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "7",
+    "lesson_code": "1.4",
+    "instruction": "Read the problem section in the magazine blog on page 12 of your Course Book. Who has a problem? What is it? Write it in your own words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Jill.",
+      "why_ar": "جِل هي اللي كتبت المشكلة، والباقي في الصفحة ردود سالي عليها. اسمها في أول الرسالة."
+     },
+     {
+      "n": 2,
+      "answer": "She is very shy. She is afraid to speak to the other students and she cannot make new friends. When the teacher asks her a question she goes red and stammers, and the other students laugh at her.",
+      "why_ar": "نلخّصو بكلماتنا: خجولة، خايفة تحكي مع الطلبة، ما تكوّنش صحاب، وتحمّر وتتعتع. كل وحدة من هذي تفصيل من رسالتها."
+     }
+    ],
+    "audio_needed": false,
+    "why_ar": "المطلوب: تعرف شكون عندها المشكلة وشنو هي، بكلماتك. الطريقة: نقرا الرسالة ونلخّصو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "7",
+    "lesson_code": "1.4",
+    "instruction": "Now read both letters on page 12 of your Course Book and find the following:",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "afraid",
+      "why_ar": "afraid: النص يقول «I am afraid to speak»، والكلمة مطلوبة بمعناها في السياق."
+     },
+     {
+      "n": 2,
+      "answer": "stammer",
+      "why_ar": "stammer: «I stammer and can't say the answer» يعني تتعتع في الكلام."
+     },
+     {
+      "n": 3,
+      "answer": "confident",
+      "why_ar": "confident عكس shy: واثق في روحو. سالي نصحتها تكون confident، يعني ما تخافش من الناس."
+     },
+     {
+      "n": 4,
+      "answer": "hello",
+      "why_ar": "hello: النص يقول «Be friendly. Say hello to the other girls and smile». الكلمة المطلوبة هي التحية."
+     }
+    ],
+    "audio_needed": false,
+    "why_ar": "المطلوب: تلقى كلمات في النص بمعناها. الطريقة: نقرا الجملة اللي فيها الكلمة، والمعنى يبان من السياق."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "7",
+    "lesson_code": "1.4",
+    "instruction": "Now read the two problems on page 13 of your Course Book and use Aunt Sally's notes to write her advice. Write one paragraph to each person.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Work hard all semester. Don't work too hard before exams. At exam time, try not to worry. Before you go to bed, read a story or listen to music. Go to bed early. Good luck!",
+      "why_ar": "نحوّلو ملاحظات سالي لجُمل أمر: work hard all semester، don't work too hard before exams، try not to worry. الأمر يبدا بالفعل بلا to، والنفي بـdon't."
+     },
+     {
+      "n": 2,
+      "answer": "I agree. It is not right. Don't give your homework to your friend. You are not helping her. If she doesn't do her own work, she won't learn anything. She can't copy in exams. Explain this to her. I hope she understands.",
+      "why_ar": "نفس الطريقة مع الملاحظات الثانية: agree، not right، don't give your h.w.، not helping her، she won't learn. كل ملاحظة تولّي جملة كاملة."
+     }
+    ],
+    "why_ar": "المطلوب: تكتب نصيحة سالي من ملاحظاتها. القاعدة: جُمل أمر (work hard / don't give)، وكل ملاحظة تولّي جملة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "D",
+    "printed_page": "8",
+    "lesson_code": "1.4",
+    "instruction": "Read these problems. Use Aunt Sally's notes to write her advice.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "To stop stammering, try this: why not count to five before you speak? Think about what you want to say. You can also ask your teacher to help. She will understand.",
+      "why_ar": "من الملاحظات: count to five before you speak، think about what you want to say، ask your teacher. نستعملو نفس الكلمات في جُمل أمر."
+     },
+     {
+      "n": 2,
+      "answer": "Write new words in groups in your vocabulary book, for example names of food, buildings or clothes. Ask your brother or sister for help. Try to learn five new words every day.",
+      "why_ar": "من الملاحظات: write words in groups in your vocabulary book، e.g. names of food. e.g. تعني مثال، فنزيدو أمثلة من عندنا."
+     }
+    ],
+    "why_ar": "نفس الطريقة على مشكلتين جديدتين: نحوّلو الملاحظات المختصرة لجُمل أمر كاملة.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l4-img1",
+    "path": "prep3/u1/images/prep3-u1-l4-img1.jpg",
+    "caption_ar": "صفحة 12 كاملة: تمرين A، صفحة المشاكل (رسالة جِل وجواب عمّة سالي بنصايحها الأربعة)، وتمرين B",
+    "w": 800,
+    "h": 1070,
+    "bytes": 76859
+   },
+   {
+    "id": "prep3-u1-l4-img2",
+    "path": "prep3/u1/images/prep3-u1-l4-img2.jpg",
+    "caption_ar": "تمارين A وB وC — كتاب الواجب ص7",
+    "w": 800,
+    "h": 888,
+    "bytes": 64286
+   },
+   {
+    "id": "prep3-u1-l4-img3",
+    "path": "prep3/u1/images/prep3-u1-l4-img3.jpg",
+    "caption_ar": "تمرين D — كتابة النصيحة من الملاحظات (كتاب الواجب ص8)",
+    "w": 800,
+    "h": 925,
+    "bytes": 35931
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "12",
+   "note_ar": "نص القراءة: رسالة جِل وجواب عمّة سالي كاملين. الصوت: قراءة واضحة، سرعة 0.95–1.0، صوت مختلف للرسالة وصوت مختلف للجواب.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Aunt Sally answers your problems",
+    "Dear Aunt Sally,",
+    "I am very, very shy. I have just arrived in a new school and I am afraid to speak to the other students. I cannot make new friends. When the teacher asks me a question in class, I go red. I stammer and can't say the answer even when I know it. The other students laugh at me. Can you help me? Jill (aged 15)",
+    "Dear Jill,",
+    "A lot of people are shy, but you can learn to be confident. Don't hurry. It takes time. Here are some tips to help you.",
+    "1 Before you go to school, say to yourself, 'I will speak to somebody today.'",
+    "2 Be friendly. Say 'hello' to the other girls and smile.",
+    "3 To stop stammering, try this. Before you try to speak, count to five and think again about what you want to say.",
+    "4 Talk to your teacher. Ask her to give you a little time to answer.",
+    "Good luck! Aunt Sally"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Jill is ___ to speak to the other students.",
+    "options": [
+     "afraid",
+     "confident",
+     "friendly"
+    ],
+    "answer": "afraid",
+    "why_ar": "من النص: I am afraid to speak."
+   },
+   {
+    "q_en": "The opposite of 'shy' is ___.",
+    "options": [
+     "confident",
+     "impolite",
+     "lazy"
+    ],
+    "answer": "confident",
+    "why_ar": "واثق في روحو = عكس الخجل."
+   },
+   {
+    "q_en": "___ hurry. It takes time.",
+    "options": [
+     "Don't",
+     "Not",
+     "No"
+    ],
+    "answer": "Don't",
+    "why_ar": "جملة أمر في النفي: Don't + فعل."
+   },
+   {
+    "q_en": "In notes, 'e.g.' means ___.",
+    "options": [
+     "for example",
+     "and so on",
+     "very"
+    ],
+    "answer": "for example",
+    "why_ar": "e.g. = مثلاً."
+   },
+   {
+    "q_en": "How many tips does Aunt Sally give Jill?",
+    "options": [
+     "Four",
+     "Three",
+     "Five"
+    ],
+    "answer": "Four",
+    "why_ar": "جوابها فيه أربع نصايح مرقّمة 1–4 في صفحة المشاكل."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مراجعة مودل ثاني (تقرير 1 يناير 2027)",
+   "review_result": "بنود l4 اتصلّحوا في هذي النسخة: الأجوبة ولّت مرقّمة بالإنجليزي + why_ar، والأجوبة الحرّة وُلّت نماذج، والدارجة تصلّحت",
+   "unverified_items": [
+    "تمارين B وC في كتاب الحصة أسئلة رأي/توقّع — الأجوبة نماذج، ما فيها جواب وحيد.",
+    "تمارين C وD في الواجب كتابة حرّة؛ الجواب اللي عندنا نموذج من مفتاح المعلّم ص27، والتلميذ يكتب صياغته."
+   ],
+   "status_ar": "مصحّح حسب مراجعة 1 يناير 2027 — جاهز لمراجعة ثانية."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب.",
+   "تمارين C وD في الواجب كتابة حرّة، فالأجوبة نماذج مقارنة بمفتاح المعلّم ص27.",
+   "الفرق بين notes والجُمل مشروح من الكتاب نفسه (Notes don't have full sentences)."
+  ]
+ }
+}

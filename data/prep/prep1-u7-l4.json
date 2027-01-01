@@ -1,0 +1,280 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.4 (Did you go to the beach yesterday?). المصدر: كتاب الحصة ص56، وكتاب الواجب ص52. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l4",
+  "order": 4,
+  "code": "7.4",
+  "title_en": "Did you go to the beach yesterday?",
+  "title_ar": "حوار في الماضي — Did you …?",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 56,
+    "pdf_page": 58
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "52-53",
+    "pdf_page": [
+     52,
+     53
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل Did you …? ويجاوب Yes, I did / No, I didn't",
+   "يستعمل أفعال شاذة في الحكاية: went, caught, had, drank, cooked, did",
+   "يحكي شنو عمل البارح بالترتيب: First / Then / After that",
+   "يكوّن حوار مع زميله على نشاط البارح"
+  ],
+  "vocabulary": [
+   {
+    "en": "go / went",
+    "ar_ly": "يمشي / مشى",
+    "ipa": "/ɡəʊ/ /went/",
+    "example": "I went with Hasan and his family.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "catch / caught",
+    "ar_ly": "يصطاد / صطاد",
+    "ipa": "/kætʃ/ /kɔːt/",
+    "example": "Hasan's father caught some fish.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cook / cooked",
+    "ar_ly": "يطبخ / طبخ",
+    "ipa": "/kʊk/ /kʊkt/",
+    "example": "We cooked the fish.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boat",
+    "ar_ly": "فلوكة",
+    "ipa": "/bəʊt/",
+    "example": "We went out in a boat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "a long walk",
+    "ar_ly": "مشية طويلة",
+    "ipa": "/ə lɒŋ wɔːk/",
+    "example": "We went for a long walk along the beach.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "anything else",
+    "ar_ly": "حاجة أخرى",
+    "ipa": "/ˈeniθɪŋ els/",
+    "example": "Did you have anything else?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "didn't",
+    "ar_ly": "ما …ش (نفي الماضي)",
+    "ipa": "/ˈdɪdnt/",
+    "example": "No, I didn't.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Did you …?",
+    "explain_ar": "Did you go to the beach yesterday? — Yes, I did. / No, I didn't. بعد did الفعل بلا ed."
+   },
+   {
+    "point": "الترتيب في الحكاية",
+    "explain_ar": "First, … / Then … / After that … / In the evening … — كلمات تربط الأحداث بالترتيب."
+   },
+   {
+    "point": "didn't = did not",
+    "explain_ar": "didn't = did not. نفس المعنى، والاختصار هو اللي نستعملوه في الكلام."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Did you go to the beach yesterday, Ahmed? — Yes, I did. I went with Hasan and his family.",
+    "ar_ly": "مشيت للبحر البارح يا أحمد؟ — اي، مشيت مع حسن وعايلته.",
+    "label_ar": "نص مطبوع في الكتاب (ص56)"
+   },
+   {
+    "en": "First, we went out in a boat. Hasan's father caught some fish. Then we had lunch on the beach. We cooked the fish. It was very good.",
+    "ar_ly": "أول حاجة طلعنا في فلوكة، وبو حسن صطاد حوت. بعدها تعشّينا على البحر وطبخنا الحوت — كان بنين هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص56)"
+   },
+   {
+    "en": "Did you have anything else? — We had some bread and salad and we drank lots of water.",
+    "ar_ly": "خديتو حاجة أخرى؟ — خدينا خبز وسلاطة وشربنا ماء هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص56)"
+   },
+   {
+    "en": "What did you do after that? — Hasan and I went for a long walk along the beach. We went home at five o'clock and I did my homework.",
+    "ar_ly": "بعدها شنو عملتو؟ — أنا وحسن مشينا مشية طويلة على البحر، ورجعنا للدار الساعة خمسة وعملت واجبي.",
+    "label_ar": "نص مطبوع في الكتاب (ص56)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 56,
+    "instruction": "Listen and follow the conversation. Then practise it with a partner.",
+    "answers_ar": "الحوار مطبوع كامل بين عمر وأحمد: البحر، الفلوكة، صيد الحوت، الغدا، المشية، الرجوع الساعة خمسة والواجب.",
+    "why_ar": "الحوار كامل بين عمر وأحمد: البحر، الفلوكة، صيد الحوت. علاش نقراه؟ لأنه يورينا كيفاش نسألو في الماضي: Did you…? — Yes, I did.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 56,
+    "instruction": "What did your partner do yesterday? Guess. (Did you watch TV? / Did you read a book?)",
+    "answers_ar": "حوار حر بين زوز تلاميذ. نماذج: Did you watch TV? — No, I didn't. / Did you go fishing? — Yes, I did. الأفكار: go fishing, play football, play table tennis, go shopping, go to the park, go for a walk.",
+    "why_ar": "نخمّنو شنو دار صاحبنا: Did you watch TV? — No, I didn't. علاش نخمّنو؟ لأن السؤال في الماضي جوابه yes/no، والتخمين جزء من اللعبة."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "52-53",
+    "lesson_code": "7.4",
+    "instruction": "Make a conversation with your partner.",
+    "answers_ar": "الحوار كامل: Aisha: Did you go to that new café yesterday? / Amna: Yes, I did. / Aisha: Was it nice? / Amna: Yes, it was. / Aisha: What did you have? / Amna: I had a salad. / Aisha: Did you have anything to drink? / Amna: Yes, I had a glass of orange juice.",
+    "why_ar": "الحوار كامل: Did you go to that new café? — Yes, I did. Was it nice? — Yes, it was. علاش was في السؤال الثاني؟ لأننا نسألو على الوصف (nice) مو على الفعل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 53,
+    "lesson_code": "7.4",
+    "instruction": "Now write the conversation.",
+    "answers_ar": "نفس الحوار اللي فوق مكتوب كامل بأسطر Aisha و Amna بالترتيب.",
+    "why_ar": "نكتبو نفس الحوار بأسطر. علاش؟ لأن الكتابة تثبّت الترتيب: سؤال، جواب، سؤال، جواب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l4-img1",
+    "path": "prep1/u7/images/prep1-u7-l4-cb-a.jpg",
+    "caption_ar": "حوار عمر وأحمد عن البحر (كتاب الحصة ص56)",
+    "w": 800,
+    "h": 772,
+    "bytes": 91963
+   },
+   {
+    "id": "prep1-u7-l4-img2",
+    "path": "prep1/u7/images/prep1-u7-l4-cb-b.jpg",
+    "caption_ar": "تمرين B — Did you …? وصندوق الأفكار (كتاب الحصة ص56)",
+    "w": 800,
+    "h": 580,
+    "bytes": 50995
+   },
+   {
+    "id": "prep1-u7-l4-img3",
+    "path": "prep1/u7/images/prep1-u7-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — كمّل الحوار (كتاب الواجب ص52)",
+    "w": 800,
+    "h": 411,
+    "bytes": 20704
+   },
+   {
+    "id": "prep1-u7-l4-img4",
+    "path": "prep1/u7/images/prep1-u7-l4-wb-a2.jpg",
+    "caption_ar": "باقي الحوار — الأكل والشرب (كتاب الواجب ص53)",
+    "w": 800,
+    "h": 548,
+    "bytes": 26364
+   },
+   {
+    "id": "prep1-u7-l4-img5",
+    "path": "prep1/u7/images/prep1-u7-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — اكتب الحوار (كتاب الواجب ص53)",
+    "w": 800,
+    "h": 1338,
+    "bytes": 41706
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Did you go to the beach? — Yes, I ___ .",
+    "options": [
+     "did",
+     "was",
+     "do"
+    ],
+    "answer": "did",
+    "why_ar": "سؤال did → جواب did."
+   },
+   {
+    "q_en": "catch → ___",
+    "options": [
+     "caught",
+     "catched",
+     "catchd"
+    ],
+    "answer": "caught",
+    "why_ar": "شاذ."
+   },
+   {
+    "q_en": "We ___ the fish on the beach.",
+    "options": [
+     "cooked",
+     "cook",
+     "cooks"
+    ],
+    "answer": "cooked",
+    "why_ar": "الماضي + ed (منتظم)."
+   },
+   {
+    "q_en": "No, I ___ .",
+    "options": [
+     "didn't",
+     "wasn't",
+     "don't"
+    ],
+    "answer": "didn't",
+    "why_ar": "نفي سؤال did بـ didn't."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.4 CB A معلّم audio_needed رغم إن الحوار مطبوع."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص56 كصورة (1 يناير 2027).",
+   "workbook_answers — ص52؛ الحوار مكمّل من العلامات."
+  ]
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.5 (I didn't like it.). المصدر: كتاب الحصة ص57، وكتاب الواجب ص53. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l5",
+  "order": 5,
+  "code": "7.5",
+  "title_en": "I didn't like it.",
+  "title_ar": "عجبني / ما عجبنيش — it و very/too",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 57,
+    "pdf_page": 59
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "53-54",
+    "pdf_page": [
+     53,
+     54
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقول رايو: I liked it / I didn't like it",
+   "يسأل What did you think of it? ويجاوب",
+   "يستعمل it بدل الاسم المكرر",
+   "يفرّق بين very (هلبا) و too (هلبا أكثر من اللازم)"
+  ],
+  "vocabulary": [
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "I went to that new museum yesterday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What did you think of it?",
+    "ar_ly": "شنو رايك فيه؟",
+    "ipa": "/wɒt dɪd juː θɪŋk əv ɪt/",
+    "example": "What did you think of it?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "interesting",
+    "ar_ly": "مثير للاهتمام",
+    "ipa": "/ˈɪntrəstɪŋ/",
+    "example": "It was very interesting.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "too",
+    "ar_ly": "هلبا (أكثر من اللازم)",
+    "ipa": "/tuː/",
+    "example": "It was too sweet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "very",
+    "ar_ly": "هلبا",
+    "ipa": "/ˈveri/",
+    "example": "It was very interesting.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sweet",
+    "ar_ly": "حلو / حلوة",
+    "ipa": "/swiːt/",
+    "example": "The cake was too sweet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "film",
+    "ar_ly": "فيلم",
+    "ipa": "/fɪlm/",
+    "example": "Did you see that film on TV yesterday?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "it",
+    "explain_ar": "it كلمة زرقاء في الكتاب: تعوّض الاسم (the museum / the cake / the film) حتى ما نكرروش."
+   },
+   {
+    "point": "very / too",
+    "explain_ar": "very = هلبا (حاجة مليحة). too = هلبا أكثر من اللازم (حاجة ما مليحةش). too sweet = حلو هلبا ما ينوكلش."
+   },
+   {
+    "point": "I didn't like it",
+    "explain_ar": "نفي الماضي: didn't + فعل أصلي (like، not liked)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Omar: I went to that new museum yesterday. Ahmed: What did you think of it? Omar: I liked it. It was very interesting.",
+    "ar_ly": "عمر: مشيت للمتحف الجديد البارح. أحمد: شنو رايك فيه؟ عمر: عجبني، كان مثير للاهتمام هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص57)"
+   },
+   {
+    "en": "Fatima: What did you think of the cake? Hala: I didn't like it. It was too sweet.",
+    "ar_ly": "فاطمة: شنو رايك في الحلوى؟ هالة: ما عجبتنيش، كانت حلوة هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص57)"
+   },
+   {
+    "en": "Ali: Did you see that film on TV yesterday? Hasan: Yes, I did. Ali: What did you think of it? Hasan: I didn't like it. It was too long.",
+    "ar_ly": "علي: شفت الفيلم اللي في التلفزة البارح؟ حسن: اي. علي: شنو رايك فيه؟ حسن: ما عجبنيش، كان طويل هلبا.",
+    "label_ar": "نص مطبوع في الكتاب (ص57)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 57,
+    "instruction": "Listen and follow the conversations.",
+    "answers_ar": "ثلاث حوارات: المتحف (it = museum)، الحلوى (it = cake)، الفيلم (it = film).",
+    "why_ar": "ثلاث حوارات: المتحف، الحلوى، الفيلم. علاش it في كلهم؟ لأنها تعوّض الاسم اللي تحكى عليه (museum, cake, film)، وما نعاودوش الاسم كل مرة.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 57,
+    "instruction": "Look at the blue words. What do they mean?",
+    "answers_ar": "الكلمات الزرقاء = it. معناها «هو/هي» للحوايج والأشياء: تعوّض الاسم اللي تحكى عليه.",
+    "why_ar": "الكلمات الزرقاء = it، معناها «هو/هي» للحوايج. علاش نحتاجوها؟ لأن التكرار يطوّل الكلام، وit تخلي الجملة قصيرة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 57,
+    "instruction": "Practise the conversations.",
+    "answers_ar": "الحوارات تتقرا بالصوت مع الزميل.",
+    "why_ar": "الحوارات تتقرا بالصوت مع الزميل. علاش؟ لأن النبرة في السؤال تختلف على الجواب، والقراية بصوت عالي تثبّت."
+   },
+   {
+    "exercise": "Look!",
+    "printed_page": 57,
+    "instruction": "very sweet / too sweet",
+    "answers_ar": "very sweet = حلو هلبا (ومليح). too sweet = حلو هلبا أكثر من اللازم (ما ينوكلش).",
+    "why_ar": "very sweet = حلو هلبا (ومليح). too sweet = حلو أكثر من اللازم (ما ينوكلش). علاش الفرق؟ لأن too فيها معنى الزيادة اللي تضرّ، وvery بس تقوّي الصفة."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 53,
+    "lesson_code": "7.5",
+    "instruction": "Choose the correct words to complete the sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "very",
+      "why_ar": "I liked the chicken → معناها مليح، فـ very."
+     },
+     {
+      "n": 2,
+      "answer": "too",
+      "why_ar": "I didn't like the boat trip → too cold (هلبا برد)."
+     },
+     {
+      "n": 3,
+      "answer": "too",
+      "why_ar": "ما شراش الفستان → too expensive (غالي هلبا)."
+     },
+     {
+      "n": 4,
+      "answer": "too",
+      "why_ar": "ما يلبسش الصباط → too small (صغير هلبا)."
+     },
+     {
+      "n": 5,
+      "answer": "very",
+      "why_ar": "اللعبة مثيرة للاهتمام → very interesting."
+     }
+    ],
+    "why_ar": "نختارو very ولا too: very للتقوية، وtoo للزيادة اللي تضرّ. علاش؟ لأن «حلو هلبا» تمدح، و«حلو زيادة» تذمّ."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "53-54",
+    "lesson_code": "7.5",
+    "instruction": "Use the pronouns in the box to replace the underlined words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They",
+      "why_ar": "My grandparents = جماعة → They."
+     },
+     {
+      "n": 2,
+      "answer": "He",
+      "why_ar": "جدي = راجل واحد → He (والفعل doesn't مناسب)."
+     },
+     {
+      "n": 3,
+      "answer": "It",
+      "why_ar": "Our old car = حاجة → It."
+     },
+     {
+      "n": 4,
+      "answer": "She",
+      "why_ar": "Aisha = بنت → She."
+     },
+     {
+      "n": 5,
+      "answer": "We",
+      "why_ar": "My sister and I = أنا + غيري → We."
+     }
+    ],
+    "why_ar": "نبدّلو الأسماء المكررة بالضمائر: They، He، It، She. علاش؟ لأن الضمير يعوّض الاسم، والجملة تبقى مفهومة بلا تكرار."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l5-img1",
+    "path": "prep1/u7/images/prep1-u7-l5-cb-c1.jpg",
+    "caption_ar": "حوار المتحف — it (كتاب الحصة ص57)",
+    "w": 800,
+    "h": 506,
+    "bytes": 50881
+   },
+   {
+    "id": "prep1-u7-l5-img2",
+    "path": "prep1/u7/images/prep1-u7-l5-cb-c2.jpg",
+    "caption_ar": "حوار الحلوى — too sweet (كتاب الحصة ص57)",
+    "w": 800,
+    "h": 709,
+    "bytes": 70638
+   },
+   {
+    "id": "prep1-u7-l5-img3",
+    "path": "prep1/u7/images/prep1-u7-l5-cb-c3.jpg",
+    "caption_ar": "حوار الفيلم — too long (كتاب الحصة ص57)",
+    "w": 800,
+    "h": 550,
+    "bytes": 49214
+   },
+   {
+    "id": "prep1-u7-l5-img4",
+    "path": "prep1/u7/images/prep1-u7-l5-cb-bc-look.jpg",
+    "caption_ar": "تمرين B و C وصندوق Look! (كتاب الحصة ص57)",
+    "w": 800,
+    "h": 836,
+    "bytes": 44643
+   },
+   {
+    "id": "prep1-u7-l5-img5",
+    "path": "prep1/u7/images/prep1-u7-l5-wb-a.jpg",
+    "caption_ar": "تمرين A — very / too (كتاب الواجب ص53)",
+    "w": 800,
+    "h": 437,
+    "bytes": 41173
+   },
+   {
+    "id": "prep1-u7-l5-img6",
+    "path": "prep1/u7/images/prep1-u7-l5-wb-b.jpg",
+    "caption_ar": "تمرين B — الضمائر (كتاب الواجب ص53)",
+    "w": 800,
+    "h": 201,
+    "bytes": 13814
+   },
+   {
+    "id": "prep1-u7-l5-img7",
+    "path": "prep1/u7/images/prep1-u7-l5-wb-b2.jpg",
+    "caption_ar": "تمرين B — بنود 1–5 (كتاب الواجب ص54)",
+    "w": 800,
+    "h": 519,
+    "bytes": 39730
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "I liked the film. It was ___ good.",
+    "options": [
+     "very",
+     "too",
+     "much"
+    ],
+    "answer": "very",
+    "why_ar": "رأي إيجابي → very."
+   },
+   {
+    "q_en": "I couldn't eat the cake. It was ___ sweet.",
+    "options": [
+     "very",
+     "too",
+     "a"
+    ],
+    "answer": "too",
+    "why_ar": "ما قدرتش → أكثر من اللازم."
+   },
+   {
+    "q_en": "What did you think ___ it?",
+    "options": [
+     "of",
+     "for",
+     "in"
+    ],
+    "answer": "of",
+    "why_ar": "think of = راي."
+   },
+   {
+    "q_en": "the cake → ___",
+    "options": [
+     "it",
+     "he",
+     "she"
+    ],
+    "answer": "it",
+    "why_ar": "الحوايج بـ it."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.5 CB A معلّم audio_needed رغم إن الحوارات مطبوعة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص57.",
+   "workbook_answers — ص53."
+  ]
+ }
+}

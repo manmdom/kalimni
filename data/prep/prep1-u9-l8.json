@@ -1,0 +1,278 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.8 (A trip to England). المصدر: كتاب الحصة ص76، وكتاب الواجب ص73. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l8",
+  "order": 8,
+  "code": "9.8",
+  "title_en": "A trip to England",
+  "title_ar": "رحلة لإنجلترا — رسالة محمد",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 76,
+    "pdf_page": 78
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 73,
+    "pdf_page": 73
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا رسالة ويستخرج منها أنواع النقل والأيام والأماكن",
+   "يجاوب على أسئلة When did …? / When is he going to …? من نص الرسالة",
+   "يستعمل is staying / is going / wants to / can + فعل في وصف خطة سفر",
+   "يكتب جمل كاملة عن الرحلة من الرسالة"
+  ],
+  "vocabulary": [
+   {
+    "en": "trip",
+    "ar_ly": "رحلة",
+    "ipa": "/trɪp/",
+    "example": "A trip to England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "arrive",
+    "ar_ly": "يوصل",
+    "ipa": "/əˈraɪv/",
+    "example": "My plane arrived yesterday at eleven o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plane",
+    "ar_ly": "طيارة",
+    "ipa": "/pleɪn/",
+    "example": "My plane arrived yesterday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "underground train",
+    "ar_ly": "مترو",
+    "ipa": "/ˈʌndəɡraʊnd treɪn/",
+    "example": "I went into London by underground train.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "conference",
+    "ar_ly": "مؤتمر",
+    "ipa": "/ˈkɒnfərəns/",
+    "example": "Tomorrow I am going to the conference.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hospital",
+    "ar_ly": "مستشفى",
+    "ipa": "/ˈhɒspɪtl/",
+    "example": "He showed me the hospital.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cousin",
+    "ar_ly": "ولد العم/الخال",
+    "ipa": "/ˈkʌzn/",
+    "example": "I want to visit my cousin on Sunday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hotel",
+    "ar_ly": "فندق",
+    "ipa": "/həʊˈtel/",
+    "example": "I am staying at a very nice hotel.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "letter",
+    "ar_ly": "رسالة",
+    "ipa": "/ˈletə/",
+    "example": "He wrote a letter to Ali's mother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "next Tuesday",
+    "ar_ly": "الثلاثاء الجاي",
+    "ipa": "/nekst ˈtjuːzdeɪ/",
+    "example": "I'll see you all next Tuesday.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "is staying / is going",
+    "explain_ar": "في الرسالة محمد يحكي على حاجتين: هو قاعد في فندق (is staying) وناشط للحفلة غدوة (is going to the conference)."
+   },
+   {
+    "point": "by + وسيلة النقل",
+    "explain_ar": "by underground train, by bus, by plane, by car. ومع الباص نقولو on a London bus."
+   },
+   {
+    "point": "When did …?",
+    "explain_ar": "When did he arrive? — Yesterday at eleven o'clock. الماضي بـ did."
+   },
+   {
+    "point": "When is he going to …?",
+    "explain_ar": "When is he going to the conference? — Tomorrow. السؤال على المستقبل بـ is going to."
+   }
+  ],
+  "explain": [
+   {
+    "en": "My plane arrived yesterday at eleven o'clock.",
+    "ar_ly": "طيارتي وصلت أمس الساعة 11.",
+    "label_ar": "من الرسالة (ص76)"
+   },
+   {
+    "en": "I went into London by underground train. That was interesting. It took about an hour.",
+    "ar_ly": "دخلت لندن بالمترو. كان شي مثير. خدت حوالي ساعة.",
+    "label_ar": "من الرسالة (ص76)"
+   },
+   {
+    "en": "I am staying at a very nice hotel in West London.",
+    "ar_ly": "قاعد في فندق مليح بزّاف في غرب لندن.",
+    "label_ar": "من الرسالة (ص76)"
+   },
+   {
+    "en": "Tomorrow I am going to the conference. I'll phone on Friday to tell you about it.",
+    "ar_ly": "غدوة ناشط للمؤتمر. نتّصل الجمعة نقولك عليه.",
+    "label_ar": "من الرسالة (ص76)"
+   },
+   {
+    "en": "I want to visit my cousin on Sunday. I can go there on a London bus!",
+    "ar_ly": "نبي نزور ولد عمي الأحد. نقدر نروح له بباص لندن!",
+    "label_ar": "من الرسالة (ص76)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 76,
+    "instruction": "Read the letter and answer the questions.",
+    "answers_ar": "1. Can you find three kinds of transport in the letter? → Yes: plane, underground train, London bus. · 2. When did Mohammed arrive in London? → Yesterday at eleven o'clock (الرسالة مكتوبة الأربعاء 31 مايو، فأمس = الثلاثاء 30 مايو). · 3. When did he meet Dr Williams? → Today, for lunch (الأربعاء 31 مايو). · 4. When is he going to the conference? → Tomorrow (الخميس 1 يونيو). · 5. When does he want to visit his cousin? → On Sunday. · 6. When is he going home? → Next Tuesday.",
+    "why_ar": "الأسئلة تنحل من الرسالة: plane، underground، bus، والتواريخ تتحسب من تاريخ كتابة الرسالة. علاش من الرسالة؟ لأنها هي المصدر، وما نخمّنوش.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 73,
+    "lesson_code": "9.8",
+    "instruction": "Complete the sentences.",
+    "answers_ar": "1. Mohammed **is staying** in a hotel. · 2. Tomorrow he **is going** to the conference. · 3. He wants **to visit** his cousin on Sunday. · 4. He can **go** there on a London bus.",
+    "why_ar": "نكمّلو: is staying، is going، wants to visit، can go. علاش is staying؟ لأنها خطة مؤكدة في المستقبل، وwant to وcan ياخدو الفعل بعدهم مجرد.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l8-img1",
+    "path": "prep1/u9/images/prep1-u9-l8-cb-a.jpg",
+    "caption_ar": "تمرين A — رسالة محمد من إنجلترا (كتاب الحصة ص76)",
+    "w": 800,
+    "h": 833,
+    "bytes": 93347
+   },
+   {
+    "id": "prep1-u9-l8-img2",
+    "path": "prep1/u9/images/prep1-u9-l8-cb-b.jpg",
+    "caption_ar": "تمرين A — الأسئلة الستة على الرسالة (كتاب الحصة ص76)",
+    "w": 800,
+    "h": 592,
+    "bytes": 46334
+   },
+   {
+    "id": "prep1-u9-l8-img3",
+    "path": "prep1/u9/images/prep1-u9-l8-wb-a.jpg",
+    "caption_ar": "تمرين A — نكمّلو الجمل عن الرسالة (كتاب الواجب ص73)",
+    "w": 800,
+    "h": 431,
+    "bytes": 26336
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "My plane ___ yesterday at eleven o'clock.",
+    "options": [
+     "arrived",
+     "arrives",
+     "arriving"
+    ],
+    "answer": "arrived",
+    "why_ar": "yesterday مع الماضي: arrived."
+   },
+   {
+    "q_en": "I am staying ___ a nice hotel.",
+    "options": [
+     "at",
+     "on",
+     "by"
+    ],
+    "answer": "at",
+    "why_ar": "at + المكان: at a hotel."
+   },
+   {
+    "q_en": "He can ___ there on a London bus.",
+    "options": [
+     "go",
+     "going",
+     "went"
+    ],
+    "answer": "go",
+    "why_ar": "بعد can الفعل بلا تغيير."
+   },
+   {
+    "q_en": "I want ___ my cousin on Sunday.",
+    "options": [
+     "to visit",
+     "visit",
+     "visiting"
+    ],
+    "answer": "to visit",
+    "why_ar": "want + to + فعل."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.8 CB A سؤال 2–4 — التواريخ (أمس/اليوم/غدوة) تتطلع من تاريخ الرسالة Wednesday 31st May، وهذا استنتاج من النص مش تخمين.",
+    "الوحدة 9 كاملة بلا صوت رسمي: كل تمرين سماع معروض كتمرين سماع مع تنبيه إن الصوت مش متوفر."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص76 كصورة (1 يناير 2027).",
+   "workbook_answers — ص73."
+  ]
+ }
+}

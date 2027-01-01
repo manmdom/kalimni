@@ -1,0 +1,264 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.6 (What games do you play?). المصدر: كتاب الحصة ص10، وكتاب الواجب ص9. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l6",
+  "order": 6,
+  "code": "1.6",
+  "title_en": "What games do you play?",
+  "title_ar": "شنو الألعاب اللي تلعبها؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 10,
+    "pdf_page": 12
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 9,
+    "pdf_page": 9
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل ويجاوب على ثلاثة أسئلة: What games…? / When…? / Where…?",
+   "يفرق بين every day (كل يوم) و on Tuesdays (أيام محددة)",
+   "يستعمل I don't like / I like + ing (I like reading)",
+   "يعرف الفعل في الحاضر مع I / you / we / they بلا s، ومع he/she/it بـ s"
+  ],
+  "vocabulary": [
+   {
+    "en": "game",
+    "ar_ly": "لعبة",
+    "ipa": "/ɡeɪm/",
+    "example": "What games do you play?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "play basketball",
+    "ar_ly": "يلعب باسكتبول",
+    "ipa": "/pleɪ ˈbɑːskɪtbɔːl/",
+    "example": "I play basketball on Tuesdays.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "reading",
+    "ar_ly": "القراية",
+    "ipa": "/ˈriːdɪŋ/",
+    "example": "I like reading.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "village",
+    "ar_ly": "قرية",
+    "ipa": "/ˈvɪlɪdʒ/",
+    "example": "I cycle in the village.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "every day",
+    "ar_ly": "كل يوم",
+    "ipa": "/ˈevri deɪ/",
+    "example": "I read every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "on Tuesdays",
+    "ar_ly": "أيام الثلاثاء (كل ثلاثاء)",
+    "ipa": "/ɒn ˈtjuːzdeɪz/",
+    "example": "I play on Tuesdays.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "every Tuesday = on Tuesdays",
+    "explain_ar": "الكتاب يقول: every Tuesday = on Tuesdays. يعني كل ثلاثاء. الفرق: every day (بلا on)، بس مع اليوم نستعملو on + الجمع (on Tuesdays)."
+   },
+   {
+    "point": "I like reading / I don't like games",
+    "explain_ar": "بعد like يجي الفعل بـ ing: I like reading. والنفي: I don't like games."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Ahmed and Omar talk about games: What games do you play? — I play basketball. When do you play? — On Tuesdays and Thursdays. Where do you play? — At school.",
+    "ar_ly": "أحمد وعمر يتكلمو على الألعاب: شنو تلعب؟ — باسكتبول. أمتى؟ — الثلاثاء والخميس. وين؟ — في المدرسة.",
+    "label_ar": "نص مطبوع في الكتاب (الحوارات)"
+   },
+   {
+    "en": "Then: I don't like games. I like reading. Every day. At home and at school. / Do you like cycling? Yes, I do. On Fridays. In the village.",
+    "ar_ly": "وبعدها: ما نحبش الألعاب، نحب القراية. كل يوم. في الدار وفي المدرسة. / تحب تركب البسكليتة؟ إي. الجمعة. في القرية.",
+    "label_ar": "نص مطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 10,
+    "instruction": "Listen and follow the conversations.",
+    "answers_ar": "الأسئلة والأجوبة: What games do you play? → I play basketball. / When do you play? → On Tuesdays and Thursdays. / Where do you play? → At school. / What do you like? → I don't like games. I like reading. / When do you read? → Every day. / Where do you read? → At home and at school. / Do you like cycling? → Yes, I do. / When do you cycle? → On Fridays. / Where? → In the village.",
+    "audio_needed": true,
+    "verify_note_ar": "الحوارات مطبوعة في الصفحة، فالمحتوى مقروء من الصورة. ملاحظة: الكتاب يطبع أسماء المتكلمين في العمودين (Ahmed / Omar) والحوار بينهم بالتناوب — في الصفحة الأسئلة في عمود والأجوبة في العمود الثاني.",
+    "why_ar": "هذا درس الأسئلة. القاعدة: What/When/Where + do + you + فعل؟ والجواب I + فعل. علاش do؟ لأنها الفعل المساعد اللي نسألو بيه في الحاضر البسيط. وDo you like…? جوابه Yes, I do / No, I don't — نعيدو do، ما نقولوش Yes, I like."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 10,
+    "instruction": "Now make your own conversations. Start like this: What games do you play?",
+    "answers_ar": "تمرين كلام حر. نموذج: What games do you play? — I play football. When do you play? — On Fridays. Where do you play? — In the park.",
+    "audio_needed": false,
+    "why_ar": "توا نبدّلو الأسئلة على حياتك: What games do you play? وبعدها When (وقتاش) وWhere (وين). علاش نفس الترتيب؟ لأن السؤال يبدا بأداة الاستفهام، وبعدها do، وبعدها الفاعل، وبعدها الفعل."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 9,
+    "lesson_code": "1.6",
+    "instruction": "Write words to complete the verb tables.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "be: I am — You are — He/She/It is — We are — They are",
+      "why_ar": "فعل be يتغير مع كل ضمير."
+     },
+     {
+      "n": 2,
+      "answer": "go: go — go — goes — go — go",
+      "why_ar": "s بس مع he/she/it."
+     },
+     {
+      "n": 3,
+      "answer": "play: play — play — plays — play — play",
+      "why_ar": "نفس القاعدة: plays مع he/she/it."
+     },
+     {
+      "n": 4,
+      "answer": "like: like — like — likes — like — like",
+      "why_ar": "likes مع he/she/it."
+     }
+    ],
+    "why_ar": "جدول تصريف: كل ضمير والفعل اللي يجي معاه. be يتغيّر كامل (am, is, are). والباقي ياخذ s مع he/she/it بس: goes، plays، likes. علاش؟ لأن هذه قاعدة الحاضر البسيط اللي بنيناها من 1.4.",
+    "verify_note_ar": "الجدول مقروء من صورة الصفحة بدقة 300dpi (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 9,
+    "lesson_code": "1.6",
+    "instruction": "Write about Lucy.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Lucy plays basketball on Mondays. (مثال محلول)",
+      "why_ar": "Lucy = she، فالفعل ياخذ s: plays."
+     },
+     {
+      "n": 2,
+      "answer": "She likes basketball.",
+      "why_ar": "like + s مع she."
+     },
+     {
+      "n": 3,
+      "answer": "She goes swimming on Thursdays.",
+      "why_ar": "go + es مع she = goes، و swimming بـ ing بعد go."
+     },
+     {
+      "n": 4,
+      "answer": "She doesn't like swimming.",
+      "why_ar": "النفي مع she = doesn't + الفعل بلا s."
+     }
+    ],
+    "why_ar": "لوسي = she، فالفعل ياخذ s: plays، likes، goes. والنفي doesn't + الفعل بلا s. علاش النفي بلا s؟ لأن الـ s انتقلت لـ doesn't، والفعل بعدها يرجع زي ما هو."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l6-img1",
+    "path": "prep1/u1/images/prep1-u1-l6-cb-a.jpg",
+    "caption_ar": "حوارات الأسئلة الثلاثة (What / When / Where) — كتاب الحصة ص10",
+    "w": 800,
+    "h": 1081,
+    "bytes": 78310
+   },
+   {
+    "id": "prep1-u1-l6-img2",
+    "path": "prep1/u1/images/prep1-u1-l6-wb-a-b.jpg",
+    "caption_ar": "جدول الأفعال في الحاضر + الكلام على لوسي (كتاب الواجب ص9)",
+    "w": 800,
+    "h": 1115,
+    "bytes": 63742
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "___ do you play football? — On Fridays.",
+    "options": [
+     "When",
+     "Where",
+     "What"
+    ],
+    "answer": "When",
+    "why_ar": "السؤال على الوقت: When."
+   },
+   {
+    "q_en": "She ___ basketball on Mondays.",
+    "options": [
+     "play",
+     "plays",
+     "playing"
+    ],
+    "answer": "plays",
+    "why_ar": "she + الفعل بـ s."
+   },
+   {
+    "q_en": "I like ___ books.",
+    "options": [
+     "read",
+     "reading",
+     "reads"
+    ],
+    "answer": "reading",
+    "why_ar": "بعد like الفعل بـ ing."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

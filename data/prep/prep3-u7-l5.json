@@ -1,0 +1,452 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الخامس في الوحدة 7: رسم الاحتباس الحراري، مقابلة مع عالِم، النتائج الأكيدة والمحتملة، وقواعد may و might، مع واجب صفحة 82.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l5",
+  "order": 5,
+  "code": "7.5",
+  "title_en": "A Warmer World",
+  "title_ar": "عالم يسخن",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "87",
+    "pdf_page": "88"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "82",
+    "pdf_page": "83"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة (87) وتمرينين في الواجب (82). مفتاح الأجوبة في كتاب المعلّم ص141."
+  },
+  "objectives_ar": [
+   "يقرا رسم علمي ويشرح كيفاش سخانة الشمس تتحبس في الغلاف الجوي",
+   "يستخرج من مقابلة العالِم أسباب السخانة ونتائجها",
+   "يفرّق بين النتيجة الأكيدة (will) والنتيجة المحتملة (may/might)",
+   "يستعمل may و might في جُمل صحيحة عن المستقبل",
+   "يعبّر على رايو في الحلول وعلى اللي ممكن يصير في ليبيا",
+   "يعرف مفردات الطاقة والمناخ: fuel، coal، ice cap، sea level، atmosphere، farmland"
+  ],
+  "vocabulary": [
+   {
+    "en": "global warming",
+    "ar_ly": "الاحتباس الحراري، سخانة الأرض",
+    "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+    "example": "The diagram shows how global warming happens.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Earth",
+    "ar_ly": "الأرض",
+    "ipa": "/ɜːθ/",
+    "example": "The Earth is getting warmer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fuel",
+    "ar_ly": "وقود",
+    "ipa": "/ˈfjuːəl/",
+    "example": "We're burning fuels like coal, gas, oil and wood.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coal",
+    "ar_ly": "فحم",
+    "ipa": "/kəʊl/",
+    "example": "Factories burn coal, gas and oil.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ice cap",
+    "ar_ly": "غطاء جليدي، قمّة الجليد",
+    "ipa": "/ˈaɪs kæp/",
+    "example": "The ice caps will melt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sea level",
+    "ar_ly": "مستوى البحر",
+    "ipa": "/ˈsiː ˌlevl/",
+    "example": "The sea level will rise.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rise",
+    "ar_ly": "يرتفع، يعلى",
+    "ipa": "/raɪz/",
+    "example": "The sea level will rise if the ice caps melt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "heat",
+    "ar_ly": "الحرارة، السخانة",
+    "ipa": "/hiːt/",
+    "example": "The diagram shows heat from the Sun going to the Earth.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "atmosphere",
+    "ar_ly": "الغلاف الجوي",
+    "ipa": "/ˈætməsfɪə(r)/",
+    "example": "Gases trap heat in the Earth's atmosphere.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "farmland",
+    "ar_ly": "أرض زراعية",
+    "ipa": "/ˈfɑːmlænd/",
+    "example": "Some farmland might become desert.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "might",
+    "ar_ly": "يمكن، ربما (احتمال ضعيف)",
+    "ipa": "/maɪt/",
+    "example": "We might have hotter summers and wetter winters.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "may",
+    "ar_ly": "يمكن، ربما",
+    "ipa": "/meɪ/",
+    "example": "Some things are already happening, but others may take 30 or 40 years.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "may و might للاحتمال",
+    "explain_ar": "نستعملو may و might وقتاش فماش احتمال، موش حقيقة أكيدة: «I may not be at school tomorrow»، «It might be too windy to go sailing». الزوز يتحطّو على الحاضر ولا على المستقبل، والفعل بعدهم بلا to وبلا s. (صندوق القواعد في ص87)"
+   },
+   {
+    "point": "might أضعف من may",
+    "explain_ar": "الكتاب يقول might أقل تأكيد من may. «We may have hotter summers» فيها احتمال أقوى من «Some farmland might become desert». الفرق موش كبير، لكن كان تحب تكون حذر، استعمل might."
+   },
+   {
+    "point": "will للنتيجة الأكيدة",
+    "explain_ar": "في نفس المقابلة، العالِم يستعمل will على الحاجات اللي متأكد منها: «The ice caps will melt, so the sea level will rise»، «the weather will change». وmay/might على الحاجات اللي فيها شكّ: «there may be less rain»، «some farmland might become desert»."
+   },
+   {
+    "point": "burn fuels و trap heat",
+    "explain_ar": "جُمل العلم في الدرس: «We're burning fuels like coal, gas, oil and wood»، «All these produce gases that trap heat in the Earth's atmosphere». لاحظ burn بمعنى يحرق، وtrap بمعنى يحبس. هذي كلمات مفتاحية لفهم الاحتباس."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Reading a scientific diagram.",
+    "ar_ly": "الرسم في ص87 يورّينا ثلاث حوايج: الشمس، الأرض، والغلاف الجوي. السهم الأول heat خارج من الشمس، والسهم الثاني داخل للغلاف الجوي، والسهم الثالث راجع للفضا. المعنى: جزء من سخانة الشمس يرجع للفضا وجزء يتحبس في الغلاف الجوي، واللي يتحبس هو اللي يسخّن الأرض.",
+    "label_ar": "قراية الرسم"
+   },
+   {
+    "en": "The interview: cause and result.",
+    "ar_ly": "المقابلة مع العالِم مقسومة لأسئلة وأجوبة. السؤال «Why is it our fault?» جوابو: نحرقو وقود (فحم، غاز، بترول، خشب) ونسوقو كرهبات، وكل هذا يطلّع غازات تحبس السخانة. وبعدها السؤال «If the world gets warmer, what will happen?» يعطينا النتائج: الجليد يذوب، مستوى البحر يعلى، أرض تختفي، والطقس يتبدّل.",
+    "label_ar": "السبب والنتيجة"
+   },
+   {
+    "en": "Sorting certain results from possible ones.",
+    "ar_ly": "مهم نعرفو شنو أكيد وشنو ممكن. العالِم قال will على: ذوبان الجليد، علوّ مستوى البحر، اختفاء أرض، وتبدّل الطقس. وقال may/might على: صيف أسخن وشتا أكثر مطر، مطر أقل في البلدان السخونة، وأرض زراعية تولّي صحرا. وقتاش نجاوبو على سؤال، نستعملو نفس درجة التأكيد.",
+    "label_ar": "أكيد ولا ممكن"
+   },
+   {
+    "en": "may and might in the answers.",
+    "ar_ly": "كل جواب فيه may ولا might لازم الفعل يجي بعدهم مباشر: «there may be less rain»، «some farmland might become desert»، «we might have hotter summers». ما نقولوش may to be ولا might becomes.",
+    "label_ar": "استعمال may و might"
+   },
+   {
+    "en": "What can be done.",
+    "ar_ly": "السؤال D يسأل على الحلّ: نوقّفو حرق الفحم والغاز والبترول، ونستعملو طاقة الريح، ونستعملو الكرهبة أقل. والعالِم يقول «We can if we want to» يعني الحلّ موجود كان فماش إرادة. هذا راي شخصي، وكل تلميذ يعبّر بكلامو.",
+    "label_ar": "شنو نقدرو نديرو"
+   },
+   {
+    "en": "Talking about Libya.",
+    "ar_ly": "سؤال الواجب على ليبيا: كان الدنيا تكمّل تسخن، ممكن أرض زراعية تولّي صحرا، والمطر يقلّ، والصيف يطول. نربطو الجواب بالنصّ: «some farmland might become desert» و«there may be less rain in hot countries».",
+    "label_ar": "ليبيا والسخانة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "87",
+    "audio_needed": false,
+    "instruction": "Study the diagram below. What information does it tell you?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The diagram shows how the world becomes warmer. Heat from the Sun stays in the Earth's atmosphere.",
+      "why_ar": "الرسم يورّي كيفاش الدنيا تسخن: الحرارة من الشمس تدخل، والدخان من المصانع والكرهبات يمسكها في الجو، فالحرارة ما تخرجش."
+     }
+    ],
+    "verify_note_ar": "الجواب الممكن مطبوع في كتاب المعلّم ص141.",
+    "why_ar": "المطلوب: تقرا الرسم وتقول شنو المعلومة اللي فيه. الطريقة: نتبعو الأسهم من الشمس للجو للأرض."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "87",
+    "audio_needed": false,
+    "instruction": "Read an interview with a scientist. Find some results of a warmer world.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The ice caps will melt, so the sea level will rise.",
+      "why_ar": "المقابلة: الجليد في القطبين يذوب، والميّة الزايدة تخلّي مستوى البحر يطلع."
+     },
+     {
+      "n": 2,
+      "answer": "Some land will disappear or be underwater.",
+      "why_ar": "«Some land will disappear or be underwater»: شوية أرض تغرق وتختفي."
+     },
+     {
+      "n": 3,
+      "answer": "The weather will change: we might have hotter summers and wetter winters.",
+      "why_ar": "«we might have hotter summers»: الصيف يولّي سخون أكثر. كلمة might تعني ممكن."
+     },
+     {
+      "n": 4,
+      "answer": "There may be less rain in hot countries, and some farmland might become desert.",
+      "why_ar": "«There may be less rain»: ممكن تمطر أقل، والأرض الزراعية تولّي صحرا."
+     }
+    ],
+    "verify_note_ar": "النتائج مطبوعة في كتاب المعلّم ص141، وكلها من كلام العالِم في ص87.",
+    "why_ar": "المطلوب: تلقى نتايج السخانة من المقابلة. الطريقة: نقرا السؤال ونقلّبو على الجملة في المقابلة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "87",
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 82 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A on page 82.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص82. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص87.",
+    "why_ar": "التمرين يحوّل للواجب ص82."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "87",
+    "audio_needed": false,
+    "instruction": "What can be done to stop the world getting warmer? Do you think it should be done? Do you think it will be done?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: We can stop burning fuels like coal, gas and oil, and we can use wind power instead. I think it should be done because we have to stop our farmland becoming desert. I think it will be done because governments have to do something, or our world will be destroyed.",
+      "why_ar": "جواب ممكن: نوقفو حرق الفحم والغاز والزيت، ونستعملو طاقة نظيفة زي الشمس والريح.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "جواب ممكن في كتاب المعلّم ص141؛ السؤال راي شخصي.",
+    "why_ar": "المطلوب: تقترح حلول. الطريقة: نوقفو حرق الوقود، ونستعملو طاقة نظيفة. جواب مفتوح مع تعليل."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "87",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box then do Exercise B on page 82 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "may and might say there is a chance that something is true or possible. Might is less certain than may.",
+      "why_ar": "صندوق القواعد: may وmight تقولو إن فما احتمال. might أضعف من may، والزوز يجيو قبل الفعل بلا to."
+     }
+    ],
+    "verify_note_ar": "صندوق القواعد مطبوع في ص87؛ التمرين التطبيقي هو واجب ص82 تمرين B.",
+    "why_ar": "المطلوب: تستعمل may وmight للاحتمال. القاعدة: may/might + الفعل بلا to، وmight أضعف."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "82",
+    "lesson_code": "7.5",
+    "audio_needed": false,
+    "instruction": "Answer these questions about the text on page 87 of your Course Book. 1 Do we know that the world is getting warmer? 2 Why do cars make the world warmer? 3 What do we get when ice melts? 4 Why will the sea level rise? 5 Which of the fuels do you think factories burn? 6 Do you think factories will stop using them? 7 If the world carries on getting warmer, what might happen to Libya?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Yes.",
+      "why_ar": "النص يقول إن الدنيا تسخن، فالجواب Yes، والدليل كلام العالم في المقابلة."
+     },
+     {
+      "n": 2,
+      "answer": "They produce gases which trap heat in the atmosphere.",
+      "why_ar": "المصانع تخرج غازات تمسك الحرارة في الجو، وهذا اللي يخلّي الدنيا تسخن."
+     },
+     {
+      "n": 3,
+      "answer": "Water.",
+      "why_ar": "الجليد يذوب ويولّي ميّة، فالميّة هي اللي تطلع مستوى البحر."
+     },
+     {
+      "n": 4,
+      "answer": "The ice caps will melt, so there will be more water.",
+      "why_ar": "«The ice caps will melt, so there will be more water»: الجليد يذوب، والميّة تزيد."
+     },
+     {
+      "n": 5,
+      "answer": "Coal, gas and oil.",
+      "why_ar": "الوقود اللي نحرقو: الفحم والغاز والزيت."
+     },
+     {
+      "n": 6,
+      "answer": "Yes, they might, if there is something better.",
+      "why_ar": "ممكن يبدّلو، كان لقاو حاجة أحسن، والدليل might في الجواب."
+     },
+     {
+      "n": 7,
+      "answer": "Some farmland might become desert.",
+      "why_ar": "«Some farmland might become desert»: الأرض الزراعية تولّي صحرا."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص141.",
+    "why_ar": "المطلوب: تجاوب على أسئلة على النص. الطريقة: نقرا السؤال ونقلّبو على الجملة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "82",
+    "lesson_code": "7.5",
+    "audio_needed": false,
+    "instruction": "Complete these sentences with may or might. 1 If my friend visits me today, we ___. 2 If the weather is good at the weekend, ___.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: If my friend visits me today, we may go to the park.",
+      "why_ar": "تمرين حرّ: may وmight الزوز مقبولين، والمهم الفعل يجي بعدهم بلا to.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: If the weather is good at the weekend, we might go to the beach.",
+      "why_ar": "نفس الشي: might تجي مع الاحتمال الضعيف، وmay مع الأقوى.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين إكمال حرّ؛ ما فماش جواب واحد مطبوع، والشرط if + مضارع مع may/might.",
+    "why_ar": "المطلوب: تكمّل الجُمل بـmay ولا might. القاعدة: الزوز للاحتمال، وكل واحد مقبول."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l5-img1",
+    "path": "prep3/u7/images/prep3-u7-l5-img1.jpg",
+    "caption_ar": "صفحة 87 كاملة من كتاب الحصة: رسم الاحتباس الحراري، مقابلة العالِم، تمرين النقاش D، وصندوق may و might",
+    "w": 800,
+    "h": 1076,
+    "bytes": 94878
+   },
+   {
+    "id": "prep3-u7-l5-img2",
+    "path": "prep3/u7/images/prep3-u7-l5-img2.jpg",
+    "caption_ar": "صفحة 82 كاملة من كتاب الواجب: تمرين A (سبعة أسئلة على نصّ ص87) وB (إكمال بـ may و might)",
+    "w": 800,
+    "h": 1076,
+    "bytes": 67893
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "87",
+   "note_ar": "نص القراية هو مقابلة العالِم في ص87.",
+   "method_ar": "mp3 للمقابلة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Is the world getting warmer? Yes, it is.",
+    "Why is this happening? There may be other causes, but it is mainly our fault.",
+    "Why is it our fault? We're burning fuels like coal, gas, oil and wood. And we're driving cars.",
+    "I don't understand. All these produce gases that trap heat in the Earth's atmosphere.",
+    "If the world gets warmer, what will happen? The ice caps will melt, so the sea level will rise. This means some land will disappear. Also, it's possible that the weather will change.",
+    "In what way? We might have hotter summers and wetter winters. In some hot countries, there may be less rain, and some farmland might become desert.",
+    "Will all this happen soon? Some things are already happening, but others may take 30 or 40 years.",
+    "Can we stop it happening? We can if we want to."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What traps heat in the Earth's atmosphere?",
+    "options": [
+     "gases from burning fuels",
+     "the sea",
+     "the ice caps"
+    ],
+    "answer": "gases from burning fuels",
+    "why_ar": "ص87: All these produce gases that trap heat in the Earth's atmosphere."
+   },
+   {
+    "q_en": "What will happen to the ice caps?",
+    "options": [
+     "They will melt",
+     "They will grow",
+     "Nothing will happen"
+    ],
+    "answer": "They will melt",
+    "why_ar": "ص87: The ice caps will melt."
+   },
+   {
+    "q_en": "Which is less certain?",
+    "options": [
+     "might",
+     "may",
+     "will"
+    ],
+    "answer": "might",
+    "why_ar": "صندوق القواعد ص87: might أقل تأكيد من may."
+   },
+   {
+    "q_en": "What might happen to farmland?",
+    "options": [
+     "It might become desert",
+     "It will get colder",
+     "It will move"
+    ],
+    "answer": "It might become desert",
+    "why_ar": "ص87: some farmland might become desert."
+   },
+   {
+    "q_en": "Can we stop the world getting warmer?",
+    "options": [
+     "We can if we want to",
+     "No, never",
+     "Only factories can"
+    ],
+    "answer": "We can if we want to",
+    "why_ar": "آخر سؤال في المقابلة ص87."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "مفتاح الدرس مطبوع في كتاب المعلّم ص141 وقابلناه؛ أجوبة الواجب A كلها «possible answers». تمرين الواجب B حرّ (may ولا might) وما عندوش جواب مطبوع."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: قراية الرسم، السبب والنتيجة، التمييز بين will وmay/might، استعمالهم، الحلول، وليبيا.",
+   "مقابلة العالِم كاملة في reading_text للصوت."
+  ]
+ }
+}

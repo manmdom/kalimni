@@ -1,0 +1,309 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.6 (At the weekend). المصدر: كتاب الحصة ص74، وكتاب الواجب ص71-72. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l6",
+  "order": 6,
+  "code": "9.6",
+  "title_en": "At the weekend",
+  "title_ar": "في نهاية الأسبوع — will والخطط",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 74,
+    "pdf_page": 76
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "71-72",
+    "pdf_page": [
+     71,
+     72
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يحكي على خطط نهاية الأسبوع بـ will: We'll go to the lake. I'll take my fishing rod.",
+   "يسمّي حوايج الرحلة: lake, picnic, fishing rod, weather, sunny, hot",
+   "يسأل How long will it take? ويجاوب About two hours.",
+   "يفرّق بين أصوات c و k و ck في آخر الكلمة ووسطها"
+  ],
+  "vocabulary": [
+   {
+    "en": "weekend",
+    "ar_ly": "نهاية الأسبوع",
+    "ipa": "/ˈwiːkend/",
+    "example": "What do you do at weekends?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "weather",
+    "ar_ly": "الطقس",
+    "ipa": "/ˈweðə/",
+    "example": "It will be sunny and hot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sunny",
+    "ar_ly": "مشمس",
+    "ipa": "/ˈsʌni/",
+    "example": "It's sunny today.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hot",
+    "ar_ly": "حار / سخون",
+    "ipa": "/hɒt/",
+    "example": "It will be hot all over England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "Let's go to the lake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "picnic",
+    "ar_ly": "نزهة / أكل في الخلا",
+    "ipa": "/ˈpɪknɪk/",
+    "example": "Let's have a picnic.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fishing rod",
+    "ar_ly": "قصبة صيد",
+    "ipa": "/ˈfɪʃɪŋ rɒd/",
+    "example": "I'll take my fishing rod.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "walk",
+    "ar_ly": "يمشي",
+    "ipa": "/wɔːk/",
+    "example": "Tell him we'll walk.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "phone",
+    "ar_ly": "يتّصل",
+    "ipa": "/fəʊn/",
+    "example": "I'll go and phone Tom.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hour",
+    "ar_ly": "ساعة (مدة)",
+    "ipa": "/ˈaʊə/",
+    "example": "It will take about two hours.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take",
+    "ar_ly": "ياخد / يستغرق",
+    "ipa": "/teɪk/",
+    "example": "How long will it take?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "will للمستقبل",
+    "explain_ar": "will + الفعل بلا تغيير: We'll go. I'll take. It will be sunny. — نتكلمو على حاجة رايحة تصير."
+   },
+   {
+    "point": "'ll",
+    "explain_ar": "'ll هي الاختصار: we will = we'll · I will = I'll · it will = it'll."
+   },
+   {
+    "point": "How long will it take?",
+    "explain_ar": "نسألو بيه على المدة: How long will it take? — About two hours."
+   },
+   {
+    "point": "أصوات c و k و ck",
+    "explain_ar": "c في أول الكلمة تتنطق /k/: cat, cake, colour. و k كذلك: kilo, kitchen. و ck في آخر الكلمة: black, sock, jacket."
+   }
+  ],
+  "explain": [
+   {
+    "en": "It will be sunny and hot all over England this weekend.",
+    "ar_ly": "الجو رايح يكون مشمس وسخون في كل إنجلترا نهاية الأسبوع.",
+    "label_ar": "من الحوار (ص74)"
+   },
+   {
+    "en": "Great! Let's go to the lake at the weekend, Joe.",
+    "ar_ly": "مليح! خلّينا نروحو للبحيرة نهاية الأسبوع يا جو.",
+    "label_ar": "من الحوار (ص74)"
+   },
+   {
+    "en": "How long will it take? — About two hours.",
+    "ar_ly": "قدّاش تاخد وقت؟ — حوالي ساعتين.",
+    "label_ar": "من الحوار (ص74)"
+   },
+   {
+    "en": "I'll take my fishing rod. / Let's have a picnic.",
+    "ar_ly": "ناخد قصبة الصيد. / خلّينا نعملو نزهة.",
+    "label_ar": "من الحوار (ص74)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 74,
+    "instruction": "Listen and follow the conversation.",
+    "answers_ar": "الحوار: الراديو يقول الجو رايح يكون مشمس وسخون — سام يقترح البحيرة — جو يوافق ويقترح يدعو توم — المشي ياخد حوالي ساعتين — جو ياخد قصبة الصيد — نزهة — جو يتّصل بتوم.",
+    "why_ar": "الحوار: الجو رايح يكون مشمس، سام يقترح البحيرة، وجو يقترح يدعو توم. علاش كل واحد يقترح؟ لأن القرار يتبنى بالاقتراح والموافقة.",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي مش متوفر. النص مطبوع كامل في الصفحة، والحل من النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 74,
+    "instruction": "What do you do at weekends? What did you do last weekend?",
+    "answers_ar": "جواب حرّ من الطالب: At weekends I play football and visit my grandmother. / Last weekend I went to the beach with my family. — الصورة تعاون: please have your picnic here · fishing · swimming · toilets.",
+    "why_ar": "نحكيو على الويكاند: At weekends I play football، وLast weekend I went to the beach. علاش حاضر مرة وماضي مرة؟ لأن at weekends عادة، وlast weekend مرة وحدة.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 71,
+    "lesson_code": "9.6",
+    "instruction": "Sounds and letters: c, k, ck",
+    "answers_ar": "1. cat · cake · camera · colour · car · cold · cousin · 2. kilo · 3. jacket · sock · black.",
+    "why_ar": "c وk وck كلهم يتنطقو /k/. علاش نتعلموهم؟ لأن نفس الصوت يتكتب بثلاث طرق، والقراية تعتمد على الصوت مو على الحرف.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 72,
+    "lesson_code": "9.6",
+    "instruction": "Answer the questions.",
+    "answers_ar": "1. What do you usually do at weekends? → جواب حرّ: I usually play football and watch TV. · 2. What did you do last weekend? → جواب حرّ: I visited my cousin and we went to the park.",
+    "why_ar": "أسئلة على الويكاند: What do you usually do? — I usually… علاش usually؟ لأنها تقول العادة مو مرة وحدة. والسؤال الثاني في الماضي: What did you do?",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l6-img1",
+    "path": "prep1/u9/images/prep1-u9-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — حوار سام وجو على نهاية الأسبوع (كتاب الحصة ص74)",
+    "w": 800,
+    "h": 1061,
+    "bytes": 142185
+   },
+   {
+    "id": "prep1-u9-l6-img2",
+    "path": "prep1/u9/images/prep1-u9-l6-cb-b.jpg",
+    "caption_ar": "تمرين B — صورة البحيرة والأسئلة (كتاب الحصة ص74)",
+    "w": 800,
+    "h": 500,
+    "bytes": 77898
+   },
+   {
+    "id": "prep1-u9-l6-img3",
+    "path": "prep1/u9/images/prep1-u9-l6-wb-a.jpg",
+    "caption_ar": "تمرين A — أصوات c و k و ck (كتاب الواجب ص71)",
+    "w": 800,
+    "h": 527,
+    "bytes": 22914
+   },
+   {
+    "id": "prep1-u9-l6-img4",
+    "path": "prep1/u9/images/prep1-u9-l6-wb-b.jpg",
+    "caption_ar": "تمرين B — أسئلة على نهاية الأسبوع (كتاب الواجب ص72)",
+    "w": 800,
+    "h": 590,
+    "bytes": 24851
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "It ___ be sunny tomorrow.",
+    "options": [
+     "will",
+     "is",
+     "was"
+    ],
+    "answer": "will",
+    "why_ar": "الكلام على المستقبل بـ will + فعل."
+   },
+   {
+    "q_en": "How long will it ___? — Two hours.",
+    "options": [
+     "take",
+     "takes",
+     "took"
+    ],
+    "answer": "take",
+    "why_ar": "بعد will الفعل بلا تغيير."
+   },
+   {
+    "q_en": "We'll ___ to the lake.",
+    "options": [
+     "go",
+     "going",
+     "went"
+    ],
+    "answer": "go",
+    "why_ar": "will + الفعل الأساسي."
+   },
+   {
+    "q_en": "bla___ (لون)",
+    "options": [
+     "ck",
+     "k",
+     "c"
+    ],
+    "answer": "ck",
+    "why_ar": "في آخر الكلمة نكتبو ck: black."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.6 CB A — سماع بلا صوت رسمي؛ النص مطبوع كامل فالحل من النص.",
+    "9.6 CB B و WB B — أسئلة على حياة الطالب، جواب حرّ."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص74 كصورة (1 يناير 2027).",
+   "workbook_answers — ص71–72."
+  ]
+ }
+}

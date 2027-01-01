@@ -1,0 +1,475 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.2 (Eat the Right Food). المصدر: كتاب الحصة ص25، وكتاب الواجب ص19–20. الأجوبة مقارنة بمفتاح كتاب المعلّم ص43–44. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l2",
+  "order": 2,
+  "code": "2.2",
+  "title_en": "Eat the Right Food",
+  "title_ar": "كُل الأكل الصحيح",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "25",
+    "pdf_page": "26"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "19-20",
+    "pdf_page": "20-21"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا تقرير على محاضرة متاع ممرضة ويفهم شنو ينفع وشنو ما ينفعش في الأكل",
+   "يصنّف الأكل في زوز قوائم: very good for you وnot so good for you (spider diagram)",
+   "يستعمل too much / too many / a little / a few / a lot of مع الأسماء اللي تتحسب واللي ما تتحسبش",
+   "يفرّق بين count nouns (biscuits, chips) وnon-count nouns (meat, sugar, water)"
+  ],
+  "vocabulary": [
+   {
+    "en": "healthy",
+    "ar_ly": "صحّي",
+    "ipa": "/ˈhelθi/",
+    "example": "Fish, fruit and vegetables keep us healthy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "unhealthy",
+    "ar_ly": "مش صحّي",
+    "ipa": "/ʌnˈhelθi/",
+    "example": "If we eat too many sweets, we will be unhealthy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "nurse",
+    "ar_ly": "ممرّضة",
+    "ipa": "/nɜːs/",
+    "example": "Nurse Fawzia came to our school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fruit",
+    "ar_ly": "فاكهة",
+    "ipa": "/fruːt/",
+    "example": "We should eat five pieces of fruit and vegetables every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vegetables",
+    "ar_ly": "خضرة",
+    "ipa": "/ˈvedʒtəblz/",
+    "example": "Fish, fruit and vegetables are very good for us.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "crisps",
+    "ar_ly": "شيبس (بطاطا مقرمشة في كيس)",
+    "ipa": "/krɪsps/",
+    "example": "I had a bag of crisps in my school bag.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "salt",
+    "ar_ly": "ملح",
+    "ipa": "/sɔːlt/",
+    "example": "We should be careful about anything that has a lot of salt in it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sugar",
+    "ar_ly": "سكّر",
+    "ipa": "/ˈʃʊɡə(r)/",
+    "example": "Sweets have a lot of sugar.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fat",
+    "ar_ly": "دهن / شحم (اسم)",
+    "ipa": "/fæt/",
+    "example": "Meat and cheese have a lot of fat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chocolate bar",
+    "ar_ly": "شوكولاطة (قطعة)",
+    "ipa": "/ˈtʃɒklət bɑː(r)/",
+    "example": "I had two chocolate bars in my bag.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "good for you",
+    "ar_ly": "ينفعك / مليح ليك",
+    "ipa": "/ˌɡʊd fə ˈjuː/",
+    "example": "Fish and vegetables are good for you.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "a lot of",
+    "ar_ly": "هلبا من",
+    "ipa": "/ə ˈlɒt əv/",
+    "example": "We should also drink a lot of water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "biscuit",
+    "ar_ly": "بسكوتة",
+    "ipa": "/ˈbɪskɪt/",
+    "example": "It is all right to eat a few biscuits.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "sweets",
+    "ar_ly": "حلويات (بونبون)",
+    "ipa": "/swiːts/",
+    "example": "It is all right to eat a few sweets.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "chips",
+    "ar_ly": "بطاطا مقلية (فريت)",
+    "ipa": "/tʃɪps/",
+    "example": "It is all right to eat a few chips.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "cola",
+    "ar_ly": "كولا",
+    "ipa": "/ˈkəʊlə/",
+    "example": "I had a bottle of cola in my school bag.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "too much / too many / a little / a few",
+    "explain_ar": "الأسماء اللي تتحسب (count nouns: biscuits, chips, sweets, chocolate bars, vegetables) نستعملو معاها too many وa few. والأسماء اللي ما تتحسبش (non-count: meat, cheese, sugar, salt, cola, water) نستعملو معاها too much وa little. A little sugar is all right, but too much is bad for you. A few biscuits are all right, but too many are bad for you."
+   },
+   {
+    "point": "a lot of",
+    "explain_ar": "a lot of تمشي مع الزوز: a lot of biscuits وa lot of fruit. معناها «هلبا»، وما تفرقش بين اللي يتحسب واللي ما يتحسبش."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What did Nurse Fawzia mean? Before her talk, I did not understand, but I do now. This is what she said.",
+    "ar_ly": "شنو كانت تقصد الممرّضة فوزية؟ قبل محاضرتها ما فهمتش، توا فهمت. هذا اللي قالته.",
+    "label_ar": "المقدمة — ليش كتبت التقرير"
+   },
+   {
+    "en": "We all need food and drink, but what kind and how much do we need?",
+    "ar_ly": "كلنا نحتاجو أكل وشرب، بس أني نوع وشنو قدّاش؟",
+    "label_ar": "السؤال اللي بدا بيه التقرير"
+   },
+   {
+    "en": "Some kinds of food are very good for us, for example, fish, fruit and vegetables. They keep us healthy and they do not make us fat.",
+    "ar_ly": "أنواع من الأكل تنفعنا هلبا، كيما الحوت والفاكهة والخضرة. هذي تخليك صحّي وما تسمنّكش.",
+    "label_ar": "الأكل اللي ينفع"
+   },
+   {
+    "en": "We should eat five pieces of fruit and vegetables every day, but we can eat more. We should also drink a lot of water.",
+    "ar_ly": "لازم ناكلو خمس حصص فاكهة وخضرة كل يوم، ونقدرو نزيدو. ولازم نشربو هلبا ما.",
+    "label_ar": "الكمّية اليومية"
+   },
+   {
+    "en": "Meat and cheese are also good, but only if we don't eat too much. They have a lot of fat.",
+    "ar_ly": "اللحم والجبن حتى هوما مليحين، بس كان ما ناكلوش منهم هلبا. فيهم دهن هلبا.",
+    "label_ar": "اللحم والجبن — بحدود"
+   },
+   {
+    "en": "We should be very careful about anything that has a lot of fat, salt or sugar in it.",
+    "ar_ly": "لازم نردّو بالنا مليح من أي حاجة فيها دهن ولا ملح ولا سكّر هلبا.",
+    "label_ar": "الحذر من الدهن والملح والسكّر"
+   },
+   {
+    "en": "This does not mean that we should never eat biscuits, sweets, chips or crisps. It is all right to eat a few. If we eat too many, we will be unhealthy and we will get fat.",
+    "ar_ly": "هذا ما معناهش إننا ما ناكلوش البسكوتة والحلويات والفريت والشيبس أبداً. عادي تاكل شوية. بس إذا كليت هلبا، تولّي مش صحّي وتسمن.",
+    "label_ar": "الممنوع والمسموح"
+   },
+   {
+    "en": "When Nurse Fawzia came to our school, I had a bag of crisps, two chocolate bars and a bottle of cola in my school bag. Today I have water and fruit in my bag.",
+    "ar_ly": "لما جات فوزية لمدرستنا، كان عندي كيس شيبس وزوز شوكولاطة وقارورة كولا في شنطتي. اليوم عندي ما وفاكهة في شنطتي.",
+    "label_ar": "الخاتمة — اللي تبدّل عند ليلى"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "25",
+    "audio_needed": false,
+    "instruction": "Talk about the foods and drinks in the pictures. Choose three things that are ... very good for you ... not so good for you.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Very good for you: water, strawberries, oranges, tomatoes, lettuce, cucumber, fish.",
+      "why_ar": "المعيار: حاجة طبيعية بلا دهن ولا سكّر هلبا (ميّة، فاكهة، خضرة، حوت). هذا مثال والمناقشة حرّة."
+     },
+     {
+      "n": 2,
+      "answer": "Not so good for you: cola, sweets, crisps, chips, cake, ice-cream.",
+      "why_ar": "فيهم سكّر ولا ملح ولا دهن هلبا: كولا، حلويات، شيبس، كيك، آيس كريم."
+     }
+    ],
+    "why_ar": "المطلوب: تصنّف الأكل والشرب لمليح وموش مليح. الطريقة: المعيار هو الدهن والسكّر والملح."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "25",
+    "audio_needed": false,
+    "instruction": "Now read Layla Ahmed's report in the school magazine and check your ideas. Then do Exercises A and B on pages 19 and 20 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (pages 19-20).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص19 و20. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص19 و20 بعد ما تقرا تقرير ليلى."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "25",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box below then do Exercise C on page 20 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise C (page 20).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص20. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص20 على المعدود وغير المعدود."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "19",
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Complete the spider diagram with the words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Very good for you: apple, cucumber, lettuce, strawberries, water.",
+      "why_ar": "نحطّو في «مليح» كل حاجة طبيعية من الصندوق: apple, cucumber, lettuce, strawberries, water."
+     },
+     {
+      "n": 2,
+      "answer": "Not so good for you: biscuits, burger, cola, crisps, sugar.",
+      "why_ar": "والباقي في «موش مليح»: biscuits, burger, cola, crisps, sugar، لأن فيهم سكّر ولا دهن ولا ملح."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص43 (Answers WB A).",
+    "why_ar": "المطلوب: تكمّل الرسم العنكبوتي بالكلمات. الطريقة: نحطّو في «مليح» كل حاجة طبيعية، وفي «موش مليح» كل حاجة فيها سكّر ولا دهن."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "20",
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Answer these questions about the report on page 25 of your Course Book. Write short answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Fish, fruit, vegetables and water.",
+      "why_ar": "النص يقول: «Some kinds of food are very good for us, for example fish, fruit, vegetables and water»."
+     },
+     {
+      "n": 2,
+      "answer": "Meat and cheese.",
+      "why_ar": "«Meat and cheese are also good, but only if we don't eat too much»: مليحين بشرط القلّة."
+     },
+     {
+      "n": 3,
+      "answer": "Fat, salt and sugar.",
+      "why_ar": "«anything that has a lot of fat, salt or sugar in it is not good for us»: الدهن والملح والسكّر."
+     },
+     {
+      "n": 4,
+      "answer": "a Crisps: too much fat and salt. b Chocolate bars: too much fat and sugar. c Cola: too much sugar.",
+      "why_ar": "كل وحدة من النص: crisps فيها دهن وملح، chocolate bars دهن وسكّر، cola سكّر هلبا."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص43 (Answers WB B 1–4).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على التقرير. الطريقة: نقرا الجملة اللي فيها الجواب، ونكتبوها قصيرة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "20",
+    "lesson_code": "2.2",
+    "audio_needed": false,
+    "instruction": "Complete the phrases with the words from the box. Then use the phrases to complete these rules.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "too much / a little meat or cheese",
+      "why_ar": "meat وcheese غير معدودين (ما نعدّوش: واحد لحم، زوز لحم؟)، فنجيبو معاهم too much وa little، موش too many."
+     },
+     {
+      "n": 2,
+      "answer": "too many / a few biscuits, sweets, chips or crisps",
+      "why_ar": "biscuits وsweets وchips معدودين (واحد بسكويت، زوز بسكويت)، فنجيبو معاهم too many وa few."
+     },
+     {
+      "n": 3,
+      "answer": "too much / a little cola",
+      "why_ar": "cola سايل وغير معدود، فـtoo much وa little."
+     },
+     {
+      "n": 4,
+      "answer": "too many / a few chocolate bars",
+      "why_ar": "chocolate bars جمع معدود، فـtoo many وa few."
+     },
+     {
+      "n": 5,
+      "answer": "too many / a few vegetables",
+      "why_ar": "vegetables جمع معدود، فـtoo many وa few."
+     },
+     {
+      "n": 6,
+      "answer": "You use too many and a few before count nouns. You use too much and a little before non-count nouns.",
+      "why_ar": "القاعدة اللي نستنبطوها: too many وa few قبل الأسماء المعدودة، وtoo much وa little قبل غير المعدودة. علاش؟ لأن many وfew للعدد، وmuch وlittle للكمية اللي ما تنعدّش."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص44 (Answers WB C 1–5 + القاعدة).",
+    "why_ar": "المطلوب: تكمّل العبارات بكلمات من الصندوق. القاعدة: too much/a little مع غير المعدود، وtoo many/a few مع المعدود."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l2-img1",
+    "path": "prep3/u2/images/prep3-u2-l2-img1.jpg",
+    "caption_ar": "صفحة 25 كاملة: صور الأكل والشرب، تقرير ليلى على محاضرة الممرّضة فوزية، وصندوق التعبير عن الكمّية",
+    "w": 800,
+    "h": 1070,
+    "bytes": 115945
+   },
+   {
+    "id": "prep3-u2-l2-img2",
+    "path": "prep3/u2/images/prep3-u2-l2-img2.jpg",
+    "caption_ar": "تقرير «A report of Nurse Fawzia's talk» مكبّر — الفقرات الأربعة كاملة",
+    "w": 800,
+    "h": 388,
+    "bytes": 65559
+   },
+   {
+    "id": "prep3-u2-l2-img3",
+    "path": "prep3/u2/images/prep3-u2-l2-img3.jpg",
+    "caption_ar": "صفحة الواجب 19 (الجزء السفلي): تمرين A — spider diagram مع صندوق الكلمات",
+    "w": 800,
+    "h": 506,
+    "bytes": 28378
+   },
+   {
+    "id": "prep3-u2-l2-img4",
+    "path": "prep3/u2/images/prep3-u2-l2-img4.jpg",
+    "caption_ar": "صفحة الواجب 20 كاملة: تمرين B (أربعة أسئلة على التقرير) وC (التعبير عن الكمّية + القاعدة)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 55816
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "25",
+   "note_ar": "نص القراءة: تقرير ليلى على محاضرة الممرّضة فوزية. الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرات.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "A report of Nurse Fawzia's talk, by Layla Ahmed",
+    "What did Nurse Fawzia mean? Before her talk, I did not understand, but I do now. This is what she said.",
+    "We all need food and drink, but what kind and how much do we need? Some kinds of food are very good for us, for example, fish, fruit and vegetables. They keep us healthy and they do not make us fat. We should eat five pieces of fruit and vegetables every day, but we can eat more. We should also drink a lot of water.",
+    "Meat and cheese are also good, but only if we don't eat too much. They have a lot of fat. We should be very careful about anything that has a lot of fat, salt or sugar in it. This does not mean that we should never eat biscuits, sweets, chips or crisps. It is all right to eat a few. If we eat too many, we will be unhealthy and we will get fat.",
+    "When Nurse Fawzia came to our school, I had a bag of crisps, two chocolate bars and a bottle of cola in my school bag. Today I have water and fruit in my bag."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Which food is very good for us?",
+    "options": [
+     "Fish, fruit and vegetables",
+     "Crisps and chips",
+     "Sweets and cake"
+    ],
+    "answer": "Fish, fruit and vegetables",
+    "why_ar": "النص: Some kinds of food are very good for us, for example, fish, fruit and vegetables."
+   },
+   {
+    "q_en": "How many pieces of fruit and vegetables should we eat every day?",
+    "options": [
+     "Five",
+     "Two",
+     "Ten"
+    ],
+    "answer": "Five",
+    "why_ar": "«We should eat five pieces of fruit and vegetables every day.»"
+   },
+   {
+    "q_en": "Why should we be careful with meat and cheese?",
+    "options": [
+     "They have a lot of fat.",
+     "They have a lot of sugar.",
+     "They are very expensive."
+    ],
+    "answer": "They have a lot of fat.",
+    "why_ar": "«Meat and cheese are also good, but only if we don't eat too much. They have a lot of fat.»"
+   },
+   {
+    "q_en": "What was in Layla's bag before?",
+    "options": [
+     "Crisps, two chocolate bars and cola",
+     "Water and fruit",
+     "Bread and cheese"
+    ],
+    "answer": "Crisps, two chocolate bars and cola",
+    "why_ar": "النص: I had a bag of crisps, two chocolate bars and a bottle of cola in my school bag."
+   },
+   {
+    "q_en": "Choose the right word: We should not drink ___ cola.",
+    "options": [
+     "too much",
+     "too many",
+     "a few"
+    ],
+    "answer": "too much",
+    "why_ar": "cola ما يتحسبش، فنجيو معاها too much مش too many."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين A في كتاب الحصة مناقشة في زوزات — الأجوبة نماذج.",
+    "تمرين الواجب C يقبل زوز أجوبة لكل سطر (too much/a little، too many/a few) حسب القاعدة."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من نص الكتاب.",
+   "شرح too much/too many/a little/a few من صندوق القواعد ص25 ومن تمرين الواجب C.",
+   "أمثلة المفردات كلها من النص."
+  ]
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.6 (Health questionnaire). المصدر: كتاب الحصة ص66، وكتاب الواجب ص62-63. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   64
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l6",
+  "order": 6,
+  "code": "8.6",
+  "title_en": "Health questionnaire",
+  "title_ar": "استبيان الصحة — نصايح بالأمر",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 66,
+    "pdf_page": 68
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "62-63",
+    "pdf_page": [
+     62,
+     63
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا أسئلة الاستبيان الستة ويختار الجواب اللي يشبهو",
+   "يسأل زميلو نفس الأسئلة ويسمع جوابو",
+   "يعرف شنو معناها صحّي وشنو لا من الأكل والحركة",
+   "يعطي نصيحة بصيغة الأمر: Eat more vegetables. / Don't eat too many sweets."
+  ],
+  "vocabulary": [
+   {
+    "en": "healthy",
+    "ar_ly": "صحّي",
+    "ipa": "/ˈhelθi/",
+    "example": "Who is healthy?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vegetables",
+    "ar_ly": "خضرة",
+    "ipa": "/ˈvedʒtəblz/",
+    "example": "Eat more vegetables.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sweets",
+    "ar_ly": "حلويات",
+    "ipa": "/swiːts/",
+    "example": "Don't eat too many sweets.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "exercise",
+    "ar_ly": "رياضة / حركة",
+    "ipa": "/ˈeksəsaɪz/",
+    "example": "Do you do any exercise?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "advice",
+    "ar_ly": "نصيحة",
+    "ipa": "/ədˈvaɪs/",
+    "example": "Give advice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hardly ever",
+    "ar_ly": "تقريباً عمرو ما",
+    "ipa": "/ˈhɑːdli ˈevə/",
+    "example": "He hardly ever eats fruit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "questionnaire",
+    "ar_ly": "استبيان",
+    "ipa": "/ˌkwestʃəˈneə/",
+    "example": "This is a health questionnaire.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأمر للإثبات",
+    "explain_ar": "الفعل بلا to وبلا فاعل: Eat more vegetables. / Go swimming two or three times a week."
+   },
+   {
+    "point": "الأمر للنفي",
+    "explain_ar": "Don't + الفعل: Don't eat too many sweets. / Don't watch TV a lot."
+   },
+   {
+    "point": "more و too many",
+    "explain_ar": "more = أكثر (Eat more fruit)، too many = هلبا (Don't eat too many sweets)."
+   },
+   {
+    "point": "أسئلة الاستبيان",
+    "explain_ar": "Do you …? / How often …? والجواب بإي أو لا أو بظرف تكرار."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Do you eat fruit and vegetables every day?",
+    "ar_ly": "تاكل فاكهة وخضرة كل يوم؟",
+    "label_ar": "من الاستبيان (ص66)"
+   },
+   {
+    "en": "Don't eat too many sweets. / Eat more vegetables.",
+    "ar_ly": "ما تاكلش حلويات هلبا. / كل خضرة أكثر.",
+    "label_ar": "أمثلة النصيحة (كتاب الواجب ص63)"
+   },
+   {
+    "en": "Go swimming two or three times a week.",
+    "ar_ly": "امشي للسباحة مرتين ولا ثلاث في الأسبوع.",
+    "label_ar": "مثال نصيحة (كتاب الواجب ص63)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 66,
+    "instruction": "Read the questionnaire and tick your answers.",
+    "answers_ar": "الاستبيان 6 أسئلة، كل سؤال فيه 3 أجوبة a/b/c ومربّع تأشير.",
+    "why_ar": "الاستبيان: نقرا كل سؤال ونأشّر الجواب اللي يشبه لينا. علاش نأشّرو؟ لأن النتيجة تتحسب من العلامات، مو من الرأي.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 66,
+    "instruction": "Ask your partner.",
+    "answers_ar": "تدريب: تسأل زميلك نفس الأسئلة وتسمع جوابو.",
+    "why_ar": "نسألو الزميل نفس الأسئلة. علاش؟ لأن السؤال والجواب يثبّتو الكلمات، والاستبيان يصير حوار.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 66,
+    "instruction": "Find out how healthy you are.",
+    "answers_ar": "الطالب يجمع علاماتو ويشوف نتيجتو من المعلم.",
+    "why_ar": "نجمعو العلامات ونشوفو النتيجة. علاش؟ لأن كل جواب عندو علامة، والمجموع هو اللي يقول صحّي ولا لا.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 62,
+    "lesson_code": "8.6",
+    "instruction": "Who do you think is healthy? Who isn't? Read and decide.",
+    "answers_ar": "1 ناصر: مش صحّي — ما يحبش اللحم ولا الحوت، وقليل وين ياكل فاكهة وخضرة، وياكل حلويات وآيس كريم كل يوم، ويتفرّج تلفزة هلبا. · 2 عائشة: صحّية — تحب الحوت والسلطة والفاكهة، تشرب شاي بعض المرات، مشروبها المفضّل الحليب، ما تلعبش ألعاب بس تجري 3 مرات في الأسبوع. · 3 خالد: مش صحّي — جيعان دايماً، ياكل خبز وزبدة وجبن هلبا، أكلتو المفضّلة دجاج ورز، ما ياكلش خضرة هلبا، عمرو ما يشرب ماء ولا حليب، يحب الليمونادة.",
+    "why_ar": "نقرا على ناصر وعائشة وخالد ونقولو شكون صحّي. علاش؟ لأن كل واحد عندو عادات، والعادات هي اللي تحكم — مو الشكل.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 63,
+    "lesson_code": "8.6",
+    "instruction": "Give advice to the people who are not healthy.",
+    "answers_ar": "نماذج: Don't eat too many sweets. · Eat more vegetables. · Go swimming two or three times a week. · Don't watch TV a lot. · Drink more water and milk.",
+    "why_ar": "نعطيو نصيحة للي مو صحّي: Don't eat too many sweets. Eat more vegetables. علاش Don't وmore؟ لأن النصيحة تبدا بـ Don't + الفعل، وmore للزيادة في الحاجة المفيدة.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l6-img1",
+    "path": "prep1/u8/images/prep1-u8-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — استبيان الصحة (كتاب الحصة ص66)",
+    "w": 800,
+    "h": 1091,
+    "bytes": 80829
+   },
+   {
+    "id": "prep1-u8-l6-img2",
+    "path": "prep1/u8/images/prep1-u8-l6-cb-bc.jpg",
+    "caption_ar": "تمرين B و C — اسأل زميلك واحسب نتيجتك (كتاب الحصة ص66)",
+    "w": 800,
+    "h": 186,
+    "bytes": 19724
+   },
+   {
+    "id": "prep1-u8-l6-img3",
+    "path": "prep1/u8/images/prep1-u8-l6-wb-a1.jpg",
+    "caption_ar": "تمرين A (1) — ناصر: صحّي ولا لا؟ (كتاب الواجب ص62)",
+    "w": 800,
+    "h": 435,
+    "bytes": 34522
+   },
+   {
+    "id": "prep1-u8-l6-img4",
+    "path": "prep1/u8/images/prep1-u8-l6-wb-a23.jpg",
+    "caption_ar": "تمرين A (2 و 3) — عائشة وخالد (كتاب الواجب ص63)",
+    "w": 800,
+    "h": 700,
+    "bytes": 51947
+   },
+   {
+    "id": "prep1-u8-l6-img5",
+    "path": "prep1/u8/images/prep1-u8-l6-wb-b.jpg",
+    "caption_ar": "تمرين B — اعطي نصيحة (كتاب الواجب ص63)",
+    "w": 800,
+    "h": 398,
+    "bytes": 27002
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ eat too many sweets.",
+    "options": [
+     "Don't",
+     "Doesn't",
+     "Not"
+    ],
+    "answer": "Don't",
+    "why_ar": "النصيحة السلبية تبدأ بـ Don't + فعل."
+   },
+   {
+    "q_en": "Eat ___ vegetables.",
+    "options": [
+     "more",
+     "much",
+     "many"
+    ],
+    "answer": "more",
+    "why_ar": "more = أكثر."
+   },
+   {
+    "q_en": "Naser eats sweets every day. Is he healthy?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": "No",
+    "why_ar": "حلويات كل يوم وقليل فاكهة = مش صحّي."
+   },
+   {
+    "q_en": "Aisha goes running three times a week. That's ___",
+    "options": [
+     "healthy",
+     "horrible",
+     "lucky"
+    ],
+    "answer": "healthy",
+    "why_ar": "الحركة من علامات الصحة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.6 CB A — الاستبيان فيه مربّعات تأشير للطالب، ما فيهوش جواب صح أو غلط.",
+    "8.6 WB A — القراءة من الصفحة كاملة (ص62–63)؛ الحكم صحّي/مش صحّي مبني على عادات كل شخص المكتوبة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص66 كصورة (1 يناير 2027).",
+   "workbook_answers — ص62–63."
+  ]
+ }
+}

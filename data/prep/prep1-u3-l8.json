@@ -1,0 +1,278 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.8 (Choosing a weekend trip). المصدر: كتاب الحصة ص28، وكتاب الواجب ص26. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l8",
+  "order": 8,
+  "code": "3.8",
+  "title_en": "Choosing a weekend trip",
+  "title_ar": "نختارو رحلة الويكاند",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 28,
+    "pdf_page": 30
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 26,
+    "pdf_page": 26
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الأنشطة اللي في الصور (fishing, walking, shopping, boat trip…)",
+   "يقرا ثلاث فقرات ويوصّل كل رحلة بالصورة الصح",
+   "يفهم can للقدرة والإمكانية في وصف الرحلة",
+   "يتكلم على شن يحب يعمل في الويكاند"
+  ],
+  "vocabulary": [
+   {
+    "en": "trip",
+    "ar_ly": "رحلة",
+    "ipa": "/trɪp/",
+    "example": "Beach trip / City trip / Lake trip",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "Visit the lake and see the mountains!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountain",
+    "ar_ly": "جبل",
+    "ipa": "/ˈmaʊntən/",
+    "example": "You can see the mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fishing",
+    "ar_ly": "صيد",
+    "ipa": "/ˈfɪʃɪŋ/",
+    "example": "You can go fishing.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boat trip",
+    "ar_ly": "رحلة بالقارب",
+    "ipa": "/bəʊt trɪp/",
+    "example": "You can also have a boat trip on the river.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mall",
+    "ar_ly": "مول / مركز تجاري",
+    "ipa": "/mɔːl/",
+    "example": "Visit our big mall.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "can للقدرة والإمكانية",
+    "explain_ar": "can + فعل بلا to: You can go swimming. You can also play beach volleyball. (مش You can to go)."
+   },
+   {
+    "point": "also / or",
+    "explain_ar": "also = كمان (نزيّدو معلومة). or = ولا (خيارين).: You can go swimming or you can go riding."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Beach trip: On this trip you can go swimming or you can go riding on the beach. You can also play beach volleyball or go walking … or you can just sit on the beach and eat ice-cream!",
+    "ar_ly": "رحلة البحر: تعوم ولا تركب الخيل على البحر، وتلعب كرة طايرة على الرملة ولا تمشي… ولا تقعد على البحر وتاكل آيس كريم.",
+    "label_ar": "نص مطبوع في الكتاب (ص28)"
+   },
+   {
+    "en": "City trip: Come and see the city! Visit our big mall. You can go shopping and eat cakes in some nice cafés. You can also have a boat trip on the river. Bring a camera!",
+    "ar_ly": "رحلة المدينة: تعال شوف المدينة! زور المول الكبير، تسوّق وكل كيك في كافي مليح، وتعمل رحلة بالقارب في النهر. جيب معاك كاميرا.",
+    "label_ar": "نص مطبوع في الكتاب (ص28)"
+   },
+   {
+    "en": "Lake trip: Visit the lake and see the mountains! You can go fishing or watch the birds and animals at the lake. You can also go walking to the villages in the valley.",
+    "ar_ly": "رحلة البحيرة: زور البحيرة وشوف الجبال! تصيّد ولا تشوف الطيور والحيوانات، وتمشي للقرى في الوادي.",
+    "label_ar": "نص مطبوع في الكتاب (ص28)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 28,
+    "instruction": "What activities can you see?",
+    "answers_ar": "الصف 1: جبال وبحيرة/نهر — واحد بمنظار (watch the birds)، وواحد يصيّد (fishing). الصف 2: واحدة تاكل آيس كريم على البحر، لاعب كرة طايرة على الرملة (beach volleyball)، وواحد يركب حصان على البحر. الصف 3: مدينة وعمارات (واحد في التلفون)، تسوّق في مول، ورحلة بالقارب في النهر.",
+    "audio_needed": false,
+    "why_ar": "نسمّي الأنشطة من الصور: watch the birds، fishing، beach volleyball، riding a horse، shopping، boat trip. علاش من الصورة؟ لأن كل صورة توري نشاط واحد، والكلمة هي اللي تقولو."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 28,
+    "instruction": "Read about the three trips. Match each one with the correct picture.",
+    "answers": [
+     {
+      "trip": "Beach trip",
+      "answer": "الصف 2",
+      "why_ar": "فيه العوم وركوب الخيل على البحر وكرة الطايرة والآيس كريم — كلهم في صور الصف 2."
+     },
+     {
+      "trip": "City trip",
+      "answer": "الصف 3",
+      "why_ar": "مول وتسوّق وكافيهات ورحلة قارب في النهر — صور الصف 3."
+     },
+     {
+      "trip": "Lake trip",
+      "answer": "الصف 1",
+      "why_ar": "بحيرة وجبال وصيد ومراقبة الطيور — صور الصف 1."
+     }
+    ],
+    "why_ar": "نطابقو كل رحلة بالصورة: رحلة البحر فيها العوم والآيس كريم، رحلة البحيرة فيها الصيد والطيور، ورحلة المدينة فيها التسوّق. علاش؟ لأن كل رحلة تذكر أنشطة، وكل نشاط موجود في صورة وحدة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 28,
+    "instruction": "Talk in pairs. What do you want to do?",
+    "answers_ar": "تمرين كلام. نموذج: I want to go on the beach trip. I like swimming and eating ice-cream. / I want to go on the lake trip because I like fishing.",
+    "audio_needed": false,
+    "why_ar": "نقولو شن نبيو نديرو وعلاش: I want to go on the beach trip because I like swimming. علاش because؟ لأنها تعطي السبب، والسؤال يبي السبب مو بس الاختيار."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 26,
+    "lesson_code": "3.8",
+    "instruction": "Write the missing vowels.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "swimming (sw_mm_ng)"
+     },
+     {
+      "n": 2,
+      "answer": "walking (w_lk_ng)"
+     },
+     {
+      "n": 3,
+      "answer": "horse riding (h_rs_ r_d_ng)"
+     },
+     {
+      "n": 4,
+      "answer": "shopping (sh_pp_ng)"
+     },
+     {
+      "n": 5,
+      "answer": "fishing (f_sh_ng)"
+     }
+    ],
+    "why_ar": "نكمّلو الحروف الناقصة في أسماء الأنشطة: swimming, walking, horse riding, shopping, fishing. علاش؟ لأن نفس الأنشطة تتكرر في 3.8، والكتابة الصح تلزم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 26,
+    "lesson_code": "3.8",
+    "instruction": "Complete the sentences about yourself.",
+    "answers_ar": "تمرين كتابة شخصية: I like … / I don't like … / I want to go … / I don't … نموذج: I like swimming and fishing. I don't like shopping. I want to go to the beach. I don't want to go to the city.",
+    "audio_needed": false,
+    "why_ar": "نكتبو على روحنا بنفس القوالب: I like…، I don't like…، I want to go… علاش القوالب؟ لأنها تجمع الوحدة كاملة: like + ing، وwant to + فعل."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l8-img1",
+    "path": "prep1/u3/images/prep1-u3-l8-cb-a.jpg",
+    "caption_ar": "تمرين A — تسع صور أنشطة في ثلاث رحلات (كتاب الحصة ص28)",
+    "w": 800,
+    "h": 508,
+    "bytes": 84724
+   },
+   {
+    "id": "prep1-u3-l8-img2",
+    "path": "prep1/u3/images/prep1-u3-l8-cb-b.jpg",
+    "caption_ar": "تمرين B — فقرات الرحلات الثلاث (Beach / City / Lake) (ص28)",
+    "w": 800,
+    "h": 612,
+    "bytes": 75930
+   },
+   {
+    "id": "prep1-u3-l8-img3",
+    "path": "prep1/u3/images/prep1-u3-l8-wb-a-b.jpg",
+    "caption_ar": "تمرين A (حروف العلة) و B (جمل شخصية) (كتاب الواجب ص26)",
+    "w": 800,
+    "h": 1126,
+    "bytes": 39366
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "You can ___ fishing at the lake.",
+    "options": [
+     "go",
+     "play",
+     "make"
+    ],
+    "answer": "go",
+    "why_ar": "go fishing."
+   },
+   {
+    "q_en": "You can have a boat ___ on the river.",
+    "options": [
+     "trip",
+     "travel",
+     "go"
+    ],
+    "answer": "trip",
+    "why_ar": "a boat trip = رحلة بالقارب."
+   },
+   {
+    "q_en": "Beach trip = swimming, riding, volleyball and ___ .",
+    "options": [
+     "ice-cream",
+     "fishing",
+     "shopping"
+    ],
+    "answer": "ice-cream",
+    "why_ar": "من نص Beach trip: sit on the beach and eat ice-cream."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص28 و26 كصور (1 يناير 2027)."
+  ]
+ }
+}

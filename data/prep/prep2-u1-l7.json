@@ -1,0 +1,340 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.7 (An Email from Australia). المصدر: كتاب الحصة 15، وكتاب الواجب 10–11. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l7",
+  "order": 7,
+  "code": "1.7",
+  "title_en": "An Email from Australia",
+  "title_ar": "إيميل من أستراليا",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 15,
+    "pdf_page": 16,
+    "page_range_ar": "15"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 10,
+    "pdf_page": 11,
+    "page_range_ar": "10–11"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا إيميل ويفهم من كتبو ولمن وشنو موضوعو",
+   "يجاوب على أسئلة على تفاصيل الإيميل",
+   "يفهم على شنو ترجع الضمائر: we, one, everyone, some",
+   "يكتب إيميل رد بنفس الشكل: greeting، فقرات، farewell"
+  ],
+  "vocabulary": [
+   {
+    "en": "barbecue",
+    "ar_ly": "شوّاية",
+    "ipa": "/ˈbɑːbɪkjuː/",
+    "example": "We often had fish cooked on a barbecue.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "around the world",
+    "ar_ly": "حول العالم",
+    "ipa": "/əˈraʊnd ðə wɜːld/",
+    "example": "I collect photographs of countries around the world.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spare time",
+    "ar_ly": "وقت الفراغ",
+    "ipa": "/speə taɪm/",
+    "example": "In my spare time, I like collecting photographs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "One day we went to the museum.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cinema",
+    "ar_ly": "سينما",
+    "ipa": "/ˈsɪnəmə/",
+    "example": "Sometimes we went to the cinema.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "photographs",
+    "ar_ly": "صور",
+    "ipa": "/ˈfəʊtəɡrɑːfs/",
+    "example": "Can you send me some photographs of Libya?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "send",
+    "ar_ly": "يبعث",
+    "ipa": "/send/",
+    "example": "Can you send me some, please?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "back at school",
+    "ar_ly": "رجع للمدرسة",
+    "ipa": "/bæk ət skuːl/",
+    "example": "Are you back at school now?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "collect",
+    "ar_ly": "يجمع",
+    "ipa": "/kəˈlekt/",
+    "example": "I like collecting photographs.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أنواع السؤال (be / do / did / can)",
+    "explain_ar": "Are you back at school now? / Is there a museum in Tripoli? / What is your favourite food? / Can you send me some photographs? كل سؤال بشكله: be + فاعل، ولا do/does، ولا can."
+   },
+   {
+    "point": "الضمائر ترجع على شنو",
+    "explain_ar": "we = كارين وجين؛ one = a museum؛ everyone = كارين وعايلتها؛ some = photographs of Libya. الضمير يعوّض اسم مذكور قبل، مش يعيده."
+   },
+   {
+    "point": "Joining with and / but / or",
+    "explain_ar": "and تزيد معلومة (The burger was huge and delicious). but تعارض (Ahmad saw the match, but he didn't like it). or تختار واحد من زوز (a sweater or trainers)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Karen Miller writes to Hala Taher. Subject: Camping with the family. She went back to Sydney after the holidays, went camping with her family, then stayed two weeks with her friend Jane.",
+    "ar_ly": "كارين ميلر تكتب لهالة طاهر. الموضوع: تخييم مع العايلة. رجعت لسيدني بعد العطلة، خيّمت مع عايلتها، وبعدها قعدت أسبوعين عند صاحبتها جين.",
+    "label_ar": "ملخّص من الكاتب للإيميل ص15"
+   },
+   {
+    "en": "They walked in the parks, took pictures, visited a museum, and often had fish cooked on a barbecue. Karen asks about the museum in Tripoli and about Hala's favourite food.",
+    "ar_ly": "تمشّو في الحدائق، صوّرو، زارو متحف، وهلبا مرات أكلو حوت مشوي على الشوّاية. كارين تسأل على المتحف في طرابلس وعلى الأكل المفضّل عند هالة.",
+    "label_ar": "ملخّص من الكاتب للإيميل ص15"
+   },
+   {
+    "en": "Karen collects photographs of countries around the world and she has none of Libya, so she asks Hala to send some. Then she asks about the holidays and about spare time.",
+    "ar_ly": "كارين تجمع صور بلدان من كل العالم وما عندهاش صور لليبيا، فطلبت من هالة تبعثلها. وبعدها سألت على العطلة وعلى وقت الفراغ.",
+    "label_ar": "ملخّص من الكاتب للإيميل ص15"
+   },
+   {
+    "en": "The shape of the reply: greeting (Dear Karen), paragraph 1 thank her and talk about your school, paragraph 2 answer her questions about the museum and Libya, paragraph 3 talk about your holidays or your spare time and favourite food, then a farewell.",
+    "ar_ly": "شكل الرد: تحية (Dear Karen)، فقرة 1 تشكرها وتحكي على مدرستك، فقرة 2 تجاوب على أسئلتها على المتحف وليبيا، فقرة 3 تحكي على عطلتك ولا وقت فراغك وأكلك المفضّل، وبعدها سلام.",
+    "label_ar": "شرح الكاتب من تعليمات كتاب الواجب ص11"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 15,
+    "instruction": "Read the email and answer these questions.",
+    "answers_ar": "الأسئلة الأربعة من ص15: 1 Where does Karen come from? 2 Who is Jane? 3 What does Karen like to eat? 4 What does she do in her spare time?\nالأجوبة: 1 Sydney, Australia. / 2 Karen's friend. / 3 Fish. / 4 She collects photographs of countries around the world.",
+    "audio_needed": false,
+    "why_ar": "كل سؤال في الإيميل عندو سطر: البلاد في أول سطر، وجين معرّفة كصاحبة، والأكل ووقت الفراغ في الآخر. الطريقة: دوّر على الكلمة المفتاحية واقرا سطرها بس."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 15,
+    "instruction": "How many questions does Karen ask? What are they?",
+    "answers_ar": "ستة أسئلة: Are you back at school now? / Is there one in Tripoli? / What is your favourite food? / Can you send me some, please? / What did you do in the holidays? / And what do you do in your spare time?",
+    "audio_needed": false,
+    "why_ar": "العدّ: كل جملة فيها علامة استفهام (?) هي سؤال، وكل سؤال يبدا بفعل مساعد (Are / Is / Can) ولا بأداة سؤال (What / Where). عدّهم من فوق لتحت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 10,
+    "lesson_code": "1.7",
+    "instruction": "Karen asked six questions in her email. Try to write them. Don't look at your Course Book.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Are you back at school now?",
+      "why_ar": "سؤال بـ be: Are you …?"
+     },
+     {
+      "n": 2,
+      "answer": "Is there a museum in Tripoli?",
+      "why_ar": "There is > Is there …?"
+     },
+     {
+      "n": 3,
+      "answer": "What is your favourite food?",
+      "why_ar": "سؤال بـ What."
+     },
+     {
+      "n": 4,
+      "answer": "Can you send me some photographs of Libya?",
+      "why_ar": "سؤال بـ Can."
+     },
+     {
+      "n": 5,
+      "answer": "What did you do in the holidays?",
+      "why_ar": "سؤال في الماضي بـ did + المصدر."
+     },
+     {
+      "n": 6,
+      "answer": "What do you do in your spare time?",
+      "why_ar": "سؤال في المضارع البسيط بـ do."
+     }
+    ],
+    "why_ar": "تكتب الأسئلة من ذاكرتك، بلا ما تشوف الكتاب. القاعدة: سؤال be = Are you…? وسؤال الماضي = What did you do…? والفعل بعد did يرجع للمصدر. علاش؟ لأن did تحمل الماضي.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص30. دليل الصفحة: الفوتر المطبوع ص10 شفناه على PDF 11."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 10,
+    "lesson_code": "1.7",
+    "instruction": "Exchange books and check your partner's questions. Look at page 15 of your Course Book.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "الطالبان يتبادلو الكتب ويصحّحو أسئلة بعضهم من صفحة 15",
+      "why_ar": "مافيش جواب ثابت، التصحيح الذاتي هو التمرين."
+     }
+    ],
+    "why_ar": "تبادل الكتب مع صاحبك وصحّحولو. التصحيح على ترتيب السؤال: أداة + مساعد + فاعل + فعل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 11,
+    "lesson_code": "1.7",
+    "instruction": "Write an email to Karen. Use your notebook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب حر: 3 فقرات (المدرسة، الرد على السؤال 2 و 4 مع حاجة على ليبيا، العطلة ولا وقت الفراغ والأكل المفضّل) + تحية وسلام.",
+      "why_ar": "لازم يكتب From و To و Subject في الأول، ويستعمل and / but / or، ويراجع بالـ Writing tip ص5."
+     }
+    ],
+    "why_ar": "تكتب إيميل كامل لكارين: From و To و Subject، وبعدها ثلاث فقرات. استعمل and / but / or، وراجع بالـ Writing tip قبل ما تسلّم.",
+    "verify_note_ar": "تعليمات الفقرات من كتاب الواجب ص11."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 11,
+    "lesson_code": "1.7",
+    "instruction": "Join the following sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The cheetah is a beautiful animal and it is very fast. / The cheetah is a beautiful and very fast animal.",
+      "why_ar": "زوز معلومات على نفس الحاجة: and."
+     },
+     {
+      "n": 2,
+      "answer": "I can play chess and netball, but I can't play volleyball. / I can play chess and netball but not volleyball.",
+      "why_ar": "تعارض: but."
+     },
+     {
+      "n": 3,
+      "answer": "Elephants live in Kenya and India, but they don't live in Libya.",
+      "why_ar": "زوز أماكن بـ and، والتعارض بـ but."
+     },
+     {
+      "n": 4,
+      "answer": "Do you want fish or meat for dinner, or do you want both? / Do you want fish or meat or both for dinner?",
+      "why_ar": "اختيار: or."
+     }
+    ],
+    "why_ar": "الربط: and لما تزيد معلومة، و but لما يكون تعارض. علاش but في الثانية؟ لأنه يقدر يلعب chess بس ما يقدرش volleyball، فالزوز متعارضين.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص31."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l7-img1",
+    "path": "prep2/u1/images/prep2-u1-l7-cb-email.jpg",
+    "caption_ar": "إيميل كارين لهالة كامل (كتاب الحصة ص15)",
+    "w": 800,
+    "h": 865,
+    "bytes": 70628
+   },
+   {
+    "id": "prep2-u1-l7-img2",
+    "path": "prep2/u1/images/prep2-u1-l7-cb-questions.jpg",
+    "caption_ar": "الأسئلة الأربعة على الإيميل (كتاب الحصة ص15)",
+    "w": 800,
+    "h": 340,
+    "bytes": 29942
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "___ there a museum in Tripoli?",
+    "options": [
+     "Is",
+     "Are",
+     "Do"
+    ],
+    "answer": "Is",
+    "why_ar": "There is > Is there …? والمتحف واحد فـ Is."
+   },
+   {
+    "q_en": "Can you ___ me some photographs?",
+    "options": [
+     "send",
+     "sends",
+     "sending"
+    ],
+    "answer": "send",
+    "why_ar": "بعد can الفعل في المصدر."
+   },
+   {
+    "q_en": "I can play chess ___ I can't play volleyball.",
+    "options": [
+     "and",
+     "but",
+     "or"
+    ],
+    "answer": "but",
+    "why_ar": "تعارض بين الجملتين، فـ but."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

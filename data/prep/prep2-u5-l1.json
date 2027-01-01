@@ -1,0 +1,446 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.1 (Other Countries). المصدر: كتاب الحصة 50–51، وكتاب الواجب 47. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l1",
+  "order": 1,
+  "code": "5.1",
+  "title_en": "Other Countries",
+  "title_ar": "بلدان أخرى",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 50,
+    "pdf_page": 51,
+    "page_range_ar": "50–51"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 47,
+    "pdf_page": 48,
+    "page_range_ar": "47"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي بلدان وقارات بالإنجليزي: France، India، Japan، Oman، Egypt، Libya، Europe، Asia، Africa",
+   "يسأل ويجاوب على السؤال Have you ever been to …? بـ Yes, I have / No, I haven't",
+   "يفرّق بين has gone to (راح وما رجعش) وhas been to (راح ورجع)",
+   "يستعمل المضارع التام (present perfect) مع ever وnever للكلام على تجارب في العمر",
+   "يسمع ويفهم أربع تلاميذ يحكو على بلدانهم ويطلّع المعلومة اللي تناسب كل واحد"
+  ],
+  "vocabulary": [
+   {
+    "en": "country",
+    "ar_ly": "بلد / بلاد",
+    "ipa": "/ˈkʌntri/",
+    "example": "Libya is a big country.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "countries",
+    "ar_ly": "بلدان (جمع)",
+    "ipa": "/ˈkʌntriz/",
+    "example": "Fawzi wants to learn about other countries.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "come from",
+    "ar_ly": "أصله من / يجي من",
+    "ipa": "/kʌm frɒm/",
+    "example": "Emile comes from France.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "continent",
+    "ar_ly": "قارة",
+    "ipa": "/ˈkɒntɪnənt/",
+    "example": "Africa is a continent.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ever",
+    "ar_ly": "عمرك / في حياتك (في السؤال)",
+    "ipa": "/ˈevə/",
+    "example": "Have you ever been to Spain?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "never",
+    "ar_ly": "عمرو ما / عمري ما",
+    "ipa": "/ˈnevə/",
+    "example": "I have never been to Japan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "been",
+    "ar_ly": "كان ورجع (التصريف الثالث لـ be)",
+    "ipa": "/biːn/",
+    "example": "I have been to Egypt twice.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "gone",
+    "ar_ly": "راح (ومازال هناك)",
+    "ipa": "/ɡɒn/",
+    "example": "Hassan has gone to London.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "famous",
+    "ar_ly": "مشهور",
+    "ipa": "/ˈfeɪməs/",
+    "example": "Japan is famous for its mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountain",
+    "ar_ly": "جبل",
+    "ipa": "/ˈmaʊntən/",
+    "example": "There are beautiful mountains in Japan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shop",
+    "ar_ly": "دكان / محل",
+    "ipa": "/ʃɒp/",
+    "example": "There are many shops in France.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "boat",
+    "ar_ly": "قارب / فلوكة",
+    "ipa": "/bəʊt/",
+    "example": "You can see lots of boats near the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "elephant",
+    "ar_ly": "فيل",
+    "ipa": "/ˈelɪfənt/",
+    "example": "You can see elephants in India.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "map",
+    "ar_ly": "خريطة",
+    "ipa": "/mæp/",
+    "example": "Look at the map of the world.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Present perfect مع ever وnever",
+    "explain_ar": "نسألو بـ: Have you ever been to …? يعني «عمرك رحت لـ…؟». الجواب القصير: Yes, I have. / No, I haven't. وnever معناها عمري ما: I have never been to Japan. التركيب: have/has + التصريف الثالث (been). وما نقولوش Have you ever went — الغلط الشائع."
+   },
+   {
+    "point": "has gone to وhas been to",
+    "explain_ar": "الفرق اللي في المربّع ص51: Hassan has gone to London = حسن راح للندن وتوا هو هناك (مازال ما رجعش). Hassan has been to London = حسن راح للندن ورجع لتوا (توا هو في بلاده). gone = في الطريق أو هناك، been = راح ورجع."
+   },
+   {
+    "point": "أسماء البلدان بحرف كبير",
+    "explain_ar": "أسماء البلدان والقارات تبدأ بحرف كبير: France، India، Libya، Africa، Europe. وما نحطّوش the قبل أغلبها: I come from Libya. لكن فيه استثناءات معروفة: the United States of America، the United Kingdom."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Other Countries",
+    "ar_ly": "هذا أول درس في وحدة «حول العالم». الفكرة بسيطة: نتعلّمو نحكو على بلدان ثانية — نسمّيوها، نسألو بعضنا إذا رحنا لها، ونحكو شنو مشهور فيها. ونتعلّمو قاعدة المضارع التام اللي نستعملوها في السؤال Have you ever been to …?"
+   },
+   {
+    "label_ar": "التمرين A: الصور",
+    "en": "Talk about the pictures. Which countries do you think the pictures show?",
+    "ar_ly": "أربع صور وفي مربّع أربع أسماء: France، India، Oman، Japan. الصورة الأولى جبل فوجي والكرز (اليابان) > Japan. الثانية جامع وقوارب على البحر (عُمان) > Oman. الثالثة دكان وواجهة مكتوب عليها FRANCE (فرنسا) > France. الرابعة فيلة في الغابة (الهند) > India. وكتاب المعلم يقول خلّي التلاميذ يفسّرو ليش: الجبل، الجامع، البحر، الفيلة."
+   },
+   {
+    "label_ar": "التمرين B وC: السماع",
+    "en": "Where do you think the people come from? … Listen and check.",
+    "ar_ly": "أربع تلاميذ: Emile وSultana وRaji وYuki. نخمّنو منين جايين، وبعدها نسمعو المقطع 30 ونصحّحو. من المقطع: Emile من فرنسا وفي بلاده دكاكين هلبا وملابس حلوة؛ Sultana من عُمان وتسكن قريب من البحر وفيه قوارب هلبا؛ Raji من الهند وفيه فيلة؛ Yuki من اليابان وفيه جبال حلوة."
+   },
+   {
+    "label_ar": "التمرين E: الخريطة",
+    "en": "Ask and answer the questions.",
+    "ar_ly": "في الخريطة القارات (North America، South America، Europe، Africa، Asia، Australia) وبلدان هلبا. السؤال اللي تحت: Have you ever been to Spain? والجواب: Yes, I have. أو No, I haven't. نبدلو أسماء البلدان: Italy، Egypt، Japan… والجواب يكون صحيح على روحك، مافيش جواب واحد للقسم كامل."
+   },
+   {
+    "label_ar": "المربّع: gone ولا been؟",
+    "en": "Present perfect with 'go' and 'be'",
+    "ar_ly": "هذا أهم شي في الدرس. Hassan has gone to London = راح وتوا هو في لندن. Hassan has been to London = راح ورجع، توا هو في بلاده. يعني لما تحكي على واحد مازال مسافر استعمل gone، ولما تحكي على تجربة راح ورجع استعمل been."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 50,
+    "instruction": "Talk about the pictures. Which countries do you think the pictures show?",
+    "answers_ar": [
+     "1 Japan — جبل فوجي والكرز.",
+     "2 Oman — جامع وقوارب على البحر.",
+     "3 France — دكان فرنسي وواجهة على الطريقة الفرنسية (الاسم LE EMING على الواجهة، وأسماء البلدان مطبوعة في المربّع تحت الصور: France، India، Oman، Japan).",
+     "4 India — فيلة في الغابة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص84 (Answers: 1 Japan 2 Oman 3 France 4 India).",
+    "why_ar": "التخمين من الدلائل في الصورة: جبل فوجي والكرز = اليابان، والقوارب والجامع = عُمان، والفيلة = الهند. والأسماء مطبوعة في المربّع تحت الصور."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 50,
+    "instruction": "Where do you think the people come from?",
+    "answers_ar": [
+     "Emile — France، Sultana — Oman، Raji — India، Yuki — Japan.",
+     "التخمين يكون من الدلائل في الصورة والاسم، وكتاب المعلم يقول ما تأكّدش الأجوبة قبل السماع."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "التخمين مفتوح في الصفحة، والتأكيد يجي في التمرين C من المقطع 30.",
+    "why_ar": "الاسم يدل على البلاد: Emile فرنسي، و Sultana عُمانية، و Raji هندي، و Yuki ياباني. والجواب النهائي من الصوت."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 50,
+    "instruction": "Listen and check your answers.",
+    "answers_ar": [
+     "Emile: I come from France. We have many shops in my country where you can buy beautiful clothes.",
+     "Sultana: I come from Oman. I live near the sea where you can see lots of boats.",
+     "Raji: I come from India. You can see elephants in my country.",
+     "Yuki: I come from Japan. There are beautiful mountains in my country."
+    ],
+    "audio_needed": true,
+    "audio_track": 30,
+    "verify_note_ar": "نص المقطع منقول من كتاب المعلم ص85 (المقطع 30)، ونصه الكامل موجود كذلك في Transcripts كتاب الحصة.",
+    "why_ar": "تحقّق سماعي: كل واحد يقول بلده في أول جملة، والباقي وصف. غلطك معناه التخمين من الصورة ما كانش كافي."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 50,
+    "instruction": "Now do Exercises A to C on page 47 of the Workbook.",
+    "answers_ar": [
+     "تمرين إحالة على كتاب الواجب: ما فيهوش أسئلة في صفحة الحصة. الحل كامل في الواجب ص47 (A ؛ B ؛ C)."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "التعليمة منقولة حرفياً من ص50 (التمرين D إحالة للواجب، مش تمرين بأسئلة).",
+    "why_ar": "إحالة: تمارين A–C ص47، محلولين تحت. ما فيهوش أسئلة في صفحة الحصة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 51,
+    "instruction": "Ask and answer the questions.",
+    "answers_ar": [
+     "نموذج: Have you ever been to Spain? — Yes, I have. / No, I haven't.",
+     "Have you ever been to Italy? — Yes, I have. / No, I haven't.",
+     "الجواب على روح التلميذ، مافيش جواب واحد للقسم."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأسئلة النموذجية مطبوعة في الصفحة نفسها في فقاعات الكلام.",
+    "why_ar": "الصيغة: Have you ever been to…? والجواب Yes, I have / No, I haven't. والجواب شخصي، ما فيه صح أو غلط."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 51,
+    "instruction": "Work in groups to find out which countries other students have been to.",
+    "answers_ar": [
+     "شغل مجموعات: كل واحد يسأل اللي حذاه Have you ever been to …? ويكتب اسم البلدان اللي لقاهم.",
+     "مافيش جواب ثابت، والنتيجة تتكتب على السبورة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "تمرين شفوي مفتوح، ما فيه مفتاح في كتاب المعلم.",
+    "why_ar": "شغل مجموعات: تسأل اللي حذاك وتكتب البلدان. ما فيه جواب ثابت، والتقييم على استعمال الصيغة."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 47,
+    "lesson_code": "5.1",
+    "instruction": "Listen and write numbers in the boxes to match the person to the country.",
+    "why_ar": "تسمع وتطابق الشخص بالبلاد: كل واحد يقول I come from…، فتكتب الرقم في الخانة حقو.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Emile = b (France)",
+      "why_ar": "من المقطع: I come from France."
+     },
+     {
+      "n": 2,
+      "answer": "Sultana = a (Oman)",
+      "why_ar": "من المقطع: I come from Oman."
+     },
+     {
+      "n": 3,
+      "answer": "Raji = d (India)",
+      "why_ar": "من المقطع: I come from India."
+     },
+     {
+      "n": 4,
+      "answer": "Yuki = c (Japan)",
+      "why_ar": "من المقطع: I come from Japan."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص85 (WB A)، وترتيب الحروف في الصفحة a Oman / b France / c Japan / d India."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 47,
+    "lesson_code": "5.1",
+    "instruction": "Write sentences about the four people.",
+    "why_ar": "تكتب جملة على كل واحد: he/she ياخذ comes (بـ s). والقاعدة: الفاعل الواحد في المضارع البسيط ياخذ s.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Emile comes from France.",
+      "why_ar": "هو واحد، فالفعل ياخذ s: comes."
+     },
+     {
+      "n": 2,
+      "answer": "Sultana comes from Oman.",
+      "why_ar": "نفس التركيب، والبلد بحرف كبير."
+     },
+     {
+      "n": 3,
+      "answer": "Raji comes from India.",
+      "why_ar": "India بحرف كبير."
+     },
+     {
+      "n": 4,
+      "answer": "Yuki comes from Japan.",
+      "why_ar": "Japan بحرف كبير."
+     }
+    ],
+    "verify_note_ar": "كتاب المعلم ص85 يعطي أول جوابين نصاً (Emile comes from France / Sultana comes from Oman) والثالث والرابع من نفس النمط."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 47,
+    "lesson_code": "5.1",
+    "instruction": "Complete the sentences below.",
+    "why_ar": "المضارع التام: has been to. علاش has؟ لأن الفاعل مفرد، والتصريف الثالث لـ be هو been.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Sami has been to Cairo before.",
+      "why_ar": "Sami مفرد > has، والتصريف الثالث لـ be هو been."
+     },
+     {
+      "n": 2,
+      "answer": "John has left for school already.",
+      "why_ar": "already مع المضارع التام، والتصريف الثالث لـ leave هو left."
+     },
+     {
+      "n": 3,
+      "answer": "We have just finished the puzzle.",
+      "why_ar": "We جمع > have، وjust تجي بين have والفعل."
+     },
+     {
+      "n": 4,
+      "answer": "I have been to England before.",
+      "why_ar": "I ياخذ have، وbefore تدلّ على تجربة في العمر."
+     },
+     {
+      "n": 5,
+      "answer": "My friend has been to India.",
+      "why_ar": "My friend مفرد > has، والبلد اللي نختاروه حر (المثال من كتاب المعلم: India)."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص85–86."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l1-img1",
+    "path": "prep2/u5/images/l1_country_photos.jpg",
+    "caption_ar": "التمرين A: أربع صور ومربّع أسماء البلدان France / India / Oman / Japan (كتاب الحصة ص50)",
+    "w": 800,
+    "h": 904,
+    "bytes": 94094
+   },
+   {
+    "id": "prep2-u5-l1-img2",
+    "path": "prep2/u5/images/l1_four_children.jpg",
+    "caption_ar": "التمرين B: أربع تلاميذ Emile وSultana وRaji وYuki من بلدان مختلفة (ص50)",
+    "w": 800,
+    "h": 622,
+    "bytes": 66312
+   },
+   {
+    "id": "prep2-u5-l1-img3",
+    "path": "prep2/u5/images/l1_world_map.jpg",
+    "caption_ar": "التمرين E: خريطة العالم بالقارات والبلدان وأسئلة Have you ever been to …? (ص51)",
+    "w": 800,
+    "h": 875,
+    "bytes": 62158
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "ما فيش نص قراءة في هذا الدرس، بس فيه سماع (المقطع 30).",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Where does Emile come from?",
+    "options": [
+     "France",
+     "Oman",
+     "Japan"
+    ],
+    "answer": "France",
+    "why_ar": "من المقطع 30: My name is Emile. I come from France."
+   },
+   {
+    "q_en": "Hassan has gone to London. Where is Hassan now?",
+    "options": [
+     "He is in London now.",
+     "He is back home.",
+     "He is in France."
+    ],
+    "answer": "He is in London now.",
+    "why_ar": "has gone to معناها راح ومازال هناك، مش رجع. أما has been to فمعناها راح ورجع."
+   },
+   {
+    "q_en": "Choose the correct question.",
+    "options": [
+     "Have you ever been to Spain?",
+     "Have you ever went to Spain?",
+     "Did you ever been to Spain?"
+    ],
+    "answer": "Have you ever been to Spain?",
+    "why_ar": "المضارع التام = have/has + التصريف الثالث، وbeen هي التصريف الثالث لـ be. went ماضي بسيط فما تجيش مع have."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا جدول صغير في الشرح: gone = راح ومازال هناك، been = راح ورجع، لأن هذا الفرق أكثـر حاجة يتلخبط فيها التلميذ.",
+   "زدنا تنبيه على أسماء البلدان بحرف كبير، وهو خطأ متكرر في كتابة التلاميذ."
+  ]
+ }
+}

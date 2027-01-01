@@ -1,0 +1,320 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.6 (Places and directions 1). المصدر: كتاب الحصة ص34، وكتاب الواجب ص32. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l6",
+  "order": 6,
+  "code": "4.6",
+  "title_en": "Places and directions 1",
+  "title_ar": "أماكن في المدينة والاتجاهات (1)",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 34,
+    "pdf_page": 36
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 32,
+    "pdf_page": 32
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي أماكن في المدينة: mosque, cinema, supermarket, bank, post office, park, café, book shop",
+   "يوصف مدينته: There's a … but there isn't a …",
+   "يتبع وصف طريق ويحدّد وين يوصل (draw lines)",
+   "يفهم: walk along, turn left/right, walk past, cross over, straight on, on your right"
+  ],
+  "vocabulary": [
+   {
+    "en": "mosque",
+    "ar_ly": "جامع",
+    "ipa": "/mɒsk/",
+    "example": "There's a big mosque in the town centre.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "post office",
+    "ar_ly": "مكتب البريد",
+    "ipa": "/ˈpəʊst ɒfɪs/",
+    "example": "The post office is next to the houses.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "park",
+    "ar_ly": "حديقة عامة",
+    "ipa": "/pɑːk/",
+    "example": "The park is opposite the school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "book shop",
+    "ar_ly": "محل كتب",
+    "ipa": "/ˈbʊk ʃɒp/",
+    "example": "There's a book shop next to the bank.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "town centre",
+    "ar_ly": "وسط المدينة",
+    "ipa": "/taʊn ˈsentə/",
+    "example": "The supermarket is in the town centre.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "walk along",
+    "ar_ly": "امشِ على طول",
+    "ipa": "/wɔːk əˈlɒŋ/",
+    "example": "Walk along this street.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "walk past",
+    "ar_ly": "عدّي على (تخلّيها وراك)",
+    "ipa": "/wɔːk pɑːst/",
+    "example": "Walk past the café.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cross over",
+    "ar_ly": "اقطع الطريق للجهة الثانية",
+    "ipa": "/krɒs ˈəʊvə/",
+    "example": "Turn left and cross over.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "on your right",
+    "ar_ly": "على يمينك",
+    "ipa": "/ɒn jɔː raɪt/",
+    "example": "It's on your right.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "There's … but there isn't …",
+    "explain_ar": "نقارنو: There's a supermarket, but there isn't a cinema. = فيه سوق كبير بس ما فيهاش سينما. isn't = is not."
+   },
+   {
+    "point": "وصف الطريق",
+    "explain_ar": "Walk along this street. Turn left at the supermarket. Walk past the café. Cross over. It's on your right. — الترتيب هو اللي يوصّلك."
+   },
+   {
+    "point": "at / on",
+    "explain_ar": "Turn left at the supermarket (عند السوق). It's on your right (على يمينك)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "There's a supermarket, but there isn't a cinema.",
+    "ar_ly": "فيه سوق كبير، بس ما فيهاش سينما.",
+    "label_ar": "نص مطبوع في تمرين B"
+   },
+   {
+    "en": "The supermarket is in the town centre.",
+    "ar_ly": "السوق الكبير في وسط المدينة.",
+    "label_ar": "نص مطبوع في تمرين B"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 34,
+    "instruction": "Match the words to the correct pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "cinema",
+      "why_ar": "على الواجهة مكتوب CINEMA."
+     },
+     {
+      "n": 2,
+      "answer": "supermarket",
+      "why_ar": "مكتوب SUPERMARKET وفيه مواقف سيارات."
+     },
+     {
+      "n": 3,
+      "answer": "post office",
+      "why_ar": "مكتوب Post Office وفيه صندوق بريد."
+     },
+     {
+      "n": 4,
+      "answer": "mosque",
+      "why_ar": "قبّة ومنارة وطراز جامع."
+     },
+     {
+      "n": 5,
+      "answer": "café",
+      "why_ar": "مكتوب Café وفيه طاولات وكراسي."
+     },
+     {
+      "n": 6,
+      "answer": "bank",
+      "why_ar": "مكتوب Bank على المبنى الكلاسيكي."
+     },
+     {
+      "n": 7,
+      "answer": "park",
+      "why_ar": "شجر ومسار أخضر."
+     },
+     {
+      "n": 8,
+      "answer": "book shop",
+      "why_ar": "مكتوب Book Shop."
+     }
+    ],
+    "why_ar": "نطابقو الأماكن بالصور: cinema، supermarket، post office، mosque، café، bank، park، book shop. علاش نتعلموهم؟ لأننا نحتاجوهم في الاتجاهات بعد شوية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 34,
+    "instruction": "Talk about places in your town and where they are.",
+    "answers_ar": "حوار حر. نماذج: There's a mosque, but there isn't a park. / There's a supermarket in the town centre. / There isn't a cinema in my town. / The post office is next to the bank.",
+    "why_ar": "نحكيو على بلادنا: There's a mosque, but there isn't a park. علاش there's وthere isn't؟ لأن there's للموجود وthere isn't للي ما موجودش — والاثنين لازمين باش نوصفو بلادنا صح.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 32,
+    "lesson_code": "4.6",
+    "instruction": "Listen and draw lines. Where are you?",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا لأولى إعدادي، والحل يحتاج التسجيل الأصلي — ما نخمّنوش.",
+    "verify_note_ar": "ما نخمّنوش المسار ولا الجواب. يحتاج التسجيل الرسمي.",
+    "audio_needed": true,
+    "unverified": true,
+    "why_ar": "سماع: نسمع ونرسم الخطوط على الخريطة. علاش ما نخمّنوش؟ لأن الخطوط تجي من الكلام، والصوت مش متوفر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 32,
+    "lesson_code": "4.6",
+    "instruction": "Read and draw lines. Where are you?",
+    "answers_ar": "غير واضح في المصدر — المبنى ما ينحسمش من الكتاب.",
+    "verify_note_ar": "أسماء الأماكن تنقرا كاملة (Mosque, Houses, Post Office, Car Park, Café, Supermarket, Bank, Book Shop, Flats, Cinema, Mall, School, Park) — الغموض ماشي في القراية. الغموض في خطوة cross over (تقطع الشارع اللي انت فيه ولا تخرج من التقاطع؟) وفي مكان الانطلاق بالضبط، والمسار فيه زوز مقاهي، فالجواب يتحمّل أكثر من قراية. أقرب احتمال من الوصف: مبنى في الجهة الشمالية (الجامع ولا مكتب البريد)، بس ما نأكدوش. الحل النهائي يحتاج النسخة المطبوعة ولا مفتاح المعلّم.",
+    "unverified": true,
+    "why_ar": "غير واضح في المصدر — المبنى ما ينحسمش من الكتاب، فما نخمّنوش."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l6-img1",
+    "path": "prep1/u4/images/prep1-u4-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — ثمان صور أماكن والتوصيل بالكلمات (كتاب الحصة ص34)",
+    "w": 800,
+    "h": 1049,
+    "bytes": 116351
+   },
+   {
+    "id": "prep1-u4-l6-img2",
+    "path": "prep1/u4/images/prep1-u4-l6-cb-b.jpg",
+    "caption_ar": "تمرين B — حوار There's a supermarket, but there isn't a cinema (كتاب الحصة ص34)",
+    "w": 800,
+    "h": 502,
+    "bytes": 42876
+   },
+   {
+    "id": "prep1-u4-l6-img3",
+    "path": "prep1/u4/images/prep1-u4-l6-wb-a.jpg",
+    "caption_ar": "تمرين A — خريطة المدينة (سماع: ارسم خط) (كتاب الواجب ص32)",
+    "w": 800,
+    "h": 749,
+    "bytes": 41996
+   },
+   {
+    "id": "prep1-u4-l6-img4",
+    "path": "prep1/u4/images/prep1-u4-l6-wb-b.jpg",
+    "caption_ar": "تمرين B — اقرا وارسم الخط: وين توصل؟ (كتاب الواجب ص32)",
+    "w": 800,
+    "h": 550,
+    "bytes": 27411
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "There's a bank, ___ there isn't a post office.",
+    "options": [
+     "but",
+     "and",
+     "or"
+    ],
+    "answer": "but",
+    "why_ar": "but = بس (تناقض)."
+   },
+   {
+    "q_en": "Walk ___ this street. (على طول)",
+    "options": [
+     "along",
+     "past",
+     "over"
+    ],
+    "answer": "along",
+    "why_ar": "along = على طول الشارع."
+   },
+   {
+    "q_en": "___ left at the supermarket.",
+    "options": [
+     "Turn",
+     "Go",
+     "Walk"
+    ],
+    "answer": "Turn",
+    "why_ar": "Turn left = لِفّ يسار."
+   },
+   {
+    "q_en": "The park is ___ the school. (قبالته)",
+    "options": [
+     "opposite",
+     "under",
+     "past"
+    ],
+    "answer": "opposite",
+    "why_ar": "opposite = قبالة."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A — سماع بلا صوت: ما انحلّش.",
+    "workbook_answers B — المسار ما انقراش بثقة (زوز مقاهي + سهم غير واضح)؛ مكتوب «غير واضح في المصدر»."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "vocabulary — زدنا walk along / walk past / cross over / on your right من نص تمرين B في الواجب.",
+   "course_book_answers — من قراءة ص34 كصورة (1 يناير 2027)؛ الأسماء مكتوبة على واجهات الصور."
+  ]
+ }
+}

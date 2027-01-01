@@ -1,0 +1,611 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.8 (Bob and Bashir — The Ice-creams). المصدر: كتاب الحصة ص44–45، كتاب الواجب ص42–43، ومفتاح كتاب المعلّم ص73–74 مع نص السماع 22. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l8",
+  "order": 8,
+  "code": "3.8",
+  "title_en": "Bob and Bashir - The Ice-creams",
+  "title_ar": "بوب وبشير — الآيس كريم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "44-45",
+    "pdf_page": "45-46"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "42-43",
+    "pdf_page": "43-44"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. حكاية مسلسلة (Story time) — السماع 22."
+  },
+  "objectives_ar": [
+   "يقرا حكاية طويلة ويفهم أحداثها بالترتيب",
+   "يستنتج معنى الكلمات الجديدة من السياق: court، exhausted، queue، melt، trip",
+   "يكمّل ورقة معلومات على الحكاية (عنوان، شخصيات، موضوع، رأي، كلمات جديدة)",
+   "يستعمل used to في حكاية على الماضي",
+   "يقرا الحكاية بصوت عالي بنبرة مناسبة للحكاية"
+  ],
+  "vocabulary": [
+   {
+    "en": "surprise",
+    "ar_ly": "مفاجأة",
+    "ipa": "/səˈpraɪz/",
+    "example": "On Wednesday afternoon, we had a surprise.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "court",
+    "ar_ly": "ملعب التنس",
+    "ipa": "/kɔːt/",
+    "example": "The two players had been on the court for almost three hours.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "exhausted",
+    "ar_ly": "عيّان هلبا / مهدود",
+    "ipa": "/ɪɡˈzɔːstɪd/",
+    "example": "They both looked exhausted.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "queue",
+    "ar_ly": "يصطفّ / يوقف في صف",
+    "ipa": "/kjuː/",
+    "example": "I had to queue for a long time to buy the ice-creams.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "melt",
+    "ar_ly": "يدوب",
+    "ipa": "/melt/",
+    "example": "The ice-creams were beginning to melt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "trip",
+    "ar_ly": "يتعثّر / يطيح",
+    "ipa": "/trɪp/",
+    "example": "On the last step, I tripped.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sigh",
+    "ar_ly": "يتنهّد",
+    "ipa": "/saɪ/",
+    "example": "I sighed and walked away.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "break",
+    "ar_ly": "راحة / وقفة",
+    "ipa": "/breɪk/",
+    "example": "I'd like a break, I thought.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ice-cream",
+    "ar_ly": "آيس كريم / بوزة",
+    "ipa": "/ˈaɪs kriːm/",
+    "example": "I decided to get an ice-cream to cool down.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "referee",
+    "ar_ly": "حكم المباراة",
+    "ipa": "/ˌrefəˈriː/",
+    "example": "'Game, fourth set, Plaster!' cried the referee.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "competition",
+    "ar_ly": "مسابقة",
+    "ipa": "/ˌkɒmpəˈtɪʃn/",
+    "example": "There's a tennis competition.",
+    "vocabulary_type": "review_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "used to في الحكاية",
+    "explain_ar": "بوب يحكي على عاداتو في الماضي: I used to watch a lot of tennis. وused to + فعل أساسي، وموش used to + ing. وفي تمارين الواجب: He used to do athletics, but now he does judo."
+   },
+   {
+    "point": "أفعال الحكاية (past simple وpast perfect)",
+    "explain_ar": "الأحداث كلها في الماضي: I paid، I hurried، I climbed، I tripped. و«had been on the court» (past perfect) معناها كانو في الملعب قبل لحظة الحكاية. and «had to queue» = كان لازم يوقف في صف."
+   },
+   {
+    "point": "الحوار المباشر في الحكاية",
+    "explain_ar": "الحكاية فيها حوار بين قوسين: 'Will you get me one, too?' Bashir asked. الكلام المباشر يتكتب بين علامتي تنصيص، وبعدو فعل زي said / asked / shouted / cried."
+   }
+  ],
+  "explain": [
+   {
+    "en": "On Wednesday afternoon, we had a surprise. 'Tomorrow, we're all going to Southport,' said Rod Border. 'There's a tennis competition. It's a big event. You'll see some of the best players in the world.'",
+    "ar_ly": "الأربعا في العشية جانا خبر مفاجئ: رود بوردر قال إن بكرة كلهم رايحين لجنوببورت، في مسابقة تنس كبيرة، وفيها أحسن لاعبين في العالم.",
+    "label_ar": "البداية — المفاجأة"
+   },
+   {
+    "en": "'Who's playing?' Bashir asked Rod. Rod replied. 'Well, Heytan Blewitt and Khaleel Ibrahim will be there.' At dinner that evening, everyone talked about the tennis competition. Bashir was very excited.",
+    "ar_ly": "بشير سأل شكون يلعب، فقاللو رود إن هيتون بلوت وخليل إبراهيم رايح يكونو ثمة. وفي العشا كلهم يحكيو على المسابقة، وبشير كان فرحان هلبا.",
+    "label_ar": "شكون يلعب"
+   },
+   {
+    "en": "'I used to watch a lot of tennis. It's my favourite sport,' I said. 'Game, fourth set, Plaster!' cried the referee. The two players had been on the court for almost three hours. It was very hot, and they both looked exhausted. I felt exhausted, too. 'I'd like a break,' I thought. I decided to get an ice-cream to cool down. 'Will you get me one, too?' Bashir asked.",
+    "ar_ly": "بوب قال إنو كان يتفرّج على التنس هلبا وهو رياضتو المفضّلة. والحكم صرخ بالنتيجة، واللاعبين قعدو في الملعب تقريباً ثلاث سوايع، والجو سخون وهما عيّانين. حتى بوب حسّ بروحو مهدود وقال «نحب نرتاح» وقرّر يجيب آيس كريم باش يبرّد. وبشير قاللو «جيبلي واحد أنا حتى».",
+    "label_ar": "في الملعب والآيس كريم"
+   },
+   {
+    "en": "'And me!' said Paul. 'Me, too!' added Hans, from behind me. 'Looks like you have a few ice-creams to buy, Bob!' said Rod. 'Since you're going, I'll have one, too.' He handed me some money. I sighed and walked away.",
+    "ar_ly": "بول قال «وأنا حتى»، وهانز من ورا قال «أنا حتى». ورود قال «يظهرلي عندك شوية آيس كريم تشريهم يا بوب، وبما إنك رايح جيبلي واحد أنا حتى» وعطاه فلوس. بوب تنهّد ومشى.",
+    "label_ar": "خمسة آيس كريم"
+   },
+   {
+    "en": "I had to queue for a long time to buy the ice-creams. I was worried. I didn't want to miss the match! I paid the ice-cream seller and hurried back. I looked for Bashir and the others, but I couldn't see them. The ice-creams were beginning to melt.",
+    "ar_ly": "قعد في صف وقت طويل باش يشري الآيس كريم، وكان خايف لا يفوّت المباراة. خلّص للبيّاع ورجع مسرع، ولقّى بشير وأصحابو وما شافهمش، والآيس كريم بدا يدوب.",
+    "label_ar": "الصف والقلق"
+   },
+   {
+    "en": "Then I saw Rod. He was standing up. 'Bob! Over here!' he shouted. I climbed the steps towards him. Then, on the last step, I tripped. The ice-creams flew into the air. They landed on Rod.",
+    "ar_ly": "بعد شاف رود واقف، ناداه «بوب، لهنا!». طلع الدروج نحوّه، وفي آخر درجة تعثّر، والآيس كريم طار في الهوا ونزل على رود.",
+    "label_ar": "الطيحة"
+   },
+   {
+    "en": "Rod wiped the ice-cream off his face. He was smiling. 'Next time, I'd like to eat it, not wear it.' Bashir was laughing. So was everyone else. 'Why me?' I said. 'Why do these things always happen to me?'",
+    "ar_ly": "رود مسح الآيس كريم من وجّهو وهو يبتسم، وقال «المرة الجاية نحب ناكلو، موش نلبسو». وبشير يضحك، وكلهم يضحكو. وبوب قال «علاش أنا دايماً؟ علاش هذي الحوايج تصيرلي أنا؟».",
+    "label_ar": "النهاية"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "44-45",
+    "audio_needed": true,
+    "instruction": "Listen and read the story then answer the questions. 1 Where was the tennis competition held? 2 Why did Bob get an ice-cream? 3 How many ice-creams did Bob buy?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Southport.",
+      "why_ar": "رود قال «we're all going to Southport»، فالمكان Southport."
+     },
+     {
+      "n": 2,
+      "answer": "He was tired / too hot, and he wanted to cool down.",
+      "why_ar": "«It was very hot... I decided to go and get an ice-cream»: كان تعبان وسخون وحبّ يبرّد."
+     },
+     {
+      "n": 3,
+      "answer": "Five: one for himself and one each for Bashir, Paul, Hans and Rod.",
+      "why_ar": "خذا خمس آيس كريمات: واحد لو وواحد لكل واحد من بشير وبول وهانز ورود."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص74 (Answers 22: 1 Southport. 2 He was tired/too hot, and he wanted to cool down. 3 Five...).",
+    "why_ar": "المطلوب: تسمع وتقرا الحكاية وتجاوب. الطريقة: نقرا السؤال ونقلّبو على الجملة في الحكاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "45",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 42 and 43 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to D (pages 42-43).",
+      "why_ar": "إحالة على تمارين الواجب — الحلول تحت."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص42 و43."
+   },
+   {
+    "exercise": "A",
+    "printed_page": "46",
+    "audio_needed": false,
+    "label_ar": "Round up الوحدة",
+    "instruction": "Here are some of the things you practised in Unit 3. Discuss each item with a partner. Take it in turns to give another example.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "talk about which sports you would like to do or play: What sports would you like to do? I'd like to play tennis. / I'd like to do athletics.",
+      "why_ar": "البند الأول: سؤال التفضيل بـwould like to + فعل، والفعل يتبدّل حسب الرياضة (play, do, go)."
+     },
+     {
+      "n": 2,
+      "answer": "ask and answer questions about a timetable: When is the advanced horse-riding class? On Saturday from three o'clock to five o'clock in the afternoon.",
+      "why_ar": "البند الثاني: السؤال على الجدول بـWhen is...؟ والجواب ياخد اليوم والوقت من الليفليت."
+     },
+     {
+      "n": 3,
+      "answer": "ask and answer questions about how good people are at sport: How good are you at volleyball? I'm quite good, but I'd like to practise. / I've never played volleyball. I'd like to learn.",
+      "why_ar": "البند الثالث: How good are you at...؟ والجواب quite good ولا not very good + السبب."
+     },
+     {
+      "n": 4,
+      "answer": "Example: What sports would you like to do? I'd like to do swimming. How good are you at tennis? I'm not very good, but I'd like to learn.",
+      "why_ar": "أمثلة زايدة على البنود الثلاثة: سؤال وجواب كاملين بنفس الهياكل اللي في الكتاب."
+     }
+    ],
+    "verify_note_ar": "الخمس نقاط في المفتاح = ثلاث في ص46 (الرياضات / الجدول / المستوى) + زوز في ص47 (say numbers and years / describe changes). إحنا نتبعو الصفحة، والتكملة في البند اللي بعده.",
+    "why_ar": "البند الأول من المراجعة: تسأل وتجاوب على الرياضة بـwould like to."
+   },
+   {
+    "exercise": "A",
+    "printed_page": "47",
+    "audio_needed": false,
+    "label_ar": "Round up الوحدة (تكملة)",
+    "instruction": "Round up continued: say numbers and years, describe changes, and you can ...",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "say numbers and years: 28.28 seconds = twenty-eight point two eight seconds. 1996 = nineteen ninety-six. 2015 = two thousand and fifteen.",
+      "why_ar": "الأرقام والسنين تتقرا رقم رقم: 28.28 تولّي twenty-eight point two eight، و1991 تولّي nineteen ninety-one."
+     },
+     {
+      "n": 2,
+      "answer": "describe changes: I used to have no friends, but now I have lots. / I used to be lazy, but now I work hard.",
+      "why_ar": "وصف التغيير بـused to + الفعل للماضي، وbut now للحاضر: كان عندي صفر صحاب، وتوا هلبا."
+     },
+     {
+      "n": 3,
+      "answer": "and you can: use information from conversations to fill in a timetable; perform a conversation; write sentences to make a story; practise finding information quickly in texts; find new words and work out their meanings as you read; write a paragraph.",
+      "why_ar": "لائحة «and you can»: ملخّص المهارات اللي تعلّمناها في الوحدة، وكل بند يحتاج مثال من عندك."
+     }
+    ],
+    "verify_note_ar": "Round up في الوحدة 3 ممدود على صفحتين: ص46 (النقاط الثلاث الأولى) وص47 (الأرقام والسنين + describe changes + لائحة and you can).",
+    "why_ar": "البند الثاني: تسأل على الجدول بـWhen is...؟ والجواب باليوم والوقت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "42",
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Read the story on pages 44 and 45 of your Course Book and complete the information sheet below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bob and Bashir - The Ice-creams",
+      "why_ar": "العنوان هو عنوان الحكاية في الكتاب: Bob and Bashir – The Ice-creams."
+     },
+     {
+      "n": 2,
+      "answer": "Bob, Bashir, Rod Border, Paul, Hans",
+      "why_ar": "الشخصيات: بوب، بشير، رود بورد، بول، هانز. كل واحد ظهر باسمه في الحكاية."
+     },
+     {
+      "n": 3,
+      "answer": "The story is about when Bob, Bashir and the other boys go to watch a tennis competition in Southport. Bob buys some ice-creams, but he falls over and the ice-creams land on Rod.",
+      "why_ar": "الملخّص: الولاد مشاو يشوفو مسابقة تنس، وبوب جاب آيس كريم للكل، وصار موقف مضحك."
+     },
+     {
+      "n": 4,
+      "answer": "Example: I liked the story because it is funny and Bob is kind to his friends, but everything goes wrong for him.",
+      "why_ar": "سؤال رأي: المهم تقول علاش عجبتك، وهذا مثال من المفتاح."
+     },
+     {
+      "n": 5,
+      "answer": "court, exhausted, queue",
+      "why_ar": "الكلمات الجديدة: court (ملعب التنس)، exhausted (تعبان هلبا)، queue (صف)."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص74 (WB A Possible answers 1-5) — البند 4 رأي شخصي والجواب مثال.",
+    "why_ar": "المطلوب: تعبّي ورقة معلومات على الحكاية. الطريقة: العنوان، الشخصيات، الملخّص، رأيك، والكلمات الجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "42",
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Read the definitions and match them to the words below: a something unexpected b stand in a line of people c where you play tennis. Words: 1 surprise 2 court 3 queue.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a something unexpected",
+      "why_ar": "surprise هي حاجة ما كنتش متوقّعها، والدليل something unexpected."
+     },
+     {
+      "n": 2,
+      "answer": "c where you play tennis",
+      "why_ar": "court هو الملعب اللي يتلعب فيه التنس."
+     },
+     {
+      "n": 3,
+      "answer": "b stand in a line of people",
+      "why_ar": "queue يعني تصفّ في صف ناس وتستنّى دورك."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص74 (WB B Answers: 1 a, 2 c, 3 b).",
+    "why_ar": "المطلوب: توصّل التعريف بالكلمة. الطريقة: اقرا التعريف وقلّب على الكلمة اللي فيها نفس المعنى."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "43",
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Complete the paragraph with the words from the box: lost, kicked, goals, final, beaten, cup, score, scored, won.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Waddan played Mizda in the final of the Libyan Schools' competition.",
+      "why_ar": "final هو النهائي: ودان لعبت مزدة في نهائي مسابقة المدارس."
+     },
+     {
+      "n": 2,
+      "answer": "After 85 minutes, the score was Waddan 0, Mizda 0.",
+      "why_ar": "score هي النتيجة: بعد 85 دقيقة النتيجة 0-0."
+     },
+     {
+      "n": 3,
+      "answer": "Then the ball came to Hasan. He kicked it past the Mizda goalkeeper.",
+      "why_ar": "kicked يعني رفس الكورة، وهو فعل الكورة بالرجل."
+     },
+     {
+      "n": 4,
+      "answer": "'Waddan 1, Mizda 0!' shouted Hasan. 'We've won ...",
+      "why_ar": "won يعني ربحنا، والدليل «We've won the cup»."
+     },
+     {
+      "n": 5,
+      "answer": "... the cup! We've beaten Mizda.'",
+      "why_ar": "cup هي الكأس اللي ياخذوها الفايزين."
+     },
+     {
+      "n": 6,
+      "answer": "We've beaten Mizda.",
+      "why_ar": "beaten هي التصريف الثالث لـbeat: غلبنا مزدة، والفعل في المضارع التام."
+     },
+     {
+      "n": 7,
+      "answer": "Unfortunately, Mizda scored two ...",
+      "why_ar": "scored يعني سجّل هدف، والفاعل هو اللاعب."
+     },
+     {
+      "n": 8,
+      "answer": "... two goals very quickly after that",
+      "why_ar": "goals هي أهداف، وهي جمع goal."
+     },
+     {
+      "n": 9,
+      "answer": "and Waddan lost the game 1-2.",
+      "why_ar": "lost يعني خسر، وهي التصريف الثاني لـlose."
+     }
+    ],
+    "verify_note_ar": "مفتاح كتاب المعلّم ص74 يعطي الترتيب: final, score, kicked, won, cup, beaten, scored, goals, lost — تسعة فراغات في صفحة الواجب 43، وكل بند هنا فراغ واحد.",
+    "why_ar": "المطلوب: تكمّل الفقرة بكلمات من الصندوق. الطريقة: نقرا الجملة، ونشوفو الفعل ولا الاسم اللي يعطي معنى."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "43",
+    "lesson_code": "3.8",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the correct form of the verbs in brackets.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The first modern Olympic Games took place in 1896.",
+      "why_ar": "took place يعني صارت: الماضي البسيط لـtake place، لأن 1896 وقت ماضي."
+     },
+     {
+      "n": 2,
+      "answer": "One day Samir wants to compete in the Games.",
+      "why_ar": "بعد want نستعملو to + الفعل: wants to compete."
+     },
+     {
+      "n": 3,
+      "answer": "He used to do athletics, but now he does judo.",
+      "why_ar": "used to + الفعل الأساسي do للماضي، والحاضر does judo."
+     },
+     {
+      "n": 4,
+      "answer": "He used to be in the beginners' class, but now he is in the advanced class.",
+      "why_ar": "used to + be، والحاضر is in the advanced class."
+     },
+     {
+      "n": 5,
+      "answer": "He used to hate sport, but now he likes it very much.",
+      "why_ar": "used to + hate، والحاضر likes it very much."
+     },
+     {
+      "n": 6,
+      "answer": "He goes to the sports centre every day because he enjoys training.",
+      "why_ar": "بعد enjoy نستعملو الفعل + ing: enjoys training."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص74 (WB D Answers: 1 took place, 2 to compete, 3 used to do, 4 used to be, 5 used to hate, 6 training).",
+    "why_ar": "المطلوب: تصرّف الأفعال. القاعدة: الماضي البسيط مع 1896، وto بعد want، وused to + الفعل، وing بعد enjoy."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l8-img1",
+    "path": "prep3/u3/images/prep3-u3-l8-img1.jpg",
+    "caption_ar": "صفحة 44 كاملة: الأسئلة الثلاثة A وأول جزء من حكاية Bob and Bashir مع الرسم",
+    "w": 800,
+    "h": 1070,
+    "bytes": 108819
+   },
+   {
+    "id": "prep3-u3-l8-img2",
+    "path": "prep3/u3/images/prep3-u3-l8-img2.jpg",
+    "caption_ar": "الجزء الأول من الحكاية مكبّر: الخبر في العشا، جنوببورت، والمسابقة",
+    "w": 800,
+    "h": 489,
+    "bytes": 50859
+   },
+   {
+    "id": "prep3-u3-l8-img3",
+    "path": "prep3/u3/images/prep3-u3-l8-img3.jpg",
+    "caption_ar": "رسم اللاعبين في الملعب مع بوب وبشير وأصحابهم",
+    "w": 800,
+    "h": 438,
+    "bytes": 52282
+   },
+   {
+    "id": "prep3-u3-l8-img4",
+    "path": "prep3/u3/images/prep3-u3-l8-img4.jpg",
+    "caption_ar": "صفحة 45 كاملة: بقيّة الحكاية وتمرين B",
+    "w": 800,
+    "h": 1070,
+    "bytes": 101120
+   },
+   {
+    "id": "prep3-u3-l8-img5",
+    "path": "prep3/u3/images/prep3-u3-l8-img5.jpg",
+    "caption_ar": "رسم الآيس كريم يطير في الهوا وينزل على رود — اللحظة اللي تحكي عليها الحكاية",
+    "w": 800,
+    "h": 455,
+    "bytes": 45111
+   },
+   {
+    "id": "prep3-u3-l8-img8",
+    "path": "prep3/u3/images/prep3-u3-l8-img8.jpg",
+    "caption_ar": "صفحة 46 كاملة: Round up الوحدة — «Now you can» بثلاث نقاط مع أمثلة الحوار",
+    "w": 800,
+    "h": 1070,
+    "bytes": 63483
+   },
+   {
+    "id": "prep3-u3-l8-img9",
+    "path": "prep3/u3/images/prep3-u3-l8-img9.jpg",
+    "caption_ar": "صفحة 47 كاملة: بقيّة Round up — قراية الأرقام والسنين، وصف التغييرات، ولائحة «and you can»",
+    "w": 800,
+    "h": 1070,
+    "bytes": 54684
+   },
+   {
+    "id": "prep3-u3-l8-img6",
+    "path": "prep3/u3/images/prep3-u3-l8-img6.jpg",
+    "caption_ar": "صفحة الواجب 42 كاملة: تمرين A ورقة المعلومات الخمسة، وتمرين B مطابقة التعريفات",
+    "w": 800,
+    "h": 1070,
+    "bytes": 50986
+   },
+   {
+    "id": "prep3-u3-l8-img7",
+    "path": "prep3/u3/images/prep3-u3-l8-img7.jpg",
+    "caption_ar": "صفحة الواجب 43 كاملة: تمرين C فقرة مباراة ودان والميزدة، وتمرين D تصريف الأفعال",
+    "w": 800,
+    "h": 1070,
+    "bytes": 60079
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "44-45",
+   "note_ar": "حكاية بوب وبشير كاملة (السماع 22). الصوت: راوي شابّ يحكي بصوتو، ونبرة مختلفة لكل شخصية (رود، بشير، بول، هانز)، والنهاية بنبرة ضحك.",
+   "method_ar": "mp3 للحكاية كاملة + mp3 لكل جزء، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "On Wednesday afternoon, we had a surprise.",
+    "'Tomorrow, we're all going to Southport,' said Rod Border. 'There's a tennis competition. It's a big event. You'll see some of the best players in the world.'",
+    "'Who's playing?' Bashir asked Rod. Rod replied. 'Well, Heytan Blewitt and Khaleel Ibrahim will be there.'",
+    "At dinner that evening, everyone talked about the tennis competition. Bashir was very excited.",
+    "'I used to watch a lot of tennis. It's my favourite sport,' I said.",
+    "'Game, fourth set, Plaster!' cried the referee.",
+    "The two players had been on the court for almost three hours. It was very hot, and they both looked exhausted. I felt exhausted, too.",
+    "'I'd like a break,' I thought. I decided to get an ice-cream to cool down.",
+    "'Will you get me one, too?' Bashir asked.",
+    "'And me!' said Paul. 'Me, too!' added Hans, from behind me.",
+    "'Looks like you have a few ice-creams to buy, Bob!' said Rod. 'Since you're going, I'll have one, too.' He handed me some money.",
+    "I sighed and walked away.",
+    "I had to queue for a long time to buy the ice-creams. I was worried. I didn't want to miss the match!",
+    "I paid the ice-cream seller and hurried back. I looked for Bashir and the others, but I couldn't see them. The ice-creams were beginning to melt.",
+    "Then I saw Rod. He was standing up. 'Bob! Over here!' he shouted.",
+    "I climbed the steps towards him. Then, on the last step, I tripped. The ice-creams flew into the air. They landed on Rod.",
+    "Rod wiped the ice-cream off his face. He was smiling. 'Next time, I'd like to eat it, not wear it.'",
+    "Bashir was laughing. So was everyone else.",
+    "'Why me?' I said. 'Why do these things always happen to me?'"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Where was the tennis competition?",
+    "options": [
+     "Southport",
+     "London",
+     "Misrata"
+    ],
+    "answer": "Southport",
+    "why_ar": "رود قال «we're all going to Southport»."
+   },
+   {
+    "q_en": "How many ice-creams did Bob buy?",
+    "options": [
+     "five",
+     "three",
+     "one"
+    ],
+    "answer": "five",
+    "why_ar": "واحد ليه وواحد لبشير وبول وهانز ورود."
+   },
+   {
+    "q_en": "What happened on the last step?",
+    "options": [
+     "Bob tripped and the ice-creams landed on Rod.",
+     "Bob found his friends.",
+     "Bob missed the match."
+    ],
+    "answer": "Bob tripped and the ice-creams landed on Rod.",
+    "why_ar": "آخر الحكاية."
+   },
+   {
+    "q_en": "Bob ... a lot of tennis before that day.",
+    "options": [
+     "used to watch",
+     "used to watching",
+     "use to watch"
+    ],
+    "answer": "used to watch",
+    "why_ar": "used to + فعل أساسي."
+   },
+   {
+    "q_en": "Which word means 'stand in a line of people'?",
+    "options": [
+     "queue",
+     "court",
+     "melt"
+    ],
+    "answer": "queue",
+    "why_ar": "تمرين الواجب B."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "الواجب A البند 4 (رأي في الحكاية): جواب مثال.",
+    "الواجب C: الفقرة كاملة بكلمات الصندوق؛ الترتيب من مفتاح ص74.",
+    "نص السماع 22 ما تحقّقش من الصوت نفسه — الحكاية مأخوذة من ص44-45.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الحكاية.",
+   "شرح used to وpast simple وpast perfect والحوار المباشر.",
+   "أمثلة المفردات من الحكاية ومن تمارين الواجب."
+  ]
+ }
+}

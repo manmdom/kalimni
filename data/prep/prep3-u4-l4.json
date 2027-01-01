@@ -1,0 +1,419 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 4 (Fun with English 1، وحدة مراجعة) — الدرس 4.4 (Writing). المصدر: كتاب الحصة ص53، كتاب الواجب ص48–50، وكتاب المعلّم ص85–86 مع الجواب المحتمل. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "متعة الإنجليزي 1: مراجعة الوحدات 1–3",
+  "course_book_pages": [
+   48,
+   53
+  ],
+  "workbook_pages": [
+   44,
+   50
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u4-l4",
+  "order": 4,
+  "code": "4.4",
+  "title_en": "Writing",
+  "title_ar": "الكتابة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "53",
+    "pdf_page": "54"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "48–50",
+    "pdf_page": "49–51"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. خطوات الكتابة 1–5 في صفحات الواجب 49 و50، والجواب المحتمل في كتاب المعلّم ص86."
+  },
+  "objectives_ar": [
+   "يعرف نصائح الكتابة الأربعة ويطبّقها على كتابتو",
+   "يحضّر مخطّط عنكبوت لموضوع قبل ما يكتب",
+   "يكتب مسوّدة فقرة حوالي 80 كلمة ويستعمل used to",
+   "يراجع المسوّدة (إملاء، ترقيم، كلمات غالطة وناقصة) ويكتب نسخة نهائية بخط مليح",
+   "يصنّف كلمات الوحدات 1–3: أسماء وصفات وأحوال"
+  ],
+  "vocabulary": [
+   {
+    "en": "draft",
+    "ar_ly": "مسوّدة",
+    "ipa": "/drɑːft/",
+    "example": "Write your draft paragraph here.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "topic sentence",
+    "ar_ly": "الجملة الرئيسية متاع الفقرة",
+    "ipa": "/ˈtɒpɪk ˈsentəns/",
+    "example": "Begin a paragraph with a topic sentence.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "paragraph",
+    "ar_ly": "فقرة",
+    "ipa": "/ˈpærəɡrɑːf/",
+    "example": "Write a paragraph of about 80 words about one of these topics.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spelling",
+    "ar_ly": "الإملاء (كتابة الكلمات صحيحة)",
+    "ipa": "/ˈspelɪŋ/",
+    "example": "Check these things: spelling, punctuation, wrong words and missing words.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "punctuation",
+    "ar_ly": "الترقيم",
+    "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+    "example": "Check the punctuation in your draft.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "handwriting",
+    "ar_ly": "خط اليد",
+    "ipa": "/ˈhændraɪtɪŋ/",
+    "example": "Then write a final, correct copy in your best handwriting.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "adjective",
+    "ar_ly": "صفة",
+    "ipa": "/ˈædʒɪktɪv/",
+    "example": "Use adjectives and adverbs so that the reader can see what happened.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "adverb",
+    "ar_ly": "حال (كلمة توصف الفعل)",
+    "ipa": "/ˈædvɜːb/",
+    "example": "Collect five adverbs from Units 1 to 3.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spider diagram",
+    "ar_ly": "مخطّط العنكبوت (خريطة أفكار)",
+    "ipa": "/ˈspaɪdə ˈdaɪəɡræm/",
+    "example": "Make notes about what you did at the weekend in a spider diagram.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "neighbourhood",
+    "ar_ly": "الحي (الحومة)",
+    "ipa": "/ˈneɪbəhʊd/",
+    "example": "I used to have only one friend in my neighbourhood.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "used to",
+    "ar_ly": "كان (في الماضي) / كان عندو",
+    "ipa": "/ˈjuːst tə/",
+    "example": "I used to play football every week.",
+    "vocabulary_type": "review_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "used to للماضي اللي بطّل",
+    "explain_ar": "used to + فعل مصدر يعني: كان يعمل الحاجة وبطّل. «I used to be bored, but now I enjoy life more» = كنت نملّل، وتوا نستانس أكثر. و«It used to be very quiet» = كان هادي هلبا. ما نقولوش used to في الحاضر."
+   },
+   {
+    "point": "جملة الموضوع (Topic sentence)",
+    "explain_ar": "الفقرة تبدا بجملة تقول على شنو الفقرة: «I did lots of nice things at the weekend». وبعدها الجُمل الصغيرة كل واحدة على حاجة وحدة."
+   },
+   {
+    "point": "الماضي البسيط في حكي الويكاند",
+    "explain_ar": "وقت نحكيو على الويكاند نستعملو الماضي: went, played, visited, ate, saw, met. والأفعال المنتظمة نزيدولها -ed (played, visited)."
+   },
+   {
+    "point": "مراجعة المسوّدة",
+    "explain_ar": "قبل ما تنسخ نهائي: راجع الإملاء، الترقيم، الكلمات الغالطة، والكلمات الناقصة. وبعدين اكتب نسخة نظيفة بخط مليح."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Tip 1: Check your writing. After you have written a draft, check these things: spelling, punctuation, wrong words, missing words.",
+    "ar_ly": "النصيحة 1: راجع كتابتك. بعد ما تكتب المسوّدة، شوف: الإملاء، الترقيم، الكلمات الغالطة، والكلمات الناقصة.",
+    "label_ar": "النصيحة 1 — راجع"
+   },
+   {
+    "en": "Tip 2: Paint a picture. When you write a story, try to paint a picture. Use adjectives and adverbs so that the reader can see what happened.",
+    "ar_ly": "النصيحة 2: ارسم صورة بكلامك. في الحكاية استعمل الصفات والأحوال باش القاري يشوف اللي صار.",
+    "label_ar": "النصيحة 2 — صوّر بالكلام"
+   },
+   {
+    "en": "Tip 3: Make your writing interesting. Try to think of things that will be interesting to the reader. Write about your own feelings.",
+    "ar_ly": "النصيحة 3: خلّي كتابتك مشوّقة. فكّر في حاجات تهم القاري، واكتب على إحساسك انت.",
+    "label_ar": "النصيحة 3 — خلّيها مشوّقة"
+   },
+   {
+    "en": "Tip 4: Organise and plan each paragraph. It is a good idea to begin a paragraph with a topic sentence - a sentence that says what the paragraph is about.",
+    "ar_ly": "النصيحة 4: نظّم كل فقرة قبل ما تكتبها. أحسن حاجة تبدا بجملة موضوع تقول على شنو الفقرة.",
+    "label_ar": "النصيحة 4 — نظّم الفقرة"
+   },
+   {
+    "en": "I did lots of nice things at the weekend.",
+    "ar_ly": "درت حاجات حلوة هلبا في الويكاند. (جملة الموضوع في مخطّط العنكبوت)",
+    "label_ar": "جملة الموضوع"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "53",
+    "audio_needed": false,
+    "instruction": "Remember all these writing tips.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Tip 1: Check your writing - spelling, punctuation, wrong words, missing words.",
+      "why_ar": "التلميح الأول: راجع كتابتك قبل النسخة النهائية: الإملاء، الترقيم، الكلمات الغالطة، والكلمات الناقصة. المراجعة توفّر عليك التصحيح بعدين."
+     },
+     {
+      "n": 2,
+      "answer": "Tip 2: Paint a picture with adjectives and adverbs.",
+      "why_ar": "التلميح الثاني: الصفات والأحوال تخليو القاري يشوف الصورة في بالو (delicious food، walked slowly)."
+     },
+     {
+      "n": 3,
+      "answer": "Tip 3: Make your writing interesting.",
+      "why_ar": "التلميح الثالث: اكتب حاجة تهم القاري، وحطّ إحساسك، باش الكتابة ما تكونش مملّة."
+     },
+     {
+      "n": 4,
+      "answer": "Tip 4: Organise and plan each paragraph with a topic sentence.",
+      "why_ar": "التلميح الرابع: كل فقرة عندها جملة موضوع في الأول، وبعدها التفاصيل. الجملة تعطي الفقرة اتجاه."
+     }
+    ],
+    "verify_note_ar": "النصائح الأربعة مطبوعة كاملة في كتاب الحصة ص53.",
+    "why_ar": "المطلوب: تقرا تلميحات الكتابة. الطريقة: راجع كتابتك، ارسم بالصفات، خلّيها مثيرة، وحطّ جملة موضوع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "53",
+    "audio_needed": false,
+    "instruction": "Make notes about what you did at the weekend in a spider diagram.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: centre box: I did lots of nice things at the weekend. Arms: Saturday morning - football; Saturday evening - visit my uncle; Sunday - beach with my friends.",
+      "why_ar": "الرسم العنكبوتي: الفكرة الكبيرة في الوسط، وكل صندوق حولها تفصيل. الملاحظات كلمات قصيرة، مش جُمل."
+     }
+    ],
+    "verify_note_ar": "المخطّط في ص53، والجواب مثال حر (كتاب المعلّم ص85).",
+    "why_ar": "المطلوب: تعمل رسم عنكبوتي على الويكاند. الطريقة: الفكرة الكبيرة في الوسط والتفاصيل حوالينها."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "53",
+    "audio_needed": false,
+    "instruction": "Write notes about each thing you did on a separate box. Of course, if you did more than three things, draw more boxes. Next, number the notes in the best order, for example, in the order you did the things. Then write your draft.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example draft: I did lots of nice things at the weekend. On Saturday morning I played football with my friends. In the evening I visited my uncle and we ate couscous. On Sunday I went to the beach with my friends and we swam all day. I was very tired but very happy.",
+      "why_ar": "المسوّدة تجمع الملاحظات في جُمل مرتّبة بالوقت (Saturday morning، then، in the afternoon)، وبعدها نصحّحوها."
+     }
+    ],
+    "verify_note_ar": "تمرين حر — الإرشاد في كتاب المعلّم ص85 (نموذج على السبورة ثم يكتب الطالب مسوّدتو).",
+    "why_ar": "المطلوب: تكتب ملاحظات على كل حاجة درتها. الطريقة: كل صندوق فكرة، وبعدها نكتبو المسوّدة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "53",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 48, 49 and 50 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B on pages 48, 49 and 50.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص48 و49 و50. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص48 و49 و50."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "48",
+    "lesson_code": "4.4",
+    "audio_needed": false,
+    "instruction": "Look back through Units 1-3 in your Course Book. Collect ten nouns, five adjectives and five adverbs that are new to you and add them to the spider diagrams below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example nouns: notice, tip, leaflet, timetable, medal, competition, dentist, waiter, score, competitor.",
+      "why_ar": "عشرة أسماء من الوحدات 1-3: notice, tip, leaflet, timetable, medal, competition, dentist... كلها كلمات مروا عليك."
+     },
+     {
+      "n": 2,
+      "answer": "Example adjectives: awful, successful, healthy, shy, confident.",
+      "why_ar": "خمس صفات من الوحدات 1-3: awful, successful, healthy, shy, confident. الصفة توصّف اسم."
+     },
+     {
+      "n": 3,
+      "answer": "Example adverbs: regularly, always, often, quite, carefully.",
+      "why_ar": "خمس أحوال: regularly, always, often, quite, carefully. الحال يقول كيفاش ولا قدّاش تصير الحاجة."
+     }
+    ],
+    "verify_note_ar": "جواب حر — كتاب المعلّم ص86 يقول الطالب يخدم وحدو وبعدين تتجمع الأجوبة. الأمثلة هنا كلها من مفردات الوحدات 1–3.",
+    "why_ar": "المطلوب: تجمع عشرة أسماء وخمس صفات وخمس أحوال من الوحدات 1-3. الطريقة: نقلّبو في الدروس اللي خذيناهم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "48–50",
+    "lesson_code": "4.4",
+    "audio_needed": false,
+    "instruction": "Write a paragraph of about 80 words about one of these topics: Changes in your town since five years ago, or changes in your life since you started a new sport or hobby. Remember! You will need to use 'used to'.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example (topic 1): My town has changed a lot in the last five years. It used to be very quiet, but now more people have moved here, and more shops have opened. This has been good for me because there are more people my age. I used to have only one friend in my neighbourhood, but now I have more friends. There is a new basketball court and a cinema. I used to be bored, but now I enjoy life more.",
+      "why_ar": "فقرة 80 كلمة على تغييرات مدينتك: جملة موضوع، used to للماضي، but now للحاضر، وتفاصيل بالصفات."
+     },
+     {
+      "n": 2,
+      "answer": "Example (topic 2): I started playing basketball two years ago. I used to sit at home and watch TV all afternoon, and I used to get tired very quickly. Now I train with my team three times a week, so I am much fitter and stronger. I have made a lot of new friends at the club, and I feel happy and healthy. Sport has changed my life, and I would like to play for my school team one day.",
+      "why_ar": "نفس الشروط: حوالي 80 كلمة، used to للماضي، but now للحاضر، وإحساس في الآخر."
+     }
+    ],
+    "verify_note_ar": "مطابق لإرشاد كتاب المعلّم ص86 (الخطوات 1–5، والجواب المحتمل مطبوع هناك).",
+    "why_ar": "المطلوب: تكتب فقرة 80 كلمة على موضوع. الطريقة: جملة موضوع، used to للماضي، but now للحاضر، وتفاصيل."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u4-l4-img1",
+    "path": "prep3/u4/images/prep3-u4-l4-img1.jpg",
+    "caption_ar": "صفحة 53 كاملة من كتاب الحصة: نصائح الكتابة الأربعة ومخطّط العنكبوت للويكاند",
+    "w": 800,
+    "h": 1070,
+    "bytes": 82745
+   },
+   {
+    "id": "prep3-u4-l4-img2",
+    "path": "prep3/u4/images/prep3-u4-l4-img2.jpg",
+    "caption_ar": "صفحة 48 من كتاب الواجب: تمرين A (أسماء وصفات وأحوال) وتمرين B (فقرة 80 كلمة)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 48616
+   },
+   {
+    "id": "prep3-u4-l4-img3",
+    "path": "prep3/u4/images/prep3-u4-l4-img3.jpg",
+    "caption_ar": "صفحة 49 من كتاب الواجب: الخطوات 1 و2 و3 (جملة الموضوع والملاحظات والمسوّدة)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 43422
+   },
+   {
+    "id": "prep3-u4-l4-img4",
+    "path": "prep3/u4/images/prep3-u4-l4-img4.jpg",
+    "caption_ar": "صفحة 50 من كتاب الواجب: الخطوتان 4 و5 (تصحيح المسوّدة والنسخة النهائية)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 27301
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "53",
+   "note_ar": "درس كتابة، ما فيهش نص قراءة ولا صوت مطلوب.",
+   "method_ar": "ما فيهش audio.url لهذا الدرس.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "After writing a draft, you check spelling, punctuation, wrong words and ...",
+    "options": [
+     "missing words",
+     "the pictures",
+     "the title page"
+    ],
+    "answer": "missing words",
+    "why_ar": "نصيحة 1 في ص53."
+   },
+   {
+    "q_en": "A paragraph should begin with a ...",
+    "options": [
+     "topic sentence",
+     "question",
+     "list"
+    ],
+    "answer": "topic sentence",
+    "why_ar": "نصيحة 4 في ص53."
+   },
+   {
+    "q_en": "'I used to be bored' means ...",
+    "options": [
+     "I was bored before, but not now",
+     "I am bored now",
+     "I will be bored"
+    ],
+    "answer": "I was bored before, but not now",
+    "why_ar": "used to = كان وبطّل."
+   },
+   {
+    "q_en": "About how many words is the paragraph in Exercise B?",
+    "options": [
+     "80 words",
+     "20 words",
+     "200 words"
+    ],
+    "answer": "80 words",
+    "why_ar": "من تعليمة التمرين ص48."
+   },
+   {
+    "q_en": "Which word is an adverb?",
+    "options": [
+     "regularly",
+     "healthy",
+     "competition"
+    ],
+    "answer": "regularly",
+    "why_ar": "regularly حال يقول كم مرة، وhealthy صفة، وcompetition اسم."
+   },
+   {
+    "q_en": "You write your final paragraph ...",
+    "options": [
+     "in your best handwriting",
+     "in pencil on a small paper",
+     "in Arabic"
+    ],
+    "answer": "in your best handwriting",
+    "why_ar": "من نصيحة 1 وخطوة 5 في صفحة الواجب 50."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمارين الكتابة (B وC في كتاب الحصة، وA وB في الواجب) أجوبتها حرة — الأمثلة مكتوبة من الكاتب، ونموذج B من كتاب المعلّم ص86.",
+    "عدد كلمات الأمثلة تقديري (حوالي 80 كلمة زي ما طلبت التعليمة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصائح الكتابة ومن خطوات الواجب.",
+   "أمثلة المفردات من ص53 ومن تمارين الواجب ص48–50.",
+   "مثال الفقرة الثانية (الرياضة الجديدة) مكتوب من الكاتب على نمط النموذج في كتاب المعلّم ص86."
+  ]
+ }
+}

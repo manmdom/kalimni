@@ -1,0 +1,430 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.8 (The Birdwatcher). المصدر: كتاب الحصة 16، وكتاب الواجب 12–13. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l8",
+  "order": 8,
+  "code": "1.8",
+  "title_en": "The Birdwatcher",
+  "title_ar": "متابع الطيور",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 16,
+    "pdf_page": 17,
+    "page_range_ar": "16"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 12,
+    "pdf_page": 13,
+    "page_range_ar": "12–13"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا قصة قصيرة ويفهم أحداثها بالترتيب",
+   "يتعلم كلمات الطيور: binoculars, lens, white stork, feathers, wings, beak",
+   "يعبّي ورقة معلومات على القصة: العنوان، الشخصيات، الموضوع، الرأي، كلمات جديدة",
+   "يرتّب كلمات ويصنع جمل صح، ويراجع ضمائر الملكية"
+  ],
+  "vocabulary": [
+   {
+    "en": "birdwatcher",
+    "ar_ly": "متابع الطيور",
+    "ipa": "/ˈbɜːdwɒtʃə/",
+    "example": "A birdwatcher needs a pair of binoculars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "binoculars",
+    "ar_ly": "منظار",
+    "ipa": "/bɪˈnɒkjələz/",
+    "example": "I took out my binoculars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lens",
+    "ar_ly": "عدسة",
+    "ipa": "/lenz/",
+    "example": "A camera with a long lens.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "white stork",
+    "ar_ly": "لقلق أبيض",
+    "ipa": "/waɪt stɔːk/",
+    "example": "It was the white stork.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "feathers",
+    "ar_ly": "ريش",
+    "ipa": "/ˈfeðəz/",
+    "example": "It had white feathers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wings",
+    "ar_ly": "جنحان",
+    "ipa": "/wɪŋz/",
+    "example": "There were black feathers on its wings.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beak",
+    "ar_ly": "منقار",
+    "ipa": "/biːk/",
+    "example": "Its beak was red.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "alone",
+    "ar_ly": "وحدو",
+    "ipa": "/əˈləʊn/",
+    "example": "It was standing alone.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "patterns",
+    "ar_ly": "نقوش",
+    "ipa": "/ˈpætnz/",
+    "example": "Black and white patterns on its wings.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "magazine",
+    "ar_ly": "مجلة",
+    "ipa": "/ˌmæɡəˈziːn/",
+    "example": "I looked in my books and magazines.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Past simple في القصة",
+    "explain_ar": "القصة كلها ماضي: asked, said, went, stayed, walked, took, saw, was, came, flew, looked, felt. الأفعال المنتظمة +ed والشاذة تبدّلت."
+   },
+   {
+    "point": "had + الفعل التالت",
+    "explain_ar": "It was the first time I had seen one = أول مرة نشوف واحدة. had seen = حاجة صارت قبل الحكاية اللي نحكيو عليها."
+   },
+   {
+    "point": "ضمائر الملكية (مراجعة)",
+    "explain_ar": "mine, yours, hers, theirs, ours تجي وحدها: The pen isn't yours, it's mine."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Last Wednesday evening Muna's father asked: What shall we do this weekend? Muna said: Let's go to El-Kouf, you can see lots of birds there. Her brother Ahmad said: It's boring. Her father said: No, it's a good pastime.",
+    "ar_ly": "الأربعاء اللي فات بالليل بابا مُنى سأل: شنو نعملو في الويكند؟ مُنى قالت: نروحو للكوف، تشوف فيها طيور هلبا. أخوها أحمد قال: ممل. باباها قال: لا، هواية زينة.",
+    "label_ar": "ملخّص من الكاتب لأول القصة ص16"
+   },
+   {
+    "en": "They went to El-Kouf on Thursday evening. The parents stayed in the car and Muna and Ahmad walked along the beach. The water was full of birds, hundreds of them. Muna took out her binoculars.",
+    "ar_ly": "مشو للكوف مساء الخميس. الوالدين قعدو في السيارة ومُنى وأحمد تمشّو على الشاطئ. الماي كان عامر طيور، مئات. مُنى طلّعت المنظار.",
+    "label_ar": "ملخّص من الكاتب للقصة ص16"
+   },
+   {
+    "en": "Muna saw ducks and small birds, then a strange bird standing alone eating a fish. It was bigger, with white feathers, some black feathers on its wings, a red beak (birdwatchers say bill) and red legs. Ahmad took a photo. Then a boat came and the bird flew off.",
+    "ar_ly": "مُنى شافت بط وطيور صغار، وبعدها طير غريب واقف وحدو ياكل في حوتة. كان أكبر، ريشو أبيض وفيه ريش أسود في الجنحان، منقارو أحمر (يقولو ليه bill) وسيقانو حمر. أحمد صوّرو. وبعدها جات فلوكة والطير طار.",
+    "label_ar": "ملخّص من الكاتب للقصة ص16"
+   },
+   {
+    "en": "At home she looked in her books and magazines and found it: the white stork. She felt very excited, it was the first time she had seen one, and she had a photograph of it.",
+    "ar_ly": "في البيت قلّبت في كتبها ومجلاتها ولقاتو: اللقلق الأبيض. فرحت هلبا، أول مرة تشوف واحدة، وعندها صورة ليها.",
+    "label_ar": "ملخّص من الكاتب لآخر القصة ص16"
+   },
+   {
+    "en": "The lesson of the story: a hobby like birdwatching can be exciting even if someone else thinks it is boring. Muna changed her brother's idea by showing him the bird.",
+    "ar_ly": "الفايدة من القصة: هواية زي متابعة الطيور تقدر تكون حماسية حتى لو حد ثاني يشوفها مملة. مُنى بدّلت رأي أخوها لما ورّاتو الطير.",
+    "label_ar": "شرح الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 16,
+    "instruction": "Listen, read and answer the questions.",
+    "answers_ar": "الأسئلة: 1 Who is the birdwatcher? 2 Where does she live?\nالأجوبة: 1 Muna. / 2 Libya. (مُنى هي متابعة الطيور، وتسكن في ليبيا، والرحلة كانت للكوف.)",
+    "audio_needed": true,
+    "verify_note_ar": "الأسئلة مؤكدة من صورة صفحة 16: 1 Who is the birdwatcher? 2 Where does she live? والمقطع 10 هو اللي فيه القصة بالنطق. الأجوبة من كتاب المعلم ص32. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "الجواب من النص: مُنى هي اللي تراقب الطيور، والبلاد مذكورة في أول النص. اقرا السؤال، دوّر على الكلمة المفتاحية، واقرا الجملة حقها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 16,
+    "instruction": "Now do Exercises A to E on pages 12 and 13 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: التمارين A–E محلولة تحت في workbook_answers على صفحات 12 و 13.",
+    "audio_needed": false,
+    "verify_note_ar": "التمرين B في صفحة الحصة إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين الواجب A–E ص12–13، محلولين تحت في تبويب الواجب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 16,
+    "instruction": "Research and present: Find out about birds in Libya. Present your findings to your class.",
+    "answers_ar": "مشروع بحث مفتوح: الطالب يختار طير في ليبيا ويوصف شكله ولونه وحجمه ووين يعيش وشنو ياكل ووقت ما يطلع. مافيش جواب كتابي.",
+    "audio_needed": false,
+    "why_ar": "مشروع بحث: تختار طير في ليبيا وتوصفو (الشكل، اللون، وين يعيش، شنو ياكل). ما فيه جواب ثابت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 12,
+    "lesson_code": "1.8",
+    "instruction": "Complete the information sheet below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Title: The Birdwatcher",
+      "why_ar": "عنوان القصة."
+     },
+     {
+      "n": 2,
+      "answer": "Characters: mother, father, Ahmad, Muna, the white stork",
+      "why_ar": "الشخصيات اللي في القصة."
+     },
+     {
+      "n": 3,
+      "answer": "What is it about: Muna and her family travel to El-Kouf to look for birds. Muna is happy because she sees a white stork.",
+      "why_ar": "ملخّص في جملة ولا زوز."
+     },
+     {
+      "n": 4,
+      "answer": "Why I liked / didn't like the story: جواب شخصي، مثلاً I liked the story because I learned about birdwatching, ولا I didn't like it because I don't like birds.",
+      "why_ar": "رأي الطالب، مافيش جواب صح."
+     },
+     {
+      "n": 5,
+      "answer": "New words: binoculars, lens, birdwatchers, bill (وممكن: feathers, wings, stork)",
+      "why_ar": "الكلمات الجديدة اللي تعلّمها من القصة."
+     }
+    ],
+    "why_ar": "ورقة معلومات على القصة: العنوان، الشخصيات، والملخّص في جملة ولا زوز. علاش الملخّص قصير؟ لأنو ياخذ الفكرة الكبيرة بس، مش كل التفاصيل.",
+    "verify_note_ar": "النموذج من كتاب المعلم ص32. دليل الصفحة: الفوتر المطبوع ص12 شفناه على PDF 13."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 12,
+    "lesson_code": "1.8",
+    "instruction": "Put these words in order to make correct sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Richard thought the football match was boring.",
+      "why_ar": "الترتيب: فاعل + فعل + مفعول + was + الصفة."
+     },
+     {
+      "n": 2,
+      "answer": "Do you visit your friends at the weekend?",
+      "why_ar": "سؤال بـ Do: Do + you + الفعل + المفعول + الوقت."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص33.",
+    "why_ar": "ترتيب الكلمات: فاعل + فعل + الباقي. وعلاش في الثانية بدينا بـ Do؟ لأنها سؤال، والسؤال يبدا بالفعل المساعد."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 13,
+    "lesson_code": "1.8",
+    "instruction": "Fill in this word tree.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "1 MOSQUE (تروح لها كل جمعة)",
+      "why_ar": "You go there every Friday."
+     },
+     {
+      "n": 2,
+      "answer": "2 WENT (ماضي go)",
+      "why_ar": "The past tense of go."
+     },
+     {
+      "n": 3,
+      "answer": "3 MUSEUM (تلقى فيها حوايج قديمة)",
+      "why_ar": "You can find very old things here."
+     },
+     {
+      "n": 4,
+      "answer": "4 PAPER (تكتب عليه)",
+      "why_ar": "You can write on this."
+     },
+     {
+      "n": 5,
+      "answer": "5 CHEETAH (حيوان سريع هلبا)",
+      "why_ar": "This animal is very fast."
+     },
+     {
+      "n": 6,
+      "answer": "6 LOVELY (زوين هلبا)",
+      "why_ar": "Very, very nice."
+     },
+     {
+      "n": 7,
+      "answer": "7 HORSE (تركب عليه)",
+      "why_ar": "You can ride on this animal."
+     },
+     {
+      "n": 8,
+      "answer": "الكلمة المخفية في العمود: SWEATER (حاجة تلبسها)",
+      "why_ar": "You can wear this."
+     }
+    ],
+    "why_ar": "شجرة الكلمات: كل رقم عندو وصف، والوصف يدلّك على الكلمة. اقرا الوصف وحدو، خمّن الكلمة، وبعدها شوف الحروف اللي عندك.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص33."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 13,
+    "lesson_code": "1.8",
+    "instruction": "Read and complete the sentences with the words in the box. (mine, hers, theirs, yours)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "theirs",
+      "why_ar": "اللعبة حق أخوتها: theirs."
+     },
+     {
+      "n": 2,
+      "answer": "yours / mine",
+      "why_ar": "القلم مش حقك (yours)، وهو حقي أنا (mine)."
+     },
+     {
+      "n": 3,
+      "answer": "hers",
+      "why_ar": "الكتاب ولّى حق ليلى: hers."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص33.",
+    "why_ar": "نفس ضمائر الملكية من درس ١.٣: theirs / yours / mine / hers. كل واحد ياخذ حقو من غير ما نعاودو الاسم."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 13,
+    "lesson_code": "1.8",
+    "instruction": "Write five sentences using the words in the box. (sometimes, often, usually, always, never)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "She sometimes rides her bike to school.",
+      "why_ar": "sometimes بعد الفاعل."
+     },
+     {
+      "n": 2,
+      "answer": "He never forgets his homework.",
+      "why_ar": "never بعد الفاعل."
+     },
+     {
+      "n": 3,
+      "answer": "They usually eat lunch together.",
+      "why_ar": "usually بعد الفاعل."
+     },
+     {
+      "n": 4,
+      "answer": "The cat always chases the mouse.",
+      "why_ar": "always بعد الفاعل."
+     },
+     {
+      "n": 5,
+      "answer": "He often goes skateboarding at the weekend.",
+      "why_ar": "often بعد الفاعل، والفعل ياخذ -s مع he."
+     }
+    ],
+    "why_ar": "نفس قاعدة الظرف من درس ١.٤، بس هنا مع أفعال جديدة. الظرف بعد الفاعل، والفعل ياخذ -s مع he/she/it (rides, forgets, chases).",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص33."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l8-img1",
+    "path": "prep2/u1/images/prep2-u1-l8-cb-story.jpg",
+    "caption_ar": "قصة The Birdwatcher كاملة مع صورة اللقلق الأبيض (كتاب الحصة ص16)",
+    "w": 800,
+    "h": 1047,
+    "bytes": 113983
+   },
+   {
+    "id": "prep2-u1-l8-img2",
+    "path": "prep2/u1/images/prep2-u1-l8-wb-wordtree.jpg",
+    "caption_ar": "شجرة الكلمات: 7 كلمات والكلمة المخفية (كتاب الواجب ص13)",
+    "w": 800,
+    "h": 885,
+    "bytes": 61630
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة (قصة The Birdwatcher) في كتاب الحصة ص16، وفيه مقطع سماع رقم 10 في الكتاب. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 للنص كامل بسرعة 0.95–1.0 + mp3 لكل فقرة، ويُشار إليه بـ audio.url في JSON. النص هو اللي في الصورة prep2-u1-l8-cb-story.jpg."
+  },
+  "quiz": [
+   {
+    "q_en": "Muna took out her ___ to see the birds better.",
+    "options": [
+     "binoculars",
+     "beak",
+     "wings"
+    ],
+    "answer": "binoculars",
+    "why_ar": "المنظار هو اللي يتشوف بيه الطيور."
+   },
+   {
+    "q_en": "The bird had white ___ and red legs.",
+    "options": [
+     "feathers",
+     "papers",
+     "glasses"
+    ],
+    "answer": "feathers",
+    "why_ar": "الريش هو feathers."
+   },
+   {
+    "q_en": "It was the first time I ___ seen a white stork.",
+    "options": [
+     "have",
+     "had",
+     "has"
+    ],
+    "answer": "had",
+    "why_ar": "الماضي الأسبق: had + الفعل التالت seen."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "نص القصة مقروء من صورة الصفحة بدقة 300dpi. سؤالا التمرين A في أسفل الصفحة رقمهم 1 و 2 فقط."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

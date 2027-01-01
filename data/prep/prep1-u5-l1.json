@@ -1,0 +1,398 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.1 (What clothes do you wear?). المصدر: كتاب الحصة ص37، وكتاب الواجب ص35. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l1",
+  "order": 1,
+  "code": "5.1",
+  "title_en": "What clothes do you wear?",
+  "title_ar": "شنو تلبس؟ — الهدوم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 37,
+    "pdf_page": 39
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 35,
+    "pdf_page": 35
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الهدوم: trousers, jacket, belt, shirt, scarf, tie, skirt, jumper, T-shirt",
+   "يسأل Whose …? ويجاوب بالملكية: It's Fatima's jumper",
+   "يسأل Have you got a …? ويجاوب Yes, I have / No, I haven't",
+   "يوصف اللون: It's a red tie (الصفة قبل الاسم)"
+  ],
+  "vocabulary": [
+   {
+    "en": "trousers",
+    "ar_ly": "بنطلون",
+    "ipa": "/ˈtraʊzəz/",
+    "example": "I've got black trousers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jacket",
+    "ar_ly": "جاكيت",
+    "ipa": "/ˈdʒækɪt/",
+    "example": "It's a blue jacket.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "belt",
+    "ar_ly": "حزام",
+    "ipa": "/belt/",
+    "example": "It's Ali's belt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shirt",
+    "ar_ly": "قميص",
+    "ipa": "/ʃɜːt/",
+    "example": "He's wearing a white shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "scarf",
+    "ar_ly": "شال / لفحة",
+    "ipa": "/skɑːf/",
+    "example": "She's got a black scarf.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tie",
+    "ar_ly": "كرافة (ربطة عنق)",
+    "ipa": "/taɪ/",
+    "example": "Have you got a tie? — Yes, a red one.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "skirt",
+    "ar_ly": "جيبة (تنّورة)",
+    "ipa": "/skɜːt/",
+    "example": "It's a blue skirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jumper",
+    "ar_ly": "بلوزة صوف (كنزة)",
+    "ipa": "/ˈdʒʌmpə/",
+    "example": "It's Fatima's jumper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "T-shirt",
+    "ar_ly": "تي شيرت",
+    "ipa": "/ˈtiː ʃɜːt/",
+    "example": "It's an orange T-shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "trainers",
+    "ar_ly": "صباط رياضي",
+    "ipa": "/ˈtreɪnəz/",
+    "example": "I've got two pairs of trainers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What's it like?",
+    "ar_ly": "كيفاش شكله؟",
+    "ipa": "/wɒts ɪt laɪk/",
+    "example": "What's it like? — It's a red tie.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الصفة قبل الاسم",
+    "explain_ar": "The tie is red. = It's a red tie. اللون يجي قبل الاسم: a red tie, black trousers, a blue skirt."
+   },
+   {
+    "point": "Have you got …?",
+    "explain_ar": "Have you got a tie? — Yes, I have. / No, I haven't. و any في الجمع والسؤال: Have you got any trainers?"
+   },
+   {
+    "point": "Whose …?",
+    "explain_ar": "Whose jumper is this? = هذي بلوزة منو؟ الجواب: It's Fatima's jumper. نزيدو 's على اسم صاحب الحاجة."
+   },
+   {
+    "point": "a pair of",
+    "explain_ar": "trainers و trousers و socks دايماً جمع: a pair of trainers = زوج صباط رياضي، two pairs = زوجين."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Have you got a tie? — Yes I have. / What's it like? — It's a red tie.",
+    "ar_ly": "عندك كرافة؟ — اي عندي. / كيفاش شكلها؟ — كرافة حمرا.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   },
+   {
+    "en": "Have you got any trainers? — Yes, I've got two pairs. / What are they like? — I've got an old pair and a new pair.",
+    "ar_ly": "عندك صباط رياضي؟ — اي، عندي زوجين. / كيفاش شكلهم؟ — عندي زوج قديم وزوج جديد.",
+    "label_ar": "نص مطبوع في الكتاب"
+   },
+   {
+    "en": "The tie is red. → It's a red tie.",
+    "ar_ly": "الكرافة حمرا. → هي كرافة حمرا.",
+    "label_ar": "صندوق Look! المطبوع"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 37,
+    "instruction": "Say the words. Practise the correct pronunciation.",
+    "answers_ar": "صندوق الكلمات: trousers, jacket, belt, shirt, scarf, tie, skirt, jumper, T-shirt. وتحته 8 صور بنفس الترتيب: بنطلون أحمر، جيبة زرقا، تي شيرت برتقالي، قميص أبيض، بلوزة صوف وردية مخطّطة، كرافة حمرا، حزام بني، شال أسود. الطالب ينطق ويشير.",
+    "audio_needed": true,
+    "why_ar": "أسماء الهدوم: trousers، jacket، belt، shirt، scarf، tie، skirt، jumper، T-shirt. علاش trousers دايماً جمع؟ لأن البنطلون فيه رجلين، فالإنجليزي يعتبرو جمع وياخذ are. ولهذا نقولو a shirt بس trousers بلا a."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 37,
+    "instruction": "Whose clothes are these? Talk in pairs.",
+    "answers_ar": "حوار على الصور. النموذج المطبوع: It's Fatima's jumper. / It's Ali's belt. نماذج: It's Fatima's scarf. / It's Ali's shirt. / They're Ali's trousers.",
+    "why_ar": "السؤال حق شكون؟ والجواب It's Fatima's jumper. علاش 's؟ لأنها تقول «حق»، زي ما خذينا في 2.4 و2.5. وللجمع: They're Ali's trousers — نبدّلو it's بـ they're.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 37,
+    "instruction": "Listen to the conversation. Then practise it in your pairs.",
+    "answers_ar": "الحوار مطبوع كامل: Have you got a tie? — Yes I have. / What's it like? — It's a red tie. / Have you got any trainers? — Yes, I've got two pairs. / What are they like? — I've got an old pair and a new pair.",
+    "why_ar": "حوار على اللبس: Have you got a tie? — Yes, I have. وWhat's it like? (كيفاش شكله) — It's a red tie. علاش it's مرة وthey're مرة؟ لأن الحاجة الوحدة it، والجمع they (trainers ← they're).",
+    "verify_note_ar": "الحوار مطبوع في الكتاب، فما فيهاش تخمين.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "D",
+    "printed_page": 37,
+    "instruction": "Ask and answer questions about clothes. Have you got a …? / How many … have you got? / What are they like?",
+    "answers_ar": "حوار حر. نماذج: Have you got a jacket? — Yes, I have. It's a black jacket. / How many shirts have you got? — I've got three shirts. / What are they like? — They're white.",
+    "audio_needed": false,
+    "why_ar": "توا نسألو على حوايجنا: Have you got a jacket? — Yes, I have. وHow many shirts? — I've got three. علاش How many؟ لأنها تسأل على العدد، والجواب لازم رقم."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 35,
+    "lesson_code": "5.1",
+    "instruction": "Write the missing vowels. Then match the words to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "tie (i, e)",
+      "why_ar": "t + i + e."
+     },
+     {
+      "n": 2,
+      "answer": "trainers (a, i, e)",
+      "why_ar": "tr + a + in + e + rs."
+     },
+     {
+      "n": 3,
+      "answer": "belt (e)",
+      "why_ar": "b + e + lt."
+     },
+     {
+      "n": 4,
+      "answer": "boots (o, o)",
+      "why_ar": "b + oo + ts."
+     },
+     {
+      "n": 5,
+      "answer": "scarf (a)",
+      "why_ar": "sc + a + rf."
+     }
+    ],
+    "match_ar": "التوصيل بالصور: 1 tie ↔ صورة الكرافة، 2 trainers ↔ الصباط الرياضي، 3 belt ↔ الحزام، 4 boots ↔ البوط، 5 scarf ↔ الشال.",
+    "why_ar": "نكمّلو الحروف الناقصة ونوصّلو بالصورة: tie، trainers، belt، boots، scarf. علاش؟ لأن الكتابة الصح تلزم قبل ما نستعملو الكلمة في الجمل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 35,
+    "lesson_code": "5.1",
+    "instruction": "Colour the pictures. Use black, white, green, red, blue and yellow. Talk about the clothes like this: The tie is black and white. / The trainers are …",
+    "answers_ar": "تمرين تلوين حر. النموذج المطبوع: The tie is black and white. / The trainers are … (الطالب يختار اللون ويقول الجملة كاملة).",
+    "audio_needed": false,
+    "why_ar": "نلوّنو ونقولو الجملة: The tie is black and white. علاش is مرة وare مرة؟ لأن tie وحدة (is)، وtrainers جمع (are) — نفس قاعدة 5.1 A."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 35,
+    "lesson_code": "5.1",
+    "instruction": "Now write the words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "red trousers",
+      "why_ar": "محلول في الكتاب كنموذج."
+     },
+     {
+      "n": 2,
+      "answer": "trainers",
+      "why_ar": "صباط رياضي (جمع، بلا a)."
+     },
+     {
+      "n": 3,
+      "answer": "socks",
+      "why_ar": "تقاشر (جمع، بلا a)."
+     },
+     {
+      "n": 4,
+      "answer": "a T-shirt",
+      "why_ar": "الـ a مطبوعة قبله."
+     },
+     {
+      "n": 5,
+      "answer": "a skirt",
+      "why_ar": "الـ a مطبوعة قبله."
+     },
+     {
+      "n": 6,
+      "answer": "a shirt",
+      "why_ar": "الـ a مطبوعة قبله."
+     }
+    ],
+    "why_ar": "نكتبو الاسم كامل مع a ولا بلا a: a T-shirt، a skirt، بس socks وtrainers بلا a. علاش؟ لأن اللي وحدة تاخذ a، واللي جمع ما تاخذش."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l1-img1",
+    "path": "prep1/u5/images/prep1-u5-l1-cb-a.jpg",
+    "caption_ar": "تمرين A — صندوق كلمات الهدوم وثمان صور (كتاب الحصة ص37)",
+    "w": 800,
+    "h": 441,
+    "bytes": 43278
+   },
+   {
+    "id": "prep1-u5-l1-img2",
+    "path": "prep1/u5/images/prep1-u5-l1-cb-b.jpg",
+    "caption_ar": "تمرين B — Whose clothes are these? (كتاب الحصة ص37)",
+    "w": 800,
+    "h": 555,
+    "bytes": 46401
+   },
+   {
+    "id": "prep1-u5-l1-img3",
+    "path": "prep1/u5/images/prep1-u5-l1-cb-c.jpg",
+    "caption_ar": "تمرين C — حوار Have you got a tie? (كتاب الحصة ص37)",
+    "w": 800,
+    "h": 596,
+    "bytes": 57498
+   },
+   {
+    "id": "prep1-u5-l1-img4",
+    "path": "prep1/u5/images/prep1-u5-l1-cb-d.jpg",
+    "caption_ar": "تمرين D + صندوق Look! (كتاب الحصة ص37)",
+    "w": 800,
+    "h": 354,
+    "bytes": 25056
+   },
+   {
+    "id": "prep1-u5-l1-img5",
+    "path": "prep1/u5/images/prep1-u5-l1-wb-a.jpg",
+    "caption_ar": "تمرين A — الحروف الناقصة والتوصيل بالصور (كتاب الواجب ص35)",
+    "w": 800,
+    "h": 636,
+    "bytes": 54274
+   },
+   {
+    "id": "prep1-u5-l1-img6",
+    "path": "prep1/u5/images/prep1-u5-l1-wb-b-c.jpg",
+    "caption_ar": "تمرين B (لوّن وتكلّم) و C (اكتب الكلمات) (كتاب الواجب ص35)",
+    "w": 800,
+    "h": 771,
+    "bytes": 51928
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Have you got a tie? — Yes, I ___.",
+    "options": [
+     "have",
+     "do",
+     "am"
+    ],
+    "answer": "have",
+    "why_ar": "السؤال بـ Have you got → Yes, I have."
+   },
+   {
+    "q_en": "The tie is red. → It's ___ red tie.",
+    "options": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "a",
+    "why_ar": "حاجة وحدة: a red tie."
+   },
+   {
+    "q_en": "Have you got ___ trainers?",
+    "options": [
+     "any",
+     "a",
+     "some"
+    ],
+    "answer": "any",
+    "why_ar": "في السؤال مع الجمع نستعملو any."
+   },
+   {
+    "q_en": "___ jumper is this? — It's Fatima's.",
+    "options": [
+     "Whose",
+     "Who",
+     "What"
+    ],
+    "answer": "Whose",
+    "why_ar": "Whose = ملك منو."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي لأولى إعدادي: تمرين A (النطق) و C (الحوار) مسجّلين في الأصل، بس الحوار مطبوع فالحل كامل.",
+    "تمرين B في كتاب الواجب تلوين حر — ما فيهوش جواب واحد."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "vocabulary — زدنا trainers و What's it like? من حوار الكتاب.",
+   "course_book_answers — من قراءة ص37 كصورة (1 يناير 2027)."
+  ]
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.2 (Family members). المصدر: كتاب الحصة ص14، وكتاب الواجب ص13. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l2",
+  "order": 2,
+  "code": "2.2",
+  "title_en": "Family members",
+  "title_ar": "أفراد العايلة — الجدود والعم والخال والكوزان",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 14,
+    "pdf_page": 16
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 13,
+    "pdf_page": 13
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم أسماء أفراد العايلة: grandparents / grandfather / grandmother / uncle / aunt / cousins",
+   "يقرا ثلاث ورقات عن عايلة جاك ويطلع منها المعلومات",
+   "يقرا شجرة عايلة ويكتب الأسماء في مكانها",
+   "يرسم شجرته هو ويتكلم عليها"
+  ],
+  "vocabulary": [
+   {
+    "en": "grandfather",
+    "ar_ly": "جد",
+    "ipa": "/ˈɡrænfɑːðə(r)/",
+    "example": "This is my grandfather.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grandmother",
+    "ar_ly": "جدة",
+    "ipa": "/ˈɡrænmʌðə(r)/",
+    "example": "This is my grandmother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "uncle",
+    "ar_ly": "عم / خال",
+    "ipa": "/ˈʌŋkl/",
+    "example": "This is my uncle.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "aunt",
+    "ar_ly": "عمة / خالة",
+    "ipa": "/ɑːnt/",
+    "example": "This is my aunt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cousin",
+    "ar_ly": "ابن العم / ابن الخال (الكوزان)",
+    "ipa": "/ˈkʌzn/",
+    "example": "These are my cousins.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "children",
+    "ar_ly": "ولاد",
+    "ipa": "/ˈtʃɪldrən/",
+    "example": "They have three children.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "This is … / These are …",
+    "explain_ar": "لو واحد نقولو This is my uncle، ولو أكثر من واحد نقولو These are my cousins. ونفس الشي مع الفعل: This is … / They are …"
+   },
+   {
+    "point": "has got مع العدد",
+    "explain_ar": "How many cousins has Jack got? — He's got three cousins. مع he/she/it نستعملو has got، والجواب برقم."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Jack's family: grandparents live in Manchester. His uncle and aunt live in London and have three children. The children are his cousins: Lucy (13), James (15) and Adam (19).",
+    "ar_ly": "عايلة جاك: الجدود يسكنو في مانشستر. عمه ومراته (uncle و aunt) يسكنو في لندن وعندهم ثلاثة ولاد. الولاد هوما الكوزان: لوسي 13، جيمس 15، وآدم 19.",
+    "label_ar": "ملخّص من الكاتب (الورقات الثلاث مطبوعة في ص14)"
+   },
+   {
+    "en": "James and Adam are the boys in the picture, and Lucy is the girl. Adam is nineteen, so he is the oldest cousin.",
+    "ar_ly": "جيمس وآدم هوما الولاد في الصورة، ولوسي هي البنت. آدم عنده 19، يعني أكبر الكوزان.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 14,
+    "instruction": "Listen and say the words. Practise the correct pronunciation.",
+    "answers_ar": "الكلمات في الصور: Jack — my grandfather — my grandmother — my uncle — my aunt — James — Adam — Lucy (cousins). والورقات المطبوعة: (1) These are my grandparents. They live in Manchester. (2) This is my uncle and this is my aunt. They have three children. They live in London. (3) These are my cousins. Lucy is thirteen, James is fifteen and Adam is nineteen. النطق: cousins = «كَوْزِنز»، uncle = «أَنْكِل» (الـ c ساكتة).",
+    "audio_needed": true,
+    "why_ar": "أسماء العايلة في صورة جاك: grandfather، grandmother، uncle، aunt، cousins. علاش cousin ما تنفعش حق الأخ؟ لأن cousin ولد العم ولا الخال، مو أخوك. والنطق: cousins «كَوزِنز»، والـ c في uncle ساكتة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 14,
+    "instruction": "Read about Jack's family and answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They live in Manchester.",
+      "why_ar": "الورقة الأولى: These are my grandparents. They live in Manchester."
+     },
+     {
+      "n": 2,
+      "answer": "He's got three cousins.",
+      "why_ar": "الورقة الثانية: They have three children — والولاد هوما الكوزان."
+     },
+     {
+      "n": 3,
+      "answer": "Lucy is thirteen, James is fifteen and Adam is nineteen.",
+      "why_ar": "الورقة الثالثة مكتوبة فيها الأعمار."
+     },
+     {
+      "n": 4,
+      "answer": "Jack's aunt (the woman in the picture, his uncle's wife).",
+      "why_ar": "آدم واحد من الثلاثة ولاد، وأمهم هي الـ aunt اللي في الصورة."
+     }
+    ],
+    "why_ar": "الأسئلة تنحل من الورقات المطبوعة في نفس الصفحة: Manchester، ثلاثة كوزنز، والأعمار 13 و15 و19. علاش من الورقة؟ لأنها مكتوبة في الكتاب، فما نخمّنوش. وعلاش He's got three cousins؟ لأن جاك ولد، وhe ياخذ has got."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 13,
+    "lesson_code": "2.2",
+    "instruction": "Write the names on Omar's family tree.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "grandmother = Maha (محلولة في الكتاب)",
+      "why_ar": "الصندوق يقول grandmother = Maha، والاسم مطبوع تحت صورة الجدة."
+     },
+     {
+      "n": 2,
+      "answer": "grandfather = Mohammed",
+      "why_ar": "السطر الأول في الشجرة: الراجل الكبير = الجد."
+     },
+     {
+      "n": 3,
+      "answer": "father = Ibrahim",
+      "why_ar": "السطر الثاني يسار: الراجل = الأب."
+     },
+     {
+      "n": 4,
+      "answer": "mother = Nawal",
+      "why_ar": "السطر الثاني يمين: المرا = الأم."
+     },
+     {
+      "n": 5,
+      "answer": "sister = Hind",
+      "why_ar": "السطر الثالث في النص: البنت = الأخت."
+     },
+     {
+      "n": 6,
+      "answer": "brother = Salem",
+      "why_ar": "السطر الثالث يمين: الولد = الأخ."
+     },
+     {
+      "n": 7,
+      "answer": "Omar (محلول في الكتاب)",
+      "why_ar": "الولد الأول في السطر الثالث = عمر نفسه."
+     }
+    ],
+    "why_ar": "شجرة عمر: الجدود فوق، بعدهم الأب والأم، وبعدهم عمر وخوته. علاش نبداو من فوق؟ لأن الشجرة توري الأكبر فوق والأصغر تحت، وكل اسم مكتوب في مكانه في الصورة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 13,
+    "lesson_code": "2.2",
+    "instruction": "Draw your family tree. Write the names of your family members.",
+    "answers_ar": "تمرين شخصي: الطالب يرسم شجرته هو بنفس شكل شجرة عمر (الجدود فوق، الأب والأم في الوسط، هو وخوته وتحت). ما فيهوش جواب ثابت.",
+    "audio_needed": false,
+    "why_ar": "توا ارسم شجرتك إنت بنفس الشكل: الجدود فوق، الأب والأم في الوسط، إنت وخوتك تحت. علاش نفس الشكل؟ لأنك توا عرفت ترتيب العايلة من تمرين A."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 13,
+    "lesson_code": "2.2",
+    "instruction": "Talk to a partner. Ask questions about your partner's family tree.",
+    "answers_ar": "تمرين كلام: نماذج أسئلة — Who is this? / What's your father's name? / Have you got any brothers or sisters? / How many cousins have you got?",
+    "audio_needed": false,
+    "why_ar": "الأسئلة على شجرة صاحبك: Who is this? (شكون هذا)، What's your father's name? (شنو اسم أبوك)، How many cousins? (قداش كوزنز). علاش نسألو صاحبنا؟ لأن الشجرة متاعو وهو اللي يعرف الأسماء."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l2-img1",
+    "path": "prep1/u2/images/prep1-u2-l2-cb-a.jpg",
+    "caption_ar": "كلمات العايلة والورقات الثلاث (كتاب الحصة ص14)",
+    "w": 800,
+    "h": 981,
+    "bytes": 89124
+   },
+   {
+    "id": "prep1-u2-l2-img2",
+    "path": "prep1/u2/images/prep1-u2-l2-cb-b.jpg",
+    "caption_ar": "تمرين B — أسئلة على عايلة جاك (كتاب الحصة ص14)",
+    "w": 800,
+    "h": 389,
+    "bytes": 25206
+   },
+   {
+    "id": "prep1-u2-l2-img3",
+    "path": "prep1/u2/images/prep1-u2-l2-wb-a.jpg",
+    "caption_ar": "شجرة عايلة عمر (كتاب الواجب ص13)",
+    "w": 800,
+    "h": 1325,
+    "bytes": 71194
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل، بس ثلاث ورقات قصيرة. الصوت اختياري: الورقات بصوت واضح.",
+   "method_ar": "mp3 لكل ورقة + ملف للثلاثة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "My father's brother is my ___.",
+    "options": [
+     "uncle",
+     "aunt",
+     "cousin"
+    ],
+    "answer": "uncle",
+    "why_ar": "خو الأب = uncle."
+   },
+   {
+    "q_en": "These ___ my cousins.",
+    "options": [
+     "is",
+     "are",
+     "am"
+    ],
+    "answer": "are",
+    "why_ar": "أكثر من واحد → are."
+   },
+   {
+    "q_en": "How many cousins ___ Jack got?",
+    "options": [
+     "have",
+     "has",
+     "is"
+    ],
+    "answer": "has",
+    "why_ar": "Jack = he، فـ has got."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (200dpi، 1 يناير 2027).",
+   "ترجمة uncle/aunt بالليبي: الكلمة الإنجليزية ما تفرقش بين العم والخال، ولا بين العمة والخالة — كتبنا الزوز في الشرح."
+  ]
+ }
+}

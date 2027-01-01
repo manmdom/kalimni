@@ -1,0 +1,421 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.2 (Big Bill). المصدر: كتاب الحصة 52–53، وكتاب الواجب 47–49. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l2",
+  "order": 2,
+  "code": "5.2",
+  "title_en": "Big Bill",
+  "title_ar": "بيغ بيل",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 52,
+    "pdf_page": 53,
+    "page_range_ar": "52–53"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 47,
+    "pdf_page": 48,
+    "page_range_ar": "47–49"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا قصة مصوّرة ويفهم منين تجي البضايع: oranges من لبنان، apples من فرنسا، tea من الهند",
+   "يفرّق بين المضارع التام (I have been to India) والماضي البسيط (I went there last year)",
+   "يستعمل Wh-questions ويسأل سؤال مناسب لجواب معطى",
+   "يعرف إنه حرف الجر في آخر السؤال: Where do the apples come from?",
+   "يحكي على بلدان زارها: Which countries have you been to before?"
+  ],
+  "vocabulary": [
+   {
+    "en": "shop",
+    "ar_ly": "دكان / محل",
+    "ipa": "/ʃɒp/",
+    "example": "Big Bill has a big shop.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "come from",
+    "ar_ly": "يجي من / مصدره",
+    "ipa": "/kʌm frɒm/",
+    "example": "These oranges come from Lebanon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "oranges",
+    "ar_ly": "برتقال",
+    "ipa": "/ˈɒrɪndʒɪz/",
+    "example": "Look at these oranges.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "apples",
+    "ar_ly": "تفاح",
+    "ipa": "/ˈæplz/",
+    "example": "These apples come from France.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tea",
+    "ar_ly": "شاي",
+    "ipa": "/tiː/",
+    "example": "This tea comes from India.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "learn about",
+    "ar_ly": "يتعلّم على / يعرف على",
+    "ipa": "/lɜːn əˈbaʊt/",
+    "example": "Fawzi wants to learn about other countries.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "famous for",
+    "ar_ly": "مشهور بـ",
+    "ipa": "/ˈfeɪməs fɔː/",
+    "example": "France is famous for its shops.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ride",
+    "ar_ly": "يركب (فيل، حصان، بسكليتة)",
+    "ipa": "/raɪd/",
+    "example": "I rode an elephant in India.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "rode",
+    "ar_ly": "ركب (ماضي)",
+    "ipa": "/rəʊd/",
+    "example": "I rode an elephant last year.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "He dreams about a museum in England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fort",
+    "ar_ly": "حصن / قلعة",
+    "ipa": "/fɔːt/",
+    "example": "There is an old fort in Oman.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dream",
+    "ar_ly": "يحلم / حلم",
+    "ipa": "/driːm/",
+    "example": "Bill is dreaming about England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "message",
+    "ar_ly": "رسالة",
+    "ipa": "/ˈmesɪdʒ/",
+    "example": "The messages are from Sameera and Mr Abdulla.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "country",
+    "ar_ly": "بلد",
+    "ipa": "/ˈkʌntri/",
+    "example": "Zebras come from Kenya, an African country.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Present perfect ولا past simple؟",
+    "explain_ar": "المضارع التام نحكيو بيه على تجربة في العمر بلا وقت محدّد: I have been to India. الماضي البسيط نحكيو بيه على مرة معيّنة بوقتها: I went there last year. لما تلقى last year، yesterday، in 2019، استعمل الماضي البسيط، مش المضارع التام."
+   },
+   {
+    "point": "Wh-questions وحرف الجر في الآخر",
+    "explain_ar": "السؤال يبدا بكلمة استفهام: Where، When، Who، What، Why، How. وفي أسئلة حرف الجر يجي في الآخر: Where do the apples come from? — مش From where do the apples come. نفس الشي: Who was Khalid with? / What is France famous for?"
+   },
+   {
+    "point": "ترتيب السؤال",
+    "explain_ar": "Wh- + فعل مساعد + الفاعل + الفعل: Where does Emile come from? / Where do the apples come from? / Which countries have you been to? ما ننساوش الفعل المساعد (do/does/have/has)."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Big Bill",
+    "ar_ly": "قصة مصوّرة: فوزي وسارة يبيو يعرفو على بلدان ثانية، فراحو لدكان بيغ بيل لأنه قال لهم «دكاني يعرفكم». من الدكان نتعلّمو منين تجي الحوايج: البرتقال من لبنان، التفاح من فرنسا، الشاي من الهند. وبعدها بيغ بيل يحكي على رحلته للهند."
+   },
+   {
+    "label_ar": "التمرين A: السؤال الأول",
+    "en": "Where do the apples come from?",
+    "ar_ly": "الجواب في القصة نفسها: These apples come from France. فالجواب: France (أو They come from France)."
+   },
+   {
+    "label_ar": "الأسئلة 2 و3: إنجلترا وعُمان",
+    "en": "Has he ever been to England? / Has he ever been to Oman?",
+    "ar_ly": "في آخر القصة بيغ بيل قاعد يحلم: صورة متحف (إنجلترا) وصورة حصن (عُمان). يعني ما رحش لهم، هو يتمنّاهم. الجواب: Probably not — he has never been there, he is only dreaming about them. وكتاب المعلم يقول نفس الشي: الأغلب لا، لأنه يحلم بإنجلترا وعُمان."
+   },
+   {
+    "label_ar": "التمرين B: وانتَ؟",
+    "en": "Which countries have you been to before?",
+    "ar_ly": "سؤال على روحك: I have been to Tunisia, Egypt and England. أو I have never been to another country. نستعملو been to مع البلد اللي رحنا له ورجعنا."
+   },
+   {
+    "label_ar": "تمرين الواجب B: اكتب السؤال",
+    "en": "Read these answers and write the questions.",
+    "ar_ly": "هذا تمرين مهم: يعطيك الجواب وانتَ تكتب السؤال. الطريقة: شوف الكلمة المسطّرة في الجواب — هي اللي نسألو عليها. مثال: The messages are from Sameera and Mr Abdulla — الكلمة المسطّرة هي اللي بعد from، فالسؤال Who are the messages from? وحرف الجر يجي في آخر السؤال."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A (Q1)",
+    "printed_page": 52,
+    "instruction": "Listen and read. Then read and answer the questions. 1 Where do the apples come from?",
+    "answers_ar": [
+     "France. (These apples come from France.)"
+    ],
+    "audio_needed": true,
+    "audio_track": 31,
+    "verify_note_ar": "الجواب من القصة نفسها في الصفحة ص52، وكتاب المعلم ص86 يعطي: 1 France.",
+    "why_ar": "الجواب مذكور حرفياً في النص: These apples come from France. تلقاه في أول جملة، بلا استنتاج."
+   },
+   {
+    "exercise": "A (Q2–Q3)",
+    "printed_page": 53,
+    "instruction": "2 Has he ever been to England? 3 Has he ever been to Oman?",
+    "answers_ar": [
+     "2 Probably not — he has never been to England. He is only dreaming about it.",
+     "3 Probably not — he has never been to Oman. He is only dreaming about the old fort.",
+     "الدليل: آخر مشهدين في القصة صور أحلام (متحف إنجلترا وحصن عُمان) وفوق راسه علامة الحلم."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "كتاب المعلم ص86: «2 and 3 Probably not, as he is dreaming about going to England and Oman».",
+    "why_ar": "الجواب Probably not لأن النص يقول has never been، والصورة توري حلم. يعني الدليل كلمة never مع الصورة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 53,
+    "instruction": "Which countries have you been to before?",
+    "answers_ar": [
+     "نموذج: I have been to Tunisia and Egypt. / I have never been to another country.",
+     "جواب شخصي، ومافيش مفتاح."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "تمرين مفتوح على التلميذ.",
+    "why_ar": "جواب شخصي: I have been to… ولا I have never been to…. والتصحيح على الصيغة."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 47,
+    "lesson_code": "5.2",
+    "instruction": "Read pages 52 and 53 of your Course Book and complete the sentences. Where do they come from?",
+    "why_ar": "من صفحة 52–53: كل جملة تكمّلها ببلد مذكور في النص (Lebanon). والجواب من النص مش من معرفتك.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The oranges come from Lebanon.",
+      "why_ar": "بيغ بيل: They come from Lebanon."
+     },
+     {
+      "n": 2,
+      "answer": "The apples come from France.",
+      "why_ar": "These apples come from France."
+     },
+     {
+      "n": 3,
+      "answer": "The tea comes from India.",
+      "why_ar": "This tea comes from India."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص86."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 48,
+    "lesson_code": "5.2",
+    "instruction": "Now read these answers and write the questions.",
+    "why_ar": "السؤال من الجواب: الجواب فيه أشخاص > نسألو بـ Who، وفيه مكان > بـ Where. أداة السؤال تجي من نوع الجواب.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Who are the messages from?",
+      "why_ar": "الجواب فيه أشخاص (Sameera and Mr Abdulla)، فنسألو بـ Who، وfrom تجي في الآخر."
+     },
+     {
+      "n": 2,
+      "answer": "Who was Khalid with?",
+      "why_ar": "الجواب his mother (شخص)، والسؤال على اللي كان معاه، فـ with تجي في الآخر."
+     },
+     {
+      "n": 3,
+      "answer": "Where do zebras come from?",
+      "why_ar": "الجواب Kenya (مكان)، فالسؤال Where، وcome from في الآخر."
+     },
+     {
+      "n": 4,
+      "answer": "What did Mrs Jaber look at?",
+      "why_ar": "الجواب Hanaa's painting (حاجة)، فالسؤال What، وat في الآخر مع الماضي البسيط did."
+     },
+     {
+      "n": 5,
+      "answer": "What is France famous for?",
+      "why_ar": "الجواب its shops (حاجة)، فالسؤال What، وfor في الآخر."
+     },
+     {
+      "n": 6,
+      "answer": "Who did Uncle Rashid wait for?",
+      "why_ar": "الجواب Khalid and his father (أشخاص)، فالسؤال Who، وfor في الآخر."
+     },
+     {
+      "n": 7,
+      "answer": "What do Fuad and Tanya want to learn about?",
+      "why_ar": "الجواب other countries (حاجة)، فالسؤال What، وabout في الآخر."
+     }
+    ],
+    "verify_note_ar": "المفتاح كامل من كتاب المعلم ص87–88: الأسئلة 1–5 في ص87 والأسئلة 6 و7 في ص88 (6 Who did Uncle Rashid wait for? 7 What do Fuad and Tanya want to learn about?) — مطابقة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 49,
+    "lesson_code": "5.2",
+    "instruction": "Read and complete these conversations.",
+    "why_ar": "حوارين: الأول على Yes I have (زار البلاد)، والثاني على No I haven't. والفرق في الجواب اللي بعدو: went ولا didn't go.",
+    "answers": [
+     {
+      "n": "1 — Fawzi",
+      "answer": "Bill, have you ever been to England? — Bill: Yes, I have. I went there last year. — Fawzi: What did you do there? — Bill: I went to a museum.",
+      "why_ar": "بيغ بيل يحلم بالمتحف، فالجواب museum. والسؤال بالمضارع التام والجواب بـ went (ماضي بسيط)."
+     },
+     {
+      "n": "2 — Sarah",
+      "answer": "Bill, have you ever been to Oman? — Bill: Yes, I have. I went there last month. — Sarah: What did you do there? — Bill: I went to a fort.",
+      "why_ar": "الصورة الثانية حصن عُماني، فالجواب fort. ونفس الترتيب: سؤال بـ have، جواب بـ went + last month."
+     }
+    ],
+    "verify_note_ar": "المفتاح حرفياً من كتاب المعلم ص88 (WB C Answers 1 و2)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 49,
+    "lesson_code": "5.2",
+    "instruction": "Complete the sentences with true information about yourself.",
+    "why_ar": "تكتب على روحك بـ have been to + مكان. المكان حر، والتصحيح على الصيغة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I have been to … (مثال من كتاب المعلم: a football match)",
+      "why_ar": "المضارع التام مع been to، والمكان حر: بلد، مدينة، ملعب، سوق."
+     },
+     {
+      "n": 2,
+      "answer": "I have never been to … (مثال: a circus / Zanzibar / Mars)",
+      "why_ar": "never بين have وbeen، ومعناها عمري ما."
+     }
+    ],
+    "verify_note_ar": "تمرين مفتوح؛ الأمثلة من كتاب المعلم ص88 (Possible answers)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l2-img1",
+    "path": "prep2/u5/images/l2_comic_part1.jpg",
+    "caption_ar": "الجزء الأول من قصة Big Bill: فوزي وسارة في دكان بيغ بيل، البرتقال من لبنان والتفاح من فرنسا والشاي من الهند (كتاب الحصة ص52)",
+    "w": 800,
+    "h": 1017,
+    "bytes": 174779
+   },
+   {
+    "id": "prep2-u5-l2-img2",
+    "path": "prep2/u5/images/l2_comic_part2.jpg",
+    "caption_ar": "الجزء الثاني: بيغ بيل يحكي على رحلته للهند ويحلم بإنجلترا وعُمان (ص53)",
+    "w": 800,
+    "h": 969,
+    "bytes": 145126
+   },
+   {
+    "id": "prep2-u5-l2-img3",
+    "path": "prep2/u5/images/wb_l2b_wh_box.jpg",
+    "caption_ar": "مربّع Asking for more information: ترتيب الكلمات في أسئلة Wh- (كتاب الواجب ص48)",
+    "w": 800,
+    "h": 358,
+    "bytes": 22294
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "ما فيش نص قراءة طويل، فيه قصة مصوّرة مسموعة (المقطع 31).",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Where do the apples in Big Bill's shop come from?",
+    "options": [
+     "Lebanon",
+     "France",
+     "India"
+    ],
+    "answer": "France",
+    "why_ar": "من القصة: These apples come from France. والبرتقال من لبنان والشاي من الهند."
+   },
+   {
+    "q_en": "Has Big Bill ever been to England?",
+    "options": [
+     "Yes, he has.",
+     "No, he hasn't — he is only dreaming about it.",
+     "Yes, he went there last year."
+    ],
+    "answer": "No, he hasn't — he is only dreaming about it.",
+    "why_ar": "آخر مشهدين في القصة أحلام: متحف إنجلترا وحصن عُمان. اللي راح له فعلاً هو الهند."
+   },
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "I have been to India last year.",
+     "I went to India last year.",
+     "I have went to India last year."
+    ],
+    "answer": "I went to India last year.",
+    "why_ar": "مع last year نستعملو الماضي البسيط، مش المضارع التام. وhave went غلط في كل حال."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا طريقة عملية لتمرين الواجب B: شوف الكلمة المسطّرة وسأل عليها، وحرف الجر يروح لآخر السؤال — هذي أكثـر حاجة يتلخبطو فيها.",
+   "زدنا التفريق بين المضارع التام والماضي البسيط بكلمات دالة (last year، yesterday) باش التلميذ يختار بسرعة."
+  ]
+ }
+}

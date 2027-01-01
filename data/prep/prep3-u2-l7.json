@@ -1,0 +1,481 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.7 (Limericks). المصدر: كتاب الحصة ص30، وكتاب الواجب ص27–28. الأجوبة مقارنة بمفتاح كتاب المعلّم ص53–54، ونص السماع 12 من الصفحة 54. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l7",
+  "order": 7,
+  "code": "2.7",
+  "title_en": "Limericks",
+  "title_ar": "الليمريك (شعر فكاهي)",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "30",
+    "pdf_page": "31"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "27-28",
+    "pdf_page": "28-29"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا ليمريكس ويفهم قواعدها (خمسة أسطر، قافية، فكاهة)",
+   "يكمّل ليمريك بالكلمات الصحيحة حسب القافية والمعنى",
+   "يكتب ليمريك لمجلة المدرسة",
+   "يستعمل الترقيم الصحيح في الكلام المباشر (الفاصلة العليا والعلامات)",
+   "يستعمل but / and / when باش يربط جُمل"
+  ],
+  "vocabulary": [
+   {
+    "en": "limerick",
+    "ar_ly": "ليمريك — قصيدة قصيرة فكاهية بخمسة أسطر",
+    "ipa": "/ˈlɪmərɪk/",
+    "example": "A limerick is a short poem.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rhyme",
+    "ar_ly": "قافية / يتّفق في الصوت",
+    "ipa": "/raɪm/",
+    "example": "The last words on lines 1, 2 and 5 rhyme.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "line",
+    "ar_ly": "سطر",
+    "ipa": "/laɪn/",
+    "example": "It has five lines.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "poem",
+    "ar_ly": "قصيدة",
+    "ipa": "/ˈpəʊɪm/",
+    "example": "We read a poem about the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "punctuation",
+    "ar_ly": "الترقيم",
+    "ipa": "/ˌpʌŋktʃuˈeɪʃn/",
+    "example": "Rewrite the sentences with the correct punctuation.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bore",
+    "ar_ly": "حاجة مملّة / شخص ممل",
+    "ipa": "/bɔː(r)/",
+    "example": "But I think that white is a bore.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "upset",
+    "ar_ly": "متضايق / زعفان",
+    "ipa": "/ʌpˈset/",
+    "example": "Arguing with my sister makes me feel upset.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "worried",
+    "ar_ly": "قلقان",
+    "ipa": "/ˈwʌrid/",
+    "example": "I was so surprised to pass the exam. I was worried I had done badly.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "excited",
+    "ar_ly": "متحمّس",
+    "ipa": "/ɪkˈsaɪtɪd/",
+    "example": "The boys were very excited about going to the World Youth Camp.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "wonderful",
+    "ar_ly": "رائع",
+    "ipa": "/ˈwʌndəfl/",
+    "example": "Dania was really happy with the wonderful present from her best friend.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "قواعد الليمريك",
+    "explain_ar": "الليمريك قصيدة قصيرة من خمسة أسطر. الكلمات الأخيرة في الأسطر 1 و2 و5 ليها نفس القافية، والأسطر 3 و4 ليهم قافية تانية بيناتهم. والليمريك دائماً فكاهي. الوزن: 1 و2 و5 طويلين، و3 و4 قصيرين."
+   },
+   {
+    "point": "الترقيم في الكلام المباشر",
+    "explain_ar": "الكلام المباشر يجي بين علامتين: '...' ولا \"...\". وإذا الكلام المباشر قبل «said Ali» نحطّو فاصلة قبل said: 'I don't know what to do,' said Ali. وإذا الجملة سؤال، علامة الاستفهام تبقى في الداخل: 'Why?'"
+   },
+   {
+    "point": "but / and / when لربط الجُمل",
+    "explain_ar": "but للمعلومة اللي تعارض (Noora doesn't like beef, but she likes lamb). and للزيادة (Rajab fell off his bicycle and hurt his leg). when للوقت (I was washing up when the phone rang)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "One day a young girl called Astrid / Went out on a trip with her dad. / She cooked him some fish. / She burned the whole dish! / That's probably why he went mad.",
+    "ar_ly": "نهار من النهارات بنت صغيرة اسمها أستريد خرجت في رحلة مع بويّا. طيّبتلو حوتة، وحرقت الماكلة الكل! يمكن هكي علاش بويّا تولّى يتنرفز.",
+    "label_ar": "الليمريك الأول"
+   },
+   {
+    "en": "There was an old man from Brazil, / Who suddenly felt very ill. / 'I've eaten that pie, / I think I will die. / Or maybe I'll just take a pill.'",
+    "ar_ly": "كان فما شيبة من البرازيل، حسّ فجأة بالمرض. «كلت هالفطيرة، نحسّ راني نموت. ولا يمكن غير ناخذ حبّة دوا».",
+    "label_ar": "الليمريك الثاني"
+   },
+   {
+    "en": "A limerick is a short poem. It has five lines. The last words on lines 1, 2 and 5 rhyme. The last words on lines 3 and 4 also rhyme. A limerick is always funny.",
+    "ar_ly": "الليمريك قصيدة قصيرة فيها خمسة أسطر. الكلمات الأخيرة في 1 و2 و5 ليها نفس القافية، و3 و4 ليهم قافية بيناتهم. والليمريك دائماً فكاهي.",
+    "label_ar": "قواعد الليمريك — تمرين B"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "30",
+    "audio_needed": true,
+    "instruction": "Listen and read.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "One day a young girl called Astrid / Went out on a trip with her dad. / She cooked him some fish. / She burned the whole dish! / That's probably why he went mad.",
+      "why_ar": "الليمريك الأول مطبوع في ص30 ومقروء في السماع 11: خمسة أسطر، قافية، ونهاية مضحكة. النص نفسه هو الجواب."
+     },
+     {
+      "n": 2,
+      "answer": "There was an old man from Brazil, / Who suddenly felt very ill. / 'I've eaten that pie, / I think I will die. / Or maybe I'll just take a pill.'",
+      "why_ar": "الليمريك الثاني مطبوع في ص30: يبدا بـThere was an old man from Brazil. النص هو الجواب."
+     }
+    ],
+    "verify_note_ar": "النصان مطابقان لصفحة 30 وللسماع 11 (كتاب المعلّم ص54).",
+    "why_ar": "المطلوب: تسمع وتقرا الليمريكين. الطريقة: نسمعو القافية والإيقاع، وبعدها نقراو بنفس النغمة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "30",
+    "audio_needed": true,
+    "instruction": "Work with a partner to complete the notes below. Listen again then say the limericks together. Correct each other if necessary.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "A limerick is a short poem.",
+      "why_ar": "الليمريك نوع من الشعر القصير: خمسة أسطر، قافية، وفكاهة في الآخر."
+     },
+     {
+      "n": 2,
+      "answer": "It has five lines.",
+      "why_ar": "خمسة أسطر بالضبط، وهذا اللي يفرّقو على القصائد الطويلة."
+     },
+     {
+      "n": 3,
+      "answer": "The last words on lines 1, 2 and 5 rhyme.",
+      "why_ar": "الأسطر 1 و2 و5 تنتهي بصوت واحد (rhyme)، وهذا اللي يعطي الإيقاع."
+     },
+     {
+      "n": 4,
+      "answer": "The last words on lines 3 and 4 also rhyme.",
+      "why_ar": "الأسطر 3 و4 عندهم قافية ثانية مختلفة، وهي اللي تبدّل النغمة في الوسط."
+     },
+     {
+      "n": 5,
+      "answer": "A limerick is always funny.",
+      "why_ar": "الليمريك دائماً فكاهي، والفكاهة تجي من الموقف الغريب اللي في آخر سطر."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص53 (Answers A–E).",
+    "why_ar": "المطلوب: تكمّل ملاحظات على الليمريك. الطريقة: نعدّو الأسطر، ونشوفو أي أسطر تقافي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "30",
+    "audio_needed": false,
+    "instruction": "Do Exercises A to E on pages 27 and 28 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to E (pages 27-28).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص27 و28. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص27 و28."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "30",
+    "audio_needed": false,
+    "instruction": "Write a limerick for your school magazine.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: There was an old man from Japan / Who got his head stuck in a pan! / He shouted, 'Oh dear!' / But nobody near / Could pull out the head of that man.",
+      "why_ar": "نموذج من المفتاح: يبدا بـThere was...، خمسة أسطر، قافية في 1 و2 و5، وموقف مضحك في الآخر."
+     }
+    ],
+    "why_ar": "المطلوب: تكتب ليمريك. القاعدة: خمسة أسطر، قافية في 1 و2 و5، وموقف مضحك في الآخر."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "27",
+    "lesson_code": "2.7",
+    "audio_needed": false,
+    "instruction": "Complete the limericks with the words from the boxes.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "There was a young boy from Kuwait, / Who got to school every day late. / When his teacher asked 'Why?' / He replied with a cry, / 'My clock always wakes me at eight.'",
+      "why_ar": "القافية هي اللي تختار الكلمة: Kuwait تقافي late. جرّب كل كلمة من الصندوق وقولها بصوت عالي، واللي تقافي هي الصح."
+     },
+     {
+      "n": 2,
+      "answer": "There was an old man from Jaipur, / Whose house had a green and blue door. / I said, 'I like white.' / He said, 'That's all right. / But I think that white is a bore.'",
+      "why_ar": "نفس الطريقة: Jaipur مع door، والقافية تحدد الكلمة الصح من الصندوق."
+     }
+    ],
+    "verify_note_ar": "مطابق لنص السماع 12 ومفتاح كتاب المعلّم ص54 (The answers are underlined in 12).",
+    "why_ar": "المطلوب: تكمّل الليمريكين بكلمات من الصندوق. الطريقة: القافية هي اللي تختار الكلمة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "27",
+    "lesson_code": "2.7",
+    "audio_needed": true,
+    "instruction": "Now listen and check your answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Check with the limericks above.",
+      "why_ar": "نقارنو مع السماع 12 اللي يعطي الليمريكين كاملين بالكلمات الصح."
+     }
+    ],
+    "why_ar": "المطلوب: تسمع وتصحّح. نقارنو مع السماع 12."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "27",
+    "lesson_code": "2.7",
+    "audio_needed": false,
+    "instruction": "Rewrite the sentences with the correct punctuation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "'Would you like to go to a restaurant this evening?' she asked.",
+      "why_ar": "الكلام المباشر بين علامتين، وعلامة الاستفهام جوّا العلامة، وبعدها she asked بحرف صغير."
+     },
+     {
+      "n": 2,
+      "answer": "'I don't know what to do,' said Ali. 'I agreed to meet Jamal, but I can't remember where.'",
+      "why_ar": "فاصلة قبل said Ali، وبعدها نقطة، وبعدها جملة جديدة بين علامتين، وbut تربط الفكرتين."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص54 (Answers WB C).",
+    "why_ar": "المطلوب: تكتب الجُمل بترقيم صحيح. القاعدة: التنصيص حول الكلام، وعلامة الاستفهام جوّا، وفاصلة قبل said."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "28",
+    "lesson_code": "2.7",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I get frightened when I read scary stories at night.",
+      "why_ar": "قصص مخيفة في الليل تخليك خايف: frightened."
+     },
+     {
+      "n": 2,
+      "answer": "The boys were very excited about going to the World Youth Camp.",
+      "why_ar": "السفرية للمخيّم تخلّي الأولاد متحمّسين: excited."
+     },
+     {
+      "n": 3,
+      "answer": "I was so surprised to pass the exam. I was worried I had done badly.",
+      "why_ar": "surprised لأنو نجح وهو كان خايف يفشل، وworried هي الخوف اللي قبل."
+     },
+     {
+      "n": 4,
+      "answer": "Dania was really happy with the wonderful present from her best friend.",
+      "why_ar": "الهدية الرائعة تخلّي الواحد فرحان: happy، وwonderful توصّف الهدية."
+     },
+     {
+      "n": 5,
+      "answer": "Arguing with my sister makes me feel upset.",
+      "why_ar": "الخلاف مع الأخت يخلّي الواحد متضايق: upset."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص54 (Answers WB D 1–5).",
+    "why_ar": "المطلوب: تختار كلمة الإحساس المناسبة. الطريقة: نقرا الموقف ونشوفو الإحساس اللي يطلع منو."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "28",
+    "lesson_code": "2.7",
+    "audio_needed": false,
+    "instruction": "Join the sentences together. Use but, when and and.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Rajab fell off his bicycle and hurt his leg. / Rajab hurt his leg when he fell off his bicycle.",
+      "why_ar": "زوز طرق: and تزيد المعلومة (طاح ووجع)، ولا when تحدد الوقت (وجع رجلو وقت اللي طاح)."
+     },
+     {
+      "n": 2,
+      "answer": "Noora doesn't like beef, but she likes lamb.",
+      "why_ar": "but للتعارض: ما تحبش البقر لكن تحب الغنم، فالفكرتين متعاكستين."
+     },
+     {
+      "n": 3,
+      "answer": "When I was washing up, the phone rang. / I was washing up when the phone rang.",
+      "why_ar": "when للوقت: التليفون ضرب وأنا نغسل، فالحدث القصير قطع اللي كان يصير."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص54. ملاحظة: التمرين يسمّي الولد Rajab والمفتاح يكتب Rafid — نستعملو الاسم اللي في التمرين.",
+    "why_ar": "المطلوب: تربط جملتين بكلمة ربط. القاعدة: and للزيادة، when للوقت، but للتعارض."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l7-img1",
+    "path": "prep3/u2/images/prep3-u2-l7-img1.jpg",
+    "caption_ar": "صفحة 30 كاملة: إعلان مسابقة الليمريك، الليمريكين بالصور، وتمارين A وB وC وD",
+    "w": 800,
+    "h": 1070,
+    "bytes": 101078
+   },
+   {
+    "id": "prep3-u2-l7-img2",
+    "path": "prep3/u2/images/prep3-u2-l7-img2.jpg",
+    "caption_ar": "الليمريكان كاملين مع الصورتين (أستريد والبرازيلي) — تمرين A وبداية تمرين B",
+    "w": 800,
+    "h": 469,
+    "bytes": 55975
+   },
+   {
+    "id": "prep3-u2-l7-img3",
+    "path": "prep3/u2/images/prep3-u2-l7-img3.jpg",
+    "caption_ar": "صفحة الواجب 27 كاملة: تمرين A (تكميل الليمريكين) وB (سماع) وC (الترقيم)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 57899
+   },
+   {
+    "id": "prep3-u2-l7-img4",
+    "path": "prep3/u2/images/prep3-u2-l7-img4.jpg",
+    "caption_ar": "صفحة الواجب 28 كاملة: تمرين D (صفات الإحساس) وE (but/and/when) وصندوق Writing tip",
+    "w": 800,
+    "h": 1070,
+    "bytes": 64739
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "30",
+   "note_ar": "نص القراءة: الليمريكين (شعر). الصوت: قراءة واضحة بإيقاع، سرعة 0.9، بتوقّف قصير في آخر كل سطر.",
+   "method_ar": "mp3 لكل ليمريك + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "One day a young girl called Astrid",
+    "Went out on a trip with her dad.",
+    "She cooked him some fish.",
+    "She burned the whole dish!",
+    "That's probably why he went mad.",
+    "There was an old man from Brazil,",
+    "Who suddenly felt very ill.",
+    "'I've eaten that pie,",
+    "I think I will die.",
+    "Or maybe I'll just take a pill.'"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "How many lines has a limerick?",
+    "options": [
+     "Five",
+     "Three",
+     "Four"
+    ],
+    "answer": "Five",
+    "why_ar": "A limerick has five lines."
+   },
+   {
+    "q_en": "Which lines rhyme together in a limerick?",
+    "options": [
+     "1, 2 and 5",
+     "1, 2 and 3",
+     "2, 3 and 4"
+    ],
+    "answer": "1, 2 and 5",
+    "why_ar": "«The last words on lines 1, 2 and 5 rhyme»."
+   },
+   {
+    "q_en": "A limerick is always ...",
+    "options": [
+     "funny",
+     "sad",
+     "long"
+    ],
+    "answer": "funny",
+    "why_ar": "«A limerick is always funny»."
+   },
+   {
+    "q_en": "Which word completes: There was a young boy from ___",
+    "options": [
+     "Kuwait",
+     "Brazil",
+     "Jaipur"
+    ],
+    "answer": "Kuwait",
+    "why_ar": "من تمرين الواجب A: boy from Kuwait."
+   },
+   {
+    "q_en": "Join the sentences: Noora doesn't like beef. She likes lamb.",
+    "options": [
+     "Noora doesn't like beef, but she likes lamb.",
+     "Noora doesn't like beef when she likes lamb.",
+     "Noora doesn't like beef and likes lamb too."
+    ],
+    "answer": "Noora doesn't like beef, but she likes lamb.",
+    "why_ar": "but للتعارض."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين D في كتاب الحصة كتابة ليمريك — الجواب نموذج.",
+    "تمرين الواجب B سماع — الجواب يعتمد على السماع 12.",
+    "المفتاح يكتب Rafid في تمرين الواجب E والتمرين فيه Rajab."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الليمريكين.",
+   "شرح القافية والترقيم والربط من مفتاح المعلّم ص54.",
+   "أمثلة المفردات من الليمريكين ومن تمارين الواجب."
+  ]
+ }
+}

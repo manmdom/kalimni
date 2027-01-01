@@ -1,0 +1,504 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 6 — الدرس 6.1 (Making New Friends). المصدر: كتاب الحصة 64، وكتاب الواجب 61–64. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص73 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u6",
+  "order": 6,
+  "title_en": "Friends Abroad",
+  "title_ar": "أصدقاء في الخارج",
+  "course_book_pages": [
+   64,
+   73
+  ],
+  "workbook_pages": [
+   61,
+   70
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u6-l1",
+  "order": 1,
+  "code": "6.1",
+  "title_en": "Making New Friends",
+  "title_ar": "نتعرّف على أصدقاء جداد",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 64,
+    "pdf_page": 65,
+    "page_range_ar": "64"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 61,
+    "pdf_page": 62,
+    "page_range_ar": "61–64"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص64 = PDF 65، ص68 = PDF 69؛ الواجب ص61 = PDF 62، ص66 = PDF 67؛ المعلم ص104 = PDF 105."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "التلميذ يقرا إيميل شخصي ويعرف الفكرة العامة متاعو من أول قرة.",
+   "يستخرج تفاصيل واضحة من النص: العمر، البلاد، البلدة، الهوايات.",
+   "يفهم كلمات جديدة من السياق: pen-friend, magazine, hope, city, pastimes.",
+   "يستعمل أدوات الربط and / but / because / or / as well as باش يربط جملتين.",
+   "يعرف كيفاش يصنع اسم الجنسية من اسم البلاد.",
+   "يكتب إيميل رد قصير على يوكي بنفس خطة الإيميل الأصلي."
+  ],
+  "vocabulary": [
+   {
+    "en": "pen-friend",
+    "ar_ly": "صديق بالمراسلة (يكتب لبعضهم وما يتلاقاوش)",
+    "ipa": "/ˈpen frend/",
+    "example": "I would like a pen-friend in Japan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "magazine",
+    "ar_ly": "مجلة",
+    "ipa": "/ˌmæɡəˈziːn/",
+    "example": "I read about your school in a magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hope",
+    "ar_ly": "نتمنى / نأمل",
+    "ipa": "/həʊp/",
+    "example": "I hope we will be good friends.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "city",
+    "ar_ly": "مدينة كبيرة (جمعها cities)",
+    "ipa": "/ˈsɪti/",
+    "example": "Japan has a number of large cities.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "nationality",
+    "ar_ly": "جنسية",
+    "ipa": "/ˌnæʃəˈnæləti/",
+    "example": "My nationality is Libyan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Japanese",
+    "ar_ly": "ياباني / يابانية",
+    "ipa": "/ˌdʒæpəˈniːz/",
+    "example": "Yuki is a Japanese boy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "baseball",
+    "ar_ly": "بيسبول (لعبة أمريكية بالعصا والكورة)",
+    "ipa": "/ˈbeɪsbɔːl/",
+    "example": "You can go to a baseball match in Japan.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "judo",
+    "ar_ly": "جودو (رياضة قتال يابانية)",
+    "ipa": "/ˈdʒuːdəʊ/",
+    "example": "You can learn to do judo.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "traditional",
+    "ar_ly": "تقليدي / قديم ومتعارف عليه",
+    "ipa": "/trəˈdɪʃənl/",
+    "example": "You can see a traditional Japanese play.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "play",
+    "ar_ly": "مسرحية (اسم، مش فعل «يلعب»)",
+    "ipa": "/pleɪ/",
+    "example": "We watched a traditional play in the theatre.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pastime",
+    "ar_ly": "هواية / حاجة نتسلّى بيها",
+    "ipa": "/ˈpɑːstaɪm/",
+    "example": "My favourite pastimes are fishing and collecting stamps.",
+    "vocabulary_type": "reading_text_vocabulary"
+   },
+   {
+    "en": "recognize",
+    "ar_ly": "نعرف / نميّز (حد ولا حاجة شفتها قبل)",
+    "ipa": "/ˈrekəɡnaɪz/",
+    "example": "I will recognize you at the airport.",
+    "vocabulary_type": "reading_text_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أدوات الربط: and / but / because / or / as well as",
+    "explain_ar": "and نربطو بيها زوز أفكار من نفس النوع. but نربطو بيها فكرتين متعاكستين. because نعطيو بيها السبب. or نخيّرو بيها بين حاجتين. as well as نزيدو بيها حاجة على حاجة (بمعنى «كذلك» أو «حتى»). لازم كل أداة تجي في مكانها الصحيح، وإلا المعنى يقلب."
+   },
+   {
+    "point": "أسماء الجنسيات (Nationalities)",
+    "explain_ar": "من اسم البلاد نصنعو اسم الجنسية بزيادة نهاية: i- (Oman / Omani)، ian- / an- / n- (Libya / Libyan، Italy / Italian، America / American)، ish- (England / English، Spain / Spanish)، ese- (Japan / Japanese، China / Chinese). وفي كلمات شاذة ما تتبعش قاعدة: France / French، the Netherlands / Dutch، Greece / Greek، Wales / Welsh."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Making New Friends",
+    "ar_ly": "الدرس هذا على التعرّف على أصدقاء من بلاد أخرى. نقراو إيميل من ولد ياباني اسمه يوكي أونو، عمره 13 سنة، كتب لولد ليبي اسمه فوزي طاهر بعد ما لقى اسمه في مجلة. يوكي يحكي على روحه، وعلى اليابان، وعلى الحوايج اللي الواحد يقدر يعملها غادي. في الأخير نتعلّمو كيفاش نردّو عليه بإيميل ونستعملو أدوات الربط."
+   },
+   {
+    "label_ar": "الإيميل: فكرة فكرة",
+    "en": "The email",
+    "ar_ly": "الإيميل مقسوم لثلاث فقرات، وكل فقرة عندها وظيفة. الفقرة الأولى: يوكي وداره (ياباني، 13 سنة، بلدة صغيرة اسمها سوما قريبة من البحر، هواياته الصيد وجمع الطوابع). الفقرة الثانية: شكل اليابان (مش كبيرة هلبا، فيها مدن وقرى وجبال وأنهار وبحيرات، وخضرة هلبا خاطر تشتي هلبا في الصيف، وأكثر شهر تشتي فيه سبتمبر، والشتا بارد هلبا ومرات تثلج). الفقرة الثالثة: شنو يقدر يعمل الزاير (ديزني لاند، ماتش بيسبول، يتعلّم جودو، حدائق زوينة، ومسرحية يابانية تقليدية)."
+   },
+   {
+    "label_ar": "أدوات الربط الخمسة",
+    "en": "Link words",
+    "ar_ly": "خمس أدوات لازم التلميذ يعرفهم ويعرف يفرّق بينهم. and للزيادة على نفس المعنى. but للتعاكس. because للسبب. or للاختيار. as well as للزيادة على قائمة. مثال من الإيميل: «Japan is not very big, but it is very beautiful» هنا but خاطر بيناتهم تعاكس. ومثال على because: «Japan is very green because it rains a lot in summer» — السبب واضح بعد because."
+   },
+   {
+    "label_ar": "الجنسيات",
+    "en": "Nationalities",
+    "ar_ly": "أسماء الجنسيات تجي من اسم البلاد. مرات نزيدو i- (Omani)، ومرات ian- ولا an- ولا n- (Libyan, Italian, American)، ومرات ish- (English, Spanish, Irish, Turkish)، ومرات ese- (Japanese, Chinese, Sudanese, Portuguese). وكاين اللي ما يتبعش قاعدة: French, Dutch, Greek, Welsh. لازم التلميذ يحفظهم كلمة كلمة، ما يصنعهمش على القاعدة."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 64,
+    "instruction": "Read the email and answer the questions.",
+    "answers_ar": [
+     "1. Yuki is thirteen years old. (عمره 13 سنة)",
+     "2. Japan is green because it rains a lot in summer. (خضرتها خاطر تشتي هلبا في الصيف)",
+     "3. You can learn to do judo. (كذلك يقدر يزور ديزني لاند، يحضر ماتش بيسبول، يشوف حدائق زوينة ومسرحية يابانية تقليدية)",
+     "4. سؤال شخصي: التلميذ يقول نعم ولا لا، ومن أي بلاد، وعلاش. مثال: «Yes, I would like a pen-friend from Japan because I want to learn about Japanese food and judo.»"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الحلول مطابقة لكتاب المعلم ص104 (Answers) ومطابقة لنص الإيميل ص64 اللي قريتيه صورة بصورة.",
+    "why_ar": "كل جواب من الإيميل: العمر بالأرقام، والسبب كلمة because، والباقي قائمة أشياء. دوّر على الكلمة المفتاحية في السؤال واقرا سطرها."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 64,
+    "instruction": "Research and present: Japan.",
+    "answers_ar": [
+     "نشاط بحث وتقديم، ما فيهش جواب واحد. التلميذ يقلّب على معلومة على اليابان (العاصمة طوكيو، العملة الين، الأكل سوشي ورامن، الجبل فوجي) ويقدّمها شفهياً في 4–5 جمل."
+    ],
+    "audio_needed": false,
+    "why_ar": "مشروع: تقلّب على معلومة على اليابان وتقدّمها في 4–5 جمل. ما فيه جواب ثابت، والتقييم على العرض."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 61,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Read the email on page 64 of your Course Book quickly. Match the three main paragraphs to these phrases and complete the sentences: what Japan is like ؛ Yuki and his house ؛ things to do in Japan.",
+    "why_ar": "الفكرة الرئيسية للفقرة: اقرا أول جملة في كل فقرة، هي اللي تقولك على شنو تحكي. وبعدها تأكد بالباقي.",
+    "answers": [
+     {
+      "n": "Paragraph 1",
+      "answer": "Paragraph 1 is about Yuki and his house.",
+      "why_ar": "الفقرة تحكي على يوكي: عمرو، بلاده، بلدته سوما، وهواياته الصيد وجمع الطوابع."
+     },
+     {
+      "n": "Paragraph 2",
+      "answer": "Paragraph 2 is about what Japan is like.",
+      "why_ar": "الفقرة تصف شكل اليابان: مش كبيرة، جبال وأنهار وبحيرات، خضرة، مطر الصيف، برد الشتا."
+     },
+     {
+      "n": "Paragraph 3",
+      "answer": "Paragraph 3 is about things to do in Japan.",
+      "why_ar": "الفقرة تعدّد الأنشطة: ديزني لاند، بيسبول، جودو، حدائق، مسرحية تقليدية."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص104. التعليمة المطبوعة في ص61 تطلب جملة كاملة («complete the sentences»)، فالجواب مكتوب كجملة مش عبارة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 61,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Read again and complete the notes.",
+    "why_ar": "تاخذ ملاحظات: الاسم، والعمر، والجنسية، والمدينة، والاهتمامات. وكل معلومة من سطر في الإيميل.",
+    "answers": [
+     {
+      "n": "1 Yuki",
+      "answer": "Name: Yuki Ono | Age: 13 | Nationality: Japanese | Town: Soma | Likes: fishing and collecting stamps",
+      "why_ar": "كلها في الفقرة الأولى. «Soma is a small town near the sea» و«My pastimes are fishing and collecting stamps»."
+     },
+     {
+      "n": "2 Japan",
+      "answer": "Size: not very big | Things that make it beautiful: many mountains, rivers and lakes, and it is very green | Weather in summer: it rains a lot (the wettest month is September) | Weather in winter: very cold, and it sometimes snows",
+      "why_ar": "كلها في الفقرة الثانية بنفس الترتيب."
+     },
+     {
+      "n": "3 Visitors",
+      "answer": "They can visit Disneyland, go to a baseball match, learn to do judo, visit lovely gardens, and see a traditional Japanese play.",
+      "why_ar": "الفقرة الثالثة تعدّد الأنشطة الخمسة."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص104."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 62,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Find sentences in the email with these words: 1 and 2 but 3 because 4 or 5 as well as.",
+    "why_ar": "روابط الجمل: and تزيد معلومة، و but تعارض، و because سبب، و or اختيار. والربط يجي من معنى الجملتين.",
+    "answers": [
+     {
+      "n": "1 and",
+      "answer": "«I am a Japanese boy and I am thirteen years old.»",
+      "why_ar": "زوز معلومات من نفس النوع (تعريف بروحه) مربوطة بـ and."
+     },
+     {
+      "n": "2 but",
+      "answer": "«Japan is not very big, but it is very beautiful.»",
+      "why_ar": "but خاطر بيناتهم تعاكس: صغيرة / لكن زوينة."
+     },
+     {
+      "n": "3 because",
+      "answer": "«Japan is very green because it rains a lot in summer.»",
+      "why_ar": "because تعطي السبب: علاش خضرة؟ خاطر المطر."
+     },
+     {
+      "n": "4 or",
+      "answer": "«For example, you can visit Disneyland, go to a baseball match or learn to do judo.»",
+      "why_ar": "or بين خيارات، الواحد يختار واحد منهم."
+     },
+     {
+      "n": "5 as well as",
+      "answer": "«There are a number of large cities as well as small towns and villages.»",
+      "why_ar": "as well as هنا معناها «كذلك»: المعنى إنه فما عدد كبير من المدن الكبيرة، وكذلك مدن صغيرة وقرى، يعني الزوز موجودين."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص105."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 62,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Complete the rules with and, but, because, or, as well as.",
+    "why_ar": "نفس الروابط، بس هنا تختار من القاعدة: الجملتين متعاكستين > but، والثانية سبب > because.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "but",
+      "why_ar": "نستعملوها لما نربطو فكرتين متعاكستين."
+     },
+     {
+      "n": "2",
+      "answer": "because",
+      "why_ar": "نستعملوها لما نعطيو السبب."
+     },
+     {
+      "n": "3",
+      "answer": "or",
+      "why_ar": "نستعملوها لما نخيّرو بين حاجتين."
+     },
+     {
+      "n": "4",
+      "answer": "and",
+      "why_ar": "نستعملوها لما نربطو فكرتين من نفس النوع."
+     },
+     {
+      "n": "5",
+      "answer": "as well as",
+      "why_ar": "نستعملوها لما نزيدو حاجة على قائمة موجودة."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص105."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 62,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Join each pair of sentences with a different link word. Use each word once.",
+    "why_ar": "تربط كل زوج برابط مناسب: لو الثانية سبب > because، ولو تعارض > but. والربط لازم يخلي المعنى زي ما هو.",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "The car won't start because there isn't any petrol in it.",
+      "why_ar": "الجملة الثانية سبب للأولى / because."
+     },
+     {
+      "n": "2",
+      "answer": "I bought a watch for Nadia and (I bought) a sweater for Amna.",
+      "why_ar": "زوز حوايج من نفس النوع (شريت…) / and."
+     },
+     {
+      "n": "3",
+      "answer": "There are birds and insects in the zoo as well as large animals like tigers, lions and elephants.",
+      "why_ar": "زدنا الطيور والحشرات على الحيوانات الكبيرة / as well as."
+     },
+     {
+      "n": "4",
+      "answer": "Youssef bought a smart watch, but it didn't work.",
+      "why_ar": "شراها / لكن ما خدمتش: تعاكس / but."
+     },
+     {
+      "n": "5",
+      "answer": "Do you like the red shirt or do you like the blue one better?",
+      "why_ar": "اختيار بين قميصين / or."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص105."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 63,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Complete the table with the nationality for each country.",
+    "why_ar": "الجنسية من البلاد: Oman > Omani، و Yemen > Yemeni. والقاعدة: +i، وبعضها +ian ولا +ese (Japan > Japanese).",
+    "answers": [
+     {
+      "n": "i-",
+      "answer": "Oman / Omani | Yemen / Yemeni | Pakistan / Pakistani | Qatar / Qatari",
+      "why_ar": "نزيدو i- على اسم البلاد."
+     },
+     {
+      "n": "ian- / an- / n-",
+      "answer": "Libya / Libyan | Italy / Italian | Tunisia / Tunisian | America / American",
+      "why_ar": "أكثر مجموعة: نزيدو ian- ولا an- ولا n-."
+     },
+     {
+      "n": "ish-",
+      "answer": "England / English | Spain / Spanish | Ireland / Irish | Turkey / Turkish",
+      "why_ar": "المجموعة اللي تنتهي بـ ish-."
+     },
+     {
+      "n": "ese-",
+      "answer": "Japan / Japanese | China / Chinese | Sudan / Sudanese | Portugal / Portuguese",
+      "why_ar": "المجموعة اللي تنتهي بـ ese-."
+     },
+     {
+      "n": "Irregular",
+      "answer": "the Netherlands / Dutch | France / French | Greece / Greek | Wales / Welsh",
+      "why_ar": "هذي ما تتبعش قاعدة، لازم حفظ."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص105."
+   },
+   {
+    "exercise": "G",
+    "printed_page": 64,
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Write a reply to Yuki. Follow these five steps.",
+    "why_ar": "إيميل رد على يوكي: تحية، وتعريف بروحك، والمدينة، والاهتمامات، وسؤال. والخمس خطوات هي خمس فقرات صغار.",
+    "answers": [
+     {
+      "n": "النموذج",
+      "answer": "Hello, new pen-friend!\n\nMy name is Fawzi Tahir and I am thirteen years old. I am Libyan and I live in Tripoli, a big city on the sea. I have one brother and two sisters. My favourite pastimes are playing football and reading.\n\nLibya is a beautiful country. It is very big, but most of it is desert. In summer it is very hot and it hardly ever rains. In winter it is not very cold. Visitors can go to the old city, swim in the sea or see the Roman ruins at Leptis Magna.\n\nI would like to know more about your school and your family. Please write soon.\n\nBest wishes,\nFawzi Tahir",
+      "why_ar": "النموذج من كتاب المعلم ص105–106. التلميذ يكتب على روحه: بلدته، عايلته، هواياته، وبلاده، ويخلّي نفس ترتيب الإيميل الأصلي."
+     }
+    ],
+    "verify_note_ar": "النموذج موجود في كتاب المعلم ص105–106. نبّهنا التلميذ إنه يكتب بكلماته مش ينقل النموذج حرفياً."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u6-l1-img1",
+    "path": "prep2/u6/images/l1_email.jpg",
+    "caption_ar": "إيميل يوكي كامل من كتاب الحصة ص64: يوكي أونو يكتب لفوزي طاهر ويعرّف بروحه وباليابان",
+    "w": 800,
+    "h": 1025,
+    "bytes": 82271
+   },
+   {
+    "id": "prep2-u6-l1-img2",
+    "path": "prep2/u6/images/wb_l1a_match.jpg",
+    "caption_ar": "تمرين A: نطابق الفقرات الثلاثة مع العناوين الثلاثة (كتاب الواجب ص61)",
+    "w": 800,
+    "h": 460,
+    "bytes": 30575
+   },
+   {
+    "id": "prep2-u6-l1-img3",
+    "path": "prep2/u6/images/wb_l1b_notes.jpg",
+    "caption_ar": "تمرين B: نكتب ملاحظات على يوكي وعلى اليابان وعلى اللي يزورها (ص61)",
+    "w": 800,
+    "h": 648,
+    "bytes": 29341
+   },
+   {
+    "id": "prep2-u6-l1-img4",
+    "path": "prep2/u6/images/wb_l1c_linkwords.jpg",
+    "caption_ar": "تمرين C: نلقاو في الإيميل جمل فيها and / but / because / or / as well as (ص62)",
+    "w": 800,
+    "h": 604,
+    "bytes": 35815
+   },
+   {
+    "id": "prep2-u6-l1-img5",
+    "path": "prep2/u6/images/wb_l1f_nationalities.jpg",
+    "caption_ar": "تمرين F: جدول الجنسيات: i- / ian- / an- / n- / ish- / ese- والكلمات الشاذة (ص63)",
+    "w": 800,
+    "h": 790,
+    "bytes": 51859
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الإيميل نص قراءة كامل في كتاب الحصة ص64 (4 فقرات). لازم صوت: mp3 للإيميل كامل + mp3 لكل فقرة. ما نولّدوش الصوت توا — الحقل حاضر والرابط يتحط لاحقاً.",
+   "method_ar": "mp3 للنص كامل + mp3 لكل فقرة/جملة، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "How old is Yuki?",
+    "options": [
+     "Twelve",
+     "Thirteen",
+     "Fourteen"
+    ],
+    "answer": 1,
+    "why_ar": "«I am a Japanese boy and I am thirteen years old» — 13 سنة."
+   },
+   {
+    "q_en": "Why is Japan green?",
+    "options": [
+     "Because there are many factories",
+     "Because it rains a lot in summer",
+     "Because it is near the sea"
+    ],
+    "answer": 1,
+    "why_ar": "النص يقول: «Japan is very green because it rains a lot in summer»."
+   },
+   {
+    "q_en": "In the email, 'large cities as well as small towns' means:",
+    "options": [
+     "only the big cities",
+     "the big cities and the small towns",
+     "the small towns, not the cities"
+    ],
+    "answer": 1,
+    "why_ar": "as well as تزيد، ما تستثنيش: المدن الكبيرة والقرى الصغيرة زوز موجودين."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح أدوات الربط الخمسة بمثال من الإيميل نفسه، وزدنا جدول الجنسيات كامل بالحل داخل الشرح باش التلميذ يتحقق بروحه قبل التمرين.",
+   "زدنا نموذج إيميل الرد كامل (من كتاب المعلم ص105–106) في حل تمرين G، مع تنبيه إنه يكتب بكلماته مش ينقل."
+  ]
+ }
+}

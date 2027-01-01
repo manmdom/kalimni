@@ -1,0 +1,575 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 4 (Fun with English 1، وحدة مراجعة) — الدرس 4.1 (Listening). المصدر: كتاب الحصة ص50، كتاب الواجب ص44–45، ومفتاح كتاب المعلّم ص78–81 مع نصوص السماع 23 و24 و25 و26 و27. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "متعة الإنجليزي 1: مراجعة الوحدات 1–3",
+  "course_book_pages": [
+   48,
+   53
+  ],
+  "workbook_pages": [
+   44,
+   50
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u4-l1",
+  "order": 1,
+  "code": "4.1",
+  "title_en": "Listening",
+  "title_ar": "السماع",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "50",
+    "pdf_page": "51"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "44–45",
+    "pdf_page": "45–46"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الوحدة 4 صفحة فاصلة 48–49، والدروس 50–53. نصوص السماع 23–27 في كتاب المعلّم ص78–81."
+  },
+  "objectives_ar": [
+   "يسمع محادثتين ويحدّد وين كانو وشنو قاعدين يديرو",
+   "يلقط معلومة من إعلان راديو (نتيجة ماتش ليبيا والجزائر)",
+   "يفكّ اختصارات في ملاحظات طالب ويرجّعها كلمات كاملة",
+   "يسمع محادثة في مطعم ويكتب شنو طلبو",
+   "يتعلّم نصائح السماع: قلّب على الإشارات، كمّل سمع، اكتب ملاحظات"
+  ],
+  "vocabulary": [
+   {
+    "en": "tip",
+    "ar_ly": "نصيحة صغيرة عملية",
+    "ipa": "/tɪp/",
+    "example": "Read these listening tips.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "clue",
+    "ar_ly": "إشارة تلمّحلك على الجواب",
+    "ipa": "/kluː/",
+    "example": "Look for and listen for clues.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "abbreviation",
+    "ar_ly": "اختصار",
+    "ipa": "/əˌbriːviˈeɪʃ(ə)n/",
+    "example": "Make your own abbreviations so you can understand them later.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "notes",
+    "ar_ly": "ملاحظات (كلمات مختصرة، مش جُمل كاملة)",
+    "ipa": "/nəʊts/",
+    "example": "You need to write notes first and write the complete answer later.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "guess",
+    "ar_ly": "تخمّن",
+    "ipa": "/ɡes/",
+    "example": "Perhaps you can guess the word.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "score",
+    "ar_ly": "نتيجة / يسجّل",
+    "ipa": "/skɔː(r)/",
+    "example": "At the end of an exciting game, the score was Libya 3, Algeria 3.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "draw",
+    "ar_ly": "تعادل",
+    "ipa": "/drɔː/",
+    "example": "When both teams have the same score, it is called a draw.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "announcer",
+    "ar_ly": "المذيع",
+    "ipa": "/əˈnaʊnsə(r)/",
+    "example": "The announcer said that the score was Libya 3, Algeria 3.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "waiter",
+    "ar_ly": "ويتر (اللي يخدم في المطعم)",
+    "ipa": "/ˈweɪtə(r)/",
+    "example": "The waiter asked: Are you ready to order, sir?",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "dessert",
+    "ar_ly": "الحلوة اللي بعد الماكلة",
+    "ipa": "/dɪˈzɜːt/",
+    "example": "And dessert? Fruit salad, please.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "earache",
+    "ar_ly": "وجع وذن",
+    "ipa": "/ˈɪəreɪk/",
+    "example": "She sleeps too much and she has an earache.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "headache",
+    "ar_ly": "وجع راس",
+    "ipa": "/ˈhedeɪk/",
+    "example": "She can't sleep and she has headaches.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "pills",
+    "ar_ly": "حبوب (دوا)",
+    "ipa": "/pɪlz/",
+    "example": "When I take pills, I get a stomach ache.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "magazine",
+    "ar_ly": "مجلة",
+    "ipa": "/ˌmæɡəˈziːn/",
+    "example": "She read a magazine in the waiting room.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "restaurant",
+    "ar_ly": "مطعم",
+    "ipa": "/ˈrestrɒnt/",
+    "example": "They are in a new restaurant.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أزمنة في المحادثة (مراجعة)",
+    "explain_ar": "في المحادثات نلقاو أربع أزمنة: المضارع البسيط للعادة «I can't sleep at night and I get headaches all the time»، المضارع التام للتجربة «Have you been to a doctor?»، المستقبل بـwill «I'll go this afternoon»، والأمر «Don't be shy»."
+   },
+   {
+    "point": "السؤال بـHave you been to ...?",
+    "explain_ar": "نسألو بـHave you been to + مكان أو عند + شخص: «Have you been to the doctor?» والجواب «No. I'll go this afternoon». الفعل been هو التصريف الثالث لـgo."
+   },
+   {
+    "point": "الاختصارات في الملاحظات",
+    "explain_ar": "وقت السماع ما عندكش وقت تكتب جملة كاملة، فاكتب اختصارات: chick. = chicken، sal. = salad، choc. c. = chocolate cake، app. ju. = apple juice، gr. = grilled، fru. = fruit، min. wat. = mineral water. المهم تفهم اختصارك انت وترجّعو الكلمة كاملة بعدين."
+   },
+   {
+    "point": "الوقت بـfrom ... to ...",
+    "explain_ar": "للمواعيد: «from ten o'clock to twelve o'clock» يعني من العشرة للثناش. وفي الجدول يكتبوها 10-12. ونقولو «at ten o'clock» على الساعة بالضبط."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Tip 1: Look for and listen for clues. Think about what you have to listen for. Are there any clues in the title? In pictures? In the questions?",
+    "ar_ly": "النصيحة 1: قلّب وحوس على الإشارات. فكّر قبل ما تسمع: شنو لازم نسمع بالضبط؟ شوف العنوان، شوف الصور، شوف الأسئلة — كلها تعطيك إشارات.",
+    "label_ar": "النصيحة 1 — الإشارات"
+   },
+   {
+    "en": "Tip 2: Keep listening! If you don't understand a word, or miss something, keep listening. Perhaps you can guess the word. Perhaps you don't need to know the meaning.",
+    "ar_ly": "النصيحة 2: كمّل سمع! إذا ما فهمتش كلمة ولا فاتك حاجة، ما توقفش. يمكن تخمّنها، ويمكن أصلاً ما تحتاجهاش باش تجاوب.",
+    "label_ar": "النصيحة 2 — كمّل سمع"
+   },
+   {
+    "en": "Tip 3: Write notes. When you have to listen and write answers, you don't have time to write sentences. You need to write notes first and write the complete answer later. Make your own abbreviations.",
+    "ar_ly": "النصيحة 3: اكتب ملاحظات. وقت تسمع وتجاوب في نفس الوقت، ما عندكش وقت للجُمل الكاملة. اكتب كلمات مختصرة توا، وارجع اكتب الجواب كامل بعدين، وسوّي اختصاراتك بروحك.",
+    "label_ar": "النصيحة 3 — الملاحظات"
+   },
+   {
+    "en": "And now, sport. At the end of an exciting game at the new National Stadium, the score was ...",
+    "ar_ly": "وتوا الرياضة. في آخر ماتش مشوّق في الملعب الوطني الجديد، النتيجة كانت ...",
+    "label_ar": "إعلان الراديو"
+   },
+   {
+    "en": "fr. chick - r. & sal. - choc. c. - app. ju.",
+    "ar_ly": "fried chicken, rice and salad, chocolate cake, apple juice: دجاج مقلي مع رز وسلطة، وبعدين كيكة شوكولاتة، وعصير تفاح.",
+    "label_ar": "ملاحظات الطالب — السيد أندروز"
+   },
+   {
+    "en": "gr. fish - chips & sal. - fru. sal. - min. wat.",
+    "ar_ly": "grilled fish, chips and salad, fruit salad, mineral water: حوت مشوي مع بطاطا مقلية وسلطة، وسلطة فواكه، وماء معدني.",
+    "label_ar": "ملاحظات الطالب — السيدة أندروز"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "50",
+    "audio_needed": false,
+    "instruction": "Read these listening tips.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Tip 1: Look for and listen for clues.",
+      "why_ar": "التلميح الأول: قبل ما تسمع، شوف العنوان والصور والأسئلة. هذي «clues» يعني علامات تدلّك على شنو جاي، فتسمع واذنك مستعدّة."
+     },
+     {
+      "n": 2,
+      "answer": "Tip 2: Keep listening!",
+      "why_ar": "التلميح الثاني: كان فاتتك كلمة، ما توقفش. اللي يوقف يخسر اللي بعدها، والكلمة اللي فاتت يمكن ما تحتاجهاش."
+     },
+     {
+      "n": 3,
+      "answer": "Tip 3: Write notes.",
+      "why_ar": "التلميح الثالث: اكتب ملاحظات سريعة واختصارات. الذاكرة تنسى، والورقة ما تنساش."
+     }
+    ],
+    "verify_note_ar": "النصائح الثلاثة مطبوعة كاملة في كتاب الحصة ص50.",
+    "why_ar": "المطلوب: تقرا تلميحات السماع. الطريقة: كل تلميح يعطي خطوة قبل السماع وأثناءه (clues, keep listening, notes)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "50",
+    "audio_needed": true,
+    "instruction": "Listen to two conversations. Where are the people in each conversation? What are they doing?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Conversation 1: They are at a doctor's, a clinic or a hospital. They are waiting to see a doctor.",
+      "why_ar": "من السماع 23: كلامهم على magazine وappointment، والكلمات تدلّ على عيادة ولا سبيطار، وهم يستنّاو."
+     },
+     {
+      "n": 2,
+      "answer": "Conversation 2: They are in a new restaurant. They are having a meal.",
+      "why_ar": "من السماع 23: «only been open a week» وطلب الأكل يعني مطعم جديد، وهم ياكلو."
+     }
+    ],
+    "verify_note_ar": "نص السماع 23 كامل في كتاب المعلّم ص78، والأجوبة في ص79.",
+    "why_ar": "المطلوب: تسمع محادثتين وتحدد المكان والموضوع. الطريقة: نلقاو الكلمات الدالة (magazine, restaurant)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "50",
+    "audio_needed": true,
+    "instruction": "You want to know the score in a football match between Libya and Algeria. Listen to the radio.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Libya 3, Algeria 3.",
+      "why_ar": "من السماع 24: «the score was Libya 3, Algeria 3»: ثلاث لثلاث، يعني تعادل."
+     }
+    ],
+    "verify_note_ar": "نص السماع 24 مطبوع في كتاب المعلّم ص79 مع الجواب.",
+    "why_ar": "المطلوب: تسمع وتلقى النتيجة. الطريقة: نكتبو الأرقام كيما سمعناهم."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "50",
+    "audio_needed": false,
+    "instruction": "Work out this student's notes.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Mr Andrews ordered fried chicken, rice and salad, chocolate cake and apple juice.",
+      "why_ar": "الاختصارات: fr. chick = fried chicken، وchoc. cake = chocolate cake، وapp. pie = apple pie. كل اختصار يتفتح للكلمة الكاملة."
+     },
+     {
+      "n": 2,
+      "answer": "Mrs Andrews ordered grilled fish, chips and salad, fruit salad and mineral water.",
+      "why_ar": "نفس الطريقة: gr. fish = grilled fish، وmin. water = mineral water. الاختصار يوفّر وقت وقت السماع."
+     }
+    ],
+    "verify_note_ar": "الملاحظات في ص50، والكلمات كاملة من نص السماع 25 في كتاب المعلّم ص79.",
+    "why_ar": "المطلوب: تفتح اختصارات الملاحظات. الطريقة: fr. chick = fried chicken، وكل اختصار يتفتح للكلمة الكاملة."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "50",
+    "audio_needed": true,
+    "instruction": "Now listen and check your answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The answers in D are correct.",
+      "why_ar": "السماع 25 يأكّد الأجوبة اللي في D. نص السماع مطبوع في كتاب المعلّم ص79."
+     }
+    ],
+    "verify_note_ar": "تحقّق من نص السماع 25 (كتاب المعلّم ص79).",
+    "why_ar": "المطلوب: تسمع وتصحّح أجوبتك في التمرين اللي قبلو."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "50",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on pages 44 and 45 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A, B and C on pages 44 and 45.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص44 و45. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص44 و45."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "44",
+    "lesson_code": "4.1",
+    "audio_needed": true,
+    "instruction": "Two sports officers are filling in a timetable for a special sports weekend at the centre. When are these classes? Listen and write the letters to match the times.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a (Saturday 10-12)",
+      "why_ar": "Karate Beginners: «Saturday, from ten to twelve»، فالجواب a."
+     },
+     {
+      "n": 2,
+      "answer": "e (Sunday 2-4)",
+      "why_ar": "Karate Advanced: «Sunday, from two to four»، فالجواب e."
+     },
+     {
+      "n": 3,
+      "answer": "- (no class)",
+      "why_ar": "«No judo or swimming»: الجودو ما فماش في الويكاند، فما فماش خانة."
+     },
+     {
+      "n": 4,
+      "answer": "- (no class)",
+      "why_ar": "حتى الجودو للمتقدّمين ما فيهش، لأن النص قال no judo بلا تفصيل."
+     },
+     {
+      "n": 5,
+      "answer": "- (no class)",
+      "why_ar": "التنس ما فماش للمبتدئين: النص يعطي التنس المتقدّم بس."
+     },
+     {
+      "n": 6,
+      "answer": "f (Sunday 5-7)",
+      "why_ar": "Tennis Advanced: «Sunday, from five to seven»، فالجواب f."
+     },
+     {
+      "n": 7,
+      "answer": "b (Saturday 2-4)",
+      "why_ar": "Athletics Beginners: «Saturday from two to four»، فالجواب b."
+     },
+     {
+      "n": 8,
+      "answer": "- (no class)",
+      "why_ar": "ألعاب القوى عندها مبتدئين بس، فما فماش خانة للمتقدّمين."
+     },
+     {
+      "n": 9,
+      "answer": "- (no class)",
+      "why_ar": "السباحة ما فماش في الويكاند، والدليل no swimming."
+     },
+     {
+      "n": 10,
+      "answer": "- (no class)",
+      "why_ar": "حتى سباحة المتقدّمين ما فيهاش، لنفس السبب."
+     },
+     {
+      "n": 11,
+      "answer": "c (Saturday 5-7)",
+      "why_ar": "Gymnastics Beginners: «Saturday from five to seven»، فالجواب c."
+     },
+     {
+      "n": 12,
+      "answer": "d (Sunday 10-12)",
+      "why_ar": "Gymnastics Advanced: «Sunday morning»، فالجواب d."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص80 (Answers WB A 1-12)، والنص كامل في نفس الصفحة (السماع 26).",
+    "why_ar": "المطلوب: تكمّل جدول الويكاند الرياضي. الطريقة: نسمعو اليوم والوقت والمستوى، ونكتبوهم في الخانة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "44",
+    "lesson_code": "4.1",
+    "audio_needed": true,
+    "instruction": "Read the first two questions. Then listen and answer them. Wendy has a problem, so she talks to her teacher.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "c She can't sleep and she has headaches.",
+      "why_ar": "من السماع 27: «I can't sleep at night and I have headaches»: ما تنامش وعندها صداع."
+     },
+     {
+      "n": 2,
+      "answer": "1 d (Exams), 2 a (Taking pills), 3 c (Food and drink), 4 b (Taking exercise).",
+      "why_ar": "ترتيب الأسئلة في المحادثة: الأول على الامتحانات، وبعدها الحبوب، وبعدها الأكل والشرب، وبعدها الرياضة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص81 (Answers WB B 1-2)، والنص كامل في ص81.",
+    "why_ar": "المطلوب: تسمع وتجاوب على مشكلة وندي. الطريقة: نقرا السؤال قبل، ونسمعو الجواب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "45",
+    "lesson_code": "4.1",
+    "audio_needed": true,
+    "instruction": "Listen again and answer these questions. Tick the correct answer.",
+    "answers": [
+     {
+      "n": 3,
+      "answer": "a never",
+      "why_ar": "«And I never worry about exams»: كلمة never تقول إنها ما تقلقش أبداً."
+     },
+     {
+      "n": 4,
+      "answer": "c her parents",
+      "why_ar": "«My parents won't take me»: الوالدين هوما اللي ما يودّوهاش للطبيب."
+     },
+     {
+      "n": 5,
+      "answer": "b She gets a stomach ache.",
+      "why_ar": "«When I take pills, I get a stomach ache»: الحبوب توجّع لها بطنها."
+     },
+     {
+      "n": 6,
+      "answer": "a a glass of lemonade",
+      "why_ar": "«then I have a glass of lemonade»: الليموناضة هي اللي تشربها."
+     },
+     {
+      "n": 7,
+      "answer": "c a glass of milk",
+      "why_ar": "النصيحة: «Have a glass of milk or some water»: الحليب هو اللي ينصحوها بيه."
+     },
+     {
+      "n": 8,
+      "answer": "b She doesn't like tennis.",
+      "why_ar": "«No. I don't like swimming or tennis»: ما تحبّش التنس ولا السباحة."
+     },
+     {
+      "n": 9,
+      "answer": "c She should walk.",
+      "why_ar": "«You should walk to school»: النصيحة هي تمشي، فالجواب walk."
+     },
+     {
+      "n": 10,
+      "answer": "b Her headaches will go away.",
+      "why_ar": "«you'll find that your headaches will go away»: الصداع يمشي مع الرياضة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص81 (Answers WB C 3-10).",
+    "why_ar": "المطلوب: تكمّل الأسئلة 3-10 من السماع. الطريقة: نختارو الجواب الصح من اللي سمعناه."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u4-l1-img1",
+    "path": "prep3/u4/images/prep3-u4-l1-img1.jpg",
+    "caption_ar": "صفحة 50 كاملة من كتاب الحصة: نصائح السماع الثلاثة وتمارين A إلى F مع إعلان الراديو وملاحظات الطالب",
+    "w": 800,
+    "h": 1070,
+    "bytes": 86643
+   },
+   {
+    "id": "prep3-u4-l1-img2",
+    "path": "prep3/u4/images/prep3-u4-l1-img2.jpg",
+    "caption_ar": "صفحة 44 من كتاب الواجب: تمرين A (جدول الويكاند الرياضي، 12 حصة) وتمرين B (مشكلة ويندي)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 71158
+   },
+   {
+    "id": "prep3-u4-l1-img3",
+    "path": "prep3/u4/images/prep3-u4-l1-img3.jpg",
+    "caption_ar": "النصف الأعلى من صفحة 45 من كتاب الواجب: تمرين C (الأسئلة من 3 إلى 10 مع الاختيارات)",
+    "w": 800,
+    "h": 766,
+    "bytes": 51187
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "50",
+   "note_ar": "الدرس كله سماعي، ما فيهش نص قراءة مكتوب للطالب. الصوت المطلوب: محادثتان (23)، إعلان الراديو (24)، محادثة المطعم (25)، جدول الويكاند (26)، محادثة ويندي (27).",
+   "method_ar": "mp3 لكل سماع على حدة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "Where are the people in Conversation 1?",
+    "options": [
+     "at a doctor's",
+     "in a restaurant",
+     "at school"
+    ],
+    "answer": "at a doctor's",
+    "why_ar": "كلامهم على waiting room ووجيعة الودن والراس."
+   },
+   {
+    "q_en": "What was the score?",
+    "options": [
+     "Libya 3, Algeria 3",
+     "Libya 3, Algeria 2",
+     "Libya 0, Algeria 3"
+    ],
+    "answer": "Libya 3, Algeria 3",
+    "why_ar": "من السماع 24."
+   },
+   {
+    "q_en": "When both teams have the same score, it is a ...",
+    "options": [
+     "draw",
+     "prize",
+     "clue"
+    ],
+    "answer": "draw",
+    "why_ar": "التعادل يتسمّى draw (كتاب المعلّم ص79)."
+   },
+   {
+    "q_en": "What does 'choc. c.' mean in the notes?",
+    "options": [
+     "chocolate cake",
+     "chicken curry",
+     "chips and cheese"
+    ],
+    "answer": "chocolate cake",
+    "why_ar": "اختصار من ملاحظات الطالب في ص50."
+   },
+   {
+    "q_en": "Which class is on Sunday from ten to twelve?",
+    "options": [
+     "gymnastics: advanced",
+     "karate: beginners",
+     "athletics: beginners"
+    ],
+    "answer": "gymnastics: advanced",
+    "why_ar": "من جدول الويكاند (السماع 26) ومفتاح ص80."
+   },
+   {
+    "q_en": "Wendy's problem is that ...",
+    "options": [
+     "she can't sleep and she has headaches",
+     "she eats too much",
+     "she is shy"
+    ],
+    "answer": "she can't sleep and she has headaches",
+    "why_ar": "من السماع 27 (مفتاح ص81)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "أجوبة السماع مأخوذة من نصوص كتاب المعلّم ص78–81، والتحقّق من الصوت نفسه ما صارش.",
+    "الدرس صفحة وحدة في كتاب الحصة (50) وصفحتين في الواجب (44–45)، فالصور مقسّمة على التمارين."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصائح السماع ومن نصوص المحادثات.",
+   "أمثلة المفردات من نصوص السماع 23–27 ومن صفحة الواجب 44.",
+   "شرح الاختصارات (abbreviations) من النصيحة 3 ومن ملاحظات الطالب."
+  ]
+ }
+}

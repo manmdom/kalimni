@@ -1,0 +1,362 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.2 (Omar's diary). المصدر: كتاب الحصة ص54، وكتاب الواجب ص50. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l2",
+  "order": 2,
+  "code": "7.2",
+  "title_en": "Omar's diary",
+  "title_ar": "مذكّرة عمر — was/were و did",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 54,
+    "pdf_page": 56
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "50-51",
+    "pdf_page": [
+     50,
+     51
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا مذكّرة قصيرة ويطلّع منها المعلومات",
+   "يفرّق بين was/were و did في السؤال: Was he at school? / Did he play football?",
+   "يصحّح جمل غلط على النص",
+   "يرتّب كلمات باش يكبّر سؤال في الماضي"
+  ],
+  "vocabulary": [
+   {
+    "en": "diary",
+    "ar_ly": "مذكّرة / يوميات",
+    "ipa": "/ˈdaɪəri/",
+    "example": "This is Omar's diary.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "at the doctor's",
+    "ar_ly": "عند الطبيب",
+    "ipa": "/ət ðə ˈdɒktəz/",
+    "example": "I was at the doctor's.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "talked",
+    "ar_ly": "حكى / تكلّم",
+    "ipa": "/tɔːkt/",
+    "example": "I talked to my friends.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "computer games",
+    "ar_ly": "ألعاب الكمبيوتر",
+    "ipa": "/kəmˈpjuːtə ɡeɪmz/",
+    "example": "I played computer games.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Was he …?",
+    "ar_ly": "كان …؟",
+    "ipa": "/wɒz hiː/",
+    "example": "Was he at home? — No, he wasn't.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Did he …?",
+    "ar_ly": "عمل …؟",
+    "ipa": "/dɪd hiː/",
+    "example": "Did he play football? — Yes, he did.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "was / were",
+    "explain_ar": "I / he / she / it → was. we / you / they → were. النفي: wasn't / weren't."
+   },
+   {
+    "point": "did للسؤال في الماضي",
+    "explain_ar": "Did he play football? — Yes, he did. / No, he didn't. بعد did الفعل بلا ed."
+   },
+   {
+    "point": "in the morning / afternoon / evening",
+    "explain_ar": "in the morning، in the afternoon، in the evening — و at night."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Wednesday: In the morning, I was at school. In the afternoon, I played football with Ahmed and Ali. In the evening, I was at home. I watched TV.",
+    "ar_ly": "الأربعا: في الصباح كنت في المدرسة. بعد الظهر لعبت كورة مع أحمد وعلي. في العشية كنت في الدار وشفت التلفزة.",
+    "label_ar": "نص مطبوع في الكتاب (ص54)"
+   },
+   {
+    "en": "Thursday: In the morning, I was at the doctor's. In the afternoon, I was at home. I talked to my friends on the telephone. In the evening, I was at home. I played computer games with my brother.",
+    "ar_ly": "الخميس: في الصباح كنت عند الطبيب. بعد الظهر كنت في الدار وحكيت مع صحابي في التلفون. في الليل كنت في الدار ولعبت ألعاب كمبيوتر مع خويا.",
+    "label_ar": "نص مطبوع في الكتاب (ص54)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 54,
+    "instruction": "Read Omar's diary.",
+    "answers_ar": "مذكّرة يومين: الأربعا (مدرسة → كورة → دار وتلفزة) والخميس (طبيب → دار وتلفون → دار وألعاب كمبيوتر).",
+    "audio_needed": false,
+    "why_ar": "مذكرة عمر: الأربعا مدرسة وكورة وتلفزة، والخميس طبيب وتلفون وألعاب. علاش نقراها بالترتيب؟ لأن المذكرة مكتوبة بالوقت، والوقت هو اللي يحدد الجواب."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 54,
+    "instruction": "Ask and answer questions about Omar on Wednesday.",
+    "answers": [
+     {
+      "n": "Was Omar at school on Wednesday morning?",
+      "answer": "Yes, he was.",
+      "why_ar": "المذكّرة: «In the morning, I was at school»."
+     },
+     {
+      "n": "Was he at home in the afternoon?",
+      "answer": "No, he wasn't.",
+      "why_ar": "بعد الظهر كان يلعب كورة، مش في الدار."
+     },
+     {
+      "n": "Did he play football?",
+      "answer": "Yes, he did.",
+      "why_ar": "«I played football with Ahmed and Ali»."
+     },
+     {
+      "n": "Was Omar at home in the evening?",
+      "answer": "Yes, he was.",
+      "why_ar": "«In the evening, I was at home»."
+     }
+    ],
+    "why_ar": "أسئلة على الأربعا: Was Omar at school? — Yes, he was. وDid he play football? — Yes, he did. علاش was مرة وdid مرة؟ لأن was للسؤال عن المكان والحالة، وdid للسؤال عن الفعل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 54,
+    "instruction": "Now ask and answer questions about Thursday.",
+    "answers": [
+     {
+      "n": "Was Omar at the doctor's in the morning?",
+      "answer": "Yes, he was.",
+      "why_ar": "«In the morning, I was at the doctor's»."
+     },
+     {
+      "n": "Was he at home in the afternoon?",
+      "answer": "Yes, he was.",
+      "why_ar": "«In the afternoon, I was at home»."
+     },
+     {
+      "n": "Did he watch TV?",
+      "answer": "No, he didn't.",
+      "why_ar": "الخميس سمع تلفون ولعب ألعاب كمبيوتر، ما شافش تلفزة."
+     },
+     {
+      "n": "Did he play computer games?",
+      "answer": "Yes, he did.",
+      "why_ar": "«I played computer games with my brother»."
+     }
+    ],
+    "why_ar": "نفس الأسئلة على الخميس: Was he at the doctor's? — Yes, he was. وDid he watch TV? — No, he didn't. علاش didn't؟ لأن الجواب منفي، والنفي في الماضي بـ didn't + الفعل المجرد."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "50-51",
+    "lesson_code": "7.2",
+    "instruction": "Correct these sentences about Omar. (1–3 ص50، 4–6 ص51)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Omar was at school on Wednesday morning.",
+      "why_ar": "مش في الدار — «I was at school»."
+     },
+     {
+      "n": 2,
+      "answer": "Ahmed and Ali played football in the afternoon.",
+      "why_ar": "كورة مش باسكت."
+     },
+     {
+      "n": 3,
+      "answer": "Omar was at home in the evening.",
+      "why_ar": "«In the evening, I was at home» — مش في الجامع."
+     },
+     {
+      "n": 4,
+      "answer": "Omar was at the doctor's on Thursday morning.",
+      "why_ar": "الخميس الصباح عند الطبيب."
+     },
+     {
+      "n": 5,
+      "answer": "He talked to his friends on the telephone in the afternoon.",
+      "why_ar": "ما لعبش كورة الخميس."
+     },
+     {
+      "n": 6,
+      "answer": "He played computer games with his brother in the evening.",
+      "why_ar": "ما شافش تلفزة الخميس."
+     }
+    ],
+    "why_ar": "نصححو الجمل من المذكرة: Omar كان في المدرسة، وأحمد وعلي هوما اللي لعبو الكورة. علاش؟ لأن التصحيح يجي من المذكرة، وكل جملة غلط فيها اسم ولا وقت غلط."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 51,
+    "lesson_code": "7.2",
+    "instruction": "Put the words in the correct order to make questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Were you at home last Friday?",
+      "why_ar": "Were + you + at home + last Friday?"
+     },
+     {
+      "n": 2,
+      "answer": "Did you go to the mall on Thursday?",
+      "why_ar": "Did + you + go + to the mall + on Thursday?"
+     }
+    ],
+    "why_ar": "نرتبو الكلمات باش نصنعو سؤال: Were you at home last Friday? علاش Were أول؟ لأن سؤال be في الماضي يبدا بـ was/were وبعدها الفاعل. وDid you go…? نفس الشي مع did."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 51,
+    "lesson_code": "7.2",
+    "instruction": "Write a question for your partner to answer. (Did …)",
+    "answers_ar": "سؤال حر يبدا بـ Did: Did you watch TV last night? / Did you play football yesterday?",
+    "why_ar": "نسألو صاحبنا سؤال بـ Did: Did you watch TV last night? علاش Did؟ لأنها تسأل على حاجة صارت في الماضي، والفعل بعدها مجرد."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l2-img1",
+    "path": "prep1/u7/images/prep1-u7-l2-cb-a.jpg",
+    "caption_ar": "مذكّرة عمر — الأربعا والخميس (كتاب الحصة ص54)",
+    "w": 800,
+    "h": 566,
+    "bytes": 59892
+   },
+   {
+    "id": "prep1-u7-l2-img2",
+    "path": "prep1/u7/images/prep1-u7-l2-cb-bc.jpg",
+    "caption_ar": "تمرين B و C + صندوق Look! present/past (كتاب الحصة ص54)",
+    "w": 800,
+    "h": 596,
+    "bytes": 57525
+   },
+   {
+    "id": "prep1-u7-l2-img3",
+    "path": "prep1/u7/images/prep1-u7-l2-wb-a1.jpg",
+    "caption_ar": "تمرين A — بنود 1–3 (كتاب الواجب ص50)",
+    "w": 800,
+    "h": 692,
+    "bytes": 36140
+   },
+   {
+    "id": "prep1-u7-l2-img4",
+    "path": "prep1/u7/images/prep1-u7-l2-wb-a2.jpg",
+    "caption_ar": "تمرين A — بنود 4–6 (كتاب الواجب ص51)",
+    "w": 800,
+    "h": 559,
+    "bytes": 25414
+   },
+   {
+    "id": "prep1-u7-l2-img5",
+    "path": "prep1/u7/images/prep1-u7-l2-wb-bc.jpg",
+    "caption_ar": "تمرين B و C — رتّب السؤال (كتاب الواجب ص51)",
+    "w": 800,
+    "h": 621,
+    "bytes": 33858
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ Omar at school on Wednesday morning?",
+    "options": [
+     "Was",
+     "Did",
+     "Is"
+    ],
+    "answer": "Was",
+    "why_ar": "السؤال على الوجود بـ Was."
+   },
+   {
+    "q_en": "Did he play football? — Yes, he ___ .",
+    "options": [
+     "did",
+     "was",
+     "does"
+    ],
+    "answer": "did",
+    "why_ar": "سؤال did → جواب did."
+   },
+   {
+    "q_en": "I was ___ the doctor's.",
+    "options": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": "at",
+    "why_ar": "at the doctor's."
+   },
+   {
+    "q_en": "He ___ computer games in the evening.",
+    "options": [
+     "played",
+     "play",
+     "plays"
+    ],
+    "answer": "played",
+    "why_ar": "الماضي."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.2 ما فيهاش تمرين سماع — كله محلول من المذكّرة المطبوعة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص54 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص50–51؛ التصحيح مقارنة حرفية بالمذكّرة."
+  ]
+ }
+}

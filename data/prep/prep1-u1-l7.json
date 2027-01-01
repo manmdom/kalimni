@@ -1,0 +1,297 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.7 (Can you ride a bike?). المصدر: كتاب الحصة ص11، وكتاب الواجب ص10. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l7",
+  "order": 7,
+  "code": "1.7",
+  "title_en": "Can you ride a bike?",
+  "title_ar": "تقدر تركب بسكليتة؟ — can و can't",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 11,
+    "pdf_page": 13
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 10,
+    "pdf_page": 10
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم 10 مهارات: swim, ride a bike, make cakes, drive a car, fly, paint pictures, play tennis, sing a song, speak English, read and write English",
+   "يستعمل can للإمكانية و can't لعدم الإمكانية، بلا s وبلا to",
+   "يسأل Can you…? ويجاوب Yes, I can / No, I can't",
+   "يوصف مهارات شخص آخر: He can drive. She can't ride a bike."
+  ],
+  "vocabulary": [
+   {
+    "en": "swim",
+    "ar_ly": "يعوم",
+    "ipa": "/swɪm/",
+    "example": "It can swim.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ride a bike",
+    "ar_ly": "يركب بسكليتة",
+    "ipa": "/raɪd ə baɪk/",
+    "example": "Can you ride a bike?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "make cakes",
+    "ar_ly": "يدير كيك",
+    "ipa": "/meɪk keɪks/",
+    "example": "She can make cakes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drive a car",
+    "ar_ly": "يسوق كرهبة",
+    "ipa": "/draɪv ə kɑː(r)/",
+    "example": "He can drive a car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "paint pictures",
+    "ar_ly": "يرسم صور",
+    "ipa": "/peɪnt ˈpɪktʃəz/",
+    "example": "She can paint pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sing a song",
+    "ar_ly": "يغني أغنية",
+    "ipa": "/sɪŋ ə sɒŋ/",
+    "example": "They can sing a song.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "speak English",
+    "ar_ly": "يتكلم إنجليزي",
+    "ipa": "/spiːk ˈɪŋɡlɪʃ/",
+    "example": "I can speak English.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "can't",
+    "ar_ly": "ما يقدرش",
+    "ipa": "/kɑːnt/",
+    "example": "He can't ride a horse.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "can / can't + فعل بلا to وبلا s",
+    "explain_ar": "نقولو He can drive، مش He cans drive ولا He can to drive. والنفي can't: She can't swim."
+   },
+   {
+    "point": "Can you…? — Yes, I can. / No, I can't.",
+    "explain_ar": "السؤال يبدا بـ Can، والجواب القصير Yes, I can ولا No, I can't."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The ten pictures: swim, ride a bike, make cakes, drive a car, fly, paint pictures, play tennis, sing a song, speak English, read and write English.",
+    "ar_ly": "الصور العشرة: يعوم، يركب بسكليتة، يدير كيك، يسوق كرهبة، يطير، يرسم، يلعب تنس، يغني، يتكلم إنجليزي، يقرا ويكتب إنجليزي.",
+    "label_ar": "نص مطبوع في الكتاب (كلمات تحت الصور)"
+   },
+   {
+    "en": "Look! He can drive. She can paint. It can swim. He can't ride a bike.",
+    "ar_ly": "شوف! هو يقدر يسوق. هي تقدر ترسم. هو (الحيوان) يقدر يعوم. هو ما يقدرش يركب بسكليتة.",
+    "label_ar": "صندوق Look! المطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 11,
+    "instruction": "Look at the pictures and read the words.",
+    "answers_ar": "1 swim — 2 ride a bike — 3 make cakes — 4 drive a car — 5 fly — 6 paint pictures — 7 play tennis — 8 sing a song — 9 speak English — 10 read and write English.",
+    "audio_needed": true,
+    "why_ar": "كلمة can معناها «يقدر». وبعدها الفعل يجي مجرد: can swim، can ride، can drive. علاش بلا to وبلا ing؟ لأن can فعل مساعد، واللي بعدها يجي زي ما هو. وعلاش can ما تاخذش s مع he؟ لأنها ما تتبدّلش أبداً."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 11,
+    "instruction": "What can they do? Listen to the sentences.",
+    "answers_ar": "صندوق Look! يوضح القاعدة: He can drive. / She can paint. / It can swim. / He can't ride a bike. الجمل المسموعة نفسها ما هي مطبوعة، فالجواب الكامل يحتاج الصوت.",
+    "audio_needed": true,
+    "why_ar": "can = يقدر، can't = ما يقدرش، وصندوق Look! في الصفحة يوريك الجمل. علاش ما كملناش الجواب؟ لأن الجمل مسموعة مش مطبوعة، والصوت مش معانا."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 11,
+    "instruction": "Make more sentences about the pictures. Use can or can't.",
+    "answers_ar": "نموذج: He can swim. / She can make cakes. / He can drive a car. / A bird can fly. / She can paint pictures. / They can play tennis. / He can sing a song. / He can speak English. / She can read and write English. — والنفي: He can't fly. / She can't drive a car.",
+    "audio_needed": false,
+    "why_ar": "نصنعو جمل من الصور بنفس القاعدة: الفاعل + can + الفعل المجرد، والنفي can't + الفعل. علاش نقولو He can't fly؟ لأن الصورة هي الدليل: الولد ما عندوش جناحات."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 11,
+    "instruction": "Ask and answer. Can you…? — Yes, I can. / No, I can't.",
+    "answers_ar": "تمرين كلام: Can you ride a bike? — Yes, I can. / Can you drive a car? — No, I can't.",
+    "audio_needed": false,
+    "why_ar": "سؤال Can you…? جوابه Yes, I can. ولا No, I can't. علاش ما نقولوش Yes, I do؟ لأن السؤال بدا بـ can، فالجواب يتبع can."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 10,
+    "lesson_code": "1.7",
+    "instruction": "Write the numbers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "sing = 7",
+      "why_ar": "الصورة 7: شخصين يغنّيو."
+     },
+     {
+      "n": 2,
+      "answer": "play tennis = 5",
+      "why_ar": "الصورة 5: ملعب تنس."
+     },
+     {
+      "n": 3,
+      "answer": "ride a bike = 2",
+      "why_ar": "الصورة 2: ولد يركب بسكليتة."
+     },
+     {
+      "n": 4,
+      "answer": "drive a car = 8",
+      "why_ar": "الصورة 8: واحد يسوق."
+     },
+     {
+      "n": 5,
+      "answer": "make a cake = 4",
+      "why_ar": "الصورة 4: وحدة تدير كيك. ملاحظة: كتاب الواجب يطبعها «make a cake» (مفرد) وكتاب الحصة يطبعها «make cakes» (جمع) — نكتبها زي ما هي مطبوعة في كل كتاب."
+     },
+     {
+      "n": 6,
+      "answer": "speak Arabic = 3",
+      "why_ar": "الصورة 3: واحد يتكلم (بالونة كلام)."
+     },
+     {
+      "n": 7,
+      "answer": "swim = 1",
+      "why_ar": "الصورة 1: زوز في المسبح."
+     },
+     {
+      "n": 8,
+      "answer": "fly = 6",
+      "why_ar": "الصورة 6: طير يطير."
+     }
+    ],
+    "why_ar": "نكتب رقم الصورة اللي تعني الكلمة. علاش نبداو من الصورة؟ لأن الكلمات تحت بلا أرقام، والصور هي المرقّمة. وملاحظة: الواجب يكتب make a cake (مفرد) والحصة تكتب make cakes (جمع) — نكتبها زي ما هي في كل كتاب.",
+    "verify_note_ar": "الصور مقروءة من الصفحة بدقة 300dpi (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 10,
+    "lesson_code": "1.7",
+    "instruction": "Listen and tick the things that Jack can do.",
+    "answers_ar": "ما ينحلش من الصفحة: التمرين كله سماع (tick على اللي يقدر يديره جاك). ما عندناش التسجيل في المصدر، فما نعطيوش تخمين — يحتاج الصوت الأصلي.",
+    "audio_needed": true,
+    "verified": false,
+    "why_ar": "هذا تمرين سماع: نسمع جاك ونعلّمو على اللي يقدر يديره. علاش ما نجاوبوش؟ لأننا ما سمعناش، والتخمين يغلّط الطالب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l7-img1",
+    "path": "prep1/u1/images/prep1-u1-l7-cb-a.jpg",
+    "caption_ar": "المهارات العشرة بالصور + Look! (can / can’t) وC وD (كتاب الحصة ص11)",
+    "w": 800,
+    "h": 1187,
+    "bytes": 125174
+   },
+   {
+    "id": "prep1-u1-l7-img2",
+    "path": "prep1/u1/images/prep1-u1-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — اكتب أرقام الصور (كتاب الواجب ص10)",
+    "w": 800,
+    "h": 759,
+    "bytes": 89809
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "He ___ drive a car.",
+    "options": [
+     "can",
+     "cans",
+     "can to"
+    ],
+    "answer": "can",
+    "why_ar": "can ما تاخذش s وما تجيش معاها to."
+   },
+   {
+    "q_en": "___ you ride a bike? — Yes, I can.",
+    "options": [
+     "Can",
+     "Do",
+     "Are"
+    ],
+    "answer": "Can",
+    "why_ar": "السؤال على القدرة يبدا بـ Can."
+   },
+   {
+    "q_en": "She ___ swim. (النفي)",
+    "options": [
+     "can't",
+     "not can",
+     "doesn't can"
+    ],
+    "answer": "can't",
+    "why_ar": "النفي = can't مباشرة قبل الفعل."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers B (Listen and tick the things that Jack can do) — تمرين سماع كامل، ما عندناش التسجيل في المصدر، فالحل موقوف على الصوت.",
+    "course_book_answers B — الجمل المسموعة نفسها ما هي مطبوعة في الصفحة، فالحل الكامل يحتاج الصوت. صندوق Look! مطبوع ومقروء."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني — مع تعليم إن تمرين الواجب B (السماع) ما ينحلش بلا الصوت."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

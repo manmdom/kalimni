@@ -1,0 +1,309 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.5 (On holiday in Italy). المصدر: كتاب الحصة ص65، وكتاب الواجب ص62. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   64
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l5",
+  "order": 5,
+  "code": "8.5",
+  "title_en": "On holiday in Italy",
+  "title_ar": "في إجازة في إيطاليا — lots of و too much",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 65,
+    "pdf_page": 67
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 62,
+    "pdf_page": 62
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا حوار جاك مع بوه على التلفون ويفهم وين هو وشنو الجو",
+   "يفهم الصفات: lucky, delicious, healthy, fantastic, horrible",
+   "يستعمل lots of و too many و too much",
+   "يصحّح الجمل الغلط من النص"
+  ],
+  "vocabulary": [
+   {
+    "en": "holiday",
+    "ar_ly": "إجازة",
+    "ipa": "/ˈhɒlədeɪ/",
+    "example": "Jack is on holiday in Italy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beach",
+    "ar_ly": "شاطئ",
+    "ipa": "/biːtʃ/",
+    "example": "They are at the beach.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sunny",
+    "ar_ly": "مشمس",
+    "ipa": "/ˈsʌni/",
+    "example": "It's hot and sunny.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "raining",
+    "ar_ly": "تشتّي",
+    "ipa": "/ˈreɪnɪŋ/",
+    "example": "In England it's raining.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "delicious",
+    "ar_ly": "بنين",
+    "ipa": "/dɪˈlɪʃəs/",
+    "example": "The ice-cream is delicious.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "horrible",
+    "ar_ly": "كريه / خايب",
+    "ipa": "/ˈhɒrəbl/",
+    "example": "The weather in England is horrible.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "healthy",
+    "ar_ly": "صحّي",
+    "ipa": "/ˈhelθi/",
+    "example": "Eat lots of healthy fruit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fantastic",
+    "ar_ly": "رهيب (بمعنى حلو)",
+    "ipa": "/fænˈtæstɪk/",
+    "example": "The ice-cream is fantastic.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lucky",
+    "ar_ly": "محظوظ",
+    "ipa": "/ˈlʌki/",
+    "example": "You're lucky!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lots of",
+    "ar_ly": "كثير من",
+    "ipa": "/lɒts əv/",
+    "example": "There are lots of cafés.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "lots of",
+    "explain_ar": "lots of = كثير: lots of fruit، lots of oranges، lots of cafés. تنفع للمعدود وغير المعدود."
+   },
+   {
+    "point": "too many",
+    "explain_ar": "too many + جمع معدود: too many cakes، too many sweets."
+   },
+   {
+    "point": "too much",
+    "explain_ar": "too much + غير معدود: too much homework، too much ice-cream."
+   },
+   {
+    "point": "الصفة قبل الاسم",
+    "explain_ar": "healthy fruit، delicious ice-cream، horrible weather."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Jack is on holiday in Italy with his school. He's talking to his father.",
+    "ar_ly": "جاك في إجازة في إيطاليا مع مدرستو، وهو يهدر مع بوه على التلفون.",
+    "label_ar": "من نص الدرس (ص65)"
+   },
+   {
+    "en": "It's hot and sunny here, but in England it's raining and cold.",
+    "ar_ly": "الجو هنا حارّ ومشمس، بس في إنجلترا تشتّي وبارد.",
+    "label_ar": "من نص الدرس (ص65)"
+   },
+   {
+    "en": "Don't eat too much ice-cream. Eat lots of healthy fruit and salad.",
+    "ar_ly": "ما تاكلش آيس كريم هلبا. كل فاكهة وسلطة صحّية هلبا.",
+    "label_ar": "كلام الأب (ص65)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 65,
+    "instruction": "Read and listen.",
+    "answers_ar": "النص: جاك في إجازة في إيطاليا مع مدرستو · يهدر مع بوه · الجو حارّ ومشمس · إنجلترا الجو فيها خايب وتشتّي وباردة · في إيطاليا مقاهي هلبا والآيس كريم بنين · الأب ينصحو: ما تاكلش آيس كريم هلبا، كل فاكهة وسلطة · البرتقال في إيطاليا بنين هلبا.",
+    "why_ar": "النص: جاك في إيطاليا، الجو حارّ ومشمس، وإنجلترا تشتّي وباردة. علاش نقرا؟ لأن الأسئلة الجاية على النص، والنص هو الدليل.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 65,
+    "instruction": "Find these words in the text. What do you think they mean?",
+    "answers_ar": "الكلمات الخمسة كلها موجودة في النص، ومعانيها: lucky = محظوظ · delicious = بنين · healthy = صحّي · fantastic = رهيب/ممتاز · horrible = خايب.",
+    "why_ar": "الكلمات الخمسة: lucky (محظوظ)، delicious (بنين)، healthy (صحّي)، fantastic (ممتاز)، horrible (خايب). علاش نتعلموهم؟ لأنها صفات تتكرر في وصف الأكل والإجازة.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 62,
+    "lesson_code": "8.5",
+    "instruction": "Read and write True or False.",
+    "answers_ar": "1 Jack is at home in England. — False · 2 It's hot and sunny in Italy. — True · 3 It's raining in Italy. — False · 4 The ice-cream is very good. — True.",
+    "why_ar": "T/F على نص جاك: نرجعو للنص. علاش؟ لأن جاك في إيطاليا مو إنجلترا، والنص هو اللي يقول.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 62,
+    "lesson_code": "8.5",
+    "instruction": "Correct the false sentences.",
+    "answers_ar": "1 Jack is on holiday in Italy. · 3 In England it's raining and cold.",
+    "why_ar": "نصححو الجمل الغلط: Jack is on holiday in Italy. علاش؟ لأن التصحيح يجي من النص، ونبدّلو الغلط بس.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 62,
+    "lesson_code": "8.5",
+    "instruction": "Choose the best words.",
+    "answers_ar": "1 lucky · 2 horrible · 3 good · 4 delicious.",
+    "why_ar": "نختارو الكلمة الصح: lucky، horrible، delicious. علاش؟ لأن كل جملة توصف حاجة، والصفة لازم تناسبها.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l5-img1",
+    "path": "prep1/u8/images/prep1-u8-l5-cb-a.jpg",
+    "caption_ar": "تمرين A — جاك في إجازة في إيطاليا (كتاب الحصة ص65)",
+    "w": 800,
+    "h": 909,
+    "bytes": 106616
+   },
+   {
+    "id": "prep1-u8-l5-img2",
+    "path": "prep1/u8/images/prep1-u8-l5-cb-b.jpg",
+    "caption_ar": "تمرين B و Look! — lots of / too many / too much (كتاب الحصة ص65)",
+    "w": 800,
+    "h": 329,
+    "bytes": 40547
+   },
+   {
+    "id": "prep1-u8-l5-img3",
+    "path": "prep1/u8/images/prep1-u8-l5-wb-a.jpg",
+    "caption_ar": "تمرين A — صح أو خطأ (كتاب الواجب ص62)",
+    "w": 800,
+    "h": 411,
+    "bytes": 22346
+   },
+   {
+    "id": "prep1-u8-l5-img4",
+    "path": "prep1/u8/images/prep1-u8-l5-wb-b.jpg",
+    "caption_ar": "تمرين B — صحّح الجمل الغلط (كتاب الواجب ص62)",
+    "w": 800,
+    "h": 440,
+    "bytes": 21050
+   },
+   {
+    "id": "prep1-u8-l5-img5",
+    "path": "prep1/u8/images/prep1-u8-l5-wb-c.jpg",
+    "caption_ar": "تمرين C — اختار الكلمة الصح (كتاب الواجب ص62)",
+    "w": 800,
+    "h": 525,
+    "bytes": 32700
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص مقروء (حوار جاك وبوه على التلفون). الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "There are ___ cafés in Italy.",
+    "options": [
+     "lots of",
+     "much",
+     "any"
+    ],
+    "answer": "lots of",
+    "why_ar": "lots of مع الجمع المعدود."
+   },
+   {
+    "q_en": "Don't eat ___ sweets.",
+    "options": [
+     "too much",
+     "too many",
+     "much"
+    ],
+    "answer": "too many",
+    "why_ar": "sweets جمع معدود، فمعاها too many."
+   },
+   {
+    "q_en": "Don't eat ___ ice-cream.",
+    "options": [
+     "too many",
+     "too much",
+     "many"
+    ],
+    "answer": "too much",
+    "why_ar": "ice-cream غير معدود، فمعاه too much."
+   },
+   {
+    "q_en": "The opposite of delicious is ___",
+    "options": [
+     "horrible",
+     "lucky",
+     "healthy"
+    ],
+    "answer": "horrible",
+    "why_ar": "delicious بنين، وعكسها horrible خايب."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.5 — النص كامل من ص65 كصورة؛ أي كلمة ما باناش نكتبوها «غير واضح في المصدر»."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص65 كصورة (1 يناير 2027).",
+   "workbook_answers — ص62."
+  ]
+ }
+}

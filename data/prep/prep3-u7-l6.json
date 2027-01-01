@@ -1,0 +1,547 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس السادس في الوحدة 7: حكاية عايلة كارتر بالصور، ترتيب الجُمل، سماع 47 على التبذير، المثل Waste not want not، والنصيحة القوية، مع واجب صفحة 83.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l6",
+  "order": 6,
+  "code": "7.6",
+  "title_en": "Throwing Things Away",
+  "title_ar": "نرميو الحوايج",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "88-89",
+    "pdf_page": "89-90"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "83",
+    "pdf_page": "84"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (88 و89) وصفحة وحدة في الواجب (83). مفتاح الأجوبة ونصوص السماع 47 و46 و47 في كتاب المعلّم ص142–144."
+  },
+  "objectives_ar": [
+   "يحكي حكاية من صور مرتّبة ويستعمل زمن الماضي",
+   "يرتّب جُمل مخلوطة في حكاية منطقية بالدليل من الصور والسماع",
+   "يتوقّع نهاية الحكاية ويقارن توقّعو بالنهاية الأصلية",
+   "يفهم معنى waste وwasteful ويعبّر على التبذير في الميّة والنور والماكلة",
+   "يعطي نصيحة قوية بـ Don't + فعل",
+   "يقارن المثل الإنجليزي بمثل ليبي ويعبّر على عاداتو"
+  ],
+  "vocabulary": [
+   {
+    "en": "collect",
+    "ar_ly": "يجمع، ياخذ (باش يتجمّع)",
+    "ipa": "/kəˈlekt/",
+    "example": "The men came to collect the rubbish next morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "throw away",
+    "ar_ly": "يرمي، يتخلّص من",
+    "ipa": "/θrəʊ əˈweɪ/",
+    "example": "Why do you throw away things when there is nothing wrong with them?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "workman",
+    "ar_ly": "عامل",
+    "ipa": "/ˈwɜːkmən/",
+    "example": "A workman was working at the rubbish tip.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "truck",
+    "ar_ly": "شاحنة، كاميون",
+    "ipa": "/trʌk/",
+    "example": "They drove the truck to the rubbish tip and emptied it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rubbish",
+    "ar_ly": "زبالة",
+    "ipa": "/ˈrʌbɪʃ/",
+    "example": "Some men came to collect the rubbish next morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rubbish tip",
+    "ar_ly": "مكبّ الزبالة",
+    "ipa": "/ˈrʌbɪʃ tɪp/",
+    "example": "A man who was working at the rubbish tip heard a sound.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "empty",
+    "ar_ly": "فارغ",
+    "ipa": "/ˈempti/",
+    "example": "They put the empty box outside to be collected.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "waste",
+    "ar_ly": "تبذير، يبذّر",
+    "ipa": "/weɪst/",
+    "example": "Waste not, want not!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wasteful",
+    "ar_ly": "مبذّر، مسرف",
+    "ipa": "/ˈweɪstfl/",
+    "example": "That's so wasteful, Tamara.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "switch off",
+    "ar_ly": "يطفي (النور، الجهاز)",
+    "ipa": "/swɪtʃ ɒf/",
+    "example": "You should switch most of them off.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plate",
+    "ar_ly": "صحن",
+    "ipa": "/pleɪt/",
+    "example": "Just look at all that food on your plate.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "honest",
+    "ar_ly": "صادق، أمين",
+    "ipa": "/ˈɒnɪst/",
+    "example": "Answer these questions. Be honest!",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأمر للنصيحة القوية: Don't + فعل",
+    "explain_ar": "وقتاش نعطيو نصيحة قوية، نستعملو الأمر: «Don't drop litter in the street!»، «Don't throw it out of your car!»، «Turn the tap off!»، «Switch the lights off!». كان الفعل إيجابي نبداو بيه مباشر، وكان منفي نبداو بـ Don't. (ص89)"
+   },
+   {
+    "point": "waste: فعل واسم وصفة",
+    "explain_ar": "نفس الكلمة تتبدّل وظيفتها: waste فعل (يبذّر): «You're wasting water»، waste اسم (تبذير): «Waste not, want not»، وwasteful صفة (مبذّر): «That's so wasteful». هذا يورّينا كيفاش الإنجليزية تبني الصفة بـ ful."
+   },
+   {
+    "point": "الأمر مع الأفعال المركّبة",
+    "explain_ar": "بعض الأفعال زوز كلمات: throw away، switch off. وقتاش نستعملوهم في الأمر، الكلمة الثانية تبقى مع الفعل: «Don't throw it away!»، «Switch it off!». الضمير it يجي في النص."
+   },
+   {
+    "point": "?What do you think",
+    "explain_ar": "وقتاش نسألو على راي، نبداو بـ What do you think: «What do you think happened next?»، «What do you think a careful person says?». الجواب يبدا بـ I think ولا In my opinion."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Telling a story from pictures.",
+    "ar_ly": "القصة في ص88 ثمان صور بلا كلام. نبداو من الصورة الأولى: عايلة كارتر شرات تلفزة جديدة وحطّت الكرتونة الفارغة برّا. بعدها القطّة حبّت تدخل من المطر، ما لقاتش الشبّاك محلول، دخلت للكرتونة. في الصباح جاء العمال ياخذو الزبالة وحطّو الكرتونة في الكاميون. في مكبّ الزبالة، عامل سمع «Miaow!»، حلّ الكرتونة، والقطّة هربت ورجعت لدارها.",
+    "label_ar": "حكاية الصور"
+   },
+   {
+    "en": "Putting the story in the right order.",
+    "ar_ly": "تمرين الواجب A يعطينا 11 جملة مخلوطة. نلقاو الترتيب من الصور ومن سماع 47: 1f، 2c، 3i، 4a، 5k، 6e، 7g، 8b، 9d، 10j، 11h. الجملة اللي فيها «the empty box outside» هي البداية، واللي فيها «ran inside» هي النهاية.",
+    "label_ar": "ترتيب الجمل"
+   },
+   {
+    "en": "Predicting what happened next.",
+    "ar_ly": "القصة في الصور توقف عند الصورة 8، لكن الحكاية في الكتاب تكمّل: القطّة رجعت للدار وقعدت برّا وتنادي «Miaow! Miaow!»، حد حلّلها الباب ودخلت. التوقّع موش غلط حتى كان مختلف، لكن لازم يكون منطقي مع الصور.",
+    "label_ar": "التوقّع"
+   },
+   {
+    "en": "Talking about waste.",
+    "ar_ly": "ص89 فيه ثلاث صور لناس تبذّر: بنت حطّت ماكلة أكثر من اللي تاكل، ولد يخلّي الميّة تجري وهو ينقّي سنانو، وولد يخلّي كل النور مولّع. الشخص الحريص يقول: «That's very wasteful! You could give it to someone else»، «Turn the tap off!»، «You're wasting electricity!».",
+    "label_ar": "التبذير"
+   },
+   {
+    "en": "Waste not, want not.",
+    "ar_ly": "المثل الإنجليزي «Waste not, want not» معناها: كان ما تبذّرش، ما تحتاجش. في ليبيا نقولو معنى قريب: اللي يبذّر يفتقر. الاستبيان في ص89 يسألك على عاداتك: الميّة، النور، الماكلة، والحوايج اللي ترميها وهي مليحة.",
+    "label_ar": "المثل والاستبيان"
+   },
+   {
+    "en": "Giving strong advice with Don't.",
+    "ar_ly": "تمرين G يورّينا ثلاث حالات رمي زبالة: من الكرهبة، في الحديقة، وعلى الشطّ. النصيحة القوية تبدأ بـ Don't: «Don't throw it out of your car!»، «Don't drop it in the park!»، «Don't leave it on the beach!». نستعملو Don't + فعل، بلا to وبلا s.",
+    "label_ar": "النصيحة القوية"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "88",
+    "audio_needed": false,
+    "instruction": "The Carter family bought a new TV. They put the empty box outside to be collected. Use the pictures to tell the story.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The Carter family bought a new TV and put the empty box outside. Later, their cat wanted to come inside because it was raining. Nobody opened the window, so it went into the box.",
+      "why_ar": "القصة تبدا: عايلة كارتر شرو تلفزة جديدة وحطّو الكرتونة الفاضية برّا باش ياخذوها."
+     },
+     {
+      "n": 2,
+      "answer": "When some men came to collect the rubbish next morning, they put the box into their truck and drove it to the rubbish tip.",
+      "why_ar": "الصباح جاء ناس ياخذو الزبالة، وحطّو الكرتونة في الكاميون ومشاو بيها للمزبلة."
+     },
+     {
+      "n": 3,
+      "answer": "A man at the rubbish tip heard 'Miaow! Miaow!', found the box, opened it, and the cat jumped out and ran away. Like all cats, it found its way home.",
+      "why_ar": "واحد يخدم في المزبلة سمع «Miaow! Miaow!»، حلّ الكرتونة، والقطة نقت وخرجت تجري."
+     }
+    ],
+    "verify_note_ar": "نصّ الحكاية مطبوع في كتاب المعلّم ص143 (سماع 46).",
+    "why_ar": "المطلوب: ترتّب حكاية القطة. الطريقة: نتبعو الأحداث: شراو التلفزة، الكرتونة، القطة، الزبالة، والرجوع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "88",
+    "audio_needed": false,
+    "instruction": "What do you think happened next?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: The cat reached the house and sat outside. It said 'Miaow! Miaow!' and somebody opened the door, and the cat ran inside.",
+      "why_ar": "توقّع النهاية: القطة رجعت للدار ووقفت برّا تعيّط، وحد حلّ ليها الباب فدخلت. النهاية مطبوعة في السماع 46.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "النهاية الرسمية في كتاب المعلّم ص143، والسؤال توقّع حرّ.",
+    "why_ar": "المطلوب: تتوقّع النهاية. الطريقة: نفكّرو شنو يصير للقطة، وبعدها نسمعو النهاية."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "88",
+    "audio_needed": false,
+    "instruction": "Now do Exercise A on page 83 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A on page 83.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص83. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص88.",
+    "why_ar": "التمرين يحوّل للواجب ص83."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "89",
+    "audio_needed": false,
+    "instruction": "Look at the pictures of people being wasteful then answer the questions. What reasons do you think they give? What do you think a careful person says to each of them?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Girl: I'm full. I took too much food. Careful person: That's very wasteful! You could give it to someone else.",
+      "why_ar": "البنت خذات أكل أكثر من اللي تحتاج: «I took too much food». واللي يعرف قيمة الأكل يقول: فكّر في الناس اللي جاعين."
+     },
+     {
+      "n": 2,
+      "answer": "Boy: I like the sound of the water! Careful person: Turn the tap off!",
+      "why_ar": "الولد يخلّي الما تجري وهو يفرشّي أسنانو: «Turn the tap off» و«Don't waste water»."
+     },
+     {
+      "n": 3,
+      "answer": "Boy: I like to have all my lights on! Careful person: You're wasting electricity!",
+      "why_ar": "الولد يحب النور كله مولّع: «Switch the lights off» لأن هذا تبذير."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص144.",
+    "why_ar": "المطلوب: تعطي نصيحة للتبذير في كل صورة. الطريقة: نقولو شنو الغلط وشنو الصح (turn the tap off، switch the lights off)."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "89",
+    "audio_needed": true,
+    "instruction": "Listen 47 and check your ideas. Then do Exercise B on page 83 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise B on page 83.",
+      "why_ar": "السماع 47 يأكّد الأفكار، وبعدها كمّل تمرين B في الواجب ص83."
+     }
+    ],
+    "verify_note_ar": "نصّ السماع 47 مطبوع في كتاب المعلّم ص144.",
+    "why_ar": "المطلوب: تسمع وتصحّح أفكارك، وبعدها الواجب ص83."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "89",
+    "audio_needed": false,
+    "instruction": "Study the English saying. Is there an Arabic saying like this? Waste not, want not! Now complete the questionnaire below in pairs. What does this tell you about your impact on global warming?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Yes, we have a saying with the same meaning: the person who wastes will be poor.",
+      "why_ar": "المثل الإنجليزي «Waste not, want not» يعني اللي ما يبذّرش ما يحتاجش. وفي العربي عندنا مثل بنفس المعنى.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: I always switch off the light, but sometimes I leave the water running when I brush my teeth, so I have to change that.",
+      "why_ar": "استبيان شخصي: تقول تدير ولا لا، والمهم تكون صادق. هذا مثال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين شخصي حرّ؛ كتاب المعلّم ص144 يقول التلاميذ يجاوبو بصدق (Be honest).",
+    "why_ar": "المطلوب: تفهم المثل وتقارنو بالعربي. الطريقة: المعنى هو اللي يهمّ، موش الكلمات."
+   },
+   {
+    "exercise": "G",
+    "printed_page": "89",
+    "audio_needed": false,
+    "instruction": "What strong advice would you give to these people? (1 throw out of your car, 2 drop in the park, 3 leave on the beach)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Don't throw it out of your car!",
+      "why_ar": "نصيحة قوية بالأمر المنفي: Don't throw it out of your car! الأمر يبدا بـDon't + الفعل."
+     },
+     {
+      "n": 2,
+      "answer": "Don't drop it in the park!",
+      "why_ar": "نفس النموذج: Don't drop it in the park!"
+     },
+     {
+      "n": 3,
+      "answer": "Don't leave it on the beach!",
+      "why_ar": "نفس النموذج: Don't leave it on the beach!"
+     }
+    ],
+    "verify_note_ar": "النموذج مطبوع في ص89 («Don't drop litter in the street!»)، والجُمل مبنية عليه بنفس الكلمات المعطاة في الصور.",
+    "why_ar": "المطلوب: تجاوب على استبيان على روحك. الطريقة: تكون صادق، وهذا مثال."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "83",
+    "lesson_code": "7.6",
+    "audio_needed": true,
+    "instruction": "Number the sentences in the correct order to tell the story of the journey on page 88 of your Course Book. Then listen and check your answers. (a-k)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "f Later, the Carters' cat wanted to come inside because it was raining.",
+      "why_ar": "f: بعد ما شراو التلفزة، القطة بغات تدخل من البرد والمطر، فدخلت للكرتونة."
+     },
+     {
+      "n": 2,
+      "answer": "c Nobody opened the window for the cat, so it went into the box.",
+      "why_ar": "c: حد ما حلّ ليها، فدخلت للكرتونة وحدها."
+     },
+     {
+      "n": 3,
+      "answer": "i When some men came to collect the rubbish next morning, they put the box into their truck.",
+      "why_ar": "i: الصباح جاء ناس ياخذو الزبالة وحطّو الكرتونة في الكاميون."
+     },
+     {
+      "n": 4,
+      "answer": "a They drove the truck to the rubbish tip and emptied it.",
+      "why_ar": "a: مشاو بيها للمزبلة وفرّغوها."
+     },
+     {
+      "n": 5,
+      "answer": "k A man who was working at the rubbish tip heard a sound: 'Miaow! Miaow!'",
+      "why_ar": "k: الراجل اللي في المزبلة سمع صوت."
+     },
+     {
+      "n": 6,
+      "answer": "e 'Puss! Where are you, puss?' he called.",
+      "why_ar": "e: نادا على القطة «Puss! Where are you?»."
+     },
+     {
+      "n": 7,
+      "answer": "g He found the box, opened it, and the cat jumped out.",
+      "why_ar": "g: لقى الكرتونة وحلّها، والقطة نقت وخرجت."
+     },
+     {
+      "n": 8,
+      "answer": "b It raced away.",
+      "why_ar": "b: جرت بعيد بسرعة (raced away)."
+     },
+     {
+      "n": 9,
+      "answer": "d Like all cats, it was able to find its way home.",
+      "why_ar": "d: زي كل القطاط، عرفت طريقها للدار."
+     },
+     {
+      "n": 10,
+      "answer": "j It reached the house and sat outside. 'Miaow! Miaow!'",
+      "why_ar": "j: وصلت للدار وقعدت برّا تعيّط."
+     },
+     {
+      "n": 11,
+      "answer": "h Somebody opened the door and the cat ran inside.",
+      "why_ar": "h: حد حلّ الباب، والقطة دخلت تجري."
+     }
+    ],
+    "verify_note_ar": "ترتيب السماع: الحكاية في كتاب الحصة هي سماع 46، وملاحظات تمرين B في واجب ص83 هي سماع 47 (الرقم المطبوع في الصفحة).",
+    "why_ar": "المطلوب: ترتّب جُمل الحكاية. الطريقة: نلقاو البداية، وبعدها كل جملة تكمل اللي قبلها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "83",
+    "lesson_code": "7.6",
+    "audio_needed": true,
+    "instruction": "Listen to Track 47 again and write notes. 1 What is Tamara's reason? 2 What is her father's advice? 3 What is James's reason? 4 What is his mother's advice? 5 What is Nasser's reason? 6 What is Kamal's advice?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "took too much food",
+      "why_ar": "السماع 47: البنت خذات أكل أكثر من اللازم."
+     },
+     {
+      "n": 2,
+      "answer": "think of hungry people",
+      "why_ar": "النصيحة: فكّر في الناس اللي جاعين."
+     },
+     {
+      "n": 3,
+      "answer": "brushing teeth / plenty of water",
+      "why_ar": "الولد يفرشّي أسنانو والما تجري: brushing teeth مع plenty of water."
+     },
+     {
+      "n": 4,
+      "answer": "turn tap off",
+      "why_ar": "النصيحة: سكّر الحنفية (turn tap off)."
+     },
+     {
+      "n": 5,
+      "answer": "lights look lovely",
+      "why_ar": "الولد يقول النور يبان زين، فالنصيحة: طفّيه (switch lights off)."
+     },
+     {
+      "n": 6,
+      "answer": "switch lights off",
+      "why_ar": "الملاحظة: switch lights off، لأن التبذير يضرّ بالعالم."
+     }
+    ],
+    "verify_note_ar": "الملاحظات مطبوعة في كتاب المعلّم ص144، ونصّ السماع 47 في نفس الصفحة.",
+    "why_ar": "المطلوب: تسمع وتكتب ملاحظات. الطريقة: شنو الغلط، وشنو النصيحة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l6-img1",
+    "path": "prep3/u7/images/prep3-u7-l6-img1.jpg",
+    "caption_ar": "صفحة 88 كاملة من كتاب الحصة: حكاية عايلة كارتر في ثمان صور، وتمرين B على النهاية",
+    "w": 800,
+    "h": 1076,
+    "bytes": 114836
+   },
+   {
+    "id": "prep3-u7-l6-img2",
+    "path": "prep3/u7/images/prep3-u7-l6-img2.jpg",
+    "caption_ar": "صفحة 89 كاملة من كتاب الحصة: صور التبذير D، المثل والاستبيان F، وتمرين النصيحة القوية G",
+    "w": 800,
+    "h": 1076,
+    "bytes": 102889
+   },
+   {
+    "id": "prep3-u7-l6-img3",
+    "path": "prep3/u7/images/prep3-u7-l6-img3.jpg",
+    "caption_ar": "صفحة 83 كاملة من كتاب الواجب: تمرين A ترتيب جُمل الحكاية (a–k) وتمرين B ملاحظات السماع 47",
+    "w": 800,
+    "h": 1076,
+    "bytes": 71962
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "88",
+   "note_ar": "نص القراية هو حكاية عايلة كارتر (سماع 46) المطبوعة في كتاب المعلّم ص143.",
+   "method_ar": "mp3 للحكاية (سماع 46) وmp3 لملاحظات تمرين B في واجب ص83 (سماع 47)، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "The Carter family bought a new TV. They put the empty box outside to be collected.",
+    "Later, the Carters' cat wanted to come inside because it was raining. Nobody opened the window for the cat, so it went into the box.",
+    "When some men came to collect the rubbish next morning, they put the box into their truck. They drove the truck to the rubbish tip and emptied it.",
+    "A man who was working at the rubbish tip heard a sound: 'Miaow! Miaow!' 'Puss! Where are you, puss?' he called. He found the box, opened it, and the cat jumped out. It raced away.",
+    "Like all cats, it was able to find its way home. It reached the house and sat outside. 'Miaow! Miaow!' Somebody opened the door and the cat ran inside."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Why did the cat go into the box?",
+    "options": [
+     "Nobody opened the window for it",
+     "It liked the box",
+     "The family put it there"
+    ],
+    "answer": "Nobody opened the window for it",
+    "why_ar": "كتاب المعلّم ص143."
+   },
+   {
+    "q_en": "Who heard the sound at the rubbish tip?",
+    "options": [
+     "a workman",
+     "the Carter family",
+     "the truck driver"
+    ],
+    "answer": "a workman",
+    "why_ar": "ص143: A man who was working at the rubbish tip heard a sound."
+   },
+   {
+    "q_en": "What does 'Waste not, want not' mean?",
+    "options": [
+     "if you do not waste, you will not need",
+     "you must buy more",
+     "water is expensive"
+    ],
+    "answer": "if you do not waste, you will not need",
+    "why_ar": "المثل في ص89."
+   },
+   {
+    "q_en": "What advice does the mother give James?",
+    "options": [
+     "Turn the tap off",
+     "Eat more food",
+     "Switch the lights on"
+    ],
+    "answer": "Turn the tap off",
+    "why_ar": "كتاب المعلّم ص144، ملاحظات 4."
+   },
+   {
+    "q_en": "How do we give strong advice?",
+    "options": [
+     "Don't + verb",
+     "You should + verb",
+     "Maybe + verb"
+    ],
+    "answer": "Don't + verb",
+    "why_ar": "تمرين G في ص89."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "مفتاح الدرس مطبوع في كتاب المعلّم ص142–144 وقابلناه كامل. تمرين الواجب B ملاحظات مكتوبة بلا جُمل كاملة، وهذا هو المطلوب في التمرين."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح ستة عناصر: حكاية الصور، ترتيب الجُمل، التوقّع، التبذير، المثل والاستبيان، والنصيحة القوية.",
+   "نصّ الحكاية الكامل من سماع 46 للصوت."
+  ]
+ }
+}

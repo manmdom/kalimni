@@ -1,0 +1,353 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.4 (Choosing a present). المصدر: كتاب الحصة ص[72, 73]، وكتاب الواجب ص69-70. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l4",
+  "order": 4,
+  "code": "9.4",
+  "title_en": "Choosing a present",
+  "title_ar": "نختارو هدية — How about …؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": [
+     72,
+     73
+    ],
+    "pdf_page": [
+     74,
+     75
+    ]
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "69-70",
+    "pdf_page": [
+     69,
+     70
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يسمّي الهدايا: doll, toys, box of paints, scarf, belt, book, chess game, notebook, sandals, jumper, socks",
+   "يقترح بـ How about …? ويرفض بسبب: It's too expensive. / He doesn't like painting.",
+   "يفرّق بين a و a pair of: a belt / a pair of socks / a pair of sandals",
+   "يوصف شنو في واجهة المحل وين مكان كل حاجة"
+  ],
+  "vocabulary": [
+   {
+    "en": "present",
+    "ar_ly": "هدية",
+    "ipa": "/ˈpreznt/",
+    "example": "I want to buy a present for my brother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "doll",
+    "ar_ly": "عروسة (لعبة)",
+    "ipa": "/dɒl/",
+    "example": "a doll for a baby sister",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "toys",
+    "ar_ly": "ألعاب",
+    "ipa": "/tɔɪz/",
+    "example": "Hala doesn't play with toys.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "a box of paints",
+    "ar_ly": "علبة ألوان",
+    "ipa": "/ə bɒks əv peɪnts/",
+    "example": "How about a box of paints?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "scarf",
+    "ar_ly": "شال / فولار",
+    "ipa": "/skɑːf/",
+    "example": "That scarf looks nice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "belt",
+    "ar_ly": "حزام",
+    "ipa": "/belt/",
+    "example": "How about a belt?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chess game",
+    "ar_ly": "لعبة شطرنج",
+    "ipa": "/tʃes ɡeɪm/",
+    "example": "a chess game in the window",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "notebook",
+    "ar_ly": "كنّاش",
+    "ipa": "/ˈnəʊtbʊk/",
+    "example": "a notebook and a pen",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sandals",
+    "ar_ly": "صندل",
+    "ipa": "/ˈsændlz/",
+    "example": "a pair of sandals",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "socks",
+    "ar_ly": "تقاشر",
+    "ipa": "/sɒks/",
+    "example": "a pair of socks",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "jumper",
+    "ar_ly": "بلوفر",
+    "ipa": "/ˈdʒʌmpə/",
+    "example": "a warm jumper",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "expensive",
+    "ar_ly": "غالي",
+    "ipa": "/ɪkˈspensɪv/",
+    "example": "It's too expensive.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "choose",
+    "ar_ly": "يختار",
+    "ipa": "/tʃuːz/",
+    "example": "What did you choose?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "How about …?",
+    "ar_ly": "شنو رايك في…؟",
+    "ipa": "/haʊ əˈbaʊt/",
+    "example": "How about a toy?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "How about …؟",
+    "explain_ar": "How about + اسم أو فعل بـing: How about a toy? How about buying a scarf? — اقتراح على شي معيّن."
+   },
+   {
+    "point": "a pair of",
+    "explain_ar": "الحوايج اللي تجي زوج: a pair of socks, a pair of sandals, a pair of shoes. وغيرها: a belt, a scarf, a jumper."
+   },
+   {
+    "point": "too + صفة",
+    "explain_ar": "too expensive = غالي بزّاف (أكثر من اللازم). too صفة قوية، مش مثل very."
+   },
+   {
+    "point": "doesn't like / doesn't play with",
+    "explain_ar": "مع he/she/it نستعملو doesn't والفعل بلا s: She doesn't like it. He doesn't play with toys."
+   }
+  ],
+  "explain": [
+   {
+    "en": "What shall I buy for Hala?",
+    "ar_ly": "شنو نشري لهالة؟",
+    "label_ar": "من الحوار (ص73)"
+   },
+   {
+    "en": "How about a toy? — Hala doesn't play with toys. She's thirteen.",
+    "ar_ly": "شنو رايك في لعبة؟ — هالة ما تلعبش باللعب. عمرها 13.",
+    "label_ar": "من الحوار (ص73)"
+   },
+   {
+    "en": "How about a belt? — No. It's too expensive.",
+    "ar_ly": "شنو رايك في حزام؟ — لا. غالي بزّاف.",
+    "label_ar": "من الحوار (ص73)"
+   },
+   {
+    "en": "How about a box of paints? — That's a good idea! She likes painting.",
+    "ar_ly": "شنو رايك في علبة ألوان؟ — فكرة مليحة! هي تحب الرسم.",
+    "label_ar": "من الحوار (ص73)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 72,
+    "instruction": "Talk about the pictures.",
+    "answers_ar": "الواجهة فيها ثلاث خزائن: 1 عروستين وكرة قدم وشطرنج وسيارة لعبة وكور بللور · 2 دفاتر وأقلام وألوان وكنّاشات · 3 قميص وبنطلون وحزام وشال وبلوفر وصندل وتقاشر.",
+    "why_ar": "الواجهة فيها ثلاث خزائن: لعب، قرطاسية، هدوم. علاش نقسمو؟ لأن كل خزانة فيها نوع، وهذا يعاونّا نختارو هدية.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 72,
+    "instruction": "Find these things.",
+    "answers_ar": "الحوايج في الصندوق: a doll (عروسة في الخزانة الأولى) · toys (اللعب في الخزانة الأولى) · a box of paints (علبة الألوان في الخزانة الوسطى) · a scarf (الشال في الخزانة الثالثة) · a belt (الحزام في الخزانة الثالثة) · a book (كتاب/كنّاش في الخزانة الوسطى) · a chess game (الشطرنج في الخزانة الأولى) · a notebook (كنّاش في الخزانة الوسطى) · sandals (الصندل في الخزانة الثالثة).",
+    "why_ar": "نلقاو الحوايج في الخزائن: a doll في الأولى، a box of paints في الوسطى، a scarf في الثالثة. علاش من الصورة؟ لأن كل حاجة في مكانها، والصورة هي الدليل.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 69,
+    "lesson_code": "9.4",
+    "instruction": "Label the pictures. Use the words in the box.",
+    "answers_ar": "1 game (لعبة شطرنج) · 2 belt · 3 scarf · 4 toy (سيارة لعبة) · 5 jumper · 6 a box of paints · 7 a pair of sandals · 8 a pair of socks.",
+    "why_ar": "نسمّيو الصور: game، belt، scarf، toy، jumper. علاش a pair of؟ لأن sandals وsocks زوز، فما نقولوش a sandal.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 69,
+    "lesson_code": "9.4",
+    "instruction": "Read and write the conversation. Use the sentences in the box.",
+    "answers_ar": "A: What shall I buy for my brother? · B: **How old is he?** · A: He's fourteen. · B: **How about a box of paints?** · A: No. He doesn't like painting. · B: **How about this belt?** · A: No. It's too expensive. · B: **How about a pair of socks?** · A: That's a good idea! He needs new socks.",
+    "why_ar": "نكمّلو الحوار بجمل من الصندوق: How old is he? — He's fourteen. علاش نسألو على العمر؟ لأن الهدية تتبع عمر الشخص — وهذا اللي باش نشوفوه في 9.5.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 70,
+    "lesson_code": "9.4",
+    "instruction": "Read the conversation with a partner.",
+    "answers_ar": "نفس حوار B كامل — قراية بصوت مع الزميل.",
+    "why_ar": "نقرا الحوار بصوت مع الزميل. علاش؟ لأن النبرة في السؤال والرفض تختلف، والقراية تثبّت.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l4-img1",
+    "path": "prep1/u9/images/prep1-u9-l4-cb-ab.jpg",
+    "caption_ar": "تمرين A و B — كلمات الهدايا وندوّروها في الواجهة (كتاب الحصة ص72)",
+    "w": 800,
+    "h": 1105,
+    "bytes": 101826
+   },
+   {
+    "id": "prep1-u9-l4-img2",
+    "path": "prep1/u9/images/prep1-u9-l4-cb-c.jpg",
+    "caption_ar": "صورة واجهة المحل: الهدايا (كتاب الحصة ص72)",
+    "w": 800,
+    "h": 1069,
+    "bytes": 90650
+   },
+   {
+    "id": "prep1-u9-l4-img3",
+    "path": "prep1/u9/images/prep1-u9-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — نكتبو أسماء الصور من الصندوق (كتاب الواجب ص69)",
+    "w": 800,
+    "h": 610,
+    "bytes": 41127
+   },
+   {
+    "id": "prep1-u9-l4-img4",
+    "path": "prep1/u9/images/prep1-u9-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — نكمّلو الحوار بجمل من الصندوق (كتاب الواجب ص69)",
+    "w": 800,
+    "h": 476,
+    "bytes": 31886
+   },
+   {
+    "id": "prep1-u9-l4-img5",
+    "path": "prep1/u9/images/prep1-u9-l4-wb-c.jpg",
+    "caption_ar": "تمرين B (البقية) و C — نقرا الحوار (كتاب الواجب ص70)",
+    "w": 800,
+    "h": 537,
+    "bytes": 22260
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص أو حوار مقروء. الصوت: قراءة واضحة بسرعة 0.95–1.0، ووقف قصير بين الجمل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "How about ___? — Good idea! He likes painting.",
+    "options": [
+     "a box of paints",
+     "a belt",
+     "a pair of socks"
+    ],
+    "answer": "a box of paints",
+    "why_ar": "السبب في الجواب: likes painting."
+   },
+   {
+    "q_en": "a ___ of socks",
+    "options": [
+     "pair",
+     "box",
+     "packet"
+    ],
+    "answer": "pair",
+    "why_ar": "التقاشر تجي زوج، فـ a pair of socks."
+   },
+   {
+    "q_en": "It's ___ expensive. I can't buy it.",
+    "options": [
+     "too",
+     "to",
+     "two"
+    ],
+    "answer": "too",
+    "why_ar": "too expensive = غالي بزّاف."
+   },
+   {
+    "q_en": "She ___ play with toys.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    "answer": "doesn't",
+    "why_ar": "مع she نستعملو doesn't والفعل بلا s."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.4 CB C — سماع بلا صوت رسمي؛ النص مطبوع كامل فالحل من النص.",
+    "9.4 CB D — تدريب حرّ بلا جواب ثابت.",
+    "9.4 WB A — الصور أبيض وأسود صغيرة؛ الأسماء انقروا من الصندوق وشكل الصورة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص72–73 كصورة (1 يناير 2027).",
+   "workbook_answers — ص69–70."
+  ]
+ }
+}

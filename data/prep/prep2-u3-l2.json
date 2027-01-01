@@ -1,0 +1,376 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.2 (Good Gwen and Lazy Len). المصدر: كتاب الحصة 33، وكتاب الواجب 30–31. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l2",
+  "order": 2,
+  "code": "3.2",
+  "title_en": "Good Gwen and Lazy Len",
+  "title_ar": "جوين الشاطرة ولين الكسلان",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 33,
+    "pdf_page": 34,
+    "page_range_ar": "33"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 30,
+    "pdf_page": 31,
+    "page_range_ar": "30–31"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا الحوار بين مستر وميسز آرتشر وولادهم جوين ولين ويفهم حق من اللي عمل شغلو",
+   "يسأل في المضارع التام: Have you washed…? ويجاوب بجواب قصير: Yes, I have. / No, I haven't.",
+   "يفرّق بين I've cooked (عملتها) و I haven't washed (مازلت ما عملتهاش)",
+   "يحكي على شغل الدار اللي عملو هو وأخوانه، ويطلب مصروفه على شغل خلّصو"
+  ],
+  "vocabulary": [
+   {
+    "en": "pocket money",
+    "ar_ly": "مصروف",
+    "ipa": "/ˈpɒkɪt ˈmʌni/",
+    "example": "Here's your pocket money.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bowl",
+    "ar_ly": "زبدية / صحفة",
+    "ipa": "/bəʊl/",
+    "example": "I've put them in a bowl.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vegetables",
+    "ar_ly": "خضرة",
+    "ipa": "/ˈvedʒtəblz/",
+    "example": "Have you washed the vegetables?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chicken",
+    "ar_ly": "دجاج / فروج",
+    "ipa": "/ˈtʃɪkɪn/",
+    "example": "I've cooked the chicken.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rice",
+    "ar_ly": "رز",
+    "ipa": "/raɪs/",
+    "example": "I've cooked the rice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lazy",
+    "ar_ly": "كسلان",
+    "ipa": "/ˈleɪzi/",
+    "example": "You're a lazy boy, Len.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tidy",
+    "ar_ly": "يرتّب",
+    "ipa": "/ˈtaɪdi/",
+    "example": "Have you tidied your room?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "water the garden",
+    "ar_ly": "يسقي الجنينة",
+    "ipa": "/ˈwɔːtə ðə ˈɡɑːdn/",
+    "example": "Have you watered the garden?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "daughter",
+    "ar_ly": "بنت (الولد)",
+    "ipa": "/ˈdɔːtə/",
+    "example": "Gwen is their daughter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "son",
+    "ar_ly": "ولد / ابن",
+    "ipa": "/sʌn/",
+    "example": "Len is their son.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "week",
+    "ar_ly": "أسبوع",
+    "ipa": "/wiːk/",
+    "example": "I haven't watched television all week!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "help",
+    "ar_ly": "يعاون",
+    "ipa": "/help/",
+    "example": "You haven't helped today.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "work",
+    "ar_ly": "شغل",
+    "ipa": "/wɜːk/",
+    "example": "They do some work in the house.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "what next",
+    "ar_ly": "وبعدها شنو؟",
+    "ipa": "/wɒt nekst/",
+    "example": "I've cooked the rice, Mummy. What next?",
+    "vocabulary_type": "phrase"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "السؤال في المضارع التام: Have / Has + الفاعل + التصريف الثالث؟",
+    "explain_ar": "Have you washed the vegetables? / Has Gwen cooked the chicken? نبداو بـ Have ولا Has، وبعدها الفاعل، وبعدها التصريف الثالث. مافيش do ولا did في السؤال."
+   },
+   {
+    "point": "الجواب القصير",
+    "explain_ar": "Yes, I have. / No, I haven't. — Yes, she has. / No, she hasn't. نرجعو نفس الفعل المساعد (have/has) في الجواب، وما نعيدوش الجملة كاملة."
+   },
+   {
+    "point": "الاختصارات: I've / hasn't / haven't",
+    "explain_ar": "I have = I've، she has = she's، has not = hasn't، have not = haven't. في الكلام العادي دايماً نستعملو الاختصار."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The Archers live in England. They have two children. Gwen is their daughter and Len is their son. Gwen is 15 years old and Len is 13. Mr and Mrs Archer have asked their children to do some work in the house.",
+    "ar_ly": "عايلة آرتشر ساكنة في إنجلترا، عندهم زوز ولاد: جوين بنتهم عمرها 15، ولين ولدهم عمره 13. الأب والأم طلبو من الولاد يعملو شوية شغل في الدار. have asked = طلبو (المضارع التام).",
+    "label_ar": "المقدمة ص33"
+   },
+   {
+    "en": "Gwen: I've cooked the rice, Mummy. What next? — Mrs Archer: Have you washed the vegetables? — Gwen: Yes, I have. And I've put them in a bowl. — Mrs Archer: Thank you, Gwen. — Gwen: And I've cooked the chicken. — Mrs Archer: Thank you, Gwen. You're a very good girl. Here's your pocket money. You can go to the shops.",
+    "ar_ly": "جوين: طبخت الرز يا أمي، وبعدها شنو؟ الأم: غسلتي الخضرة؟ جوين: اي، غسلتها وحطّيتها في الزبدية. الأم: يعطيك الصحة. جوين: وطبخت الدجاجة كذلك. الأم: يعطيك الصحة، انتي بنت شاطرة هلبا. خوذي مصروفك، روحي للسوق. وآخر سطر في الحوار: جوين: شكراً يا أمي (Thank you, Mummy). — لاحظ: put > put (نفس التصريف الثالث).",
+    "label_ar": "حوار جوين مع أمها ص33"
+   },
+   {
+    "en": "Mr Archer: Have you watered the garden, Len? — Len: No, I haven't. Sorry. — Mr Archer: Have you tidied your room? — Len: No, I haven't. — Mr Archer: Have you washed the car? — Len: No, I haven't. — Mr Archer: You're a lazy boy, Len. You haven't helped today. So, no television. — Len: Dad! I haven't watched television all week!",
+    "ar_ly": "الأب: سقيت الجنينة يا لين؟ لين: لا، ما سقيتهاش، سامحني. الأب: رتّبت غرفتك؟ لين: لا. الأب: غسلت السيارة؟ لين: لا. الأب: انت ولد كسلان، اليوم ما عاونتش، فمافيش تلفزيون. لين: يا بابا! أنا ما شفتش تلفزيون الأسبوع كله!",
+    "label_ar": "حوار لين مع أبوه ص33"
+   },
+   {
+    "en": "Asking about the completion of tasks: Has Gwen cooked the chicken? Yes, she has. / Have they washed the car? No, they haven't.",
+    "ar_ly": "القاعدة: السؤال يبدا بـ Has ولا Have + الفاعل + التصريف الثالث، والجواب القصير يرجع نفس الفعل المساعد. Has Gwen cooked…? > Yes, she has. / Have they washed…? > No, they haven't.",
+    "label_ar": "مربّع القاعدة ص33"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 33,
+    "audio_needed": true,
+    "instruction": "Listen and read. Answer the questions. (1 What can Gwen do? Why? 2 What can't Len do? Why?)",
+    "answers_ar": "1 جوين تقدر تروح للسوق (the shops) لأنها بنت شاطرة عملت شغلها: طبخت الرز والدجاجة وغسلت الخضرة — فأمها عطتها المصروف. 2 لين ما ينجمش يشوف تلفزيون لأنو كسلان وما عاونش: ما سقاش الجنينة، ما رتّبش غرفته، وما غسلش السيارة.",
+    "verify_note_ar": "الحل من كتاب المعلم ص58: 1 Gwen can go to the shops because she's a good girl. 2 Len can't watch television because he's a lazy boy. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "audio_track": 23,
+    "why_ar": "الجواب من النص: جوين عملت شغلها فأخذت المصروف، ولين ما عاونش فما شافش التلفزة. يعني كل نتيجة مربوطة بسبب قبلها، وهذي فكرة المضارع التام: العمل صار ونتيجتو باينة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 33,
+    "audio_needed": false,
+    "instruction": "Now read the conversation in Exercise A aloud.",
+    "answers_ar": "ما فيهاش حلول — قراءة بصوت عالي، ونتدرّبو على النغمة في السؤال والجواب القصير.",
+    "why_ar": "قراءة بصوت عالي: ندرّبو النغمة في السؤال والجواب القصير. ما فيه حل، والتقييم على النطق."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 33,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 30 and 31 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B محلولين تحت في workbook_answers على الصفحتين 30 و 31.",
+    "why_ar": "إحالة: تمرين A و B ص30–31، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 30,
+    "lesson_code": "3.2",
+    "audio_needed": false,
+    "instruction": "The people in the pictures have all done something. What is it?",
+    "why_ar": "من الصورة: شنو عملو؟ كل صورة توري نتيجة (المواعين مغسولة، والبازل كامل). والفعل في التصريف الثالث.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "done the washing-up",
+      "why_ar": "زوز حريم في مطبخ، وحدة تسأل وحدة — عملو الغسيل (المواعين)."
+     },
+     {
+      "n": 2,
+      "answer": "finished a puzzle",
+      "why_ar": "مالك وكامل قاعدين قدّام بازل (كلمة Malek and Kamel مكتوبة تحت الصورة)."
+     },
+     {
+      "n": 3,
+      "answer": "climbed a mountain",
+      "why_ar": "Jim Allan بجرابيله في الجبال — طلع جبل."
+     },
+     {
+      "n": 4,
+      "answer": "painted a gate",
+      "why_ar": "زوز رجال بصبغة وريشة قدّام بوابة حديد."
+     },
+     {
+      "n": 5,
+      "answer": "left her purse at home",
+      "why_ar": "إيمان (Iman) حاطة يدها على خدّها وتفكّر — نسات محفظتها في الدار."
+     },
+     {
+      "n": 6,
+      "answer": "played a computer game",
+      "why_ar": "زوز بنات قدّام الكمبيوتر ومكتوب GAME OVER."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص58–59."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 31,
+    "lesson_code": "3.2",
+    "audio_needed": false,
+    "instruction": "Now use your answers in Exercise A to write sentences.",
+    "why_ar": "تكتب جملة كاملة: الفاعل + have/has + التصريف الثالث. علاش have مع the two ladies؟ لأن الفاعل جمع.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The two ladies have done the washing up.",
+      "why_ar": "الفاعل جمع (the two ladies) فاستعملنا have."
+     },
+     {
+      "n": 2,
+      "answer": "Malek and Kamel have finished a puzzle.",
+      "why_ar": "زوز أسماء = جمع = have."
+     },
+     {
+      "n": 3,
+      "answer": "Jim Allan has climbed a mountain.",
+      "why_ar": "اسم واحد = has."
+     },
+     {
+      "n": 4,
+      "answer": "The two men have painted a gate.",
+      "why_ar": "جمع = have."
+     },
+     {
+      "n": 5,
+      "answer": "Iman has left her purse at home.",
+      "why_ar": "اسم واحد = has، و leave > left."
+     },
+     {
+      "n": 6,
+      "answer": "The two girls have played a computer game.",
+      "why_ar": "جمع = have."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص59."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l2-img1",
+    "path": "prep2/u3/images/prep2-u3-l2-cb-conversation.jpg",
+    "caption_ar": "حوار Good Gwen and Lazy Len كامل مع الصورتين (كتاب الحصة ص33)",
+    "w": 800,
+    "h": 708,
+    "bytes": 74658
+   },
+   {
+    "id": "prep2-u3-l2-img2",
+    "path": "prep2/u3/images/prep2-u3-l2-cb-grammar.jpg",
+    "caption_ar": "مربّع القاعدة: السؤال والجواب القصير في المضارع التام (ص33)",
+    "w": 800,
+    "h": 205,
+    "bytes": 15328
+   },
+   {
+    "id": "prep2-u3-l2-img3",
+    "path": "prep2/u3/images/prep2-u3-l2-wb-pictures.jpg",
+    "caption_ar": "تمارين A و B: ست صور نكتب شنو عملو الناس (كتاب الواجب ص30–31)",
+    "w": 800,
+    "h": 1000,
+    "bytes": 80067
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة (مقدمة عن عايلة آرتشر + حوارين، ص33) والمقطع الصوتي يقراه. الصوت ما تولّدش توا — الحقل جاهز للمرحلة الجاية المقطع الرسمي رقم 23. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Have you washed the vegetables? — ___",
+    "options": [
+     "Yes, I have.",
+     "Yes, I do.",
+     "Yes, I am."
+    ],
+    "answer": "Yes, I have.",
+    "why_ar": "السؤال بـ Have، فالجواب القصير يرجع have."
+   },
+   {
+    "q_en": "Why can't Len watch television?",
+    "options": [
+     "because he hasn't helped today",
+     "because he is ill",
+     "because it is broken"
+    ],
+    "answer": "because he hasn't helped today",
+    "why_ar": "أبوه قال: You haven't helped today. So, no television."
+   },
+   {
+    "q_en": "Gwen has ___ the rice.",
+    "options": [
+     "cooked",
+     "cook",
+     "cooking"
+    ],
+    "answer": "cooked",
+    "why_ar": "بعد has يجي التصريف الثالث: cooked."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

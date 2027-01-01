@@ -1,0 +1,570 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.4 (Aches and Pains). المصدر: كتاب الحصة ص27، وكتاب الواجب ص21–23. الأجوبة مقارنة بمفتاح كتاب المعلّم ص47–49، ونصوص السماع 8 و9 و10 من الصفحات 47–50. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l4",
+  "order": 4,
+  "code": "2.4",
+  "title_en": "Aches and Pains",
+  "title_ar": "الأوجاع والآلام",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "27",
+    "pdf_page": "28"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "21-23",
+    "pdf_page": "22-24"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يسمع أربع جُمل ويوصّل كل واحدة بالصورة الصحيحة (toothache, stomach ache, earache, headache)",
+   "يستعمل زوز طرق للتعبير على نفس الشي: I've got a headache = My head aches",
+   "يقرا حوارات الطبيب بصوت عالي ويفهم النصيحة اللي تعطيها الأم",
+   "يعبّر على إحساسه في مواقف مختلفة (tired, frightened, happy, excited, worried, fit)",
+   "يدير حوار مع الطبيب ويكتب ملاحظات من السماع ويكمّل فقرة"
+  ],
+  "vocabulary": [
+   {
+    "en": "ache",
+    "ar_ly": "وجع (اسم) / يوجع (فعل)",
+    "ipa": "/eɪk/",
+    "example": "My head aches.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "toothache",
+    "ar_ly": "وجع سنّ",
+    "ipa": "/ˈtuːθeɪk/",
+    "example": "I've got toothache.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "stomach ache",
+    "ar_ly": "وجع بطن",
+    "ipa": "/ˈstʌmək eɪk/",
+    "example": "I have a stomach ache.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "earache",
+    "ar_ly": "وجع وذن",
+    "ipa": "/ˈɪəreɪk/",
+    "example": "I have an earache.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "headache",
+    "ar_ly": "وجع راس",
+    "ipa": "/ˈhedeɪk/",
+    "example": "I've got a headache.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dentist",
+    "ar_ly": "طبيب أسنان",
+    "ipa": "/ˈdentɪst/",
+    "example": "You should go to the dentist.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "drops",
+    "ar_ly": "قطرة (دوا في الوذن ولا في العين)",
+    "ipa": "/drɒps/",
+    "example": "He gave me some drops. I have to put them in twice a day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pills",
+    "ar_ly": "حبوب (دوا)",
+    "ipa": "/pɪlz/",
+    "example": "Take these two pills with some water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What's the matter?",
+    "ar_ly": "شنو بيك؟ / شنو صار؟",
+    "ipa": "/ˌwɒts ðə ˈmætə(r)/",
+    "example": "What's the matter, Mona?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "What's wrong?",
+    "ar_ly": "شنو بيك؟",
+    "ipa": "/ˌwɒts ˈrɒŋ/",
+    "example": "What's wrong, Adam?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "feel sick",
+    "ar_ly": "حاسس بالغثيان / نستفرغ",
+    "ipa": "/ˌfiːl ˈsɪk/",
+    "example": "I have a stomach ache and I feel sick.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hurts",
+    "ar_ly": "يوجع",
+    "ipa": "/hɜːts/",
+    "example": "My tooth really hurts.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "glasses",
+    "ar_ly": "نظارة",
+    "ipa": "/ˈɡlɑːsɪz/",
+    "example": "Rasha needs to wear glasses.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "painkiller",
+    "ar_ly": "دوا مسكّن للألم",
+    "ipa": "/ˈpeɪnkɪlə(r)/",
+    "example": "The doctor gave her painkillers.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "have / have got + مرض",
+    "explain_ar": "نقولو I have a headache ولا I've got a headache — نفس المعنى. الـa ضرورية: a headache, a stomach ache. أما earache وtoothache ينفعو بالـa وبلاها: I've got an earache = I've got earache."
+   },
+   {
+    "point": "ache اسم وفعل",
+    "explain_ar": "I've got a headache = My head aches. الفعل ache ياخذ s مع he/she/it: My head aches، My tooth aches. الاسم يجي في جملة فيها have: I have an earache."
+   },
+   {
+    "point": "you should / you shouldn't للنصيحة",
+    "explain_ar": "You should go to the dentist. You shouldn't eat so many crisps in the break."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Mona: I've got toothache. / Adam: I have a stomach ache. / Jamal: I have an earache. / Nadia: I've got a headache.",
+    "ar_ly": "منى عندها وجع سنّ، آدم وجع بطن، جميل وجع وذن، ونادية وجع راس.",
+    "label_ar": "الصور الأربعة — السماع 8"
+   },
+   {
+    "en": "What's the matter, Mona? - I've got toothache. - Oh, dear! You should go to the dentist. - Yes, I will.",
+    "ar_ly": "شنو بيك يا منى؟ — عندي وجع سنّ. — يا حسراه! لازم تمشي لطبيب الأسنان. — إي، نمشي.",
+    "label_ar": "حوار 1"
+   },
+   {
+    "en": "What's wrong, Adam? - I have a stomach ache and I feel sick. - You shouldn't eat so many crisps in the break. - Yes, I think you're right.",
+    "ar_ly": "شنو بيك يا آدم؟ — عندي وجع بطن ونحسّ نستفرغ. — ما تاكلش هلبا شيبس في الفرصة. — إي، عندك حق.",
+    "label_ar": "حوار 2"
+   },
+   {
+    "en": "Are you all right, Jamal? - No, my ear hurts. - Oh, I'm sorry. You should go to the doctor. - I've been to the doctor. He gave me some drops. I have to put them in twice a day.",
+    "ar_ly": "لاباس عليك يا جمال؟ — لا، وذني يوجعني. — يا حسراه، لازم تمشي للطبيب. — مشيت للطبيب، وعطاني قطرة، ولازم نحطّها مرتين في النهار.",
+    "label_ar": "حوار 3"
+   },
+   {
+    "en": "You don't look well, Nadia. - I've got a bad headache. - Oh, dear. Here, take these two pills with some water. - Thanks very much.",
+    "ar_ly": "ما تبانش مليحة يا نادية. — عندي وجع راس قوي. — يا حسراه، خذي هالحبتين مع شوية ما. — يعطيك الصحة.",
+    "label_ar": "حوار 4"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "27",
+    "audio_needed": true,
+    "instruction": "Listen and look at the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Mona: I've got toothache.",
+      "why_ar": "من نص السماع 8: منى قالت «I've got toothache». اسم منى مع الجملة هو الدليل."
+     },
+     {
+      "n": 2,
+      "answer": "Adam: I have a stomach ache.",
+      "why_ar": "آدم قال «I have a stomach ache»: وجع في البطن. نفس النص."
+     },
+     {
+      "n": 3,
+      "answer": "Jamal: I have an earache.",
+      "why_ar": "جمال قال «I have an earache»، وفي الصورة ماسك وذنه."
+     },
+     {
+      "n": 4,
+      "answer": "Nadia: I've got a headache.",
+      "why_ar": "نادية قالت «I've got a headache»: وجع في الراس."
+     }
+    ],
+    "verify_note_ar": "مطابق لنص السماع 8 في كتاب المعلّم ص47.",
+    "why_ar": "المطلوب: تسمع وتشوف الصور وتكتب وجع كل واحد. الطريقة: نربطو الكلمة (toothache, headache) بالشخص اللي في النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "27",
+    "audio_needed": false,
+    "instruction": "Now match these sentences to the pictures in Exercise A.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "1 I have a stomach ache. - Adam",
+      "why_ar": "آدم ماسك بطنه في الصورة، والجملة «I have a stomach ache» تمشي معاها. نطابقو العلامة الجسدية مع الكلمة."
+     },
+     {
+      "n": 2,
+      "answer": "2 I've got toothache. - Mona",
+      "why_ar": "منى ماسكة فمها وحاطة يدها على سنّها، فالجملة «I've got toothache»."
+     },
+     {
+      "n": 3,
+      "answer": "3 I've got a headache. - Nadia",
+      "why_ar": "نادية ماسكة راسها بالزوز إيدين: «I've got a headache»."
+     },
+     {
+      "n": 4,
+      "answer": "4 I have an earache. - Jamal",
+      "why_ar": "جمال ماسك وذنه: «I have an earache»."
+     }
+    ],
+    "why_ar": "المطلوب: تطابق الجُمل بالصور. الطريقة: نشوفو وين حاطط يدو (بطنو، سنّو، راسو، وذنو)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "27",
+    "audio_needed": false,
+    "instruction": "Study the Speaking tip on the right then think of other expressions that are similar.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "My stomach aches.",
+      "why_ar": "نحوّلو من الاسم للفعل: a stomach ache تولّي my stomach aches. الاسم يبقى، والفعل ache ياخذ s مع الفاعل المفرد."
+     },
+     {
+      "n": 2,
+      "answer": "My tooth aches.",
+      "why_ar": "نفس القاعدة: toothache تولّي my tooth aches، والفعل في المضارع البسيط."
+     },
+     {
+      "n": 3,
+      "answer": "My head aches.",
+      "why_ar": "a headache تولّي my head aches. الفعل ache يعني يوجع."
+     },
+     {
+      "n": 4,
+      "answer": "My ear aches.",
+      "why_ar": "an earache تولّي my ear aches، بنفس التركيب."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص47 (Answers 1–4).",
+    "why_ar": "المطلوب: تحوّل من الاسم للفعل. القاعدة: a stomach ache تولّي my stomach aches، والفعل ياخذ s مع المفرد."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "27",
+    "audio_needed": true,
+    "instruction": "Listen to the conversations. Read them aloud. What do you think of the advice the woman gives the children?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The advice is good. Mona should go to the dentist.",
+      "why_ar": "النصيحة مناسبة: وجع السنّ ما يتعالجش في الدار، لازم طبيب أسنان (dentist)."
+     },
+     {
+      "n": 2,
+      "answer": "The advice is good. Adam shouldn't eat so many crisps.",
+      "why_ar": "الشيبس فيه ملح ودهن هلبا، فالنصيحة: shouldn't eat so many crisps."
+     },
+     {
+      "n": 3,
+      "answer": "Jamal should go to the doctor, and Nadia should take the pills with water.",
+      "why_ar": "جمال لازم يمشي للطبيب (should go to the doctor)، ونادية تاخذ الحبوب مع الما (should take the pills with water)."
+     }
+    ],
+    "why_ar": "المطلوب: تحكم على النصيحة في كل محادثة. الطريقة: نشوفو النصيحة تناسب المرض ولا لا، ونعلّلو."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "27",
+    "audio_needed": false,
+    "instruction": "Now make up your own conversations.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: What's the matter? - I've got a bad headache. - You should take a pill and go to bed. - Yes, I will.",
+      "why_ar": "حوار من عندك بنفس النمط: سؤال (What's the matter?) + جواب (I've got...) + نصيحة (You should...)."
+     }
+    ],
+    "why_ar": "المطلوب: تدير حوار من عندك. النمط: What's the matter? + I've got... + You should..."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "27",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 21, 22 and 23 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A, B, C and D (pages 21-23).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص21 و22 و23. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص21 و22 و23."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "21",
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "Complete the conversations with the words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Are you all right, Jalal?",
+      "why_ar": "«Are you all right?» هي العبارة اللي نسألو بيها على الحال، والاسم Jalal يجي في آخرها."
+     },
+     {
+      "n": 2,
+      "answer": "I've got a toothache. My tooth really hurts.",
+      "why_ar": "toothache مع الفعل hurts: «My tooth really hurts»، لأن السنّ هو اللي يوجع."
+     },
+     {
+      "n": 3,
+      "answer": "Oh, I'm sorry. You should go to the dentist.",
+      "why_ar": "sorry تعبير تعاطف، وبعدها النصيحة بـshould + go to the dentist."
+     },
+     {
+      "n": 4,
+      "answer": "What's the matter, Mum?",
+      "why_ar": "«What's the matter?» عبارة ثابتة للسؤال على المشكل، والباقي ما يمشيش معاها."
+     },
+     {
+      "n": 5,
+      "answer": "I have a headache. My head really aches.",
+      "why_ar": "have + a headache، وبعدها الفعل aches: «My head really aches»."
+     },
+     {
+      "n": 6,
+      "answer": "Oh, dear. Shall I get you some pills and water?",
+      "why_ar": "pills and water: الحبوب تتشرب مع الما، وهذا اللي يخلي الاقتراح منطقي."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص48 (Answers WB A).",
+    "why_ar": "المطلوب: تكمّل المحادثات بكلمات من الصندوق. الطريقة: نقرا السياق، ونشوفو السؤال ولا الرد اللي يمشي معاه."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "22",
+    "lesson_code": "2.4",
+    "audio_needed": true,
+    "instruction": "Listen and answer the questions. Write notes.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Noora 1: earache. 2: some drops. 3: twice a day. 4: four drops. 5: she should not go swimming.",
+      "why_ar": "من السماع 10: نورة عندها وجع في وذنها، الطبيب حطّ قطرات، مرتين في النهار، أربع قطرات، وما لازمش تسبح."
+     },
+     {
+      "n": 2,
+      "answer": "Rasha 1: a very bad headache (it hurts all the time). 2: glasses. 3: she doesn't like wearing them, they don't look nice. 4: she should wear glasses all the time.",
+      "why_ar": "رشا عندها صداع قوي ما يفارقهاش، محتاجة نضارات، وما تحبّش تلبسهم."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص48–49 (Answers WB B) ونصوص السماع 10.",
+    "why_ar": "المطلوب: تسمع وتكتب ملاحظات على حالة كل مريضة. الطريقة: الاسم، الوجع، الدوا، والكمية."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "22",
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "Use your answers to complete these paragraphs.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Noora had an earache, so she went to the doctor. The doctor put some drops in Noora's ear. Noora should do this twice a day. Her ear will be better in a few days. Noora should not go swimming.",
+      "why_ar": "الفقرة تعاود أجوبة B بنفس الكلمات، وتحوّل الملاحظات لجُمل كاملة في الماضي (had, went, put)."
+     },
+     {
+      "n": 2,
+      "answer": "Rasha had a very bad headache. It hurt all the time. Rasha needs to wear glasses, but she doesn't like wearing them. The doctor said Rasha should wear her glasses all the time. If she doesn't, she will have headaches all the time and her eyes will get worse. The doctor gave her painkillers. She should take them three times a day.",
+      "why_ar": "نفس الطريقة: had, hurt, needs, doesn't like، والترتيب حسب الملاحظات."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص49 (Possible answers WB C).",
+    "why_ar": "المطلوب: تحوّل الملاحظات لفقرة. الطريقة: جُمل كاملة في الماضي، بنفس ترتيب الملاحظات."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "23",
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "How do you think you feel in these situations?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I feel tired.",
+      "why_ar": "ثلاث سوايع نوم بس تعني تعبان: I feel tired."
+     },
+     {
+      "n": 2,
+      "answer": "I feel frightened / afraid / nervous.",
+      "why_ar": "الما داخل في القارب والطقس خايب: خايف: frightened."
+     },
+     {
+      "n": 3,
+      "answer": "I feel happy.",
+      "why_ar": "أختو جابت ولد: فرحان: happy."
+     },
+     {
+      "n": 4,
+      "answer": "I feel excited.",
+      "why_ar": "سفرية لأستراليا: متحمّس: excited."
+     },
+     {
+      "n": 5,
+      "answer": "I feel worried / sad.",
+      "why_ar": "صاحبو مريض في السبيطار: قلقان: worried."
+     },
+     {
+      "n": 6,
+      "answer": "I feel fit.",
+      "why_ar": "رياضة خمس مرات في الجمعة: في لياقة: fit."
+     }
+    ],
+    "why_ar": "المطلوب: تقول كيفاش تحسّ في المواقف. الطريقة: نختارو صفة الإحساس المناسبة (tired, frightened, happy)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l4-img1",
+    "path": "prep3/u2/images/prep3-u2-l4-img1.jpg",
+    "caption_ar": "صفحة 27 كاملة: الصور الأربعة (Mona, Adam, Jamal, Nadia)، التوصيل، صندوق Speaking tip، والحوارات الأربعة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 101050
+   },
+   {
+    "id": "prep3-u2-l4-img2",
+    "path": "prep3/u2/images/prep3-u2-l4-img2.jpg",
+    "caption_ar": "أسفل صفحة الواجب 21: تمرين A — الحوارين الناقصين مع صندوق الكلمات",
+    "w": 800,
+    "h": 499,
+    "bytes": 27327
+   },
+   {
+    "id": "prep3-u2-l4-img3",
+    "path": "prep3/u2/images/prep3-u2-l4-img3.jpg",
+    "caption_ar": "صفحة الواجب 22 كاملة: تمرين B (سماع وأسئلة على Noora وRasha) وC (تكميل الفقرتين)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 64113
+   },
+   {
+    "id": "prep3-u2-l4-img4",
+    "path": "prep3/u2/images/prep3-u2-l4-img4.jpg",
+    "caption_ar": "أعلى صفحة الواجب 23: تمرين D — ستة مواقف والسؤال «كيفاش تحسّ؟»",
+    "w": 800,
+    "h": 290,
+    "bytes": 19071
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "27",
+   "note_ar": "الدرس سماعي (السماع 8 و9 و10). ما فماش نص قراءة، فما فماش ملف صوت للقراءة.",
+   "method_ar": "بلا ملف صوت جديد.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "What is wrong with Mona?",
+    "options": [
+     "She has toothache.",
+     "She has a headache.",
+     "She has an earache."
+    ],
+    "answer": "She has toothache.",
+    "why_ar": "من السماع 8: Mona: I've got toothache."
+   },
+   {
+    "q_en": "Which sentence means the same as 'I have a stomach ache'?",
+    "options": [
+     "My stomach aches.",
+     "My stomach hurts me a lot.",
+     "I have a pain."
+    ],
+    "answer": "My stomach aches.",
+    "why_ar": "من صندوق Speaking tip: I've got a headache = My head aches."
+   },
+   {
+    "q_en": "What did the doctor put in Noora's ear?",
+    "options": [
+     "Some drops",
+     "Some pills",
+     "Some water"
+    ],
+    "answer": "Some drops",
+    "why_ar": "من السماع 10: I'll put some drops in your ear."
+   },
+   {
+    "q_en": "How many times a day should Noora use the drops?",
+    "options": [
+     "Twice",
+     "Once",
+     "Three times"
+    ],
+    "answer": "Twice",
+    "why_ar": "«Use the drops twice a day until your ear doesn't hurt any more.»"
+   },
+   {
+    "q_en": "What should Rasha wear?",
+    "options": [
+     "Glasses",
+     "A hat",
+     "A coat"
+    ],
+    "answer": "Glasses",
+    "why_ar": "«you should wear them all the time, Rasha»."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين D في كتاب الحصة وE سؤال رأي وحوار — الأجوبة نماذج.",
+    "تمرين الواجب D مواقف شخصية — أجوبة محتملة من مفتاح المعلّم.",
+    "السماعات 8 و9 و10 ما عندهاش ملف صوت في الدرس."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الحوارات.",
+   "شرح الفرق بين have وhave got وقاعدة a/an من ملاحظات كتاب المعلّم ص47.",
+   "أمثلة المفردات من الحوارات ومن نصوص السماع."
+  ]
+ }
+}

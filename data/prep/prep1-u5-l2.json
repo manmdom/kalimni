@@ -1,0 +1,346 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.2 (He's wearing blue trousers.). المصدر: كتاب الحصة ص38، وكتاب الواجب ص36. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l2",
+  "order": 2,
+  "code": "5.2",
+  "title_en": "He's wearing blue trousers.",
+  "title_ar": "لابس بنطلون أزرق — نوصفو الهدوم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 38,
+    "pdf_page": 40
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 36,
+    "pdf_page": 36
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يوصف اللي لابسه واحد: He's wearing … / She's wearing …",
+   "يحوّل الجملة: His trousers are blue → He's wearing blue trousers",
+   "يقرا وصف ويحدّد الشخص من الصور",
+   "يعرف كلمات: blouse, sandals, shoes, socks"
+  ],
+  "vocabulary": [
+   {
+    "en": "wear",
+    "ar_ly": "يلبس",
+    "ipa": "/weə/",
+    "example": "He's wearing a white shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "He's wearing",
+    "ar_ly": "هو لابس",
+    "ipa": "/hiːz ˈweərɪŋ/",
+    "example": "He's wearing blue trousers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "She's wearing",
+    "ar_ly": "هي لابسة",
+    "ipa": "/ʃiːz ˈweərɪŋ/",
+    "example": "She's wearing a blue skirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "blouse",
+    "ar_ly": "بلوزة (قميص نسائي)",
+    "ipa": "/blaʊz/",
+    "example": "She's wearing a white blouse.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sandals",
+    "ar_ly": "صباط صندل",
+    "ipa": "/ˈsændlz/",
+    "example": "She's wearing sandals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shoes",
+    "ar_ly": "صباط",
+    "ipa": "/ʃuːz/",
+    "example": "He's wearing black shoes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "socks",
+    "ar_ly": "تقاشر",
+    "ipa": "/sɒks/",
+    "example": "He's wearing white socks.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grey",
+    "ar_ly": "رمادي",
+    "ipa": "/ɡreɪ/",
+    "example": "He's wearing a grey shirt.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "is wearing",
+    "explain_ar": "نوصفو اللبسة: He is wearing / She is wearing + الهدوم. مختصرة: He's wearing, She's wearing."
+   },
+   {
+    "point": "تحويل الجملة",
+    "explain_ar": "Ali's shirt is white. = He's wearing a white shirt. / His trousers are blue. = He's wearing blue trousers. نبدلو صاحب الحاجة بالضمير ونستعملو wearing."
+   },
+   {
+    "point": "a / بلا a",
+    "explain_ar": "حاجة وحدة: a white shirt, a blue skirt. الجمع بلا a: blue trousers, white socks, black shoes."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Ali's shirt is white. → He's wearing a white shirt.",
+    "ar_ly": "قميص علي أبيض. → هو لابس قميص أبيض.",
+    "label_ar": "صندوق Look! المطبوع"
+   },
+   {
+    "en": "His trousers are blue. → He's wearing blue trousers.",
+    "ar_ly": "بنطلونه أزرق. → هو لابس بنطلون أزرق.",
+    "label_ar": "صندوق Look! المطبوع"
+   },
+   {
+    "en": "He is wearing a blue shirt, white socks and black shoes.",
+    "ar_ly": "هو لابس قميص أزرق وتقاشر بيضا وصباط أسود.",
+    "label_ar": "صندوق Look! الثاني (الجمع بالواو)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 38,
+    "instruction": "Complete the sentences. Ali's shoes are … He's wearing … / His socks are … He's wearing …",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Ali's shoes are black. He's wearing black shoes.",
+      "why_ar": "الصباط في الرسمة أسود."
+     },
+     {
+      "n": 2,
+      "answer": "His socks are white. He's wearing white socks.",
+      "why_ar": "التقاشر بيضا."
+     }
+    ],
+    "why_ar": "نوصفو لبس علي: Ali's shoes are black. He's wearing black shoes. علاش نفس الحاجة مرتين؟ لأن مرة نقولو «الحاجة واللون» (shoes are black)، ومرة نقولو «هو لابس» (he's wearing) — والاثنين يوصفو نفس الصورة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 38,
+    "instruction": "Describe Fatima's clothes.",
+    "answers_ar": "She's wearing a white blouse and black trousers. / Her blouse is white and her trousers are black. / She's wearing sandals.",
+    "why_ar": "نوصفو فاطمة: She's wearing a white blouse and black trousers. علاش she's؟ لأن فاطمة بنت. وعلاش a blouse بس trousers بلا a؟ لأن blouse وحدة وtrousers جمع.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 38,
+    "instruction": "Who is it? Read the descriptions and decide.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Hasan",
+      "why_ar": "«a grey shirt, black trousers, white socks and black shoes» — حسن لابس قميص رمادي/أزرق فاتح وبنطلون أسود. علي قميصه أبيض وبنطلونه أزرق، وأحمد قميصه بنفسجي."
+     },
+     {
+      "n": 2,
+      "answer": "غير واضح في المصدر",
+      "why_ar": "الوصف: «a blue skirt, a white blouse, black shoes and white socks». فاطمة وعلياء الزوز جيبتهم زرقا وتقاشرهم بيضا؛ الفرق الوحيد بيناتهم الشعر والوضعية (فاطمة شعرها مسبّل ويدّيها قدّامها، علياء شعرها مربوط وذراعيها متقاطعين)، والوصف ما يفرّقش بيناتهم. الجواب إما Fatima وإما Alia — ما نخمّنش."
+     }
+    ],
+    "why_ar": "نقرا الوصف ونختار الشخص: Hasan. علاش؟ لأن الوصف يذكر اللون والهدوم، والصورة هي الدليل. والبند الثاني ما ينقراش في المصدر فما نخمّنوش.",
+    "verify_note_ar": "الصورة الثانية (blue skirt) فيها زوز مرشحين Fatima و Alia؛ الفرق الوحيد الشعر/الوضعية والوصف ما يفرّقش بيناتهم — محتاجة تأكيد."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 38,
+    "instruction": "Describe someone in the class.",
+    "answers_ar": "تمرين حر: الطالب يوصف واحد في القسم (He's wearing a white shirt and black trousers) والباقي يخمّنو شكون.",
+    "audio_needed": false,
+    "why_ar": "نوصفو واحد في القسم: He's wearing a white shirt and black trousers. علاش الحاضر المستمر؟ لأننا نوصفو اللي لابس توا، مو عادة."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 36,
+    "lesson_code": "5.2",
+    "instruction": "Listen and colour the pictures.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا لأولى إعدادي، والحل يحتاج التسجيل الأصلي — ما نخمّنوش.",
+    "verify_note_ar": "ما نخمّنوش الألوان. يحتاج التسجيل الرسمي.",
+    "audio_needed": true,
+    "unverified": true,
+    "why_ar": "سماع: نسمع ونلوّن. علاش ما نخمّنوش؟ لأن الألوان تجي من الكلام، والصوت مش متوفر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 36,
+    "lesson_code": "5.2",
+    "instruction": "Read and write sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He is wearing a shirt and trousers.",
+      "why_ar": "الصورتين في الصفحة رسم بالخط بلا ألوان (تمرين A قبلهم «Listen and colour the pictures» — الطالب هو اللي يلوّن). فنكتبو القطع بس: قميص وبنطلون."
+     },
+     {
+      "n": 2,
+      "answer": "He is wearing a shirt, a tie and trousers.",
+      "why_ar": "نفس السبب: ما فماش ألوان في الصفحة. الثاني لابس كرافة، فنذكرها."
+     },
+     {
+      "n": 3,
+      "answer": "I am wearing … (جواب الطالب)",
+      "why_ar": "سؤال على روحه: I am wearing a … . نموذج: I am wearing a blue T-shirt and black trousers."
+     }
+    ],
+    "why_ar": "نكتبو جمل على الصور: He is wearing a shirt, a tie and trousers. علاش is wearing؟ لأن اللبس في اللحظة، وعلاش a لكل حاجة وحدة؟ لأنها معدودة.",
+    "verify_note_ar": "الصور في ص36 خط بلا ألوان، فما نكتبوش ألوان. أي وصف لوني هنا يبقى اختيار الطالب في تمرين A."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l2-img1",
+    "path": "prep1/u5/images/prep1-u5-l2-cb-pics.jpg",
+    "caption_ar": "صورة علي وفاطمة مع أسماء الهدوم المرقّمة (كتاب الحصة ص38)",
+    "w": 800,
+    "h": 449,
+    "bytes": 38413
+   },
+   {
+    "id": "prep1-u5-l2-img2",
+    "path": "prep1/u5/images/prep1-u5-l2-cb-look1.jpg",
+    "caption_ar": "صندوق Look! — تحويل الجملة إلى wearing (كتاب الحصة ص38)",
+    "w": 800,
+    "h": 691,
+    "bytes": 49700
+   },
+   {
+    "id": "prep1-u5-l2-img3",
+    "path": "prep1/u5/images/prep1-u5-l2-cb-a-b.jpg",
+    "caption_ar": "تمرين A (كمّل الجمل) و B (وصف هدوم فاطمة) (كتاب الحصة ص38)",
+    "w": 800,
+    "h": 294,
+    "bytes": 27819
+   },
+   {
+    "id": "prep1-u5-l2-img4",
+    "path": "prep1/u5/images/prep1-u5-l2-cb-c.jpg",
+    "caption_ar": "تمرين C — Who is it? الوصفان + صور علي وحسن وأحمد وفاطمة وهالة وعلياء (كتاب الحصة ص38)",
+    "w": 800,
+    "h": 632,
+    "bytes": 68673
+   },
+   {
+    "id": "prep1-u5-l2-img5",
+    "path": "prep1/u5/images/prep1-u5-l2-cb-d.jpg",
+    "caption_ar": "تمرين D — وصف واحد في القسم (كتاب الحصة ص38)",
+    "w": 800,
+    "h": 297,
+    "bytes": 29128
+   },
+   {
+    "id": "prep1-u5-l2-img6",
+    "path": "prep1/u5/images/prep1-u5-l2-wb-a-b.jpg",
+    "caption_ar": "تمرين A (سماع وتلوين) و B (اكتب جمل) (كتاب الواجب ص36)",
+    "w": 800,
+    "h": 731,
+    "bytes": 41342
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Ali's shirt is white. → He's ___ a white shirt.",
+    "options": [
+     "wearing",
+     "wear",
+     "wears"
+    ],
+    "answer": "wearing",
+    "why_ar": "بعد He's نستعملو wearing."
+   },
+   {
+    "q_en": "She's wearing ___ blue skirt.",
+    "options": [
+     "a",
+     "an",
+     "—"
+    ],
+    "answer": "a",
+    "why_ar": "حاجة وحدة: a blue skirt."
+   },
+   {
+    "q_en": "His trousers ___ blue.",
+    "options": [
+     "are",
+     "is",
+     "be"
+    ],
+    "answer": "are",
+    "why_ar": "trousers جمع → are."
+   },
+   {
+    "q_en": "He's wearing white ___. (تقاشر)",
+    "options": [
+     "socks",
+     "shoes",
+     "sandals"
+    ],
+    "answer": "socks",
+    "why_ar": "socks = تقاشر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A — سماع بلا صوت: ما انحلّش.",
+    "course_book_answers C بند 2 — «غير واضح في المصدر»: فاطمة وعلياء الزوز جيبة زرقا في الرسمة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "vocabulary — زدنا blouse / sandals / grey من صفحة الكتاب.",
+   "course_book_answers — من قراءة ص38 كصورة (1 يناير 2027)."
+  ]
+ }
+}

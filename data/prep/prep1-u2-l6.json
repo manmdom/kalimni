@@ -1,0 +1,297 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.6 (A doctor's day). المصدر: كتاب الحصة ص18، وكتاب الواجب ص17. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l6",
+  "order": 6,
+  "code": "2.6",
+  "title_en": "A doctor's day",
+  "title_ar": "يوم الطبيب — always / sometimes / never",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 18,
+    "pdf_page": 20
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 17,
+    "pdf_page": 17
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يرتّب صور يوم الطبيب بالترتيب الصحيح",
+   "يحكي القصة بجمل فيها always / sometimes / never",
+   "يفهم نص مصطفى ويجاوب أسئلة how often",
+   "يكتب على يومه هو (الصبح والمسا)"
+  ],
+  "vocabulary": [
+   {
+    "en": "get up",
+    "ar_ly": "يقوم من النوم",
+    "ipa": "/ɡet ʌp/",
+    "example": "He always gets up early.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "always",
+    "ar_ly": "ديما",
+    "ipa": "/ˈɔːlweɪz/",
+    "example": "He always drinks juice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sometimes",
+    "ar_ly": "ومرات",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "example": "He sometimes reads the newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "never",
+    "ar_ly": "عمره ما / أبداً",
+    "ipa": "/ˈnevə(r)/",
+    "example": "He never drinks coffee.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hospital",
+    "ar_ly": "مستشفى",
+    "ipa": "/ˈhɒspɪtl/",
+    "example": "He works in a hospital.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "newspaper",
+    "ar_ly": "جريدة",
+    "ipa": "/ˈnjuːzpeɪpə(r)/",
+    "example": "He reads the newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "always / sometimes / never + الفعل",
+    "explain_ar": "ظروف التكرار تجي قبل الفعل: He always gets up early. He sometimes reads the newspaper. He never drinks coffee. الترتيب: الفاعل + الظرف + الفعل."
+   },
+   {
+    "point": "he + الفعل بـ s",
+    "explain_ar": "مع he/she/it الفعل ياخذ s: gets up، drinks، reads، works. ونفس الشي في always/sometimes/never."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Ali's father is a doctor. Every day he works in a hospital. The story in order: he is asleep, he gets up, he has breakfast, he drives to the hospital, he sees a patient, and in the evening he reads the newspaper.",
+    "ar_ly": "أبو علي طبيب. كل يوم يخدم في المستشفى. القصة بالترتيب: نايم، يقوم، يتفطر، يسوق للمستشفى، يشوف مريض، وفي المسا يقرا الجريدة.",
+    "label_ar": "ملخّص من الكاتب (الصور مطبوعة في ص18)"
+   },
+   {
+    "en": "Look! He always gets up early. / He sometimes reads the newspaper. / He never drinks coffee.",
+    "ar_ly": "شوف! ديما يقوم بكري. / ومرات يقرا الجريدة. / عمره ما يشرب قهوة.",
+    "label_ar": "صندوق Look! المطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 18,
+    "instruction": "Put the pictures in the correct order.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "F",
+      "why_ar": "نايم في السرير والساعة حدا راسه — البداية."
+     },
+     {
+      "n": 2,
+      "answer": "C",
+      "why_ar": "قاعد في السرير يمدّد روحه — قام من النوم."
+     },
+     {
+      "n": 3,
+      "answer": "E",
+      "why_ar": "الفطور (مكتوب عليها breakfast)."
+     },
+     {
+      "n": 4,
+      "answer": "A",
+      "why_ar": "يسوق الكرهبة وقدّامه المستشفى."
+     },
+     {
+      "n": 5,
+      "answer": "B",
+      "why_ar": "في المستشفى يكشف على مريضة."
+     },
+     {
+      "n": 6,
+      "answer": "D",
+      "why_ar": "قاعد يقرا الجريدة في المسا."
+     }
+    ],
+    "why_ar": "نرتّبو صور يوم الطبيب من الصبح للمسا. علاش هذا الترتيب؟ لأن اليوم يمشي بالوقت: يقوم، يفطر، يسوق، يشوف المرضى، يرجع، يقرا الجريدة. الوقت هو اللي يرتّب.",
+    "verify_note_ar": "الصور مقروءة من ص18 بدقة 200dpi (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 18,
+    "instruction": "Listen and check.",
+    "answers_ar": "ما ينحلش من الصفحة: التمرين سماع للتأكد من الترتيب. الترتيب اللي في A هو ترتيب الصور المنطقي، بس التأكيد النهائي يحتاج الصوت.",
+    "audio_needed": true,
+    "why_ar": "سماع للتأكيد على الترتيب. علاش ما نأكدوش؟ لأن الصوت هو اللي يقول الترتيب الصح، وهو مش متوفر."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 18,
+    "instruction": "Tell the story in groups. Include these words and phrases.",
+    "answers_ar": "نموذج حكاية بالكلمات المعطاة (every day, always, gets up, coffee, drives, in the evening, Ali's mother, sometimes, newspaper): Ali's father is a doctor. Every day he gets up early. He always has breakfast with Ali's mother. He never drinks coffee. He drives to the hospital. He sometimes sees many patients. In the evening he reads the newspaper. (صندوق Look!: He always gets up early. / He sometimes reads the newspaper. / He never drinks coffee.)",
+    "audio_needed": false,
+    "why_ar": "نحكيو الحكاية بظروف التكرار: always (دايماً)، sometimes (مرات)، never (أبداً). علاش تجي قبل الفعل؟ لأنها تقول قداش يتكرر الفعل، فتلزق فيه: He always gets up early. وعلاش never بلا not؟ لأنها منفية وحدها."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 17,
+    "lesson_code": "2.6",
+    "instruction": "Read about Mustafa and look at the questions. Circle the correct answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "always",
+      "why_ar": "النص: Mustafa gets up at quarter past six every day — كل يوم، يعني always."
+     },
+     {
+      "n": 2,
+      "answer": "juice",
+      "why_ar": "النص: He always drinks juice for breakfast. He never drinks coffee."
+     },
+     {
+      "n": 3,
+      "answer": "sometimes",
+      "why_ar": "النص: His father sometimes drives him to school in the car, but he sometimes walks."
+     },
+     {
+      "n": 4,
+      "answer": "never",
+      "why_ar": "النص: He never goes swimming because he can't swim."
+     }
+    ],
+    "why_ar": "نختارو الكلمة الصح من النص: always، juice، sometimes، never. علاش؟ لأن النص يحكي على عادة مصطفى، وهذي الكلمات هي اللي تقول العادة.",
+    "verify_note_ar": "النص مقروء من ص17 بدقة 200dpi (1 يناير 2027)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 17,
+    "lesson_code": "2.6",
+    "instruction": "Now write about your day.",
+    "answers_ar": "تمرين كتابة شخصية. نموذج: In the morning: I get up at seven o'clock. I always have breakfast. I go to school at eight. / In the evening: I sometimes watch TV. I always do my homework. I never sleep late. — الطالب يكتب على يومه هو بظروف التكرار.",
+    "audio_needed": false,
+    "why_ar": "نكتبو على يومك بنفس الظروف: I always have breakfast، I sometimes watch TV، I never sleep late. علاش always قبل الفعل؟ نفس قاعدة 2.6 C."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l6-img1",
+    "path": "prep1/u2/images/prep1-u2-l6-cb-a.jpg",
+    "caption_ar": "تمرين A — صور يوم الطبيب بالترتيب (كتاب الحصة ص18)",
+    "w": 800,
+    "h": 1108,
+    "bytes": 127695
+   },
+   {
+    "id": "prep1-u2-l6-c-look.jpg",
+    "path": "prep1/u2/images/prep1-u2-l6-c-look.jpg",
+    "caption_ar": "تمرين C وصندوق Look! — always / sometimes / never (كتاب الحصة ص18)",
+    "w": 800,
+    "h": 468,
+    "bytes": 35523
+   },
+   {
+    "id": "prep1-u2-l6-img3",
+    "path": "prep1/u2/images/prep1-u2-l6-wb-a-b.jpg",
+    "caption_ar": "نص مصطفى وأسئلة how often (كتاب الواجب ص17)",
+    "w": 800,
+    "h": 1325,
+    "bytes": 82285
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الحوار والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "He ___ gets up early. (كل يوم)",
+    "options": [
+     "always",
+     "never",
+     "sometimes"
+    ],
+    "answer": "always",
+    "why_ar": "كل يوم = always."
+   },
+   {
+    "q_en": "He ___ drinks coffee. (عمره ما)",
+    "options": [
+     "always",
+     "sometimes",
+     "never"
+    ],
+    "answer": "never",
+    "why_ar": "never = عمره ما."
+   },
+   {
+    "q_en": "He ___ reads the newspaper. (ومرات)",
+    "options": [
+     "sometimes",
+     "never",
+     "always"
+    ],
+    "answer": "sometimes",
+    "why_ar": "ومرات = sometimes."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "course_book_answers B (Listen and check) — تمرين سماع، الترتيب من الصور وما يتأكدش بلا الصوت.",
+    "workbook_answers B — تمرين كتابة شخصية، ما فيهوش جواب ثابت؛ النموذج للتوضيح بس.",
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (200dpi، 1 يناير 2027).",
+   "get up — مفردة مساعدة (الكلمة موجودة في نص الواجب وفي Look!، بس مش في قائمة مفردات الصفحة)."
+  ]
+ }
+}

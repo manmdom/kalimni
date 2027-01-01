@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "note_ar": "جرد الصفوف من كتب English for Libya (مركز المناهج). هذا الملف هو الأرقام الرسمية للصفوف؛ ملفات الدروس في نفس المجلد هي اللي تملّي الفهرس، وscripts/prep-index.mjs يولّد index.json منهم. ملاحظة: ثانية وثالثة 7 وحدات × 8 دروس = 56 درس (كان في تعارض مع «8 وحدات» في جرد سابق — محتاج تأكيد).",
+  "grades": [
+    {
+      "id": "prep1",
+      "title_ar": "أولى إعدادي",
+      "title_en": "Preparatory 1",
+      "school_grade": 7,
+      "units_count": 10,
+      "lessons_count": 80
+    },
+    {
+      "id": "prep2",
+      "title_ar": "ثانية إعدادي",
+      "title_en": "Preparatory 2",
+      "school_grade": 8,
+      "units_count": 7,
+      "lessons_count": 52
+    },
+    {
+      "id": "prep3",
+      "title_ar": "ثالثة إعدادي",
+      "title_en": "Preparatory 3",
+      "school_grade": 9,
+      "units_count": 8,
+      "lessons_count": 56
+    }
+  ]
+}

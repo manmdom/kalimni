@@ -1,0 +1,445 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الثالث من وحدة 8: مراجعة مهارة القراية. نقراو مقالة على محمد الطيّار، نطلّعو الجملة المفتاحية، ونعرفو معاني الكلمات من السياق.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u8",
+  "order": 8,
+  "title_en": "Fun with English 2",
+  "title_ar": "نلعبو بالإنجليزي 2",
+  "course_book_pages": [
+   96,
+   99
+  ],
+  "workbook_pages": [
+   88,
+   92
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u8-l3",
+  "order": 3,
+  "code": "8.3",
+  "title_en": "Reading",
+  "title_ar": "القراية",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "98",
+    "pdf_page": "99"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "90-91",
+    "pdf_page": "91-92"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الحصة ص98، الواجب ص90 و91، ومفتاح الأجوبة في كتاب المعلّم ص157-158."
+  },
+  "objectives_ar": [
+   "يقرا مقالة «A high-flying job» بسرعة ويعرف موضوع كل فقرة",
+   "يطلّع الجملة المفتاحية في كل فقرة ويحدّدها",
+   "يفهم معنى ست كلمات جديدة من السياق بلا قاموس",
+   "يفرّق بين especially و extra من الدليل في الجملة",
+   "يقرا مقالة «My hobby» في الواجب ويجاوب على أسئلة قصيرة",
+   "يفهم علاش الجملة المفتاحية تساعدو يفتكر النص بعد وقت"
+  ],
+  "vocabulary": [
+   {
+    "en": "especially",
+    "ar_ly": "خاصة، بالأخص",
+    "ipa": "/ɪˈspeʃəli/",
+    "example": "He worked hard at everything, but especially at mathematics and English.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "extra",
+    "ar_ly": "زيادة، إضافي",
+    "ipa": "/ˈekstrə/",
+    "example": "He did a lot of extra work on English in his spare time.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "language of the air",
+    "ar_ly": "لغة الجو (لغة الطيّارين)",
+    "ipa": "/ˈlæŋɡwɪdʒ əv ði eə/",
+    "example": "English is the language of the air, so he worked on it in his spare time.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "solo",
+    "ar_ly": "بمفردو، وحدو",
+    "ipa": "/ˈsəʊləʊ/",
+    "example": "On the day when he took off on his first solo flight, he was a little nervous.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "aviation college",
+    "ar_ly": "كلية طيران",
+    "ipa": "/ˌeɪviˈeɪʃn ˈkɒlɪdʒ/",
+    "example": "He was able to go to an aviation college in Germany to train to be a pilot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pilot's certificate",
+    "ar_ly": "شهادة طيّار",
+    "ipa": "/ˈpaɪləts səˈtɪfɪkət/",
+    "example": "The day I got my pilot's certificate was the best day of my life.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pilot",
+    "ar_ly": "طيّار",
+    "ipa": "/ˈpaɪlət/",
+    "example": "Muhammad has always wanted to be a pilot.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "airport",
+    "ar_ly": "مطار",
+    "ipa": "/ˈeəpɔːt/",
+    "example": "His father sometimes took him to the airport to see the planes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "aquarium",
+    "ar_ly": "حوض سمك",
+    "ipa": "/əˈkweəriəm/",
+    "example": "When I was ten, I made my own aquarium.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shark",
+    "ar_ly": "قرش",
+    "ipa": "/ʃɑːk/",
+    "example": "My favourite fish is the great white shark.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الجملة المفتاحية (topic sentence)",
+    "explain_ar": "كل فقرة فيها جملة وحدة تحكي شنو الفقرة عليها، وهي عادة أول جملة. في مقالة «A high-flying job»: الفقرة الأولى تبدا بـ«Muhammad has always wanted to be a pilot»، والثانية بـ«Muhammad did very well at school»، والثالثة بـ«Muhammad will never forget his time at the college». باقي الفقرة يفسّر ويورّي أمثلة على هالجملة. (كتاب المعلّم ص157)"
+   },
+   {
+    "point": "has always wanted: المضارع التام مع always",
+    "explain_ar": "«Muhammad has always wanted to be a pilot» يعني الحاجة بدات من زمان ومازالت. الشكل: has/have + always + التصريف الثالث. ما نقولوش «Muhammad always wanted» كان ما زال يبي، لأن المضارع التام يورّي بلي الحكاية مازالت مستمرة للحين. (كتاب المعلّم ص157)"
+   },
+   {
+    "point": "used to + الفعل للحاجة اللي كانت تصير",
+    "explain_ar": "«He used to sit in the garden and look up at the sky» يعني كان يقعد في الجنينة ويطلّع للسما، وتوّا ما بقاش. used to للحاجة اللي كانت عادة في الماضي ووقفت، وبعدها الفعل بلا ing وبلا s. (كتاب المعلّم ص157)"
+   },
+   {
+    "point": "نعرفو معنى الكلمة من السياق",
+    "explain_ar": "ما نحتاجش قاموس لكل كلمة جديدة. نقراو الجملة اللي قبلها واللي بعدها ونلقطو الدليل. «He worked hard at everything, but especially at mathematics»: كلمة but especially تورّي بلي الرياضيات فوق الباقي. «a lot of extra work» معناها خدمة زيادة على اللي لازمو. «first solo flight» معناها طار وحدو بلا مساعد. (كتاب المعلّم ص158)"
+   }
+  ],
+  "explain": [
+   {
+    "en": "Two ways of reading.",
+    "ar_ly": "التمرين A يقول نقراو النص بسرعة (quickly) باش نعرفو كل فقرة على شنو. هذي اسمها القراية السريعة (skimming): العين تمشي على الجمل الأولى وما توقفش عند كل كلمة. بعدين في التمرين C نقراو بالدقيقة (carefully) باش نطلّعو معاني الكلمات. قرايتين مختلفتين لنفس النص، وكل وحدة عندها غرض.",
+    "label_ar": "قراية سريعة وقراية دقيقة"
+   },
+   {
+    "en": "Who is Muhammad?",
+    "ar_ly": "المقالة تحكي على محمد اللي من صغرو وهو يبي يولّي طيّار. كان يلعب بطيّارات لعبة، وكان يقعد في الجنينة يطلّع للسما يستنّى طيارة تعدّي فوق راسو، وأبوه كان يودّيه للمطار باش يشوف الطيّارات. هالفقرة تجاوب على سؤال: علاش هو اختار هالخدمة؟",
+    "label_ar": "محمد من صغرو"
+   },
+   {
+    "en": "Muhammad at school.",
+    "ar_ly": "الفقرة الثانية تحكي على المدرسة. محمد خدم مليح في كل شي، وبالأخص في الرياضيات والإنجليزي، لأنه محتاجهم باش يولّي طيّار. وعرف بلي الإنجليزي هي «لغة الجو»، فخدم عليها خدمة زيادة في وقت فراغو. خذا أعلى العلامات في امتحانات آخر السنة، وقدر يمشي لكلية طيران في ألمانيا.",
+    "label_ar": "محمد في المدرسة"
+   },
+   {
+    "en": "Muhammad at college.",
+    "ar_ly": "الفقرة الثالثة تحكي على الكلية. محمد ما ينساش وقتو في الكلية ولا الناس اللي قابلهم. نهار أول طيران وحدو كان شوية خايف، لكن كان فرحان بلي يطير بروحو. وبعدين خذا امتحانات كتابية صعيبة، ونجح فيهم كاملين. وقال: «النهار اللي خذيت فيه شهادة الطيّار كان أحسن نهار في حياتي».",
+    "label_ar": "محمد في كلية الطيران"
+   },
+   {
+    "en": "The words in the box.",
+    "ar_ly": "التمرين C فيه ست كلمات لازم نطلّعو معناها من النص: especially، extra، language of the air، solo، aviation college، pilot's certificate. ما نترجموش الكلمة وحدها، نقراو الجملة كاملة: especially = أكثر من غيره، extra = زيادة، language of the air = اللغة اللي يتكلّموها الطيّارين في العالم كامل، solo = وحدو، aviation college = كلية نتعلّمو فيها الطيران، pilot's certificate = ورقة تقول إنك تقدر تطير بطيارة.",
+    "label_ar": "كلمات الصندوق"
+   },
+   {
+    "en": "The second article: My hobby.",
+    "ar_ly": "في واجب ص90 فما مقالة ثانية اسمها «My hobby» على واحد يحب يجمع الحوت. بدا صغير، وأمّه عطاتو حوض كبير، حطّ فيه حجر ونبات وميّة وحوت ذهبي. اتعجّب لما شاف صغار الحوت لونهم كحل، وصاحبو قال ليه الصغار دايماً كحل ويكبرو ويبدّلو لونهم. وحوتو المفضّل هو القرش الأبيض الكبير، ومشا لأستراليا باش يشوفو في البرّي.",
+    "label_ar": "مقالة My hobby"
+   },
+   {
+    "en": "Tenses in the two articles.",
+    "ar_ly": "المقالة الأولى تخلط بين الماضي والمضارع التام: «he played with toy planes» و«he used to sit in the garden» للماضي، و«Muhammad has always wanted» للحاجة اللي مازالت. والمقالة الثانية نفس الشي: «My hobby began when I was a boy» بعدها «I have enjoyed collecting fish since then». لما نكتبو على هواية، نبداو بالماضي ونكمّلو بالمضارع التام.",
+    "label_ar": "الأزمنة في المقالتين"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "98",
+    "audio_needed": false,
+    "instruction": "Read the text quickly and find out what each paragraph is about. Note down your answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Why Muhammad has always wanted to be a pilot.",
+      "why_ar": "الفقرة الأولى: علاش محمد يحب يكون طيّار. الدليل أول جملة: «Muhammad has always wanted to be a pilot»."
+     },
+     {
+      "n": 2,
+      "answer": "Muhammad at school.",
+      "why_ar": "الفقرة الثانية: محمد في المدرسة، والدليل «Muhammad did very well at school»."
+     },
+     {
+      "n": 3,
+      "answer": "Muhammad at college.",
+      "why_ar": "الفقرة الثالثة: محمد في الكلية، والدليل «Muhammad will never forget his time at the college»."
+     }
+    ],
+    "why_ar": "المطلوب: تقرا النص بسرعة وتلقى موضوع كل فقرة. الطريقة: أول جملة في الفقرة هي المفتاح."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "98",
+    "audio_needed": false,
+    "instruction": "Underline the topic sentence in each paragraph.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Muhammad has always wanted to be a pilot.",
+      "why_ar": "الجملة المفتاحية هي أول جملة: «Muhammad has always wanted to be a pilot»، وباقي الفقرة يفسّرها."
+     },
+     {
+      "n": 2,
+      "answer": "Muhammad did very well at school.",
+      "why_ar": "أول جملة في الفقرة الثانية: «Muhammad did very well at school»."
+     },
+     {
+      "n": 3,
+      "answer": "Muhammad will never forget his time at the college or the people he met there.",
+      "why_ar": "أول جملة في الفقرة الثالثة: «Muhammad will never forget his time at the college...»."
+     }
+    ],
+    "why_ar": "المطلوب: تحدّد الجملة المفتاحية في كل فقرة. الطريقة: هي أول جملة، والباقي يفسّرها."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "98",
+    "audio_needed": false,
+    "instruction": "Now read more carefully and work out the meaning of the words in the box. Remember to look for clues in the sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "especially = more than any other",
+      "why_ar": "especially تعني أكثر من غيره: «but especially at mathematics and English»."
+     },
+     {
+      "n": 2,
+      "answer": "extra = more (more work than he had to do for his course)",
+      "why_ar": "extra تعني زيادة: «a lot of extra work» يعني خدمة فوق اللازم."
+     },
+     {
+      "n": 3,
+      "answer": "language of the air = the language used by pilots and air traffic controllers throughout the world; English",
+      "why_ar": "language of the air هي اللغة اللي يتخاطبو بيها الطيّارين في العالم، وهي الإنجليزي."
+     },
+     {
+      "n": 4,
+      "answer": "solo = alone",
+      "why_ar": "solo تعني وحدو: «his first solo flight» يعني طار بلا مساعد."
+     },
+     {
+      "n": 5,
+      "answer": "aviation college = a college where you can learn to be a pilot",
+      "why_ar": "aviation college هي الكلية اللي نتعلّمو فيها الطيران."
+     },
+     {
+      "n": 6,
+      "answer": "pilot's certificate = a piece of paper saying you can fly a plane",
+      "why_ar": "pilot's certificate هي الورقة اللي تقول إنك تقدر تطير بطيارة."
+     }
+    ],
+    "why_ar": "المطلوب: تطلّع معنى كلمات الصندوق من السياق. الطريقة: نقرا الجملة اللي فيها الكلمة، والمعنى يبان من الدليل."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "98",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 90 and 91 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook pages 90 and 91, Exercises A and B.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص90 و91. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص90 و91."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "90",
+    "audio_needed": false,
+    "instruction": "Read the article below quickly and answer these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Paragraph 1: When his hobby started. Paragraph 2: His favourite fish.",
+      "why_ar": "الفقرة الأولى: بداية الهواية، والثانية: الحوت المفضّل. الدليل أول جملة في كل فقرة."
+     },
+     {
+      "n": 2,
+      "answer": "a goldfish, great white shark  b aquarium, sea",
+      "why_ar": "a goldfish وgreat white shark (زوز أنواع)، وb aquarium وsea (زوز أماكن)."
+     }
+    ],
+    "why_ar": "المطلوب: تقرا مقالة بسرعة وتجاوب. الطريقة: نقرا السؤال، ونقلّبو على أول جملة في الفقرة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "91",
+    "audio_needed": false,
+    "instruction": "Read the article again and write short answers to these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "No.",
+      "why_ar": "No: هو يجمع الحوت ويشوفو، موش صيّاد، والدليل «collecting fish»."
+     },
+     {
+      "n": 2,
+      "answer": "A glass bowl.",
+      "why_ar": "«My mother gave me a big glass bowl»: أول حوض كان حوض زجاج كبير."
+     },
+     {
+      "n": 3,
+      "answer": "Stones, plants, water and goldfish.",
+      "why_ar": "«stones and plants in it، filled it with water and put my fish in»."
+     },
+     {
+      "n": 4,
+      "answer": "They were black.",
+      "why_ar": "«I was surprised to see that they were black»: صغار الحوت كانو كحل."
+     },
+     {
+      "n": 5,
+      "answer": "The great white shark.",
+      "why_ar": "«My favourite fish is the great white shark»."
+     },
+     {
+      "n": 6,
+      "answer": "Australia.",
+      "why_ar": "«I went all the way to Australia»: شافو في أستراليا."
+     },
+     {
+      "n": 7,
+      "answer": "1 b  2 a",
+      "why_ar": "aquarium = b (a glass home for fish)، وexpensive = a (not cheap)."
+     }
+    ],
+    "why_ar": "المطلوب: تجاوب بأجوبة قصيرة. الطريقة: نقرا السؤال ونقلّبو على الجملة اللي فيها الجواب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u8-l3-img1",
+    "path": "prep3/u8/images/prep3-u8-l3-img1.jpg",
+    "caption_ar": "كتاب الحصة ص98: مقالة A high-flying job وصورة الطيّار، وكلمات الصندوق في التمرين C.",
+    "w": 800,
+    "h": 1070,
+    "bytes": 107382
+   },
+   {
+    "id": "prep3-u8-l3-img2",
+    "path": "prep3/u8/images/prep3-u8-l3-img2.jpg",
+    "caption_ar": "واجب ص90: مقالة My hobby بصورتين للحوت الذهبي والقرش الأبيض.",
+    "w": 800,
+    "h": 1070,
+    "bytes": 80586
+   },
+   {
+    "id": "prep3-u8-l3-img3",
+    "path": "prep3/u8/images/prep3-u8-l3-img3.jpg",
+    "caption_ar": "واجب ص91: تمرين B الأسئلة من 1 لـ 7 ومطابقة الكلمات بمعانيها.",
+    "w": 800,
+    "h": 1070,
+    "bytes": 59193
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "98 و90",
+   "note_ar": "نص القراية هو مقالة «A high-flying job» في كتاب الحصة ص98 ومقالة «My hobby» في واجب ص90.",
+   "method_ar": "mp3 للمقالتين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "A high-flying job",
+    "Muhammad has always wanted to be a pilot. When he was a little boy, he played with toy planes when other boys played with their cars and trains. He used to sit in the garden and look up at the sky, waiting for a plane to pass over his head. His father sometimes took him to the airport to see the planes.",
+    "Muhammad did very well at school. He worked hard at everything, but especially at mathematics and English because he needed these subjects to be a pilot. He knew that English is the language of the air, so he did a lot of extra work on English in his spare time. Muhammad got top marks in his final school exams and he was able to go to an aviation college in Germany to train to be a pilot.",
+    "Muhammad will never forget his time at the college or the people he met there. On the day when he took off on his first solo flight, he was a little nervous, but he was also excited to be flying a plane by himself. It was really exciting, he told his friends afterwards. Muhammad also had to take written exams which were very difficult. However, he passed them all. The day I got my pilot's certificate was the best day of my life, he said.",
+    "My hobby",
+    "My hobby began when I was a boy and I have enjoyed collecting fish and learning about them since then. When I was ten, I made my own aquarium. My mother gave me a big glass bowl. I put some stones and plants in it, filled it with water and put my fish in. They were goldfish. When the first baby goldfish arrived, I was surprised to see that they were black. Then a friend told me that baby goldfish are always black. They change colour as they get older.",
+    "My favourite fish is the great white shark. Most people think it is a killer. It has attacked 153 people swimming in the sea. But for me, it is a beautiful animal. A few years ago, I went all the way to Australia just to see it in the wild. After about an hour, one appeared next to our boat. It was about five metres long, almost as long as the boat. That was one of the best days of my life."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What is the topic sentence of paragraph 2?",
+    "options": [
+     "Muhammad did very well at school.",
+     "He worked hard at everything.",
+     "Muhammad got top marks in his final school exams."
+    ],
+    "answer": "Muhammad did very well at school.",
+    "why_ar": "الجملة الأولى في الفقرة الثانية هي المفتاحية، والباقي تفاصيل. (كتاب المعلّم ص157)"
+   },
+   {
+    "q_en": "In the text, 'solo' means ___.",
+    "options": [
+     "alone",
+     "with a friend",
+     "slowly"
+    ],
+    "answer": "alone",
+    "why_ar": "first solo flight: أول طيران وحدو. (ص158)"
+   },
+   {
+    "q_en": "Why did Muhammad do extra work on English?",
+    "options": [
+     "Because English is the language of the air.",
+     "Because he liked reading stories.",
+     "Because his father was an English teacher."
+    ],
+    "answer": "Because English is the language of the air.",
+    "why_ar": "«He knew that English is the language of the air, so he did a lot of extra work on English». (ص158)"
+   },
+   {
+    "q_en": "In the workbook article, what colour were the first baby goldfish?",
+    "options": [
+     "black",
+     "gold",
+     "white"
+    ],
+    "answer": "black",
+    "why_ar": "«I was surprised to see that they were black». (كتاب المعلّم ص158)"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "معاني كلمات الصندوق في التمرين C مأخوذة من كتاب المعلّم ص158، وهي بالعربي والإنجليزي مع بعضها؛ التلميذ يقدر يكتبها بأي لغة كيما قال المعلّم.",
+    "المقالة مكتوبة على شكل صفحة ويب (www.pilotcareerblog.com)؛ ما تحقّقناش من الموقع، والنص كامل مطبوع في كتاب الحصة."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح درس القراية بسبع كتل: قراية سريعة وقراية دقيقة، محمد من صغرو، محمد في المدرسة، محمد في الكلية، كلمات الصندوق، مقالة My hobby، والأزمنة في المقالتين.",
+   "نص المقالتين كامل في reading_text باش يصلح لتوليد الصوت بعدين."
+  ]
+ }
+}

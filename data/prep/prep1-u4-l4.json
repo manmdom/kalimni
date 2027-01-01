@@ -1,0 +1,381 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.4 (How do they travel?). المصدر: كتاب الحصة ص32، وكتاب الواجب ص30. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l4",
+  "order": 4,
+  "code": "4.4",
+  "title_en": "How do they travel?",
+  "title_ar": "كيفاش يتنقّلوا؟ — وسايل النقل",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 32,
+    "pdf_page": 34
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 30,
+    "pdf_page": 30
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي وسايل النقل: car, bus, taxi, bike, boat",
+   "يستعمل by + وسيلة: by car / by bus / by taxi",
+   "يستعمل on foot / walk / run / cycle للتنقّل بلا وسيلة",
+   "يسأل How do you travel to …? ويجاوب"
+  ],
+  "vocabulary": [
+   {
+    "en": "by car",
+    "ar_ly": "بالعربية (بالسيارة)",
+    "ipa": "/baɪ kɑː/",
+    "example": "She goes to work by car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "by bus",
+    "ar_ly": "بالباص",
+    "ipa": "/baɪ bʌs/",
+    "example": "He goes to the cinema by bus.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "by taxi",
+    "ar_ly": "بالتاكسي",
+    "ipa": "/baɪ ˈtæksi/",
+    "example": "She goes to the hospital by taxi.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "by bike",
+    "ar_ly": "بالدرّاجة",
+    "ipa": "/baɪ baɪk/",
+    "example": "He cycles to school by bike.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "by boat",
+    "ar_ly": "بالقارب / بالفلوكة",
+    "ipa": "/baɪ bəʊt/",
+    "example": "They go to the island by boat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "walk",
+    "ar_ly": "يمشي (على ساقيه)",
+    "ipa": "/wɔːk/",
+    "example": "She always walks to school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cycle",
+    "ar_ly": "يركب الدرّاجة",
+    "ipa": "/ˈsaɪkl/",
+    "example": "He sometimes cycles to the mall.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "run",
+    "ar_ly": "يجري",
+    "ipa": "/rʌn/",
+    "example": "He runs to school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "always / sometimes",
+    "ar_ly": "دايماً / مرات",
+    "ipa": "/ˈɔːlweɪz/ /ˈsʌmtaɪmz/",
+    "example": "He is always late. He sometimes cycles.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "by + وسيلة",
+    "explain_ar": "by car, by bus, by taxi, by bike, by boat. بلا a/the قبل الوسيلة: by car (مش by a car)."
+   },
+   {
+    "point": "walk / cycle / run",
+    "explain_ar": "هذي أفعال، ما نستعملوش معاها by: She walks to school. He cycles to the mall. He runs to school."
+   },
+   {
+    "point": "always / sometimes",
+    "explain_ar": "always = دايماً (قبل الفعل): He always walks. sometimes = مرات: He sometimes cycles."
+   },
+   {
+    "point": "How do you travel to …?",
+    "explain_ar": "السؤال على الوسيلة: How do you travel to school? — I go to school by bus. / I walk to school."
+   }
+  ],
+  "explain": [
+   {
+    "en": "How do you travel to school? — I go by bus.",
+    "ar_ly": "كيفاش تروح للمدرسة؟ — بالباص.",
+    "label_ar": "نص مطبوع في تمرين C (صندوق الحوار)"
+   },
+   {
+    "en": "She always walks to school.",
+    "ar_ly": "هي دايماً تمشي للمدرسة.",
+    "label_ar": "جملة مطبوعة في تمرين B"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 32,
+    "instruction": "Say the words. Practise the pronunciation.",
+    "answers_ar": "ست صور مع الأسماء: A علياء تسوق عربية، B خالد يطلع في الباص، C سميرة تمشي للمدرسة، D حسن يركب الدرّاجة، E ليلى في التاكسي، F عمر يجري للمدرسة. الطالب ينطق: car, bus, walk, bike/cycle, taxi, run.",
+    "audio_needed": true,
+    "why_ar": "أسماء المواصلات: car، bus، walk، bike، taxi، run. علاش walk وrun بلا by؟ لأن by تحب المركبة، والمشي والجري حركة برجليك — نقولو I walk، مو by walk."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 32,
+    "instruction": "Read and match the sentences to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "A (Alia)",
+      "why_ar": "علياء تسوق عربية → by car."
+     },
+     {
+      "n": 2,
+      "answer": "B (Khaled)",
+      "why_ar": "خالد في الباص → by bus."
+     },
+     {
+      "n": 3,
+      "answer": "C (Sameera)",
+      "why_ar": "سميرة ماشية على ساقيها جنب لوحة المدرسة → walks to school."
+     },
+     {
+      "n": 4,
+      "answer": "D (Hasan)",
+      "why_ar": "حسن راكب درّاجة → cycles."
+     },
+     {
+      "n": 5,
+      "answer": "E (Laila)",
+      "why_ar": "ليلى في تاكسي أصفر → by taxi."
+     },
+     {
+      "n": 6,
+      "answer": "F (Omar)",
+      "why_ar": "عمر يجري وشنطته على ظهره → runs to school."
+     }
+    ],
+    "why_ar": "نطابقو كل جملة بالصورة: علياء by car، خالد by bus، سميرة walk. علاش بالاسم؟ لأن كل صورة عندها اسم، والجملة تقول الاسم والمواصلة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 32,
+    "instruction": "Ask and answer questions about travel. How do you travel to school / the mosque / the mall?",
+    "answers_ar": "حوار حر. نماذج: How do you travel to school? — I walk to school. / How do you travel to the mosque? — I go by car. / How do you travel to the mall? — I go by bus.",
+    "why_ar": "السؤال How do you travel to…? والجواب I walk ولا I go by bus. علاش؟ لأن السؤال على الطريقة، والجواب لازم يذكر الطريقة مو بس المكان.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 30,
+    "lesson_code": "4.4",
+    "instruction": "Write the vowels and match the words to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "taxi (a, i) ↔ صورة B",
+      "why_ar": "t + a + x + i."
+     },
+     {
+      "n": 2,
+      "answer": "bus (u) ↔ صورة D",
+      "why_ar": "b + u + s."
+     },
+     {
+      "n": 3,
+      "answer": "car (a) ↔ صورة E",
+      "why_ar": "c + a + r."
+     },
+     {
+      "n": 4,
+      "answer": "bike (i, e) ↔ صورة A",
+      "why_ar": "b + i + k + e (الدرّاجات في الصورة)."
+     },
+     {
+      "n": 5,
+      "answer": "boat (o, a) ↔ صورة C",
+      "why_ar": "b + oa + t (قارب في الموية)."
+     }
+    ],
+    "why_ar": "نكمّلو الحروف ونوصّلو بالصورة: taxi، bus، car، bike، boat. علاش boat مختلفة؟ لأنها مواصلة في الماء والباقي في الطريق — وهذا يفرق في المعنى."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 30,
+    "lesson_code": "4.4",
+    "instruction": "Put the words in the correct order to make sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He goes to the bank by car.",
+      "why_ar": "ترتيب: فاعل + فعل + to + المكان + by + الوسيلة."
+     },
+     {
+      "n": 2,
+      "answer": "She goes to the hospital by taxi.",
+      "why_ar": "نفس الترتيب مع She."
+     },
+     {
+      "n": 3,
+      "answer": "He sometimes cycles to school.",
+      "why_ar": "sometimes قبل الفعل، وبعدها cycles to school (بلا by)."
+     },
+     {
+      "n": 4,
+      "answer": "I walk or run to school.",
+      "why_ar": "I + walk or run + to school."
+     }
+    ],
+    "why_ar": "نرتبو الكلمات باش نصنعو جملة: He goes to the bank by car. علاش هذا الترتيب؟ لأن الإنجليزي يبدا بالفاعل، وبعدها الفعل، وبعدها المكان، وبعدها الطريقة (by car)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 30,
+    "lesson_code": "4.4",
+    "instruction": "Write a sentence. How do you travel to school?",
+    "answers_ar": "تمرين حر. نموذج: I walk to school. / I go to school by bus. / I go to school by car with my father.",
+    "audio_needed": false,
+    "why_ar": "نكتبو جملة على طريقتنا للمدرسة: I walk to school. علاش بلا by؟ لأن by للمركبة، والمشي ما ياخذش by."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l4-img1",
+    "path": "prep1/u4/images/prep1-u4-l4-cb-a.jpg",
+    "caption_ar": "تمرين A — ست صور: علياء بالعربية، خالد بالباص، سميرة مشي، حسن بالدرّاجة، ليلى بالتاكسي، عمر يجري (كتاب الحصة ص32)",
+    "w": 800,
+    "h": 867,
+    "bytes": 124949
+   },
+   {
+    "id": "prep1-u4-l4-img2",
+    "path": "prep1/u4/images/prep1-u4-l4-cb-b.jpg",
+    "caption_ar": "تمرين B — ست جمل للتوصيل بالصور + صورة التاكسي والباص (كتاب الحصة ص32)",
+    "w": 800,
+    "h": 721,
+    "bytes": 108696
+   },
+   {
+    "id": "prep1-u4-l4-img3",
+    "path": "prep1/u4/images/prep1-u4-l4-cb-c.jpg",
+    "caption_ar": "تمرين C — How do you travel to …? (كتاب الحصة ص32)",
+    "w": 800,
+    "h": 296,
+    "bytes": 33475
+   },
+   {
+    "id": "prep1-u4-l4-img4",
+    "path": "prep1/u4/images/prep1-u4-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — الحروف الناقصة وتوصيل وسايل النقل (كتاب الواجب ص30)",
+    "w": 800,
+    "h": 422,
+    "bytes": 42750
+   },
+   {
+    "id": "prep1-u4-l4-img5",
+    "path": "prep1/u4/images/prep1-u4-l4-wb-b-c.jpg",
+    "caption_ar": "تمرين B (رتّب الكلمات) و C (اكتب جملة) (كتاب الواجب ص30)",
+    "w": 800,
+    "h": 1062,
+    "bytes": 46763
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "She goes to work ___ car.",
+    "options": [
+     "by",
+     "on",
+     "in"
+    ],
+    "answer": "by",
+    "why_ar": "الوسيلة تاخذ by: by car."
+   },
+   {
+    "q_en": "He ___ to school every day. (على ساقيه)",
+    "options": [
+     "walks",
+     "by walk",
+     "walk"
+    ],
+    "answer": "walks",
+    "why_ar": "He + walks (الفعل ياخذ s مع he)."
+   },
+   {
+    "q_en": "How do you travel to the mall? — I go ___ bus.",
+    "options": [
+     "by",
+     "with",
+     "on"
+    ],
+    "answer": "by",
+    "why_ar": "by bus."
+   },
+   {
+    "q_en": "He is ___ late. (دايماً)",
+    "options": [
+     "always",
+     "sometimes",
+     "never"
+    ],
+    "answer": "always",
+    "why_ar": "always = دايماً."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي: تمرين A (Say the words) يحتاج تسجيل من عندنا — النطق مكتوب، الصوت مش متوفر.",
+    "course_book_answers B وworkbook_answers A — التوصيل بحروف الصور (A–F) محتاج نظرة على صور ص32 وWB ص30؛ الجمل نفسها متحققة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "vocabulary — زدنا always/sometimes لأنهم مطبوعين في جمل تمرين B.",
+   "course_book_answers — من قراءة ص32 كصورة (1 يناير 2027)، والتوصيل متحقق من الصور."
+  ]
+ }
+}

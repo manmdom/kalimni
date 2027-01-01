@@ -1,0 +1,352 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.1 (Holidays). المصدر: كتاب الحصة 8–9، وكتاب الواجب 4–5. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l1",
+  "order": 1,
+  "code": "1.1",
+  "title_en": "Holidays",
+  "title_ar": "العطل",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 8,
+    "pdf_page": 9,
+    "page_range_ar": "8–9"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 4,
+    "pdf_page": 5,
+    "page_range_ar": "4–5"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يحكي على عطلة عدّت بالماضي: I went, I saw, I played",
+   "يسأل ويجاوب على العطلة: Did you go away? / What did you do there?",
+   "يفرّق بين الفعل المنتظم (play > played) والفعل الشاذ (go > went)",
+   "يكتب فقرة قصيرة على عطلته ويراجع كتابته بنفسه (spelling، punctuation، missing words)"
+  ],
+  "vocabulary": [
+   {
+    "en": "holiday",
+    "ar_ly": "عطلة",
+    "ipa": "/ˈhɒlədeɪ/",
+    "example": "Did you go away in the summer holidays?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "away",
+    "ar_ly": "بعيد / برّا",
+    "ipa": "/əˈweɪ/",
+    "example": "Did you go away?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "village",
+    "ar_ly": "قريّة",
+    "ipa": "/ˈvɪlɪdʒ/",
+    "example": "I went to a village by the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sea",
+    "ar_ly": "بحر",
+    "ipa": "/siː/",
+    "example": "I went swimming in the sea every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "camping",
+    "ar_ly": "تخييم",
+    "ipa": "/ˈkæmpɪŋ/",
+    "example": "I went camping with my family.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "zoo",
+    "ar_ly": "حديقة الحيوانات",
+    "ipa": "/zuː/",
+    "example": "I went to the zoo.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "I went to the museum.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "match",
+    "ar_ly": "ماتش",
+    "ipa": "/mætʃ/",
+    "example": "I went to a football match.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shopping",
+    "ar_ly": "تسوّق",
+    "ipa": "/ˈʃɒpɪŋ/",
+    "example": "I went shopping with my mother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clothes",
+    "ar_ly": "حوايج",
+    "ipa": "/kləʊðz/",
+    "example": "I made some clothes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "get up",
+    "ar_ly": "يفيق من النوم",
+    "ipa": "/ɡet ʌp/",
+    "example": "I got up late every day.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "The simple past (الماضي البسيط)",
+    "explain_ar": "نستعملو الماضي البسيط على حاجة كملت وخلاص. الفعل المنتظم ياخذ -ed: play > played، visit > visited، finish > finished. الفعل الشاذ ما ياخذش -ed ويتبدل كامل: go > went، see > saw، get up > got up، make > made، take > took. و read في الماضي تبقى read في الكتابة وتنطق /red/."
+   },
+   {
+    "point": "Questions with did",
+    "explain_ar": "السؤال في الماضي يبدا بـ Did + الفاعل + الفعل في المصدر: Did you go away? مش Did you went. والجواب: Yes, I did / No, I didn't. ولما نسألو على حاجة معيّنة: What did you do there?"
+   },
+   {
+    "point": "present vs past",
+    "explain_ar": "I go = نروح عادة، كل مرة. I went = مشيت مرة وخلاص. نفس الفرق في: I play football every day / I played football yesterday."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Ahmad: Did you go away in the summer holidays? Faisal: Yes, I went to a village by the sea. Ahmad: What did you do there? Faisal: Oh, I went swimming every day. And ...",
+    "ar_ly": "أحمد: سافرت في عطلة الصيف؟ فيصل: اي، مشيت لقريّة على البحر. أحمد: شنو عملت غادي؟ فيصل: كنت نعوم كل يوم. و…",
+    "label_ar": "نص الحوار ص8"
+   },
+   {
+    "en": "Rasha: Did you go away in the holidays? Huda: No, Muna and I stayed home. Rasha: What did you do all the time? Huda: Oh, lots of things. I ... Muna: Not very much. I ...",
+    "ar_ly": "رشا: سافرتو في العطلة؟ هدى: لا، أنا ومُنى قعدنا في البيت. رشا: شنو عملتو كل الوقت؟ هدى: هلبا حوايج. أنا … مُنى: مش هلبا. أنا …",
+    "label_ar": "نص الحوار ص8"
+   },
+   {
+    "en": "The twelve cards: I went shopping. / I learned to cook. / I got up late every day. / I went camping. / I went to the zoo. / I went fishing. / I saw my friends every day. / I went to a football match. / I made some clothes. / We listened to music. / I read lots of books. / I went to the museum.",
+    "ar_ly": "الكروت الاثناش: مشيت نتسوّق / تعلمت نطبخ / فقت متأخر كل يوم / مشيت نتخيّم / مشيت لحديقة الحيوانات / مشيت نصطاد / شفت صحابي كل يوم / مشيت لماتش كورة / خيّطت حوايج / سمعنا موسيقى / قريت هلبا كتب / مشيت للمتحف.",
+    "label_ar": "ملخّص من الكاتب للكروت ص9"
+   },
+   {
+    "en": "We use the simple past to talk about actions or situations in the past. I went shopping. I finished work.",
+    "ar_ly": "نستعملو الماضي البسيط على أفعال ولا حالات في الماضي. مشيت نتسوّق. كمّلت الخدمة.",
+    "label_ar": "نص مطبوع في الكتاب ص9"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 8,
+    "instruction": "Read and choose. What do you think Faisal, Muna and Huda did in the summer holidays?",
+    "answers_ar": "الحوارات ناقصة والكروت في ص9 تكمّلها. من المقطع 1 (Transcripts ص93):\nفيصل: مشيت لقريّة على البحر، عوّمت كل يوم، ومشيت نصطاد > الكروت: I went fishing (والسباحة مذكورة في الصوت بس ما فماش ليها كرت).\nهدى: قعدت في البيت مع مُنى، شفت صحابي كل يوم، وخيّطت حوايج > I saw my friends every day / I made some clothes.\nمُنى: فقت متأخر كل يوم، قريت هلبا كتب، وتعلمت نطبخ > I got up late every day / I read lots of books / I learned to cook.\nوالستة الباقية من الكروت (went shopping / went camping / went to the zoo / went to a football match / we listened to music / went to the museum) ما ذكرهاش حد من الثلاثة في المقطع 1، فهي كروت زايدة للاختيار في تمرين B (المحادثات الحرة).",
+    "audio_needed": true,
+    "verify_note_ar": "ملاحظة على النص: هدى قالت lots of things وعدّت حاجتين، ومُنى قالت Not very much وعدّت ثلاثة. هذا نص المقطع 1 بالحرف، فخلّيناه زي ما هو وما وزّعناش الكروت على المزاج. وتمرين A سؤاله What do you THINK، فالتوقّع قبل السماع مسموح، والجواب النهائي من المقطع. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "درس اليوم على الماضي: نحكي على حاجة صارت وخلاص. الأفعال هنا كلها ماضي (went, saw, made, got up)، وكل كرت فيه فعل ماضي، فتشوف الفعل وتطابقو مع اللي قالوه في الصوت. علاش؟ لأن الكرت ما فيهش اسم صاحبه، الفعل هو اللي يدلّك."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 9,
+    "instruction": "Now listen and check. Then practise different conversations.",
+    "answers_ar": "الكروت الاثناش: I went shopping. / I learned to cook. / I got up late every day. / I went camping. / I went to the zoo. / I went fishing. / I saw my friends every day. / I went to a football match. / I made some clothes. / We listened to music. / I read lots of books. / I went to the museum.",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "هذا تحقّق: تسمع المقطع وتعاود تعدّ الكروت. لو غلطت، المشكل في السماع مش في القاعدة، فتعاود تسمع الجملة وحدها."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 9,
+    "instruction": "Talk about what you did in the holidays.",
+    "answers_ar": "نشاط كلام بلا جواب ثابت: كل طالب يحكي شنو عمل في عطلته ويستعمل أفعال الماضي، ويقدر يزيد من عنده. التصحيح على صيغة الماضي مش على المحتوى.",
+    "audio_needed": false,
+    "why_ar": "توا الدور عليك: تحكي على عطلتك انت. استعمل نفس الأفعال اللي خذيناها (went, saw, played). ما فيه جواب غلط، والتصحيح على صيغة الماضي بس."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 4,
+    "lesson_code": "1.1",
+    "instruction": "Read and answer the questions. Then ask your partner. Tick for yes, cross for no.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "الأسئلة 13 كلهم بـ Did you …: go away? / go to the park? / go to any parties? / go shopping? / play any games? / visit your friends? / watch TV? / read any books? / help in the house? / go on a picnic? / go camping? / go to the cinema? / stay at home?",
+      "why_ar": "كل سؤال يبدا بـ Did you وبعده الفعل في المصدر، مش الماضي."
+     },
+     {
+      "n": 2,
+      "answer": "أجوبة شخصية: ✓ ولا ✗ في عمود You وعمود Your partner",
+      "why_ar": "مافيش جواب واحد صح. الطالب يجاوب على روحه وبعدها يسأل صاحبه بنفس الأسئلة."
+     }
+    ],
+    "why_ar": "الأسئلة كلها تبدأ بـ Did you، وبعدها الفعل يرجع للمصدر: Did you go…? مش Did you went. علاش؟ لأن did وحدها تحمل الماضي، فالفعل يبقى في المصدر. والجواب ✓ ولا ✗ على حسب اللي عملته انت.",
+    "verify_note_ar": "دليل الصفحة: الفوتر المطبوع ص4 شفناه على PDF 5."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 4,
+    "lesson_code": "1.1",
+    "instruction": "Did you or your partner do anything else? Make notes.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "ملاحظات حرة تحت You: و Your partner:",
+      "why_ar": "سطرين فارغين، كل واحد يكتب حاجة زايدة عملها هو ولا صاحبه، بالفعل في الماضي."
+     }
+    ],
+    "why_ar": "هنا تكتب انت، ما فيه جواب كتاب. سطرين: حاجة عملتها انت وحاجة عملها صاحبك، وكل فعل في الماضي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 4,
+    "lesson_code": "1.1",
+    "instruction": "Use the past simple to complete the sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "played — I played football yesterday.",
+      "why_ar": "play منتظم: +ed > played. yesterday تدل على الماضي."
+     },
+     {
+      "n": 2,
+      "answer": "bought — He bought a new smartphone.",
+      "why_ar": "buy شاذ: buy > bought، ما تزيدش -ed."
+     },
+     {
+      "n": 3,
+      "answer": "took — We took an exam last week.",
+      "why_ar": "take شاذ: take > took. last week ماضي."
+     },
+     {
+      "n": 4,
+      "answer": "visited — She visited her grandparents last weekend.",
+      "why_ar": "visit منتظم: +ed > visited، وتنطق /ˈvɪzɪtɪd/ بمقطع زايد."
+     }
+    ],
+    "why_ar": "القاعدة اللي خذيناها: الفعل المنتظم ياخذ -ed (play > played)، والشاذ يتبدل كامل (buy > bought، take > took). وعلاش yesterday و last week؟ لأنهم يقولولك الزمن ماضي، فالفعل لازم يكون ماضي.",
+    "verify_note_ar": "الجمل منقولة حرفياً من كتاب الواجب ص4: 1 I ___ (play) football yesterday. 2 He ___ (buy) a new smartphone. 3 We ___ (take) an exam last week. 4 She ___ (visit) her grandparents last weekend."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 5,
+    "lesson_code": "1.1",
+    "instruction": "Write a paragraph about your holidays in your notebook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب حر. كتاب المعلم يعطي نموذج: فقرة على زيارة عمّ ساكن قريب من صبراتة، سباحة ولعب كورة، ووقت زين.",
+      "why_ar": "مافيش جواب واحد صح. المهم كل الأفعال في الماضي، ويراجع كتابته بالـ Writing tip (spelling، wrong words، punctuation، missing words) قبل ما يكتبها نظيفة."
+     }
+    ],
+    "why_ar": "هذا تمرين كتابة: فقرة على عطلتك. ما فيه جواب واحد صح، والتقييم على حاجة وحدة: كل الأفعال في الماضي. وراجع كتابتك قبل ما تسلّم.",
+    "verify_note_ar": "نموذج كتاب المعلم ص19 مقروء من الصورة، وما نقلناهش حرفياً."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l1-img1",
+    "path": "prep2/u1/images/prep2-u1-l1-cb-dialogues.jpg",
+    "caption_ar": "حوارات الدرس 1: أحمد وفيصل، رشا وهدى، ومُنى (كتاب الحصة ص8)",
+    "w": 800,
+    "h": 977,
+    "bytes": 76374
+   },
+   {
+    "id": "prep2-u1-l1-img2",
+    "path": "prep2/u1/images/prep2-u1-l1-cb-cards.jpg",
+    "caption_ar": "الكروت الاثناش: شنو عملت في العطلة (كتاب الحصة ص9)",
+    "w": 800,
+    "h": 732,
+    "bytes": 52947
+   },
+   {
+    "id": "prep2-u1-l1-img3",
+    "path": "prep2/u1/images/prep2-u1-l1-cb-grammar.jpg",
+    "caption_ar": "صندوق القاعدة: الماضي البسيط (كتاب الحصة ص9)",
+    "w": 800,
+    "h": 207,
+    "bytes": 11463
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Did you ___ away in the holidays?",
+    "options": [
+     "go",
+     "went",
+     "going"
+    ],
+    "answer": "go",
+    "why_ar": "بعد did الفعل يرجع للمصدر، فـ go مش went."
+   },
+   {
+    "q_en": "I ___ to the zoo last Friday.",
+    "options": [
+     "go",
+     "went",
+     "goed"
+    ],
+    "answer": "went",
+    "why_ar": "go شاذ: go > went، و last Friday ماضي."
+   },
+   {
+    "q_en": "She ___ her grandparents last weekend.",
+    "options": [
+     "visit",
+     "visited",
+     "visits"
+    ],
+    "answer": "visited",
+    "why_ar": "visit منتظم: +ed > visited، و last weekend ماضي."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

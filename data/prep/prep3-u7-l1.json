@@ -1,0 +1,548 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "الدرس الأول في الوحدة 7: عناوين صحفية من ست بلدان على مشاكل البيئة، مطابقة العنوان بالصورة، تحليل بناء العنوان، وواجب صفحات 77 و78.",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u7",
+  "order": 7,
+  "title_en": "Saving Our World",
+  "title_ar": "نحميو عالمنا",
+  "course_book_pages": [
+   82,
+   93
+  ],
+  "workbook_pages": [
+   77,
+   87
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u7-l1",
+  "order": 1,
+  "code": "7.1",
+  "title_en": "World Problems",
+  "title_ar": "مشاكل العالم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "82",
+    "pdf_page": "83"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "77-78",
+    "pdf_page": "78-79"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (82) وصفحتين في الواجب (77 و78). مفتاح أجوبة كتاب المعلّم في ص132."
+  },
+  "objectives_ar": [
+   "يقرا ستة عناوين صحفية من ست بلدان ويطابق كل عنوان بالصورة المناسبة",
+   "يتعرّف على ست مشاكل بيئية: الدنيا تسخن، موت الحيوانات، تلوّث الهوا، الزبالة، الزيت في البحر، ونفايات المصنع",
+   "يفهم إن العنوان الصحفي موش جملة كاملة، وينقصوه أدوات التعريف وأفعال be",
+   "يرجّع العنوان لجملة كاملة بفعل وأداة في مكانهم",
+   "يكتب جملة كاملة على شكل عنوان صحفي قصير",
+   "يعبّر على مشاكل بيئة بلادو ويقترح حلول ليها"
+  ],
+  "vocabulary": [
+   {
+    "en": "headline",
+    "ar_ly": "عنوان صحفي، مانشيت",
+    "ipa": "/ˈhedlaɪn/",
+    "example": "Newspaper headlines are usually not complete sentences.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "scientist",
+    "ar_ly": "عالم (باحث)",
+    "ipa": "/ˈsaɪəntɪst/",
+    "example": "World getting warmer, scientists say.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pollution",
+    "ar_ly": "تلوّث",
+    "ipa": "/pəˈluːʃn/",
+    "example": "Air pollution a danger to young and old, doctor warns.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pollute",
+    "ar_ly": "يلوّث",
+    "ipa": "/pəˈluːt/",
+    "example": "Oil pollutes beaches.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "litter",
+    "ar_ly": "زبالة مرمية، قمامة",
+    "ipa": "/ˈlɪtə(r)/",
+    "example": "Litter drowns town!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "waste",
+    "ar_ly": "نفايات، فضلات",
+    "ipa": "/weɪst/",
+    "example": "Waste from factory pollutes town's water supply.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "oil",
+    "ar_ly": "زيت، بترول",
+    "ipa": "/ɔɪl/",
+    "example": "Oil kills thousands of sea birds and pollutes beaches.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wildlife",
+    "ar_ly": "الحياة البرية، الحيوانات البرية",
+    "ipa": "/ˈwaɪldlaɪf/",
+    "example": "Water pollution is a huge danger to the local population and wildlife.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "danger",
+    "ar_ly": "خطر",
+    "ipa": "/ˈdeɪndʒə(r)/",
+    "example": "Air pollution is a danger to young and old people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "desert",
+    "ar_ly": "صحراء",
+    "ipa": "/ˈdezə(r)t/",
+    "example": "The moving desert is swallowing up Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "population",
+    "ar_ly": "سكّان",
+    "ipa": "/ˌpɒpjuˈleɪʃn/",
+    "example": "Water pollution is a huge danger to the local population.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "decline",
+    "ar_ly": "انخفاض، نقصان",
+    "ipa": "/dɪˈklaɪn/",
+    "example": "The number of wild leopards is in sharp decline.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "العنوان الصحفي بلا أدوات تعريف وبلا فعل be",
+    "explain_ar": "العنوان الصحفي يحذف أدوات التعريف a و an و the، ويحذف أفعال be (is, are, was, were). لهذا نلقاو «World getting warmer» والمعنى الكامل «The world is getting warmer». وقتاش نكتبو عنوان، نحيدو هالكلمات الصغيرة ونخلّيو المعنى الكبير بس. (كتاب المعلّم ص132)"
+   },
+   {
+    "point": "المضارع البسيط في العناوين",
+    "explain_ar": "العنوان يحكي على حاجة صارت ولا تصير بالمضارع البسيط، حتى كان الوقت ماضي: «Litter drowns town!» و«Oil kills thousands of sea birds». هذا يخلّي الخبر قريب وحاضر عند القاري. (كتاب المعلّم ص132)"
+   },
+   {
+    "point": "الاسم + التصريف الثالث",
+    "explain_ar": "كثير عناوين تجي بلا فاعل واضح: «Sixteen elephants found dead» و«Race stopped by bad weather» و«Two killed in hotel fire». الشكل: اسم + التصريف الثالث، والمعنى: تمّ ولا صار. كان نرجّعوها جملة كاملة نزيدو was/were: «Sixteen elephants were found dead». (كتاب المعلّم ص132)"
+   },
+   {
+    "point": "الاقتباس في العنوان",
+    "explain_ar": "كان الكلام متاع حدّ، العنوان يقتبسو بين علامتين ويتحط اسم المتكلّم في الآخر: «'Not my fault,' driver said». وقتاش نرجّعوه لجملة كاملة نقولو: «The driver said it was not his fault»."
+   }
+  ],
+  "explain": [
+   {
+    "en": "A headline is a short title over a newspaper report.",
+    "ar_ly": "العنوان الصحفي (headline) هو سطر قصير وكبير يجي فوق الخبر في الجريدة، وغرضو يخلّي القاري يقرا الخبر ولا لا. العنوان ياخذ كلمات قليلة، ويحطّ أهم معلومة في الأول: شنو صار، وين، وقدّاش. في هالدرس عندنا ستة عناوين من ست بلدان: ألمانيا، كينيا، اليابان، بريطانيا، أمريكا، وفرنسا.",
+    "label_ar": "شنو هو العنوان الصحفي"
+   },
+   {
+    "en": "Headlines leave out small words: articles and the verb be.",
+    "ar_ly": "العنوان موش جملة كاملة. يحذف a و an و the، ويحذف is و are و was و were. «World getting warmer» أصلها «The world is getting warmer». «Sixteen elephants found dead» أصلها «Sixteen elephants were found dead». «Air pollution a danger to young and old» أصلها «Air pollution is a danger to young and old people». لهذا لما نقراو عنوان، نعرفو الكلمات الناقصة من غير ما نلقاوها مكتوبة.",
+    "label_ar": "الكلمات الناقصة في العنوان"
+   },
+   {
+    "en": "From a headline to a full sentence.",
+    "ar_ly": "باش نرجّعو العنوان لجملة كاملة، نسألو روحنا ثلاثة أسئلة: شكون الفاعل؟ وين الفعل be الناقص؟ وشنو الأداة الناقصة؟ في «Race stopped by bad weather» الفاعل هو race، نزيدو was، والجملة تولّي «The race was stopped by bad weather». وفي «Two killed in hotel fire» نزيدو were و people: «Two people were killed in a hotel fire».",
+    "label_ar": "من العنوان للجملة الكاملة"
+   },
+   {
+    "en": "From a full sentence to a headline.",
+    "ar_ly": "وكان مشينا في الاتجاه الآخر، نحيدو الأدوات وأفعال be، ونستعملو المضارع البسيط ولا التصريف الثالث. «The moving desert is swallowing up Libya» تولّي «Moving desert swallowing up Libya». «The number of wild leopards is in sharp decline» تولّي «Wild leopards in sharp decline». «Water pollution is a huge danger to the local population and wildlife» تولّي «Water pollution danger to population and wildlife».",
+    "label_ar": "من الجملة للعنوان"
+   },
+   {
+    "en": "Matching a headline to a picture.",
+    "ar_ly": "الصورة تعطينا المفتاح. صورة الدببة البيضاء على الجليد تحكي على الدنيا اللي تسخن، فالعنوان الأول (ألمانيا) يمشي معاها. صورة الفيلة الميتة تمشي مع عنوان كينيا. صورة الدخان الخارج من المداخن تمشي مع تلوّث الهوا في اليابان. صورة الزبالة وسط المدينة تمشي مع «Litter drowns town» في بريطانيا. صورة الطير المغطّى بالزيت تمشي مع عنوان أمريكا، والميّة الوسخة الخارجة من البوابة تمشي مع عنوان فرنسا.",
+    "label_ar": "مطابقة العنوان بالصورة"
+   },
+   {
+    "en": "Reporting what someone said in a headline.",
+    "ar_ly": "كان الخبر فيه كلام حدّ، العنوان يحط الكلام بين علامتين ويسمّي المتكلّم في الآخر: «'Not my fault,' driver said». ولما نقراوه نفهمو بلي السوّاق قال إن الغلط موش غلطو، وموش لازم نلقاو الفعل said في الأول.",
+    "label_ar": "الاقتباس في العنوان"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "82",
+    "audio_needed": false,
+    "instruction": "Read these newspaper headlines from around the world and match them to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "d",
+      "why_ar": "ألمانيا: «World getting warmer» تمشي مع صورة الدببة البيضاء على الجليد اللي يذوب، لأن الجليد يذوب من السخانة."
+     },
+     {
+      "n": 2,
+      "answer": "b",
+      "why_ar": "كينيا: «Sixteen elephants found dead» تمشي مع صورة الفيلة الميتة."
+     },
+     {
+      "n": 3,
+      "answer": "e",
+      "why_ar": "اليابان: «Air pollution a danger to young and old» تمشي مع صورة الدخان الخارج من المداخن."
+     },
+     {
+      "n": 4,
+      "answer": "a",
+      "why_ar": "بريطانيا: «Litter drowns town» تمشي مع صورة الزبالة وسط المدينة."
+     },
+     {
+      "n": 5,
+      "answer": "f",
+      "why_ar": "أمريكا: «Oil kills thousands of sea birds» تمشي مع صورة الطير المغطّى بالزيت."
+     },
+     {
+      "n": 6,
+      "answer": "c",
+      "why_ar": "فرنسا: «Waste from factory...» تمشي مع صورة الميّة الوسخة الخارجة من البوابة."
+     }
+    ],
+    "verify_note_ar": "المفتاح مطبوع في كتاب المعلّم ص132: 1 d، 2 b، 3 e، 4 a، 5 f، 6 c.",
+    "why_ar": "المطلوب: توصّل كل عنوان بالصورة. الطريقة: نقرا العنوان ونشوفو الصورة اللي تورّي نفس المشكل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "82",
+    "audio_needed": false,
+    "instruction": "Discuss these questions. What do you know about these problems? Do you know the reasons for them? What can we do about them?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I know that the world is getting warmer because of smoke from cars and factories, and that litter and waste pollute our streets and water.",
+      "why_ar": "سؤال نقاش: تقول شنو تعرف على هذي المشاكل، مثلاً الدنيا تسخن من الدخان. هذا مثال، والجواب يتبدّل.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: The reasons are too much smoke, too much rubbish, and factories that throw their waste into rivers and the sea.",
+      "why_ar": "سؤال حرّ على الأسباب: دخان هلبا، زبالة هلبا، زيت في البحر. المهم تعلّل.",
+      "answer_type": "example"
+     },
+     {
+      "n": 3,
+      "answer": "Example: We can collect the litter, keep our streets clean, plant trees, and tell people about these problems.",
+      "why_ar": "سؤال حرّ على الحلول: نلمّو الزبالة، نخلّيو الشوارع نظيفة، ونمنعو الزيت.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين نقاش حرّ في مجموعات (كتاب المعلّم ص132)؛ كل جواب معقول مقبول.",
+    "why_ar": "المطلوب: تناقش المشاكل اللي في العناوين. الطريقة: نقولو شنو نعرفو، الأسباب، والحلول، وكل جواب يعلّل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "82",
+    "audio_needed": false,
+    "instruction": "Newspaper headlines are usually not complete sentences. Which words are missing in the headlines (1-6) that appear in Exercise A?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The and is: The world is getting warmer, scientists say.",
+      "why_ar": "العنوان ناقصو الفعل is: The world is getting warmer. العنوان يحذف أفعال be دايماً."
+     },
+     {
+      "n": 2,
+      "answer": "were: Sixteen elephants were found dead.",
+      "why_ar": "العنوان ناقصو were: Sixteen elephants were found dead. الشكل: اسم + التصريف الثالث، والجملة الكاملة تحتاج was/were."
+     },
+     {
+      "n": 3,
+      "answer": "is and people: Air pollution is a danger to young and old people, a doctor warns.",
+      "why_ar": "العنوان ناقصو is وpeople: Air pollution is a danger to young and old people. كلمة old تحتاج اسم بعدها."
+     },
+     {
+      "n": 4,
+      "answer": "a: Litter drowns a town!",
+      "why_ar": "العنوان ناقصو الأداة a: Litter drowns a town. كل اسم مفرد معدود يحتاج أداة."
+     },
+     {
+      "n": 5,
+      "answer": "the",
+      "why_ar": "العنوان 5 ناقصو the قبل beaches: Oil kills thousands of sea birds and pollutes the beaches."
+     },
+     {
+      "n": 6,
+      "answer": "a",
+      "why_ar": "العنوان 6 ناقصو a قبل factory وthe قبل town's: Waste from a factory pollutes the town's water supply."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الستة مطبوعة في كتاب المعلّم ص132–133، والملخّص في ص134: الناقص أدوات a/an/the وأفعال be.",
+    "why_ar": "المطلوب: ترجّع العناوين لجُمل كاملة. القاعدة: نزيدو الأدوات (a, the) وأفعال be (is, was, were)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "82",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 77 and 78 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to D on pages 77 and 78.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص77 و78. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "verify_note_ar": "إحالة من كتاب الحصة ص82.",
+    "why_ar": "التمرين يحوّل للواجب ص77 و78."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "77",
+    "lesson_code": "7.1",
+    "audio_needed": false,
+    "instruction": "Write these sentences as headlines. 1 The moving desert is swallowing up Libya. 2 A Green Team are cleaning up Libya's streets. 3 The number of wild leopards is in sharp decline. 4 Water pollution is a huge danger to the local population and wildlife.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Moving desert swallowing up Libya",
+      "why_ar": "نحيّدو The وis، ونخلّيو المعنى الكبير: Moving desert swallowing up Libya. العنوان بلا أدوات وبلا be."
+     },
+     {
+      "n": 2,
+      "answer": "Green Team cleaning up Libya's streets",
+      "why_ar": "نحيّدو A وare، ونستعملو التصريف الثالث: Green Team cleaning up Libya's streets."
+     },
+     {
+      "n": 3,
+      "answer": "Wild leopards in sharp decline",
+      "why_ar": "نحيّدو The وis: Wild leopards in sharp decline. الصفة in decline تعطي الخبر."
+     },
+     {
+      "n": 4,
+      "answer": "Water pollution a huge danger to local population and wildlife",
+      "why_ar": "نحيّدو is وa وthe: Water pollution a huge danger to local population and wildlife."
+     }
+    ],
+    "verify_note_ar": "المفتاح مطبوع في كتاب المعلّم ص133: 1 Moving desert swallowing up Libya 2 Green Team cleaning up Libya's streets 3 Wild leopards in sharp decline 4 Water pollution a huge danger to local population and wildlife.",
+    "why_ar": "المطلوب: تحوّل جُمل لعناوين. القاعدة: نحيّدو الأدوات وأفعال be، ونخلّيو المعنى الكبير."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "77",
+    "lesson_code": "7.1",
+    "audio_needed": false,
+    "instruction": "Write these headlines as full sentences. 1 'Not my fault,' driver said 2 Race stopped by bad weather 3 Two killed in hotel fire",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "'It was not my fault,' the driver said.",
+      "why_ar": "نرجّعو الفعل said مكانو في الجملة، ونزيدو it: «It was not my fault,» the driver said."
+     },
+     {
+      "n": 2,
+      "answer": "The race was stopped by bad weather.",
+      "why_ar": "نزيدو was قبل stopped، لأن الجملة مجهولة والفاعل موش مهم."
+     },
+     {
+      "n": 3,
+      "answer": "Two people were killed in a hotel fire.",
+      "why_ar": "نزيدو people بعد Two وwere قبل killed: Two people were killed in a hotel fire."
+     }
+    ],
+    "verify_note_ar": "المفتاح مطبوع في كتاب المعلّم ص133.",
+    "why_ar": "المطلوب: ترجّع العناوين لجُمل كاملة. القاعدة: نزيدو الفعل الناقص (was/were) والفاعل (people)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "78",
+    "lesson_code": "7.1",
+    "audio_needed": false,
+    "instruction": "Read the newspaper report and choose the best headline. Tick one only. (A Litter, B The big clean-up, C Lots of people go out picking up litter)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "B The big clean-up",
+      "why_ar": "التقرير كامل يحكي على حملة تنظيف كبيرة، فالعنوان B هو الأنسب. A وC يحكو على تفاصيل صغيرة."
+     }
+    ],
+    "verify_note_ar": "المفتاح في كتاب المعلّم ص133: Headline B is the best headline.",
+    "why_ar": "المطلوب: تختار العنوان الأنسب للتقرير. الطريقة: العنوان لازم يحكي على الخبر الكبير، موش على تفصيل."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "78",
+    "lesson_code": "7.1",
+    "audio_needed": false,
+    "instruction": "Now read the report again and answer the questions. Write short answers. 1 When did people help to clean up litter? 2 In which two places did university students work? 3 Where did schoolchildren work? 4 How did Jameela describe these places? 5 What makes them dangerous? 6 Think of one reason why litter can be dangerous to children. 7 Who might be the youngest worker? 8 What is your opinion of what Saeed Abdullah said?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "In their spare time.",
+      "why_ar": "التقرير: «For the past three months»: في وقت فراغهم."
+     },
+     {
+      "n": 2,
+      "answer": "In streets in the town and in a park.",
+      "why_ar": "«We went to different streets in the town and to a park»: الشوارع والحديقة."
+     },
+     {
+      "n": 3,
+      "answer": "In picnic places outside the city.",
+      "why_ar": "«We were sent to picnic places outside the city»: أماكن النزهة برّا المدينة."
+     },
+     {
+      "n": 4,
+      "answer": "Lovely places, but not lovely when they're covered with old cans, bottles, plastic bags and food. They're very dangerous.",
+      "why_ar": "واجب ص78: «They're lovely places... but not lovely when covered... They're very dangerous.» الجواب يجمع الوصفين."
+     },
+     {
+      "n": 5,
+      "answer": "Litter (old cans, bottles, plastic bags, food).",
+      "why_ar": "«old cans, bottles, plastic bags and food»: هذي هي الزبالة."
+     },
+     {
+      "n": 6,
+      "answer": "Children might cut themselves on old cans and bottles.",
+      "why_ar": "سؤال تفكير: الأطفال يقدرو يجرحو روحم بالعلب والقراطل، وهذا خطر حقيقي.",
+      "answer_type": "example"
+     },
+     {
+      "n": 7,
+      "answer": "Mona.",
+      "why_ar": "«even little Mona»: مونا الصغيرة هي اللي شاركت."
+     },
+     {
+      "n": 8,
+      "answer": "I agree with him. I think he's right.",
+      "why_ar": "سؤال رأي: تقول موافق ولا لا وعلاش، وكلام سعيد يعطي سبب.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "المفتاح مطبوع في كتاب المعلّم ص133 (Possible answers 1–8).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على التقرير. الطريقة: نقرا السؤال ونقلّبو على الجملة في التقرير."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u7-l1-img1",
+    "path": "prep3/u7/images/prep3-u7-l1-img1.jpg",
+    "caption_ar": "صفحة 82 كاملة من كتاب الحصة: ستة عناوين صحفية من ست بلدان، الصور a–f، تمرين النقاش B، وتمرين الكلمات الناقصة C",
+    "w": 800,
+    "h": 1076,
+    "bytes": 104602
+   },
+   {
+    "id": "prep3-u7-l1-img2",
+    "path": "prep3/u7/images/prep3-u7-l1-img2.jpg",
+    "caption_ar": "صفحة 77 كاملة من كتاب الواجب: تمرين A (جمل تولّي عناوين) وتمرين B (عناوين تولّي جمل)",
+    "w": 800,
+    "h": 1076,
+    "bytes": 47580
+   },
+   {
+    "id": "prep3-u7-l1-img3",
+    "path": "prep3/u7/images/prep3-u7-l1-img3.jpg",
+    "caption_ar": "صفحة 78 كاملة من كتاب الواجب: التقرير الصحفي عن حملة التنظيف، تمرين C اختيار العنوان، وتمرين D الأسئلة الثمانية",
+    "w": 800,
+    "h": 1076,
+    "bytes": 102957
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "82",
+   "note_ar": "نص القراية هو العناوين الستة في كتاب الحصة ص82 والتقرير الصحفي في واجب ص78.",
+   "method_ar": "mp3 للعناوين الستة وmp3 لتقرير حملة التنظيف، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Germany: World getting warmer, scientists say",
+    "Kenya: Sixteen elephants found dead",
+    "Japan: Air pollution a danger to young and old, doctor warns",
+    "UK: Litter drowns town!",
+    "USA: Oil kills thousands of sea birds and pollutes beaches",
+    "France: Waste from factory pollutes town's water supply",
+    "For the past three months, hundreds of people have worked in their spare time cleaning up litter. Everything was carefully planned, so people knew what they had to do."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Which headline goes with the picture of the polar bears on the ice?",
+    "options": [
+     "World getting warmer, scientists say",
+     "Sixteen elephants found dead",
+     "Litter drowns town!"
+    ],
+    "answer": "World getting warmer, scientists say",
+    "why_ar": "الدببة البيضاء على الجليد الذايب تمشي مع عنوان ألمانيا (ص82)."
+   },
+   {
+    "q_en": "Which word is missing in the headline 'Sixteen elephants found dead'?",
+    "options": [
+     "were",
+     "is",
+     "the"
+    ],
+    "answer": "were",
+    "why_ar": "الجملة الكاملة: Sixteen elephants were found dead (كتاب المعلّم ص132)."
+   },
+   {
+    "q_en": "Which word is missing in the headline 'Litter drowns town!'?",
+    "options": [
+     "a",
+     "the",
+     "is"
+    ],
+    "answer": "a",
+    "why_ar": "الجملة الكاملة: Litter drowns a town (ص132)."
+   },
+   {
+    "q_en": "In the workbook report, how long did the clean-up last?",
+    "options": [
+     "three months",
+     "three weeks",
+     "three days"
+    ],
+    "answer": "three months",
+    "why_ar": "التقرير: For the past three months (واجب ص78)."
+   },
+   {
+    "q_en": "Who was the youngest person picking up litter in the report?",
+    "options": [
+     "Mona",
+     "Jameela",
+     "Ahmed"
+    ],
+    "answer": "Mona",
+    "why_ar": "التقرير: little Mona, she's only four (واجب ص78)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "مفتاح أجوبة الوحدة 7 مطبوع في كتاب المعلّم ص132–133 وقابلناه كامل، وما فماش سماع في هذا الدرس."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "شرح بناء العنوان الصحفي بست عناصر: شنو هو العنوان، الكلمات الناقصة، من العنوان للجملة، من الجملة للعنوان، مطابقة العنوان بالصورة، والاقتباس في العنوان.",
+   "أمثلة إضافية للعناوين من واجب ص77 و78 ومن التقرير."
+  ]
+ }
+}

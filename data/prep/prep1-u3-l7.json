@@ -1,0 +1,253 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.7 (What do you want to do?). المصدر: كتاب الحصة ص27، وكتاب الواجب ص25. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l7",
+  "order": 7,
+  "code": "3.7",
+  "title_en": "What do you want to do?",
+  "title_ar": "شن تحب تعمل اليوم؟ — want to",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 27,
+    "pdf_page": 29
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 25,
+    "pdf_page": 25
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل What do you want to do? و Do you want to …?",
+   "يعطي سبب للرفض: It's too cold / too hot / I don't like … / I can't …",
+   "يقترح: Let's …",
+   "يكتب حوار كامل من كلمات مفتاحية"
+  ],
+  "vocabulary": [
+   {
+    "en": "want to",
+    "ar_ly": "يحب / يبي يعمل",
+    "ipa": "/wɒnt tuː/",
+    "example": "What do you want to do today?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "too cold",
+    "ar_ly": "بارد هلبا",
+    "ipa": "/tuː kəʊld/",
+    "example": "No, it's too cold.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "too hot",
+    "ar_ly": "حامي هلبا",
+    "ipa": "/tuː hɒt/",
+    "example": "No, it's too hot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Let's …",
+    "ar_ly": "يالله نمشيو / خلّينا",
+    "ipa": "/lets/",
+    "example": "Let's go to the park.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "a good idea",
+    "ar_ly": "فكرة مليحة",
+    "ipa": "/ə ɡʊd aɪˈdɪə/",
+    "example": "That's a good idea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "the park",
+    "ar_ly": "الحديقة",
+    "ipa": "/ðə pɑːk/",
+    "example": "Let's go to the park.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Do you want to …? — No, it's too cold.",
+    "explain_ar": "السؤال: Do you want to go to the beach? الجواب: No, it's too cold. / It's too hot. / I don't like … / I can't …"
+   },
+   {
+    "point": "الاقتراح: Let's …",
+    "explain_ar": "لما نقترحو: Let's go to the park. (خلّينا نمشيو للحديقة). والرد: That's a good idea."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Hasan: What do you want to do today, Ali? — Ali: I don't know. — Hasan: Do you want to go to the beach? — Ali: No, it's too cold. Let's go to the park. — Hasan: That's a good idea.",
+    "ar_ly": "حسن: شن تحب تعمل اليوم يا علي؟ — علي: ما نعرفش. — حسن: تحب نمشيو للبحر؟ — علي: لا، بارد هلبا. خلّينا نمشيو للحديقة. — حسن: فكرة مليحة.",
+    "label_ar": "نص مطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 27,
+    "instruction": "Listen and follow the conversation.",
+    "answers_ar": "الحوار كامل: What do you want to do today, Ali? / I don't know. / Do you want to go to the beach? / No, it's too cold. Let's go to the park. / That's a good idea. — علي رفض البحر لأنه بارد، واقترح الحديقة.",
+    "audio_needed": true,
+    "why_ar": "السؤال Do you want to + الفعل؟ والجواب No, it's too cold. والاقتراح Let's + الفعل. علاش to بعد want؟ لأن want تاخذ to دايماً. وعلاش let's بلا to؟ لأنها اقتراح مباشر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 27,
+    "instruction": "Make conversations.",
+    "answers_ar": "الصندوق: Ask: Do you want to …? Answer: No, it's too cold. / It's too hot. / I don't like … / I can't … Suggest: Let's … — والصور: تنس الطاولة، الرسم، ألعاب الكمبيوتر، التسوّق، الكرة، الكيك. نماذج: Do you want to play table tennis? — No, it's too hot. Let's go shopping. / Do you want to make a cake? — No, I can't cook. Let's play computer games.",
+    "audio_needed": false,
+    "why_ar": "نبدّلو الفكرة والسبب: too hot، too cold، I can't… وبعدها نقترحو بديل بـ Let's. علاش نقترحو بديل؟ لأن الرفض بلا اقتراح يخلّي الحوار واقف."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 25,
+    "lesson_code": "3.7",
+    "instruction": "Read the sentences. Then listen and circle true (T) or false (F).",
+    "answers_ar": "خمس جمل: 1 Salwa wants to go to the beach. 2 Aisha wants to go to the beach. 3 Salwa doesn't want to make a cake. 4 Aisha can't cook. 5 Aisha likes shopping. — كلها T/F والتمرين سماع: ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "audio_needed": true,
+    "why_ar": "سماع: نسمع الجمل ونعلّمو T ولا F. علاش ما نجاوبوش؟ لأن الحكم على الجملة يجي من الصوت، وهو مش متوفر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 25,
+    "lesson_code": "3.7",
+    "instruction": "Write a conversation.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Fatima: Do you want to go to the beach?"
+     },
+     {
+      "n": 2,
+      "answer": "Hala: No, it's too cold. I like walking."
+     },
+     {
+      "n": 3,
+      "answer": "Fatima: Let's go to the park."
+     },
+     {
+      "n": 4,
+      "answer": "Hala: OK."
+     }
+    ],
+    "why_ar": "نكتبو حوار كامل بأربع أسطر: سؤال، رفض بسببه، اقتراح، موافقة. علاش نفس الترتيب؟ لأن الحوار في الكتاب ماشي هكي، والتمرين يبي نفس القالب.",
+    "verify_note_ar": "الحل مبني على الكلمات المفتاحية المطبوعة تحت الصور وعلى نموذج الحوار في كتاب الحصة ص27."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l7-img1",
+    "path": "prep1/u3/images/prep1-u3-l7-cb-a.jpg",
+    "caption_ar": "تمرين A — حوار حسن وعلي (كتاب الحصة ص27)",
+    "w": 800,
+    "h": 336,
+    "bytes": 34030
+   },
+   {
+    "id": "prep1-u3-l7-img2",
+    "path": "prep1/u3/images/prep1-u3-l7-cb-b.jpg",
+    "caption_ar": "تمرين B — صندوق الاقتراحات والصور (كتاب الحصة ص27)",
+    "w": 800,
+    "h": 526,
+    "bytes": 48989
+   },
+   {
+    "id": "prep1-u3-l7-img3",
+    "path": "prep1/u3/images/prep1-u3-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — جمل true / false للسماع (كتاب الواجب ص25)",
+    "w": 800,
+    "h": 493,
+    "bytes": 36365
+   },
+   {
+    "id": "prep1-u3-l7-img4",
+    "path": "prep1/u3/images/prep1-u3-l7-wb-b.jpg",
+    "caption_ar": "تمرين B — كتابة حوار من كلمات مفتاحية (كتاب الواجب ص25)",
+    "w": 800,
+    "h": 455,
+    "bytes": 27142
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ you want to go to the beach?",
+    "options": [
+     "Do",
+     "Are",
+     "Is"
+    ],
+    "answer": "Do",
+    "why_ar": "السؤال بـ Do you want to …?"
+   },
+   {
+    "q_en": "No, it's ___ cold.",
+    "options": [
+     "too",
+     "to",
+     "two"
+    ],
+    "answer": "too",
+    "why_ar": "too = هلبا / زايد."
+   },
+   {
+    "q_en": "___ go to the park.",
+    "options": [
+     "Let's",
+     "Let",
+     "Lets"
+    ],
+    "answer": "Let's",
+    "why_ar": "الاقتراح: Let's + فعل."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A (Listen and circle T/F) — تمرين سماع بلا مفتاح ولا صوت رسمي.",
+    "course_book_answers A (Listen and follow) — الحوار مطبوع في الكتاب."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص27 و25 كصور (1 يناير 2027)."
+  ]
+ }
+}

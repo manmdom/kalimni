@@ -1,0 +1,269 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.2 (How much is it?). المصدر: كتاب الحصة ص22، وكتاب الواجب ص21. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l2",
+  "order": 2,
+  "code": "3.2",
+  "title_en": "How much is it?",
+  "title_ar": "بقدّاش؟ — الأثمان بالدينار",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 22,
+    "pdf_page": 24
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 21,
+    "pdf_page": 21
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل How much is/are …? ويجاوب بالثمن",
+   "يقرا الأرقام الكبيرة (101، 200، 5½)",
+   "يعرف إن LD = دينار ليبي",
+   "يفرّق بين is (حاجة وحدة) و are (زوز ولا أكثر)"
+  ],
+  "vocabulary": [
+   {
+    "en": "How much is it?",
+    "ar_ly": "بقدّاش؟ (حاجة وحدة)",
+    "ipa": "/haʊ mʌtʃ ɪz ɪt/",
+    "example": "How much is the television?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "How much are they?",
+    "ar_ly": "بقدّاش؟ (زوز ولا أكثر)",
+    "ipa": "/haʊ mʌtʃ ə ðeɪ/",
+    "example": "How much are the CDs?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "LD (Libyan Dinars)",
+    "ar_ly": "دينار ليبي",
+    "ipa": "/ˌel ˈdiː/",
+    "example": "It's 120 LD.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "each",
+    "ar_ly": "الواحد بـ / كل واحد",
+    "ipa": "/iːtʃ/",
+    "example": "They're 1 LD each.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "a hundred and one",
+    "ar_ly": "مية وواحد",
+    "ipa": "/ə ˈhʌndrəd ənd wʌn/",
+    "example": "101 = a hundred and one",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "five and a half",
+    "ar_ly": "خمسة ونص",
+    "ipa": "/faɪv ənd ə hɑːf/",
+    "example": "5½ = five and a half",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "How much is …? / How much are …?",
+    "explain_ar": "حاجة وحدة: How much is the television? — It's 120 LD. زوز ولا أكثر: How much are the CDs? — They're 1 LD each."
+   },
+   {
+    "point": "الأرقام الكبيرة",
+    "explain_ar": "101 = a hundred and one، 200 = two hundred، 5½ = five and a half، 7½ = seven and a half."
+   }
+  ],
+  "explain": [
+   {
+    "en": "How much is the television? — It's 120 LD. / How much are the CDs? — They're 1 LD each.",
+    "ar_ly": "بقدّاش التلفزة؟ — 120 دينار. / بقدّاش السي ديات؟ — دينار الواحد.",
+    "label_ar": "نص مطبوع في الكتاب"
+   },
+   {
+    "en": "Look! 101 a hundred and one · 200 two hundred · 5½ five and a half · LD = Libyan Dinars",
+    "ar_ly": "شوف! 101 مية وواحد · 200 ميتين · 5½ خمسة ونص · LD = دينار ليبي",
+    "label_ar": "صندوق Look! المطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 22,
+    "instruction": "Listen and identify the numbers you hear.",
+    "answers_ar": "الأرقام المطبوعة: 173، 258، 369، 428، 7½، 9½. التمرين سماع: الطالب يسمع ويحدّد أي رقم سمع. ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "audio_needed": true,
+    "why_ar": "سماع: نسمع الرقم ونختار من المطبوع (173، 258، 369، 428، 7½، 9½). علاش ما نجاوبوش؟ لأن الصوت هو اللي يقول أي رقم، وهو مش متوفر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 22,
+    "instruction": "Say the numbers.",
+    "answers_ar": "Look!: 101 = a hundred and one، 200 = two hundred، 5½ = five and a half. ونفس الشي: 173 = a hundred and seventy-three، 258 = two hundred and fifty-eight، 369 = three hundred and sixty-nine، 428 = four hundred and twenty-eight، 7½ = seven and a half، 9½ = nine and a half.",
+    "audio_needed": false,
+    "why_ar": "فوق المية نقولو: a hundred + and + الباقي، زي a hundred and seventy-three. علاش and؟ لأنها تفصل المية عن الباقي. و200 = two hundred بلا and لأن ما فيها باقي. والنص = and a half: five and a half."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 22,
+    "instruction": "Read the prices.",
+    "answers_ar": "الأثمان من الصورة: البسكليت 80 LD، التلفزة 120 LD، الراديو 21 LD، الكمبيوتر 400 LD، السمّاعات (walkman) 30 LD، الجينز 12 LD، الكاميرا 48 LD، الموتوسيكل 400 LD، الساعة 15 LD، والسي ديات 1 LD each (الواحد بدينار).",
+    "why_ar": "نقرا الثمن من الصورة: البسكليت 80 LD. علاش من الصورة؟ لأن كل حاجة مكتوب حداها ثمنها، وما نخمّنوش رقم من راسنا."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 22,
+    "instruction": "Ask and answer questions about prices in pairs.",
+    "answers_ar": "نموذج من الكتاب: How much is the television? — It's 120 LD. / How much are the CDs? — They're 1 LD each. نماذج ثانية: How much is the bike? — It's 80 LD. / How much is the watch? — It's 15 LD.",
+    "audio_needed": false,
+    "why_ar": "السؤال: How much is + حاجة وحدة؟ — It's… وHow much are + حوايج جمع؟ — They're… علاش الفرق؟ لأن is للمفرد وare للجمع. وما نقولوش How much is the CDs — هذا خطأ شائع."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 21,
+    "lesson_code": "3.2",
+    "instruction": "How much? Answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "How much is the bag? — It's 20 LD.",
+      "why_ar": "الكارتون اللي حدا الشنطة: 20 LD."
+     },
+     {
+      "n": 2,
+      "answer": "How much are the books? — They're 80 LD.",
+      "why_ar": "كتب (جمع) فنسألو are ونجاوبو They're. الثمن 80 LD."
+     },
+     {
+      "n": 3,
+      "answer": "How much is the bike? — It's 80 LD.",
+      "why_ar": "البسكليت 80 LD."
+     },
+     {
+      "n": 4,
+      "answer": "How much is the watch? — It's 45 LD.",
+      "why_ar": "الكارتون اللي حدا الساعة: 45 LD."
+     },
+     {
+      "n": 5,
+      "answer": "How much are the trousers? — They're 22 LD.",
+      "why_ar": "البنطلون (trousers) دايماً جمع، فـ are و They're. الثمن 22 LD."
+     },
+     {
+      "n": 6,
+      "answer": "How much is the camera? — It's 33 LD.",
+      "why_ar": "الكاميرا 33 LD."
+     }
+    ],
+    "why_ar": "ست أسئلة، وكل جواب يتبع السؤال: is ← It's، وare ← They're. علاش؟ لأن الجواب لازم يطابق المفرد والجمع، والثمن من الصورة اللي في الصفحة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l2-img1",
+    "path": "prep1/u3/images/prep1-u3-l2-cb-a-b.jpg",
+    "caption_ar": "تمرين A (سماع الأرقام) و B مع صندوق Look! (كتاب الحصة ص22)",
+    "w": 800,
+    "h": 469,
+    "bytes": 25786
+   },
+   {
+    "id": "prep1-u3-l2-img2",
+    "path": "prep1/u3/images/prep1-u3-l2-cb-c.jpg",
+    "caption_ar": "تمرين C — أثمان الأشياء بالدينار (كتاب الحصة ص22)",
+    "w": 800,
+    "h": 605,
+    "bytes": 71805
+   },
+   {
+    "id": "prep1-u3-l2-img3",
+    "path": "prep1/u3/images/prep1-u3-l2-wb-a.jpg",
+    "caption_ar": "تمرين A — أسئلة How much عن الأشياء (كتاب الواجب ص21)",
+    "w": 800,
+    "h": 1162,
+    "bytes": 104116
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "How much ___ the CDs? — They're 1 LD each.",
+    "options": [
+     "are",
+     "is",
+     "am"
+    ],
+    "answer": "are",
+    "why_ar": "CDs جمع، فنسألو بـ are."
+   },
+   {
+    "q_en": "How much is the bag? — ___ 80 LD.",
+    "options": [
+     "It's",
+     "They're",
+     "He's"
+    ],
+    "answer": "It's",
+    "why_ar": "حاجة وحدة = It's."
+   },
+   {
+    "q_en": "5½ = five and a ___.",
+    "options": [
+     "half",
+     "quarter",
+     "hundred"
+    ],
+    "answer": "half",
+    "why_ar": "النص = a half."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "course_book_answers A (Listen and identify) — تمرين سماع بلا مفتاح ولا صوت رسمي.",
+    "workbook_answers A — الأثمان من الصورة، بس ما فيهاش مفتاح مطبوع؛ الحل محسوب من الكارتونات."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص22 و21 كصور (1 يناير 2027)."
+  ]
+ }
+}

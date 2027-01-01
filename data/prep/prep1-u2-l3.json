@@ -1,0 +1,359 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 2 — الدرس 2.3 (What does your uncle do?). المصدر: كتاب الحصة ص15، وكتاب الواجب ص14-15. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u2",
+  "order": 2,
+  "title_en": "Family and jobs",
+  "title_ar": "العايلة والوظايف",
+  "course_book_pages": [
+   13,
+   20
+  ],
+  "workbook_pages": [
+   12,
+   19
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u2-l3",
+  "order": 3,
+  "code": "2.3",
+  "title_en": "What does your uncle do?",
+  "title_ar": "شنو يخدم عمك؟ — الوظايف",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 15,
+    "pdf_page": 17
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "14-15",
+    "pdf_page": "14-15"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم أسماء ثمان وظايف بالإنجليزي",
+   "يسأل What does … do? ويجاوب He's / She's a …",
+   "يستعمل a قبل الوظيفة",
+   "يوصّل الجملة بالصورة الصح من الوجه واللباس"
+  ],
+  "vocabulary": [
+   {
+    "en": "doctor",
+    "ar_ly": "طبيب",
+    "ipa": "/ˈdɒktə(r)/",
+    "example": "My father is a doctor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "teacher",
+    "ar_ly": "أستاذ",
+    "ipa": "/ˈtiːtʃə(r)/",
+    "example": "My mother is a teacher.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "policeman",
+    "ar_ly": "شرطي",
+    "ipa": "/pəˈliːsmən/",
+    "example": "My brother is a policeman.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "farmer",
+    "ar_ly": "فلاح",
+    "ipa": "/ˈfɑːmə(r)/",
+    "example": "My grandfather is a farmer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "student",
+    "ar_ly": "طالب",
+    "ipa": "/ˈstjuːdnt/",
+    "example": "My sister is a student.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fireman",
+    "ar_ly": "رجل مطافي",
+    "ipa": "/ˈfaɪəmən/",
+    "example": "My cousin is a fireman.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shopkeeper",
+    "ar_ly": "صاحب دكان / بيّاع",
+    "ipa": "/ˈʃɒpkiːpə(r)/",
+    "example": "My uncle is a shopkeeper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "nurse",
+    "ar_ly": "ممرض / ممرضة",
+    "ipa": "/nɜːs/",
+    "example": "My aunt is a nurse.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "What does … do? — He's / She's a …",
+    "explain_ar": "السؤال على الشغل: What does your father do? والجواب: He's a farmer. لو بنت نقولو She's a nurse. الفعل does يجي مع he/she في السؤال، والفعل يرجع أصله (do مش does) في الجواب."
+   },
+   {
+    "point": "a قبل الوظيفة",
+    "explain_ar": "مع الوظايف نستعملو a: He's a doctor. She's a teacher. ما نقولوش He's doctor."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Eight people, eight jobs: doctor, teacher, policeman, farmer, student, fireman, shopkeeper, nurse.",
+    "ar_ly": "ثمانية ناس وثمانية وظايف: طبيب، أستاذ، شرطي، فلاح، طالب، رجل مطافي، صاحب دكان، ممرض.",
+    "label_ar": "ملخّص من الكاتب (الصور والكلمات مطبوعة في ص15)"
+   },
+   {
+    "en": "In the book: What does your father do? — He's a farmer.",
+    "ar_ly": "في الكتاب: شنو يخدم أبوك؟ — فلاح. نسألو بـ What does … do? ونجاوبو بـ He's / She's + الوظيفة.",
+    "label_ar": "نص مطبوع في الكتاب (تمرين B)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 15,
+    "instruction": "Read the sentences and match them to the correct pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "My father is a doctor. — B",
+      "why_ar": "B راجل لابس بدلة بيضا وسامع بالسماعة (stethoscope) = طبيب."
+     },
+     {
+      "n": 2,
+      "answer": "My mother is a teacher. — F",
+      "why_ar": "H مرا شعرها طويل لابسة قميص أزرق = الأستاذة."
+     },
+     {
+      "n": 3,
+      "answer": "My brother is a policeman. — G",
+      "why_ar": "G راجل بلباس أزرق وقبعة سودا عليها شارة = شرطي."
+     },
+     {
+      "n": 4,
+      "answer": "My grandfather is a farmer. — A",
+      "why_ar": "D راجل كبير بالقبعة الحمرا والنظارة = فلاح."
+     },
+     {
+      "n": 5,
+      "answer": "My sister is a student. — H",
+      "why_ar": "F بنت شعرها مجعّد ماسكة أوراق/كرّاسة = طالبة."
+     },
+     {
+      "n": 6,
+      "answer": "My cousin is a fireman. — E",
+      "why_ar": "E راجل لابس خوذة المطافي = رجل مطافي."
+     },
+     {
+      "n": 7,
+      "answer": "My uncle is a shopkeeper. — D",
+      "why_ar": "A راجل كبير بقبعة بيضا ومريول أبيض = صاحب دكان (نفس الصورة اللي في 2.4 رقم 5)."
+     },
+     {
+      "n": 8,
+      "answer": "My aunt is a nurse. — C",
+      "why_ar": "C مرا بقبعة بيضا ومريول أزرق = ممرضة (نفس الصورة اللي في 2.4 رقم 2)."
+     }
+    ],
+    "why_ar": "نطابقو كل جملة بالصورة. الجملة تقول المهنة، والصورة توري أدواتها: doctor ← سماعة، teacher ← أوراق، farmer ← تراكتور. علاش نطابقو بالأدوات؟ لأن الوجوه ما تنعرفش، والأدوات هي الدليل.",
+    "verify_note_ar": "الصور مقروءة من ص15 بدقة 500dpi ومقارنة بصور ص16 (نفس الوجوه): A = 5، B = 1، C = 2، D = 6، E = 3، F = 4، G = 8، H = 7."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 15,
+    "instruction": "Point. Ask and answer questions in pairs.",
+    "answers_ar": "تمرين كلام على نفس الصور: What does your father do? — He's a farmer. نماذج: What does your mother do? — She's a teacher. · What does your brother do? — He's a policeman. · What does your sister do? — She's a student. · What does your uncle do? — He's a shopkeeper. · What does your aunt do? — She's a nurse.",
+    "audio_needed": false,
+    "why_ar": "السؤال على المهنة: What does your father do? والجواب He's a doctor. علاش does؟ لأن الفاعل هو (he) والـ s تلزم. وعلاش a قبل المهنة؟ لأن المهنة وحدة معدودة. وزي ما خذينا في 2.1: she تاخذ She's."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 14,
+    "lesson_code": "2.3",
+    "instruction": "Write the words. Match them to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "chertae = teacher → الصورة 3 (أوراق)",
+      "why_ar": "الحروف مبعثرة. والكتاب موصّل رقم 1 بالصورة 3 ك مثال محلول، يعني teacher = الأوراق."
+     },
+     {
+      "n": 2,
+      "answer": "ordtoc = doctor → الصورة 6 (سماعة)",
+      "why_ar": "doctor: الحروف مبعثرة، والصورة سماعة طبيب."
+     },
+     {
+      "n": 3,
+      "answer": "endsutt = student → الصورة 2 (كتاب)",
+      "why_ar": "student: الصورة كرّاسة/كتاب."
+     },
+     {
+      "n": 4,
+      "answer": "keeshporep = shopkeeper → الصورة 7 (ميزان)",
+      "why_ar": "shopkeeper: الميزان يوزن البضاعة في الدكان."
+     },
+     {
+      "n": 5,
+      "answer": "refamr = farmer → الصورة 4 (تراكتور)",
+      "why_ar": "farmer: التراكتور."
+     },
+     {
+      "n": 6,
+      "answer": "ernafim = fireman → الصورة 5 (خوذة)",
+      "why_ar": "fireman: خوذة المطافي السودا."
+     },
+     {
+      "n": 7,
+      "answer": "urnes = nurse → الصورة 1 (سيرينج/حقنة)",
+      "why_ar": "nurse: الحقنة."
+     },
+     {
+      "n": 8,
+      "answer": "olipcenam = policeman → الصورة 8 (هراوة)",
+      "why_ar": "policeman: الهراوة (baton)."
+     }
+    ],
+    "why_ar": "الحروف مبعثرة فنرتبهم: chertae = teacher، ordtoc = doctor. وبعدها نوصّلو بالصورة اللي فيها أداة المهنة. علاش نبداو بالكلمة؟ لأن الحروف هي اللي تعطينا المهنة قبل الصورة.",
+    "verify_note_ar": "الصور مقروءة من ص14 بدقة 600dpi (1 يناير 2027)، والخط الموصول في الكتاب (1 ← 3) مقروء من الصفحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "14-15",
+    "lesson_code": "2.3",
+    "instruction": "Answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What does Ali's father do? — He's a doctor. (محلول في الكتاب)",
+      "why_ar": "الصورة جنبه سماعة = طبيب."
+     },
+     {
+      "n": 2,
+      "answer": "What does Omar's uncle do? — He's a shopkeeper.",
+      "why_ar": "الصورة ميزان = صاحب دكان."
+     },
+     {
+      "n": 3,
+      "answer": "He's a student. / She's a student.",
+      "why_ar": "الصورة كتاب = طالب. كوزان جاك في 2.2 فيهم Lucy (بنت)، فالجواب يصلح للزوز."
+     },
+     {
+      "n": 4,
+      "answer": "What does Aisha's aunt do? — She's a teacher.",
+      "why_ar": "الصورة أوراق = أستاذة، و Aisha بنت فـ She's."
+     }
+    ],
+    "why_ar": "أربعة أسئلة، وكل جواب يبدا بـ He's ولا She's + a + المهنة. علاش He ولا She؟ لأن السؤال يقول father/uncle (ولد) ولا aunt (بنت). والقاعدة نفسها اللي في 2.3 A."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u2-l3-img1",
+    "path": "prep1/u2/images/prep1-u2-l3-cb-a.jpg",
+    "caption_ar": "تمرين A — ثمان جمل وثمان صور وظايف (كتاب الحصة ص15)",
+    "w": 800,
+    "h": 1095,
+    "bytes": 72084
+   },
+   {
+    "id": "prep1-u2-l3-img2",
+    "path": "prep1/u2/images/prep1-u2-l3-cb-b.jpg",
+    "caption_ar": "تمرين B — What does your father do? (كتاب الحصة ص15)",
+    "w": 800,
+    "h": 325,
+    "bytes": 16071
+   },
+   {
+    "id": "prep1-u2-l3-img3",
+    "path": "prep1/u2/images/prep1-u2-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — كلمات مبعثرة وتوصيل بالصور (كتاب الواجب ص14)",
+    "w": 800,
+    "h": 1369,
+    "bytes": 51673
+   },
+   {
+    "id": "prep1-u2-l3-img4",
+    "path": "prep1/u2/images/prep1-u2-l3-wb-b.jpg",
+    "caption_ar": "تمرين B — أسئلة على وظايف العايلة (كتاب الواجب ص14-15)",
+    "w": 800,
+    "h": 996,
+    "bytes": 64655
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الجمل والحوار بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "What ___ your father do?",
+    "options": [
+     "do",
+     "does",
+     "is"
+    ],
+    "answer": "does",
+    "why_ar": "مع he/she/it في السؤال نستعملو does."
+   },
+   {
+    "q_en": "My mother is ___ teacher.",
+    "options": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "a",
+    "why_ar": "قبل الوظيفة نستعملو a."
+   },
+   {
+    "q_en": "My aunt is a nurse. ___ works in a hospital.",
+    "options": [
+     "He",
+     "She",
+     "It"
+    ],
+    "answer": "She",
+    "why_ar": "aunt = مرا، فـ She."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مودل ثاني — مراجعة وحدة 2 (1 يناير 2027)",
+   "review_result": "22 بند: طُبّقت كلها (توصيل الوظايف في 2.3/2.4، الدارجة، الـ22 بند).",
+   "unverified_items": [
+    "مراجعة وحدة 2: ما عندناش صور كاملة للصفحات (كتاب الحصة ص13–20، كتاب الواجب ص12–19) — الصور المقصوصة تغطي التمارين بس، فما نضمنوش إن ما فيش تمرين مقصوص برا الإطار.",
+    "أرقام الصفحات مبنية على قاعدة: كتاب الحصة = PDF ناقص 2، وكتاب الواجب = PDF. تحتاج تأكيد من تذييل الورق نفسه.",
+    "ما فيش Teacher Book رسمي لأولى إعدادي (اتأكد من موقع الناشر) — التوصيل في 2.3/2.4 محسوم من داخل الكتاب (جمل 2.8) مش من مفتاح رسمي."
+   ],
+   "status_ar": "مراجَع بمودل ثاني وطُبّقت بنوده؛ باقي تأكيد أرقام الصفحات وصور الصفحات الكاملة قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور (500–600dpi، 1 يناير 2027).",
+   "توصيل الصور في 2.3 (A–H) اتعاود بمقارنة الوجوه مع 2.4 (1–8): نفس الثمان وجوه في الصفحتين."
+  ]
+ }
+}

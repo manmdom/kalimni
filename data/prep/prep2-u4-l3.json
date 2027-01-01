@@ -1,0 +1,520 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 4 — الدرس 4.3 (The Monkey in the Café). المصدر: كتاب الحصة 46، وكتاب الواجب 43–44. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "مرح مع الإنجليزي 1",
+  "course_book_pages": [
+   42,
+   48
+  ],
+  "workbook_pages": [
+   41,
+   46
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u4-l3",
+  "order": 3,
+  "code": "4.3",
+  "title_en": "The Monkey in the Café",
+  "title_ar": "القرد في المقهى",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 46,
+    "pdf_page": 47,
+    "page_range_ar": "46"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 43,
+    "pdf_page": 44,
+    "page_range_ar": "43–44"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص44 = PDF 45، ص47 = PDF 48؛ الواجب ص41 = PDF 42، ص46 = PDF 47."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا قصة The Monkey in the Café ويطلّع معنى الكلمات الجديدة من السياق بلا قاموس",
+   "يعرف معاني: popular، freezing، artist، luckily من الجملة اللي فيها الكلمة (Reading tip)",
+   "يفهم القصة كاملة: القرد اللي دخل المقهى، شرد، وهرب بعد ما كسّر الحوايج",
+   "يكمّل نص بزمنه الصح: past simple، past continuous، present perfect، مستقبل",
+   "يستعمل عبارات القصة: calm down، starving، grabbed، leapt، chased، spilled، escaped، mess"
+  ],
+  "vocabulary": [
+   {
+    "en": "popular",
+    "ar_ly": "محبوب / الناس تحبّه",
+    "ipa": "/ˈpɒpjələ(r)/",
+    "example": "This café is very popular.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "freezing",
+    "ar_ly": "بارد هلبا (برد قارس)",
+    "ipa": "/ˈfriːzɪŋ/",
+    "example": "It was freezing, so I bought a warm coat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "artist",
+    "ar_ly": "رسّام / فنّان",
+    "ipa": "/ˈɑːtɪst/",
+    "example": "The artist painted many pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "luckily",
+    "ar_ly": "لحسن الحظ",
+    "ipa": "/ˈlʌkəli/",
+    "example": "Luckily, I found my wallet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "scream",
+    "ar_ly": "يصرّخ",
+    "ipa": "/skriːm/",
+    "example": "The woman screamed when she saw the monkey.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "calm down",
+    "ar_ly": "يهدّي روحه",
+    "ipa": "/kɑːm daʊn/",
+    "example": "Calm down! It's only a monkey.",
+    "vocabulary_type": "phrase"
+   },
+   {
+    "en": "starving",
+    "ar_ly": "جيعان هلبا",
+    "ipa": "/ˈstɑːvɪŋ/",
+    "example": "The monkey was starving.",
+    "vocabulary_type": "adjective"
+   },
+   {
+    "en": "grab",
+    "ar_ly": "يخطف بيده",
+    "ipa": "/græb/",
+    "example": "The monkey grabbed the cake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leap",
+    "ar_ly": "ينقز",
+    "ipa": "/liːp/",
+    "example": "It leapt onto the table.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chase",
+    "ar_ly": "يجري ورا",
+    "ipa": "/tʃeɪs/",
+    "example": "The waiter chased the monkey.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spill",
+    "ar_ly": "يكبّ (يسيل)",
+    "ipa": "/spɪl/",
+    "example": "The monkey spilled the coffee.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "escape",
+    "ar_ly": "يهرب",
+    "ipa": "/ɪˈskeɪp/",
+    "example": "The monkey escaped through the window.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mess",
+    "ar_ly": "خِربقة / حالة مكرّفة",
+    "ipa": "/mes/",
+    "example": "What a mess!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "problem",
+    "ar_ly": "مشكلة",
+    "ipa": "/ˈprɒbləm/",
+    "example": "No problem!",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Past simple و Past continuous",
+    "explain_ar": "الماضي البسيط للحدث اللي كمّل: The monkey grabbed the cake. الماضي المستمر للحدث اللي كان يمشي في الخلفية: I was drinking my coffee when the monkey came in. الحدث القصير يقطع الحدث الطويل."
+   },
+   {
+    "point": "Present perfect",
+    "explain_ar": "have/has + التصريف الثالث، لحدث صار ونتيجته توا: Have you tidied up your room? Yes, I have. ما نحدّدوش الوقت بالضبط."
+   },
+   {
+    "point": "طلّع المعنى من السياق",
+    "explain_ar": "ما تحتاجش قاموس لكل كلمة. شوف الكلمات اللي حواليها: freezing + had to buy more clothes to keep warm = بارد هلبا. popular + a lot of people go there every day = محبوب. artist + painted many pictures = رسّام."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "The Monkey in the Café",
+    "ar_ly": "الدرس قصة قصيرة على قرد دخل مقهى، وأكل، وكبّ القهوة، وهرب. القصة مكتوبة بأزمنة مختلفة، وفيها كلمات حمراء لازم تعرف معناها من السياق مش من القاموس. هذي مهارة Reading tip اللي في الصفحة."
+   },
+   {
+    "label_ar": "التمرين A",
+    "en": "Work out the meaning of the red words",
+    "ar_ly": "أربع جمل، في كل واحدة كلمة حمراء. نقراو الجملة كاملة ونشوفو الدليل: popular > a lot of people go there every day؛ freezing > had to buy more clothes to keep warm؛ artist > painted many pictures؛ luckily > الكلمة تجي قبل ما يقول إنه عدّى الطريق بسلام."
+   },
+   {
+    "label_ar": "التمرين B: القصة",
+    "en": "Read the story",
+    "ar_ly": "القصة فيها تسع كلمات حمراء: screamed، calm down، starving، grabbed، leapt، chased، spilled، escaped، mess. نقراو القصة مرتين: مرة للفهم العام، ومرة نطلّعو معنى كل كلمة من الجملة اللي فيها."
+   },
+   {
+    "label_ar": "الأزمنة في القصة",
+    "en": "Mixed tenses",
+    "ar_ly": "القصة أغلبها ماضي بسيط: Suddenly a monkey came in؛ grabbed a burger؛ leapt over to another table؛ the waiters chased the monkey؛ the drinks spilled؛ it escaped. وفيه ماضي مستمر في الوصف: Muna was having lunch. المضارع التام ما يجيش في القصة نفسها، يجي في تمارين كتاب الواجب (already، just، tomorrow)."
+   },
+   {
+    "label_ar": "فخّ شائع",
+    "en": "chase / escape",
+    "ar_ly": "chase = واحد يجري ورا واحد باش يمسكه. escape = اللي كان مجري عليه يهرب. الجملة: The waiter chased the monkey, but it escaped. الاثنين في نفس الجملة وبمعنيين متعاكسين."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 46,
+    "instruction": "Work out the meaning of the red words from the context.",
+    "answers_ar": [
+     "1) The amusement park is very popular. A lot of people go there every day. — popular = محبوب، يزوروه هلبا. الدليل: a lot of people go there every day.",
+     "2) When I went to England last winter, it was freezing. I had to buy more clothes to keep warm. — freezing = بارد هلبا. الدليل: I had to buy more clothes to keep warm.",
+     "3) Stubbs is a very famous English artist. He painted many pictures of horses. — artist = رسّام. الدليل: He painted many pictures of horses.",
+     "4) Luckily, I saw the car coming before I started to cross the road. — luckily = لحسن الحظ. الدليل: شاف الكرهبة جاية قبل ما يبدا يعدّي، فما صارش حادث."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الجمل الأربع مكتوبة حرفياً في الصفحة ص46 (تحت مربّع Reading tip)، والدليل من نفس الجملة. الأجوبة من كتاب المعلم ص78.",
+    "why_ar": "المعنى من الدليل في الجملة اللي بعد الكلمة: a lot of people go there = popular. يعني الكلمة تتفهم من الجملة اللي تفسّرها، مش من الترجمة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 46,
+    "instruction": "Read the story 'The Monkey in the Café'.",
+    "answers_ar": [
+     "ما فيش أسئلة على القصة في كتاب الحصة، التمرين قراءة فقط.",
+     "معاني الكلمات الحمراء في القصة: screamed = صرّخ؛ calm down = هدّي روحك؛ starving = جيعان هلبا؛ grabbed = خطف بيده؛ leapt = نقز؛ chased = جرى ورا؛ spilled = كبّ؛ escaped = هرب؛ mess = خربقة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "القصة مقروءة كاملة من الصفحة؛ ما فيش مفتاح لأن ما فيش أسئلة.",
+    "why_ar": "قراءة فقط. الكلمات الحمرا هي اللي تتفهم من السياق، وكل وحدة تعود في التمارين اللي بعدها."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 43,
+    "lesson_code": "4.3",
+    "audio_needed": false,
+    "instruction": "Read and complete Len's story. Write the correct form of the verb in brackets.",
+    "why_ar": "كل فعل في الصورة ولا في الحكاية: الحدث اللي كمّل ياخذ الماضي البسيط (came)، واللي كان ماشي وقتها ياخذ الماضي المستمر (was helping).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "came",
+      "why_ar": "حدث كمّل في الماضي: This morning I came downstairs."
+     },
+     {
+      "n": 2,
+      "answer": "was helping",
+      "why_ar": "حدث كان يمشي في الخلفية: Gwen was helping Mum."
+     },
+     {
+      "n": 3,
+      "answer": "was drinking",
+      "why_ar": "نفس الخلفية: Dad was drinking a cup of coffee."
+     },
+     {
+      "n": 4,
+      "answer": "will do",
+      "why_ar": "وعد على المستقبل: I'll do the washing-up."
+     },
+     {
+      "n": 5,
+      "answer": "said",
+      "why_ar": "ماضي بسيط للفعل say."
+     },
+     {
+      "n": 6,
+      "answer": "stopped",
+      "why_ar": "ماضي بسيط، والحرف الأخير يتضاعف: stop > stopped."
+     },
+     {
+      "n": 7,
+      "answer": "did you say",
+      "why_ar": "سؤال في الماضي: What did you say?"
+     },
+     {
+      "n": 8,
+      "answer": "asked",
+      "why_ar": "ماضي بسيط للفعل ask."
+     },
+     {
+      "n": 9,
+      "answer": "didn't believe",
+      "why_ar": "نفي في الماضي: didn't + المصدر."
+     },
+     {
+      "n": 10,
+      "answer": "Have you tidied up",
+      "why_ar": "سؤال بالمضارع التام: Have you + التصريف الثالث."
+     },
+     {
+      "n": 11,
+      "answer": "have you cleaned",
+      "why_ar": "نفس النمط: have you + cleaned."
+     },
+     {
+      "n": 12,
+      "answer": "Yes, I have.",
+      "why_ar": "جواب قصير على سؤال Have you…؟"
+     },
+     {
+      "n": 13,
+      "answer": "have you done",
+      "why_ar": "المضارع التام للفعل do: done."
+     },
+     {
+      "n": 14,
+      "answer": "will be",
+      "why_ar": "سؤال على غدوة: what will be the weather like?"
+     },
+     {
+      "n": 15,
+      "answer": "It will be",
+      "why_ar": "جواب بالمستقبل: It will be cold and windy."
+     },
+     {
+      "n": 16,
+      "answer": "answered",
+      "why_ar": "ماضي بسيط للفعل answer."
+     },
+     {
+      "n": 17,
+      "answer": "is going",
+      "why_ar": "خطة قريبة: Tom is going to the cinema."
+     },
+     {
+      "n": 18,
+      "answer": "has asked",
+      "why_ar": "مضارع تام: he has asked me to go with him."
+     },
+     {
+      "n": 19,
+      "answer": "laughed",
+      "why_ar": "ماضي بسيط للفعل laugh."
+     },
+     {
+      "n": 20,
+      "answer": "Here is",
+      "why_ar": "جملة الحاضر: Here is your pocket money."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص78 (WB A answers) بترتيب الفراغات في الصفحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 44,
+    "lesson_code": "4.3",
+    "audio_needed": false,
+    "instruction": "Read the story aloud.",
+    "why_ar": "قراءة بصوت عالي: التقييم على النطق والتعبير. ما فيه مفتاح.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "ما فيش جواب مكتوب؛ التلميذ يقرا القصة بصوت عالي.",
+      "why_ar": "كتاب المعلم ما يعطيش مفتاح (no written key)."
+     }
+    ],
+    "verify_note_ar": "تمرين شفوي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 44,
+    "lesson_code": "4.3",
+    "audio_needed": false,
+    "instruction": "Whispering Game: whisper a sentence and pass it on.",
+    "why_ar": "لعبة الهمس: الجملة تتنقل وتتغيّر، والهدف تسمع الفرق. ما فيه جواب.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب مفتوح (شفوي).",
+      "why_ar": "ما فيش مفتاح في كتاب المعلم."
+     }
+    ],
+    "verify_note_ar": "تمرين لعبة، ما ينحلّش في الكرّاسة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 44,
+    "lesson_code": "4.3",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the words from the story.",
+    "why_ar": "المفردات من القصة: screamed و calm down. وكل كلمة تنعوّض في مكانها على حسب معناها في القصة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "screamed",
+      "why_ar": "من القصة: screamed = صرّخ."
+     },
+     {
+      "n": 2,
+      "answer": "Calm down",
+      "why_ar": "عبارة تهدئة: هدّي روحك."
+     },
+     {
+      "n": 3,
+      "answer": "starving",
+      "why_ar": "جيعان هلبا."
+     },
+     {
+      "n": 4,
+      "answer": "grabbed",
+      "why_ar": "خطف بيده."
+     },
+     {
+      "n": 5,
+      "answer": "leapt",
+      "why_ar": "نقز؛ التصريف الثالث/الماضي الشاذ: leap > leapt."
+     },
+     {
+      "n": 6,
+      "answer": "chased / escaped",
+      "why_ar": "الاثنين في نفس الجملة: واحد يجري ورا والثاني يهرب."
+     },
+     {
+      "n": 7,
+      "answer": "spilled / mess",
+      "why_ar": "كبّ السائل وخلّى خربقة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص78 (WB D answers)."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 44,
+    "lesson_code": "4.3",
+    "audio_needed": false,
+    "instruction": "Choose the correct word.",
+    "why_ar": "اختيار الكلمة: artist هو اللي يرسم، و freezing معناها برد قارس. اقرا الجملة كاملة قبل ما تختار.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "artist",
+      "why_ar": "الرسّام هو اللي يرسم الصور."
+     },
+     {
+      "n": 2,
+      "answer": "freezing",
+      "why_ar": "برد قارس."
+     },
+     {
+      "n": 3,
+      "answer": "popular",
+      "why_ar": "محبوب، الناس يحبّوه."
+     },
+     {
+      "n": 4,
+      "answer": "Luckily",
+      "why_ar": "لحسن الحظ، في أول الجملة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص78 (WB E answers)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u4-l3-img1",
+    "path": "prep2/u4/images/l3_reading_tip.jpg",
+    "caption_ar": "مربّع Reading tip: كيفاش نطلّعو معنى كلمة جديدة من السياق (كتاب الحصة ص46)",
+    "w": 800,
+    "h": 186,
+    "bytes": 18684
+   },
+   {
+    "id": "prep2-u4-l3-img2",
+    "path": "prep2/u4/images/l3_story.jpg",
+    "caption_ar": "قصة The Monkey in the Café كاملة بالكلمات الحمراء والرسمة (ص46)",
+    "w": 800,
+    "h": 775,
+    "bytes": 91783
+   },
+   {
+    "id": "prep2-u4-l3-img3",
+    "path": "prep2/u4/images/wb_l3a_gapfill.jpg",
+    "caption_ar": "تمرين A: قصة لين بفراغات على الأزمنة نكتبو فيها الفعل بالصيغة الصح (كتاب الواجب ص43)",
+    "w": 800,
+    "h": 773,
+    "bytes": 52451
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة كامل (The Monkey in the Café) وله صوت قراءة مطلوب.",
+   "method_ar": "نص القصة من كتاب الحصة ص46؛ الصوت يتولّد لاحقاً بنفس طريقة باقي دروس القراءة (ما تولّدناش صوت توا)."
+  },
+  "quiz": [
+   {
+    "q_en": "'It was freezing.' What does freezing mean?",
+    "options": [
+     "very hot",
+     "very cold",
+     "very windy"
+    ],
+    "answer": "very cold",
+    "why_ar": "من السياق: اشترى حوايج دافية."
+   },
+   {
+    "q_en": "The monkey ____ the cake and ran away.",
+    "options": [
+     "grabbed",
+     "spilled",
+     "calmed down"
+    ],
+    "answer": "grabbed",
+    "why_ar": "grabbed = خطف بيده، وهي اللي تناسب الأكل والهروب."
+   },
+   {
+    "q_en": "Which sentence is past continuous?",
+    "options": [
+     "I drank my coffee.",
+     "I was drinking my coffee.",
+     "I have drunk my coffee."
+    ],
+    "answer": "I was drinking my coffee.",
+    "why_ar": "was/were + الفعل + ing = ماضي مستمر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "تمرين زايد: نكتبو ست جمل على القصة بالماضي البسيط، ونحوّلوهم للمضارع التام.",
+   "جدول في الكرّاسة: الكلمة الحمراء > الدليل في الجملة > المعنى بالدارجة."
+  ]
+ }
+}

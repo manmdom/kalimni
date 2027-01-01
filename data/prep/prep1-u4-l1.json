@@ -1,0 +1,491 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.1 (My room). المصدر: كتاب الحصة ص29، وكتاب الواجب ص27. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l1",
+  "order": 1,
+  "code": "4.1",
+  "title_en": "My room",
+  "title_ar": "غرفتي — وين الحوايج؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 29,
+    "pdf_page": 31
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 27,
+    "pdf_page": 27
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي حوايج الغرفة: سرير، كنبة، رفّة، كرسي، شنطة، طاولة",
+   "يستعمل حروف المكان: behind / in front of / between / under / on / next to / opposite",
+   "يسأل Where's …? و Where are …? ويجاوب",
+   "يفرّق بين It's (حاجة وحدة) و They're (زوز ولا أكثر)"
+  ],
+  "vocabulary": [
+   {
+    "en": "behind",
+    "ar_ly": "ورا",
+    "ipa": "/bɪˈhaɪnd/",
+    "example": "The bag is behind the door.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in front of",
+    "ar_ly": "قدّام",
+    "ipa": "/ɪn ˈfrʌnt əv/",
+    "example": "The football is in front of the sofa.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "between",
+    "ar_ly": "بين",
+    "ipa": "/bɪˈtwiːn/",
+    "example": "The bed is between the door and the window.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "under",
+    "ar_ly": "تحت",
+    "ipa": "/ˈʌndə/",
+    "example": "The ball is under the chair.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "next to",
+    "ar_ly": "حدا / جنب",
+    "ipa": "/nekst tuː/",
+    "example": "The bike is next to the door.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "opposite",
+    "ar_ly": "قبالة",
+    "ipa": "/ˈɒpəzɪt/",
+    "example": "The window is opposite the door.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shelf",
+    "ar_ly": "رفّة",
+    "ipa": "/ʃelf/",
+    "example": "The radio is on the shelf.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "floor",
+    "ar_ly": "أرضية",
+    "ipa": "/flɔː/",
+    "example": "The books are on the floor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sofa",
+    "ar_ly": "كنبة",
+    "ipa": "/ˈsəʊfə/",
+    "example": "The sofa is blue.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bag",
+    "ar_ly": "شنطة",
+    "ipa": "/bæɡ/",
+    "example": "My bag is behind the door.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "حروف المكان",
+    "explain_ar": "behind = ورا، in front of = قدّام، between = بين (زوز حوايج)، under = تحت، on = فوق (ملاصق)، next to = حدا، opposite = قبالة."
+   },
+   {
+    "point": "It's ولا They're؟",
+    "explain_ar": "حاجة وحدة: It's on the desk. زوز ولا أكثر: They're on the floor. السؤال كمان يتبدّل: Where's the bag? / Where are the books?"
+   },
+   {
+    "point": "Where's = Where is",
+    "explain_ar": "Where's حاجة مختصرة من Where is. في الكلام العادي دايماً مختصرة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Where's the computer? — It's on the desk.",
+    "ar_ly": "وين الكمبيوتر؟ — على الطاولة.",
+    "label_ar": "نص مطبوع في الكتاب (صندوق D)"
+   },
+   {
+    "en": "What is it? / What are they?",
+    "ar_ly": "شنو هذا؟ / شنو هذي؟",
+    "label_ar": "صندوق Look! المطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 29,
+    "instruction": "Say the words. behind / in front of / between / under",
+    "answers_ar": "صورة غرفة علي. الطالب ينطق الكلمات الأربع ويشير لكل واحدة في الصورة: الدرّاجة ورا الكنبة (behind)، الكورة قدّام الكنبة (in front of)، السرير بين الباب والشباك (between)، والكمبيوتر (البرج الأبيض) تحت الرفّة (under).",
+    "audio_needed": true,
+    "why_ar": "حروف المكان: behind ورا، in front of قدّام، between بين (زوز)، under تحت. علاش between تحب زوز؟ لأن «بين» ما تكونش بين حاجة وحدة. والكلمة تتقرا من الصورة: الدراجة ورا الكنبة، والكورة قدّامها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 29,
+    "instruction": "Find these things in Ali's room: the floor, the window, the door, the sofa, the shelf, the bed, a chair, a bag.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "the floor",
+      "why_ar": "الأرضية البيج اللي فيها الحصيرة الحمراء والصفراء."
+     },
+     {
+      "n": 2,
+      "answer": "the window",
+      "why_ar": "الشباك الأزرق على اليمين فوق، ورا الطاولة."
+     },
+     {
+      "n": 3,
+      "answer": "the door",
+      "why_ar": "الباب الخشبي على اليسار، فيه شنطة معلّقة."
+     },
+     {
+      "n": 4,
+      "answer": "the sofa",
+      "why_ar": "الكنبة الزرقاء في النص على اليسار."
+     },
+     {
+      "n": 5,
+      "answer": "the shelf",
+      "why_ar": "الرفّة على اليمين فوق، فيها راديو."
+     },
+     {
+      "n": 6,
+      "answer": "the bed",
+      "why_ar": "السرير بالغطا الأحمر في نص الغرفة."
+     },
+     {
+      "n": 7,
+      "answer": "a chair",
+      "why_ar": "زوز كراسي خشب حدا الطاولة الطويلة."
+     },
+     {
+      "n": 8,
+      "answer": "a bag",
+      "why_ar": "الشنطة الزرقاء والحمراء معلّقة على الباب."
+     }
+    ],
+    "why_ar": "نلقاو الحوايج في الصورة ونشيرو عليها: floor، window، door، sofa، shelf. علاش نبداو بهذي؟ لأنها الحوايج اللي باش نحكيو على مكانها في التمرين الجاي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 29,
+    "instruction": "Read and point at the right object in the picture.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They're on the floor. → الكتب",
+      "why_ar": "الكتب مكدّسة على الأرض حدا الكراسي (وفيه كمان الحصيرة)."
+     },
+     {
+      "n": 2,
+      "answer": "It's not on the sofa. It's behind the sofa. → الدرّاجة",
+      "why_ar": "الدرّاجة واقفة ورا الكنبة، مش فوقها."
+     },
+     {
+      "n": 3,
+      "answer": "It's on the desk. → الكمبيوتر",
+      "why_ar": "الشاشة والكيبورد على طاولة الكمبيوتر على اليمين."
+     },
+     {
+      "n": 4,
+      "answer": "It's on the table. → اللمبة (الأباجورة الحمراء)",
+      "why_ar": "اللمبة الحمراء واقفة على الطاولة الطويلة."
+     },
+     {
+      "n": 5,
+      "answer": "It's under the shelf. — الكمبيوتر (البرج الأبيض) تحت المكتب/الرفّة",
+      "why_ar": "الرفّة فوق طاولة الكمبيوتر على الحيط اليمين، وتحتها مباشرة البرج الأبيض والكرسي المكتب."
+     },
+     {
+      "n": 6,
+      "answer": "They're on a chair. → الهدوم",
+      "why_ar": "فيه حاجة (بلوزة/جاكيت) مرمية على الكرسي الخشبي."
+     },
+     {
+      "n": 7,
+      "answer": "It's in front of the sofa. → الكورة",
+      "why_ar": "كورة القدم على الأرض قدّام الكنبة."
+     },
+     {
+      "n": 8,
+      "answer": "غير واضح في المصدر",
+      "why_ar": "ما فيهاش شنطة على السرير — اللي على السرير سلة فاكهة (خضرا وصفرا)، والشنطة معلّقة على الباب (بند 10). فالسؤال ما ينطبقش على الرسمة."
+     },
+     {
+      "n": 9,
+      "answer": "It's on the shelf. → الراديو",
+      "why_ar": "الراديو الأسود على الرفّة اليمين."
+     },
+     {
+      "n": 10,
+      "answer": "It's behind the door. → الشنطة",
+      "why_ar": "الشنطة معلّقة على الباب من ورا."
+     }
+    ],
+    "verify_note_ar": "جمل 5 و8 ما انقراوش من الرسمة بثقة، فمكتوب فيهم «غير واضح في المصدر» (قرار محمد). الباقي مطابق للصورة.",
+    "why_ar": "كل جملة تقول مكان حاجة، فنطابقها باللي في الصورة. وعلاش They're مرة وIt's مرة؟ لأن They're للجمع (كتب، هدوم) وIt's للمفرد (دراجة، كمبيوتر). والبند 8 ما ينقراش في المصدر، فما نخمّنوش."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 29,
+    "instruction": "Now ask and answer.",
+    "answers_ar": "حوار حر على الصورة. النموذج المطبوع: Where's the computer? — It's on the desk. نماذج ثانية: Where's the bag? — It's behind the door. / Where are the books? — They're on the floor. / Where's the radio? — It's on the shelf.",
+    "why_ar": "السؤال Where's…? (وين) والجواب It's + حرف المكان. وللجمع: Where are…? — They're… علاش؟ لأن الفعل يتبع الاسم: وحدة ← is، جمع ← are.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 27,
+    "lesson_code": "4.1",
+    "instruction": "Write the vowels and match the words to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "shelf (e)",
+      "why_ar": "sh + e + lf."
+     },
+     {
+      "n": 2,
+      "answer": "bed (e)",
+      "why_ar": "b + e + d."
+     },
+     {
+      "n": 3,
+      "answer": "sofa (o, a)",
+      "why_ar": "s + o + f + a."
+     },
+     {
+      "n": 4,
+      "answer": "window (i, o)",
+      "why_ar": "w + i + nd + o + w."
+     },
+     {
+      "n": 5,
+      "answer": "door (o, o)",
+      "why_ar": "d + oo + r."
+     },
+     {
+      "n": 6,
+      "answer": "floor (o, o)",
+      "why_ar": "fl + oo + r."
+     },
+     {
+      "n": 7,
+      "answer": "table (a, e)",
+      "why_ar": "t + a + bl + e."
+     },
+     {
+      "n": 8,
+      "answer": "chair (a, i)",
+      "why_ar": "ch + a + i + r."
+     }
+    ],
+    "match_ar": "التوصيل بالصور (من اليسار لليمين): 1 shelf ↔ صورة 4، 2 bed ↔ صورة 2، 3 sofa ↔ صورة 6، 4 window ↔ صورة 1، 5 door ↔ صورة 8، 6 floor ↔ صورة 3، 7 table ↔ صورة 7، 8 chair ↔ صورة 5.",
+    "audio_needed": false,
+    "why_ar": "نكمّلو الحروف الناقصة ونوصّلو الكلمة بالصورة: shelf، bed، sofa، window، door، floor، table، chair. علاش الحروف؟ لأن الاسم بلا حروفه ما يتقراش، والصورة تأكد المعنى."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 27,
+    "lesson_code": "4.1",
+    "instruction": "Where are they? Use the words in the box to write sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The radio is on the shelf.",
+      "why_ar": "محلول في الكتاب كنموذج."
+     },
+     {
+      "n": 2,
+      "answer": "The ruler is on the table.",
+      "why_ar": "المسطرة على الطاولة الطويلة اللي فيها اللمبة."
+     },
+     {
+      "n": 3,
+      "answer": "The books are on the floor.",
+      "why_ar": "الكتب مرتّبة على الأرضية حدا الكرسي."
+     },
+     {
+      "n": 4,
+      "answer": "The football is on the floor.",
+      "why_ar": "الكورة على الأرضية حدا طرف السجّادة."
+     },
+     {
+      "n": 5,
+      "answer": "The pencil is on the books.",
+      "why_ar": "القلم فوق كومة الكتب."
+     },
+     {
+      "n": 6,
+      "answer": "The bike is next to the door.",
+      "why_ar": "الدرّاجة حدا الباب/الحيط."
+     },
+     {
+      "n": 7,
+      "answer": "The window is opposite the door.",
+      "why_ar": "الشباك قبالة الباب في الغرفة."
+     },
+     {
+      "n": 8,
+      "answer": "The desk is under the shelf.",
+      "why_ar": "المكتب تحت الرفّة (والكمبيوتر تحتها)."
+     }
+    ],
+    "verify_note_ar": "بند 7: «opposite the door» — الباب ماشي داخل في قصّة الصورة، فـ«opposite» معقولة بس ماشي مؤكدة من الصورة وحدها. باقي البنود محلولة من الصفحة الكاملة.",
+    "why_ar": "نكتبو جمل بمكان كل حاجة: The radio is on the shelf. علاش on مرة وunder مرة؟ لأن كل حاجة في الصورة في مكان مختلف، والكلمة الصح هي اللي تطابق الصورة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l1-img1",
+    "path": "prep1/u4/images/prep1-u4-l1-cb-a.jpg",
+    "caption_ar": "تمرين A — كلمات المكان وصورة غرفة علي (كتاب الحصة ص29)",
+    "w": 800,
+    "h": 497,
+    "bytes": 59648
+   },
+   {
+    "id": "prep1-u4-l1-img2",
+    "path": "prep1/u4/images/prep1-u4-l1-cb-b.jpg",
+    "caption_ar": "تمرين B — Find these things + صندوق Look! (كتاب الحصة ص29)",
+    "w": 800,
+    "h": 968,
+    "bytes": 87120
+   },
+   {
+    "id": "prep1-u4-l1-img3",
+    "path": "prep1/u4/images/prep1-u4-l1-cb-c.jpg",
+    "caption_ar": "تمرين C — عشر جمل نقط للحوايج في الصورة (كتاب الحصة ص29)",
+    "w": 800,
+    "h": 441,
+    "bytes": 39491
+   },
+   {
+    "id": "prep1-u4-l1-img4",
+    "path": "prep1/u4/images/prep1-u4-l1-cb-d.jpg",
+    "caption_ar": "تمرين D — حوار Where's the computer? (كتاب الحصة ص29)",
+    "w": 800,
+    "h": 220,
+    "bytes": 15541
+   },
+   {
+    "id": "prep1-u4-l1-img5",
+    "path": "prep1/u4/images/prep1-u4-l1-wb-a.jpg",
+    "caption_ar": "تمرين A — الحروف الناقصة والتوصيل بالصور (كتاب الواجب ص27)",
+    "w": 800,
+    "h": 362,
+    "bytes": 34986
+   },
+   {
+    "id": "prep1-u4-l1-img6",
+    "path": "prep1/u4/images/prep1-u4-l1-wb-b.jpg",
+    "caption_ar": "تمرين B — Where are they? ثمان جمل (كتاب الواجب ص27)",
+    "w": 800,
+    "h": 899,
+    "bytes": 55104
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "The bag is ___ the door. (ما تشوفهاش من قدّام)",
+    "options": [
+     "behind",
+     "on",
+     "under"
+    ],
+    "answer": "behind",
+    "why_ar": "ورا الباب = behind the door."
+   },
+   {
+    "q_en": "___ are the books? — They're on the floor.",
+    "options": [
+     "Where",
+     "What",
+     "Who"
+    ],
+    "answer": "Where",
+    "why_ar": "نسأل على المكان بـ Where."
+   },
+   {
+    "q_en": "The ball is ___ the chair. (تحتها)",
+    "options": [
+     "under",
+     "between",
+     "opposite"
+    ],
+    "answer": "under",
+    "why_ar": "تحت = under."
+   },
+   {
+    "q_en": "___ on the desk. (الكمبيوتر)",
+    "options": [
+     "It's",
+     "They're",
+     "There"
+    ],
+    "answer": "It's",
+    "why_ar": "حاجة وحدة → It's."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي لأولى إعدادي: تمرين A (Say the words) يحتاج تسجيل من عندنا — الحل مكتوب، الصوت مش متوفر.",
+    "course_book_answers C — البند 8 «غير واضح في المصدر» (ما فيهاش شنطة على السرير؛ قرار محمد: بلا تخمين).",
+    "workbook_answers B — جمل 6/7/8 (bike / window / desk) محتاجة تأكيد من النسخة المطبوعة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "vocabulary — زدنا next to و opposite لأنهم في صندوق كتاب الواجب ص27 (مش في صندوق كتاب الحصة).",
+   "course_book_answers — من قراءة ص29 كصورة (1 يناير 2027)."
+  ]
+ }
+}

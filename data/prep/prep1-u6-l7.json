@@ -1,0 +1,368 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 6 — الدرس 6.7 (The months of the year). المصدر: كتاب الحصة ص51، وكتاب الواجب ص47. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u6",
+  "order": 6,
+  "title_en": "Animals and nature",
+  "title_ar": "الحيوانات والطبيعة",
+  "course_book_pages": [
+   45,
+   52
+  ],
+  "workbook_pages": [
+   42,
+   49
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u6-l7",
+  "order": 7,
+  "code": "6.7",
+  "title_en": "The months of the year",
+  "title_ar": "شهور السنة والفصول في إنجلترا وأستراليا",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 51,
+    "pdf_page": 53
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "47–48",
+    "pdf_page": 47
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF. درس 6.7 في الواجب: A في ص47، وB وC في ص48."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي الشهور الاثنعش بالترتيب",
+   "يعرف أول شهر وآخر شهر في السنة",
+   "يربط الشهور بالفصول في إنجلترا وأستراليا",
+   "يسأل When is the summer? ويجاوب It's from June to August."
+  ],
+  "vocabulary": [
+   {
+    "en": "January",
+    "ar_ly": "يناير",
+    "ipa": "/ˈdʒænjuəri/",
+    "example": "January is the first month.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "February",
+    "ar_ly": "فبراير",
+    "ipa": "/ˈfebruəri/",
+    "example": "February is the second month.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "March",
+    "ar_ly": "مارس",
+    "ipa": "/mɑːtʃ/",
+    "example": "Spring starts in March in England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "April",
+    "ar_ly": "أبريل",
+    "ipa": "/ˈeɪprəl/",
+    "example": "It rains in April.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "May",
+    "ar_ly": "مايو",
+    "ipa": "/meɪ/",
+    "example": "May is in the spring.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "June",
+    "ar_ly": "يونيو",
+    "ipa": "/dʒuːn/",
+    "example": "Summer starts in June.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "July",
+    "ar_ly": "يوليو",
+    "ipa": "/dʒuˈlaɪ/",
+    "example": "July is hot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "August",
+    "ar_ly": "أغسطس",
+    "ipa": "/ˈɔːɡəst/",
+    "example": "It's from June to August.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "September",
+    "ar_ly": "سبتمبر",
+    "ipa": "/sepˈtembə/",
+    "example": "September is the first month of autumn.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "October",
+    "ar_ly": "أكتوبر",
+    "ipa": "/ɒkˈtəʊbə/",
+    "example": "The leaves fall in October.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "November",
+    "ar_ly": "نوفمبر",
+    "ipa": "/nəʊˈvembə/",
+    "example": "November is in the autumn.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "December",
+    "ar_ly": "ديسمبر",
+    "ipa": "/dɪˈsembə/",
+    "example": "December is the last month.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الشهور والفصول في إنجلترا",
+    "explain_ar": "spring: March–May، summer: June–August، autumn: September–November، winter: December–February."
+   },
+   {
+    "point": "من … لـ …",
+    "explain_ar": "It's from June to August. (من يونيو لأغسطس)."
+   },
+   {
+    "point": "أستراليا معكوسة",
+    "explain_ar": "في أستراليا الصيف ديسمبر–فبراير، والشتا يونيو–أغسطس — لأنها في نصف الكرة الجنوبي."
+   },
+   {
+    "point": "Which is the first month of …?",
+    "explain_ar": "Which is the first month of autumn? — It's September."
+   }
+  ],
+  "explain": [
+   {
+    "en": "There are twelve months in a year. January is the first month and December is the last.",
+    "ar_ly": "في السنة اثنعش شهر. يناير أول شهر وديسمبر آخر شهر.",
+    "label_ar": "نص مطبوع في الكتاب (ص51)"
+   },
+   {
+    "en": "When is the summer? — It's from June to August. / Which is the first month of autumn? — It's September. / What's the weather like in December? — It's cold.",
+    "ar_ly": "وقتاش الصيف؟ — من يونيو لأغسطس. / أول شهر في الخريف؟ — سبتمبر. / كيف الجو في ديسمبر؟ — بارد.",
+    "label_ar": "نص مطبوع في الكتاب (ص51)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 51,
+    "instruction": "Listen and say the months of the year.",
+    "answers_ar": "الشهور بالترتيب: January, February, March, April, May, June, July, August, September, October, November, December. ودائرة إنجلترا: spring (مارس–مايو)، summer (يونيو–أغسطس)، autumn (سبتمبر–نوفمبر)، winter (ديسمبر–فبراير).",
+    "why_ar": "الشهور بالترتيب: January، February… December. علاش نحفظوهم بالترتيب؟ لأن التواريخ والفصول كلهم يتبنو عليهم. ودائرة إنجلترا توري أي شهر في أي فصل.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 51,
+    "instruction": "Match the questions and answers about England.",
+    "answers": [
+     {
+      "n": "When is the summer?",
+      "answer": "It's from June to August.",
+      "why_ar": "الصيف في إنجلترا يونيو–أغسطس."
+     },
+     {
+      "n": "Which is the first month of autumn?",
+      "answer": "It's September.",
+      "why_ar": "الخريف يبدا في سبتمبر."
+     },
+     {
+      "n": "What's the weather like in December?",
+      "answer": "It's cold.",
+      "why_ar": "ديسمبر في الشتا."
+     }
+    ],
+    "why_ar": "نطابقو السؤال بالجواب: When is the summer? — It's from June to August. علاش from… to؟ لأنها تقول البداية والنهاية، وهذا اللي يحدد الفصل."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 51,
+    "instruction": "Ask and answer similar questions about Australia.",
+    "answers_ar": "نماذج: When is the summer in Australia? — It's from December to February. / Which is the first month of winter? — It's June. / What's the weather like in July? — It's cold.",
+    "why_ar": "نفس الأسئلة على أستراليا: الصيف من ديسمبر لفبراير. علاش معكوسة؟ لأن أستراليا في النص الثاني من الكرة الأرضية، فالفصول تتقلب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 47,
+    "lesson_code": "6.7",
+    "instruction": "Match the words.",
+    "answers_ar": "Jan→January، Feb→February، Mar→March، Apr→April، May→May، Jun→June، Jul→July، Aug→August، Sep→September، Oct→October، Nov→November، Dec→December.",
+    "why_ar": "نوصّلو الاختصار بالشهر: Jan ← January، Sep ← September. علاش؟ لأن الاختصارات تتستعمل في التواريخ، ولازم تعرفها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 48,
+    "lesson_code": "6.7",
+    "instruction": "Write the months in the correct order.",
+    "answers_ar": "1 January، 2 February، 3 March، 4 April، 5 May، 6 June، 7 July، 8 August، 9 September، 10 October، 11 November، 12 December.",
+    "why_ar": "نرتّبو الشهور: 1 January، 2 February. علاش بالترتيب؟ لأن السؤال «أول شهر» و«آخر شهر» يحتاج ترتيب."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 48,
+    "lesson_code": "6.7",
+    "instruction": "Answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "There are twelve months in a year.",
+      "why_ar": "اثنعش شهر."
+     },
+     {
+      "n": 2,
+      "answer": "There are four seasons.",
+      "why_ar": "أربع فصول."
+     },
+     {
+      "n": 3,
+      "answer": "January is the first month.",
+      "why_ar": "يناير أول شهر."
+     },
+     {
+      "n": 4,
+      "answer": "December is the last month.",
+      "why_ar": "ديسمبر آخر شهر."
+     },
+     {
+      "n": 5,
+      "answer": "The winter in England is from December to February.",
+      "why_ar": "من دائرة إنجلترا."
+     },
+     {
+      "n": 6,
+      "answer": "The winter in Australia is from June to August.",
+      "why_ar": "من دائرة أستراليا (معكوسة)."
+     }
+    ],
+    "why_ar": "نجاوبو: There are twelve months in a year، وJanuary is the first month. علاش are؟ لأن twelve جمع، فـ months جمع ← are."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u6-l7-img1",
+    "path": "prep1/u6/images/prep1-u6-l7-cb-a.jpg",
+    "caption_ar": "شهور السنة ودائرتي الفصول (إنجلترا وأستراليا) مع مفتاح الألوان (كتاب الحصة ص51)",
+    "w": 800,
+    "h": 787,
+    "bytes": 54068
+   },
+   {
+    "id": "prep1-u6-l7-img2",
+    "path": "prep1/u6/images/prep1-u6-l7-cb-b.jpg",
+    "caption_ar": "تمرين B — وصّل الأسئلة بالأجوبة (كتاب الحصة ص51)",
+    "w": 800,
+    "h": 439,
+    "bytes": 38300
+   },
+   {
+    "id": "prep1-u6-l7-img3",
+    "path": "prep1/u6/images/prep1-u6-l7-wb-a.jpg",
+    "caption_ar": "تمرين A — الاختصارات (كتاب الواجب ص47)",
+    "w": 800,
+    "h": 489,
+    "bytes": 25877
+   },
+   {
+    "id": "prep1-u6-l7-img4",
+    "path": "prep1/u6/images/prep1-u6-l7-wb-b.jpg",
+    "caption_ar": "تمرين B — رتّب الشهور (كتاب الواجب ص48)",
+    "w": 800,
+    "h": 494,
+    "bytes": 20706
+   },
+   {
+    "id": "prep1-u6-l7-img5",
+    "path": "prep1/u6/images/prep1-u6-l7-wb-c.jpg",
+    "caption_ar": "تمرين C — أسئلة على الشهور والفصول (كتاب الواجب ص48)",
+    "w": 800,
+    "h": 725,
+    "bytes": 43784
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "How many months are there in a year?",
+    "options": [
+     "twelve",
+     "four",
+     "ten"
+    ],
+    "answer": "twelve",
+    "why_ar": "اثنعش."
+   },
+   {
+    "q_en": "___ is the first month.",
+    "options": [
+     "January",
+     "December",
+     "June"
+    ],
+    "answer": "January",
+    "why_ar": "يناير أول شهر."
+   },
+   {
+    "q_en": "In Australia the summer is from December to ___ .",
+    "options": [
+     "February",
+     "August",
+     "June"
+    ],
+    "answer": "February",
+    "why_ar": "الصيف عندهم ديسمبر–فبراير."
+   },
+   {
+    "q_en": "The first month of autumn in England is ___ .",
+    "options": [
+     "September",
+     "October",
+     "November"
+    ],
+    "answer": "September",
+    "why_ar": "الخريف يبدا سبتمبر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "6.7 CB A معلّم سماع (audio_needed=true) — الشهور مطبوعة في الكتاب."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص51 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص47–48؛ الفصول من دائرتي الكتاب."
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.4 (From Cairo to Tripoli). المصدر: كتاب الحصة ص60–61، كتاب الواجب ص55–56، ومفتاح كتاب المعلّم ص97–98. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l4",
+  "order": 4,
+  "code": "5.4",
+  "title_en": "From Cairo to Tripoli",
+  "title_ar": "من القاهرة لطرابلس",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "60–61",
+    "pdf_page": "61–62"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "55–56",
+    "pdf_page": "56–57"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة وصفحتين في الواجب. صندوق القواعد (active and passive voice) في ص61."
+  },
+  "objectives_ar": [
+   "يقرا ثمانية نصوص قصيرة تشرح كيفاش يوصل مقال من القاهرة لطرابلس",
+   "يستعمل المبني للمجهول في الحاضر (is written, are sent) باش يحكي على اللي يصير للحاجة",
+   "يفرّق بين المبني للمعلوم والمبني للمجهول في نفس النص",
+   "يكمّل جدول التصريف: المصدر، الماضي، والتصريف الثالث",
+   "يوصف مراحل العملية بالصور (من البحر للدكّان) بالمبني للمجهول"
+  ],
+  "vocabulary": [
+   {
+    "en": "less than",
+    "ar_ly": "أقل من",
+    "ipa": "/les ðən/",
+    "example": "This takes less than a minute.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "printing press",
+    "ar_ly": "مطبعة (الآلة اللي تطبع الجرايد)",
+    "ipa": "/ˈprɪntɪŋ pres/",
+    "example": "Then it is sent to the printing press.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "arrive",
+    "ar_ly": "يوصل",
+    "ipa": "/əˈraɪv/",
+    "example": "When the article arrives, it is read by an editor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "email",
+    "ar_ly": "إيميل، بريد إلكتروني",
+    "ipa": "/ˈiːmeɪl/",
+    "example": "Next, it is sent by email to a newspaper office in Tripoli.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "print",
+    "ar_ly": "يطبع",
+    "ipa": "/prɪnt/",
+    "example": "At night, the newspapers are printed.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "sell",
+    "ar_ly": "يبيع",
+    "ipa": "/sel/",
+    "example": "When the shops open, they sell the newspapers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "write",
+    "ar_ly": "يكتب",
+    "ipa": "/raɪt/",
+    "example": "A reporter writes an article in Cairo.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "read",
+    "ar_ly": "يقرا",
+    "ipa": "/riːd/",
+    "example": "Finally, the article is read!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "send",
+    "ar_ly": "يبعت",
+    "ipa": "/send/",
+    "example": "Next, they send it by email to Tripoli.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "edit",
+    "ar_ly": "يصلّح ويعدّل في الكتابة",
+    "ipa": "/ˈedɪt/",
+    "example": "If the editor likes the article, it is edited.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "insert",
+    "ar_ly": "يدخّل، يحطّ حاجة داخل حاجة",
+    "ipa": "/ɪnˈsɜːt/",
+    "example": "The article is edited and inserted into the newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "open",
+    "ar_ly": "يحلّ، يفتح",
+    "ipa": "/ˈəʊpən/",
+    "example": "When the shops open, the newspapers are sold.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "early",
+    "ar_ly": "بكري",
+    "ipa": "/ˈɜːli/",
+    "example": "Early on Tuesday morning, the newspapers are sent to the shops.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "active",
+    "ar_ly": "مبني للمعلوم (الفاعل هو اللي يدير الفعل)",
+    "ipa": "/ˈæktɪv/",
+    "example": "In active sentences, the subject performs the action.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "passive",
+    "ar_ly": "مبني للمجهول (الحاجة هي اللي يصير فيها الفعل)",
+    "ipa": "/ˈpæsɪv/",
+    "example": "In passive sentences, the subject has an action done to it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "past participle",
+    "ar_ly": "التصريف الثالث للفعل",
+    "ipa": "/pɑːst pɑːˈtɪsɪp(ə)l/",
+    "example": "To form the present passive, use the verb be plus the past participle.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "land",
+    "ar_ly": "برّ، أرض (بعد البحر)",
+    "ipa": "/lænd/",
+    "example": "Next, the boxes are brought to land.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "factory",
+    "ar_ly": "مصنع",
+    "ipa": "/ˈfækt(ə)ri/",
+    "example": "Then the fish are taken to a fish factory.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "can",
+    "ar_ly": "قصدير، علبة معدن",
+    "ipa": "/kæn/",
+    "example": "After that, the fish are put into cans.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المبني للمجهول في الحاضر: be + التصريف الثالث",
+    "explain_ar": "باش تقول إن حاجة يصير فيها فعل بلا ما تسمّي اللي دارها، استعمل am/is/are + التصريف الثالث: «An article is written in Cairo» و«the newspapers are printed». الفاعل الجمع ياخذ are."
+   },
+   {
+    "point": "علاش المبني للمجهول",
+    "explain_ar": "نستعملوه لما المهم هو اللي صار للحاجة مش شكون دارها. في نص الجريدة، القارئ يهمّه إن المقال تكتب وبُعث وطبع، مش شكون بالضبط كتبو."
+   },
+   {
+    "point": "المعلوم مقابل المجهول",
+    "explain_ar": "«A reporter writes an article in Cairo» معلوم: الفاعل reporter هو اللي كتب. «An article is written in Cairo» مجهول: المقال هو اللي تكتب، وما نحتاجوش نقولو by a reporter (صندوق القواعد ص61)."
+   },
+   {
+    "point": "by + اللي دار الفعل",
+    "explain_ar": "إذا حبيت تقول شكون دار الفعل، زيد by + الاسم: «it is read by an editor». وإذا الفاعل ما يهمّش، خليه برّا."
+   },
+   {
+    "point": "التصريف الثالث (past participle)",
+    "explain_ar": "الأفعال العادية ياخذو ed: printed, edited, inserted. وغير العادية تتبدّل: write/wrote/written، send/sent/sent، sell/sold/sold، take/took/taken."
+   }
+  ],
+  "explain": [
+   {
+    "en": "On Monday morning, an article is written in Cairo.",
+    "ar_ly": "الاثنين الصبح، يتكتب مقال في القاهرة.",
+    "label_ar": "الصورة 1 — كتابة المقال"
+   },
+   {
+    "en": "Next, it is sent by email to a newspaper office in Tripoli. This takes less than a minute.",
+    "ar_ly": "بعدها يتبعت بالإيميل لمكتب جريدة في طرابلس. هالعملية تاخذ أقل من دقيقة.",
+    "label_ar": "الصورة 2 — الإرسال بالإيميل"
+   },
+   {
+    "en": "When the article arrives, it is read by an editor.",
+    "ar_ly": "لما يوصل المقال، يقراه محرّر.",
+    "label_ar": "الصورة 3 — القراية عند المحرّر"
+   },
+   {
+    "en": "If the editor likes the article, it is edited and inserted into the newspaper.",
+    "ar_ly": "إذا عجب المحرّر المقال، يحرّرو ويدخّلو في الجريدة.",
+    "label_ar": "الصورة 4 — التحرير والإدخال"
+   },
+   {
+    "en": "Then it is sent to the printing press and at night, the newspapers are printed.",
+    "ar_ly": "بعدها يتبعت للمطبعة، وفي الليل تتطبع الجرايد.",
+    "label_ar": "الصورة 5 — الطباعة"
+   },
+   {
+    "en": "Early on Tuesday morning, the newspapers are sent to the shops.",
+    "ar_ly": "الثلاثاء الصبح بكري، الجرايد تتبعت للدكاكين.",
+    "label_ar": "الصورة 6 — التوزيع"
+   },
+   {
+    "en": "When the shops open, the newspapers are sold.",
+    "ar_ly": "لما تحلّ الدكاكين، تتباع الجرايد.",
+    "label_ar": "الصورة 7 — البيع"
+   },
+   {
+    "en": "Finally, the article is read!",
+    "ar_ly": "وفي الآخر، المقال يتقرا!",
+    "label_ar": "الصورة 8 — القارئ"
+   },
+   {
+    "en": "Tripoli - 1300 km - Cairo. The distance by road is 1729 km.",
+    "ar_ly": "الخريطة تبيّن المسافة بين طرابلس والقاهرة: 1300 كم على الخط المستقيم، و1729 كم على الطريق. ومع هذا كله، المقال يوصل في نفس النهار بفضل الإيميل.",
+    "label_ar": "الخريطة — المسافة بين طرابلس والقاهرة"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "60",
+    "audio_needed": false,
+    "instruction": "Read the text and look at the pictures. How long does it take for an article to get from a reporter in Cairo to a reader in Tripoli?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "One day.",
+      "why_ar": "من الاثنين الصبح (كتابة المقال) لحد ما القاري يقراه في نفس النهار: المقال يتكتب، يتبعت، يتقرا، يتصلّح، وينطبع في نفس اليوم."
+     }
+    ],
+    "verify_note_ar": "الجواب مطبوع في كتاب المعلّم ص97: One day، والدليل من ترتيب الأوقات في الصور (Monday morning ثم Tuesday morning).",
+    "why_ar": "المطلوب: تقرا النص وتحسب قدّاش ياخذ المقال من الكتابة للقراية. الطريقة: نتبعو الخطوات بالوقت في النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "61",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box then find more passive verbs in the text. Are there any active ones?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Passive: is written (1), is sent (2), is read (3), is edited (4), is inserted (4), is sent (5), are printed (5), are sent (6), are sold (7), is read (8).",
+      "why_ar": "المبني للمجهول: is written، is sent، is read، is edited، is inserted. الشكل: be + التصريف الثالث، لأن الفاعل موش مهم."
+     },
+     {
+      "n": 2,
+      "answer": "Active: takes (2), arrives (3), likes (4), open (7).",
+      "why_ar": "المبني للمعلوم: takes، arrives، likes، open، لأن الفاعل معروف ومهم (the reporter, the editor)."
+     }
+    ],
+    "verify_note_ar": "اللائحتين مطبوعتين في كتاب المعلّم ص97 تحت Answers (passive forms / active forms) مع رقم الصورة.",
+    "why_ar": "المطلوب: تلقى أفعال المبني للمجهول والمعلوم. القاعدة: be + التصريف الثالث = مجهول، والفاعل المعروف = معلوم."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "61",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on pages 55 and 56 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to C on pages 55 and 56.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص55 و56. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص55 و56."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "55",
+    "lesson_code": "5.4",
+    "audio_needed": false,
+    "instruction": "Use the present passive forms of these verbs to complete the sentences. Some are used more than once. Then check your answers on pages 60 and 61 of your Course Book. (print, read (x2), edit, write, send (x3), sell, insert)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "is written",
+      "why_ar": "is written: an article فاعل مفرد، فـis + التصريف الثالث written."
+     },
+     {
+      "n": 2,
+      "answer": "is sent",
+      "why_ar": "is sent: الضمير it يرجع للمقال (مفرد)، فـis + sent."
+     },
+     {
+      "n": 3,
+      "answer": "is read",
+      "why_ar": "is read: نفس الفاعل it، وread في التصريف الثالث ما تتبدّلش."
+     },
+     {
+      "n": 4,
+      "answer": "is edited, inserted",
+      "why_ar": "is edited وis inserted: زوز أفعال على نفس الفاعل it، فكل واحد ياخذ is."
+     },
+     {
+      "n": 5,
+      "answer": "is sent, are printed",
+      "why_ar": "is sent (it مفرد) وare printed (newspapers جمع)، فالفعل يتبع الفاعل."
+     },
+     {
+      "n": 6,
+      "answer": "are sent",
+      "why_ar": "are sent: the newspapers جمع، فـare + sent."
+     },
+     {
+      "n": 7,
+      "answer": "are sold",
+      "why_ar": "are sold: the newspapers جمع، فـare + sold."
+     },
+     {
+      "n": 8,
+      "answer": "is read",
+      "why_ar": "is read: the article مفرد، فـis + read."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص98، ونفسها في نص ص60–61 اللي الطالب يتأكّد منها.",
+    "why_ar": "المطلوب: تكمّل الجُمل بالمبني للمجهول. القاعدة: is/are + التصريف الثالث، والفعل يتبع الفاعل (مفرد ولا جمع)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "55",
+    "lesson_code": "5.4",
+    "audio_needed": false,
+    "instruction": "Complete this table. (Infinitive / Past tense / Past participle)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "catch - caught - caught",
+      "why_ar": "catch - caught - caught: فعل شاذ، والماضي والتصريف الثالث بنفس الشكل."
+     },
+     {
+      "n": 2,
+      "answer": "bring - brought - brought",
+      "why_ar": "bring - brought - brought: شاذ، والزوز بنفس الشكل."
+     },
+     {
+      "n": 3,
+      "answer": "sell - sold - sold",
+      "why_ar": "sell - sold - sold: شاذ، والزوز sold."
+     },
+     {
+      "n": 4,
+      "answer": "take - took - taken",
+      "why_ar": "take - took - taken: شاذ، وكل شكل مختلف."
+     },
+     {
+      "n": 5,
+      "answer": "send - sent - sent",
+      "why_ar": "send - sent - sent: شاذ، والزوز sent."
+     },
+     {
+      "n": 6,
+      "answer": "make - made - made",
+      "why_ar": "make - made - made: شاذ، والزوز made."
+     },
+     {
+      "n": 7,
+      "answer": "write - wrote - written",
+      "why_ar": "write - wrote - written: شاذ، والماضي wrote والتصريف الثالث written."
+     },
+     {
+      "n": 8,
+      "answer": "wash - washed - washed",
+      "why_ar": "wash - washed - washed: فعل عادي، نزيدو ed في الماضي والتصريف الثالث."
+     },
+     {
+      "n": 9,
+      "answer": "cook - cooked - cooked",
+      "why_ar": "cook - cooked - cooked: عادي، cooked في الزوز."
+     },
+     {
+      "n": 10,
+      "answer": "put - put - put",
+      "why_ar": "put - put - put: ما يتبدّلش أبداً، put في الثلاثة."
+     }
+    ],
+    "verify_note_ar": "الجدول مطبوع بحلولو في كتاب المعلّم ص98.",
+    "why_ar": "المطلوب: تكمّل جدول الأفعال. الطريقة: المصدر، الماضي، التصريف الثالث، ونحفظو الشواذ."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "56",
+    "lesson_code": "5.4",
+    "audio_needed": false,
+    "instruction": "Look at the pictures and describe how the fish get from the sea to the shops. Use the present passive forms of the verbs. (1 catch, put 2 bring to land 3 take 4 wash 5 cook 6 put 7 send)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "First, the fish are caught and put into boxes.",
+      "why_ar": "the fish جمع، فـare + caught، وput في التصريف الثالث ما تتبدّلش."
+     },
+     {
+      "n": 2,
+      "answer": "Next, the boxes are brought to land.",
+      "why_ar": "bring - brought - brought، والفاعل the boxes جمع، فـare brought."
+     },
+     {
+      "n": 3,
+      "answer": "Then the fish are taken to a fish factory.",
+      "why_ar": "take - took - taken، والفاعل the fish جمع، فـare taken."
+     },
+     {
+      "n": 4,
+      "answer": "At the factory, the fish are washed.",
+      "why_ar": "wash فعل عادي: are washed، لأن السمك جمع."
+     },
+     {
+      "n": 5,
+      "answer": "Then they are cooked.",
+      "why_ar": "الضمير they يرجع للسمك (جمع)، فـare cooked."
+     },
+     {
+      "n": 6,
+      "answer": "After that, the fish are put into cans.",
+      "why_ar": "put ما تتبدّلش، والفاعل جمع، فـare put."
+     },
+     {
+      "n": 7,
+      "answer": "Finally, the cans are sent to the supermarket.",
+      "why_ar": "the cans جمع، فـare + sent."
+     }
+    ],
+    "verify_note_ar": "أجوبة محتملة مطبوعة في كتاب المعلّم ص98 (Possible answers) بنفس الترتيب والكلمات الرابطة: First, Next, Then, At the factory, Then, After that, Finally.",
+    "why_ar": "المطلوب: توصّف كيفاش يوصل الحوت من البحر للسوق. القاعدة: are + التصريف الثالث، لأن الفاعل جمع."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l4-img1",
+    "path": "prep3/u5/images/prep3-u5-l4-img1.jpg",
+    "caption_ar": "صفحة 60 كاملة من كتاب الحصة: تمرين A والصور 1 إلى 4 (كتابة المقال، الإرسال، القراية، التحرير)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 106414
+   },
+   {
+    "id": "prep3-u5-l4-img3",
+    "path": "prep3/u5/images/prep3-u5-l4-img3.jpg",
+    "caption_ar": "خريطة ص60 مكبّرة: طرابلس والقاهرة، 1300 كم على الخط المستقيم و1729 كم على الطريق",
+    "w": 800,
+    "h": 393,
+    "bytes": 18007
+   },
+   {
+    "id": "prep3-u5-l4-img2",
+    "path": "prep3/u5/images/prep3-u5-l4-img2.jpg",
+    "caption_ar": "صفحة 61 كاملة: الصور 5 إلى 8 (الطباعة، التوزيع، البيع، القراية) وصندوق القواعد active and passive voice",
+    "w": 800,
+    "h": 1070,
+    "bytes": 111850
+   },
+   {
+    "id": "prep3-u5-l4-img4",
+    "path": "prep3/u5/images/prep3-u5-l4-img4.jpg",
+    "caption_ar": "صفحة 55 من كتاب الواجب: تمرين A بثماني جمل ناقصة، وتمرين B جدول تصريف عشرة أفعال",
+    "w": 800,
+    "h": 1070,
+    "bytes": 72249
+   },
+   {
+    "id": "prep3-u5-l4-img5",
+    "path": "prep3/u5/images/prep3-u5-l4-img5.jpg",
+    "caption_ar": "صفحة 56 من كتاب الواجب: تمرين C بسبع صور للسمك من البحر للدكّان",
+    "w": 800,
+    "h": 1070,
+    "bytes": 108082
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "60–61",
+   "note_ar": "نص القراية هو ثمانية نصوص قصيرة تحت الصور، بالترتيب من 1 لـ8. الصوت: قارئ واحد، ووقفة قصيرة بين كل نص واللي بعده.",
+   "method_ar": "mp3 للنصوص الثمانية، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "On Monday morning, an article is written in Cairo.",
+    "Next, it is sent by email to a newspaper office in Tripoli. This takes less than a minute.",
+    "When the article arrives, it is read by an editor.",
+    "If the editor likes the article, it is edited and inserted into the newspaper.",
+    "Then it is sent to the printing press and at night, the newspapers are printed.",
+    "Early on Tuesday morning, the newspapers are sent to the shops.",
+    "When the shops open, the newspapers are sold.",
+    "Finally, the article is read!"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "How long does it take for an article to get from Cairo to a reader in Tripoli?",
+    "options": [
+     "One day",
+     "One week",
+     "One hour"
+    ],
+    "answer": "One day",
+    "why_ar": "من الاثنين الصبح للثلاثاء الصبح (ص60–61)."
+   },
+   {
+    "q_en": "'An article is written in Cairo.' This sentence is ...",
+    "options": [
+     "passive",
+     "active",
+     "a question"
+    ],
+    "answer": "passive",
+    "why_ar": "be + التصريف الثالث، والفاعل مش مذكور."
+   },
+   {
+    "q_en": "'When the shops open, the newspapers are sold.' Which verb is active?",
+    "options": [
+     "open",
+     "are sold",
+     "newspapers"
+    ],
+    "answer": "open",
+    "why_ar": "open فاعلها shops معروف، وare sold مجهول."
+   },
+   {
+    "q_en": "The present passive is formed with ...",
+    "options": [
+     "be + past participle",
+     "have + past participle",
+     "will + infinitive"
+    ],
+    "answer": "be + past participle",
+    "why_ar": "صندوق القواعد ص61: is/are + التصريف الثالث."
+   },
+   {
+    "q_en": "Complete: First, the fish are ... and put into boxes.",
+    "options": [
+     "caught",
+     "catch",
+     "catching"
+    ],
+    "answer": "caught",
+    "why_ar": "التصريف الثالث لـcatch هو caught (كتاب المعلّم ص98)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمارين الواجب C وA فيها أجوبة محتملة (Possible answers) في كتاب المعلّم ص97–98، والطالب يقدر يصوغها بكلماتو.",
+    "المسافة 1729 كم مكتوبة على الخريطة كقوس بين طرابلس والقاهرة، وما لقيناش شرح ليها في كتاب المعلّم فوصفناها كيما هي.",
+    "نطق read في التصريف الثالث (/red/) من معرفة الكاتب، والكتاب ما يوضّحهاش بالـIPA.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصوص ص60–61 ومن صندوق القواعد ص61.",
+   "شرح الفرق بين المعلوم والمجهول من صندوق القواعد ومن كلام كتاب المعلّم ص97.",
+   "أمثلة المفردات كلها من جمل الدرس ومن صور تمرين الواجب C."
+  ]
+ }
+}

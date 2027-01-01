@@ -1,0 +1,485 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 4 (Fun with English 1، وحدة مراجعة) — الدرس 4.2 (Reading). المصدر: كتاب الحصة ص51، كتاب الواجب ص45–47 (النصوص الثلاثة في ص47)، ومفتاح كتاب المعلّم ص82–83. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "متعة الإنجليزي 1: مراجعة الوحدات 1–3",
+  "course_book_pages": [
+   48,
+   53
+  ],
+  "workbook_pages": [
+   44,
+   50
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u4-l2",
+  "order": 2,
+  "code": "4.2",
+  "title_en": "Reading",
+  "title_ar": "القراءة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "51",
+    "pdf_page": "52"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "45–47",
+    "pdf_page": "46–48"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. النصوص الثلاثة (Watch your weight! / Al-Mustafa Sports Centre / Healthy teeth) مطبوعة في صفحة الواجب 47."
+  },
+  "objectives_ar": [
+   "يقرا ثلاث نصوص قصيرة (منشور وإعلان ونصيحة صحّية) ويفهم الفكرة العامة بسرعة",
+   "يحدّد نوع النص: منشور ولا إعلان ولا مجلة",
+   "يلقط معلومة محددة من النص (رقم، وقت، نصيحة)",
+   "يفهم معاني كلمات جديدة من السياق بلا قاموس",
+   "يصنّف الكلمات في مجموعات: أسماء وصفات وأحوال"
+  ],
+  "vocabulary": [
+   {
+    "en": "overweight",
+    "ar_ly": "وزنو زايد",
+    "ipa": "/ˌəʊvə(r)ˈweɪt/",
+    "example": "If you answer 'Yes', you are overweight.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "weight",
+    "ar_ly": "الوزن",
+    "ipa": "/weɪt/",
+    "example": "Watch your weight!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "contain",
+    "ar_ly": "فيه (يحتوي على)",
+    "ipa": "/kənˈteɪn/",
+    "example": "These also contain sugar.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "decay",
+    "ar_ly": "يسوّس (يتلف)",
+    "ipa": "/dɪˈkeɪ/",
+    "example": "Stop teeth decaying!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cut down on",
+    "ar_ly": "قلّل من",
+    "ipa": "/kʌt daʊn ɒn/",
+    "example": "Cut down on chips and crisps.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "prize",
+    "ar_ly": "جايزة",
+    "ipa": "/praɪz/",
+    "example": "Wonderful prizes for the winners!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leaflet",
+    "ar_ly": "ورقة إعلانية / مطوية",
+    "ipa": "/ˈliːflət/",
+    "example": "The texts are leaflets and notices.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "competition",
+    "ar_ly": "مسابقة",
+    "ipa": "/ˌkɒmpəˈtɪʃn/",
+    "example": "Take part in our Schools' Tennis Competition.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "medal",
+    "ar_ly": "ميدالية",
+    "ipa": "/ˈmedl/",
+    "example": "Everybody who takes part will receive a medal.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "application form",
+    "ar_ly": "استمارة تسجيل",
+    "ipa": "/ˌæplɪˈkeɪʃn fɔːm/",
+    "example": "Call or email now and ask for an application form.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "biscuit",
+    "ar_ly": "بسكوت",
+    "ipa": "/ˈbɪskɪt/",
+    "example": "Eat no cakes, chocolate or biscuits.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "crisps",
+    "ar_ly": "شيبس (بطاطا مقرمشة في كيس)",
+    "ipa": "/krɪsps/",
+    "example": "I eat too many crisps.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "toothache",
+    "ar_ly": "وجع سنّ",
+    "ipa": "/ˈtuːθeɪk/",
+    "example": "If you have toothache, go to a dentist.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "dentist",
+    "ar_ly": "طبيب أسنان",
+    "ipa": "/ˈdentɪst/",
+    "example": "Go to a dentist every six months.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "sugar",
+    "ar_ly": "سكّر",
+    "ipa": "/ˈʃʊɡə(r)/",
+    "example": "Eat less sugar.",
+    "vocabulary_type": "review_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأمر (Imperative) في النصائح",
+    "explain_ar": "النصائح في النصوص كلها بأفعال الأمر: Eat less fat. Drink less milk. Cut down on chips. Don't have sugar in your tea. Brush your teeth. الأمر يبدا بالفعل بلا فاعل، والنفي بـDon't + الفعل."
+   },
+   {
+    "point": "الصفة قبل الاسم",
+    "explain_ar": "الصفة تجي قبل الاسم في الإنجليزي: healthy teeth (سنان صحّية)، a new computer (كمبيوتر جديد)، the right food (الماكلة الصحيحة)، Schools' Tennis Competition."
+   },
+   {
+    "point": "أسماء وصفات وأحوال",
+    "explain_ar": "باش تجمع كلمات في مجموعات لازم تعرف نوعها: الاسم (noun) اسم حاجة أو شخص (teeth, competition)، الصفة (adjective) توصف (healthy, overweight)، والحال (adverb) يقول كيفاش صار الشي (carefully, always, often)."
+   },
+   {
+    "point": "القراءة بطرق مختلفة (نصيحة 2)",
+    "explain_ar": "قبل ما تقرا اسأل روحك: شنو نحوس؟ إذا نحوس على الفكرة العامة اقرا بسرعة وما توقفش عند الكلمات الصعيبة. وإذا نحوس على رقم ولا اسم، حوّس على الرقم بروحو ولا على الحرف الكبير."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Tip 1: Before you read. Before you start reading, look at the title of the text. Ask yourself: What do I know about this topic?",
+    "ar_ly": "النصيحة 1: قبل ما تقرا. شوف عنوان النص واسأل روحك: شنو نعرف على الموضوع هذا؟ العنوان يعطيك فكرة على اللي جاي.",
+    "label_ar": "النصيحة 1 — قبل القراءة"
+   },
+   {
+    "en": "Tip 2: Finding different types of information. Read the question carefully and ask yourself: What kind of information do I need?",
+    "ar_ly": "النصيحة 2: أنواع المعلومات. اقرا السؤال مليح واسأل روحك: شنو نوع المعلومة اللي نحوس عليها؟ فكرة عامة ولا اسم ولا رقم ولا وقت؟",
+    "label_ar": "النصيحة 2 — أنواع المعلومات"
+   },
+   {
+    "en": "Tip 3: New words. Don't be afraid of new words. Perhaps you won't need to understand them. Perhaps you can work out the meaning.",
+    "ar_ly": "النصيحة 3: الكلمات الجديدة. ما تخافش من الكلمة اللي ما تعرفهاش. يمكن ما تحتاجهاش، ويمكن تفهم معناها من الجُملة اللي حواليها.",
+    "label_ar": "النصيحة 3 — الكلمات الجديدة"
+   },
+   {
+    "en": "Tip 4: Words, words, words. You will read more easily if you practise all the words you have learned in class regularly, and if you learn more words by yourself.",
+    "ar_ly": "النصيحة 4: الكلمات. القراية تولّي أسهل إذا راجعت كلماتك بانتظام وتعلّمت كلمات جديدة بروحك. جرّب تتعلّم خمس كلمات جديدة كل يوم.",
+    "label_ar": "النصيحة 4 — الكلمات"
+   },
+   {
+    "en": "Eat less fat. Eat less sugar. Don't have sugar in your tea or coffee.",
+    "ar_ly": "قلّل الدهن. قلّل السكر. ما تحطّش سكر في الشاي ولا القهوة.",
+    "label_ar": "نص «Watch your weight!»"
+   },
+   {
+    "en": "Take part in our Schools' Tennis Competition. Everybody who takes part will receive a medal. Boys: 11 o'clock, girls: 2 o'clock. Each winner will receive a new computer for his or her school. Call or email now and ask for an application form. 04321 952841 / tennis@msc.com",
+    "ar_ly": "شارك في مسابقة التنس متاع المدارس. كل واحد يشارك ياخذ ميدالية. الأولاد الساعة 11، والبنات الساعة 2. وكل فايز ياخذ كمبيوتر جديد لمدرستو. اتّصل ولا ابعث إيميل توا واطلب استمارة التسجيل: 04321 952841 / tennis@msc.com",
+    "label_ar": "نص Al-Mustafa Sports Centre"
+   },
+   {
+    "en": "Brush your teeth at least once a day. Spend three minutes cleaning your teeth carefully. Go to a dentist every six months.",
+    "ar_ly": "اغسل سنانك مرة في اليوم على الأقل. خود ثلاث دقايق تنظّف فيها سنانك مليح. وروح لطبيب الأسنان كل ستة أشهر.",
+    "label_ar": "نص «Healthy teeth»"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "51",
+    "audio_needed": false,
+    "instruction": "Discuss information about improving your reading skills.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Tip 1: Before you read, look at the title and think about the topic.",
+      "why_ar": "التلميح الأول: قبل ما تقرا، شوف العنوان وفكّر في الموضوع. التوقّع يخليك تفهم أسرع، لأنك تعرف وين تلقى المعلومة."
+     },
+     {
+      "n": 2,
+      "answer": "Tip 2: Find the type of information you need.",
+      "why_ar": "التلميح الثاني: حدّد نوع المعلومة اللي تحتاجها (رقم، اسم، وقت). اقرا السؤال قبل النص، وبعدها حوّس على الجواب بس."
+     },
+     {
+      "n": 3,
+      "answer": "Tip 3: Don't be afraid of new words.",
+      "why_ar": "التلميح الثالث: ما تخافش من الكلمة الجديدة. يمكن ما تحتاجهاش، ويمكن تفهم معناها من الجملة اللي حولها."
+     },
+     {
+      "n": 4,
+      "answer": "Tip 4: Practise the words you learn and learn new words.",
+      "why_ar": "التلميح الرابع: راجع الكلمات اللي تعلّمتها، وزيد كلمات جديدة. الكلمات هي مفتاح القراية السهلة."
+     }
+    ],
+    "verify_note_ar": "النصائح الأربعة مطبوعة كاملة في كتاب الحصة ص51.",
+    "why_ar": "المطلوب: تقرا تلميحات القراية وتناقشها. الطريقة: التلميحات أربعة: العنوان، نوع المعلومة، الكلمات الجديدة، والمراجعة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "51",
+    "audio_needed": false,
+    "instruction": "Collect words in groups in your notebook. Read the suggestions below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: nouns: food, buildings, sports - adjectives: feelings, places, people - adverbs: how or how often people do things.",
+      "why_ar": "المثال يورّي التقسيم: أسماء (food, buildings, sports)، وصفات (feelings, places, people). نجمّعو الكلمات في مجموعات باش نفتكروها."
+     }
+    ],
+    "verify_note_ar": "نموذج التقسيم مطبوع في ص51؛ والطالب يكتب كلماتو.",
+    "why_ar": "المطلوب: تجمع الكلمات في مجموعات. الطريقة: أسماء في مجموعة، صفات في مجموعة، وهكذا."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "51",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on pages 45, 46 and 47 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B on pages 45, 46 and 47.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص45 و46 و47. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص45 و46 و47."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "45",
+    "lesson_code": "4.2",
+    "audio_needed": false,
+    "instruction": "Look at the texts on page 47 and answer the first two questions quickly. Tick the correct answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b leaflets and notices",
+      "why_ar": "النصوص الثلاثة منشورات وإعلانات: Watch your weight وSports competition وإعلان طبيب الأسنان، فالجواب leaflets and notices."
+     },
+     {
+      "n": 2,
+      "answer": "b health and sport",
+      "why_ar": "الموضوع الصحة والرياضة: الوزن والسكر والأسنان والمسابقة الرياضية."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص83 (Answers WB A 1-2).",
+    "why_ar": "المطلوب: تقرا النصوص بسرعة وتحدد نوعها وموضوعها. الطريقة: الشكل والمصدر يعطوك النوع، والعناوين يعطوك الموضوع."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "46",
+    "lesson_code": "4.2",
+    "audio_needed": false,
+    "instruction": "Now read the texts and answer these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "More food than you need makes you weigh too much.",
+      "why_ar": "من نص Watch your weight!: «Do you eat more food than you need?»: الأكل الزايد يخليك تزيد في الوزن."
+     },
+     {
+      "n": 2,
+      "answer": "Cakes, chocolate and biscuits.",
+      "why_ar": "«Eat no cakes, chocolate or biscuits»: الكيك والشوكولاطة والبسكويت."
+     },
+     {
+      "n": 3,
+      "answer": "Drink less milk, and don't have sugar in your tea or coffee.",
+      "why_ar": "من قسم Eat less sugar: قلّل الحليب والسكّر في الشاي والقهوة."
+     },
+     {
+      "n": 4,
+      "answer": "11 o'clock.",
+      "why_ar": "«The competition starts on Monday 2...»: الساعة 11."
+     },
+     {
+      "n": 5,
+      "answer": "A medal and a new computer for their school.",
+      "why_ar": "«Everybody who takes part will receive a medal»: ميدالية وجهاز كمبيوتر للمدرسة."
+     },
+     {
+      "n": 6,
+      "answer": "Phone the number on the notice or send an email.",
+      "why_ar": "«Call or email now and ask for an application form»: تلفون ولا إيميل."
+     },
+     {
+      "n": 7,
+      "answer": "At least once a day (or after every meal if you can).",
+      "why_ar": "«Brush your teeth at least once a day»: مرة في النهار على الأقل."
+     },
+     {
+      "n": 8,
+      "answer": "Three minutes.",
+      "why_ar": "«Spend three minutes cleaning your teeth»: ثلاث دقايق."
+     },
+     {
+      "n": 9,
+      "answer": "Every six months.",
+      "why_ar": "«Go to a dentist every six months»: كل ستة أشهر."
+     },
+     {
+      "n": 10,
+      "answer": "a contain, b overweight, c decaying, d cut down on, e prize",
+      "why_ar": "a contain = have (فيها)، b overweight = too heavy (وزن زايد)، c decaying = going bad (تخسّر)، d cut down on = eat less (قلّل)، e prize = something you win (جايزة)."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص83 (Answers WB B 1-10)، والنصوص في صفحة الواجب 47.",
+    "why_ar": "المطلوب: تقرا النصوص وتجاوب على أسئلة التفاصيل. الطريقة: نقرا السؤال، ونقلّبو على الجملة اللي فيها الجواب."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u4-l2-img1",
+    "path": "prep3/u4/images/prep3-u4-l2-img1.jpg",
+    "caption_ar": "صفحة 51 كاملة من كتاب الحصة: نصائح القراءة الأربعة وتمرين جمع الكلمات في مجموعات",
+    "w": 800,
+    "h": 1070,
+    "bytes": 89446
+   },
+   {
+    "id": "prep3-u4-l2-img2",
+    "path": "prep3/u4/images/prep3-u4-l2-img2.jpg",
+    "caption_ar": "النصف الأسفل من صفحة 45 من كتاب الواجب: تمرين A (نوع النصوص وموضوعها)",
+    "w": 800,
+    "h": 317,
+    "bytes": 21271
+   },
+   {
+    "id": "prep3-u4-l2-img3",
+    "path": "prep3/u4/images/prep3-u4-l2-img3.jpg",
+    "caption_ar": "صفحة 46 من كتاب الواجب: تمرين B (عشرة أسئلة على النصوص الثلاثة)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 51650
+   },
+   {
+    "id": "prep3-u4-l2-img4",
+    "path": "prep3/u4/images/prep3-u4-l2-img4.jpg",
+    "caption_ar": "النصوص الثلاثة من صفحة 47 من كتاب الواجب: Watch your weight! وAl-Mustafa Sports Centre وHealthy teeth",
+    "w": 800,
+    "h": 715,
+    "bytes": 72237
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "47",
+   "note_ar": "النصوص الثلاثة من صفحة الواجب 47. الصوت: قارئ واحد واضح، وقفة قصيرة بين كل نص واللي بعده، والنقاط تتقرا واحدة واحدة.",
+   "method_ar": "mp3 للنصوص الثلاثة + mp3 لكل نص على حدة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Watch your weight!",
+    "Find out if you weigh too much. Are you often out of breath? Do you eat more food than you need? If you answer 'Yes', you are overweight.",
+    "How to lose weight. The best way is to eat the right food. Eat less fat. Eat no cakes, chocolate or biscuits. (Warning! These also contain sugar.) Drink less milk and eat less cheese. Cut down on chips and crisps. Eat less sugar. Don't have sugar in your tea or coffee. Cut down on jam and honey. Eat more fruit.",
+    "Al-Mustafa Sports Centre",
+    "Take part in our Schools' Tennis Competition. Everybody who takes part will receive a medal. The competition starts on Monday 2nd March. Boys: 11 o'clock. Girls: 2 o'clock. Wonderful prizes for the winners! Each winner will receive a new computer for his or her school. Call or email now and ask for an application form. 04321 952841 / tennis@msc.com",
+    "Healthy teeth",
+    "Stop teeth decaying! Your teeth are important! Do not lose them! Brush your teeth at least once a day. Brush your teeth after every meal if you can. Spend three minutes cleaning your teeth carefully. Go to a dentist every six months. If you have toothache, go to a dentist. Stop eating sugar and food that contains sugar."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "What kind of texts are these?",
+    "options": [
+     "leaflets and notices",
+     "timetables",
+     "magazines"
+    ],
+    "answer": "leaflets and notices",
+    "why_ar": "من تمرين الواجب A (مفتاح ص83)."
+   },
+   {
+    "q_en": "What are the texts about?",
+    "options": [
+     "health and sport",
+     "snack bars",
+     "the Olympic Games"
+    ],
+    "answer": "health and sport",
+    "why_ar": "من تمرين الواجب A (مفتاح ص83)."
+   },
+   {
+    "q_en": "If you eat more food than you need, you are ...",
+    "options": [
+     "overweight",
+     "out of breath",
+     "decaying"
+    ],
+    "answer": "overweight",
+    "why_ar": "من نص Watch your weight!"
+   },
+   {
+    "q_en": "How often should you go to a dentist?",
+    "options": [
+     "every six months",
+     "once a week",
+     "every year"
+    ],
+    "answer": "every six months",
+    "why_ar": "من نص Healthy teeth (مفتاح ص83)."
+   },
+   {
+    "q_en": "What does each winner get?",
+    "options": [
+     "a new computer for his or her school",
+     "a medal and a cup",
+     "a tennis racket"
+    ],
+    "answer": "a new computer for his or her school",
+    "why_ar": "من إعلان Al-Mustafa Sports Centre."
+   },
+   {
+    "q_en": "'Cut down on chips' means ...",
+    "options": [
+     "eat less of them",
+     "eat more of them",
+     "never eat them"
+    ],
+    "answer": "eat less of them",
+    "why_ar": "cut down on = قلّل من (تمرين B رقم 10)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين B في كتاب الحصة (جمع الكلمات) نشاط شخصي — الجواب مثال.",
+    "النصوص منقولة حرفياً من صفحة الواجب 47 والمقابلة مكتوبة من الكاتب."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من النصوص الثلاثة ومن نصائح القراءة.",
+   "أمثلة المفردات كلها من النصوص ومن تمارين الواجب A وB.",
+   "ترجمة النصوص في explain حسب مقاطع النص الأصلي."
+  ]
+ }
+}

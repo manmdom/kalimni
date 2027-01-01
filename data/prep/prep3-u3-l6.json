@@ -1,0 +1,573 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.6 (Changes). المصدر: كتاب الحصة ص42، كتاب الواجب ص38–39، ومفتاح كتاب المعلّم ص70–71. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l6",
+  "order": 6,
+  "code": "3.6",
+  "title_en": "Changes",
+  "title_ar": "التغييرات في الحياة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "42",
+    "pdf_page": "43"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "38-39",
+    "pdf_page": "39-40"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس على كتابة فقرة وused to."
+  },
+  "objectives_ar": [
+   "يقرا ملاحظات سامر ويشوف كيفاش ترتّبت وصارت فقرة",
+   "يقرا المقال ويطلّع المعلومات اللي زادها سامر على ملاحظاتو",
+   "يفهم ويستعمل used to be / used to have للتغيير في الماضي",
+   "يعرف topic sentence (الجملة اللي تقول على شنو الفقرة)",
+   "يكتب فقرة على تغيير في حياتو بخطّة: ملاحظات، ترتيب، كتابة، تصحيح"
+  ],
+  "vocabulary": [
+   {
+    "en": "change",
+    "ar_ly": "تغيير / يبدّل",
+    "ipa": "/tʃeɪndʒ/",
+    "example": "Doing judo has changed my personality and my life.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "personality",
+    "ar_ly": "شخصية",
+    "ipa": "/ˌpɜːsəˈnæləti/",
+    "example": "My personality has changed a lot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shy",
+    "ar_ly": "محشّم / يستحي",
+    "ipa": "/ʃaɪ/",
+    "example": "I used to be very shy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "confidence",
+    "ar_ly": "ثقة في النفس",
+    "ipa": "/ˈkɒnfɪdəns/",
+    "example": "Judo has given me confidence.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "confident",
+    "ar_ly": "واثق في نفسو",
+    "ipa": "/ˈkɒnfɪdənt/",
+    "example": "I used to be shy, but now I'm confident.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "weak",
+    "ar_ly": "ضعيف",
+    "ipa": "/wiːk/",
+    "example": "I used to be weak and unfit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "strong",
+    "ar_ly": "قوي",
+    "ipa": "/strɒŋ/",
+    "example": "Now I am much stronger and fitter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "health",
+    "ar_ly": "صحة",
+    "ipa": "/helθ/",
+    "example": "Judo has also been good for my health.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "unhealthy",
+    "ar_ly": "موش صحيح / صحتو ضعيفة",
+    "ipa": "/ʌnˈhelθi/",
+    "example": "I used to be very unhealthy and unfit.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "schoolwork",
+    "ar_ly": "خدمة المدرسة / الدروس",
+    "ipa": "/ˈskuːlwɜːk/",
+    "example": "My teachers say that my schoolwork is better now.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "train",
+    "ar_ly": "يتدرّب",
+    "ipa": "/treɪn/",
+    "example": "Now I train every day and I enjoy it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "compete",
+    "ar_ly": "يتنافس / يشارك في مسابقة",
+    "ipa": "/kəmˈpiːt/",
+    "example": "I want to compete against other people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "used to",
+    "ar_ly": "كان (في الماضي) / كان عندو",
+    "ipa": "/ˈjuːst tə/",
+    "example": "He used to do athletics, but now he does judo.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "topic sentence",
+    "ar_ly": "الجملة الرئيسية متاع الفقرة",
+    "ipa": "/ˈtɒpɪk ˈsentəns/",
+    "example": "The first sentence of a paragraph is often the topic sentence.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "reason",
+    "ar_ly": "سبب",
+    "ipa": "/ˈriːzn/",
+    "example": "Think of reasons for doing sport.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "diagram",
+    "ar_ly": "رسم / مخطّط",
+    "ipa": "/ˈdaɪəɡræm/",
+    "example": "Write your notes anywhere in this diagram.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "used to be / used to have",
+    "explain_ar": "نستعملو used to + الفعل الأساسي على حاجة كانت في الماضي وما زالتش: I used to be shy, but now I'm confident. / I used to have no friends, but now I have lots. والمنفي والسؤال: I didn't use to like sport. / Did you use to play football? — بعد didn't وDid نكتبو use بلا d."
+   },
+   {
+    "point": "topic sentence",
+    "explain_ar": "أول جملة في الفقرة عادةً تقول على شنو الفقرة كلها: «I started doing judo two years ago and it has changed my personality and my life.» هذي topic sentence، وبعدها الأمثلة والأسباب."
+   },
+   {
+    "point": "but now",
+    "explain_ar": "لما نحكيو على تغيير نستعملو used to ... but now ...: I used to be lazy, but now I train every day. الكلمة but now هي اللي تبيّن الفرق بين الماضي والحاضر."
+   }
+  ],
+  "explain": [
+   {
+    "en": "First he made some notes. Then he put his notes in order and added some words.",
+    "ar_ly": "أول شي سامر كتب ملاحظاتو قصيرة، وبعد رتّبهم وحطّ كلمات باش يولّيو جُمل. هكي تتكتب الفقرة: ملاحظات، ترتيب، وبعد كتابة.",
+    "label_ar": "كيفاش خطّط سامر فقرتو"
+   },
+   {
+    "en": "I started doing judo two years ago and it has changed my personality and my life.",
+    "ar_ly": "بديت الجودو من عامين، وهو بدّل شخصيتي وحياتي. (هذي topic sentence — تقول على شنو الفقرة).",
+    "label_ar": "الجملة الرئيسية"
+   },
+   {
+    "en": "I used to be very shy, but judo has given me confidence.",
+    "ar_ly": "كنت محشّم هلبا، بس الجودو عطاني ثقة في نفسي.",
+    "label_ar": "من shy إلى confident"
+   },
+   {
+    "en": "I used to be very unhealthy and unfit. I could not run very fast and I was often ill. Now I am much stronger and fitter.",
+    "ar_ly": "كنت موش صحيح وموش في اللياقة، ما نقدرش نجري بسرعة وكنت نمرض هلبا. توا ولّيت أقوى وأكثر لياقة هلبا.",
+    "label_ar": "الصحة واللياقة"
+   },
+   {
+    "en": "I also used to be lazy, but now I train every day and I enjoy it. My teachers say that my schoolwork is better now. I used to be bad at it, but now I get good marks all the time.",
+    "ar_ly": "كنت حتى كسّول، بس توا نتدرّب كل يوم ونستانس. الأساتذة يقولولي خدمة المدرسة ولّى أحسن، وكنت ضعيف فيه وتوا ناخذ علامات مليحة دايماً.",
+    "label_ar": "التدريب والدروس"
+   },
+   {
+    "en": "Before I started doing judo, I used to have no friends. I don't know why. Now I have lots. I also used to be afraid of competitions and exams. Now I really enjoy competing against other people and I hate losing. One day, I hope to do judo for Libya.",
+    "ar_ly": "قبل ما نبدا الجودو ما كانش عندي صحابي، وما نعرفش علاش. توا عندي هلبا. وكنت خايف من المسابقات والامتحانات، وتوا نستانس لما نتنافس مع الناس ونكره الخسارة. ونتمنّى نهار نمثّل ليبيا في الجودو.",
+    "label_ar": "الصحاب والمسابقات"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "42",
+    "audio_needed": false,
+    "instruction": "Samir does judo. The editor of Samir's school magazine asked him to write a paragraph about it. Study how Samir planned his paragraph.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "First he wrote some notes. Then he put his notes in order and added some words.",
+      "why_ar": "سمير بدا بملاحظات مبعثرة، بعدين رتّبهم بالأفكار، وبعدها زاد كلمات الربط (but, because, so) باش تولّي مقالة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص70 (A: he wrote some notes; then he put them in order and added words).",
+    "why_ar": "المطلوب: تعرف كيفاش سمير كتب المقال. الطريقة: بدا بملاحظات، رتّبهم، وزاد كلمات الربط."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "42",
+    "audio_needed": false,
+    "instruction": "Read Samir's article. What did he write that was not in his notes?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He started doing judo two years ago.",
+      "why_ar": "«I started doing judo two years ago» موجود في المقال وموش في الملاحظات، فالجواب هو هذي المعلومة."
+     },
+     {
+      "n": 2,
+      "answer": "He couldn't run fast and was often ill.",
+      "why_ar": "«I couldn't run fast and I was often ill» تفصيل على كلمة unhealthy اللي في الملاحظات."
+     },
+     {
+      "n": 3,
+      "answer": "He was lazy, but now he trains every day.",
+      "why_ar": "«I was lazy, but now I train every day» يوسّع فكرة lazy اللي في الملاحظات."
+     },
+     {
+      "n": 4,
+      "answer": "Now he gets good marks all the time.",
+      "why_ar": "«Now I get good marks all the time» تفصيل على schoolwork."
+     },
+     {
+      "n": 5,
+      "answer": "He used to be afraid of competitions and exams.",
+      "why_ar": "«I used to be afraid of competitions and exams» زيادة على «didn't like competitions»."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص70 (Answers B: الخمس جُمل بالترتيب).",
+    "why_ar": "المطلوب: تلقى في المقال معلومات موش موجودة في الملاحظات. الطريقة: نقارنو كل جملة في المقال بالملاحظات."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "42",
+    "audio_needed": false,
+    "instruction": "Find words that mean the following: 1 what kind of person you are 2 the opposite of 'shyness' 3 practise",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "personality",
+      "why_ar": "what kind of person you are = personality: الشخصية، من الشخص وكيفاش يتصرّف."
+     },
+     {
+      "n": 2,
+      "answer": "confidence",
+      "why_ar": "confidence = الثقة في النفس، وهي عكس shyness (الخجل)."
+     },
+     {
+      "n": 3,
+      "answer": "train",
+      "why_ar": "train = يتدرّب، وهي نفس معنى practise في الرياضة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص70 (Answers C: 1 personality, 2 confidence, 3 train).",
+    "why_ar": "المطلوب: تلقى معنى الكلمات من النص. الطريقة: personality، confidence، train كل وحدة عندها جملة تشرحها."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "42",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box then do Exercises A to F on pages 38 and 39 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to F (pages 38-39).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص38 و39. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص38 و39."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "38",
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Look at the text on page 42 of your Course Book again. Write short answers to these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Two years.",
+      "why_ar": "«I started doing judo two years ago»: المدة سنتين، والدليل two years ago."
+     },
+     {
+      "n": 2,
+      "answer": "He could not run very fast and was often ill.",
+      "why_ar": "المقال يقول «I couldn't run fast and I was often ill»: ما كانش يجري بسرعة وكان يمرض هلبا."
+     },
+     {
+      "n": 3,
+      "answer": "Every day.",
+      "why_ar": "«now I train every day»: كل نهار، والدليل every day."
+     },
+     {
+      "n": 4,
+      "answer": "Example: Yes, because now he is more confident, fitter and more hard-working, and he has friends and something he wants to do.",
+      "why_ar": "سؤال رأي: المهم تقول نعم ولا لا وتعلّل، والمقال يعطي أدلة (أقوى، أنحف، أوثق في روحو)."
+     },
+     {
+      "n": 5,
+      "answer": "Libya.",
+      "why_ar": "«One day, I hope to do judo for Libya»: يحب يمثّل ليبيا، فالجواب Libya."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص71 (WB A Answers 1-5، والبند 4 جواب محتمل).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على المقال. الطريقة: نقرا الجملة اللي تجاوب ونكتبوها قصيرة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "38",
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Write sentences about changes in Huda's life with used to.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Huda used to live in Zawiya, but now she lives in Misrata.",
+      "why_ar": "used to + الفعل: كانت تسكن في الزاوية وتوا في مصراتة، والتغيير يبان في but now."
+     },
+     {
+      "n": 2,
+      "answer": "She used to be shy, but now she is confident.",
+      "why_ar": "بعد used to نستعملو الفعل be: used to be shy، وفي الحاضر is confident."
+     },
+     {
+      "n": 3,
+      "answer": "Huda used to eat lots of ice-cream, but now she eats fruit.",
+      "why_ar": "used to eat lots of ice-cream: كانت تاكل آيس كريم هلبا، وتوا تاكل فاكهة."
+     },
+     {
+      "n": 4,
+      "answer": "She used to watch TV a lot, but now she does sport.",
+      "why_ar": "used to watch TV a lot: كانت تطالع تلفزة هلبا، وتوا تدير رياضة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص71 (WB B Answers 1-4).",
+    "why_ar": "المطلوب: تكتب على تغييرات في حياة هدى. القاعدة: used to + الفعل للماضي، وbut now للحاضر."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "38",
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Write about one change in your life.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I used to hate running, but now I run every morning before school. It has made me fitter and I sleep better.",
+      "why_ar": "كتابة على روحك: تستعمل used to للحاجة القديمة وbut now للحال الجديدة، وتزيد علاش بدّلت."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة شخصي؛ المفتاح ص71 يقول يستعمل جواب B كنموذج.",
+    "why_ar": "المطلوب: تكتب على تغيير في حياتك. الطريقة: used to + but now، وسبب التغيير."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "39",
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Study the Writing tip on page 38 then identify the topic sentence of the article on page 42 of your Course Book.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I started doing judo two years ago and it has changed my personality and my life.",
+      "why_ar": "الجملة المفتاحية هي أول جملة: «I started doing judo two years ago and it has changed my personality and my life». هي اللي تحكي على الموضوع كامل."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص71 (WB D Answer).",
+    "why_ar": "المطلوب: تحدد الجملة المفتاحية. الطريقة: أول جملة في الفقرة اللي تحكي على الموضوع كامل."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "39",
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Write a paragraph about one of the topics below. 1 Write about why people should do sport. 2 Write about a sport you do or play and how it has changed you.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example (topic 1): I think that everybody should do athletics. First, sport makes your body strong and healthy. Second, you meet new friends at the sports centre. Third, you learn to work in a team and to accept losing. Finally, sport helps you to sleep well and to study better.",
+      "why_ar": "مثال على الموضوع 1: جملة مفتاحية، بعدها First وSecond للتفاصيل، وآخر جملة تختم."
+     },
+     {
+      "n": 2,
+      "answer": "Example (topic 2): Doing athletics has changed me a lot. I used to be lazy and I hated running. Now I train three times a week and I am much fitter. I used to have no friends in the team, but now I have lots. I also used to be afraid of competitions, but now I enjoy them.",
+      "why_ar": "مثال على الموضوع 2: يستعمل used to للماضي وbut now للحاضر، ويوصّف التغيير بالأدلة."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة حرّ؛ الأمثلة من الكاتب على خطوات التمرين (topic sentence + أربع نقاط + فقرة).",
+    "why_ar": "المطلوب: تكتب فقرة على موضوع من موضوعين. الطريقة: جملة مفتاحية، تفاصيل (First, Second)، وخاتمة."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "39",
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Look at your paragraph again. Correct any mistakes. Add more details. Write it again neatly in your notebook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Check: a topic sentence at the start, used to for the past, but now for the change, capital letters and full stops, and no spelling mistakes.",
+      "why_ar": "قائمة مراجعة: جملة مفتاحية في الأول، used to للماضي، but now للتغيير، وترقيم وإملاء صحيح."
+     }
+    ],
+    "verify_note_ar": "تمرين مراجعة ذاتية؛ المفتاح ص71 ما يعطيش جواب، بس يقول للتلاميذ يوقّفو لما يكملو.",
+    "why_ar": "المطلوب: تراجع فقرتك. الطريقة: جملة مفتاحية، used to، but now، وترقيم وإملاء صحيح."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l6-img1",
+    "path": "prep3/u3/images/prep3-u3-l6-img1.jpg",
+    "caption_ar": "صفحة 42 كاملة: تمرين A (ملاحظات سامر مرتّبة)، مقال «I used to be shy»، تمرين C، وصندوق القواعد used to be/have",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98476
+   },
+   {
+    "id": "prep3-u3-l6-img2",
+    "path": "prep3/u3/images/prep3-u3-l6-img2.jpg",
+    "caption_ar": "ملاحظات سامر قبل الترتيب وبعدو مكبّرين: من shy إلى confident، ومن weak وunfit إلى strong وfitter",
+    "w": 800,
+    "h": 276,
+    "bytes": 23481
+   },
+   {
+    "id": "prep3-u3-l6-img3",
+    "path": "prep3/u3/images/prep3-u3-l6-img3.jpg",
+    "caption_ar": "مقال سامر كامل مكبّر: I used to be shy by Samir Salih, Year 8",
+    "w": 800,
+    "h": 313,
+    "bytes": 37123
+   },
+   {
+    "id": "prep3-u3-l6-img4",
+    "path": "prep3/u3/images/prep3-u3-l6-img4.jpg",
+    "caption_ar": "تمرين C مكبّر: لقّي الكلمات (personality / confidence / train) وصندوق القواعد used to",
+    "w": 800,
+    "h": 283,
+    "bytes": 26472
+   },
+   {
+    "id": "prep3-u3-l6-img5",
+    "path": "prep3/u3/images/prep3-u3-l6-img5.jpg",
+    "caption_ar": "صفحة الواجب 38 كاملة: A أسئلة على مقال سامر، B جُمل used to على حياة هدى، C اكتب على تغيير في حياتك + Writing tip",
+    "w": 800,
+    "h": 1070,
+    "bytes": 59072
+   },
+   {
+    "id": "prep3-u3-l6-img6",
+    "path": "prep3/u3/images/prep3-u3-l6-img6.jpg",
+    "caption_ar": "صفحة الواجب 39 كاملة: D topic sentence، E اكتب فقرة بالخطّة (diagram)، F صحّح واكتب من جديد",
+    "w": 800,
+    "h": 1070,
+    "bytes": 63058
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "42",
+   "note_ar": "مقال سامر كامل. الصوت: قارئ شابّ بصوت هادي، نبرة حماس في آخر الفقرة لما يحكي على ليبيا.",
+   "method_ar": "mp3 للمقال كامل + mp3 لكل فقرة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "I used to be shy by Samir Salih, Year 8",
+    "I started doing judo two years ago and it has changed my personality and my life.",
+    "I used to be very shy, but judo has given me confidence. Judo has also been good for my health. I used to be very unhealthy and unfit. I could not run very fast and I was often ill. Now I am much stronger and fitter.",
+    "I also used to be lazy, but now I train every day and I enjoy it. My teachers say that my schoolwork is better now. I used to be bad at it, but now I get good marks all the time.",
+    "Before I started doing judo, I used to have no friends. I don't know why. Now I have lots. I also used to be afraid of competitions and exams. Now I really enjoy competing against other people and I hate losing. One day, I hope to do judo for Libya."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "How long has Samir done judo?",
+    "options": [
+     "two years",
+     "two months",
+     "ten years"
+    ],
+    "answer": "two years",
+    "why_ar": "«two years ago»."
+   },
+   {
+    "q_en": "Judo has given Samir ...",
+    "options": [
+     "confidence",
+     "money",
+     "a new school"
+    ],
+    "answer": "confidence",
+    "why_ar": "«judo has given me confidence»."
+   },
+   {
+    "q_en": "Which sentence uses used to correctly?",
+    "options": [
+     "I used to be shy.",
+     "I used to was shy.",
+     "I use to shy."
+    ],
+    "answer": "I used to be shy.",
+    "why_ar": "used to + الفعل الأساسي (be)."
+   },
+   {
+    "q_en": "What is the topic sentence of Samir's article?",
+    "options": [
+     "I started doing judo two years ago and it has changed my personality and my life.",
+     "One day, I hope to do judo for Libya.",
+     "Now I have lots."
+    ],
+    "answer": "I started doing judo two years ago and it has changed my personality and my life.",
+    "why_ar": "أول جملة تقول على شنو الفقرة."
+   },
+   {
+    "q_en": "Which word means 'practise'?",
+    "options": [
+     "train",
+     "change",
+     "reason"
+    ],
+    "answer": "train",
+    "why_ar": "تمرين C في ص42."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "الواجب A البند 4: جواب محتمل من المفتاح (سؤال رأي).",
+    "الواجب C وE: تمارين كتابة حرّة — الأمثلة من الكاتب.",
+    "الواجب F: قائمة مراجعة، ما فيهاش جواب في المفتاح.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من المقال ومن صندوق القواعد.",
+   "شرح used to والمنفي والسؤال، وtopic sentence، وbut now.",
+   "أمثلة المفردات من المقال ومن تمارين الواجب."
+  ]
+ }
+}

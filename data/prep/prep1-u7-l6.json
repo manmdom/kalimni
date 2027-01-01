@@ -1,0 +1,346 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.6 (The park). المصدر: كتاب الحصة ص58، وكتاب الواجب ص54. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l6",
+  "order": 6,
+  "code": "7.6",
+  "title_en": "The park",
+  "title_ar": "حكاية مصطفى في الحديقة — was / were",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 58,
+    "pdf_page": 60
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "54-55",
+    "pdf_page": [
+     54,
+     55
+    ]
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا حكاية بالصور ويتوقع شنو صار",
+   "يستعمل was / were في الماضي",
+   "يسأل Where were you? ويجاوب I was in the park",
+   "يجاوب أسئلة Where / What time / How long / Who"
+  ],
+  "vocabulary": [
+   {
+    "en": "park",
+    "ar_ly": "حديقة",
+    "ipa": "/pɑːk/",
+    "example": "He walked to the park.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "quarter to five",
+    "ar_ly": "خمسة إلا ربع",
+    "ipa": "/ˈkwɔːtə tə faɪv/",
+    "example": "He left his house at quarter to five.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wait / waited for",
+    "ar_ly": "يستنى / استنى",
+    "ipa": "/weɪt/",
+    "example": "He waited for his friends.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "arrive / arrived",
+    "ar_ly": "يوصل / وصل",
+    "ipa": "/əˈraɪv/",
+    "example": "He arrived at the park.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ill",
+    "ar_ly": "مريض",
+    "ipa": "/ɪl/",
+    "example": "Sorry. I was ill.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "forget / forgot",
+    "ar_ly": "ينسى / نسى",
+    "ipa": "/fəˈɡet/ /fəˈɡɒt/",
+    "example": "Sorry. I forgot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "phone / phoned",
+    "ar_ly": "يتلفن / تلفن",
+    "ipa": "/fəʊn/",
+    "example": "At seven o'clock, Mustafa phoned Ahmed.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "was / were",
+    "explain_ar": "I / he / she / it → was. you / we / they → were. في السؤال: Where were you? — I was in the park."
+   },
+   {
+    "point": "How long",
+    "explain_ar": "How long did he wait? = قداش استنى؟ الجواب مدة: for an hour."
+   },
+   {
+    "point": "What time",
+    "explain_ar": "What time did he leave? = وقتاش خرج؟ الجواب ساعة: at quarter to five."
+   }
+  ],
+  "explain": [
+   {
+    "en": "On Thursday, Mustafa left his house at quarter to five. He walked to the park.",
+    "ar_ly": "يوم الخميس، مصطفى خرج من داره خمسة إلا ربع، ومشى للحديقة.",
+    "label_ar": "نص مطبوع في الكتاب (ص58)"
+   },
+   {
+    "en": "He arrived at the park and waited for his friends. He waited for an hour. His friends didn't come.",
+    "ar_ly": "وصل للحديقة واستنى صحابه. استنى ساعة كاملة، بس صحابه ما جاوش.",
+    "label_ar": "نص مطبوع في الكتاب (ص58)"
+   },
+   {
+    "en": "At six o'clock, Mustafa went home. At seven o'clock, Mustafa phoned Ahmed.",
+    "ar_ly": "الساعة ستة رجع للدار، والساعة سبعة تلفن لأحمد.",
+    "label_ar": "نص مطبوع في الكتاب (ص58)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 58,
+    "instruction": "Read about Mustafa. Guess what happened next.",
+    "answers_ar": "مصطفى خرج 4:45، وصل الحديقة واستنى، استنى ساعة وصحابه ما جاوش، رجع 6:00، وتلفن لأحمد 7:00. التوقع: أحمد نسى أو كان مريض.",
+    "why_ar": "نقرا قصة مصطفى ونخمّن شنو صار: خرج 4:45، استنى ساعة، ورجع. علاش نخمّنو؟ لأن القصة تسأل «Guess»، والجواب يجي في الصفحة الجاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 58,
+    "instruction": "What did Ahmed say? Talk about it with a partner. Then listen and check.",
+    "answers_ar": "أحمد قال: «Sorry. I was ill.» أو «Sorry. I forgot.» — الجملتين في القائمة. «I was in the park» هي كلام مصطفى في الواجب، و«Where were you?» سؤال.",
+    "why_ar": "أحمد قال Sorry. I was ill. علاش؟ لأن مصطفى استنى وما جاش، والسبب لازم يكون عذر. وملاحظة: I was in the park كلام مصطفى، مو كلام أحمد.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 58,
+    "instruction": "Answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He went to the park.",
+      "why_ar": "He walked to the park."
+     },
+     {
+      "n": 2,
+      "answer": "He left at quarter to five.",
+      "why_ar": "left his house at quarter to five."
+     },
+     {
+      "n": 3,
+      "answer": "He waited for an hour.",
+      "why_ar": "نص واضح: waited for an hour."
+     },
+     {
+      "n": 4,
+      "answer": "He phoned Ahmed.",
+      "why_ar": "At seven o'clock, Mustafa phoned Ahmed."
+     }
+    ],
+    "why_ar": "نجاوبو من النص: He went to the park، He left at quarter to five، He waited for an hour. علاش كل جواب فعل في الماضي؟ لأن القصة كلها في الماضي."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 54,
+    "lesson_code": "7.6",
+    "instruction": "Which sentences are true? Which are false? Write T or F.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "F",
+      "why_ar": "خرج خمسة إلا ربع، مش خمسة وربع."
+     },
+     {
+      "n": 2,
+      "answer": "T",
+      "why_ar": "He walked to the park."
+     },
+     {
+      "n": 3,
+      "answer": "F",
+      "why_ar": "استنى ساعة، مش ساعتين."
+     },
+     {
+      "n": 4,
+      "answer": "T",
+      "why_ar": "His friends didn't come."
+     },
+     {
+      "n": 5,
+      "answer": "F",
+      "why_ar": "رجع الساعة ستة، والتلفون كان سبعة."
+     }
+    ],
+    "why_ar": "T/F على القصة: نرجعو للنص. علاش؟ لأن الحكم على الجملة يجي من القصة، مو من الذاكرة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 54,
+    "lesson_code": "7.6",
+    "instruction": "Correct the false sentences.",
+    "answers_ar": "1. Mustafa left his house at quarter to five. / 3. He waited in the park for an hour. / 5. Mustafa went home at six o'clock.",
+    "why_ar": "نصححو الجمل الغلط: Mustafa left his house at quarter to five. علاش نبدّلو الوقت بس؟ لأن باقي الجملة صح، والتصحيح يكون على الغلط فقط."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "54-55",
+    "lesson_code": "7.6",
+    "instruction": "Listen. Then practise Ahmed and Mustafa's telephone conversation.",
+    "answers_ar": "Ahmed: Hello. This is Ahmed. / Mustafa: Where were you, Ahmed? / Ahmed: I was in the park. Where were you? / Mustafa: I was in the park. I waited for an hour. / Ahmed: Which park? / Mustafa: The park near my house. / Ahmed: Where's your house? / Mustafa: It's next to the café. / Ahmed: Oh, no! We weren't in that park. We were in the park behind the hospital!",
+    "why_ar": "نقرا حوار التلفون ونمثّلو. علاش؟ لأن Where were you? والجواب I was in the park يوضحو الفرق بين المكانين — وهذا سبب المشكلة كلها."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l6-img1",
+    "path": "prep1/u7/images/prep1-u7-l6-cb-a.jpg",
+    "caption_ar": "حكاية مصطفى بالصور والساعات (كتاب الحصة ص58)",
+    "w": 800,
+    "h": 1100,
+    "bytes": 157048
+   },
+   {
+    "id": "prep1-u7-l6-img2",
+    "path": "prep1/u7/images/prep1-u7-l6-cb-bc.jpg",
+    "caption_ar": "تمرين B و C — الأسئلة (كتاب الحصة ص58)",
+    "w": 800,
+    "h": 642,
+    "bytes": 90920
+   },
+   {
+    "id": "prep1-u7-l6-img3",
+    "path": "prep1/u7/images/prep1-u7-l6-wb-a.jpg",
+    "caption_ar": "تمرين A — T / F (كتاب الواجب ص54)",
+    "w": 800,
+    "h": 411,
+    "bytes": 33391
+   },
+   {
+    "id": "prep1-u7-l6-img4",
+    "path": "prep1/u7/images/prep1-u7-l6-wb-b.jpg",
+    "caption_ar": "تمرين B — صحّح الجمل (كتاب الواجب ص54)",
+    "w": 800,
+    "h": 337,
+    "bytes": 20680
+   },
+   {
+    "id": "prep1-u7-l6-img5",
+    "path": "prep1/u7/images/prep1-u7-l6-wb-c.jpg",
+    "caption_ar": "تمرين C — حوار التلفون (كتاب الواجب ص54)",
+    "w": 800,
+    "h": 332,
+    "bytes": 21997
+   },
+   {
+    "id": "prep1-u7-l6-img6",
+    "path": "prep1/u7/images/prep1-u7-l6-wb-c2.jpg",
+    "caption_ar": "باقي حوار التلفون (كتاب الواجب ص55)",
+    "w": 800,
+    "h": 527,
+    "bytes": 29864
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Where ___ you yesterday?",
+    "options": [
+     "was",
+     "were",
+     "did"
+    ],
+    "answer": "were",
+    "why_ar": "you → were."
+   },
+   {
+    "q_en": "I ___ in the park.",
+    "options": [
+     "was",
+     "were",
+     "am"
+    ],
+    "answer": "was",
+    "why_ar": "I → was."
+   },
+   {
+    "q_en": "He waited ___ an hour.",
+    "options": [
+     "for",
+     "at",
+     "in"
+    ],
+    "answer": "for",
+    "why_ar": "for + مدة."
+   },
+   {
+    "q_en": "___ time did he leave?",
+    "options": [
+     "What",
+     "How",
+     "Where"
+    ],
+    "answer": "What",
+    "why_ar": "What time = وقتاش."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.6 CB B معلّم audio_needed — الجواب مرشّح من القائمة.",
+    "7.6 WB C — تمرين سماع، بس الحوار مطبوع كامل فالأجوبة متأكدة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص58.",
+   "workbook_answers — ص54."
+  ]
+ }
+}

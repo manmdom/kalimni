@@ -1,0 +1,439 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 3 — الدرس 3.3 (Booking Lessons). المصدر: كتاب الحصة ص38، كتاب الواجب ص33–34، ومفتاح كتاب المعلّم ص63–65 مع نص السماعين 18 و19. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u3",
+  "order": 3,
+  "title_en": "Olympic Sports and Games",
+  "title_ar": "الألعاب الأولمبية والرياضة",
+  "course_book_pages": [
+   34,
+   47
+  ],
+  "workbook_pages": [
+   32,
+   43
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u3-l3",
+  "order": 3,
+  "code": "3.3",
+  "title_en": "Booking Lessons",
+  "title_ar": "حجز الدروس",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "38",
+    "pdf_page": "39"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "33-34",
+    "pdf_page": "34-35"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الحوارات = السماع 18، والجدول = السماع 19."
+  },
+  "objectives_ar": [
+   "يسمع ويقرا حوارات حجز دروس ويلقط الأيام والأوقات",
+   "يملا جدول الحصص من الليفليت ومن السماع",
+   "يحجز درس: I'd like to play tennis — Come on Monday at seven o'clock",
+   "يستعمل الأزمنة الصحيحة مع go/play/do (مضارع مستمر، ماضي مستمر، مضارع تام)",
+   "يصحّح الإملاء (centre, beginners', athletics, practise, team)"
+  ],
+  "vocabulary": [
+   {
+    "en": "book",
+    "ar_ly": "يحجز",
+    "ipa": "/bʊk/",
+    "example": "Call 952841 to book a class.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sports officer",
+    "ar_ly": "موظف المركز الرياضي",
+    "ipa": "/spɔːts ˈɒfɪsə(r)/",
+    "example": "The sports officer answered the phone.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "join the team",
+    "ar_ly": "ينضم للفريق",
+    "ipa": "/dʒɔɪn ðə tiːm/",
+    "example": "I'm quite a good swimmer. I'd like to join the team.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "improve",
+    "ar_ly": "يتحسّن / يحسّن",
+    "ipa": "/ɪmˈpruːv/",
+    "example": "I'm quite good, but I want to improve.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "centre",
+    "ar_ly": "مركز",
+    "ipa": "/ˈsentə(r)/",
+    "example": "Come to the sports centre at five o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الحجز بالمضارع المستمر للمستقبل",
+    "explain_ar": "لما نحكيو على موعد قريب مرتّب، نستعملو المضارع المستمر: I'm doing gymnastics at seven o'clock / I'm going swimming this afternoon. ونستعملو too المضارع البسيط للجداول: The class starts at five."
+   },
+   {
+    "point": "الفرق بين practise وpractice",
+    "explain_ar": "practice اسم (التدريب): team practice. وpractise فعل (يتدرّب): I have to practise playing basketball. نفس النطق، والكتابة مختلفة."
+   },
+   {
+    "point": "المضارع التام والماضي المستمر",
+    "explain_ar": "I haven't played volleyball before = عمري ما لعبت (مضارع تام). The boys were playing football when it started to rain = كانو يلعبو لما بدا المطر (ماضي مستمر + ماضي بسيط)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Liz: Hello. Is that the sports centre? - Sports officer: Yes. Can I help you?",
+    "ar_ly": "ليز: ألو، هذا مركز الرياضة؟ — الموظف: إي، نعاونك؟",
+    "label_ar": "الحوار الأول — البداية"
+   },
+   {
+    "en": "Liz: Well, I'd like to play tennis. - Sports officer: How good are you at tennis? - Liz: Oh, I'm quite good. I'm in the school team.",
+    "ar_ly": "ليز: نحب نلعب تنس. — الموظف: شحال شاطرة في التنس؟ — ليز: آه، أنا شويّة شاطرة، وأنا في فريق المدرسة.",
+    "label_ar": "التنس"
+   },
+   {
+    "en": "Sports officer: All right. Come on Monday at seven o'clock. It's team practice. - Liz: And I'd like to learn horse-riding. - Sports officer: We have beginners' lessons on Wednesdays at five o'clock.",
+    "ar_ly": "الموظف: طيّب، تعالي الاثنين الساعة سبعة، هذا تدريب الفريق. — ليز: ونحب نتعلّم ركوب الخيل. — الموظف: عندنا دروس مبتدئين الأربعاء الساعة خمسة.",
+    "label_ar": "ركوب الخيل"
+   },
+   {
+    "en": "Sports officer: Hello. Sports centre. - Dave: Hello. I'd like to do judo. - Sports officer: Are you good at judo, or do you want to learn? - Dave: I'm a beginner. I want to learn. - Sports officer: That's fine. Beginners' lessons are on Tuesdays at five o'clock.",
+    "ar_ly": "الموظف: ألو، مركز الرياضة. — ديف: ألو، نحب ندير جودو. — الموظف: شاطر في الجودو ولا تحب تتعلّم؟ — ديف: أنا مبتدئ، نحب نتعلّم. — الموظف: عادي، دروس المبتدئين الثلاثاء الساعة خمسة.",
+    "label_ar": "الحوار الثاني — الجودو"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "38",
+    "audio_needed": true,
+    "instruction": "Liz and Dave called the sports centre to find out about lessons. Listen to and read the conversations then complete part of the timetable in Exercise A on page 33 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Monday 7-9 Tennis (T)",
+      "why_ar": "ليز شاطرة في التنس، فالموظف حجزلها الاثنين 7-9 Tennis. الحرف (T) في الجدول يعني team practice."
+     },
+     {
+      "n": 2,
+      "answer": "Tuesday 5-7 Judo (B)",
+      "why_ar": "ديف مبتدئ في الجودو، فالحصة الثلاثاء 5-7 Judo. الحرف (B) يعني beginners."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص64 (Answers: Monday 7–9 Tennis (T), Tuesday 5–7 Judo (B)). نص السماع 18 هو الحوارات في ص38.",
+    "why_ar": "المطلوب: تسمع وتكمّل جدول الحجز. الطريقة: نكتبو اليوم والوقت والرياضة والمستوى لكل واحد."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "38",
+    "audio_needed": true,
+    "instruction": "Listen and complete the timetable in Exercise A on page 33 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Wednesday 7-9 Gymnastics (B)",
+      "why_ar": "من السماع 19 الجزء 1: «the beginners' lesson is on Wednesday» من 7 لـ9، والرياضة gymnastics."
+     },
+     {
+      "n": 2,
+      "answer": "Thursday 7-9 Swimming (T)",
+      "why_ar": "من السماع 19 الجزء 2: «Team practice is on Thursday» من 7 لـ9، والرياضة swimming."
+     },
+     {
+      "n": 3,
+      "answer": "Saturday 10-12 Horse-riding (A)",
+      "why_ar": "من السماع 19 الجزء 3: «Our advanced lesson is on Saturday» من 10 لـ12، والرياضة horse-riding."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص64 (Answers 19: Wednesday 7–9 Gymnastics (B), Thursday 7–9 Swimming (T), Saturday 10–12 Horse-riding (A)).",
+    "why_ar": "المطلوب: تكمّل الجدول من السماع 19. الطريقة: نسمعو الجزء، ونكتبو اليوم والوقت والمستوى."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "38",
+    "audio_needed": false,
+    "instruction": "Now do Exercises B to E on page 34 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises B to E (page 34).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص34. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص34."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "33",
+    "lesson_code": "3.3",
+    "audio_needed": true,
+    "instruction": "Listen and complete the timetable.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Monday 7-9 Tennis (T); Tuesday 5-7 Judo (B); Wednesday 7-9 Gymnastics (B); Thursday 7-9 Swimming (T); Saturday 10-12 Horse-riding (A).",
+      "why_ar": "نجمعو الخانات من السماعين 18 و19: كل رياضة بيومها ووقتها ومستواها، والجدول يتكمّل سطر بسطر."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص64 (18 و19).",
+    "why_ar": "المطلوب: تكمّل الجدول من السماعين 18 و19. الطريقة: كل رياضة بيومها ووقتها ومستواها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "34",
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Now find information on page 37 of your Course Book to complete the timetable.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Monday 5-7 Tennis (B) and Karate (B); Monday 7-9 Volleyball (B); Tuesday 5-7 Basketball (B); Tuesday 7-9 Gymnastics (B) and Volleyball (B); Wednesday 5-7 Athletics (B); Thursday 5-7 Athletics (B) and Karate (B); Thursday 7-9 Gymnastics (A); Friday 5-7 Volleyball (A); Friday 7-9 Swimming (T) and Gymnastics (A); Saturday 3-5 Volleyball (A) and Basketball (T).",
+      "why_ar": "من الليفليت ص37: نكمّلو نفس الجدول بالمعلومات المطبوعة، ونطابقو اليوم والوقت والمستوى."
+     }
+    ],
+    "verify_note_ar": "الجدول الكامل في مفتاح كتاب المعلّم ص65 (Answers WB B) — يطابق الليفليت ص37.",
+    "why_ar": "المطلوب: تكمّل الجدول من الليفليت ص37. الطريقة: نقرا سطر سطر ونطابقو."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "34",
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Complete the sentences with the correct forms of the verbs from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I haven't played volleyball before. I don't know what to do.",
+      "why_ar": "haven't played + before: المضارع التام المنفي، لأن التجربة في العمر كامل، وbefore تدل على ذلك."
+     },
+     {
+      "n": 2,
+      "answer": "I did judo for three hours yesterday and now my back hurts.",
+      "why_ar": "yesterday وقت ماضي محدد، فالماضي البسيط did (ماضي do)."
+     },
+     {
+      "n": 3,
+      "answer": "I think Muna has gone horse-riding. Anyway, she is not here.",
+      "why_ar": "has gone: راحت ومازالت غايبة، فالمضارع التام، والدليل she is not here."
+     },
+     {
+      "n": 4,
+      "answer": "I can't come out this evening. I am doing gymnastics at seven o'clock.",
+      "why_ar": "موعد مرتّب في الليلة (at seven o'clock)، فالمضارع المستمر am doing."
+     },
+     {
+      "n": 5,
+      "answer": "I am going swimming this afternoon. Do you want to come?",
+      "why_ar": "خطة للعشية، فـam going swimming، والتركيب go + ing للأنشطة."
+     },
+     {
+      "n": 6,
+      "answer": "The boys were playing football on the beach when it started to rain.",
+      "why_ar": "كانو يلعبو (خلفية) لما بدا المطر (حدث قصير): الماضي المستمر + الماضي البسيط."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص65 (Answers WB C 1–6).",
+    "why_ar": "المطلوب: تصرّف الأفعال. القاعدة: المضارع التام مع before/for، والماضي البسيط مع yesterday، والمضارع المستمر للمواعيد."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "34",
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Correct the words that have the wrong spelling. Write the words correctly.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "centre",
+      "why_ar": "sentre غلط، والصح centre، لأن الكلمة بريطانية وتتكتب -re."
+     },
+     {
+      "n": 2,
+      "answer": "beginners'",
+      "why_ar": "biginers ناقصة n وشرطة عليا، والصح beginners' لأنها جمع والملكية بعدها."
+     },
+     {
+      "n": 3,
+      "answer": "athletics",
+      "why_ar": "afleetiics غلط، والصح athletics، والحروف مقلوبة."
+     },
+     {
+      "n": 4,
+      "answer": "practise",
+      "why_ar": "practice اسم، ولما تجي فعل تتكتب practise في البريطاني."
+     },
+     {
+      "n": 5,
+      "answer": "team",
+      "why_ar": "teem غلط، والصح team، والحرف الصح ea."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص65 (Answers WB D 1–5).",
+    "why_ar": "المطلوب: تصحّح الإملاء. الطريقة: نقرا الكلمة الغالطة ونكتبوها صح (centre, beginners', athletics, practise, team)."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "34",
+    "lesson_code": "3.3",
+    "audio_needed": false,
+    "instruction": "Make conversations.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Student 1: I'd like to play tennis. - Student 2: How good are you at tennis? - Student 1: I'm quite good. / I'm a beginner, but I want to learn. / I'd like to join the team. - Student 2: OK. Come on Monday at seven o'clock. There's team practice.",
+      "why_ar": "حوار بالهياكل: I'd like to + الرياضة، وبعدها How good are you at...؟ والجواب quite good ولا not very good."
+     }
+    ],
+    "verify_note_ar": "تمرين حوار حر — الهياكل من التمرين، وطريقة الإدارة في كتاب المعلّم ص65 (WB E).",
+    "why_ar": "المطلوب: تدير حوار. الطريقة: I'd like to + How good are you at + الجواب quite good/not very good."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u3-l3-img1",
+    "path": "prep3/u3/images/prep3-u3-l3-img1.jpg",
+    "caption_ar": "صفحة 38 كاملة: حوارات ليز وديف مع موظف المركز (التنس، ركوب الخيل، الجودو) وتمارين A وB وC",
+    "w": 800,
+    "h": 1070,
+    "bytes": 83656
+   },
+   {
+    "id": "prep3-u3-l3-img2",
+    "path": "prep3/u3/images/prep3-u3-l3-img2.jpg",
+    "caption_ar": "صفحة الواجب 33 كاملة: تمرين A (جدول الحصص ناقص) — نفس الصفحة فيها تمرين A متاع الدرس 2",
+    "w": 800,
+    "h": 1070,
+    "bytes": 60496
+   },
+   {
+    "id": "prep3-u3-l3-img3",
+    "path": "prep3/u3/images/prep3-u3-l3-img3.jpg",
+    "caption_ar": "صفحة الواجب 34 كاملة: B (تكميل الجدول من ص37) وC (أزمنة go/play/do) وD (تصحيح الإملاء) وE (حوارات)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 72102
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "38",
+   "note_ar": "نص القراءة: الحواران في ص38 (ليز وديف). الصوت: إلقاء حواري بصوتين مختلفين (موظف + طالبة/طالب) ونبرة طبيعية.",
+   "method_ar": "mp3 للحوارين + mp3 لكل حوار، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Liz: Hello. Is that the sports centre?",
+    "Sports officer: Yes. Can I help you?",
+    "Liz: Well, I'd like to play tennis.",
+    "Sports officer: How good are you at tennis?",
+    "Liz: Oh, I'm quite good. I'm in the school team.",
+    "Sports officer: All right. Come on Monday at seven o'clock. It's team practice.",
+    "Liz: Thanks very much. Oh, and I'd like to learn horse-riding.",
+    "Sports officer: We have beginners' lessons on Wednesdays at five o'clock.",
+    "Liz: Thank you very much. Goodbye.",
+    "Sports officer: Hello. Sports centre.",
+    "Dave: Hello. I'd like to do judo.",
+    "Sports officer: Are you good at judo, or do you want to learn?",
+    "Dave: I'm a beginner. I want to learn.",
+    "Sports officer: That's fine. Beginners' lessons are on Tuesdays at five o'clock."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Liz wants to play tennis. When is team practice?",
+    "options": [
+     "Monday at seven o'clock",
+     "Wednesday at five o'clock",
+     "Tuesday at five o'clock"
+    ],
+    "answer": "Monday at seven o'clock",
+    "why_ar": "«Come on Monday at seven o'clock. It's team practice»."
+   },
+   {
+    "q_en": "Dave wants to do ...",
+    "options": [
+     "judo",
+     "tennis",
+     "gymnastics"
+    ],
+    "answer": "judo",
+    "why_ar": "«I'd like to do judo»."
+   },
+   {
+    "q_en": "The beginners' lessons for judo are on ...",
+    "options": [
+     "Tuesdays at five",
+     "Mondays at seven",
+     "Saturdays at ten"
+    ],
+    "answer": "Tuesdays at five",
+    "why_ar": "«Beginners' lessons are on Tuesdays at five o'clock»."
+   },
+   {
+    "q_en": "I ... volleyball before.",
+    "options": [
+     "haven't played",
+     "didn't play",
+     "am not playing"
+    ],
+    "answer": "haven't played",
+    "why_ar": "before + تجربة في الحياة = مضارع تام."
+   },
+   {
+    "q_en": "The boys ... football when it started to rain.",
+    "options": [
+     "were playing",
+     "are playing",
+     "have played"
+    ],
+    "answer": "were playing",
+    "why_ar": "ماضي مستمر + ماضي بسيط."
+   },
+   {
+    "q_en": "Which spelling is correct?",
+    "options": [
+     "athletics",
+     "afleetiics",
+     "athletiks"
+    ],
+    "answer": "athletics",
+    "why_ar": "تمرين الواجب D."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين E حوار حر — الهياكل من التمرين.",
+    "السماعان 18 و19 من نص كتاب المعلّم ص64.",
+    "عدد أسئلة الكويز يتراوح بين 5 و6 حسب طول الدرس؛ الوحدة مش موحّدة على رقم واحد."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من الحوارات.",
+   "شرح الأزمنة وpractise/practice من مفتاح المعلّم ص65.",
+   "أمثلة المفردات من الحوارات ومن الليفليت."
+  ]
+ }
+}

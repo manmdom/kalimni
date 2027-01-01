@@ -1,0 +1,369 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.5 (Signs). المصدر: كتاب الحصة ص33، وكتاب الواجب ص31. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l5",
+  "order": 5,
+  "code": "4.5",
+  "title_en": "Signs",
+  "title_ar": "اللوحات والإشارات في الطريق",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 33,
+    "pdf_page": 35
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 31,
+    "pdf_page": 31
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا إشارات المرور: Turn left / Turn right / Go straight on",
+   "يفهم النهي: Don't turn right / No running",
+   "يوصف معنى لوحة بكلمة واحدة أو جملة",
+   "يستعمل between / next to / behind / in front of في وصف الشارع"
+  ],
+  "vocabulary": [
+   {
+    "en": "turn left",
+    "ar_ly": "لِفّ على اليسار",
+    "ipa": "/tɜːn left/",
+    "example": "Turn left at the crossroads.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "turn right",
+    "ar_ly": "لِفّ على اليمين",
+    "ipa": "/tɜːn raɪt/",
+    "example": "Don't turn right here.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "go straight on",
+    "ar_ly": "كمّل دغري (على طول)",
+    "ipa": "/ɡəʊ streɪt ɒn/",
+    "example": "Go straight on to the mosque.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "crossroads",
+    "ar_ly": "تقاطع / ملتقى الطرق",
+    "ipa": "/ˈkrɒsrəʊdz/",
+    "example": "Turn left at the crossroads.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cross the road",
+    "ar_ly": "يقطع الطريق",
+    "ipa": "/krɒs ðə rəʊd/",
+    "example": "Don't cross the road here.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "park",
+    "ar_ly": "يركن (السيارة)",
+    "ipa": "/pɑːk/",
+    "example": "Don't park here.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "smoke",
+    "ar_ly": "يدخّن",
+    "ipa": "/sməʊk/",
+    "example": "No smoking. / Don't smoke here.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sign",
+    "ar_ly": "لوحة / إشارة",
+    "ipa": "/saɪn/",
+    "example": "What does this sign mean?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأمر والنهي",
+    "explain_ar": "الأمر: Turn right. Run. — النهي: Don't turn right. Don't run. زوز صيغتين للنهي: Don't run. = No running."
+   },
+   {
+    "point": "at the crossroads",
+    "explain_ar": "Turn left at the crossroads. = لِفّ على اليسار في التقاطع. at مع الأماكن المحددة."
+   },
+   {
+    "point": "معنى اللوحة",
+    "explain_ar": "اللوحة الحمرا فيها خط: No + الفعل بـ ing (No parking / No smoking) ولا Don't + الفعل (Don't park here)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Turn left at the crossroads. / Go straight on. / Don't cross the road here.",
+    "ar_ly": "لِفّ على اليسار في التقاطع. / كمّل دغري. / ما تقطعش الطريق هنا.",
+    "label_ar": "نص مطبوع في تمرين A (الصندوق)"
+   },
+   {
+    "en": "Don't turn right. / Don't run or No running.",
+    "ar_ly": "ما تلفّش على اليمين. / ما تجريش (ممنوع الجري).",
+    "label_ar": "صندوق Look! المطبوع"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 33,
+    "instruction": "What are they saying? Match the sentences to the pictures.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "A — Turn left at the crossroads.",
+      "why_ar": "الراجل يشاور للعربية باش تلفّ على اليسار في التقاطع."
+     },
+     {
+      "n": 2,
+      "answer": "B — Go straight on.",
+      "why_ar": "الراجل يشاور بإيده دغري قدّام العربية."
+     },
+     {
+      "n": 3,
+      "answer": "C — Don't cross the road here.",
+      "why_ar": "الراجل رافع إيديه بزوز يقفّل على الناس اللي يقطعو في الطريق."
+     }
+    ],
+    "why_ar": "نطابقو الجمل بالصور: Turn left، Go straight on، Don't cross the road here. علاش Don't؟ لأنها أمر منفي — يعني ممنوع.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 33,
+    "instruction": "What do these signs mean? Talk about them.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Don't park here. / No parking.",
+      "why_ar": "حرف P مشطوب بخط أحمر."
+     },
+     {
+      "n": 2,
+      "answer": "Don't walk here. / No pedestrians.",
+      "why_ar": "زوز أشخاص مشطوبين."
+     },
+     {
+      "n": 3,
+      "answer": "Don't turn right.",
+      "why_ar": "سهم اليمين مشطوب."
+     },
+     {
+      "n": 4,
+      "answer": "Don't smoke here. / No smoking.",
+      "why_ar": "سيجارة مشطوبة."
+     },
+     {
+      "n": 5,
+      "answer": "Don't ride a bike here. / No cycling.",
+      "why_ar": "درّاجة مشطوبة."
+     }
+    ],
+    "why_ar": "الإشارات كلها ممنوعات: Don't park، Don't smoke، Don't ride a bike. علاش Don't + الفعل؟ لأنها أسرع طريقة نقولو «ممنوع»، ونفس المعنى ينقال بـ No + ing (No smoking).",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 31,
+    "lesson_code": "4.5",
+    "instruction": "Choose the correct words to complete the sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "غير واضح في المصدر",
+      "why_ar": "الخيارين (between / behind) ما ينطبقوش على الرسمة — البيت (أول مبنى على اليسار بالبوابة المقوّسة) والمقهى (المبنى بالشمسية والطاولات) في نفس الصف، فالبيت لا بين حوايج ولا ورا المقهى."
+     },
+     {
+      "n": 2,
+      "answer": "right",
+      "why_ar": "المدرسة على يمين البيت — مبني على إن البيت هو المبنى المقوّس والمدرسة هي المبنى الأبيض الصغير؛ لو طلع العكس الجواب «left»."
+     },
+     {
+      "n": 3,
+      "answer": "The block of flats is next to the mosque.",
+      "why_ar": "عمارة السكنى حدا الجامع (اللي فيه القبّة والمنارة)."
+     }
+    ],
+    "why_ar": "نختارو الكلمة الصح من الصندوق: right، وnext to. والبند الأول ما ينقراش في المصدر فما نخمّنوش. علاش؟ لأن الكلمة لازم تبان في الصورة قبل ما نكتبوها.",
+    "verify_note_ar": "الجملة 1 محتاجة تأكيد من النسخة المطبوعة — الرسمة ما تنقراش بثقة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 31,
+    "lesson_code": "4.5",
+    "instruction": "Write two more sentences about the picture.",
+    "answers_ar": "تمرين حر. نماذج: There's a mosque next to the block of flats. / The café is opposite the school. / There's a palm tree near the house.",
+    "audio_needed": false,
+    "why_ar": "نكتبو جملتين على الصورة: There's a mosque next to the block of flats. علاش There's؟ لأننا نعرفو بحاجة موجودة، مو نوصفو مكان شخص."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 31,
+    "lesson_code": "4.5",
+    "instruction": "What do these signs mean? Write sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "go straight on (محلولة في الكتاب)"
+     },
+     {
+      "n": 2,
+      "answer": "Don't turn right."
+     },
+     {
+      "n": 3,
+      "answer": "Don't walk here. / No pedestrians."
+     },
+     {
+      "n": 4,
+      "answer": "Turn left."
+     },
+     {
+      "n": 5,
+      "answer": "Don't smoke here. / No smoking."
+     },
+     {
+      "n": 6,
+      "answer": "Don't ride a bike here. / No cycling."
+     }
+    ],
+    "why_ar": "نكتبو معنى كل إشارة: Don't turn right، Don't smoke here. علاش Don't في كلهم؟ لأن الإشارات كلها ممنوعات، والبند الأول محلول كمثال (go straight on)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l5-img1",
+    "path": "prep1/u4/images/prep1-u4-l5-cb-signs.jpg",
+    "caption_ar": "اللوحات الثلاثة: Turn left / Turn right / Go straight on (كتاب الحصة ص33)",
+    "w": 800,
+    "h": 299,
+    "bytes": 15763
+   },
+   {
+    "id": "prep1-u4-l5-img2",
+    "path": "prep1/u4/images/prep1-u4-l5-cb-a.jpg",
+    "caption_ar": "تمرين A — ثلاث صور والجمل A/B/C (كتاب الحصة ص33)",
+    "w": 800,
+    "h": 707,
+    "bytes": 83180
+   },
+   {
+    "id": "prep1-u4-l5-img3",
+    "path": "prep1/u4/images/prep1-u4-l5-cb-b.jpg",
+    "caption_ar": "صندوق Look! + تمرين B — خمس لوحات ممنوع (كتاب الحصة ص33)",
+    "w": 800,
+    "h": 554,
+    "bytes": 42137
+   },
+   {
+    "id": "prep1-u4-l5-img4",
+    "path": "prep1/u4/images/prep1-u4-l5-wb-a-b.jpg",
+    "caption_ar": "تمرين A (اختار الكلمة الصح) و B (اكتب جملتين) (كتاب الواجب ص31)",
+    "w": 800,
+    "h": 631,
+    "bytes": 48816
+   },
+   {
+    "id": "prep1-u4-l5-img5",
+    "path": "prep1/u4/images/prep1-u4-l5-wb-c.jpg",
+    "caption_ar": "تمرين C — اكتب معنى ست لوحات (كتاب الواجب ص31)",
+    "w": 800,
+    "h": 859,
+    "bytes": 41538
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ left at the crossroads.",
+    "options": [
+     "Turn",
+     "Go",
+     "Take"
+    ],
+    "answer": "Turn",
+    "why_ar": "لِفّ = Turn."
+   },
+   {
+    "q_en": "___ park here. (ممنوع)",
+    "options": [
+     "Don't",
+     "No",
+     "Not"
+    ],
+    "answer": "Don't",
+    "why_ar": "النهي بـ Don't + الفعل."
+   },
+   {
+    "q_en": "The sign with a line through a cigarette means No ___.",
+    "options": [
+     "smoking",
+     "parking",
+     "cycling"
+    ],
+    "answer": "smoking",
+    "why_ar": "سيجارة = smoking."
+   },
+   {
+    "q_en": "Go ___ on. (دغري)",
+    "options": [
+     "straight",
+     "left",
+     "right"
+    ],
+    "answer": "straight",
+    "why_ar": "دغري = straight."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers A — الجملة 1 «غير واضح في المصدر» (الرسمة ما تنقراش بثقة)، 2 و3 محلولة.",
+    "ما فيهاش صوت رسمي: تمرين A في كتاب الحصة فيه نطق جمل الإشارات، يحتاج تسجيل من عندنا."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "vocabulary — زدنا sign و crossroads من الكتاب.",
+   "course_book_answers — من قراءة ص33 كصورة (1 يناير 2027)؛ معاني اللوحات الخمسة واضحة من الرموز."
+  ]
+ }
+}

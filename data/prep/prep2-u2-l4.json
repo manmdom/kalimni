@@ -1,0 +1,435 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.4 (Nature). المصدر: كتاب الحصة 23، وكتاب الواجب 19–20. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l4",
+  "order": 4,
+  "code": "2.4",
+  "title_en": "Nature",
+  "title_ar": "الطبيعة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 23,
+    "pdf_page": 24,
+    "page_range_ar": "23"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 19,
+    "pdf_page": 20,
+    "page_range_ar": "19–20"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم (شفناه على الفوتر): الواجب ص19 = PDF 20، ص20 = PDF 21، ص21 = PDF 22، ص22 = PDF 23، ص23 = PDF 24؛ والحصة ص23 = PDF 24، ص24 = PDF 25، ص25 = PDF 26."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم كلمات الطبيعة: sky, clouds, Sun, trees, snow, sand, grass, mountain, rainbow",
+   "يتبع تعليمات مسموعة ويرسم اللي يسمعه",
+   "يتكلم على المستقبل البعيد شوية بـ will be + -ing: The sun will be shining tomorrow",
+   "يوصف خريطة: island, lake, river, capital city, coast"
+  ],
+  "vocabulary": [
+   {
+    "en": "sky",
+    "ar_ly": "السما",
+    "ipa": "/skaɪ/",
+    "example": "Birds will be flying in the sky.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clouds",
+    "ar_ly": "سحاب",
+    "ipa": "/klaʊdz/",
+    "example": "There are four clouds in the sky.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Sun",
+    "ar_ly": "الشمس",
+    "ipa": "/sʌn/",
+    "example": "The Sun will be shining tomorrow.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "trees",
+    "ar_ly": "شجر",
+    "ipa": "/triːz/",
+    "example": "Draw some grass and some trees.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "snow",
+    "ar_ly": "ثلج",
+    "ipa": "/snəʊ/",
+    "example": "Draw some snow on the mountains.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sand",
+    "ar_ly": "رمل",
+    "ipa": "/sænd/",
+    "example": "We will be playing in the sand on Saturday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grass",
+    "ar_ly": "عشب",
+    "ipa": "/ɡrɑːs/",
+    "example": "Draw some grass.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountain",
+    "ar_ly": "جبل",
+    "ipa": "/ˈmaʊntən/",
+    "example": "There are mountains in the centre of the island.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rainbow",
+    "ar_ly": "قوس قزح",
+    "ipa": "/ˈreɪnbəʊ/",
+    "example": "You can see a rainbow in the picture.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "island",
+    "ar_ly": "جزيرة",
+    "ipa": "/ˈaɪlənd/",
+    "example": "Aboulia is an island.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "There is a large lake on the river.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "river",
+    "ar_ly": "نهر / وادي",
+    "ipa": "/ˈrɪvə/",
+    "example": "There is a river called the Deek.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "capital city",
+    "ar_ly": "العاصمة",
+    "ipa": "/ˈkæpɪtl ˈsɪti/",
+    "example": "The capital city, Jenna, is on the west of the lake.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coast",
+    "ar_ly": "الساحل",
+    "ipa": "/kəʊst/",
+    "example": "There is another city on the east coast.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Future continuous: will be + -ing",
+    "explain_ar": "لما نحكيو على حاجة ح تكون ماشية في المستقبل: The sun will be shining tomorrow. We will be playing in the sand on Saturday. الشكل: will be + الفعل + ing، ومع كل الضمائر."
+   },
+   {
+    "point": "in / on مع الأماكن",
+    "explain_ar": "in + مدينة/قرية/جبل: in a town, in a village, in the mountains. و on + نهر/بحيرة/جزيرة/ساحل: on a river, on a lake, on an island, on the coast."
+   },
+   {
+    "point": "التعليمات في الأمر",
+    "explain_ar": "تعليمات الرسم تبدأ بالفعل بلا فاعل: Draw the Sun in the sky. Draw four clouds. ما نقولوش You draw."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Look at the picture. You can see some mountains. Draw the Sun in the sky. Draw four clouds in the sky. One cloud is white. Two clouds are grey. One cloud is black. Draw some snow on the mountains. Draw some grass and some trees.",
+    "ar_ly": "نص المقطع 17 (كتاب الواجب ص19): في الصورة جبال. ارسم الشمس في السماء. ارسم أربع سحابات: وحدة بيضا، وزوز رماديات، ووحدة كحلة. ارسم ثلج على الجبال، وارسم عشب وشجر.",
+    "label_ar": "نص المقطع 17 ص19"
+   },
+   {
+    "en": "Imagine that tomorrow, things change. Ask and answer. It will be snowing. Birds will be flying in the sky.",
+    "ar_ly": "تمرين خيالي: تخيّل إن الغد تبدّل. اسأل صاحبك وجاوب: It will be snowing (ح تكون تثلج) / Birds will be flying in the sky (الطيور ح تكون طايرة في السماء).",
+    "label_ar": "حوار ص23"
+   },
+   {
+    "en": "The sun will be shining tomorrow. We will be playing in the sand on Saturday.",
+    "ar_ly": "صندوق القاعدة في الصفحة: الشمس ح تكون مشمسة غدوة. واحنا ح نكون نلعبو في الرملة يوم السبت. الشكل دايماً will be + الفعل + ing.",
+    "label_ar": "صندوق المستقبل المستمر ص23"
+   },
+   {
+    "en": "I come from a small country called Aboulia – A-B-O-U-L-I-A. It is an island. It is like a circle. There are mountains in the centre of the island. There is a river called the Deek – D-E-E-K – from the mountains in the southeast. There is a large lake on the river. The capital city, Jenna – that's J-E-N-N-A – is on the west of the lake. There is another city, called Sardet – S-A-R-D-E-T – on the east coast.",
+    "ar_ly": "نص المقطع 18 (كتاب الواجب ص20): بلد صغير اسمه أبوليا، جزيرة شكلها دايرة. في وسطها جبال. وفي وادي اسمه ديك يجي من الجبال في الجنوب الشرقي. على الوادي بحيرة كبيرة. العاصمة جنّة في غرب البحيرة. ومدينة ثانية اسمها سارديت على الساحل الشرقي.",
+    "label_ar": "نص المقطع 18 ص20"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 23,
+    "audio_needed": true,
+    "instruction": "Listen and number. (Audio track 16)",
+    "answers_ar": "المقطع 16. 1 sky / 2 clouds / 3 Sun / 4 trees / 5 snow / 6 sand / 7 grass / 8 mountain / 9 rainbow. (الحروف في الصورة A–I تتعبّى بالأرقام هذي.)",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص43. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "why_ar": "كلمات الطبيعة: sky و clouds و Sun. والترتيب من الصوت: تسمع الكلمة وتكتب رقمها في الحرف اللي في الصورة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 23,
+    "audio_needed": false,
+    "instruction": "Imagine that tomorrow, things change. Ask and answer.",
+    "answers_ar": "نشاط كلام مفتوح. النموذج: It will be snowing. / Birds will be flying in the sky. وكل طالب يخيّل حاجة ويستعمل will be + -ing.",
+    "why_ar": "القاعدة الجديدة: will be + فعل بـ -ing، معناها حاجة ح تكون ماشية في المستقبل (It will be snowing). علاش -ing؟ لأنها حالة مستمرة، مش لحظة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 23,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to F on pages 19 and 20 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A إلى F محلولين تحت في workbook_answers على صفحات 19 و 20.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين A–F ص19–20، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 19,
+    "lesson_code": "2.4",
+    "audio_needed": true,
+    "instruction": "Listen and draw. (track 17)",
+    "why_ar": "ترسم اللي تسمع: جبال، شمس، أشجار. ما فيه جواب كتابي، والتقييم على الرسم اللي يطابق الوصف.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جبال في الصورة (you can see some mountains)",
+      "why_ar": "أول حاجة في المقطع."
+     },
+     {
+      "n": 2,
+      "answer": "الشمس في السماء",
+      "why_ar": "Draw the Sun in the sky."
+     },
+     {
+      "n": 3,
+      "answer": "أربع سحابات: وحدة بيضا، زوز رماديات، ووحدة كحلة",
+      "why_ar": "One cloud is white. Two clouds are grey. One cloud is black."
+     },
+     {
+      "n": 4,
+      "answer": "ثلج على الجبال",
+      "why_ar": "Draw some snow on the mountains."
+     },
+     {
+      "n": 5,
+      "answer": "عشب وشجر",
+      "why_ar": "Draw some grass and some trees."
+     }
+    ],
+    "verify_note_ar": "نص المقطع 17 من كتاب المعلم ص43. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 19,
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "Draw a picture in Box 1. Choose four of these: (sun, trees, grass, mountains, bird, clouds, snow mountain, boat on water)",
+    "why_ar": "تختار أربع حوايج وترسمهم. ما فيه جواب واحد، وبعدها توصفهم لصاحبك بجمل كاملة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "رسم حر: أربع صور من الثمان",
+      "why_ar": "ما فماش جواب واحد صح، والتقييم على الاختيار والوصف بعدها."
+     }
+    ],
+    "verify_note_ar": "الصور الثمان في الصفحة: شمس، شجر، عشب، جبال، طير، سحاب، جبل بالثلج، فلوكة على الماي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 19,
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "Work in pairs. Student 1: Describe your picture. Student 2: Draw the picture in Box 2. Swap roles.",
+    "why_ar": "شغل في زوز: واحد يوصف والثاني يرسم. التقييم على الوصف الواضح والسماع.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "ما فماش جواب ثابت",
+      "why_ar": "التقييم على الوصف بجمل كاملة والسماع للتعليمات."
+     }
+    ],
+    "verify_note_ar": "من كتاب المعلم ص44."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 20,
+    "lesson_code": "2.4",
+    "audio_needed": true,
+    "instruction": "Listen and draw. Use the symbols: town/city, lake, mountains, island, capital city, river.",
+    "why_ar": "ترسم خريطة الجزيرة: دايرة، وفي وسطها جبال. كل تعليمة تنسمعها ترسمها في مكانها.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جزيرة اسمها أبوليا (Aboulia) شكلها دايرة",
+      "why_ar": "It is an island. It is like a circle."
+     },
+     {
+      "n": 2,
+      "answer": "جبال في وسط الجزيرة",
+      "why_ar": "There are mountains in the centre of the island."
+     },
+     {
+      "n": 3,
+      "answer": "وادي اسمه ديك (Deek) يجي من الجبال في الجنوب الشرقي",
+      "why_ar": "a river called the Deek – from the mountains in the southeast."
+     },
+     {
+      "n": 4,
+      "answer": "بحيرة كبيرة على الوادي",
+      "why_ar": "There is a large lake on the river."
+     },
+     {
+      "n": 5,
+      "answer": "العاصمة جنّة (Jenna) في غرب البحيرة",
+      "why_ar": "The capital city, Jenna, is on the west of the lake."
+     },
+     {
+      "n": 6,
+      "answer": "مدينة سارديت (Sardet) على الساحل الشرقي",
+      "why_ar": "another city, called Sardet, on the east coast."
+     }
+    ],
+    "verify_note_ar": "نص المقطع 18 من كتاب المعلم ص44. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+)."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 20,
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "Add some more items to the map in Exercise D.",
+    "why_ar": "تزيد حوايج من عندك على الخريطة. ما فيه جواب ثابت، والهدف تجهّز للتمرين اللي بعدو.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "إضافات من عند الطالب",
+      "why_ar": "ما فماش جواب ثابت؛ الغرض التحضير لتمرين F."
+     }
+    ],
+    "verify_note_ar": "من كتاب المعلم ص44."
+   },
+   {
+    "exercise": "F",
+    "printed_page": 20,
+    "lesson_code": "2.4",
+    "audio_needed": false,
+    "instruction": "Work in pairs. Student 1: Describe your items on the map. Student 2: Add the items to your map. Swap roles.",
+    "why_ar": "توصف الإضافات لصاحبك وهو يرسم. نفس قاعدة التمرين C: جمل كاملة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "ما فماش جواب ثابت",
+      "why_ar": "التقييم على الوصف والسماع."
+     }
+    ],
+    "verify_note_ar": "من كتاب المعلم ص44."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l4-img1",
+    "path": "prep2/u2/images/prep2-u2-l4-cb-nature-scene.jpg",
+    "caption_ar": "صورة الطبيعة المرقّمة A–I لتمرين الاستماع (كتاب الحصة ص23)",
+    "w": 800,
+    "h": 727,
+    "bytes": 69313
+   },
+   {
+    "id": "prep2-u2-l4-img2",
+    "path": "prep2/u2/images/prep2-u2-l4-wb-draw-boxes.jpg",
+    "caption_ar": "ثمان صور للاختيار منها في تمرين B (كتاب الواجب ص19)",
+    "w": 800,
+    "h": 492,
+    "bytes": 33842
+   },
+   {
+    "id": "prep2-u2-l4-img3",
+    "path": "prep2/u2/images/prep2-u2-l4-wb-map-symbols.jpg",
+    "caption_ar": "رموز الخريطة: town/city, lake, mountains, island, capital city, river (كتاب الواجب ص20)",
+    "w": 645,
+    "h": 1234,
+    "bytes": 35932
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس فيه مقاطع سماع ورسم (16، 17، 18) بس مافيهش نص قراءة. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "The sun will be ___ tomorrow.",
+    "options": [
+     "shining",
+     "shine",
+     "shined"
+    ],
+    "answer": "shining",
+    "why_ar": "بعد will be الفعل ياخذ -ing."
+   },
+   {
+    "q_en": "There are mountains ___ the centre of the island.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "why_ar": "in + وسط/داخل: in the centre."
+   },
+   {
+    "q_en": "Which one is water?",
+    "options": [
+     "lake",
+     "sand",
+     "grass"
+    ],
+    "answer": "lake",
+    "why_ar": "lake = بحيرة، والبحيرة تكون على الوادي."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

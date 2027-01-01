@@ -1,0 +1,372 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 6 — الدرس 6.5 (The sun is shining). المصدر: كتاب الحصة ص49، وكتاب الواجب ص46. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u6",
+  "order": 6,
+  "title_en": "Animals and nature",
+  "title_ar": "الحيوانات والطبيعة",
+  "course_book_pages": [
+   45,
+   52
+  ],
+  "workbook_pages": [
+   42,
+   49
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u6-l5",
+  "order": 5,
+  "code": "6.5",
+  "title_en": "The sun is shining",
+  "title_ar": "الطقس — الشمس والسحاب والريح",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 49,
+    "pdf_page": 51
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 46,
+    "pdf_page": 46
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي حالات الطقس: sun, cloud, rain, snow, wind, wet, dry",
+   "يوصف الطقس: The sun is shining. / It is raining. / A wind is blowing.",
+   "يستعمل الاسم والصفة: wind→windy، sun→sunny، rain→rainy، cloud→cloudy",
+   "يفهم حوارات على الطقس (سماع)"
+  ],
+  "vocabulary": [
+   {
+    "en": "sun / sunny",
+    "ar_ly": "شمس / مشمس (الجو شمس)",
+    "ipa": "/sʌn/ /ˈsʌni/",
+    "example": "The sun is shining. It's sunny.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cloud / cloudy",
+    "ar_ly": "سحاب / مغيّم",
+    "ipa": "/klaʊd/ /ˈklaʊdi/",
+    "example": "There are clouds in the sky. It's cloudy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rain / rainy",
+    "ar_ly": "مطر / فيه مطر",
+    "ipa": "/reɪn/ /ˈreɪni/",
+    "example": "It is raining. It's rainy and wet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "snow",
+    "ar_ly": "تلج",
+    "ipa": "/snəʊ/",
+    "example": "It is snowing.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wind / windy",
+    "ar_ly": "ريح / فيه ريح",
+    "ipa": "/wɪnd/ /ˈwɪndi/",
+    "example": "A wind is blowing. It's windy.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wet",
+    "ar_ly": "مبلول",
+    "ipa": "/wet/",
+    "example": "It's rainy and wet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dry",
+    "ar_ly": "ناشف",
+    "ipa": "/draɪ/",
+    "example": "It's hot and dry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shine / shining",
+    "ar_ly": "يلمع / قاعد يلمع",
+    "ipa": "/ʃaɪn/ /ˈʃaɪnɪŋ/",
+    "example": "The sun is shining.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "blow / blowing",
+    "ar_ly": "يهبّ / قاعد يهبّ",
+    "ipa": "/bləʊ/ /ˈbləʊɪŋ/",
+    "example": "A wind is blowing.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الاسم والصفة",
+    "explain_ar": "wind → windy، sun → sunny، rain → rainy، cloud → cloudy. الاسم = الحاجة، والصفة = كيف الجو."
+   },
+   {
+    "point": "الحاضر المستمر للطقس",
+    "explain_ar": "The sun is shining. / It is raining. / It is snowing. / A wind is blowing. (فعل + ing)."
+   },
+   {
+    "point": "There are clouds",
+    "explain_ar": "There are clouds in the sky. (فما سحاب في السما) — جمع فاستعملنا are."
+   },
+   {
+    "point": "What's the weather like?",
+    "explain_ar": "السؤال على الطقس: What's the weather like? — It's sunny. / It's cold and windy."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The sun is shining.",
+    "ar_ly": "الشمس قاعد تلمع.",
+    "label_ar": "جملة مطبوعة تحت الصورة 1 (كتاب الحصة ص49)"
+   },
+   {
+    "en": "A wind is blowing.",
+    "ar_ly": "الريح قاعد تهبّ.",
+    "label_ar": "جملة مطبوعة تحت الصورة 2 (كتاب الحصة ص49)"
+   },
+   {
+    "en": "It is snowing.",
+    "ar_ly": "قاعد يثلّج.",
+    "label_ar": "جملة مطبوعة تحت الصورة 3 (كتاب الحصة ص49)"
+   },
+   {
+    "en": "There are clouds in the sky.",
+    "ar_ly": "فما سحاب في السما.",
+    "label_ar": "جملة مطبوعة تحت الصورة 4 (كتاب الحصة ص49)"
+   },
+   {
+    "en": "It is raining.",
+    "ar_ly": "قاعد تمطر.",
+    "label_ar": "جملة مطبوعة تحت الصورة 5 (كتاب الحصة ص49)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 49,
+    "instruction": "Read and match. Say the words. (sun, cloud, rain, snow, wind, wet, dry)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "sun — الدايرة الصفرا",
+      "why_ar": "الشمس مرسومة دايرة صفرا بأشعّة."
+     },
+     {
+      "n": 2,
+      "answer": "cloud — السحابة الرمادية",
+      "why_ar": "شكل السحاب."
+     },
+     {
+      "n": 3,
+      "answer": "rain — القطرات",
+      "why_ar": "قطرات المطر."
+     },
+     {
+      "n": 4,
+      "answer": "snow — النقاط البيضا",
+      "why_ar": "ندف التلج."
+     },
+     {
+      "n": 5,
+      "answer": "wind — السحابة اللي تهبّ",
+      "why_ar": "خطوط الهواء حدا السحابة."
+     },
+     {
+      "n": 6,
+      "answer": "wet — بركة الماء",
+      "why_ar": "ماء راقد = مبلول."
+     },
+     {
+      "n": 7,
+      "answer": "dry — الرملة والشمس",
+      "why_ar": "رملة ناشفة وشمس = جاف."
+     }
+    ],
+    "why_ar": "كلمات الطقس: sun، cloud، rain، snow، wind، wet، dry. علاش wet وdry معاهم؟ لأنهم يقولوا حالة الطقس مو نوعو، والاثنين يلزمونا في الوصف.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 49,
+    "instruction": "Listen and follow. What's the weather like?",
+    "answers_ar": "الجمل مطبوعة تحت الصور: 1 The sun is shining. 2 A wind is blowing. 3 It is snowing. 4 There are clouds in the sky. 5 It is raining.",
+    "why_ar": "الجمل مطبوعة تحت الصور: The sun is shining، It is snowing. علاش is + ing؟ لأن الطقس يتوصف في اللحظة بالحاضر المستمر — زي ما خذينا في 5.3.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 49,
+    "instruction": "Match the sentences to the pictures.",
+    "answers": [
+     {
+      "n": "a",
+      "answer": "It's cloudy. → 4",
+      "why_ar": "صورة 4 كلها سحاب."
+     },
+     {
+      "n": "b",
+      "answer": "It's very cold. → 3",
+      "why_ar": "التلج = برد."
+     },
+     {
+      "n": "c",
+      "answer": "It's hot and dry. → 1",
+      "why_ar": "شمس بلا سحاب وشجرة في أرض ناشفة."
+     },
+     {
+      "n": "d",
+      "answer": "It's windy. → 2",
+      "why_ar": "الشجرة ميّلة من الريح."
+     },
+     {
+      "n": "e",
+      "answer": "It's rainy and wet. → 5",
+      "why_ar": "مطر وشخص ماسك مظلّة والأرض مبلولة."
+     }
+    ],
+    "why_ar": "نطابقو الجمل بالصور: cloudy ← 4، cold ← 3، hot and dry ← 1. علاش؟ لأن كل صورة توري حالة، والجملة هي اللي تقولها."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 46,
+    "lesson_code": "6.5",
+    "instruction": "Listen and order the conversations, 1, 2 and 3.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والحل يحتاج التسجيل الأصلي — ما نخمّنوش. الصور: A مطر، B سحاب، C تلج.",
+    "audio_needed": true,
+    "why_ar": "سماع: نسمع ونرتّب الحوارات. علاش ما نخمّنوش؟ لأن الترتيب يجي من الصوت، وهو مش متوفر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 46,
+    "lesson_code": "6.5",
+    "instruction": "Listen again and tick the correct boxes.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والحل يحتاج التسجيل الأصلي — ما نخمّنوش.",
+    "audio_needed": true,
+    "why_ar": "سماع مرة ثانية: نعلّمو المربعات. علاش؟ لأن التفاصيل تجي في السماع الثاني، وما تنحلّش بلا الصوت."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u6-l5-img1",
+    "path": "prep1/u6/images/prep1-u6-l5-cb-a.jpg",
+    "caption_ar": "تمرين A — كلمات الطقس والرسمات (كتاب الحصة ص49)",
+    "w": 800,
+    "h": 334,
+    "bytes": 26180
+   },
+   {
+    "id": "prep1-u6-l5-img2",
+    "path": "prep1/u6/images/prep1-u6-l5-cb-b.jpg",
+    "caption_ar": "تمرين B — خمس صور للطقس مع تعليق كل صورة (كتاب الحصة ص49)",
+    "w": 800,
+    "h": 778,
+    "bytes": 87533
+   },
+   {
+    "id": "prep1-u6-l5-img3",
+    "path": "prep1/u6/images/prep1-u6-l5-cb-c-look.jpg",
+    "caption_ar": "تمرين C (a–e) + صندوق Look! اسم/صفة (كتاب الحصة ص49)",
+    "w": 800,
+    "h": 530,
+    "bytes": 70137
+   },
+   {
+    "id": "prep1-u6-l5-img4",
+    "path": "prep1/u6/images/prep1-u6-l5-wb-a.jpg",
+    "caption_ar": "تمرين A — رتّب الحوارات (سماع) (كتاب الواجب ص46)",
+    "w": 800,
+    "h": 414,
+    "bytes": 41253
+   },
+   {
+    "id": "prep1-u6-l5-img5",
+    "path": "prep1/u6/images/prep1-u6-l5-wb-b.jpg",
+    "caption_ar": "تمرين B — علّم المربّع الصح (سماع) (كتاب الواجب ص46)",
+    "w": 800,
+    "h": 609,
+    "bytes": 59792
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "The sun is ___ .",
+    "options": [
+     "shining",
+     "shine",
+     "shines"
+    ],
+    "answer": "shining",
+    "why_ar": "بعد is: فعل+ing."
+   },
+   {
+    "q_en": "wind → ___",
+    "options": [
+     "windy",
+     "windly",
+     "winded"
+    ],
+    "answer": "windy",
+    "why_ar": "الاسم + y = صفة."
+   },
+   {
+    "q_en": "It's raining. It's ___ and wet.",
+    "options": [
+     "rainy",
+     "rain",
+     "raining"
+    ],
+    "answer": "rainy",
+    "why_ar": "بعد It's نجيبو الصفة rainy."
+   },
+   {
+    "q_en": "There ___ clouds in the sky.",
+    "options": [
+     "are",
+     "is",
+     "be"
+    ],
+    "answer": "are",
+    "why_ar": "clouds جمع → are."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "6.5 واجب A و B — تمرينين سماع بلا صوت رسمي، ما انحلّوش."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص49 كصورة (1 يناير 2027).",
+   "workbook_answers — ص46: A و B سماع (غير محلول)."
+  ]
+ }
+}

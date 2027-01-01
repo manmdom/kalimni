@@ -1,0 +1,308 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.3 (They lived a long time ago). المصدر: كتاب الحصة ص79، وكتاب الواجب ص75. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l3",
+  "order": 3,
+  "code": "10.3",
+  "title_en": "They lived a long time ago",
+  "title_ar": "عاشوا من زمان بعيد — الديناصورات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 79,
+    "pdf_page": 81
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "75-76",
+    "pdf_page": 75
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يرتّب حروف مبعثرة ويكتب الكلمة الصح تحت الصورة",
+   "يقرا نصّين قصيرين على الديناصورات ويطلع منهم الطول والأكل وعدد القوايم",
+   "يستعمل الماضي: was · had · ate",
+   "يسأل How long …? How many …? What did it eat? ويجاوب"
+  ],
+  "vocabulary": [
+   {
+    "en": "dinosaur",
+    "ar_ly": "ديناصور",
+    "ipa": "/ˈdaɪnəsɔː/",
+    "example": "Dinosaurs lived a long time ago.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tail",
+    "ar_ly": "ذيل",
+    "ipa": "/teɪl/",
+    "example": "It had a long tail.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "neck",
+    "ar_ly": "رقبة",
+    "ipa": "/nek/",
+    "example": "a long neck",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leaves",
+    "ar_ly": "ورق (جمع leaf)",
+    "ipa": "/liːvz/",
+    "example": "It ate leaves and plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plants",
+    "ar_ly": "نباتات",
+    "ipa": "/plɑːnts/",
+    "example": "It ate leaves and plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "meat",
+    "ar_ly": "لحمة",
+    "ipa": "/miːt/",
+    "example": "It ate meat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "metre",
+    "ar_ly": "متر",
+    "ipa": "/ˈmiːtə/",
+    "example": "twenty metres long",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "head",
+    "ar_ly": "راس",
+    "ipa": "/hed/",
+    "example": "a small head",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leg",
+    "ar_ly": "قايمة / رجل",
+    "ipa": "/leɡ/",
+    "example": "It had four legs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "arm",
+    "ar_ly": "دراع",
+    "ipa": "/ɑːm/",
+    "example": "two small arms",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "big",
+    "ar_ly": "كبير",
+    "ipa": "/bɪɡ/",
+    "example": "This dinosaur was very big.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "small",
+    "ar_ly": "صغير",
+    "ipa": "/smɔːl/",
+    "example": "two small arms",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ago",
+    "ar_ly": "قبل / من",
+    "ipa": "/əˈɡəʊ/",
+    "example": "a long time ago",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي: was / had / ate",
+    "explain_ar": "was = كان · had = كان عندو · ate = كلا. هاذي ماضي is / have / eat."
+   },
+   {
+    "point": "How long …?",
+    "explain_ar": "How long was this dinosaur? — It was about twenty metres long. نسألو على الطول بـ How long."
+   },
+   {
+    "point": "How many …?",
+    "explain_ar": "How many legs did it have? — It had four legs. How many + جمع."
+   },
+   {
+    "point": "What did it eat?",
+    "explain_ar": "السؤال على الأكل في الماضي: What did it eat? — It ate meat. بعد did الفعل يرجع للمصدر (eat)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Dinosaurs lived a long time ago.",
+    "ar_ly": "الديناصورات عاشت من زمان بعيد.",
+    "label_ar": "نص الديناصورات (ص79)"
+   },
+   {
+    "en": "This dinosaur was very big. It was about twenty metres long.",
+    "ar_ly": "هذا الديناصور كان كبير هلبا. كان طوله حوالي عشرين متر.",
+    "label_ar": "نص الديناصورات (ص79)"
+   },
+   {
+    "en": "It had four legs, a long tail, a long neck and a small head.",
+    "ar_ly": "كان عندو أربع قوايم، وذيل طويل، ورقبة طويلة، وراس صغير.",
+    "label_ar": "نص الديناصورات (ص79)"
+   },
+   {
+    "en": "It ate leaves and plants.",
+    "ar_ly": "كان ياكل ورق ونباتات.",
+    "label_ar": "نص الديناصورات (ص79)"
+   },
+   {
+    "en": "This dinosaur was about thirteen metres long. It had two legs and two small arms. It had a big head. It ate meat.",
+    "ar_ly": "هذا الديناصور كان طوله حوالي ثلاثة عشر متر. كان عندو ساقين وزوز درعات صغار. كان عندو راس كبير. كان ياكل لحمة.",
+    "label_ar": "نص الديناصورات (ص79)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 79,
+    "instruction": "Look at the pictures. Put the letters in the right order to make the words.",
+    "answers_ar": "1 tail · 2 neck · 3 leaves · 4 plants",
+    "why_ar": "نرتبو الحروف: tail، neck، leaves، plants. علاش؟ لأن الكلمة لازم تكون كلمة معروفة، والحروف المبعثرة هي اللي تخليك تفكر.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 79,
+    "instruction": "What do you know about dinosaurs? Talk about the pictures. Then read and answer the questions in your Workbook.",
+    "answers_ar": "النصّين مطبوعين كاملين في الصفحة. الأسئلة في الواجب ص75 (تمرين A) — الجواب تحت.",
+    "why_ar": "النصّين مطبوعين في الصفحة، والأسئلة في الواجب. علاش؟ لأن الجواب من النص: twenty metres long، four legs، ate leaves.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 75,
+    "lesson_code": "10.3",
+    "instruction": "Answer the questions. (CB page 79)",
+    "answers_ar": "1 It was about twenty metres long. · 2 It had four legs. · 3 It ate leaves and plants.",
+    "why_ar": "نجاوبو من النص: It was about twenty metres long. علاش was؟ لأن الديناصورات عاشت زمان، فالفعل في الماضي.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 76,
+    "lesson_code": "10.3",
+    "instruction": "Write the questions.",
+    "answers_ar": "1 How many arms did this dinosaur have? · 2 What did it eat? · 3 How long was it?",
+    "why_ar": "نكتبو الأسئلة: How many arms did this dinosaur have? علاش did؟ لأن السؤال في الماضي، والفعل يرجع مجرد (have مش had).",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l3-img1",
+    "path": "prep1/u10/images/prep1-u10-l3-cb-a.jpg",
+    "caption_ar": "تمرين A — نرتّبو الحروف ونكتبو الكلمة تحت كل صورة (كتاب الحصة ص79)",
+    "w": 800,
+    "h": 785,
+    "bytes": 95975
+   },
+   {
+    "id": "prep1-u10-l3-img2",
+    "path": "prep1/u10/images/prep1-u10-l3-cb-b.jpg",
+    "caption_ar": "تمرين B — النصّين على الديناصورات + أسئلة الواجب (كتاب الحصة ص79)",
+    "w": 800,
+    "h": 1018,
+    "bytes": 143499
+   },
+   {
+    "id": "prep1-u10-l3-img3",
+    "path": "prep1/u10/images/prep1-u10-l3-wb-a.jpg",
+    "caption_ar": "تمرين A — أسئلة على الديناصور اللي في الصورة (كتاب الواجب ص75)",
+    "w": 800,
+    "h": 448,
+    "bytes": 29976
+   },
+   {
+    "id": "prep1-u10-l3-img4",
+    "path": "prep1/u10/images/prep1-u10-l3-wb-b.jpg",
+    "caption_ar": "تمرين B — نكتبو الأسئلة الناقصة (كتاب الواجب ص76)",
+    "w": 800,
+    "h": 504,
+    "bytes": 29470
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نصّان قراءة قصار. الصوت اختياري: النصّين بصوت واضح، سرعة 0.95–1.0، مع ملف كامل.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "ital → ?",
+    "options": "tail|late|tailt",
+    "answer": "tail",
+    "why_ar": "الحروف: t-a-i-l."
+   },
+   {
+    "q_en": "It ___ four legs.",
+    "options": "have|had|has",
+    "answer": "had",
+    "why_ar": "الماضي من have = had."
+   },
+   {
+    "q_en": "How long ___ it?",
+    "options": "was|were|did",
+    "answer": "was",
+    "why_ar": "نسألو على الطول بـ was."
+   },
+   {
+    "q_en": "What did it ___? — It ate meat.",
+    "options": "ate|eat|eats",
+    "answer": "eat",
+    "why_ar": "بعد did الفعل يرجع للمصدر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.3 CB B — النصّين مطبوعين، فما فيهوش تخمين."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص79 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص75 و76."
+  ],
+  "lesson_id": "prep1-u10-l3"
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.1 (What do they do?). المصدر: كتاب الحصة ص70، كتاب الواجب ص63، ومفتاح كتاب المعلّم ص109–111 مع السماع 35. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u6",
+  "order": 6,
+  "title_en": "Jobs and Professions",
+  "title_ar": "الوظائف والمهن",
+  "course_book_pages": [
+   68,
+   79
+  ],
+  "workbook_pages": [
+   63,
+   76
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u6-l1",
+  "order": 1,
+  "code": "6.1",
+  "title_en": "What do they do?",
+  "title_ar": "شنو يخدمو؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "70",
+    "pdf_page": "71"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "63",
+    "pdf_page": "64"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة وصفحة وحدة في الواجب. السماع 35 (وصف السبع مهن) في كتاب المعلّم ص110."
+  },
+  "objectives_ar": [
+   "يسمع ويقرا سبع وصفات لمهن ويطابقها مع الصور",
+   "يعرف أسماء المهن بالإنجليزية ويستعمل a/an قبل اسم المهنة",
+   "يسأل ويجاوب أسئلة who/what/when/where على المهن",
+   "يوصف صورة مهنة لصاحبو بلا ما يقول اسمها، وصاحبو يخمّن",
+   "يعبّر على المهنة اللي تهمّو بـ interested in"
+  ],
+  "vocabulary": [
+   {
+    "en": "businesswoman",
+    "ar_ly": "سيدة أعمال",
+    "ipa": "/ˈbɪznəsˌwʊmən/",
+    "example": "A businesswoman works in an office and runs a business.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pilot",
+    "ar_ly": "طيّار",
+    "ipa": "/ˈpaɪlət/",
+    "example": "A pilot flies a plane and takes people to different countries.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "architect",
+    "ar_ly": "مهندس معماري",
+    "ipa": "/ˈɑːkɪtekt/",
+    "example": "An architect plans and designs buildings.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "design",
+    "ar_ly": "يصمّم",
+    "ipa": "/dɪˈzaɪn/",
+    "example": "Architects design schools and hospitals.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mechanic",
+    "ar_ly": "ميكانيكي",
+    "ipa": "/məˈkænɪk/",
+    "example": "A mechanic works in a workshop or a garage and repairs people's cars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "workshop",
+    "ar_ly": "ورشة",
+    "ipa": "/ˈwɜːkʃɒp/",
+    "example": "A mechanic works in a workshop or a garage.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "repair",
+    "ar_ly": "يصلّح",
+    "ipa": "/rɪˈpeə(r)/",
+    "example": "A mechanic repairs people's cars.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "engineer",
+    "ar_ly": "مهندس",
+    "ipa": "/ˌendʒɪˈnɪə(r)/",
+    "example": "An engineer designs, builds or repairs machines, roads and bridges.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shop assistant",
+    "ar_ly": "بيّاع في محل",
+    "ipa": "/ˈʃɒp əˌsɪstənt/",
+    "example": "A shop assistant works for a shopkeeper or shop owner.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "customer",
+    "ar_ly": "حريف، زبون",
+    "ipa": "/ˈkʌstəmə(r)/",
+    "example": "He or she helps customers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "firefighter",
+    "ar_ly": "رجل إطفاء",
+    "ipa": "/ˈfaɪə(r)ˌfaɪtə(r)/",
+    "example": "A firefighter puts out fires and saves people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "put out",
+    "ar_ly": "يطفي (نار)",
+    "ipa": "/pʊt aʊt/",
+    "example": "Firefighters put out fires and save people.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "uniform",
+    "ar_ly": "زيّ رسمي، أونيفورم",
+    "ipa": "/ˈjuːnɪfɔː(r)m/",
+    "example": "A pilot has to wear a uniform.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "waiter",
+    "ar_ly": "ويتر (اللي يخدم في المطعم)",
+    "ipa": "/ˈweɪtə(r)/",
+    "example": "A waiter brings food to your table in a café.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "reporter",
+    "ar_ly": "مراسل — اللي يكتب التقارير",
+    "ipa": "/rɪˈpɔːtə(r)/",
+    "example": "A reporter writes articles for a newspaper.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "dentist",
+    "ar_ly": "طبيب أسنان",
+    "ipa": "/ˈdentɪst/",
+    "example": "A dentist takes care of other people's teeth.",
+    "vocabulary_type": "review_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "a / an قبل اسم المهنة",
+    "explain_ar": "دايماً نقولو a ولا an قبل اسم المهنة: a pilot، a mechanic، لكن an architect و an engineer و an office manager — لأن الكلمة تبدا بحرف صوتي. (كتاب المعلّم ص110)"
+   },
+   {
+    "point": "المضارع البسيط لوصف الخدمة",
+    "explain_ar": "كان نحكيو على خدمة حدّ روتيني، نستعملو المضارع البسيط: A pilot flies a plane. A mechanic repairs cars. الضمير he/she ياخذ الفعل بـ s."
+   },
+   {
+    "point": "أسئلة who / what / where / when",
+    "explain_ar": "Who works in an office? — What does a pilot do? — Where does an engineer work? — When does she start work? كلمة السؤال تجي في الأول، وبعدها الفعل المساعد does مع he/she."
+   },
+   {
+    "point": "interested in",
+    "explain_ar": "«Which profession interests you most?» و«I'm interested in engineering» — interested in + اسم ولا فعل بـ ing. هي أحسن من I like كان تحبّ تحكي على مهنة تهمّك."
+   }
+  ],
+  "explain": [
+   {
+    "en": "A businesswoman works in an office and runs a business. She is very good at working with money.",
+    "ar_ly": "سيدة أعمال تخدم في مكتب وتدير شركة. هي شاطرة هلبا في التعامل مع الفلوس.",
+    "label_ar": "الوصف A"
+   },
+   {
+    "en": "A pilot flies a plane and takes people to different countries. He or she has to wear a uniform.",
+    "ar_ly": "الطيّار يطيّر طيارة ويوصّل الناس لبلدان مختلفة. لازم يلبس زيّ رسمي.",
+    "label_ar": "الوصف B"
+   },
+   {
+    "en": "An architect plans and designs buildings. He or she works in an office.",
+    "ar_ly": "المهندس المعماري يخطّط ويصمّم عمارات. يخدم في مكتب.",
+    "label_ar": "الوصف C"
+   },
+   {
+    "en": "A mechanic works in a workshop or a garage and repairs people's cars.",
+    "ar_ly": "الميكانيكي يخدم في ورشة ولا في كراج ويصلّح كرهبات الناس.",
+    "label_ar": "الوصف D"
+   },
+   {
+    "en": "An engineer works outside or in an office. He or she designs, builds or repairs machines, roads and bridges.",
+    "ar_ly": "المهندس يخدم برّا ولا في مكتب. يصمّم ولا يبني ولا يصلّح مكاين وطرق وكباري.",
+    "label_ar": "الوصف E"
+   },
+   {
+    "en": "A shop assistant works for a shopkeeper or shop owner. He or she helps customers, the people who want to buy things in the shop.",
+    "ar_ly": "البيّاع يخدم عند صاحب المحل. يعاون الحرفاء، يعني الناس اللي يحبّو يشرو حواييش من المحل.",
+    "label_ar": "الوصف F"
+   },
+   {
+    "en": "A firefighter's job is very dangerous. He or she puts out fires and saves people. A firefighter has to wear special clothes.",
+    "ar_ly": "خدمة رجل الإطفاء خطير هلبا. يطفي النيران وينقذ الناس. ولازم يلبس حواييش خاصة.",
+    "label_ar": "الوصف G"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "70",
+    "audio_needed": true,
+    "instruction": "Listen and read the descriptions. Then match them to the pictures. A A businesswoman works in an office and runs a business. B A pilot flies a plane and takes people to different countries. C An architect plans and designs buildings. D A mechanic works in a workshop or a garage and repairs people's cars. E An engineer works outside or in an office. F A shop assistant works for a shopkeeper or shop owner. G A firefighter's job is very dangerous.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "D",
+      "why_ar": "الصورة 1 فيها راجل يصلّح موتور كرهبة، وهذا خدمة الميكانيكي (D). نطابقو الحاجة اللي في يدو مع الخدمة."
+     },
+     {
+      "n": 2,
+      "answer": "B",
+      "why_ar": "الصورة 2 فيها واحد في كابينة الطيارة، وهذا الطيّار (B)."
+     },
+     {
+      "n": 3,
+      "answer": "G",
+      "why_ar": "الصورة 3 فيها راجل إطفاء بلبسة خاصة ويطفّي نار (G)."
+     },
+     {
+      "n": 4,
+      "answer": "A",
+      "why_ar": "الصورة 4 فيها سيدة في مكتب ووراها كمبيوتر وأوراق: businesswoman (A)."
+     },
+     {
+      "n": 5,
+      "answer": "C",
+      "why_ar": "الصورة 5 فيها واحد يرسم تصميم بناية: المهندس المعماري architect (C)."
+     },
+     {
+      "n": 6,
+      "answer": "F",
+      "why_ar": "الصورة 6 فيها بيّاع في محل خضرة يخدم مع الناس: shop assistant (F)."
+     },
+     {
+      "n": 7,
+      "answer": "E",
+      "why_ar": "الصورة 7 فيها واحد بلبسة بيضاء في ورشة كبيرة: engineer (E)."
+     }
+    ],
+    "verify_note_ar": "الأجوبة السبعة مطبوعة في كتاب المعلّم ص110: 1 D 2 B 3 G 4 A 5 C 6 F 7 E، والسماع 35 في نفس الصفحة.",
+    "why_ar": "المطلوب: توصّل كل وصف بالصورة. الطريقة: نقرا الوصف ونشوفو الحاجة اللي في يد الشخص (موتور، كابينة، خرطوم)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "70",
+    "audio_needed": false,
+    "instruction": "Describe the picture. Which profession interests you most? Explain your answer.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: In picture 1 a mechanic is repairing a car engine. The profession that interests me most is engineering, because I like machines and I am interested in roads and bridges.",
+      "why_ar": "تمرين زوجي: توصّف الصورة بجملة كاملة (In picture 1 a mechanic is repairing a car engine)، وتقول أي خدمة تهمّك وعلاش. هذا مثال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين نقاش زوجي (كتاب المعلّم ص111)؛ ما فيهوش جواب واحد صحيح. المثال من الكاتب على نمط الحوار اللي في المفتاح.",
+    "why_ar": "المطلوب: توصّف صورة وتقول أي خدمة تهمّك. الطريقة: جملة كاملة فيها is + الفعل + ing."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "70",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 63 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B on page 63.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص63. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص63."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "63",
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Match these beginnings and endings to make the names of nine jobs. Write them. 1 business 2 engin 3 archi 4 pi 5 mechan 6 den 7 fire 8 teach 9 doct — ic, tist, eer, woman, tect, er, or, lot, fighter",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "businesswoman",
+      "why_ar": "business + woman = businesswoman: سيدة تدير بيزنس. الكلمة مركّبة من زوز كلمات."
+     },
+     {
+      "n": 2,
+      "answer": "engineer",
+      "why_ar": "engin + eer = engineer: المهندس. اللاحقة -eer تجي في كلمات قليلة زي engineer."
+     },
+     {
+      "n": 3,
+      "answer": "architect",
+      "why_ar": "archi + tect = architect: المهندس المعماري."
+     },
+     {
+      "n": 4,
+      "answer": "pilot",
+      "why_ar": "pi + lot = pilot: الطيّار."
+     },
+     {
+      "n": 5,
+      "answer": "mechanic",
+      "why_ar": "mechan + ic = mechanic: الميكانيكي."
+     },
+     {
+      "n": 6,
+      "answer": "dentist",
+      "why_ar": "den + tist = dentist: طبيب الأسنان."
+     },
+     {
+      "n": 7,
+      "answer": "firefighter",
+      "why_ar": "fire + fighter = firefighter: رجل الإطفاء، والكلمة مركّبة من fire (نار) وfighter (مقاتل)."
+     },
+     {
+      "n": 8,
+      "answer": "teacher",
+      "why_ar": "teach + er = teacher: المدرّس، واللاحقة -er تعطي صاحب الخدمة."
+     },
+     {
+      "n": 9,
+      "answer": "doctor",
+      "why_ar": "doct + or = doctor: الطبيب، وبعض الكلمات تاخذ -or بدل -er."
+     }
+    ],
+    "verify_note_ar": "الأجوبة التسعة مطبوعة في كتاب المعلّم ص111 بنفس الترتيب.",
+    "why_ar": "المطلوب: تجمع بدايات ونهايات وتطلع أسماء المهن. الطريقة: كل اسم خدمة مركّب من جزئين (fire + fighter)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "63",
+    "lesson_code": "6.1",
+    "audio_needed": false,
+    "instruction": "Ask and answer these questions about jobs. 1 Who works in an office? 2 Who writes articles for a newspaper? 3 Who wears a uniform? 4 Who corrects mistakes in articles? 5 Who takes care of sick people? 6 Who takes care of other people's teeth? 7 Who repairs cars? 8 Who works in a shop? 9 Who brings food to your table in a café?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "An office manager. / A businesswoman. / An architect.",
+      "why_ar": "اللي يخدم في مكتب هو office manager ولا businesswoman ولا architect، لأن كلهم يخدمو في مكاتب."
+     },
+     {
+      "n": 2,
+      "answer": "A reporter.",
+      "why_ar": "اللي يكتب المقالات للجريدة هو reporter، لأنها خدمتو."
+     },
+     {
+      "n": 3,
+      "answer": "A pilot.",
+      "why_ar": "اللي يلبس زيّ رسمي ويطير هو pilot، والزي الرسمي هو uniform."
+     },
+     {
+      "n": 4,
+      "answer": "An editor.",
+      "why_ar": "اللي يصحّح الغلطات في الجريدة هو editor، لأنو يراجع قبل الطبع."
+     },
+     {
+      "n": 5,
+      "answer": "A doctor. / A nurse.",
+      "why_ar": "اللي يعتني بالمرضى هو doctor ولا nurse."
+     },
+     {
+      "n": 6,
+      "answer": "A dentist.",
+      "why_ar": "اللي يعتني بالأسنان هو dentist."
+     },
+     {
+      "n": 7,
+      "answer": "A mechanic.",
+      "why_ar": "اللي يصلّح الكرهبة هو mechanic."
+     },
+     {
+      "n": 8,
+      "answer": "A shopkeeper. / A shop assistant.",
+      "why_ar": "اللي يخدم في محل ويبيع هو shopkeeper ولا shop assistant."
+     },
+     {
+      "n": 9,
+      "answer": "A waiter.",
+      "why_ar": "اللي يجيب الماكلة للطاولة في المطعم هو waiter."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة كلها مطبوعة في كتاب المعلّم ص111 (Possible answers 1–9).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على المهن. الطريقة: نقرا الوصف (مكان، لبسة، خدمة) ونعرفو المهنة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u6-l1-img1",
+    "path": "prep3/u6/images/prep3-u6-l1-img1.jpg",
+    "caption_ar": "صفحة 70 كاملة من كتاب الحصة: سبع وصفات A–G، سبع صور، وتمارين B وC",
+    "w": 800,
+    "h": 1070,
+    "bytes": 94345
+   },
+   {
+    "id": "prep3-u6-l1-img2",
+    "path": "prep3/u6/images/prep3-u6-l1-img2.jpg",
+    "caption_ar": "صفحة 63 من كتاب الواجب: تمرين A تركيب أسماء المهن التسعة، وتمرين B أسئلة who التسعة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 57950
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "70",
+   "note_ar": "نص القراية هو وصفات المهن السبع A–G في ص70. والصوت المطلوب: السماع 35 (وصف المهن).",
+   "method_ar": "mp3 لوصفات المهن + mp3 للسماع 35، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "A A businesswoman works in an office and runs a business. She is very good at working with money.",
+    "B A pilot flies a plane and takes people to different countries. He or she has to wear a uniform.",
+    "C An architect plans and designs buildings. He or she works in an office.",
+    "D A mechanic works in a workshop or a garage and repairs people's cars.",
+    "E An engineer works outside or in an office. He or she designs, builds or repairs machines, roads and bridges.",
+    "F A shop assistant works for a shopkeeper or shop owner. He or she helps customers, the people who want to buy things in the shop.",
+    "G A firefighter's job is very dangerous. He or she puts out fires and saves people. A firefighter has to wear special clothes."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Who flies a plane?",
+    "options": [
+     "A pilot",
+     "An engineer",
+     "A mechanic"
+    ],
+    "answer": "A pilot",
+    "why_ar": "«A pilot flies a plane» (ص70)."
+   },
+   {
+    "q_en": "Where does a mechanic work?",
+    "options": [
+     "in a workshop or a garage",
+     "in an office",
+     "outside only"
+    ],
+    "answer": "in a workshop or a garage",
+    "why_ar": "الوصف D في ص70."
+   },
+   {
+    "q_en": "Who designs roads and bridges?",
+    "options": [
+     "An engineer",
+     "A shop assistant",
+     "A waiter"
+    ],
+    "answer": "An engineer",
+    "why_ar": "الوصف E في ص70."
+   },
+   {
+    "q_en": "Which job is very dangerous?",
+    "options": [
+     "a firefighter's job",
+     "an architect's job",
+     "a teacher's job"
+    ],
+    "answer": "a firefighter's job",
+    "why_ar": "الوصف G في ص70."
+   },
+   {
+    "q_en": "We say 'an architect' but 'a pilot' because ...",
+    "options": [
+     "architect starts with a vowel sound",
+     "architect is longer",
+     "pilot is a man"
+    ],
+    "answer": "architect starts with a vowel sound",
+    "why_ar": "a/an حسب الصوت الأول: an architect، an engineer (كتاب المعلّم ص110)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "وصفات المهن السبع مأخوذة من السماع 35 اللي في كتاب المعلّم ص110؛ الصوت نفسه ما سمعناهش.",
+    "أجوبة تمرين الواجب B «Possible answers» يعني الكتاب يقبل أكثر من جواب واحد.",
+    "مفردة waiter و reporter و dentist أمثلتها من أسئلة واجب ص63 B، موش من نص ص70."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من وصفات ص70 ومن ملاحظات كتاب المعلّم ص110–111.",
+   "شرح a/an وinterested in من كتاب المعلّم ص110–111.",
+   "أمثلة المفردات من نصوص ص70 وأسئلة واجب ص63."
+  ]
+ }
+}

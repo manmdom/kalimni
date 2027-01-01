@@ -1,0 +1,611 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.5 (A School Timetable). المصدر: كتاب الحصة ص74، كتاب الواجب ص68–70، ومفتاح كتاب المعلّم ص119–122 مع السماع 40. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u6",
+  "order": 6,
+  "title_en": "Jobs and Professions",
+  "title_ar": "الوظائف والمهن",
+  "course_book_pages": [
+   68,
+   79
+  ],
+  "workbook_pages": [
+   63,
+   76
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u6-l5",
+  "order": 5,
+  "code": "6.5",
+  "title_en": "A School Timetable",
+  "title_ar": "جدول الحصص",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "74",
+    "pdf_page": "75"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "68-70",
+    "pdf_page": "69-71"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الجدول في كتاب الحصة ص74، والواجب ص68–70 (تمارين A–F). السماع 40 في كتاب المعلّم ص120."
+  },
+  "objectives_ar": [
+   "يقرا جدول حصص إنجليزي ويقارنو بجدولو هو",
+   "يسمع سبعة تلاميذ ويعرف أي نهار يحكيو عليه (السماع 40)",
+   "يسأل ويجاوب على الجدول: How many...? What do they have on...? When do they have...?",
+   "يكتب أسماء المواد من الصور",
+   "يعرف المقطع القوي في أسماء المواد",
+   "يكتب جدول حصص متاعو بالإنجليزي"
+  ],
+  "vocabulary": [
+   {
+    "en": "timetable",
+    "ar_ly": "جدول زمني / جدول الحصص",
+    "ipa": "/ˈtaɪmteɪbl/",
+    "example": "Our timetable has six lessons a day.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "subject",
+    "ar_ly": "مادة دراسية",
+    "ipa": "/ˈsʌbdʒɪkt/",
+    "example": "How many subjects do you have?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "secondary",
+    "ar_ly": "ثانوي، إعدادي",
+    "ipa": "/ˈsekəndri/",
+    "example": "This is a secondary school timetable from England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "information technology",
+    "ar_ly": "تقنية المعلومات",
+    "ipa": "/ˌɪnfəˈmeɪʃn tekˈnɒlədʒi/",
+    "example": "We have information technology on Wednesday morning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mathematics",
+    "ar_ly": "رياضيات",
+    "ipa": "/ˌmæθəˈmætɪks/",
+    "example": "Mathematics is the lesson before the break on Monday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "religious education",
+    "ar_ly": "التربية الدينية",
+    "ipa": "/rɪˌlɪdʒəs ˌedʒuˈkeɪʃn/",
+    "example": "Religious education is at a quarter to twelve on Monday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "physical education",
+    "ar_ly": "التربية البدنية",
+    "ipa": "/ˌfɪzɪkl ˌedʒuˈkeɪʃn/",
+    "example": "Physical education is at eleven o'clock on Monday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "home economics",
+    "ar_ly": "اقتصاد المنزل",
+    "ipa": "/ˌhəʊm ˌiːkəˈnɒmɪks/",
+    "example": "Home economics is on Thursday afternoon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in common",
+    "ar_ly": "مشترك / نفس الحاجة",
+    "ipa": "/ɪn ˈkɒmən/",
+    "example": "Which subjects do you have in common?",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "science",
+    "ar_ly": "علوم",
+    "ipa": "/ˈsaɪəns/",
+    "example": "Science is on Tuesday at a quarter past nine.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الوقت بالساعة",
+    "explain_ar": "في الجدول الوقت مكتوب 8.30 و9.15 و10.15. نقراوها: eight thirty، nine fifteen، ten fifteen. ونقولو at eight thirty، at ten fifteen."
+   },
+   {
+    "point": "on + النهار",
+    "explain_ar": "on Monday، on Tuesdays. النهار ياخذ on. وفي السؤال: What do they have on Tuesdays at ten fifteen?"
+   },
+   {
+    "point": "How many + جمع",
+    "explain_ar": "How many English lessons do they have? — Five. كيفاش نسألو على العدد."
+   },
+   {
+    "point": "When",
+    "explain_ar": "When do they have PE? — On Mondays at eleven. When تسأل على الوقت ولا النهار."
+   },
+   {
+    "point": "have = عندهم/ياخذو",
+    "explain_ar": "They have maths at nine fifteen. عندهم رياضيات الساعة تسعة وربع. do they have / don't have في السؤال والنفي."
+   }
+  ],
+  "explain": [
+   {
+    "en": "The timetable is a grid: the days are the columns and the times are the rows.",
+    "ar_ly": "الجدول شبكة: الأيام في الأعمدة والسوايع في الصفوف. تقرا الصف من اليسار لليمين، وتلقى المادة اللي عندهم في ذاك الوقت من ذاك النهار. نهار الدراسة في إنجلترا يبدا الساعة 8.30 ويكمّل 3.15، وفي النص استراحة الساعة 10.00 والغدا الساعة 12.30.",
+    "label_ar": "كيفاش نقراو الجدول"
+   },
+   {
+    "en": "Telling the time in the timetable: 8.30, 9.15, 11.45, 3.15.",
+    "ar_ly": "السوايع مكتوبة بالأرقام، ومهم تقراها مليح: 8.30 يعني التمانية والنص، 9.15 يعني التسعة والربع، 10.45 يعني حداش إلا ربع، 11.45 يعني الطناش إلا ربع، 3.15 يعني التلاتة والربع. الحصة الوحدة قريبًا 45 دقيقة، ولهذا الحصص تبدا 8.30 و9.15 و10.15 و11.00 و11.45.",
+    "label_ar": "قراية الوقت"
+   },
+   {
+    "en": "Double lesson means two lessons of the same subject one after the other.",
+    "ar_ly": "«Double lesson» يعني زوز حصص ورا بعضها في نفس المادة. نهار الأربعاء عندهم Science وInformation Technology مزدوجين، ولهذا النهار قصير وفيه خمس حصص بس.",
+    "label_ar": "الحصة المزدوجة"
+   },
+   {
+    "en": "Counting the lessons in each day.",
+    "ar_ly": "لما نعدّو الحصص نلقاو: الاتنين ست حصص، الثلاثاء سبع، الأربعاء خمس، والخميس والجمعة سبع. الجدول يعطينا عدد الحصص واسم كل مادة في وقتها بلا ما نحسبو من راسنا.",
+    "label_ar": "عدد الحصص في النهار"
+   },
+   {
+    "en": "Subjects that are new for a Libyan student.",
+    "ar_ly": "فيه مواد ما نعرفوهاش في مدارسنا: home economics (اقتصاد المنزل، يعني الطبخ والتدبير)، religious education (التربية الدينية)، information technology (تقنية المعلومات)، وFrench (الفرنسية). هذي المواد تتبدّل من بلد لبلد، ولهذا نقارنو بجدولنا.",
+    "label_ar": "مواد جديدة علينا"
+   },
+   {
+    "en": "Comparing the English timetable with your own.",
+    "ar_ly": "لما نقارنو، نقولو الفروق بالواضح: وقت البداية والنهاية، عدد الحصص في النهار، الاستراحة والغدا، والمواد اللي عندهم واحنا ما عندناش، والمواد اللي عندنا واحنا ما عندهمش. كل فرق نكتبوه بجملة فيها عدد ولا وقت، حتى يكون الجواب دقيق.",
+    "label_ar": "المقارنة مع جدولنا"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "74",
+    "audio_needed": false,
+    "instruction": "Study the timetable below. It is for a student at school in England. How is it different from yours?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: The school day starts at 8.30 and finishes at 3.15. There are six or seven lessons a day, with a break at ten o'clock and lunch at 12.30. In my school we start earlier and we have six lessons a day.",
+      "why_ar": "تمرين حرّ على الجدول: تقرا الساعات والمواد وتوصّف النهار (يبدا 8:30 ويخلص 3:15). كل معلومة تاخذها من الجدول، موش من راسك.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين مناقشة حرّ (كتاب المعلّم ص120)؛ الجدول نفسه هو المرجع، وكل جواب معقول مقبول.",
+    "why_ar": "المطلوب: تقرا الجدول وتوصّف نهار الدراسة. الطريقة: نقرا الساعات والمواد سطر بسطر."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "74",
+    "audio_needed": true,
+    "instruction": "Listen 40 and look at the timetable. Which days are they talking about? (7 speakers)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Wednesday",
+      "why_ar": "من السماع 40: «Science, information technology...» يوم الأربعاء، والدليل ترتيب المواد في كلامهم."
+     },
+     {
+      "n": 2,
+      "answer": "Thursday",
+      "why_ar": "«Home economics! Oh, d...» نهار الخميس، لأن الطالب فرح بمادة الطبخ."
+     },
+     {
+      "n": 3,
+      "answer": "Monday",
+      "why_ar": "«After geography and b...» نهار الاثنين، والدليل المواد اللي قبلها."
+     },
+     {
+      "n": 4,
+      "answer": "Tuesday",
+      "why_ar": "من الجدول ص74: نهار الثلاثاء فيه المواد اللي ذكروها."
+     },
+     {
+      "n": 5,
+      "answer": "Friday",
+      "why_ar": "«Let's see. First less...» نهار الجمعة، لأن الترتيب يبدا من أول حصة."
+     },
+     {
+      "n": 6,
+      "answer": "Friday",
+      "why_ar": "«When's French today?» نهار الجمعة، والدليل كلمة today."
+     },
+     {
+      "n": 7,
+      "answer": "Monday",
+      "why_ar": "«Right — what's next?» نهار الاثنين، لأنهم يكملو في نفس النهار."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص120: 1 Wednesday 2 Thursday 3 Monday 4 Tuesday 5 Friday 6 Friday 7 Monday، والنصّ الكامل في نفس الصفحة.",
+    "why_ar": "المطلوب: تسمع وتلقى أي يوم فيه المواد. الطريقة: نسمعو المواد ونطابقوهم بالجدول."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "74",
+    "audio_needed": false,
+    "instruction": "In pairs, ask and answer questions. (How many English lessons do they have? / What do they have on Tuesdays at ten fifteen? / When do they have PE?)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They have five English lessons.",
+      "why_ar": "نعدّو خانات English في الجدول: خمس حصص في الجمعة."
+     },
+     {
+      "n": 2,
+      "answer": "Music.",
+      "why_ar": "الحصة اللي في 10:15 نهار الثلاثاء هي Music، والدليل الجدول."
+     },
+     {
+      "n": 3,
+      "answer": "On Mondays at eleven.",
+      "why_ar": "PE نهار الاثنين الساعة 11:00، فالسؤال When والجواب ياخذ اليوم والوقت."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من الجدول المطبوع في ص74؛ نفس الأمثلة في فقاعات الكلام وكتاب المعلّم ص120.",
+    "why_ar": "المطلوب: تسأل وتجاوب على الجدول. الطريقة: How many؟ وWhen؟ والجواب من الجدول."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "74",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to F on pages 68, 69 and 70 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to F on pages 68 to 70.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص68 و69 و70. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص68 و69 و70."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "68",
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Which lessons do these pictures show? Write the name of the subject under the correct picture. (geography, history, home economics, information technology, mathematics, physical education, science)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "physical education",
+      "why_ar": "تلاميذ يجريو ويلعبو = physical education، لأنها حصة الرياضة."
+     },
+     {
+      "n": 2,
+      "answer": "history",
+      "why_ar": "صورة معركة قديمة = history، لأنها أحداث الماضي."
+     },
+     {
+      "n": 3,
+      "answer": "geography",
+      "why_ar": "خريطة شمال إفريقيا = geography، لأنها تخص الأرض والبلدان."
+     },
+     {
+      "n": 4,
+      "answer": "home economics",
+      "why_ar": "مطبخ وتلاميذ يطبخو = home economics، لأنها مادة الطبخ والبيت."
+     },
+     {
+      "n": 5,
+      "answer": "science",
+      "why_ar": "أنابيب اختبار في مخبر = science، لأنها التجارب."
+     },
+     {
+      "n": 6,
+      "answer": "information technology",
+      "why_ar": "تلاميذ قدّام الكمبيوتر = information technology."
+     },
+     {
+      "n": 7,
+      "answer": "mathematics",
+      "why_ar": "a² + b² = c² على السبورة = mathematics."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص121 (1 physical education … 7 mathematics).",
+    "why_ar": "المطلوب: تعرف المادة من الصورة. الطريقة: الحاجة اللي في الصورة (خريطة، مخبر، مطبخ) تحدد المادة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "69",
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Underline the strong syllable in the words below. economics, geography, history, technology, mathematics, education, science",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "e-co-NOM-ics",
+      "why_ar": "economics: النبرة على المقطع nom، فهو المقطع القوي."
+     },
+     {
+      "n": 2,
+      "answer": "GE-o-gra-phy",
+      "why_ar": "geography: النبرة على أول مقطع ge."
+     },
+     {
+      "n": 3,
+      "answer": "HIS-to-ry",
+      "why_ar": "history: النبرة على his."
+     },
+     {
+      "n": 4,
+      "answer": "tech-NOL-o-gy",
+      "why_ar": "technology: النبرة على nol."
+     },
+     {
+      "n": 5,
+      "answer": "math-MAT-ics",
+      "why_ar": "mathematics: النبرة على mat."
+     },
+     {
+      "n": 6,
+      "answer": "ed-u-CA-tion",
+      "why_ar": "education: النبرة على ca."
+     },
+     {
+      "n": 7,
+      "answer": "SCI-ence",
+      "why_ar": "science: النبرة على sci، والكلمة مقطعين بس."
+     }
+    ],
+    "verify_note_ar": "المقاطع القوية مخطّطة تحت الكلمات في كتاب المعلّم ص121.",
+    "why_ar": "المطلوب: تحدد المقطع القوي في أسماء المواد. الطريقة: الكلمة تتقسم مقاطع، والمقطع اللي نضغطو عليه هو القوي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "69",
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Answer these questions about the timetable on page 74 of your Course Book. 1 Which subjects do you have in common? 2 Which subjects do you not study in your school? 3 Which subjects do you study that the English students don't? 4 Do you have the same number of lessons each day? 5 What are the main differences between this timetable and yours?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "We have English, maths, history, science, geography, sport, RE, IT, art and music in common.",
+      "why_ar": "جواب ممكن: المواد اللي نقراوها في جدولنا (إنجليزي، رياضيات، تاريخ، علوم...).",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "We do not study French or home economics.",
+      "why_ar": "في جدولنا ما نقراوش الفرنساوي ولا اقتصاد المنزل، وهذا الفرق مع جدول الكتاب.",
+      "answer_type": "example"
+     },
+     {
+      "n": 3,
+      "answer": "We study Arabic and Libyan literature.",
+      "why_ar": "نقراو العربي والأدب الليبي، لأنها مواد أساسية عندنا.",
+      "answer_type": "example"
+     },
+     {
+      "n": 4,
+      "answer": "We have six lessons a day, not seven.",
+      "why_ar": "عدد الحصص عندنا ستة في النهار، موش سبعة.",
+      "answer_type": "example"
+     },
+     {
+      "n": 5,
+      "answer": "The main difference is that we start school earlier and finish earlier.",
+      "why_ar": "الفرق الكبير: نبداو بكري ونخلصو بكري، والمواد مختلفة.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص121 (Possible answers)؛ التلميذ يجاوب على جدولو هو.",
+    "why_ar": "المطلوب: تقارن جدولك بجدول الكتاب. الطريقة: نقارنو المواد، عدد الحصص، وساعات البداية والنهاية."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "69",
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Each of the words or phrases in the box is connected to a school subject. Write them next to the correct subject. (cooking, past events, weather and population, coding and programming, Islam, numbers and shapes) 1 religious education (RE) 2 geography 3 history 4 mathematics 5 home economics 6 information technology",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Islam",
+      "why_ar": "التربية الدينية تخص الإسلام، لأنها مادة الدين."
+     },
+     {
+      "n": 2,
+      "answer": "weather and population",
+      "why_ar": "الجغرافيا تخص الطقس وعدد السكان، لأنها تدرس الأرض والناس."
+     },
+     {
+      "n": 3,
+      "answer": "past events",
+      "why_ar": "التاريخ يخص أحداث الماضي."
+     },
+     {
+      "n": 4,
+      "answer": "numbers and shapes",
+      "why_ar": "الرياضيات تخص الأعداد والأشكال."
+     },
+     {
+      "n": 5,
+      "answer": "cooking",
+      "why_ar": "اقتصاد المنزل يخص الطبخ والبيت."
+     },
+     {
+      "n": 6,
+      "answer": "coding and programming",
+      "why_ar": "تقنية المعلومات تخص البرمجة والكمبيوتر."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص121 (1 Islam 2 weather and population 3 past events 4 numbers and shapes 5 cooking 6 coding and programming).",
+    "why_ar": "المطلوب: توصّل المادة بالكلمات اللي تخصها. الطريقة: cooking لاقتصاد المنزل، weather للجغرافيا، numbers للرياضيات."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "70",
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Write short answers to these questions. 1 What is your best subject at school? 2 What other subjects are you good at? 3 What subjects are you bad at?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: My best subject is English.",
+      "why_ar": "سؤال على روحك: سمّي مادتك المفضّلة وعلاش. هذا مثال.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: I am good at mathematics and science.",
+      "why_ar": "جواب شخصي: المواد اللي تشاطر فيها مليح.",
+      "answer_type": "example"
+     },
+     {
+      "n": 3,
+      "answer": "Example: I am bad at geography.",
+      "why_ar": "جواب شخصي: المادة اللي تلقى فيها صعوبة.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين حرّ شخصي؛ كتاب المعلّم ص122 يقول يكتبو قائمة ويستعملوها في الأسئلة.",
+    "why_ar": "المطلوب: تجاوب على أسئلة على روحك. الطريقة: سمّي المادة وتعلّل، وهذا مثال."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "70",
+    "lesson_code": "6.5",
+    "audio_needed": false,
+    "instruction": "Make your own timetable in English. Use a piece of paper. If you do not know the names of some subjects, use a dictionary or ask your teacher.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Sunday: English 8.00, Arabic 8.45, mathematics 9.30, break 10.15, science 10.30, geography 11.15, lunch 12.00, Islamic studies 12.45.",
+      "why_ar": "تمرين حرّ: تكتب جدولك بالإنجليزي، كل يوم ومواده وساعاته، زي الجدول في ص74.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "نشاط حرّ بلا جواب مطبوع (كتاب المعلّم ص122)؛ يمكن يكمّلو في البيت.",
+    "why_ar": "المطلوب: تكتب جدولك بالإنجليزي. الطريقة: كل يوم ومواده وساعاته، زي الجدول في ص74."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u6-l5-img1",
+    "path": "prep3/u6/images/prep3-u6-l5-img1.jpg",
+    "caption_ar": "صفحة 74 كاملة من كتاب الحصة: جدول الحصص 2nd Intermediate، تمرين السماع 40، وأسئلة الأزواج",
+    "w": 800,
+    "h": 1070,
+    "bytes": 95223
+   },
+   {
+    "id": "prep3-u6-l5-img2",
+    "path": "prep3/u6/images/prep3-u6-l5-img2.jpg",
+    "caption_ar": "صفحة 68 من كتاب الواجب: تمرين A — سبع صور وسبع مواد",
+    "w": 800,
+    "h": 1070,
+    "bytes": 93243
+   },
+   {
+    "id": "prep3-u6-l5-img3",
+    "path": "prep3/u6/images/prep3-u6-l5-img3.jpg",
+    "caption_ar": "صفحة 69 من كتاب الواجب: تمرين B (المقطع القوي)، C (أسئلة على الجدول)، وD (كلمات ومصطلحات)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 65145
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "74",
+   "note_ar": "النص المقروء هو جدول الحصص المطبوع في ص74 مع ملاحظات أسفلو (IT، Maths، PE، RE).",
+   "method_ar": "mp3 للسماع 40 (سبعة تلاميذ يحكيو على أيامهم)، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Timetable - 2nd Intermediate. Monday: English 8.30, Maths 9.15, Break 10.00, Geography 10.15, PE 11.00, RE 11.45, Lunch 12.30, Art 1.45, End of day 3.15.",
+    "Tuesday: History 8.30, Science 9.15, Break, Music 10.15, English 11.00, Maths 11.45, Lunch, French 1.45, Geography 2.30.",
+    "Wednesday: Maths 8.30, English 9.15, Break, Science 10.15, IT 11.00, Lunch, Sport 1.45.",
+    "Thursday: RE 8.30, French 9.15, Break, English 10.15, Maths 11.00, History 11.45, Lunch, Home Economics 1.45.",
+    "Friday: History 8.30, Maths 9.15, Break, Geography 10.15, English 11.00, French 11.45, Lunch, RE 1.45, Science 2.30.",
+    "IT = Information Technology; Maths = Mathematics; PE = Physical Education; RE = Religious Education."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "When does the school day finish?",
+    "options": [
+     "3.15",
+     "2.30",
+     "1.45"
+    ],
+    "answer": "3.15",
+    "why_ar": "آخر سطر في الجدول: End of day 3.15 (ص74)."
+   },
+   {
+    "q_en": "How long is the lunch break?",
+    "options": [
+     "from 12.30 to 1.45",
+     "from 10.00 to 10.15",
+     "from 12.00 to 12.30"
+    ],
+    "answer": "from 12.30 to 1.45",
+    "why_ar": "Lunch 12.30 والحصة اللي بعدها 1.45 (ص74)."
+   },
+   {
+    "q_en": "Which day has sport in the afternoon?",
+    "options": [
+     "Wednesday",
+     "Monday",
+     "Friday"
+    ],
+    "answer": "Wednesday",
+    "why_ar": "الأربعاء 1.45 Sport (ص74)."
+   },
+   {
+    "q_en": "What does PE mean?",
+    "options": [
+     "Physical Education",
+     "Practical English",
+     "Primary Education"
+    ],
+    "answer": "Physical Education",
+    "why_ar": "مكتوب تحت الجدول في ص74."
+   },
+   {
+    "q_en": "What do they have on Thursday at a quarter to two?",
+    "options": [
+     "Home Economics",
+     "Sport",
+     "Art"
+    ],
+    "answer": "Home Economics",
+    "why_ar": "الخميس 1.45 في الجدول مكتوب Home Economics (ص74)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "السماع 40 ما سمعناهش؛ النصّ مطبوع في كتاب المعلّم ص120.",
+    "تمارين A (كتاب الحصة) وE وF (واجب) حرّة؛ الأمثلة من الكاتب.",
+    "كتاب المعلّم ص121 يقول سبع حصص يوم الاتنين، والجدول المطبوع ص74 يبيّن ست حصص يوم الاتنين وسبع يوم الثلاثاء. اعتمدنا الجدول المطبوع."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من الجدول ومن السماع 40.",
+   "أمثلة المفردات من الجدول ومن تعليقات أسفلو.",
+   "قواعد الوقت وon + النهار من فقاعات الكلام في ص74."
+  ]
+ }
+}

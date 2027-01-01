@@ -1,0 +1,588 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.8 (Bob and Bashir – The Basketball) مع Round up الوحدة. المصدر: كتاب الحصة ص78–79، كتاب الواجب ص75–76، ومفتاح كتاب المعلّم ص127–128 مع السماع 41. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u6",
+  "order": 6,
+  "title_en": "Jobs and Professions",
+  "title_ar": "الوظائف والمهن",
+  "course_book_pages": [
+   68,
+   79
+  ],
+  "workbook_pages": [
+   63,
+   76
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u6-l8",
+  "order": 8,
+  "code": "6.8",
+  "title_en": "Bob and Bashir – The Basketball",
+  "title_ar": "بوب وبشير — كرة السلّة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "78-79",
+    "pdf_page": "79-80"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "75-76",
+    "pdf_page": "76-77"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الحكاية في ص78، وRound up الوحدة في ص79، والواجب ص75–76. السماع 41 في كتاب المعلّم ص128."
+  },
+  "objectives_ar": [
+   "يقرا ويسمع حكاية بوب وبشير ويتفهّمها",
+   "يجاوب على أسئلة على الحكاية ويشرح النكتة",
+   "يعمّر ورقة معلومات على الحكاية (العنوان، الشخصيات، الموضوع، الرأي، كلمات جديدة)",
+   "يطابق كلمات بمعانيها ويجيب عكسها",
+   "يطلّع الكلمة الغريبة من مجموعة",
+   "يكتب الاختصارات كاملة (Dr، IT، maths، exam، PE)",
+   "يعاود على مكتسبات الوحدة كلها في Round up"
+  ],
+  "vocabulary": [
+   {
+    "en": "clinic",
+    "ar_ly": "عيادة",
+    "ipa": "/ˈklɪnɪk/",
+    "example": "I was in the clinic for the ant bites.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "embarrassed",
+    "ar_ly": "مكسوف / محرج",
+    "ipa": "/ɪmˈbærəst/",
+    "example": "He was a bit embarrassed.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "entomologist",
+    "ar_ly": "عالم حشرات",
+    "ipa": "/ˌentəˈmɒlədʒɪst/",
+    "example": "Bob wants to be an entomologist!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "insect",
+    "ar_ly": "حشرة",
+    "ipa": "/ˈɪnsekt/",
+    "example": "But don't mention insects!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "court",
+    "ar_ly": "ملعب رياضي، ملعب كرة السلّة",
+    "ipa": "/kɔːt/",
+    "example": "There were lots of people playing basketball on the public courts.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "trainers",
+    "ar_ly": "صباط رياضي",
+    "ipa": "/ˈtreɪnəz/",
+    "example": "I wish I had my trainers.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "duck",
+    "ar_ly": "يتفادى، ينحّي راسو",
+    "ipa": "/dʌk/",
+    "example": "Bashir ducked. I didn't.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "nurse",
+    "ar_ly": "ممرّض/ممرّضة",
+    "ipa": "/nɜːs/",
+    "example": "'It's going to hurt for a few days,' said the nurse.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "camp",
+    "ar_ly": "مخيّم",
+    "ipa": "/kæmp/",
+    "example": "We have two hours before our bus leaves for the camp.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "mention",
+    "ar_ly": "يذكر، يجيب سيرة",
+    "ipa": "/ˈmenʃn/",
+    "example": "I did not mention the insects.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الحكاية في الماضي",
+    "explain_ar": "said, was, were waiting, suggested, got, were playing, laughed, hit. الأفعال كلها في الماضي لأن الحكاية صارت."
+   },
+   {
+    "point": "الكلام المنقول بعلامات التنصيص",
+    "explain_ar": "'Let's go to Southport park,' Paul suggested. الكلام المباشر بين علامتين ' '، والفعل بعدو (suggested / said / laughed) في الماضي."
+   },
+   {
+    "point": "be going to في الحكاية",
+    "explain_ar": "It's going to hurt. I'm going to be a doctor. You're going to fail the exam. نفس القاعدة اللي تعلّمناها: خطّة ولا حاجة متأكّدة."
+   },
+   {
+    "point": "duck وembarrassed",
+    "explain_ar": "duck = تنحّي راسك بسرعة باش حاجة ما تصيبكش. embarrassed = متكسّف/محروج شويّة."
+   },
+   {
+    "point": "الاختصارات",
+    "explain_ar": "Dr = Doctor، IT = information technology، maths = mathematics، exam = examination، PE = physical education. الاختصار يتكتب بلا نقطة في الإنجليزي البريطاني."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I was in the clinic for the ant bites.",
+    "ar_ly": "كنت في العيادة على ضربات النمل.",
+    "label_ar": "بداية الحكاية"
+   },
+   {
+    "en": "We have two hours before our bus leaves for the camp.",
+    "ar_ly": "عندنا ساعتين قبل ما يمشي باص المخيّم.",
+    "label_ar": "بول"
+   },
+   {
+    "en": "I wish I had my trainers.",
+    "ar_ly": "نتمنّى لو كان عندي صباطي الرياضي.",
+    "label_ar": "بشير"
+   },
+   {
+    "en": "He was a bit embarrassed.",
+    "ar_ly": "كان متكسّف شويّة.",
+    "label_ar": "بشير"
+   },
+   {
+    "en": "When I'm older, I'm going to be a doctor.",
+    "ar_ly": "لما نكبّر، ح نولّي طبيب.",
+    "label_ar": "بول"
+   },
+   {
+    "en": "Bob wants to be an entomologist!",
+    "ar_ly": "بوب يحبّ يولّي عالم حشرات!",
+    "label_ar": "نكتة بشير"
+   },
+   {
+    "en": "Suddenly a basketball flew through the air.",
+    "ar_ly": "فجأة طلعت كرة سلّة في الهوا.",
+    "label_ar": "الكرة"
+   },
+   {
+    "en": "It hit me on the nose.",
+    "ar_ly": "ضربتني في منخاري.",
+    "label_ar": "بوب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "78",
+    "audio_needed": true,
+    "instruction": "Listen 41 and read the story then answer the questions. 1 Where are the basketball courts? 2 What does Bashir not have? 3 What is Bashir's joke? Why is it funny?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "In Southport park.",
+      "why_ar": "«Let's go to Southport park»: المكان هو حديقة ساوثبورت."
+     },
+     {
+      "n": 2,
+      "answer": "His trainers.",
+      "why_ar": "«I wish I had my trainers»: يتمنّى يكون عندو حذاء الرياضة (trainers)."
+     },
+     {
+      "n": 3,
+      "answer": "Bashir's joke is that Bob wants to be an entomologist (a person who studies insects). This is funny because Bob has been bitten by ants and doesn't want anyone to even mention insects.",
+      "why_ar": "نكتة بشير: بوب يبي يكون entomologist، وهو اللي يدرس الحشرات، وبشير يضحك عليه لأنه يحب الكورة بس."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص128، والنصّ الكامل للسماع 41 هو الحكاية نفسها في ص78.",
+    "why_ar": "المطلوب: تسمع وتقرا الحكاية وتجاوب. الطريقة: نقرا السؤال ونقلّبو على الجملة في الحكاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "78",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to F on pages 75 and 76 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to F on pages 75 and 76.",
+      "why_ar": "إحالة على تمارين الواجب — الحلول تحت في workbook_answers."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص75 و76."
+   },
+   {
+    "exercise": "A",
+    "printed_page": "79",
+    "label_ar": "Round up الوحدة",
+    "audio_needed": false,
+    "instruction": "Round up. Here are some of the things you practised in Unit 6. Discuss each item with a partner. Take it in turns to give another example. Now you can: say what jobs people do / talk about school subjects / describe future events and plans that are certain / and you can: play guessing games, use pictures to tell a story, compare an English school timetable with your own, practise scanning, talk and write about your career plans.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: He's a mechanic. / He's an architect. / She's a nurse.",
+      "why_ar": "البند الأول: توصّف خدمة بجملة: He's a mechanic. / She's a nurse. كل جملة فيها a + اسم الخدمة.",
+      "answer_type": "example"
+     },
+     {
+      "n": 2,
+      "answer": "Example: My favourite school subjects are history and IT. I'm good at geography and English. I'm bad at mathematics.",
+      "why_ar": "البند الثاني: تحكي على موادك المفضّلة: My favourite school subjects are history and IT. I'm good at...",
+      "answer_type": "example"
+     },
+     {
+      "n": 3,
+      "answer": "Example: When I finish school, I'm going to be a nurse. / When I finish school, I'm going to go to college. / You've done no work. You're going to fail the exam. / It's going to rain soon.",
+      "why_ar": "البند الثالث: تتكلّم على المستقبل بـbe going to: When I finish school, I'm going to be a nurse.",
+      "answer_type": "example"
+     },
+     {
+      "n": 4,
+      "answer": "Example: Play a guessing game with a partner: think of a job and let your partner ask five questions.",
+      "why_ar": "قائمة «and you can»: العب لعبة التخمين مع صاحبك، وفيه تدرّب على الوصف والسؤال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "Round up ص79 فيه بنود للنقاش بلا جواب مطبوع؛ الأمثلة من الكتاب نفسه، وكتاب المعلّم ص128 يقول التلاميذ يزيدو أمثلة على روحهم.",
+    "why_ar": "التمرين مراجعة الوحدة: وصف المهن، المواد، والمستقبل. المطلوب مثال على كل بند."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "75",
+    "lesson_code": "6.8",
+    "audio_needed": false,
+    "instruction": "Read the story on page 78 of your Course Book and complete the information sheet below. 1 Title 2 Characters 3 What is it about? 4 Why I liked/didn't like the story 5 New words",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Bob and Bashir – The Basketball",
+      "why_ar": "العنوان مطبوع فوق الحكاية في ص78: Bob and Bashir – The Basketball."
+     },
+     {
+      "n": 2,
+      "answer": "Bob, Bashir, Paul",
+      "why_ar": "الشخصيات الثلاثة: بوب، بشير، وبول."
+     },
+     {
+      "n": 3,
+      "answer": "The story is about when Bob, Bashir and Paul go to the basketball courts in Southport. Bob gets hit on the nose by a basketball.",
+      "why_ar": "الملخّص: الثلاثة مشاو لملاعب السلة، وبوب خذا الكورة في وجّهو، وبشير ضحك عليه.",
+      "answer_type": "example"
+     },
+     {
+      "n": 4,
+      "answer": "Example: I liked the story because Bashir's joke is very clever!",
+      "why_ar": "رأي شخصي: المهم تقول علاش، وهذا مثال.",
+      "answer_type": "example"
+     },
+     {
+      "n": 5,
+      "answer": "court, embarrassed, entomologist",
+      "why_ar": "الكلمات الجديدة: court, embarrassed, entomologist."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الممكنة مطبوعة في كتاب المعلّم ص128 (Possible answers)؛ البند 4 رأي شخصي.",
+    "why_ar": "المطلوب: تعبّي ورقة معلومات على الحكاية. الطريقة: العنوان، الشخصيات، الملخّص، رأيك، والكلمات الجديدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "75",
+    "lesson_code": "6.8",
+    "audio_needed": false,
+    "instruction": "Read the definitions and match them to the words below. a move to avoid something b shoes to play sport in c shy about something / 1 trainers 2 embarrassed 3 duck",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "b",
+      "why_ar": "trainers هي حذاء الرياضة، والدليل shoes to play sport."
+     },
+     {
+      "n": 2,
+      "answer": "c",
+      "why_ar": "embarrassed تعني مكسوف ومحرج، والدليل shy about something."
+     },
+     {
+      "n": 3,
+      "answer": "a",
+      "why_ar": "duck تعني تتنحّى بسرعة باش ما يضربكش حاجة، وهي حركة الجسم."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص128: 1 b 2 c 3 a.",
+    "why_ar": "المطلوب: توصّل التعريف بالكلمة. الطريقة: اقرا التعريف وقلّب على الكلمة اللي فيها نفس المعنى."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "75",
+    "lesson_code": "6.8",
+    "audio_needed": false,
+    "instruction": "Write the opposite of these words. 1 lose to ____ 2 lazy ____ 3 polite ____ 4 pass ____ 5 break ____",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "beat",
+      "why_ar": "عكس lose to هو beat: خسر من ضد غلب."
+     },
+     {
+      "n": 2,
+      "answer": "hard-working",
+      "why_ar": "عكس lazy هو hard-working: كسول ضد مجتهد."
+     },
+     {
+      "n": 3,
+      "answer": "impolite/rude",
+      "why_ar": "عكس polite هو impolite ولا rude: مؤدّب ضد قليل الأدب."
+     },
+     {
+      "n": 4,
+      "answer": "fail",
+      "why_ar": "عكس pass هو fail: نجح ضد فشل."
+     },
+     {
+      "n": 5,
+      "answer": "repair",
+      "why_ar": "عكس break هو repair: خرّب ضد صلّح."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص128: 1 beat 2 hard-working 3 impolite/rude 4 fail 5 repair.",
+    "why_ar": "المطلوب: تكتب عكس الكلمات. الطريقة: lose to/beat، lazy/hard-working، polite/rude، pass/fail، break/repair."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "76",
+    "lesson_code": "6.8",
+    "audio_needed": false,
+    "instruction": "Find the odd one out. Circle the word. 1 burn put out teach 2 pilot mechanic bus driver 3 green patient kind 4 university college office 5 equipment uniform trousers 6 science driving history",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "teach",
+      "why_ar": "teach هي الغريبة، لأن burn وput out يخصّو النار، وteach ما تخصّهاش."
+     },
+     {
+      "n": 2,
+      "answer": "mechanic",
+      "why_ar": "mechanic هي الغريبة، لأن pilot وbus driver يسوقو ويطيرو، والميكانيكي يصلّح."
+     },
+     {
+      "n": 3,
+      "answer": "green",
+      "why_ar": "green هي الغريبة، لأن patient وkind صفات شخص، وgreen لون."
+     },
+     {
+      "n": 4,
+      "answer": "office",
+      "why_ar": "office هي الغريبة، لأن university وcollege أماكن قراية."
+     },
+     {
+      "n": 5,
+      "answer": "equipment",
+      "why_ar": "equipment هي الغريبة، لأن uniform وtrousers حوايج نلبسوها."
+     },
+     {
+      "n": 6,
+      "answer": "driving",
+      "why_ar": "driving هي الغريبة، لأن science وhistory مواد قراية، وdriving مهارة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص128: 1 teach 2 mechanic 3 green 4 office 5 equipment 6 driving.",
+    "why_ar": "المطلوب: تلقى الكلمة الغريبة. الطريقة: ثلاث كلمات تخص مجموعة وحدة، والرابعة من مجموعة ثانية."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "76",
+    "lesson_code": "6.8",
+    "audio_needed": false,
+    "instruction": "Talk about your answers. Does your partner agree?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I think the odd one out in number 1 is 'teach' because 'burn' and 'put out' are about fire. Do you agree?",
+      "why_ar": "نشاط حرّ: تقول أي كلمة شفتها غريبة وعلاش، وتشوف صاحبك موافق ولا لا. هذا مثال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين حرّ بلا جواب مطبوع (كتاب المعلّم ص128).",
+    "why_ar": "المطلوب: تناقش جوابك مع صاحبك. الطريقة: تقول الكلمة الغريبة وعلاش، وتسمع رأيو."
+   },
+   {
+    "exercise": "F",
+    "printed_page": "76",
+    "lesson_code": "6.8",
+    "audio_needed": false,
+    "instruction": "Write these abbreviations in full. 1 Dr 2 IT 3 maths 4 exam 5 PE",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Doctor",
+      "why_ar": "Dr = Doctor، اختصار الطبيب."
+     },
+     {
+      "n": 2,
+      "answer": "information technology",
+      "why_ar": "IT = information technology، تقنية المعلومات."
+     },
+     {
+      "n": 3,
+      "answer": "mathematics",
+      "why_ar": "maths = mathematics، الرياضيات."
+     },
+     {
+      "n": 4,
+      "answer": "examination",
+      "why_ar": "exam = examination، الامتحان."
+     },
+     {
+      "n": 5,
+      "answer": "physical education",
+      "why_ar": "PE = physical education، حصة الرياضة."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص128 (1 Doctor 2 information technology 3 mathematics 4 examination 5 physical education).",
+    "why_ar": "المطلوب: تفتح الاختصارات. الطريقة: Dr=Doctor، IT=information technology، maths=mathematics، exam=examination، PE=physical education."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u6-l8-img1",
+    "path": "prep3/u6/images/prep3-u6-l8-img1.jpg",
+    "caption_ar": "صفحة 78 كاملة من كتاب الحصة: حكاية بوب وبشير مع الصورة وثلاثة أسئلة",
+    "w": 800,
+    "h": 1070,
+    "bytes": 120066
+   },
+   {
+    "id": "prep3-u6-l8-img2",
+    "path": "prep3/u6/images/prep3-u6-l8-img2.jpg",
+    "caption_ar": "صفحة 79 من كتاب الحصة: Round up الوحدة 6 — بند «Now you can» و«and you can»",
+    "w": 800,
+    "h": 1070,
+    "bytes": 72281
+   },
+   {
+    "id": "prep3-u6-l8-img3",
+    "path": "prep3/u6/images/prep3-u6-l8-img3.jpg",
+    "caption_ar": "صفحة 75 من كتاب الواجب: ورقة المعلومات (تمرين A)، تمرين B (المعاني)، وC (العكس)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 55934
+   },
+   {
+    "id": "prep3-u6-l8-img4",
+    "path": "prep3/u6/images/prep3-u6-l8-img4.jpg",
+    "caption_ar": "صفحة 76 من كتاب الواجب: تمرين D (الكلمة الغريبة)، E (ناقش)، وF (الاختصارات)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 36413
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "78",
+   "note_ar": "الحكاية مطبوعة كاملة في ص78، والسماع 41 هو نفس الحكاية مقروءة بصوت عالي.",
+   "method_ar": "mp3 للحكاية (السماع 41)، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "'It's going to hurt for a few days,' said the nurse. I was in the clinic for the ant bites. 'Try to think about something else.'",
+    "Bashir and Paul were waiting for me. 'Let's go to Southport park,' Paul suggested. 'We have two hours before our bus leaves for the camp.'",
+    "'OK,' I said. 'But don't mention insects!'",
+    "When we got to the park, there were lots of people playing basketball on the public courts.",
+    "'I wish I had my trainers,' Bashir said. 'I want to practise!'",
+    "'You're sport-crazy, Bashir,' said Paul, laughing. 'Do you ever think about anything else?'",
+    "Bashir laughed, too. He was a bit embarrassed. 'Sorry,' he said. 'I love basketball. I want to be a basketball player.'",
+    "'I thought so!' said Paul. 'When I'm older, I'm going to be a doctor.'",
+    "'A doctor?' I said. 'Really? You'll have to study for such a long time!'",
+    "'I don't mind. I enjoy studying,' said Paul. 'What about you, Bob? What are you going to be?'",
+    "'Bob wants to be an entomologist!' laughed Bashir.",
+    "'Very funny,' I said.",
+    "Suddenly a basketball flew through the air. Bashir ducked. I didn't. It hit me on the nose.",
+    "'Ouch!' I said. 'Why me? Why do these things always happen to me?'",
+    "Bashir and Paul didn't say anything. They just laughed.",
+    "*An entomologist is a person who studies insects."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Where does the story happen?",
+    "options": [
+     "Southport park",
+     "the clinic",
+     "the camp"
+    ],
+    "answer": "Southport park",
+    "why_ar": "«Let's go to Southport park» و«public courts» (ص78)."
+   },
+   {
+    "q_en": "What was Bob's problem at the start?",
+    "options": [
+     "ant bites",
+     "a broken arm",
+     "a cold"
+    ],
+    "answer": "ant bites",
+    "why_ar": "«I was in the clinic for the ant bites» (ص78)."
+   },
+   {
+    "q_en": "Who wants to be a doctor?",
+    "options": [
+     "Paul",
+     "Bashir",
+     "Bob"
+    ],
+    "answer": "Paul",
+    "why_ar": "«When I'm older, I'm going to be a doctor» — بول (ص78)."
+   },
+   {
+    "q_en": "What is an entomologist?",
+    "options": [
+     "a person who studies insects",
+     "a basketball player",
+     "a doctor"
+    ],
+    "answer": "a person who studies insects",
+    "why_ar": "النجمة تحت الحكاية في ص78."
+   },
+   {
+    "q_en": "The opposite of 'polite' is:",
+    "options": [
+     "impolite",
+     "kind",
+     "patient"
+    ],
+    "answer": "impolite",
+    "why_ar": "تمرين C في واجب ص75 (كتاب المعلّم ص128)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "السماع 41 ما سمعناهش؛ الحكاية نفسها مطبوعة في ص78.",
+    "تمرين WB A بند 4 رأي شخصي، والأجوبة في كتاب المعلّم ص128 «Possible answers».",
+    "Round up ص79 بنود نقاش بلا أجوبة مطبوعة؛ الأمثلة من الكتاب."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من الحكاية ومن Round up ص79.",
+   "أمثلة المفردات من جُمل الحكاية بالحرف.",
+   "شرح الكلام المنقول والاختصارات من الحكاية ومن تمرين F."
+  ]
+ }
+}

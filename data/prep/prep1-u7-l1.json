@@ -1,0 +1,311 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 7 — الدرس 7.1 (He played football.). المصدر: كتاب الحصة ص53، وكتاب الواجب ص50. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u7",
+  "order": 7,
+  "title_en": "Past and present",
+  "title_ar": "الماضي والحاضر",
+  "course_book_pages": [
+   53,
+   60
+  ],
+  "workbook_pages": [
+   50,
+   57
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u7-l1",
+  "order": 1,
+  "code": "7.1",
+  "title_en": "He played football.",
+  "title_ar": "الماضي البسيط — شنو عملو الناس",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 53,
+    "pdf_page": 55
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 50,
+    "pdf_page": 50
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا الساعة ويقول الوقت",
+   "يستعمل الماضي البسيط للأفعال المنتظمة: played, watched, listened, visited, phoned, prayed",
+   "يربط كل يوم بنشاطه من الجدول: This morning / Yesterday afternoon / Last Saturday",
+   "يسأل What did … do? ويجاوب He played football."
+  ],
+  "vocabulary": [
+   {
+    "en": "this morning",
+    "ar_ly": "صباح اليوم",
+    "ipa": "/ðɪs ˈmɔːnɪŋ/",
+    "example": "This morning, Hasan played football.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "yesterday",
+    "ar_ly": "البارح",
+    "ipa": "/ˈjestədeɪ/",
+    "example": "Yesterday afternoon, they watched TV.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "last Saturday",
+    "ar_ly": "السبت اللي فات",
+    "ipa": "/lɑːst ˈsætədeɪ/",
+    "example": "Last Saturday, Aisha listened to the radio.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "played",
+    "ar_ly": "لعب",
+    "ipa": "/pleɪd/",
+    "example": "Hasan played football.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "watched",
+    "ar_ly": "شاف",
+    "ipa": "/wɒtʃt/",
+    "example": "They watched TV.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "listened",
+    "ar_ly": "سمع",
+    "ipa": "/ˈlɪsənd/",
+    "example": "She listened to the radio.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "visited",
+    "ar_ly": "زار",
+    "ipa": "/ˈvɪzɪtɪd/",
+    "example": "Fatima visited a friend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "phoned",
+    "ar_ly": "تلفن لـ",
+    "ipa": "/fəʊnd/",
+    "example": "Ali phoned Omar.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "prayed",
+    "ar_ly": "صلّى",
+    "ipa": "/preɪd/",
+    "example": "He prayed at the mosque.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط المنتظم",
+    "explain_ar": "الفعل + ed: play → played، watch → watched، listen → listened، visit → visited، phone → phoned، pray → prayed."
+   },
+   {
+    "point": "كلمات الماضي",
+    "explain_ar": "this morning، yesterday، last Saturday، last Monday، on Tuesday evening، last Friday — كلهم يأشرو على وقت خلاص فات."
+   },
+   {
+    "point": "السؤال بـ did",
+    "explain_ar": "What did Hasan do yesterday afternoon? — He played football. بعد did الفعل يرجع بلا ed."
+   },
+   {
+    "point": "الساعة",
+    "explain_ar": "What time is it? — It's two o'clock / ten past two."
+   }
+  ],
+  "explain": [
+   {
+    "en": "This morning, Hasan played football. / Yesterday afternoon, Mustafa and Khaled watched TV.",
+    "ar_ly": "صباح اليوم حسن لعب كورة. / البارح بعد الظهر مصطفى وخالد شافو التلفزة.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص53)"
+   },
+   {
+    "en": "Last Saturday, Aisha listened to the radio. / Last Monday, Fatima visited a friend.",
+    "ar_ly": "السبت اللي فات عائشة سمعت الراديو. / الاثنين اللي فات فاطمة زارت صاحبتها.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص53)"
+   },
+   {
+    "en": "On Tuesday evening, Ali phoned Omar. / Last Friday, Ali's father prayed at the mosque.",
+    "ar_ly": "الثلاثا في الليل علي تلفن لعمر. / الجمعة اللي فاتت بو علي صلّى في الجامع.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص53)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 53,
+    "instruction": "What time is it?",
+    "answers_ar": "الساعة في الرسمة: العقرب الطويل على 9 والقصير على 3 (رسمة مبسّطة). الأرجح 3:45 (quarter to four)، والقراءة الثانية المحتملة 9:15 — تخمين محتمل. والجدول: 5 أيام بصور (الجمعة → الثلاثا)، والجمعة والسبت الجايين فاضيين رمادي.",
+    "why_ar": "نقرا الساعة: العقرب الطويل على 9 والقصير على 3، فالأرجح 3:45 (quarter to four). علاش؟ لأن الطويل هو الدقايق والقصير هو الساعات. والجدول يوري أيام الأسبوع، والجمعة والسبت الجايين فاضيين.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 53,
+    "instruction": "Listen and read. Say what day it is today.",
+    "answers_ar": "اليوم = Thursday. التوصيل: 1 This morning, Hasan played football (الخميس) · 2 Yesterday afternoon, Mustafa and Khaled watched TV (الأربعا) · 3 Last Saturday, Aisha listened to the radio (السبت) · 4 Last Monday, Fatima visited a friend (الاثنين) · 5 On Tuesday evening, Ali phoned Omar (الثلاثا) · 6 Last Friday, Ali's father prayed at the mosque (الجمعة).",
+    "why_ar": "نربطو كل جملة باليوم من الجدول: This morning ← الخميس، Yesterday ← الأربعا، Last Saturday ← السبت. علاش هكي؟ لأن today = Thursday، وyesterday = الأربعا، وlast Saturday = السبت اللي فات.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 53,
+    "instruction": "Ask and answer questions about the pictures.",
+    "answers_ar": "نموذج: What did Hasan do yesterday afternoon? — He played football. / What did Aisha do last Saturday? — She listened to the radio. / What did Fatima do last Monday? — She visited a friend.",
+    "why_ar": "نسألو بالماضي: What did Hasan do yesterday afternoon? — He played football. علاش did؟ لأن السؤال في الماضي يحتاج did، والفعل يرجع مجرد بعدها."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 53,
+    "instruction": "Talk about the week with a partner.",
+    "answers_ar": "حوار حر: What did Aisha do last Saturday? — She listened to the radio. / What did Ali's father do last Friday? — He prayed at the mosque.",
+    "audio_needed": false,
+    "why_ar": "نفس الأسئلة في حوار: What did Aisha do last Saturday? — She listened to the radio. علاش played وlistened بـ ed؟ لأن الأفعال المنتظمة تاخذ ed في الماضي."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 50,
+    "lesson_code": "7.1",
+    "instruction": "Listen to Fatima and tick.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والحل يحتاج التسجيل الأصلي — ما نخمّنوش. الجدول: telephone / radio / badminton × morning / afternoon / evening.",
+    "audio_needed": true,
+    "why_ar": "سماع: نسمع فاطمة ونعلّم في الجدول. علاش ما نخمّنوش؟ لأن الجواب في الصوت مش في الصفحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 50,
+    "lesson_code": "7.1",
+    "instruction": "Now write sentences. (In the morning, Fatima … / In the afternoon, she … / In the evening, she …)",
+    "answers_ar": "الجمل تتركّب من علامات تمرين A: In the morning, Fatima ___ . In the afternoon, she ___ . In the evening, she ___ . الأفعال من الجدول: phoned / listened to the radio / played badminton.",
+    "why_ar": "نكتبو الجمل من علامات A: In the morning, Fatima phoned. علاش نبداو بالوقت؟ لأن ترتيب الجملة: الوقت أول، وبعدها الفاعل، وبعدها الفعل في الماضي.",
+    "verify_note_ar": "ما انحلّش كامل لأن A سماع بلا صوت — الفعل ما نعرفوهش من غير التسجيل.",
+    "audio_needed": true
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u7-l1-img1",
+    "path": "prep1/u7/images/prep1-u7-l1-cb-a.jpg",
+    "caption_ar": "الساعة وجدول الأسبوع بالصور (كتاب الحصة ص53)",
+    "w": 800,
+    "h": 586,
+    "bytes": 56631
+   },
+   {
+    "id": "prep1-u7-l1-img2",
+    "path": "prep1/u7/images/prep1-u7-l1-cb-b.jpg",
+    "caption_ar": "الجمل الست بالوقت (كتاب الحصة ص53)",
+    "w": 800,
+    "h": 478,
+    "bytes": 42999
+   },
+   {
+    "id": "prep1-u7-l1-img3",
+    "path": "prep1/u7/images/prep1-u7-l1-cb-cd.jpg",
+    "caption_ar": "تمرين C و D — السؤال بـ did (كتاب الحصة ص53)",
+    "w": 800,
+    "h": 664,
+    "bytes": 57131
+   },
+   {
+    "id": "prep1-u7-l1-img4",
+    "path": "prep1/u7/images/prep1-u7-l1-wb-a.jpg",
+    "caption_ar": "تمرين A — جدول السماع (كتاب الواجب ص50)",
+    "w": 800,
+    "h": 422,
+    "bytes": 26155
+   },
+   {
+    "id": "prep1-u7-l1-img5",
+    "path": "prep1/u7/images/prep1-u7-l1-wb-b.jpg",
+    "caption_ar": "تمرين B — اكتب الجمل (كتاب الواجب ص50)",
+    "w": 800,
+    "h": 560,
+    "bytes": 34903
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Hasan ___ football this morning.",
+    "options": [
+     "played",
+     "plays",
+     "play"
+    ],
+    "answer": "played",
+    "why_ar": "this morning = وقت فات → ماضي."
+   },
+   {
+    "q_en": "___ did Aisha do last Saturday?",
+    "options": [
+     "What",
+     "Where",
+     "Who"
+    ],
+    "answer": "What",
+    "why_ar": "نسألو على النشاط بـ What."
+   },
+   {
+    "q_en": "last Saturday =",
+    "options": [
+     "السبت اللي فات",
+     "السبت الجاي",
+     "كل سبت"
+    ],
+    "answer": "السبت اللي فات",
+    "why_ar": "last = اللي فات."
+   },
+   {
+    "q_en": "listen → ___",
+    "options": [
+     "listened",
+     "listeneded",
+     "listening"
+    ],
+    "answer": "listened",
+    "why_ar": "فعل + ed."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "7.1 واجب A و B — سماع بلا صوت رسمي، ما انحلّوش كامل.",
+    "7.1 CB B معلّم audio_needed رغم إن الجمل مطبوعة.",
+    "7.1 CB A — ساعة ص53: العقارب أفقيين على 9 و3 (رسمة مبسّطة)؛ الأرجح 3:45 والثانية 9:15 — ما انحسمتش من الصورة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص53 كصورة (1 يناير 2027).",
+   "workbook_answers — ص50؛ B مقيّد بتمرين السماع A."
+  ]
+ }
+}

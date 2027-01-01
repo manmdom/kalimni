@@ -1,0 +1,340 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.2 (In the café). المصدر: كتاب الحصة ص62، وكتاب الواجب ص58. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   64
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l2",
+  "order": 2,
+  "code": "8.2",
+  "title_en": "In the café",
+  "title_ar": "في المقهى — الطلب والأوعية",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 62,
+    "pdf_page": 64
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 58,
+    "pdf_page": 58
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي كلمات المقهى: menu, waiter, juice, coffee, tea, sandwich, biscuits, water",
+   "يستعمل أوعية الكمية: a cup of tea, a glass of juice, a bottle of water, a packet of biscuits",
+   "يركّب حوار طلب مع الويتر ويقول الطلب كامل: That's one apple juice, …",
+   "يفرّق بين small و big في القارورة"
+  ],
+  "vocabulary": [
+   {
+    "en": "café",
+    "ar_ly": "مقهى",
+    "ipa": "/ˈkæfeɪ/",
+    "example": "We went to a café.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "menu",
+    "ar_ly": "منيو / قائمة",
+    "ipa": "/ˈmenjuː/",
+    "example": "Look at the menu.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "waiter",
+    "ar_ly": "ويتر / خدّام",
+    "ipa": "/ˈweɪtə/",
+    "example": "The waiter came to our table.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "juice",
+    "ar_ly": "عصير",
+    "ipa": "/dʒuːs/",
+    "example": "A glass of apple juice, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coffee",
+    "ar_ly": "قهوة",
+    "ipa": "/ˈkɒfi/",
+    "example": "Khalid doesn't like coffee.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tea",
+    "ar_ly": "شاي",
+    "ipa": "/tiː/",
+    "example": "A cup of tea, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sandwich",
+    "ar_ly": "سندويش",
+    "ipa": "/ˈsænwɪdʒ/",
+    "example": "I had a cheese sandwich.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "biscuits",
+    "ar_ly": "بسكوت",
+    "ipa": "/ˈbɪskɪts/",
+    "example": "A packet of biscuits.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bottle",
+    "ar_ly": "قارورة",
+    "ipa": "/ˈbɒtl/",
+    "example": "A bottle of water.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "glass",
+    "ar_ly": "كاس",
+    "ipa": "/ɡlɑːs/",
+    "example": "Two glasses of juice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "packet",
+    "ar_ly": "باكت / علبة",
+    "ipa": "/ˈpækɪt/",
+    "example": "A packet of biscuits.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cup",
+    "ar_ly": "فنجان",
+    "ipa": "/kʌp/",
+    "example": "A cup of tea.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أسماء الأوعية",
+    "explain_ar": "a cup of tea، a glass of juice، a bottle of water، a packet of biscuits، a bowl of soup — الوعاء + of + اللي داخل فيه."
+   },
+   {
+    "point": "الجمع في الأوعية",
+    "explain_ar": "نعدّلو الوعاء مش المحتوى: two glasses of juice، three cups of tea."
+   },
+   {
+    "point": "small و big",
+    "explain_ar": "a small bottle of water / a big bottle of water — الصفة قبل الاسم."
+   },
+   {
+    "point": "طلبين في جملة",
+    "explain_ar": "Can I have a cup of tea and a sandwich, please?"
+   }
+  ],
+  "explain": [
+   {
+    "en": "A glass of apple juice, please. / Some coffee, please.",
+    "ar_ly": "كاس عصير تفاح، لو سمحت. / شوية قهوة، لو سمحت.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص62)"
+   },
+   {
+    "en": "No, you can't, Khalid. You don't like coffee.",
+    "ar_ly": "لا، ما تقدرش يا خالد. انت ما تحبّش القهوة.",
+    "label_ar": "من قصة الصور (ص62)"
+   },
+   {
+    "en": "A cup of tea and a sandwich. / A packet of biscuits.",
+    "ar_ly": "فنجان شاي وسندويش. / باكت بسكوت.",
+    "label_ar": "صندوق Look! (ص62)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 62,
+    "instruction": "Look at the menu. Say the words.",
+    "answers_ar": "كلمات المنيو في الرسمة: tea، coffee، apple juice، orange juice، water، sandwiches، biscuits، cake.",
+    "why_ar": "كلمات المنيو: tea، coffee، juice، water، sandwiches، biscuits، cake. علاش نتعلموهم؟ لأننا نحتاجوهم في الطلب بعد شوية.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 62,
+    "instruction": "Look at the pictures. What happens?",
+    "answers_ar": "قصة الصور: 1 طلب كاس عصير تفاح · 2 خالد طلب قهوة فقالولو No, you can't. You don't like coffee. · 3 قارورة ماء صغيرة وقارورة كبيرة · 4 فنجان شاي وسندويش · 5 باكت بسكوت.",
+    "why_ar": "نقرا القصة من الصور: طلب عصير، وبعدها قهوة وقالولو No, you can't. You don't like coffee. علاش الرفض؟ لأن الأب يعرف إن الولد ما يحبش القهوة — والرفض دايماً بسببه.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 62,
+    "instruction": "What does the waiter say?",
+    "answers_ar": "الويتر يعدّ الطلب: That's one apple juice, … ونكملو بقية الطلب بنفس الطريقة.",
+    "why_ar": "الويتر يعدّ الطلب: That's one apple juice… علاش يعدّ؟ لأن الطلب فيه حوايج هلبا، والعدّ يتأكد إن كل حاجة انكتبت.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "D",
+    "printed_page": 62,
+    "instruction": "Ask for things.",
+    "answers_ar": "تدريب حرّ: Can I have a cup of tea, please? / Can I have a packet of biscuits, please?",
+    "why_ar": "الطلب: Can I have a cup of tea? / a packet of biscuits. علاش a cup وa packet؟ لأن المشروب والباكت يتحسبو بالوحدة، مو بالكمية.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 58,
+    "lesson_code": "8.2",
+    "instruction": "Match the words and the pictures.",
+    "answers_ar": "1 tea · 2 water · 3 sandwich · 4 coffee · 5 biscuits.",
+    "why_ar": "نوصّلو الكلمات بالصور: tea، water، sandwich، coffee، biscuits. علاش؟ لأن كل صورة توري حاجة، والكلمة هي اسمها.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 58,
+    "lesson_code": "8.2",
+    "instruction": "Complete.",
+    "answers_ar": "a cup of tea · a packet of biscuits · a glass of juice · a bottle of water.",
+    "why_ar": "نكمّلو: a cup of tea، a packet of biscuits، a glass of juice، a bottle of water. علاش كل واحدة بكلمة مختلفة؟ لأن كل حاجة تتحسب بحاجتها: cup للشاي، glass للعصير، bottle للماء.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 58,
+    "lesson_code": "8.2",
+    "instruction": "Write a, some or a number.",
+    "answers_ar": "a tea · a coffee · some cheese · some biscuits · some bread · a cake · some sandwiches · some rice · a tomato.",
+    "why_ar": "نكتبو a ولا some ولا رقم: a tea، some cheese، some biscuits. علاش؟ لأن a للمفرد المعدود، وsome للجمع وغير المعدود.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l2-img1",
+    "path": "prep1/u8/images/prep1-u8-l2-cb-a.jpg",
+    "caption_ar": "تمرين A — كلمات المنيو (كتاب الحصة ص62)",
+    "w": 800,
+    "h": 361,
+    "bytes": 34484
+   },
+   {
+    "id": "prep1-u8-l2-img2",
+    "path": "prep1/u8/images/prep1-u8-l2-cb-b.jpg",
+    "caption_ar": "تمرين B — قصة الصور في المقهى (كتاب الحصة ص62)",
+    "w": 800,
+    "h": 824,
+    "bytes": 126927
+   },
+   {
+    "id": "prep1-u8-l2-img3",
+    "path": "prep1/u8/images/prep1-u8-l2-cb-cd.jpg",
+    "caption_ar": "تمرين C و D — كلام الويتر وطلب الأشياء (كتاب الحصة ص62)",
+    "w": 800,
+    "h": 540,
+    "bytes": 76498
+   },
+   {
+    "id": "prep1-u8-l2-img4",
+    "path": "prep1/u8/images/prep1-u8-l2-wb-ab.jpg",
+    "caption_ar": "تمرين A و B — التوصيل وأسماء الأوعية (كتاب الواجب ص58)",
+    "w": 800,
+    "h": 685,
+    "bytes": 42873
+   },
+   {
+    "id": "prep1-u8-l2-img5",
+    "path": "prep1/u8/images/prep1-u8-l2-wb-c.jpg",
+    "caption_ar": "تمرين C — a أو some أو رقم (كتاب الواجب ص58)",
+    "w": 800,
+    "h": 329,
+    "bytes": 19020
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ cup of tea, please.",
+    "options": [
+     "a",
+     "some",
+     "an"
+    ],
+    "answer": "a",
+    "why_ar": "cup واحدة معدودة."
+   },
+   {
+    "q_en": "two ___ of juice",
+    "options": [
+     "glass",
+     "glasses",
+     "glasss"
+    ],
+    "answer": "glasses",
+    "why_ar": "بعد two نستعملو الجمع: glasses."
+   },
+   {
+    "q_en": "a packet of ___",
+    "options": [
+     "biscuits",
+     "tea",
+     "juice"
+    ],
+    "answer": "biscuits",
+    "why_ar": "البسكوت هو اللي يجي في باكت."
+   },
+   {
+    "q_en": "— Can I have some coffee? — No, you ___. You don't like coffee.",
+    "options": [
+     "can",
+     "can't",
+     "don't"
+    ],
+    "answer": "can't",
+    "why_ar": "الجواب بالرفض: No, you can't."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.2 CB C — جملة الويتر مقطوعة في الصورة عند آخر الطلب؛ كتبنا بدايتها فقط بلا تخمين.",
+    "8.2 WB A — ترتيب الصور انقرا من الصفحة؛ لو صورة ما بايناش نكتبوها."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص62 كصورة (1 يناير 2027).",
+   "workbook_answers — ص58."
+  ]
+ }
+}

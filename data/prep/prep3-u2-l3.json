@@ -1,0 +1,446 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.3 (In a Restaurant). المصدر: كتاب الحصة ص26، وكتاب الواجب ص21. الأجوبة مقارنة بمفتاح كتاب المعلّم ص44–46، ونص السماع من الصفحة 45. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l3",
+  "order": 3,
+  "code": "2.3",
+  "title_en": "In a Restaurant",
+  "title_ar": "في المطعم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "26",
+    "pdf_page": "27"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "21",
+    "pdf_page": "22"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يفهم معاني كلمات من التعريفات (beef, lamb, fried, grilled, baked) بلا قاموس",
+   "يصنّف أكل المنيو: صحّي وما هوش صحّي",
+   "يسمع حوار في مطعم وياخذ ملاحظات على طلب كل واحد",
+   "يستعمل عبارات مؤدبة في المطعم: Good evening / Are you ready to order, sir? / I'd like ..., please",
+   "يدير حوار في مطعم مع صاحبو، واحد ويتر وينتظر والثاني يطلب"
+  ],
+  "vocabulary": [
+   {
+    "en": "beef",
+    "ar_ly": "لحم بقر",
+    "ipa": "/biːf/",
+    "example": "Beef is the meat of a cow.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lamb",
+    "ar_ly": "لحم غنم",
+    "ipa": "/læm/",
+    "example": "Lamb is the meat of a sheep.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fried",
+    "ar_ly": "مقلي",
+    "ipa": "/fraɪd/",
+    "example": "Fried means cooked in hot fat or oil.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grilled",
+    "ar_ly": "مشوي على النار مباشرة",
+    "ipa": "/ɡrɪld/",
+    "example": "Grilled means cooked under strong heat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "baked",
+    "ar_ly": "مطبوخ في الفرن",
+    "ipa": "/beɪkt/",
+    "example": "Baked means cooked in an oven.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "menu",
+    "ar_ly": "قائمة الأكل (المنيو)",
+    "ipa": "/ˈmenjuː/",
+    "example": "Look at the menu and choose your food.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "waiter",
+    "ar_ly": "ويتر (اللي يخدم في المطعم)",
+    "ipa": "/ˈweɪtə(r)/",
+    "example": "The waiter has come to take their order.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Are you ready to order?",
+    "ar_ly": "واجد باش تطلب؟",
+    "ipa": "/ɑː juː ˈredi tə ˈɔːdə(r)/",
+    "example": "The waiter says: Are you ready to order, sir?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "I'd like",
+    "ar_ly": "نحب / نحب ناخذ",
+    "ipa": "/aɪd ˈlaɪk/",
+    "example": "I'd like a baked potato, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "order",
+    "ar_ly": "يطلب (في المطعم)",
+    "ipa": "/ˈɔːdə(r)/",
+    "example": "What did Reema order?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "salad",
+    "ar_ly": "سلاطة",
+    "ipa": "/ˈsæləd/",
+    "example": "I'd like a mixed salad, please.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "dessert",
+    "ar_ly": "الحلو (بعد الماكلة)",
+    "ipa": "/dɪˈzɜːt/",
+    "example": "And for dessert? I'd like some fruit salad.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "mineral water",
+    "ar_ly": "ما معدني",
+    "ipa": "/ˌmɪnərəl ˈwɔːtə(r)/",
+    "example": "I'd like a bottle of mineral water, please.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الطلب المؤدب في المطعم",
+    "explain_ar": "نستعمل I'd like ... , please باش نطلب: I'd like a baked potato, please. وما نقولوش «I want» خاطر تطلعش مؤدبة. الويتر يقول: Are you ready to order, sir? والجاوب: Yes, thank you. ولا No, sorry, we're not ready."
+   },
+   {
+    "point": "have / have got مع الأمراض",
+    "explain_ar": "نقولو I've got a headache / I have a headache، وMy tooth really hurts. الألم: ache (اسم وفعل)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Beef is the meat of a cow. Lamb is the meat of a sheep.",
+    "ar_ly": "الـbeef هو لحم البقر، والـlamb لحم الغنم.",
+    "label_ar": "تعريفات المنيو — اللحوم"
+   },
+   {
+    "en": "Fried means cooked in hot fat or oil. Grilled means cooked under strong heat. Baked means cooked in an oven.",
+    "ar_ly": "fried معناها مقلي في دهن ولا زيت سخون. grilled معناها مشوي على حرارة قوية. baked معناها مطبوخ في الفرن.",
+    "label_ar": "تعريفات المنيو — طرق الطياب"
+   },
+   {
+    "en": "Waiter: Good evening. Are you ready to order, sir?",
+    "ar_ly": "الويتر: مسا الخير. واجد باش تطلب يا سيدي؟",
+    "label_ar": "الحوار — كلام الويتر"
+   },
+   {
+    "en": "Father: Good evening. Yes, thank you.",
+    "ar_ly": "الأب: مسا الخير. إي، شكراً.",
+    "label_ar": "الحوار — جواب الأب"
+   },
+   {
+    "en": "Reema: I'd like a baked potato, please. ... A mixed salad. With tomatoes, lettuce and onions? Oh, yes. That sounds lovely.",
+    "ar_ly": "ريما: نحب بطاطا في الفرن، عافاك. ... سلاطة مشكّلة. بالطماطم والخس والبصل؟ إي، هكي يبان مليح.",
+    "label_ar": "الحوار — طلب ريما"
+   },
+   {
+    "en": "Waleed: Well, I am hungry. I'd like a large burger and chips, please.",
+    "ar_ly": "وليد: أني جيعان. نحب برغر كبير وفريت، عافاك.",
+    "label_ar": "الحوار — طلب وليد"
+   },
+   {
+    "en": "Father: You should have some vegetables, Waleed.",
+    "ar_ly": "الأب: لازم تاكل شوية خضرة يا وليد.",
+    "label_ar": "الحوار — نصيحة الأب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "26",
+    "audio_needed": false,
+    "instruction": "Look at the menu. Use the definitions to work out the meaning of the underlined words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "beef (n.) is the meat of a cow.",
+      "why_ar": "التعريف مكتوب تحت المنيو، ونوصّلو الكلمة بيه: beef = لحم البقر. (n.) يعني اسم."
+     },
+     {
+      "n": 2,
+      "answer": "lamb (n.) is the meat of a sheep.",
+      "why_ar": "lamb = لحم الخروف. لاحظ إن الـb في lamb ما تتلفظش، والنطق /læm/."
+     },
+     {
+      "n": 3,
+      "answer": "fried (adj.) means cooked in hot fat or oil.",
+      "why_ar": "fried = مقلي في دهن ولا زيت سخون، والتعريف في الصفحة يورّيها."
+     },
+     {
+      "n": 4,
+      "answer": "grilled (adj.) means cooked under strong heat.",
+      "why_ar": "grilled = مشوي على حرارة قوية مباشرة، بلا دهن هلبا."
+     },
+     {
+      "n": 5,
+      "answer": "baked (adj.) means cooked in an oven.",
+      "why_ar": "baked = مطبوخ في الفرن، من الفعل bake."
+     }
+    ],
+    "verify_note_ar": "التعريفات مطابقة لصندوق التعريفات في كتاب الحصة ص26.",
+    "why_ar": "المطلوب: تطلّع معنى الكلمات المسطّرة من التعريفات تحت المنيو. الطريقة: نوصّلو الكلمة بتعريفها، موش بالترجمة من راسنا."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "26",
+    "audio_needed": false,
+    "instruction": "Discuss which things on the menu are 'healthy' and which things are 'not healthy'.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Healthy: grilled fish, salad, baked potato, fruit salad, fruit juices, mineral water, tea.",
+      "why_ar": "المعيار: مشوي ولا مسلوق ولا فاكهة وخضرة، بلا دهن ولا سكّر هلبا."
+     },
+     {
+      "n": 2,
+      "answer": "Not healthy: burgers, chips, fried chicken, hot dogs, ice-cream, cola, milkshakes, chocolate cake.",
+      "why_ar": "مقلي وفيه دهن وسكّر هلبا: برغر، فريت، دجاج مقلي، كيك، كولا."
+     }
+    ],
+    "why_ar": "المطلوب: تصنّف أكل المنيو لصحّي وغير صحّي. الطريقة: المشوي والمسلوق والفاكهة صحّي، والمقلي والسكّر موش صحّي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "26",
+    "audio_needed": false,
+    "instruction": "Waleed and Reema are in a restaurant with their father. The waiter has come to take their order. 1 Which of the things below do you think he will say? 2 Who do you think will reply and what will he or she say?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The waiter will say: Good evening. / Are you ready to order, sir?",
+      "why_ar": "الويتر يبدا الحوار بالتحية وسؤال الطلب: Good evening. Are you ready to order, sir?"
+     },
+     {
+      "n": 2,
+      "answer": "The father replies: Good evening. / Yes, thank you.",
+      "why_ar": "الأب يرد التحية ويقول Yes, thank you، لأن الرد ياخذ نفس تحية الويتر."
+     },
+     {
+      "n": 3,
+      "answer": "'What do you want?' and 'We're not ready.' are not appropriate because they are not polite.",
+      "why_ar": "«What do you want?» خشينة، و«We're not ready» ما تمشيش مع الموقف. الأدب في المطعم يجي في صيغة Would you like ولا Are you ready to order."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص44 (Elicit the answers).",
+    "why_ar": "المطلوب: تكمّل حوار المطعم. الطريقة: الويتر يبدا بالتحية وسؤال الطلب، والزبون يجاوب بأدب (I'd like)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "26",
+    "audio_needed": true,
+    "instruction": "Now listen and check your ideas. Then do Exercises A to C on page 21 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A, B and C (page 21).",
+      "why_ar": "هذا التمرين يقولك اسمع وسجّل، وبعدها كمّل في الواجب ص21. الحل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يجمع السماع والتأكيد، وبعدها الواجب ص21."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "21",
+    "lesson_code": "2.3",
+    "audio_needed": true,
+    "instruction": "Listen and write notes. 1 What did Reema order? 2 What did Waleed order?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Reema: baked potato with butter, mixed salad, fruit salad, ice-cream, orange juice.",
+      "why_ar": "من السماع 7: ريمة طلبت بطاطا مشوية بالزبدة، سلاطة مشكلة، سلاطة فاكهة، آيس كريم، وعصير برتقال. نكتبو الملاحظات كيما سمعناها."
+     },
+     {
+      "n": 2,
+      "answer": "Waleed: large burger, chips, chocolate cake, ice-cream, cola.",
+      "why_ar": "وليد طلب برغر كبير وفريت، وبعدهم كيك بالشوكولاطة وآيس كريم وكولا."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص46 (Answers WB A 1–2) ونص السماع ص45.",
+    "why_ar": "المطلوب: تسمع وتكتب ملاحظات على طلب كل واحد. الطريقة: نكتبو الأكل والشرب كيما سمعناهم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "21",
+    "lesson_code": "2.3",
+    "audio_needed": true,
+    "instruction": "Listen again and discuss whose meal was healthier - Reema's or Waleed's. Explain why.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Reema's meal is healthier, because she orders lots of fruit and vegetables.",
+      "why_ar": "وجبة ريمة أصح لأنها فاكهة وخضرة وعصير، والدهون قليلة فيها."
+     },
+     {
+      "n": 2,
+      "answer": "Reema's meal is healthier than Waleed's, because he orders foods that have a lot of fat and sugar.",
+      "why_ar": "وجبة وليد فيها دهن وسكّر هلبا (برغر، فريت، كيك، كولا)، فالأصح هي متاع ريمة."
+     }
+    ],
+    "why_ar": "المطلوب: تقارن الوجبتين وتقول الأصح. الطريقة: نعدّو الفاكهة والخضرة ضد الدهن والسكّر."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "21",
+    "lesson_code": "2.3",
+    "audio_needed": false,
+    "instruction": "Use the menu on page 26 of your Course Book to order a meal. Take turns as the waiter.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Waiter: Good evening. Are you ready to order, sir? - You: Good evening. Yes. I'd like grilled fish and salad, please. - Waiter: And to drink? - You: Mineral water, please.",
+      "why_ar": "حوار في زوزات: واحد ويتر (Good evening. Are you ready to order?) والثاني طالب (I'd like...)، وبعدها يتبدّلو."
+     }
+    ],
+    "why_ar": "المطلوب: تدير حوار طلب من المنيو. الطريقة: واحد ويتر وواحد زبون، وبعدها يتبدّلو."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l3-img1",
+    "path": "prep3/u2/images/prep3-u2-l3-img1.jpg",
+    "caption_ar": "صفحة 26 كاملة: المنيو (Meat, Fish, Vegetables, Desserts, Drinks)، صورة المطعم، وعبارات الطلب",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98861
+   },
+   {
+    "id": "prep3-u2-l3-img2",
+    "path": "prep3/u2/images/prep3-u2-l3-img2.jpg",
+    "caption_ar": "المنيو مع التعريفات الخمسة (beef, lamb, fried, grilled, baked) — تمرين A مكبّر",
+    "w": 800,
+    "h": 200,
+    "bytes": 22648
+   },
+   {
+    "id": "prep3-u2-l3-img3",
+    "path": "prep3/u2/images/prep3-u2-l3-img3.jpg",
+    "caption_ar": "صفحة الواجب 21 (أعلاها): تمارين A وB (سماع وملاحظات) وC (حوار مطعم)",
+    "w": 800,
+    "h": 381,
+    "bytes": 24277
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "source_printed_page": "26",
+   "note_ar": "الدرس سماعي مش قراءة: السماع 7 (نصّه في كتاب المعلّم ص45). ما فماش نص قراءة هنا، فما فماش audio للقراءة. اللي يحتاج صوت هو حوار السماع، وهذا يتحل بالسماع من الكتاب.",
+   "method_ar": "بلا ملف صوت جديد.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "What is beef?",
+    "options": [
+     "The meat of a cow",
+     "The meat of a sheep",
+     "A kind of fish"
+    ],
+    "answer": "The meat of a cow",
+    "why_ar": "beef (n.) is the meat of a cow."
+   },
+   {
+    "q_en": "What does grilled mean?",
+    "options": [
+     "Cooked under strong heat",
+     "Cooked in an oven",
+     "Cooked in hot oil"
+    ],
+    "answer": "Cooked under strong heat",
+    "why_ar": "grilled = cooked under strong heat."
+   },
+   {
+    "q_en": "What did Reema order to drink?",
+    "options": [
+     "An orange juice",
+     "A cola",
+     "Mineral water"
+    ],
+    "answer": "An orange juice",
+    "why_ar": "من نص السماع: An orange juice, please."
+   },
+   {
+    "q_en": "Which meal is healthier?",
+    "options": [
+     "Reema's meal",
+     "Waleed's meal",
+     "They are the same"
+    ],
+    "answer": "Reema's meal",
+    "why_ar": "ريما طلبت سلاطة وفاكهة، ووليد برغر وفريت وكيك."
+   },
+   {
+    "q_en": "What does the waiter say first?",
+    "options": [
+     "Good evening.",
+     "What do you want?",
+     "We're not ready."
+    ],
+    "answer": "Good evening.",
+    "why_ar": "الويتر يبدا بـGood evening وبعدها Are you ready to order, sir?"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين B في كتاب الحصة وB في الواجب مناقشة — الأجوبة نماذج.",
+    "تمرين الواجب C حوار في زوزات — الجواب نموذج.",
+    "ما فماش ملف صوت في الدرس: السماع 7 يتسمع من الكتاب."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من المنيو والحوار.",
+   "شرح عبارات المطعم المؤدبة من ملاحظات كتاب المعلّم ص44.",
+   "أمثلة المفردات من التعريفات ومن نص السماع."
+  ]
+ }
+}

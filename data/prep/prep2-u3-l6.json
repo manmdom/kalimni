@@ -1,0 +1,396 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.6 (Transport). المصدر: كتاب الحصة 38، وكتاب الواجب 36. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l6",
+  "order": 6,
+  "code": "3.6",
+  "title_en": "Transport",
+  "title_ar": "وسائل النقل",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 38,
+    "pdf_page": 39,
+    "page_range_ar": "38"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 36,
+    "pdf_page": 37,
+    "page_range_ar": "36"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يعرف أسماء وسائل النقل: train, car, plane, motorbike, bicycle",
+   "يسمع الأرقام والتواريخ ويربطهم بوسيلة النقل الصح في الجدول",
+   "يفهم المضارع التام المستمر: have been + ing مع since و for",
+   "يحكي على اختراع قديم ويقول من وقتاش الناس يستعملو فيه"
+  ],
+  "vocabulary": [
+   {
+    "en": "train",
+    "ar_ly": "قطار / ترن",
+    "ipa": "/treɪn/",
+    "example": "People have been riding trains since 1804.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "car",
+    "ar_ly": "سيارة / كرهبة",
+    "ipa": "/kɑː/",
+    "example": "People have been driving cars for more than 130 years.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plane",
+    "ar_ly": "طيارة",
+    "ipa": "/pleɪn/",
+    "example": "The plane is the fastest transport.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "motorbike",
+    "ar_ly": "موتور / دراجة نارية",
+    "ipa": "/ˈməʊtəbaɪk/",
+    "example": "People have been riding motorbikes since 1885.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bicycle",
+    "ar_ly": "دراجة / بشكليتة",
+    "ipa": "/ˈbaɪsɪkl/",
+    "example": "People have been riding bicycles for more than 200 years.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "speed",
+    "ar_ly": "سرعة",
+    "ipa": "/spiːd/",
+    "example": "The table shows the speed in kph.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "kph",
+    "ar_ly": "كيلومتر في الساعة",
+    "ipa": "/ˌkeɪ piː ˈeɪtʃ/",
+    "example": "7,692.66 kph is very fast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "date",
+    "ar_ly": "تاريخ",
+    "ipa": "/deɪt/",
+    "example": "Match each invention with the correct date.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "invention",
+    "ar_ly": "اختراع",
+    "ipa": "/ɪnˈvenʃn/",
+    "example": "The train is an old invention.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pilot",
+    "ar_ly": "طيّار",
+    "ipa": "/ˈpaɪlət/",
+    "example": "The pilot has been flying for two hours.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "engine",
+    "ar_ly": "محرّك",
+    "ipa": "/ˈendʒɪn/",
+    "example": "This is the engine of a plane.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "since",
+    "ar_ly": "من / من وقت",
+    "ipa": "/sɪns/",
+    "example": "I have been waiting for the bus since four o'clock.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "for",
+    "ar_ly": "لمدة / على مدة",
+    "ipa": "/fɔː/",
+    "example": "The pilot has been flying for two hours.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "transport",
+    "ar_ly": "نقل / مواصلات",
+    "ipa": "/ˈtrænspɔːt/",
+    "example": "Transport: by land, by sea, by air.",
+    "vocabulary_type": "topic_word"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المضارع التام المستمر: have / has been + الفعل + ing",
+    "explain_ar": "نستعملوه على حاجة بدات في الماضي ومازالت مستمرة توا: The pilot has been flying for two hours. / I have been waiting for the bus since four o'clock."
+   },
+   {
+    "point": "since مقابل for",
+    "explain_ar": "since + نقطة بداية (سنة، ساعة، يوم): since 1804، since four o'clock. for + مدة (طول الوقت): for two hours، for more than 130 years، for 200 years."
+   },
+   {
+    "point": "الأرقام والتواريخ في الإنجليزية",
+    "explain_ar": "نقراو 1,227.98 = one thousand, two hundred and twenty-seven point nine eight. والتاريخ 15/10/1997 = the fifteenth of October, nineteen ninety-seven (يوم/شهر/سنة في الكتاب)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Look and match: train, car, plane, motorbike, bicycle.",
+    "ar_ly": "تمرين توصيل: خمس صور لوسائل النقل. الصور بالترتيب: 1 محرّك طيارة، 2 كرهبة، 3 بشكليتة، 4 موتور، 5 ترن. الطالب يكتب اسم كل واحدة في الفراغ.",
+    "label_ar": "تمرين A ص38"
+   },
+   {
+    "en": "Look at the table. Predict. Then listen and check. (speed in kph / date)",
+    "ar_ly": "الجدول فيه خمس وسائل نقل، والطالب يتوقّع السرعة والتاريخ من الأرقام المبعثرة على اليمين، وبعدها يسمع ويتأكد. نستعملو since مع التاريخ: since 1804، و for مع المدة: for 200 years.",
+    "label_ar": "تمارين B و C ص38"
+   },
+   {
+    "en": "Describing action that continues from the past: The pilot has been flying for two hours. I have been waiting for the bus since four o'clock.",
+    "ar_ly": "القاعدة: حاجة بدات في الماضي ومازالت ماشية. الطيار بدا يطير من ساعتين ومازال، وأنا نستنى في الباص من الساعة أربعة. التركيب: have/has been + الفعل + ing.",
+    "label_ar": "مربّع القاعدة ص38"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 38,
+    "audio_needed": false,
+    "instruction": "Look and match. (train, car, plane, motorbike, bicycle)",
+    "answers_ar": "1 plane (محرّك الطيارة) — 2 car (الكرهبة الصفرا) — 3 bicycle (البشكليتة) — 4 motorbike (الموتور) — 5 train (الترن في المحطة).",
+    "verify_note_ar": "الصور مقروءة من ص38؛ وترتيب الصور غير ترتيب الكلمات في الصندوق — لازم نتبعو الصورة مش رقم الكلمة.",
+    "why_ar": "توصيل من الصورة: كل صورة توري جزء من الوسيلة (محرّك، عجلة، محطة). ابدا باللي تعرفو أكيد، والباقي يكمّل بالحذف."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 38,
+    "audio_needed": false,
+    "instruction": "Look at the table. Predict. (speed kph / date)",
+    "answers_ar": "التوقّع قبل السماع. الأجوبة الصح بعد السماع (من كتاب المعلم ص66): plane: 7,692.66 kph — 28/3/2004. car: 1,227.98 kph — 15/10/1997. motorbike: 518.45 kph — 14/7/1990. train: 515.30 kph — 18/5/1990. bicycle: 268.83 kph — 3/10/1995. أسرع واحدة الطيارة، وأبطأ واحدة البشكليتة.",
+    "verify_note_ar": "الأرقام من نص المقطع في كتاب المعلم ص65–66. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "why_ar": "توقّع قبل السماع. الأرقام الصح من الصوت ومن كتاب المعلم. والترتيب المنطقي: الطيارة أسرع، والبشكليتة أبطأ."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 38,
+    "audio_needed": true,
+    "instruction": "Discuss your predictions. Then listen and check.",
+    "answers_ar": "نقارنو التوقّع باللي سمعناه. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "audio_track": 26,
+    "why_ar": "قارن توقعك بالصوت. غلطك هنا عادي، الهدف تدريب الأذن مش العلامة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 38,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on page 36 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على صفحة 36.",
+    "why_ar": "إحالة: تمارين A–C ص36، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 36,
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Complete the word web below. Do some research and add examples of your own.",
+    "why_ar": "شبكة الكلمات: كل وسيلة تحت نوعها (برّ، بحر، جو). والقاعدة: الوسيلة تنتمي لمكان واحد، فما تحطّهاش في زوز.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "By land: car, bus, train, motorbike, bicycle, lorry, taxi",
+      "why_ar": "كل وسيلة تمشي على الأرض. car مكتوبة كنموذج في الشبكة."
+     },
+     {
+      "n": 2,
+      "answer": "By sea: ship, boat, ferry",
+      "why_ar": "كل وسيلة تمشي في البحر."
+     },
+     {
+      "n": 3,
+      "answer": "By air: plane, helicopter, balloon",
+      "why_ar": "كل وسيلة تطير في الجو."
+     }
+    ],
+    "verify_note_ar": "الشبكة حرة (Do some research)؛ الأمثلة نموذج من عندنا. car هي الوحيدة المكتوبة في الكتاب."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 36,
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Match each invention with the correct date. (1 train 2 car 3 plane 4 motorbike 5 bicycle — a 1903, b 1817, c 1885, d 1885, e 1804)",
+    "why_ar": "كل اختراع مع تاريخو: الترن 1804، والكرهبة 1885. والقاعدة: التاريخ القديم مش بالضرورة الأول، فقارن بالمعنى.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "train – e (1804)",
+      "why_ar": "أول ترن بمحرّك بخار 1804 — وهذا يطابق تمرين C اللي يقول since 1804."
+     },
+     {
+      "n": 2,
+      "answer": "car – c أو d (1885)",
+      "why_ar": "أول كرهبة بمحرّك بنزين 1885 — وتمرين C يقول for more than 130 years. الكتاب يعطي c و d بنفس السنة بلا تمييز، فالاتنين مقبولين."
+     },
+     {
+      "n": 3,
+      "answer": "plane – a (1903)",
+      "why_ar": "أول طيارة للأخوان رايت 1903 — وتمرين C يقول since 1903."
+     },
+     {
+      "n": 4,
+      "answer": "motorbike – d أو c (1885)",
+      "why_ar": "الموتور كذلك 1885 — وتمرين C يقول since 1885. مقبول يتبدّل مع الكرهبة بلا غلط."
+     },
+     {
+      "n": 5,
+      "answer": "bicycle – b (1817)",
+      "why_ar": "أول دراجة (draisienne) 1817 — وتمرين C يقول for more than 200 years."
+     }
+    ],
+    "verify_note_ar": "مفتاح كتاب المعلم ص66: 1 train e ؛ 2 car c/d ؛ 3 plane b ؛ 4 motorbike c/d ؛ 5 bicycle a — يعني car–c/motorbike–d ولا car–d/motorbike–c الاتنين صح، وtrain–e و plane–a و bicycle–b ثابتين. التواريخ من تمرين C في نفس الصفحة: 1804 للترن، 1903 للطيارة، 1885 للكرهبة (for more than 130 years)، 1885 للموتور، وأكثر من 200 سنة للبشكليتة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 36,
+    "lesson_code": "3.6",
+    "audio_needed": false,
+    "instruction": "Complete the sentences. (1 People have been riding trains since … 2 People have been driving cars for … 3 People have been flying in planes since … 4 People have been … motorbikes … 5 People have been … bicycles …)",
+    "why_ar": "since مع نقطة بداية (since 1804)، و for مع مدة (for 130 years). علاش الفرق؟ لأن since تحدد وقت، و for تحدد طول.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "… since 1804.",
+      "why_ar": "التاريخ نقطة بداية > since."
+     },
+     {
+      "n": 2,
+      "answer": "… for more than 130 years.",
+      "why_ar": "من 1885 لهذا اليوم أكثر من 130 سنة > for + مدة."
+     },
+     {
+      "n": 3,
+      "answer": "… since 1903.",
+      "why_ar": "أول طيارة 1903 > since."
+     },
+     {
+      "n": 4,
+      "answer": "People have been riding motorbikes since 1885.",
+      "why_ar": "الفعل ride + ing = riding، والتاريخ > since."
+     },
+     {
+      "n": 5,
+      "answer": "People have been riding bicycles for more than 200 years.",
+      "why_ar": "من 1817 > أكثر من 200 سنة > for + مدة."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص66 (وفي الكتاب مطبوع «have riding» بلا been — غلطة مطبعية، الصح have been riding)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l6-img1",
+    "path": "prep2/u3/images/prep2-u3-l6-cb-pictures.jpg",
+    "caption_ar": "تمرين A: خمس صور لوسائل النقل نوصلوها بالكلمات (كتاب الحصة ص38)",
+    "w": 800,
+    "h": 763,
+    "bytes": 65495
+   },
+   {
+    "id": "prep2-u3-l6-img2",
+    "path": "prep2/u3/images/prep2-u3-l6-cb-table.jpg",
+    "caption_ar": "تمرين B: جدول السرعة والتاريخ مع الأرقام المبعثرة (ص38)",
+    "w": 800,
+    "h": 474,
+    "bytes": 44998
+   },
+   {
+    "id": "prep2-u3-l6-img3",
+    "path": "prep2/u3/images/prep2-u3-l6-wb-wordweb.jpg",
+    "caption_ar": "تمرين A: شبكة الكلمات لوسائل النقل (كتاب الواجب ص36)",
+    "w": 800,
+    "h": 659,
+    "bytes": 33155
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس جدول وسماع وأرقام، مش نص قراءة. المقطع الصوتي فيه الأرقام والتواريخ المقطع الرسمي رقم 26. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Which is the fastest transport in the table?",
+    "options": [
+     "the plane",
+     "the train",
+     "the bicycle"
+    ],
+    "answer": "the plane",
+    "why_ar": "الطيارة 7,692.66 kph — أسرع رقم في الجدول."
+   },
+   {
+    "q_en": "People have been riding trains ___ 1804.",
+    "options": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": "since",
+    "why_ar": "1804 نقطة بداية، فنستعملو since."
+   },
+   {
+    "q_en": "The pilot has been ___ for two hours.",
+    "options": [
+     "flying",
+     "fly",
+     "flown"
+    ],
+    "answer": "flying",
+    "why_ar": "بعد has been يجي الفعل + ing."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

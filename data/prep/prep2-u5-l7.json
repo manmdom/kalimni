@@ -1,0 +1,387 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 5 — الدرس 5.7 (Different Countries). المصدر: كتاب الحصة 59، وكتاب الواجب 55–56. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. ص61 Round up — صفحة مراجعة، مش درس.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u5",
+  "order": 5,
+  "title_en": "Around the World",
+  "title_ar": "حول العالم",
+  "course_book_pages": [
+   49,
+   61
+  ],
+  "workbook_pages": [
+   47,
+   60
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u5-l7",
+  "order": 7,
+  "code": "5.7",
+  "title_en": "Different Countries",
+  "title_ar": "بلدان مختلفة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 59,
+    "pdf_page": 60,
+    "page_range_ar": "59"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 55,
+    "pdf_page": 56,
+    "page_range_ar": "55–56"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص50 = PDF 51، ص53 = PDF 54؛ الواجب ص47 = PDF 48، ص48 = PDF 49."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا نص على أستراليا ويستخرج منه المعلومات الجغرافية",
+   "يرسم خريطة من النص ويكتب عليها أسماء الجبال والأنهار والبحيرة والجزيرة والمدن",
+   "يستنتج البلد من وصف جغرافي (جبال، أنهار، بحيرات، عاصمة)",
+   "يفرّق بين الحرف الكبير في أول الجملة والحرف الكبير في أسماء الأماكن",
+   "يكتب نص قصير على ليبيا من خريطتها"
+  ],
+  "vocabulary": [
+   {
+    "en": "capital",
+    "ar_ly": "العاصمة",
+    "ipa": "/ˈkæpɪtl/",
+    "example": "The capital of Australia is Canberra.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mountain range",
+    "ar_ly": "سلسلة جبال",
+    "ipa": "/ˈmaʊntən reɪndʒ/",
+    "example": "The main mountain ranges are on the southeast coast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "coast",
+    "ar_ly": "ساحل",
+    "ipa": "/kəʊst/",
+    "example": "Canberra is near the coast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "river",
+    "ar_ly": "نهر",
+    "ipa": "/ˈrɪvə/",
+    "example": "Two rivers join and flow to the coast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "lake",
+    "ar_ly": "بحيرة",
+    "ipa": "/leɪk/",
+    "example": "There is a large lake in the centre of the country.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "island",
+    "ar_ly": "جزيرة",
+    "ipa": "/ˈaɪlənd/",
+    "example": "Tasmania is a large island in the southeast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "centre",
+    "ar_ly": "وسط",
+    "ipa": "/ˈsentə/",
+    "example": "There is a large lake in the centre of the country.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "southeast",
+    "ar_ly": "جنوب شرق",
+    "ipa": "/ˌsaʊθˈiːst/",
+    "example": "Canberra is in the southeast of the country.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "northwest",
+    "ar_ly": "شمال غرب",
+    "ipa": "/ˌnɔːθˈwest/",
+    "example": "Tripoli is in the northwest of Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "flow",
+    "ar_ly": "يجري",
+    "ipa": "/fləʊ/",
+    "example": "The rivers flow to the coast in the south.",
+    "vocabulary_type": "irregular_verb"
+   },
+   {
+    "en": "join",
+    "ar_ly": "يتلاقى",
+    "ipa": "/dʒɔɪn/",
+    "example": "The two rivers join and flow to the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "desert",
+    "ar_ly": "صحرا",
+    "ipa": "/ˈdezət/",
+    "example": "A lot of the land in Libya is desert.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Capital letters — الحرف الكبير",
+    "explain_ar": "الحرف الكبير ينكتب في حالتين بس: (1) في أول كل جملة، (2) في أسماء الأماكن والأشخاص: Italy, Rome, the Alps, the Nile, Monday. مش في وسط الكلمة ولا في أول كلمة عادية."
+   },
+   {
+    "point": "Describing a country",
+    "explain_ar": "نستعملو نفس التركيب لكل بلد: Australia is a very large country. The capital is Canberra. There are mountains in the southeast. There is a lake in the centre. نستعملو There is للمفرد وThere are للجمع."
+   },
+   {
+    "point": "Prepositions of place — حروف المكان",
+    "explain_ar": "in the north / in the south / in the centre / in the east / on the coast / near the coast. البلدان والمناطق تاخذ in، والساحل ياخذ on."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Different Countries",
+    "ar_ly": "الدرس على الخرائط. في ست خرائط: إيطاليا، أستراليا، الصين، جنوب أفريقيا، المكسيك، وليبيا. نتعلّمو نقراو نص جغرافي، نرسمو منه خريطة، ونفرّقو بين الحرف الكبير في أول الجملة والحرف الكبير في أسماء الأماكن."
+   },
+   {
+    "label_ar": "الأسئلة على الخرائط",
+    "en": "Questions about the maps",
+    "ar_ly": "أي بلد فوق على اليسار؟ إيطاليا. أي بلد تحت في الوسط؟ المكسيك. وين ليبيا؟ تحت على اليمين. وين جنوب أفريقيا؟ تحت على اليسار. نستعملو top, bottom, left, right, centre."
+   },
+   {
+    "label_ar": "نص أستراليا",
+    "en": "Australia",
+    "ar_ly": "أستراليا بلد كبير هلبا، عاصمتها كانبيرا في الجنوب الشرقي قريب من الساحل. فيها سلاسل جبال: Australian Alps على ساحل الجنوب الشرقي، وGreat Dividing Range على الساحل الشرقي. وفي الجنوب الشرقي زوز أنهار: Murray يجي من Great Dividing Range وDarling من Australian Alps، يتلاقاو ويجريو للساحل في الجنوب. في وسط البلد بحيرة كبيرة اسمها Eyre، ونهر يجري فيها من Great Dividing Range. وفي الجنوب الشرقي جزيرة كبيرة اسمها تسمانيا، وعلى الساحل الجنوبي مدينة اسمها هوبارت."
+   },
+   {
+    "label_ar": "كيفاش نرسمو الخريطة",
+    "en": "Draw the map",
+    "ar_ly": "نبداو بالحدود، بعدين نحطّو كانبيرا في الجنوب الشرقي على الساحل، والجبال على الساحل الشرقي، والأنهار تخرج من الجبال وتتلاقى وتجري للجنوب، والبحيرة في الوسط، وتسمانيا جزيرة صغيرة تحت على اليمين، وهوبارت مدينة على الساحل الجنوبي. كل اسم نكتبوه بحرف كبير."
+   },
+   {
+    "label_ar": "نص إيطاليا",
+    "en": "Italy",
+    "ar_ly": "إيطاليا بلد صغير. فيها جبال في الوسط اسمها Apennines، وجبال في الشمال اسمها Alps. العاصمة روما في الشرق. وفيها زوز جزر كبار: Sardinia في الجنوب الغربي وSicily في الغرب."
+   },
+   {
+    "label_ar": "نكتبو على ليبيا",
+    "en": "Write about Libya",
+    "ar_ly": "من خريطة ليبيا نكتبو نص صغير بنفس تراكيب نص أستراليا: Libya is a very large country in North Africa. The capital is Tripoli, on the coast in the northwest. A lot of the land is desert. There are mountains in the north and in the south."
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 59,
+    "instruction": "Answer the questions about the maps above.",
+    "answers_ar": [
+     "1 Italy — إيطاليا فوق على اليسار",
+     "2 Mexico — المكسيك تحت في الوسط",
+     "3 Libya is bottom right — ليبيا تحت على اليمين",
+     "4 South Africa is bottom left — جنوب أفريقيا تحت على اليسار"
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "المفتاح من كتاب المعلم ص97: 1 Italy, 2 Mexico, 3 bottom right, 4 bottom left.",
+    "why_ar": "الموضع من الخريطة: فوق/تحت ويمين/يسار. والجواب بصيغة الاتجاه مش بكلمة وحدة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 59,
+    "instruction": "Read the text about Australia. Then draw a map. 1 Draw mountains, etc. on the map. 2 Label the map.",
+    "answers_ar": [
+     "الرسم الصحيح: كانبيرا في الجنوب الشرقي على الساحل؛ Australian Alps على ساحل الجنوب الشرقي؛ Great Dividing Range على الساحل الشرقي؛ نهري Murray وDarling في الجنوب الشرقي، Murray يجي من Great Dividing Range وDarling من Australian Alps، يتلاقاو ويجريو للساحل في الجنوب؛ بحيرة Eyre في الوسط؛ تسمانيا جزيرة في الجنوب الشرقي؛ هوبارت على الساحل الجنوبي.",
+     "التسميات الثمانية المطلوبة: Canberra, Australian Alps, Great Dividing Range, Murray, Darling, Eyre, Tasmania, Hobart."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "التسميات كلها مأخوذة حرفياً من النص ص59، والتخطيط مطابق لخريطة أستراليا في الكتاب.",
+    "why_ar": "الرسم من النص: كل مكان مع موضعو (كانبيرا في الجنوب الشرقي على الساحل). والمهم الموضع مش دقة الرسم."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 59,
+    "instruction": "Talk about the countries.",
+    "answers_ar": [
+     "شغل شفوي في زوز، بنفس الأسئلة على الست بلدان: Is it a large country? What is the capital? Where is the capital city? Are there any mountains? Are there any rivers or lakes?",
+     "نموذج على إيطاليا: Italy is a small country. The capital is Rome, in the east. There are mountains in the centre (the Apennines) and in the north (the Alps). There are two large islands."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "تمرين شفوي؛ كتاب المعلم ص98 يقترح نفس الأسئلة.",
+    "why_ar": "شغل شفوي في زوز: نفس الأسئلة على الست بلدان، والجواب بصيغة كاملة (It is… The capital is…)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 59,
+    "instruction": "Now do Exercises A to C on pages 55 and 56 of the Workbook.",
+    "answers_ar": [
+     "إحالة لكتاب الواجب ص55–56 (التمارين A وB وC تحت)."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "إحالة.",
+    "why_ar": "إحالة: تمارين A–C ص55–56، محلولين تحت."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 55,
+    "lesson_code": "5.7",
+    "instruction": "Scan the texts. Why is each capital letter used - to start a sentence or to show a place name? Complete the table with numbers.",
+    "why_ar": "الحرف الكبير: أول الجملة، وأسماء البلدان والمدن. عدّ الجمل وعدّ الحروف الكبيرة، وقارن.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "5 sentences — 10 capital letters",
+      "why_ar": "نص المكسيك: 5 جمل، و10 حروف كبيرة (5 في أول الجمل + Mexico, Sierra Madre, Chapala, Mexico City)."
+     },
+     {
+      "n": 2,
+      "answer": "7 sentences — 12 capital letters",
+      "why_ar": "نص جنوب أفريقيا: 7 جمل، و12 حرف كبير (7 في أول الجمل + Drakensberg, Orange River, Pretoria)."
+     },
+     {
+      "n": 3,
+      "answer": "9 sentences — 14 capital letters",
+      "why_ar": "نص إيطاليا: 9 جمل، و14 حرف كبير (9 في أول الجمل + Apennines, Alps, Rome, Sardinia, Sicily)."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص99: text 1 = 5/10، text 2 = 7/12، text 3 = 9/14."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 56,
+    "lesson_code": "5.7",
+    "instruction": "Read and match. 1 Look at the maps on page 59 of the Course Book. Match a map to each of the texts in A. Write the name of the country in the grey box. 2 Label the maps in the Course Book.",
+    "why_ar": "التوصيل من الخريطة: كل بلد مع جبالو وبحيراتو وعاصمتو. ابدا بالمعلم اللي تعرفو.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Mexico — المكسيك",
+      "why_ar": "Sierra Madre في الغرب، بحيرة Chapala في الجنوب، والعاصمة Mexico City جنوب البحيرة."
+     },
+     {
+      "n": 2,
+      "answer": "South Africa — جنوب أفريقيا",
+      "why_ar": "Drakensberg في الجنوب الشرقي، نهر Orange يجري غرب البلد، والعاصمة Pretoria في الشمال الشرقي."
+     },
+     {
+      "n": 3,
+      "answer": "Italy — إيطاليا",
+      "why_ar": "Apennines في الوسط، Alps في الشمال، روما في الشرق، وجزيرتين Sardinia وSicily."
+     }
+    ],
+    "verify_note_ar": "المفتاح من كتاب المعلم ص99: 1 Mexico, 2 South Africa, 3 Italy."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 56,
+    "lesson_code": "5.7",
+    "instruction": "Look and write. Look at the map of Libya on page 59 of the Course Book. Write about the country.",
+    "why_ar": "تكتب على ليبيا: الحجم، والعاصمة، ووين هي، والجبال والبحيرات. نفس هيكل النص اللي قريناه.",
+    "answers": [
+     {
+      "n": "نموذج",
+      "answer": "Libya is a very large country in North Africa. The capital is Tripoli. It is in the northwest of the country, on the coast. A lot of the land is desert. There are mountains in the north and in the south.",
+      "why_ar": "نموذج مبني على خريطة ليبيا ص59؛ كتاب المعلم ص99 يخلّي التمرين حر ويقترح البحث على معلومات أكثر."
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة حر بلا نص جاهز في كتاب المعلم؛ النموذج من عندنا."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u5-l7-img1",
+    "path": "prep2/u5/images/l7_maps.jpg",
+    "caption_ar": "خرائط ست بلدان وعواصمها: إيطاليا/روما، أستراليا/كانبيرا، الصين/بكين، جنوب أفريقيا/بريتوريا، المكسيك/مكسيكو سيتي، ليبيا/طرابلس — كتاب الحصة ص59",
+    "w": 800,
+    "h": 637,
+    "bytes": 46392
+   },
+   {
+    "id": "prep2-u5-l7-img2",
+    "path": "prep2/u5/images/l7_australia_text.jpg",
+    "caption_ar": "نص أستراليا كامل اللي نرسمو منه الخريطة (جبال، أنهار، بحيرة، جزيرة، مدن) — ص59",
+    "w": 800,
+    "h": 566,
+    "bytes": 64268
+   },
+   {
+    "id": "prep2-u5-l7-img3",
+    "path": "prep2/u5/images/wb_l7a_texts.jpg",
+    "caption_ar": "تمرين A: نص 1 (المكسيك) ونص 2 (جنوب أفريقيا) — كتاب الواجب ص55",
+    "w": 800,
+    "h": 631,
+    "bytes": 39265
+   },
+   {
+    "id": "prep2-u5-l7-img4",
+    "path": "prep2/u5/images/wb_l7a_table.jpg",
+    "caption_ar": "تمرين A: نص 3 (إيطاليا) وجدول عدد الجمل والحروف الكبيرة — كتاب الواجب ص56",
+    "w": 800,
+    "h": 662,
+    "bytes": 47446
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة (أستراليا) وثلاث نصوص في الواجب. حقل الصوت مطلوب حسب قاعدة دروس القراءة، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "What is the capital of Australia?",
+    "options": [
+     "Canberra",
+     "Sydney",
+     "Hobart"
+    ],
+    "answer": "Canberra",
+    "why_ar": "النص يقول: The capital is Canberra. It is in the southeast of the country."
+   },
+   {
+    "q_en": "Which country is bottom right on the maps?",
+    "options": [
+     "Libya",
+     "Italy",
+     "China"
+    ],
+    "answer": "Libya",
+    "why_ar": "من تمرين A: ليبيا تحت على اليمين في صفحة الخرائط."
+   },
+   {
+    "q_en": "Which one needs a capital letter?",
+    "options": [
+     "the Nile",
+     "the river",
+     "water"
+    ],
+    "answer": "the Nile",
+    "why_ar": "أسماء الأماكن والأنهار تاخذ حرف كبير؛ river وwater كلمات عادية."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا قائمة التسميات الثمانية المطلوبة على خريطة أستراليا بالضبط، باش التلميذ ما ينسى حتى واحدة.",
+   "زدنا نموذج نص على ليبيا، لأن تمرين الواجب حر ويحتاج مثال يحتذى بيه."
+  ]
+ }
+}

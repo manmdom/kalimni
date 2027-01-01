@@ -1,0 +1,364 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.1 (Our School Magazine). المصدر: كتاب الحصة ص8، وكتاب الواجب ص4. الحلول مقروءة من الصفحات كصور بدقة 300dpi ومقارنة بمفتاح كتاب المعلّم (ص19–20) ونص السماع المطبوع (Transcripts ص101). ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l1",
+  "order": 1,
+  "code": "1.1",
+  "title_en": "Our School Magazine",
+  "title_ar": "مجلة مدرستنا — الإعلان وأقسام المجلة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "8",
+    "pdf_page": 9
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "4",
+    "pdf_page": 5
+   },
+   "note_ar": "كتاب الحصة وكتاب الواجب: الصفحة المطبوعة = صفحة PDF ناقص 1 (صفحة الغلاف)."
+  },
+  "objectives_ar": [
+   "يقرا إعلان المجلة ويفهم شنو المطلوب منو بالضبط",
+   "يعدّ الأقسام (11 قسم) ويكتبهم بالترتيب الأبجدي",
+   "يوصّل كل قسم بالتعريف متاعه",
+   "يتعلم ملكية الحاجة بـ 's: boy's / boys'",
+   "يفهم كلمات جديدة من التعريف متاعه في الكتاب"
+  ],
+  "vocabulary": [
+   {
+    "en": "magazine",
+    "ar_ly": "مجلة",
+    "ipa": "/ˌmæɡəˈziːn/",
+    "example": "Our school has a monthly magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "monthly",
+    "ar_ly": "شهري (كل شهر)",
+    "ipa": "/ˈmʌnθli/",
+    "example": "It is a monthly magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "team",
+    "ar_ly": "فريق",
+    "ipa": "/tiːm/",
+    "example": "A team of four students produces it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "contribution",
+    "ar_ly": "حاجة تكتبها وتعطيها للمجلة",
+    "ipa": "/ˌkɒntrɪˈbjuːʃn/",
+    "example": "They put their contributions in a box.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "section",
+    "ar_ly": "قسم (من المجلة)",
+    "ipa": "/ˈsekʃn/",
+    "example": "Choose any of these sections.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "notice",
+    "ar_ly": "ورقة إعلان / تنبيه",
+    "ipa": "/ˈnəʊtɪs/",
+    "example": "Read the notice on the wall.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "interview",
+    "ar_ly": "مقابلة: تحكي مع واحد وتسألو أسئلة",
+    "ipa": "/ˈɪntəvjuː/",
+    "example": "We interviewed our headteacher yesterday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cartoon",
+    "ar_ly": "كاريكاتير / رسمة مضحكة",
+    "ipa": "/kɑːˈtuːn/",
+    "example": "Cartoons are funny stories with small pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "joke",
+    "ar_ly": "نكتة",
+    "ipa": "/dʒəʊk/",
+    "example": "He told us a joke and we laughed.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "poetry",
+    "ar_ly": "شعر",
+    "ipa": "/ˈpəʊətri/",
+    "example": "I love writing poetry.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "well-known",
+    "ar_ly": "معروف (مشهور في البلاد)",
+    "ipa": "/ˌwel ˈnəʊn/",
+    "example": "We need to interview a well-known person.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Possessive 's — ملكية الحاجة",
+    "explain_ar": "لما الحاجة تتبع لواحد، نزيدو 's: the boy's bags (شنط الولد). لما تكون الحاجة تتبع لأكثر من واحد، نخليو الـs برا: the boys' bags (شنط الولاد). نفس الشي: the school's magazine (مجلة المدرسة) وthe schools' magazines (مجلات المدارس). القاعدة: شوف شكون المالك — واحد ولا أكثر — وحطّ الشرطة العليا (') في مكانها على حسب هكي."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Al-Mustafa Intermediate School for Girls has its own monthly magazine. A team of four students and an English teacher produces it.",
+    "ar_ly": "المدرسة عندها مجلة شهرية. فريق من أربع طالبات وأستاذ إنجليزي هو اللي يديرها.",
+    "label_ar": "نص من كتاب الحصة ص8"
+   },
+   {
+    "en": "Students from different classes write for it. They put their contributions in a box and the team chooses the best ones.",
+    "ar_ly": "طالبات من صفوف مختلفة يكتبو فيها. يحطو اللي كتبوه في صندوق، والفريق يختار أحسن حاجة.",
+    "label_ar": "نص من كتاب الحصة ص8"
+   },
+   {
+    "en": "The notice asks students to choose a section: puzzles, town events, cartoons, problem page, interviews, stories, sports reports, jokes, school news, poetry or letters.",
+    "ar_ly": "الإعلان يقول للطالبات: اختارو قسم من الأقسام — ألغاز، مناسبات المدينة، كاريكاتير، صفحة المشاكل، مقابلات، قصص، تقارير رياضة، نكت، أخبار المدرسة، شعر، ولا رسائل.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Post them here - NOW - and get your name in print!",
+    "ar_ly": "حطّهم هنا توا، ويطلع اسمك مطبوع في المجلة!",
+    "label_ar": "نص من الإعلان في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "8",
+    "instruction": "Read the notice then answer the questions below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "11 sections.",
+      "why_ar": "خلّينا نعدّو العناوين واحد واحد. حطّ صبعك على Puzzles وعدّ: Puzzles واحد، Town events اثنين، Cartoons ثلاثة، وكان كمّلت للآخر تلقى 11. علاش نعدّو بالصبع؟ لأن العين تنسى وترجع من الأول."
+     },
+     {
+      "n": 2,
+      "answer": "Cartoons, Interviews, Jokes, Letters, Poetry, Problem page, Puzzles, School news, Sports reports, Stories, Town events.",
+      "why_ar": "الترتيب الأبجدي زي القاموس: نشوفو أول حرف. C قبل I قبل J قبل L قبل P قبل S قبل T. وكان أول حرف واحد (P)، نروحو للثاني: Poetry فيها o، Problem فيها r، Puzzles فيها u، فـo قبل r قبل u."
+     },
+     {
+      "n": 3,
+      "answer": "a = Cartoons — b = Jokes — c = Poetry — d = Interviews — e = Town events — f = Sports reports — g = School news.",
+      "why_ar": "كل تعريف فيه كلمة تفتح ليك الباب: «small pictures» يعني رسومات صغيرة، وهذي هي Cartoons. «rhyme» يعني نفس الصوت في الآخر، وهذي Poetry. اقرا التعريف وقلّب على الكلمة اللي تعرفها."
+     },
+     {
+      "n": 4,
+      "answer": "Personal answer — e.g. I would read the jokes first because they are funny.",
+      "why_ar": "هذا سؤال على رأيك انت، فما فماش غلط. بس الجواب بلا سبب ما يسواش: قول «نقرا النكت أول لأنها تضحّكني» ولا «نقرا أخبار المدرسة لأني نحب نعرف شنو صار فيها»."
+     }
+    ],
+    "verify_note_ar": "عدد الأقسام والترتيب الأبجدي اتأكدو من صورة الصفحة (300dpi) ومطابقين لمفتاح كتاب المعلّم.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تقرا إعلان المجلة وتجاوب على أربعة أسئلة. الطريقة: نعدّو الأقسام، نرتّبوهم أبجدياً زي القاموس، ونوصّلو كل تعريف بالكلمة اللي تمشي معاه."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "8",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 4 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B (page 4).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص4. الحل كامل تحت في تبويب الواجب، وكل جواب فيه علاش."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص4. المطلوب تطبّق نفس المهارة على تمارين الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "4",
+    "lesson_code": "1.1",
+    "instruction": "Read and complete the sentences. Choose the best words from the box.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "joke",
+      "why_ar": "الجملة تقول «حكا لنا ___ الصبح وكلنا ضحكنا بقوة». اللي يخلّي الناس تضحك هو joke. علاش موش letter؟ لأن الرسالة تنكتب وتنبعث، ما تضحّكش."
+     },
+     {
+      "n": 2,
+      "answer": "letter",
+      "why_ar": "«نورة كتبت ___ للمجلة»: اللي يتكتب ويتبعث هو letter. الفعل wrote يمشي مع الرسالة، موش مع team."
+     },
+     {
+      "n": 3,
+      "answer": "team",
+      "why_ar": "«فريق الكورة متاعنا ما لعبش مليح»: الكلمة اللي تمشي هي team، لأن الفريق هو اللي يلعب ويخسر ويكسب."
+     },
+     {
+      "n": 4,
+      "answer": "well-known",
+      "why_ar": "«نحتاجو شخص ___ في المدينة»: معروف عند ناس كثيرة = well-known. كلمة well تقوّي known، يعني مشهور، موش غير معروف شوية."
+     },
+     {
+      "n": 5,
+      "answer": "poetry",
+      "why_ar": "«ما نحبش نكتب قصص، نحب نكتب ___»: poetry هي الشعر، وهو نوع ثالث غير القصص والمقالات."
+     }
+    ],
+    "why_ar": "المطلوب: تختار كلمة من الصندوق تكمّل كل جملة. الطريقة: اقرا الجملة كاملة، وشوف الكلمة اللي تعطي معنى منطقي، موش اللي تسمعها.",
+    "adjectives_note_ar": "سؤال زيادة في نفس التمرين: «Which sentences can you put these adjectives into?» — interesting وfunny. الجواب: funny في جملة 1 (a funny joke)، وinteresting في جملة 2 (an interesting letter). كتاب المعلّم يقول interesting أحسن مكانها جملة 2.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": "4",
+    "lesson_code": "1.1",
+    "instruction": "Listen and match. Who will write the different sections?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Maysam — c (Problem page)",
+      "why_ar": "ميسام قالت إنها تدير صفحة المشاكل. نسمعو الاسم، وبعدو الخدمة اللي اختارها، فالجواب Problem page."
+     },
+     {
+      "n": 2,
+      "answer": "Sarah — d (Interview)",
+      "why_ar": "ناديا قالت إن سارة تحب تحكي مع الناس. واللي يحكي مع الناس ويسألهم هو اللي يدير Interview، فالجواب d."
+     },
+     {
+      "n": 3,
+      "answer": "Nadia — f (Story)",
+      "why_ar": "ناديا حكات على روحها: «أنا نكتب القصة». اللي يتكلّم على روحو يقول «أنا»، فالجواب Story."
+     },
+     {
+      "n": 4,
+      "answer": "Rasha — b (TV review)",
+      "why_ar": "رشا كانت كتبت أخبار المدرسة، وتوا تحب تبدّل لمراجعة برنامج تلفزيوني. كلمة TV programme هي اللي تدلّك على TV review."
+     },
+     {
+      "n": 5,
+      "answer": "Muna — e (School news)",
+      "why_ar": "مونا طلبت أخبار المدرسة. لاحظ الفرق: رشا بدّلت خدمتها، ومونا خذات الأخبار، فالجواب School news."
+     },
+     {
+      "n": 6,
+      "answer": "Sally — a (Sports news)",
+      "why_ar": "سالي تحب الرياضة وإنجليزيتها مليحة. كلمة sport هي المفتاح، فالجواب Sports news."
+     }
+    ],
+    "why_ar": "المطلوب: تسمع وتوصّل كل واحد بالقسم اللي اختار. الطريقة: نسمعو الاسم، وبعدو الخدمة، ونكتبو الحرف.",
+    "audio_needed": true
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l1-img1",
+    "path": "prep3/u1/images/prep3-u1-l1-img1.jpg",
+    "caption_ar": "صفحة 8 كاملة: نص المقدمة، إعلان المجلة وغلاف A.I.S.G.، الأسئلة 1–4، وصندوق الملكية 's (كتاب الحصة ص8)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98637
+   },
+   {
+    "id": "prep3-u1-l1-img2",
+    "path": "prep3/u1/images/prep3-u1-l1-img2.jpg",
+    "caption_ar": "تمرين A (الفراغات) وتمرين B (توصيل الأقسام) — كتاب الواجب ص4",
+    "w": 800,
+    "h": 851,
+    "bytes": 54795
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري للجمل، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "Go and get the ___ bags. (one boy)",
+    "options": [
+     "boy's",
+     "boys'",
+     "boys"
+    ],
+    "answer": "boy's",
+    "why_ar": "المالك واحد (وليد) = 's قبل الـs."
+   },
+   {
+    "q_en": "The ___ magazines are very interesting. (more than one school)",
+    "options": [
+     "school's",
+     "schools'",
+     "schools"
+    ],
+    "answer": "schools'",
+    "why_ar": "أكثر من مدرسة = الفاصلة بعد الـs، بلا s زايدة."
+   },
+   {
+    "q_en": "Which section has short, funny stories?",
+    "options": [
+     "Poetry",
+     "Jokes",
+     "Letters"
+    ],
+    "answer": "Jokes",
+    "why_ar": "النكت = قصص قصيرة تضحّك."
+   },
+   {
+    "q_en": "Writing with words that rhyme is ___.",
+    "options": [
+     "poetry",
+     "school news",
+     "cartoons"
+    ],
+    "answer": "poetry",
+    "why_ar": "الشعر هو اللي يتقفّل بنفس الصوت."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مراجعة مودل ثاني (تقرير 1 يناير 2027)",
+   "review_result": "12 بند على l1 — اتصلّحوا كلهم في هذي النسخة",
+   "unverified_items": [
+    "أجوبة تمرين السماع (WB B) متأكدة من النص المطبوع في Transcripts ص101، مش من سماع التراك نفسه.",
+    "اسم المدرسة Al-Mustafa Intermediate School for Girls مطبوع في أول سطر من ص8 (والغلاف مكتوب A.I.S.G.) — ما هوش مخترع."
+   ],
+   "status_ar": "مصحّح حسب مراجعة 1 يناير 2027 — جاهز لمراجعة ثانية."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "الحلول مطابقة على مفتاح كتاب المعلّم (Teacher's Book ص19–20) وقراءة الصفحات كصور 300dpi.",
+   "أمثلة المفردات (example) — جمل من الكاتب، بعضها مش منقول حرفيًا من الكتاب."
+  ]
+ }
+}

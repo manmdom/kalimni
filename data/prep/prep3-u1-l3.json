@@ -1,0 +1,653 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.3 (An Interview). المصدر: كتاب الحصة ص10–11، وكتاب الواجب ص5 (تمرين A) وص6 (تمارين B–D). كل الأجوبة مقارنة بمفتاح كتاب المعلّم (ص23–24) والصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l3",
+  "order": 3,
+  "code": "1.3",
+  "title_en": "An Interview",
+  "title_ar": "مقابلة مع السيد جيمز — صاحب مطعم",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "10-11",
+    "pdf_page": "11-12"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "5-6",
+    "pdf_page": "6-7"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. تمرين الواجب A يخص المقابلة اللي في ص10، وتمارين B–D في ص6."
+  },
+  "objectives_ar": [
+   "يقرا مقابلة طويلة ويطلع منها معلومات (شكون، شنو يحب، شنو ما يحبش)",
+   "يتعلم for وsince: for + مدة، since + وقت معيّن",
+   "يستعمل الـgerund بعد like/love/hate/enjoy (cooking, cleaning up)",
+   "يوصف الناس بالصفة ولا بجملة بـwho: helpful people / people who help others"
+  ],
+  "vocabulary": [
+   {
+    "en": "well-known",
+    "ar_ly": "معروف (ناس هلبا يعرفوه)",
+    "ipa": "/ˌwel ˈnəʊn/",
+    "example": "He runs the well-known Pizza Cabin.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "run",
+    "ar_ly": "يدير مشروع/محل",
+    "ipa": "/rʌn/",
+    "example": "He runs Pizza Cabin.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "since",
+    "ar_ly": "من (وقت معيّن)",
+    "ipa": "/sɪns/",
+    "example": "I've lived in Ashby since I was born.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "for",
+    "ar_ly": "لمدة (مدة زمن)",
+    "ipa": "/fɔː(r)/",
+    "example": "I've worked in the café for ten years.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "spare time",
+    "ar_ly": "وقت الفراغ",
+    "ipa": "/ˌspeə ˈtaɪm/",
+    "example": "What do you like doing in your spare time?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dislike",
+    "ar_ly": "ما يحبش حاجة",
+    "ipa": "/dɪsˈlaɪk/",
+    "example": "What kind of people do you dislike?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "polite",
+    "ar_ly": "مؤدب",
+    "ipa": "/pəˈlaɪt/",
+    "example": "I like people who are polite.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "impolite",
+    "ar_ly": "قليل الأدب (عكس مؤدب)",
+    "ipa": "/ˌɪmpəˈlaɪt/",
+    "example": "I don't like people who are impolite.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shout",
+    "ar_ly": "يعيّط",
+    "ipa": "/ʃaʊt/",
+    "example": "I don't like people who shout.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "garden",
+    "ar_ly": "حديقة",
+    "ipa": "/ˈɡɑːdn/",
+    "example": "We have a beautiful garden.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ring road",
+    "ar_ly": "طريق دائري يلف على المدينة",
+    "ipa": "/ˈrɪŋ rəʊd/",
+    "example": "Why don't they build a ring road?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "programme",
+    "ar_ly": "برنامج (تلفزيون)",
+    "ipa": "/ˈprəʊɡræm/",
+    "example": "My favourite programme is A Taste of the Sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "favourite",
+    "ar_ly": "المفضّل",
+    "ipa": "/ˈfeɪvərɪt/",
+    "example": "What's your favourite food?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "for وsince",
+    "explain_ar": "for تجي مع المدة: for ten years، for two weeks، for a long time. since تجي مع نقطة وقت معيّنة: since I was born، since 2016، since last year. يعني for = قداش من وقت، since = من وقتاش."
+   },
+   {
+    "point": "Gerunds بعد like/love/hate/enjoy",
+    "explain_ar": "لما نحكيو على نشاط نحبوه ولا نكرهوه، الفعل يجي + ing: I like cooking. I don't like cleaning up. I love painting. حتى enjoy يجي بعدها ing: I enjoy reading."
+   },
+   {
+    "point": "Relative clauses with who",
+    "explain_ar": "زوز طرق باش توصف الناس: بالصفة — I like helpful people. ولا بجملة بـwho — I like people who help others. who تعوّض الشخص: people who are noisy = ناس مزعجين يعيّطو."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Jack James runs Pizza Cabin, a well-known Italian takeaway and café in the High Street.",
+    "ar_ly": "جاك جيمز يدير بيتزا كابين — مطعم إيطالي معروف في شارع High Street.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "He has worked in the café for ten years, but he has lived in Ashby since he was born.",
+    "ar_ly": "خدم في الكافي عشرة سنين، بس ساكن في آشبي من وقت ولد.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "He enjoys some parts of his work but he doesn't enjoy cleaning up. He loves painting in his spare time.",
+    "ar_ly": "يعجبو شوية من خدمتو، بس ما يعجبوش التنظيف. في وقت الفراغ يحب يرسم.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "He likes polite people and dislikes impolite people who shout. He suggests building a ring road because there are too many cars in the town centre.",
+    "ar_ly": "يحب الناس المؤدبين وما يحبش اللي يعيّطو بلا أدب. واقترح يديرو طريق دائري خاطر الزحمة هلبا في وسط المدينة.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "10",
+    "instruction": "Read it and find words that mean the following: 1 famous 2 the opposite of 'to like' 3 the opposite of 'polite' 4 a road round a town",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "well-known",
+      "why_ar": "well-known معناها famous: معروفة عند ناس كثيرة. الكلمة مركّبة من well + known، يعني معروفة مليح، موش غير سامعين بيها."
+     },
+     {
+      "n": 2,
+      "answer": "dislike",
+      "why_ar": "dislike: اللاحقة dis- في الأول تقلب المعنى. like يحب، وdislike ما يحبش. نفس الشي في agree وdisagree."
+     },
+     {
+      "n": 3,
+      "answer": "impolite",
+      "why_ar": "impolite: اللاحقة im- حتى تقلب المعنى، بس تجي قبل p وm وb. polite مؤدّب، وimpolite قليل الأدب."
+     },
+     {
+      "n": 4,
+      "answer": "ring road",
+      "why_ar": "ring road: الطريق اللي يلف على المدينة زي الخاتم (ring)، ويمشي عليه الناس باش ما يدخلوش للوسط."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص23.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تلقى في النص كلمات بنفس معنى الكلمات المعطية. الطريقة: الكلمة المطلوبة موجودة في النص، نقرا ونقلّب على المرادف."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "10",
+    "instruction": "Now do Exercise A on page 5 of the Workbook.",
+    "audio_needed": false,
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercise A (page 5).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص5. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص5. المطلوب تطبّق نفس مهارة القراية."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "10",
+    "instruction": "Listen to the interview above then read it aloud.",
+    "audio_needed": true,
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Listening and reading aloud - no written answer.",
+      "why_ar": "هذا تمرين سماع وقراية بصوت عالي، فما فماش جواب مكتوب. تسمع المقابلة، وبعدها تقراها بنفس الإيقاع، وتحسّ بالإحساس."
+     }
+    ],
+    "why_ar": "المطلوب: تسمع المقابلة وتقراها بصوت عالي. ما فماش جواب مكتوب، والمهم النطق والإيقاع."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "11",
+    "instruction": "Study the grammar box about periods of time then answer questions 1 to 4.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I've been in this school since 2016.",
+      "why_ar": "since + نقطة وقت: 2016 نقطة بداية، موش مدة. يعني الحال بدا في 2016 ومازال. علاش موش for؟ لأن for تقيس الطول، وsince تحط النقطة."
+     },
+     {
+      "n": 2,
+      "answer": "I've been in this class for a month.",
+      "why_ar": "for + مدة: a month طولها شهر. لو كان قلنا since a month غلط، لأن since تحتاج نقطة (since 1st May) موش طول."
+     },
+     {
+      "n": 3,
+      "answer": "My family has lived here since 1997.",
+      "why_ar": "since + 1997: سنة = نقطة بداية. والفعل has lived في المضارع التام، لأن العيلة مازالت ساكنة."
+     },
+     {
+      "n": 4,
+      "answer": "I've known my best friend for five years.",
+      "why_ar": "for + five years: مدة خمس سنين. الفعل have known في المضارع التام لأن المعرفة مازالت."
+     }
+    ],
+    "why_ar": "المطلوب: تجاوب على أسئلة على روحك بقاعدة since وfor. القاعدة: since + نقطة وقت، وfor + مدة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "E",
+    "printed_page": "11",
+    "instruction": "Study the grammar box about naming activities then answer questions 5 and 6.",
+    "answers": [
+     {
+      "n": 5,
+      "answer": "I love watching films.",
+      "why_ar": "بعد love وenjoy وhate وlike الفعل يجي + ing: love watching. علاش؟ لأنها أفعال تحب ولا تكره، والفعل اللي بعدها حاجة مستمرة."
+     },
+     {
+      "n": 6,
+      "answer": "I don't enjoy playing football.",
+      "why_ar": "don't enjoy + الفعل + ing: النفي يجي على الفعل الأول (don't enjoy)، والفعل الثاني يبقى في ing. ما نقولوش don't enjoy to play."
+     }
+    ],
+    "why_ar": "المطلوب: تحكي على الأنشطة اللي تحبها. القاعدة: بعد love/enjoy/hate الفعل يجي + ing.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "F",
+    "printed_page": "11",
+    "instruction": "Study the grammar box about describing people then ask and answer questions like 7 and 8 (and 9, 10).",
+    "answers": [
+     {
+      "n": 7,
+      "answer": "I like people who are friendly.",
+      "why_ar": "who are + صفة: نوصّفو الناس بـwho، وبعدها are + الصفة: people who are friendly. الصفة ما تجيش وحدها بعد who."
+     },
+     {
+      "n": 8,
+      "answer": "I don't like people who are lazy.",
+      "why_ar": "نفس التركيب في النفي: I don't like people who are lazy. النفي في الأول، وwho are تبقى زيما هي."
+     },
+     {
+      "n": 9,
+      "answer": "I like people who can tell jokes.",
+      "why_ar": "who can + فعل: كان الوصف بفعل نقولو who can tell jokes. can يجي بعدها الفعل بلا to."
+     },
+     {
+      "n": 10,
+      "answer": "I don't like people who tell lies.",
+      "why_ar": "who + فعل في المضارع: who tell lies، بلا are، لأن بعد who جاء فعل عادي موش صفة."
+     }
+    ],
+    "why_ar": "المطلوب: توصّف الناس اللي تحبهم واللي ما تحبهمش. القاعدة: who + are + صفة، ولا who + فعل.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "G",
+    "printed_page": "11",
+    "instruction": "Now do Exercises B to D on page 6 of the Workbook.",
+    "audio_needed": false,
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises B, C and D (page 6).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص6. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص6. المطلوب تطبّق القواعد الثلاثة اللي خذيناهم في الدرس."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "5",
+    "lesson_code": "1.3",
+    "instruction": "Answer these questions about the interview on page 10 of your Course Book. Write short answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "For ten years.",
+      "why_ar": "for ten years: المدة عشرة سنين. السؤال How long يسأل على المدة، والجواب ياخذ for. since ما تمشيش مع ten years."
+     },
+     {
+      "n": 2,
+      "answer": "Since he was born.",
+      "why_ar": "since he was born: وقت الولادة نقطة بداية، فـsince. كلمة born هي اللي تدلّك."
+     },
+     {
+      "n": 3,
+      "answer": "Cleaning up, washing-up and gardening.",
+      "why_ar": "الأفعال الثلاثة من النص: cleaning up، washing-up، gardening، وكلها جايّة بعد enjoy/like/hate، فجايّة بـing."
+     },
+     {
+      "n": 4,
+      "answer": "Because he always learns something.",
+      "why_ar": "النص يقول «I always learn something». السؤال بـWhy، فالجواب يبدا بـBecause وياخذ نفس الجملة."
+     },
+     {
+      "n": 5,
+      "answer": "Because there are too many cars in the town centre.",
+      "why_ar": "النص يقول «There are too many cars in the town centre». المشكلة هي الزحمة في الوسط، ولهذا ما يحبّش يمشي ليه."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص23.",
+    "audio_needed": false,
+    "why_ar": "المطلوب: تجاوب على أسئلة على المقابلة بأجوبة قصيرة. الطريقة: نقرا السؤال، ونقلّب على الجملة اللي في النص تجاوب عليه."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "6",
+    "lesson_code": "1.3",
+    "instruction": "Write answers to these questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I live in Misurata.",
+      "why_ar": "سؤال على مدينتك انت، فالجواب يتبدّل. المهم جملة كاملة فيها اسم المدينة."
+     },
+     {
+      "n": 2,
+      "answer": "I have lived in Misurata since I was born.",
+      "why_ar": "since + نقطة البداية (وقت الولادة)، والفعل have lived في المضارع التام لأن السكنى مازالت."
+     },
+     {
+      "n": 3,
+      "answer": "I have been in this school for three years.",
+      "why_ar": "for + المدة (three years) مع have been. المدة تقول قدّاش، وsince تقول من وقتاش."
+     },
+     {
+      "n": 4,
+      "answer": "I love playing football.",
+      "why_ar": "love + الفعل + ing: playing football. بعد love الفعل يجي بـing دايماً، موش to."
+     },
+     {
+      "n": 5,
+      "answer": "I don't like doing housework or homework.",
+      "why_ar": "don't like + الفعل + ing: doing. النفي على like، والفعل الثاني يبقى بـing."
+     },
+     {
+      "n": 6,
+      "answer": "I like people who are funny and who can tell jokes. I dislike people who tell lies.",
+      "why_ar": "who للوصف: who are funny (صفة)، who can tell jokes (فعل بـcan)، who tell lies (فعل عادي). كل وحدة على شكلها."
+     },
+     {
+      "n": 7,
+      "answer": "I like all the programmes about football. My favourite is Match of the Day.",
+      "why_ar": "سؤال على برنامجك المفضّل: سمّي البرنامج وقول علاش يعجبك. هذا مثال."
+     },
+     {
+      "n": 8,
+      "answer": "There aren't enough places to play football. Why don't we build a new park?",
+      "why_ar": "اقتراح على المشكلة: Why don't we + الفعل بلا to. نفس قاعدة الاقتراح اللي خذيناها في 1.2."
+     }
+    ],
+    "why_ar": "المطلوب: تكتب أجوبة على أسئلة شخصية. الطريقة: جملة كاملة، والقاعدة (for/since، ing، who) تتبع نوع السؤال.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": "6",
+    "lesson_code": "1.3",
+    "instruction": "Read and complete the sentences with for or since.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "for",
+      "why_ar": "half an hour مدة، فـfor. القاعدة: for + طول، since + نقطة بداية."
+     },
+     {
+      "n": 2,
+      "answer": "since",
+      "why_ar": "eight o'clock نقطة في الوقت، فـsince. الساعة بداية، موش مدة."
+     },
+     {
+      "n": 3,
+      "answer": "since",
+      "why_ar": "last night نقطة بداية، فـsince. أي وقت معيّن في الماضي ياخذ since."
+     },
+     {
+      "n": 4,
+      "answer": "for",
+      "why_ar": "two weeks مدة، فـfor. الأرقام مع وحدات الوقت (weeks, years, hours) تجي مع for."
+     }
+    ],
+    "audio_needed": false,
+    "why_ar": "المطلوب: تختار for ولا since. القاعدة: for + مدة (two weeks)، وsince + نقطة بداية (last night)."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "6",
+    "lesson_code": "1.3",
+    "instruction": "Write the words. Be careful with your spelling. (Word-building — words for someone who does something)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "farm = farmer",
+      "why_ar": "farm تولّي farmer: نزيدو -er ونطلعو اسم اللي يخدم في المزرعة. الفعل يورّي الخدمة، و-er تورّي صاحبها."
+     },
+     {
+      "n": 2,
+      "answer": "print = printer",
+      "why_ar": "print تولّي printer: اللي يطبع. نفس اللاحقة -er، ونفس الطريقة."
+     },
+     {
+      "n": 3,
+      "answer": "edit = editor",
+      "why_ar": "edit تولّي editor: اللي يصلّح الكتابة. بعض الأفعال تاخذ -or بدل -er، زيما edit وact."
+     },
+     {
+      "n": 4,
+      "answer": "report = reporter",
+      "why_ar": "report تولّي reporter: اللي يكتب التقارير. لاحظ الفرق: report فعل، وreporter شخص."
+     },
+     {
+      "n": 5,
+      "answer": "teach = teacher",
+      "why_ar": "teach تولّي teacher: اللي يدرّس. زدنا -er على الفعل."
+     },
+     {
+      "n": 6,
+      "answer": "clean = cleaner",
+      "why_ar": "clean تولّي cleaner: اللي ينظّف. نفس اللاحقة، والمعنى يطلع من الفعل."
+     },
+     {
+      "n": 7,
+      "answer": "catch = catcher",
+      "why_ar": "catch تولّي catcher: اللي يمسك. في البيسبول الـcatcher هو اللي يقعد ورا المضرب."
+     },
+     {
+      "n": 8,
+      "answer": "play = player",
+      "why_ar": "play تولّي player: اللي يلعب. نفس القاعدة على كل الألعاب."
+     },
+     {
+      "n": 9,
+      "answer": "skate = skater",
+      "why_ar": "skate تولّي skater: اللي يتزحلق. حيّدنا الـe قبل -er."
+     },
+     {
+      "n": 10,
+      "answer": "football = footballer",
+      "why_ar": "football تولّي footballer: لاعب الكورة. الاسم الكامل ياخذ -er مباشرة."
+     },
+     {
+      "n": 11,
+      "answer": "drive = driver",
+      "why_ar": "drive تولّي driver: اللي يسوق. حيّدنا الـe قبل -er."
+     },
+     {
+      "n": 12,
+      "answer": "swim = swimmer",
+      "why_ar": "swim تولّي swimmer: نضاعفو الـm قبل -er، لأن المقطع قصير وفيه حرف علة واحد."
+     },
+     {
+      "n": 13,
+      "answer": "speak = speaker",
+      "why_ar": "speak تولّي speaker: اللي يحكي. نفس قاعدة -er."
+     },
+     {
+      "n": 14,
+      "answer": "sing = singer",
+      "why_ar": "sing تولّي singer: اللي يغني. نفس القاعدة."
+     },
+     {
+      "n": 15,
+      "answer": "write = writer",
+      "why_ar": "write تولّي writer: اللي يكتب. حيّدنا الـe لأن الكلمة تنتهي بـe صامتة."
+     }
+    ],
+    "why_ar": "المطلوب: تطلع اسم الشخص من الفعل. القاعدة: نزيدو -er ولا -or، مع تصحيح الإملاء (swim تولّي swimmer).",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l3-img1",
+    "path": "prep3/u1/images/prep3-u1-l3-img1.jpg",
+    "caption_ar": "صفحة 10 كاملة: تمرين A، نص المقابلة مع السيد جيمز، تمرين B (إحالة للواجب)، وتمرين C (سماع وقراءة بصوت عالي)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 93506
+   },
+   {
+    "id": "prep3-u1-l3-img2",
+    "path": "prep3/u1/images/prep3-u1-l3-img2.jpg",
+    "caption_ar": "صفحة 11 كاملة: تمارين D (for/since) وE (gerunds) وF (وصف الناس) وG (إحالة للواجب)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 99342
+   },
+   {
+    "id": "prep3-u1-l3-img3",
+    "path": "prep3/u1/images/prep3-u1-l3-img3.jpg",
+    "caption_ar": "صفحة الواجب 5 كاملة: تمرين Lesson 3 A (خمسة أسئلة على المقابلة) — فوقه تمارين Lesson 2",
+    "w": 800,
+    "h": 1070,
+    "bytes": 67883
+   },
+   {
+    "id": "prep3-u1-l3-img4",
+    "path": "prep3/u1/images/prep3-u1-l3-img4.jpg",
+    "caption_ar": "صفحة الواجب 6 كاملة: تمارين B (أسئلة شخصية) وC (for/since) وD (word-building)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 66796
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "10",
+   "note_ar": "نص القراءة هو المقابلة كاملة. الصوت مطلوب: قراءة واضحة، سرعة 0.95–1.0، الأسئلة بصوت مختلف على الأجوبة.",
+   "method_ar": "mp3 لكل سؤال+جواب + ملف كامل للمقابلة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Meet Mr James.",
+    "This month, we talked to Jack James. He runs Pizza Cabin, the well-known Italian takeaway and café in the High Street. I'm sure we've all been there many times with our families.",
+    "How long have you worked at Pizza Cabin, Mr James? - I've worked in the café for ten years, but I've lived in Ashby since I was born.",
+    "Do you enjoy your work? - I enjoy some parts of my work. I don't enjoy cleaning up when the café closes.",
+    "What do you like doing in your spare time? - I love painting.",
+    "What things do you dislike doing? - I don't like washing-up. I have to do that at work. And I hate gardening. It's very hard work. But we have a beautiful garden because my wife loves gardening.",
+    "What kind of people do you like and dislike? - I really like people who are polite and ask for things nicely. I don't like people who are impolite and shout.",
+    "What's your favourite food? - Italian food, of course - pizzas and pasta. But I also like some English food, like fish and chips.",
+    "What's your favourite TV programme? - I watch all the programmes about cooking. My favourite one is A Taste of the Sea. I always learn something.",
+    "Do you have any suggestions for making the town better? - There are too many cars in the town centre. Why don't they build a ring road?"
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "He has worked in the café ___ ten years.",
+    "options": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": "for",
+    "why_ar": "ten years = مدة = for."
+   },
+   {
+    "q_en": "I have lived here ___ I was born.",
+    "options": [
+     "since",
+     "for",
+     "at"
+    ],
+    "answer": "since",
+    "why_ar": "نقطة وقت = since."
+   },
+   {
+    "q_en": "I love ___ in my spare time.",
+    "options": [
+     "paint",
+     "painting",
+     "to paint"
+    ],
+    "answer": "painting",
+    "why_ar": "love + فعل+ing."
+   },
+   {
+    "q_en": "I don't like people ___ shout.",
+    "options": [
+     "who",
+     "which",
+     "what"
+    ],
+    "answer": "who",
+    "why_ar": "للناس نستعملو who."
+   },
+   {
+    "q_en": "Why does Mr James suggest a ring road?",
+    "options": [
+     "Because there are too many cars in the town centre.",
+     "Because he wants a bigger café.",
+     "Because the roads are dirty."
+    ],
+    "answer": "Because there are too many cars in the town centre.",
+    "why_ar": "في آخر المقابلة: There are too many cars in the town centre. Why don't they build a ring road?"
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مراجعة مودل ثاني (تقرير 1 يناير 2027)",
+   "review_result": "بنود l3 اتصلّحوا كلهم في هذي النسخة (زدنا تمرين B وG، رتّبنا A–G، وصحّحنا الدارجة)",
+   "unverified_items": [
+    "أجوبة تمارين D/E/F في كتاب الحصة على روح الطالب — الأجوبة أمثلة من مفتاح المعلّم ص24، مش جواب وحيد.",
+    "تمرين الواجب D (word-building) متأكد من الصفحة والقاعدة؛ مفتاح المعلّم ص24 ما يعطيش قائمة كاملة."
+   ],
+   "status_ar": "مصحّح حسب مراجعة 1 يناير 2027 — جاهز لمراجعة ثانية."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب.",
+   "الحلول مطابقة على مفتاح كتاب المعلّم (ص23–24) وقراءة الصفحات كصور 300dpi.",
+   "تمرين الواجب D (بناء الكلمات) مشروح بالقاعدة والإملاء، مش منقول من الكتاب."
+  ]
+ }
+}

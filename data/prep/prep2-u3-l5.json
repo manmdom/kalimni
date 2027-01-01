@@ -1,0 +1,411 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.5 (The Hungry Fox). المصدر: كتاب الحصة 37، وكتاب الواجب 34–35. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l5",
+  "order": 5,
+  "code": "3.5",
+  "title_en": "The Hungry Fox",
+  "title_ar": "الثعلب الجيعان",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 37,
+    "pdf_page": 38,
+    "page_range_ar": "37"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 34,
+    "pdf_page": 35,
+    "page_range_ar": "34–35"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا قصة الثعلب الجيعان والغربان ويفهم الحيلة اللي عملها الثعلب",
+   "يعرف ظروف الحال (adverbs of manner) ويكوّنها من الصفة + ly",
+   "يستعمل الاستثناءات: fast ما تتغيّرش، و good تولّي well، و y تولّي ily",
+   "يحكي على القصة بالدارجة ويجاوب على الأسئلة الثلاثة"
+  ],
+  "vocabulary": [
+   {
+    "en": "fox",
+    "ar_ly": "ثعلب",
+    "ipa": "/fɒks/",
+    "example": "One day, a fox was looking for food on a farm.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shed",
+    "ar_ly": "كشك",
+    "ipa": "/ʃed/",
+    "example": "He saw a bird on a shed.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "farm",
+    "ar_ly": "مزرعة",
+    "ipa": "/fɑːm/",
+    "example": "A fox was looking for food on a farm.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chickens",
+    "ar_ly": "دجاج",
+    "ipa": "/ˈtʃɪkɪnz/",
+    "example": "Have you seen the chickens?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "meat",
+    "ar_ly": "لحم",
+    "ipa": "/miːt/",
+    "example": "The fox saw some meat under the bird's foot.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "politely",
+    "ar_ly": "بأدب",
+    "ipa": "/pəˈlaɪtli/",
+    "example": "Can I have some meat, please? he asked politely.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "angrily",
+    "ar_ly": "بزعاف",
+    "ipa": "/ˈæŋɡrəli/",
+    "example": "Go away! said the bird angrily.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "slowly",
+    "ar_ly": "بشوية",
+    "ipa": "/ˈsləʊli/",
+    "example": "Have you sung today? asked the fox slowly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "loudly",
+    "ar_ly": "بصوت عالي",
+    "ipa": "/ˈlaʊdli/",
+    "example": "The fox ran away, laughing loudly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beautifully",
+    "ar_ly": "بشكل جميل",
+    "ipa": "/ˈbjuːtɪfli/",
+    "example": "You sing beautifully.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "quickly",
+    "ar_ly": "بالسريع",
+    "ipa": "/ˈkwɪkli/",
+    "example": "The fox picked up the meat quickly.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sing – sung",
+    "ar_ly": "يغنّي",
+    "ipa": "/sɪŋ/",
+    "example": "Have you sung today?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "pick up",
+    "ar_ly": "يرفع / ياخذ من الأرض",
+    "ipa": "/pɪk ʌp/",
+    "example": "The fox picked up the meat.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "run away",
+    "ar_ly": "يهرب",
+    "ipa": "/rʌn əˈweɪ/",
+    "example": "The fox picked up the meat quickly and ran away.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "believe",
+    "ar_ly": "يصدّق",
+    "ipa": "/bɪˈliːv/",
+    "example": "Do you believe the fox?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "ظرف الحال: الصفة + ly",
+    "explain_ar": "الصفة توصّف الاسم: a beautiful song. وظرف الحال يوصّف الفعل ويقول كيفاش صار: The bird sang beautifully. القاعدة: صفة + ly = ظرف. loud > loudly، quick > quickly، polite > politely، beautiful > beautifully."
+   },
+   {
+    "point": "الاستثناءات: y > ily، و fast، و good > well",
+    "explain_ar": "لو الصفة تنتهي بـ y: happy > happily، angry > angrily. fast ما تتغيّرش: He drives fast. و good تولّي well: She is a good singer > She sings well. و bad > badly."
+   },
+   {
+    "point": "الموقع في الجملة",
+    "explain_ar": "الظرف يجي بعد الفعل ولا بعد المفعول: The fox laughed loudly. / He asked politely. وممكن يجي في آخر الجملة بعد كل حاجة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "One day, a fox was looking for food on a farm. He saw a bird on a shed. 'Hello,' said the fox. 'I'm hungry. Have you seen the chickens?' 'No, I haven't. They're my friends. Go away!' said the bird angrily.",
+    "ar_ly": "نهار من النهارات، ثعلب كان يدوّر على ماكلة في مزرعة. شاف طير فوق كشك. قال: «أهلا، أنا جيعان. شفتي الدجاج؟» الطير: «لا، ما شفتهمش. هذوما صحابي. مشي من هنا!» وقالها بزعاف (angrily).",
+    "label_ar": "بداية القصة ص37"
+   },
+   {
+    "en": "The fox saw some meat under the bird's foot. 'Can I have some meat, please?' he asked politely. 'I'm very, very hungry. I haven't eaten today.' 'No, you can't. It's mine,' said the bird.",
+    "ar_ly": "الثعلب شاف شوية لحم تحت رجل الطير. سأل بأدب (politely): «نقدر ناخذ شوية لحم، يعطيك الصحة؟ أنا جيعان هلبا، واليوم ما كليتش». الطير: «لا، ما تقدرش. هذا حقّي».",
+    "label_ar": "الحوار الأول ص37"
+   },
+   {
+    "en": "The fox thought for a minute. 'Um – Have you sung today?' asked the fox slowly. 'I haven't heard you. They tell me you can sing very well.' 'That's right,' said the bird. 'Sing for me, please,' said the fox. 'All right,' said the bird, and began to sing. 'You sing beautifully,' said the fox. 'Can you sing from that tree?'",
+    "ar_ly": "الثعلب فكّر دقيقة، وبعدها سأل بشوية (slowly): «انت غنّيت اليوم؟ أنا ما سمعتكس. يقولوا إنك تغنّي هلبا مليح». الطير قال: «صح». الثعلب: «غنّي لي، يعطيك الصحة». الطير بدا يغنّي، والثعلب قال: «تغنّي بشكل جميل (beautifully). تقدر تغنّي من ذيك الشجرة؟» — هنا بدات الحيلة: الثعلب يبي الطير يطلع ويبعد على اللحم.",
+    "label_ar": "الحيلة ص37"
+   },
+   {
+    "en": "'Thank you,' said the bird, and flew up to the tree. The fox picked up the meat quickly and ran away, laughing loudly.",
+    "ar_ly": "الطير قال «شكراً» وطار للشجرة. وقتها الثعلب شلّ اللحم بالسريع (quickly) وهرب، وهو يضحك بصوت عالي (loudly). الثعلب ما كانش يبي يسمع الغنا، كان يبي اللحم.",
+    "label_ar": "آخر القصة ص37"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 37,
+    "audio_needed": true,
+    "instruction": "Listen and read the story and answer the questions. (1 Why did the fox want to find the chicken? 2 What did the fox tell the bird? Do you believe the fox? 3 Why was the fox laughing?)",
+    "answers_ar": "1 لأنو كان جيعان وكان يدوّر على ماكلة (He was hungry / looking for food). 2 الثعلب قال للطير إنو جيعان وما كالش اليوم، وطلب منّو لحم بأدب، وبعدها مدح غناه وقال «تغنّي بشكل جميل» وطلب منّو يغنّي من الشجرة. هل نصدّقوه؟ لا — كانت حيلة (It was a trick): هو ما كانش يبي الغنا، كان يبي اللحم اللي تحت رجل الطير. 3 لأنه الحيلة نجحت: الطير طار للشجرة، والثعلب شلّ اللحم وهرب يضحك.",
+    "verify_note_ar": "الحل من كتاب المعلم ص64، والقصة مقروءة كاملة من ص37. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "audio_track": 25,
+    "why_ar": "قصة الثعلب والطير. سؤال 1: علاش؟ الجواب مذكور (كان جيعان). سؤال 2: الحيلة تتفهم من الترتيب: مدح الأول باش يوصل للحم. والدرس: المدح الكاذب حيلة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 37,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on pages 34 and 35 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على الصفحتين 34 و 35.",
+    "why_ar": "إحالة: تمارين A–C ص34–35، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 34,
+    "lesson_code": "3.5",
+    "audio_needed": false,
+    "instruction": "Find adverbs of manner in the story on page 26 of your Course Book and write them here.",
+    "why_ar": "ظرف الحال يوصف كيف صار الفعل: angrily، politely. والقاعدة: الظرف يجي بعد الفعل (said angrily)، ويجاوب على سؤال how?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "angrily",
+      "why_ar": "said the bird angrily — الطير رد بزعاف."
+     },
+     {
+      "n": 2,
+      "answer": "politely",
+      "why_ar": "he asked politely — الثعلب سأل بأدب."
+     },
+     {
+      "n": 3,
+      "answer": "well",
+      "why_ar": "you can sing very well — ظرف شاذ (من good)، وفي القصة: They tell me you can sing very well."
+     },
+     {
+      "n": 4,
+      "answer": "beautifully",
+      "why_ar": "You sing beautifully — تغنّي بشكل جميل."
+     },
+     {
+      "n": 5,
+      "answer": "quickly",
+      "why_ar": "picked up the meat quickly — شلّ اللحم بالسريع."
+     },
+     {
+      "n": 6,
+      "answer": "loudly",
+      "why_ar": "laughing loudly — يضحك بصوت عالي."
+     },
+     {
+      "n": 7,
+      "answer": "slowly (إضافة من الكاتب)",
+      "why_ar": "asked the fox slowly — سأل بشوية وهو يفكّر. موجودة في القصة بس مش في مفتاح كتاب المعلم اللي يعطي ستة."
+     }
+    ],
+    "verify_note_ar": "مفتاح كتاب المعلم ص64 يعطي ستة بالترتيب: angrily, politely, well, beautifully, quickly, loudly. وslowly موجودة في القصة («asked the fox slowly») وزدناها كإضافة من الكاتب مش كجواب من المفتاح. الكتاب يكتب «page 26» وهو غلط مطبعي — القصة في ص37."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 34,
+    "lesson_code": "3.5",
+    "audio_needed": false,
+    "instruction": "Choose an adverb to complete the sentences. (carefully, quietly, angrily, easily) 1 Huda put the glass down … because she did not want to break it. 2 Faisal did the test … and got good marks. 3 Amal sang … because the baby was sleeping. 4 Father shouted … when he saw the broken window.",
+    "why_ar": "تختار الظرف من المعنى: ما تبيش تكسّر الكاس > carefully. يعني الظرف يجي على حسب الموقف مش على هواك.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "carefully",
+      "why_ar": "ما تبيش تكسّر الكاس > حطّتها بحذر."
+     },
+     {
+      "n": 2,
+      "answer": "easily",
+      "why_ar": "جابت علامات مليحة > عملت الامتحان بسهولة."
+     },
+     {
+      "n": 3,
+      "answer": "quietly",
+      "why_ar": "البيبي راقد > غنّت بهدوء."
+     },
+     {
+      "n": 4,
+      "answer": "angrily",
+      "why_ar": "شاف الشباك مكسّر > عيّط بزعاف."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص64–65."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 35,
+    "lesson_code": "3.5",
+    "audio_needed": false,
+    "instruction": "Make adverbs from these words. (1 happy 2 sad 3 noisy 4 bad 5 nice) Now use the adverbs and these verbs to make sentences. (laugh, cry, play with friends, swim, speak)",
+    "why_ar": "تكوين الظرف: +ly (sad > sadly)، و y ولّت i (happy > happily). والقاعدة: الصفة توصف اسم، والظرف يوصف فعل.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "happy – happily",
+      "why_ar": "y ولّت i: happily."
+     },
+     {
+      "n": 2,
+      "answer": "sad – sadly",
+      "why_ar": "sad + ly = sadly."
+     },
+     {
+      "n": 3,
+      "answer": "noisy – noisily",
+      "why_ar": "y ولّت i: noisily."
+     },
+     {
+      "n": 4,
+      "answer": "bad – badly",
+      "why_ar": "bad + ly = badly."
+     },
+     {
+      "n": 5,
+      "answer": "nice – nicely",
+      "why_ar": "nice > nicely، الـ e تبقى. اللي تتغيّر هي الـ y: happy > happily."
+     },
+     {
+      "n": 6,
+      "answer": "نموذج للجمل: The children played with their friends happily. / She cried sadly. / He speaks English nicely. / They swam badly. / The boys laughed noisily.",
+      "why_ar": "كل جملة فيها فعل من الصندوق + ظرف من فوق."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص65 (C: happily, sadly, noisily, badly, nicely)؛ الجمل حرة والنموذج من عندنا."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l5-img1",
+    "path": "prep2/u3/images/prep2-u3-l5-cb-story.jpg",
+    "caption_ar": "قصة الثعلب الجيعان كاملة مع الصورتين والأسئلة الثلاثة (كتاب الحصة ص37)",
+    "w": 800,
+    "h": 815,
+    "bytes": 95305
+   },
+   {
+    "id": "prep2-u3-l5-img2",
+    "path": "prep2/u3/images/prep2-u3-l5-cb-adverbs.jpg",
+    "caption_ar": "مربّع القاعدة: ظروف الحال adverbs of manner والاستثناءات (ص37)",
+    "w": 800,
+    "h": 660,
+    "bytes": 69183
+   },
+   {
+    "id": "prep2-u3-l5-img3",
+    "path": "prep2/u3/images/prep2-u3-l5-wb-adverbs.jpg",
+    "caption_ar": "تمارين A و B: ظروف من القصة، وأربع جمل نختار لها الظرف (كتاب الواجب ص34)",
+    "w": 800,
+    "h": 294,
+    "bytes": 14337
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه قصة قراءة (The Hungry Fox، ص37) والمقطع الصوتي يقراها. الصوت ما تولّدش توا — الحقل جاهز للمرحلة الجاية المقطع الرسمي رقم 25. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Why did the fox ask the bird to sing?",
+    "options": [
+     "because he wanted the meat",
+     "because he loved music",
+     "because he was bored"
+    ],
+    "answer": "because he wanted the meat",
+    "why_ar": "الغنا كان حيلة عشان الطير يطلع ويخلّي اللحم."
+   },
+   {
+    "q_en": "The bird sang ___.",
+    "options": [
+     "beautifully",
+     "beautiful",
+     "beauty"
+    ],
+    "answer": "beautifully",
+    "why_ar": "الظرف يوصّف الفعل: sang beautifully."
+   },
+   {
+    "q_en": "Which word is an adverb?",
+    "options": [
+     "quickly",
+     "quick",
+     "quickness"
+    ],
+    "answer": "quickly",
+    "why_ar": "quick صفة، quickness اسم، و quickly ظرف حال."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

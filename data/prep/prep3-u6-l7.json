@@ -1,0 +1,512 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.7 (Career Plans). المصدر: كتاب الحصة ص76–77، كتاب الواجب ص72–74، ومفتاح كتاب المعلّم ص124–126. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u6",
+  "order": 6,
+  "title_en": "Jobs and Professions",
+  "title_ar": "الوظائف والمهن",
+  "course_book_pages": [
+   68,
+   79
+  ],
+  "workbook_pages": [
+   63,
+   76
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u6-l7",
+  "order": 7,
+  "code": "6.7",
+  "title_en": "Career Plans",
+  "title_ar": "خطط المستقبل المهني",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "76-77",
+    "pdf_page": "77-78"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "72-74",
+    "pdf_page": "73-75"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحتين في كتاب الحصة (76–77) وثلاث في الواجب (72–74). ما فماش سماع."
+  },
+  "objectives_ar": [
+   "يقرا أربعة نصوص قصيرة بسرعة ويطلّع معلومة معيّنة من كل واحد (scanning)",
+   "يطابق كلمات جديدة بمعانيها من السياق (carpenter، college، translator، astronaut)",
+   "يكتب السؤال المناسب لجواب معطى",
+   "يصحّح فقرة فيها غلطات إملائية ونحوية ويحسّنها",
+   "يحكي على خطّتو هو للمستقبل بالإنجليزي",
+   "يفرّق بين going to وwhen + الحاضر"
+  ],
+  "vocabulary": [
+   {
+    "en": "career",
+    "ar_ly": "مسيرة مهنية، مستقبل مهني",
+    "ipa": "/kəˈrɪə(r)/",
+    "example": "Before I finish school, I will make a plan for my future career.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "translator",
+    "ar_ly": "مترجم",
+    "ipa": "/trænzˈleɪtə(r)/",
+    "example": "When I finish school, I am going to study English at university because I want to be a translator.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vet",
+    "ar_ly": "طبيب بيطري",
+    "ipa": "/vet/",
+    "example": "I am going to go to college to learn how to make sick animals better. I am going to be a vet.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plan",
+    "ar_ly": "خطّة",
+    "ipa": "/plæn/",
+    "example": "Adel has a clear plan for his future.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "friendly",
+    "ar_ly": "ودود",
+    "ipa": "/ˈfrendli/",
+    "example": "I think I am quite friendly and hard-working.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "vocational school",
+    "ar_ly": "مدرسة مهنية",
+    "ipa": "/vəʊˈkeɪʃənl skuːl/",
+    "example": "I'm going to go to a vocational school to train to be a carpenter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "carpenter",
+    "ar_ly": "نجّار",
+    "ipa": "/ˈkɑːpəntə(r)/",
+    "example": "A carpenter makes tables and chairs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "woodwork",
+    "ar_ly": "النجارة (حرفة الخشب)",
+    "ipa": "/ˈwʊdwɜːk/",
+    "example": "We have a lesson in woodwork twice a week and I love it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "astronaut",
+    "ar_ly": "رائد فضاء",
+    "ipa": "/ˈæstrənɔːt/",
+    "example": "When I finish studying, I am going to fly to the Moon in a spacecraft. I am going to be an astronaut.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hard-working",
+    "ar_ly": "مجتهد، يخدم هلبا",
+    "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
+    "example": "I am very hard-working.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "going to للمستقبل",
+    "explain_ar": "كل النصوص يستعملو going to على الخطط: I am going to be a vet. She is going to study science. الفعل بعد going to في المصدر."
+   },
+   {
+    "point": "when + حاضر، والنتيجة going to",
+    "explain_ar": "What are you going to do when you finish school? الجزء اللي بعد when في الحاضر (finish)، والسؤال على المستقبل. ما نقولوش when you will finish."
+   },
+   {
+    "point": "أدوات الترقيم في الفقرة",
+    "explain_ar": "في تمرين التصحيح: sp. = غلطة إملائية، gr. = غلطة نحوية، join = اربط الجُمل، where? = ناقص مكان. الفقرة تتحسّن بربط الجُمل بـbut وbecause."
+   },
+   {
+    "point": "quite / very",
+    "explain_ar": "I think I am quite friendly (شويّة/بدرجة معقولة) مقابل I am very hard-working (هلبا). quite أضعف من very."
+   },
+   {
+    "point": "good at + اسم/ing",
+    "explain_ar": "I am good at languages / at mathematics / at making things. بعد good at ياخذ اسم ولا فعل بـing، موش مصدر بـto."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I think I am quite friendly and hard-working.",
+    "ar_ly": "نشوف روحي ودود ومجتهد بدرجة معقولة.",
+    "label_ar": "سارة"
+   },
+   {
+    "en": "When I finish school, I am going to study English at university.",
+    "ar_ly": "لما نكمّل المدرسة، ح ندرس إنجليزي في الجامعة.",
+    "label_ar": "سارة"
+   },
+   {
+    "en": "I am going to be a vet.",
+    "ar_ly": "ح نولّي طبيب بيطري.",
+    "label_ar": "عادل"
+   },
+   {
+    "en": "I'm going to go to a vocational school to train to be a carpenter.",
+    "ar_ly": "ح نمشي لمدرسة مهنية باش نتدرّب نجّار.",
+    "label_ar": "خالد"
+   },
+   {
+    "en": "I am going to be an astronaut.",
+    "ar_ly": "ح نولّي رائد فضاء.",
+    "label_ar": "دانيا"
+   },
+   {
+    "en": "We have a lesson in woodwork twice a week.",
+    "ar_ly": "عندنا حصّة نجارة مرّتين في الأسبوع.",
+    "label_ar": "خالد"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "76",
+    "audio_needed": false,
+    "instruction": "Find the answers to these questions as quickly as you can in the four texts. 1 Who thinks they are: a friendly? b hard-working? c patient? 2 Who is good at: a science? b mathematics? c English? d geography? 3 Who is going to go to: a vocational school? b university?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a Sarah and Khalid",
+      "why_ar": "a Sarah and Khalid: سارة قالت إنها شاطرة في الإنجليزي، وخالد كيفها. الدليل كلامهم على روحهم."
+     },
+     {
+      "n": 2,
+      "answer": "b Adel, Sarah and Dania",
+      "why_ar": "b Adel, Sarah and Dania: الثلاثة قالو إنهم يخدمو بجد (hard-working)."
+     },
+     {
+      "n": 3,
+      "answer": "c Adel",
+      "why_ar": "c Adel: هو اللي قال «I am very...» على روحو في هذي الصفة."
+     },
+     {
+      "n": 4,
+      "answer": "2a Adel and Dania",
+      "why_ar": "2a Adel and Dania: عادل ودانيا يحبو biology، والدليل ذكرهم للمادة."
+     },
+     {
+      "n": 5,
+      "answer": "2b Khalid",
+      "why_ar": "2b Khalid: خالد قال «I am good at...» في المادة هذي."
+     },
+     {
+      "n": 6,
+      "answer": "Sarah and Dania",
+      "why_ar": "Sarah and Dania: سارة ودانيا شاطرات في نفس المادة."
+     },
+     {
+      "n": 7,
+      "answer": "2d Dania",
+      "why_ar": "2d Dania: دانيا قالت «I am also...» في هذي المادة."
+     },
+     {
+      "n": 8,
+      "answer": "3a Khalid",
+      "why_ar": "3a Khalid: خالد يبي vocational college، يعني كلية مهنية."
+     },
+     {
+      "n": 9,
+      "answer": "3b Sarah and Dania",
+      "why_ar": "3b Sarah and Dania: سارة ودانيا يبو university، يعني الجامعة."
+     }
+    ],
+    "verify_note_ar": "كل الأجوبة مطبوعة في كتاب المعلّم ص124 تحت A (1 a Sarah and Khalid، b Adel, Sarah and Dania، c Adel؛ 2 a Adel and Dania، b Khalid، c Sarah، d Dania؛ 3 a Khalid، b Sarah and Dania).",
+    "why_ar": "المطلوب: تلقى أجوبة بسرعة من النصوص. الطريقة: نقرا السؤال، ونقلّبو على الاسم ولا المادة في النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "77",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A and B on page 72 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A and B on page 72.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص72. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص72."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "77",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box below then talk to your partner about your career plans.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: What are you going to do when you finish school? I am going to go to university to study medicine.",
+      "why_ar": "تمرين كلام حرّ: تسأل صاحبك شنو ح يدير من بعد المدرسة، ويجاوب بـI am going to...",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين حرّ؛ كتاب المعلّم ص125 يعطي أسئلة وجوابها الممكنة.",
+    "why_ar": "المطلوب: تتكلّم على خطّتك. الطريقة: What are you going to do when you finish school? والجواب بـI am going to."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "77",
+    "audio_needed": false,
+    "instruction": "Now do Exercises C to E on pages 73 and 74 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises C, D and E on pages 73 and 74.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص73 و74. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص73 و74."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "72",
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Find these words in the texts on pages 76 and 77 of your Course Book and match them to their meanings. (astronaut, carpenter, college, translator) 1 somebody who makes things with wood 2 somewhere to study after finishing school 3 somebody who gives the meaning of something written in another language 4 somebody who flies in a spacecraft",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "carpenter",
+      "why_ar": "carpenter: النجّار، والكلمة من نصوص ص76 و77."
+     },
+     {
+      "n": 2,
+      "answer": "college",
+      "why_ar": "college: الكلية، وهي بعد الثانوية."
+     },
+     {
+      "n": 3,
+      "answer": "translator",
+      "why_ar": "translator: المترجم، اللي يحوّل من لغة للغة."
+     },
+     {
+      "n": 4,
+      "answer": "astronaut",
+      "why_ar": "astronaut: رائد الفضاء."
+     }
+    ],
+    "verify_note_ar": "الأجوبة مطبوعة في كتاب المعلّم ص125: 1 carpenter 2 college 3 translator 4 astronaut.",
+    "why_ar": "المطلوب: تلقى كلمات في النصوص. الطريقة: carpenter، college، translator، astronaut كل وحدة في نص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "72",
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Read the answers below and write the questions. 1 ____ When I finish school, I am going to be a newspaper reporter. 2 ____ I am going to study mathematics at university. 3 ____ I am going to work at the airport.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "What are you going to be when you finish school?",
+      "why_ar": "الجواب على المستقبل (I am going to be...)، فالسؤال What are you going to be when you finish school?"
+     },
+     {
+      "n": 2,
+      "answer": "What are you going to study at university?",
+      "why_ar": "الجواب على المادة في الجامعة، فالسؤال What are you going to study at university?"
+     },
+     {
+      "n": 3,
+      "answer": "Where are you going to work?",
+      "why_ar": "الجواب على المكان، فالسؤال Where are you going to work?"
+     }
+    ],
+    "verify_note_ar": "الأسئلة مطبوعة في كتاب المعلّم ص125: 1 What are you going to be when you finish school? 2 What are you going to study at university? 3 Where are you going to work?",
+    "why_ar": "المطلوب: تكتب الأسئلة من الأجوبة. الطريقة: الجواب على المستقبل، فالسؤال يبدا بـWhat are you going to."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "73",
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "This is the draft of somebody's career plan. Correct it and make it better. (الفقرة فيها علامات sp. وgr. وjoin وwhere? وto do what?)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "I am very kind and friendly. My favourite subject at school is English, but I also like geography. At the weekend, I go walking in the hills. I like being outside because I like looking at animals. When I finish school, I am going to be a businessman. Before that, I am going to go to college to study IT.",
+      "why_ar": "التصحيح: أفعال المستقبل be going to، وحروف كبيرة في أول الجمل، ونقطة في الآخر.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "الجواب الممكن مطبوع في كتاب المعلّم ص126؛ الكتاب يقول فما أكثر من صياغة مقبولة.",
+    "why_ar": "المطلوب: تصحّح مسوّدة خطة مهنية. الطريقة: be going to، حروف كبيرة، وترقيم."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "74",
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Write your own career plan. Make sure you answer these questions. What's your personality like? What are you good at? What are your hobbies? What are you going to be when you finish school? Are you going to go to college or university when you finish school?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: I am friendly and hard-working. I am good at English and mathematics. In my spare time I like reading and playing football. When I finish school, I am going to be an engineer. I am going to go to university to study engineering.",
+      "why_ar": "كتابة على روحك: صفاتك، مادتك المفضّلة، وشنو ح تدير. هذا مثال.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "تمرين كتابة حرّ بلا جواب مطبوع (كتاب المعلّم ص126)؛ يمكن يكمّل في البيت.",
+    "why_ar": "المطلوب: تكتب خطّتك. الطريقة: صفاتك، مادتك، وشنو ح تدير، وهذا مثال."
+   },
+   {
+    "exercise": "E",
+    "printed_page": "74",
+    "lesson_code": "6.7",
+    "audio_needed": false,
+    "instruction": "Share your plan with your class.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Example: Read your paragraph to your group. Listen to the others and write down one idea to make your plan better.",
+      "why_ar": "نشاط حرّ: تقرا خطّتك لمجموعتك وتسمع خطط الآخرين، والمهم تتكلّم بجُمل كاملة.",
+      "answer_type": "example"
+     }
+    ],
+    "verify_note_ar": "نشاط حرّ بلا جواب مطبوع (كتاب المعلّم ص126).",
+    "why_ar": "المطلوب: تشارك خطّتك مع القسم. الطريقة: تقراها بصوت عالي وتسمع خطط الآخرين."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u6-l7-img1",
+    "path": "prep3/u6/images/prep3-u6-l7-img1.jpg",
+    "caption_ar": "صفحة 76 من كتاب الحصة: جدول الأسئلة مع نصّي سارة وعادل",
+    "w": 800,
+    "h": 1070,
+    "bytes": 86413
+   },
+   {
+    "id": "prep3-u6-l7-img2",
+    "path": "prep3/u6/images/prep3-u6-l7-img2.jpg",
+    "caption_ar": "صفحة 77 من كتاب الحصة: نصّي خالد ودانيا، تمرين B، وصندوق القواعد going to + when",
+    "w": 800,
+    "h": 1070,
+    "bytes": 91910
+   },
+   {
+    "id": "prep3-u6-l7-img3",
+    "path": "prep3/u6/images/prep3-u6-l7-img3.jpg",
+    "caption_ar": "صفحة 72 من كتاب الواجب: تمرين A (الكلمات ومعانيها) وتمرين B (اكتب السؤال)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 49303
+   },
+   {
+    "id": "prep3-u6-l7-img4",
+    "path": "prep3/u6/images/prep3-u6-l7-img4.jpg",
+    "caption_ar": "صفحة 73 من كتاب الواجب: تمرين C — تصحيح فقرة الخطة المهنية",
+    "w": 800,
+    "h": 1070,
+    "bytes": 56103
+   },
+   {
+    "id": "prep3-u6-l7-img5",
+    "path": "prep3/u6/images/prep3-u6-l7-img5.jpg",
+    "caption_ar": "صفحة 74 من كتاب الواجب: تمرين D (اكتب خطّتك) وتمرين E (شاركها مع القسم)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 40123
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "76-77",
+   "note_ar": "النصوص الأربعة (سارة، عادل، خالد، دانيا) مطبوعين في ص76–77 مع صورهم.",
+   "method_ar": "mp3 للنصوص الأربعة، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Sarah: I am fourteen years old. I think I am quite friendly and hard-working. I passed all my exams last year. At school, I am good at languages. I am very good at English. I am not very good at science. When I finish school, I am going to study English at university because I want to be a translator.",
+    "Adel: I am very hard-working and patient. I have two little brothers and they never make me angry. At the weekend, I always go and help on a friend's farm because I love working with animals. I enjoy working with horses most. At school, I am good at biology. I am going to take my last school exam next year. If I get good marks, I am going to go to college to learn how to make sick animals better. I am going to be a vet.",
+    "Khalid: I think I am quite friendly. At school, I am good at mathematics, but I am not very good at the other subjects. I am very good at making things. We have a lesson in woodwork twice a week and I love it. I make things at home as well - tables, shelves and cupboards. I'm going to go to a vocational school to train to be a carpenter.",
+    "Dania: I am very hard-working. I am also very fit and healthy because I do a lot of sport. My favourite school subjects are science and IT. I am also very good at geography and English. After school, I am going to study science at university. When I finish studying, I am going to fly to the Moon in a spacecraft. I am going to be an astronaut."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Who wants to be a translator?",
+    "options": [
+     "Sarah",
+     "Khalid",
+     "Dania"
+    ],
+    "answer": "Sarah",
+    "why_ar": "نصّ سارة في ص76."
+   },
+   {
+    "q_en": "Who is good at woodwork?",
+    "options": [
+     "Khalid",
+     "Adel",
+     "Sarah"
+    ],
+    "answer": "Khalid",
+    "why_ar": "نصّ خالد في ص77: «We have a lesson in woodwork twice a week»."
+   },
+   {
+    "q_en": "Adel is going to be a:",
+    "options": [
+     "vet",
+     "carpenter",
+     "astronaut"
+    ],
+    "answer": "vet",
+    "why_ar": "آخر جملة في نصّ عادل: «I am going to be a vet» (ص76)."
+   },
+   {
+    "q_en": "What does a carpenter make?",
+    "options": [
+     "things with wood",
+     "spacecraft",
+     "medicines"
+    ],
+    "answer": "things with wood",
+    "why_ar": "تمرين A في واجب ص72: somebody who makes things with wood."
+   },
+   {
+    "q_en": "Dania is going to go to:",
+    "options": [
+     "university",
+     "a vocational school",
+     "college"
+    ],
+    "answer": "university",
+    "why_ar": "«After school, I am going to study science at university» (ص77)."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فماش سماع في هالدرس؛ النصوص مقروءة من ص76–77.",
+    "تمرين C في الواجب فيه أكثر من صياغة مقبولة؛ الجواب المطبوع في كتاب المعلّم ص126 هو «Possible answer».",
+    "تمارين D وE حرّة (كتابة ومشاركة)؛ الأمثلة من الكاتب."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من النصوص الأربعة ومن صندوق القواعد ص77.",
+   "أمثلة المفردات من جُمل النصوص بالحرف.",
+   "شرح التصحيح (sp.، gr.، join) من تمرين C في واجب ص73."
+  ]
+ }
+}

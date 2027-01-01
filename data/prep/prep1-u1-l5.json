@@ -1,0 +1,341 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 1 — الدرس 1.5 (We play football every Wednesday). المصدر: كتاب الحصة ص9، وكتاب الواجب ص7. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u1",
+  "order": 1,
+  "title_en": "Hobbies and routines",
+  "title_ar": "الهوايات والروتين اليومي",
+  "course_book_pages": [
+   5,
+   12
+  ],
+  "workbook_pages": [
+   5,
+   11
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u1-l5",
+  "order": 5,
+  "code": "1.5",
+  "title_en": "We play football every Wednesday",
+  "title_ar": "نلعبو كورة كل أربعاء — أيام الأسبوع",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 9,
+    "pdf_page": 11
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "7-8",
+    "pdf_page": "7-8"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يتعلم أيام الأسبوع السبعة بالترتيب (السبت أول يوم في ليبيا)",
+   "يقول شنو يدير كل يوم: We play football every Wednesday",
+   "يفرق بين go + نشاط (go shopping / go swimming / go cycling) و play + لعبة (play football / play table tennis)",
+   "يستعمل every + اليوم، ويعرف إنها تجي بعد الفعل"
+  ],
+  "vocabulary": [
+   {
+    "en": "Saturday",
+    "ar_ly": "السبت",
+    "ipa": "/ˈsætədeɪ/",
+    "example": "We play basketball every Saturday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Sunday",
+    "ar_ly": "الأحد",
+    "ipa": "/ˈsʌndeɪ/",
+    "example": "I visit my grandparents every Sunday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Monday",
+    "ar_ly": "الاثنين",
+    "ipa": "/ˈmʌndeɪ/",
+    "example": "We play table tennis every Monday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Tuesday",
+    "ar_ly": "الثلاثاء",
+    "ipa": "/ˈtjuːzdeɪ/",
+    "example": "We play volleyball every Tuesday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Wednesday",
+    "ar_ly": "الأربعاء",
+    "ipa": "/ˈwenzdeɪ/",
+    "example": "We play football every Wednesday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Thursday",
+    "ar_ly": "الخميس",
+    "ipa": "/ˈθɜːzdeɪ/",
+    "example": "Thursday is free in the timetable.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Friday",
+    "ar_ly": "الجمعة",
+    "ipa": "/ˈfraɪdeɪ/",
+    "example": "We go to the mosque every Friday.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "timetable",
+    "ar_ly": "جدول المواعيد",
+    "ipa": "/ˈtaɪmteɪbl/",
+    "example": "Look at the timetable.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "every + يوم",
+    "explain_ar": "every Wednesday = كل أربعاء. تجي بعد الفعل: We play football every Wednesday. مش We play every Wednesday football."
+   },
+   {
+    "point": "go + ing / play + لعبة",
+    "explain_ar": "go shopping, go swimming, go cycling (بـ ing). play football, play table tennis, play volleyball (بلا ing)."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Hasan: What day is it today? Ali: It's Wednesday. Hasan: We play football every Wednesday.",
+    "ar_ly": "حسن: شنو اليوم؟ علي: الأربعاء. حسن: نلعبو كورة كل أربعاء.",
+    "label_ar": "نص مطبوع في الكتاب (الحوار)"
+   },
+   {
+    "en": "The timetable: Saturday basketball, Sunday empty, Monday table tennis, Tuesday volleyball, Wednesday football, Thursday empty, Friday: go to the mosque.",
+    "ar_ly": "الجدول: السبت باسكتبول، الأحد فاضي، الاثنين تنس طاولة، الثلاثاء طايرة، الأربعاء كورة، الخميس فاضي، الجمعة نمشيو للجامع.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 9,
+    "instruction": "Say the words. Practise the correct pronunciation.",
+    "answers_ar": "الأيام بالترتيب: Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday. النبرة على المقطع الأول في كلها. Wednesday تنطق «وِنزدي» (الدال الأولى ساكتة).",
+    "audio_needed": true,
+    "why_ar": "أيام الأسبوع سبعة، وكلها أسماء تاخذ حرف كبير في الأول. Wednesday صعيبة في النطق: «وِنزدي»، والدال الأولى ساكتة. علاش نحفظوها؟ لأنها تتكرر في كل وحدة جاية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 9,
+    "instruction": "Read the conversation in pairs.",
+    "answers_ar": "حسن: What day is it today? — علي: It's Wednesday. — حسن: We play football every Wednesday. — علي: We play table tennis every Monday. — حسن: We play basketball every Saturday.",
+    "audio_needed": true,
+    "why_ar": "سؤال اليوم: What day is it today? والجواب It's + اليوم. وللتكرار: We play football every Wednesday. علاش every؟ لأنها معناها «كل» أربعا، يعني الحاجة تتكرر كل أسبوع."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 9,
+    "instruction": "Now talk about Hasan and Ali.",
+    "answers_ar": "They play basketball every Saturday. / They play table tennis every Monday. / They play volleyball every Tuesday. / They play football every Wednesday. / They go to the mosque every Friday. (الأحد والخميس فاضيين — ما نقولوش عليهم حاجة.)",
+    "audio_needed": false,
+    "why_ar": "توا نحكيو على حسن وعلي، مو علينا. فالفاعل يتبدّل من We لـ They. علاش الفعل ما تبدّلش؟ لأن الفعل في الحاضر البسيط ياخذ s مع he/she/it بس، وThey مثل We."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 7,
+    "lesson_code": "1.5",
+    "instruction": "Write the days.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It's Saturday",
+      "why_ar": "الدائرة على أول S = السبت (مثال محلول في الكتاب)."
+     },
+     {
+      "n": 2,
+      "answer": "It's Tuesday",
+      "why_ar": "الدائرة على الحرف الرابع T = Tuesday."
+     },
+     {
+      "n": 3,
+      "answer": "It's Friday",
+      "why_ar": "الدائرة على F = Friday."
+     },
+     {
+      "n": 4,
+      "answer": "It's Monday",
+      "why_ar": "الدائرة على M = Monday."
+     },
+     {
+      "n": 5,
+      "answer": "It's Tuesday",
+      "why_ar": "الدائرة على الحرف الرابع T = Tuesday. الكتاب كرّر الثلاثاء في البندين 2 و5، والخميس مش موجود في التمرين — نكتب اللي في الصفحة وما نخمّنوش."
+     },
+     {
+      "n": 6,
+      "answer": "It's Wednesday",
+      "why_ar": "الدائرة على W = Wednesday."
+     },
+     {
+      "n": 7,
+      "answer": "It's Sunday",
+      "why_ar": "الدائرة على S الثاني = Sunday."
+     }
+    ],
+    "why_ar": "نقرا الحرف اللي في الدائرة ونطلّع اليوم: S الأولى = Saturday، S الثانية = Sunday، M = Monday، T الأولى = Tuesday، W = Wednesday، T الثانية = Thursday، F = Friday. علاش نبداو من الحرف؟ لأن التمرين يراجع نفس ترتيب أيام الأسبوع اللي في كتاب الحصة.",
+    "verify_note_ar": "مقروء من صورة ص7: البندان 2 و5 فيهم نفس الحرف T في الموضع الرابع، فالكتاب كرّر الثلاثاء والخميس ما جاءش."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 8,
+    "lesson_code": "1.5",
+    "instruction": "Put the activities in the correct place in the table.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "go: shopping, swimming, cycling",
+      "why_ar": "بعد go الفعل يجي بـ ing."
+     },
+     {
+      "n": 2,
+      "answer": "play: football, table tennis, volleyball",
+      "why_ar": "بعد play اسم اللعبة بلا ing."
+     }
+    ],
+    "why_ar": "القاعدة: بعد go الفعل بـ ing (go shopping)، وبعد play اسم اللعبة بلا ing (play football). علاش؟ لأن go تحب الحركة، وplay تحب اسم اللعبة — نفس القاعدة اللي في 1.3."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 8,
+    "lesson_code": "1.5",
+    "instruction": "Ask your partner what he or she does every week.",
+    "answers_ar": "تمرين كلام: What do you do every Saturday? — I play basketball every Saturday. والجدول نفسه حق 1.5 موجود في الصفحة.",
+    "audio_needed": false,
+    "why_ar": "السؤال What do you do every Saturday? والجواب I + فعل + every + اليوم. علاش every؟ لأننا نحكيو على عادة تتكرر كل أسبوع."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 8,
+    "lesson_code": "1.5",
+    "instruction": "Write sentences.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He goes to the mosque every Friday. (مثال محلول)",
+      "why_ar": "he + الفعل بـ s: goes."
+     },
+     {
+      "n": 2,
+      "answer": "He plays basketball every Saturday.",
+      "why_ar": "play + s مع he."
+     },
+     {
+      "n": 3,
+      "answer": "He plays table tennis every Monday.",
+      "why_ar": "play + s مع he."
+     },
+     {
+      "n": 4,
+      "answer": "He plays volleyball every Tuesday.",
+      "why_ar": "play + s مع he."
+     },
+     {
+      "n": 5,
+      "answer": "He plays football every Wednesday.",
+      "why_ar": "play + s مع he."
+     }
+    ],
+    "why_ar": "he + الفعل + s: he goes، he plays. علاش goes فيها es؟ لأن go تنتهي بـ o. والباقي plays عادي. والقاعدة نفسها اللي خذيناها في 1.4."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u1-l5-img1",
+    "path": "prep1/u1/images/prep1-u1-l5-cb-c.jpg",
+    "caption_ar": "جدول الأسبوع — الأنشطة وأيامها (كتاب الحصة ص9)",
+    "w": 800,
+    "h": 548,
+    "bytes": 44989
+   },
+   {
+    "id": "prep1-u1-l5-img2",
+    "path": "prep1/u1/images/prep1-u1-l5-wb-a.jpg",
+    "caption_ar": "تمرين A — اكتب الأيام (كتاب الواجب ص7)",
+    "w": 800,
+    "h": 621,
+    "bytes": 27600
+   },
+   {
+    "id": "prep1-u1-l5-img3",
+    "path": "prep1/u1/images/prep1-u1-l5-wb-b.jpg",
+    "caption_ar": "تمرين B — go ولا play (كتاب الواجب ص8)",
+    "w": 800,
+    "h": 604,
+    "bytes": 31664
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "We play football ___ Wednesday.",
+    "options": [
+     "every",
+     "all",
+     "at"
+    ],
+    "answer": "every",
+    "why_ar": "every Wednesday = كل أربعاء."
+   },
+   {
+    "q_en": "We ___ shopping every Friday.",
+    "options": [
+     "play",
+     "go",
+     "do"
+    ],
+    "answer": "go",
+    "why_ar": "go shopping (بـ ing)."
+   },
+   {
+    "q_en": "He ___ to the mosque every Friday.",
+    "options": [
+     "go",
+     "goes",
+     "going"
+    ],
+    "answer": "goes",
+    "why_ar": "he + الفعل بـ s."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi (1 يناير 2027)."
+  ]
+ }
+}

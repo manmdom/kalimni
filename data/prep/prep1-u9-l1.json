@@ -1,0 +1,378 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 9 — الدرس 9.1 (Dates). المصدر: كتاب الحصة ص69، وكتاب الواجب ص66. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u9",
+  "order": 9,
+  "title_en": "Dates and birthdays",
+  "title_ar": "التواريخ وأعياد الميلاد",
+  "course_book_pages": [
+   69,
+   76
+  ],
+  "workbook_pages": [
+   66,
+   73
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u9-l1",
+  "order": 1,
+  "code": "9.1",
+  "title_en": "Dates",
+  "title_ar": "التواريخ — الأعداد الترتيبية",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 69,
+    "pdf_page": 71
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 66,
+    "pdf_page": 66
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يعدّ الأعداد الترتيبية من first لـ thirty-first ويعرف الشواذ: first, second, third, fifth, eighth, ninth, twelfth, twentieth, thirtieth",
+   "يكتب التاريخ بالرقم (6th May) ويقراه بالكلمات (the sixth of May)",
+   "يستعمل on قبل التاريخ واليوم: on 6th May, on Monday",
+   "يسأل ويجاوب: What day is the fifth of May? — It's a Friday. و What is the date today?"
+  ],
+  "vocabulary": [
+   {
+    "en": "date",
+    "ar_ly": "تاريخ",
+    "ipa": "/deɪt/",
+    "example": "What is the date today?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "birthday",
+    "ar_ly": "عيد ميلاد",
+    "ipa": "/ˈbɜːθdeɪ/",
+    "example": "It's my birthday on 6th May.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "calendar",
+    "ar_ly": "تقويم",
+    "ipa": "/ˈkælɪndə/",
+    "example": "Circle the dates on the calendar.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "month",
+    "ar_ly": "شهر",
+    "ipa": "/mʌnθ/",
+    "example": "May is a month.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "holiday",
+    "ar_ly": "عطلة",
+    "ipa": "/ˈhɒlədeɪ/",
+    "example": "There's a school holiday on the first of May.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "weekend",
+    "ar_ly": "نهاية الأسبوع",
+    "ipa": "/ˈwiːkend/",
+    "example": "We're going to the lake for the weekend.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "first",
+    "ar_ly": "الأول",
+    "ipa": "/fɜːst/",
+    "example": "the first of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "second",
+    "ar_ly": "الثاني",
+    "ipa": "/ˈsekənd/",
+    "example": "the second of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "third",
+    "ar_ly": "الثالث",
+    "ipa": "/θɜːd/",
+    "example": "the third of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fifth",
+    "ar_ly": "الخامس",
+    "ipa": "/fɪfθ/",
+    "example": "the fifth of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "eighth",
+    "ar_ly": "الثامن",
+    "ipa": "/eɪtθ/",
+    "example": "the eighth of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ninth",
+    "ar_ly": "التاسع",
+    "ipa": "/naɪnθ/",
+    "example": "the ninth of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "twelfth",
+    "ar_ly": "الثاني عشر",
+    "ipa": "/twelfθ/",
+    "example": "the twelfth of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "twentieth",
+    "ar_ly": "العشرين",
+    "ipa": "/ˈtwentiəθ/",
+    "example": "the twentieth of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "thirtieth",
+    "ar_ly": "الثلاثين",
+    "ipa": "/ˈθɜːtiəθ/",
+    "example": "the thirtieth of May",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "thirty-first",
+    "ar_ly": "الحادي والثلاثين",
+    "ipa": "/ˌθɜːti ˈfɜːst/",
+    "example": "the thirty-first of May",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الأعداد الترتيبية",
+    "explain_ar": "نضيف th لأغلب الأعداد: fourth, sixth, seventh, tenth, eleventh, thirteenth … nineteenth. والشواذ نحفظوهم: first, second, third, fifth, eighth, ninth, twelfth."
+   },
+   {
+    "point": "من 20 وطلع",
+    "explain_ar": "العشرات تاخد ieth: twentieth, thirtieth. والمركّب يبدّل الجزء الأخير بس: twenty-first, twenty-second, twenty-fourth, thirty-first."
+   },
+   {
+    "point": "on قبل التاريخ",
+    "explain_ar": "on + التاريخ أو اليوم: on 6th May, on the first of May, on Friday. ما نقولوش in 6th May."
+   },
+   {
+    "point": "كيف نقرا التاريخ",
+    "explain_ar": "6th May تنقرا the sixth of May. والكتابة بالرقم عادي تنقبل في الكتاب."
+   },
+   {
+    "point": "السؤال على اليوم",
+    "explain_ar": "What day is the fifth of May? — It's a Friday. · What is the date today? — It's the first of January."
+   }
+  ],
+  "explain": [
+   {
+    "en": "It's my birthday on 6th May.",
+    "ar_ly": "عيد ميلادي في 6 مايو.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص69)"
+   },
+   {
+    "en": "There's a school holiday on the first of May.",
+    "ar_ly": "فيه عطلة مدرسة في أول مايو.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص69)"
+   },
+   {
+    "en": "We're going to the lake for the weekend on the twenty fifth of May.",
+    "ar_ly": "رايحين للبحيرة نهاية الأسبوع في الخامس والعشرين من مايو.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص69)"
+   },
+   {
+    "en": "Ali's father is going to England on the thirtieth of May.",
+    "ar_ly": "بابا علي رايح إنجلترا في الثلاثين من مايو.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص69)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 69,
+    "instruction": "Listen and identify the dates. Circle the dates on the calendar.",
+    "answers_ar": "التواريخ اللي انقالت: 6th May · the first of May · the twenty fifth of May · the thirtieth of May. فندوّرو في تقويم مايو على 1 و 6 و 25 و 30.",
+    "why_ar": "التواريخ اللي انقالت: 6th May، the first of May، the twenty fifth of May، the thirtieth of May. علاش ندوّرو في التقويم؟ لأن التقويم هو اللي يورينا كل رقم في أي خانة.",
+    "audio_needed": true,
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي مش متوفر معانا. الحل مبني على الجمل المطبوعة في نفس الصفحة، ما فيهوش تخمين."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 69,
+    "instruction": "Say these dates.",
+    "answers_ar": "the third of May · the twenty-fourth of May · the nineteenth of May · the thirty-first of May.",
+    "why_ar": "التاريخ ينقرا: the + العدد الترتيبي + of + الشهر، زي the third of May. علاش الترتيبي؟ لأن اليوم رقم في الشهر مو عدد معدود، فنقولو third مو three.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 69,
+    "instruction": "Look at the calendar. Ask and answer questions.",
+    "answers_ar": "حسب تقويم الكتاب: 1 مايو = Monday · 5 مايو = Friday · 6 مايو = Saturday · 19 مايو = Friday · 25 مايو = Thursday · 30 مايو = Tuesday · 31 مايو = Wednesday. مثال السؤال والجواب: What day is the fifth of May? — It's a Friday.",
+    "why_ar": "السؤال: What day is the fifth of May? — It's a Friday. علاش ندورو في التقويم؟ لأن اليوم مربوط بالتاريخ، والتقويم هو اللي يقول.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "D",
+    "printed_page": 69,
+    "instruction": "What is the date today?",
+    "answers_ar": "جواب حرّ: It's the first of January. (الطالب يقول تاريخ اليوم اللي هو فيه.)",
+    "why_ar": "تاريخ اليوم يتغيّر كل يوم، فالجواب من التقويم مو من الكتاب: It's the first of January. علاش؟ لأن السؤال على اليوم اللي إنت فيه.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 66,
+    "lesson_code": "9.1",
+    "instruction": "Match the numbers and the words.",
+    "answers_ar": "1st – first · 2nd – second · 3rd – third · 4th – fourth · 5th – fifth · 6th – sixth · 7th – seventh · 8th – eighth · 9th – ninth · 10th – tenth · 11th – eleventh · 12th – twelfth.",
+    "why_ar": "نوصّلو الرقم بالكلمة: 1st first، 2nd second، 3rd third. علاش هذي مختلفة؟ لأن الأعداد الترتيبية الأولى شاذة، والباقي ياخذ th.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 66,
+    "lesson_code": "9.1",
+    "instruction": "Say these numbers.",
+    "answers_ar": "15th – fifteenth · 20th – twentieth · 30th – thirtieth (مكتوبة في الكتاب كنموذج).",
+    "why_ar": "15th fifteenth، 20th twentieth، 30th thirtieth. علاش twentieth فيها i؟ لأن twenty تتحول لـ twentieth قبل th.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 66,
+    "lesson_code": "9.1",
+    "instruction": "Write the dates in words.",
+    "answers_ar": "20th May → the twentieth of May (نموذج في الكتاب) · 30th July → the thirtieth of July · 24th September → the twenty-fourth of September · 22nd August → the twenty-second of August · 19th February → the nineteenth of February · 27th March → the twenty-seventh of March.",
+    "why_ar": "نكتبو التاريخ بالكلمات: 20th May ← the twentieth of May. علاش the وof؟ لأن هذا هو ترتيب التاريخ في الإنجليزي.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u9-l1-img1",
+    "path": "prep1/u9/images/prep1-u9-l1-cb-a.jpg",
+    "caption_ar": "تمرين A — نسمع ونحدّد التواريخ على تقويم مايو (كتاب الحصة ص69)",
+    "w": 800,
+    "h": 851,
+    "bytes": 82587
+   },
+   {
+    "id": "prep1-u9-l1-img2",
+    "path": "prep1/u9/images/prep1-u9-l1-cb-b.jpg",
+    "caption_ar": "صندوق الكلمات الترتيبية first…twentieth (تحت تمرين A) — ص69",
+    "w": 800,
+    "h": 676,
+    "bytes": 59624
+   },
+   {
+    "id": "prep1-u9-l1-img3",
+    "path": "prep1/u9/images/prep1-u9-l1-cb-cd.jpg",
+    "caption_ar": "تمرين B و C و D — نقولو التواريخ ونسألو عليها — ص69",
+    "w": 800,
+    "h": 760,
+    "bytes": 65228
+   },
+   {
+    "id": "prep1-u9-l1-img4",
+    "path": "prep1/u9/images/prep1-u9-l1-wb-ab.jpg",
+    "caption_ar": "تمرين A و B — نوصّلو الأرقام بالكلمات ونقولوها (كتاب الواجب ص66)",
+    "w": 800,
+    "h": 562,
+    "bytes": 30558
+   },
+   {
+    "id": "prep1-u9-l1-img5",
+    "path": "prep1/u9/images/prep1-u9-l1-wb-c.jpg",
+    "caption_ar": "تمرين C — نكتب التواريخ بالكلمات (كتاب الواجب ص66)",
+    "w": 800,
+    "h": 604,
+    "bytes": 31188
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "1 May is ___ Monday.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "on",
+    "why_ar": "قبل اليوم نستعملو on: on Monday."
+   },
+   {
+    "q_en": "12 → the ___ of May",
+    "options": [
+     "twelveth",
+     "twelfth",
+     "twelfthth"
+    ],
+    "answer": "twelfth",
+    "why_ar": "twelve تصير twelfth (f بدل ve)."
+   },
+   {
+    "q_en": "20th = the ___",
+    "options": [
+     "twentieth",
+     "twentyth",
+     "twentith"
+    ],
+    "answer": "twentieth",
+    "why_ar": "العشرات تاخد ieth: twentieth."
+   },
+   {
+    "q_en": "It's my birthday ___ 6th May.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why_ar": "قبل التاريخ نستعملو on."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "9.1 CB A — سماع بلا صوت رسمي؛ الحل من الجمل المطبوعة في الصفحة نفسها.",
+    "9.1 CB D — جواب حرّ يتغيّر حسب اليوم."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص69 كصورة (1 يناير 2027).",
+   "workbook_answers — ص66."
+  ]
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 3 — الدرس 3.1 (I've Finished my Work). المصدر: كتاب الحصة 32، وكتاب الواجب 28–29. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u3",
+  "order": 3,
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "course_book_pages": [
+   30,
+   41
+  ],
+  "workbook_pages": [
+   28,
+   40
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u3-l1",
+  "order": 1,
+  "code": "3.1",
+  "title_en": "I've Finished my Work",
+  "title_ar": "كمّلت شغلي",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 32,
+    "pdf_page": 33,
+    "page_range_ar": "32"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 28,
+    "pdf_page": 29,
+    "page_range_ar": "28–29"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص32 = PDF 33، ص41 = PDF 42؛ الواجب ص28 = PDF 29، ص40 = PDF 41."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا أغنية الدرس ويطلّع منها الأفعال في التصريف الثالث",
+   "يفهم إنو المضارع التام = have/has + التصريف الثالث، ويستعمله على شغل خلّص توا",
+   "يفرّق بين الفعل المنتظم (زيد عليه -ed) والفعل الشاذ (swept)",
+   "يحكي على شغل الدار بالدارجة وبالإنجليزي: نظّفت، غسلت، كنست، صبغت، رتّبت، سقيت",
+   "يسأل ويجاوب: Is there anything else you want me to do?"
+  ],
+  "vocabulary": [
+   {
+    "en": "clean",
+    "ar_ly": "ينظّف",
+    "ipa": "/kliːn/",
+    "example": "I've cleaned the windows.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wash",
+    "ar_ly": "يغسل",
+    "ipa": "/wɒʃ/",
+    "example": "I've washed the floor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sweep",
+    "ar_ly": "يكنس",
+    "ipa": "/swiːp/",
+    "example": "I've swept the path.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "paint",
+    "ar_ly": "يصبغ",
+    "ipa": "/peɪnt/",
+    "example": "I've painted the door.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "tidy",
+    "ar_ly": "يرتّب",
+    "ipa": "/ˈtaɪdi/",
+    "example": "I've tidied my garden.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "water",
+    "ar_ly": "يسقي",
+    "ipa": "/ˈwɔːtə/",
+    "example": "I've watered the plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "floor",
+    "ar_ly": "أرضية",
+    "ipa": "/flɔː/",
+    "example": "I've washed the floor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "path",
+    "ar_ly": "ممشى / درب",
+    "ipa": "/pɑːθ/",
+    "example": "I've swept the path.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "windows",
+    "ar_ly": "شبابيك",
+    "ipa": "/ˈwɪndəʊz/",
+    "example": "I've cleaned the windows.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "garden",
+    "ar_ly": "جنينة",
+    "ipa": "/ˈɡɑːdn/",
+    "example": "I've tidied my garden.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plants",
+    "ar_ly": "زرع / نباتات",
+    "ipa": "/plɑːnts/",
+    "example": "I've watered the plants.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "finish",
+    "ar_ly": "يخلّص / يكمّل",
+    "ipa": "/ˈfɪnɪʃ/",
+    "example": "I've finished my work.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "anything else",
+    "ar_ly": "حاجة أخرى",
+    "ipa": "/ˈeniθɪŋ els/",
+    "example": "Is there anything else you want me to do?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "past participle",
+    "ar_ly": "التصريف الثالث",
+    "ipa": "/pɑːst ˈpɑːtɪsɪpl/",
+    "example": "Swept is the past participle of sweep.",
+    "vocabulary_type": "grammar_term"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المضارع التام: have / has + التصريف الثالث",
+    "explain_ar": "نبداو بـ have (مع I, you, we, they) ولا has (مع he, she, it)، وبعدها التصريف الثالث للفعل. I have cleaned = I've cleaned. He has cleaned = He's cleaned. النفي: haven't / hasn't + التصريف الثالث."
+   },
+   {
+    "point": "متى نستعملو المضارع التام",
+    "explain_ar": "على حاجة صارت توا، ولا اليوم، ولا هذا الأسبوع، ولا هذا الشهر، ولا هذا العام — يعني نتيجتها مازالت باينة توا. لو قلنا وقت محدد خلاص (yesterday, last week) نستعملو الماضي البسيط، مش المضارع التام."
+   },
+   {
+    "point": "كيفاش نعملو التصريف الثالث",
+    "explain_ar": "الفعل المنتظم: نزيدو -ed (clean > cleaned، paint > painted، finish > finished). ولو الفعل ينتهي بـ y بعد حرف ساكن: الـ y تولّي i ونزيدو -ed (tidy > tidied). الأفعال الشاذة نحفظوها: sweep > swept، see > seen، go > gone."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I've cleaned the windows and washed the floor. / I've swept the path and painted the door.",
+    "ar_ly": "نظّفت الشبابيك وغسلت الأرضية، وكنست الممشى وصبغت الباب. I've = I have، وبعدها التصريف الثالث: cleaned و washed و swept و painted. لاحظ: sweep تصريفها الثالث swept، مش sweeped.",
+    "label_ar": "أول بيتين من الأغنية ص32"
+   },
+   {
+    "en": "Is there anything else you want me to do? / I've finished my work and want something new.",
+    "ar_ly": "«فيه حاجة أخرى تبيها نعملها؟» و«كمّلت شغلي ونبي حاجة جديدة». want me to do = تبي منّي نعمل. و«something new» = حاجة جديدة، الصفة تجي قبل الاسم في الإنجليزي.",
+    "label_ar": "اللازمة اللي تتكرّر في الأغنية ص32"
+   },
+   {
+    "en": "I've tidied my garden and watered the plants. / I've talked to my uncles and talked to my aunts.",
+    "ar_ly": "رتّبت الجنينة وسقيت الزرع، وهدرت مع أعمامي وخالاتي. tidy > tidied (الـ y ولّت i)، و water > watered و talk > talked عاديين. الكلمات اللي تبدأ بـ -ed تنطق /t/ ولا /d/ ولا /ɪd/ حسب آخر حرف.",
+    "label_ar": "آخر بيتين من الأغنية ص32"
+   },
+   {
+    "en": "We make the Present Perfect tense like this: have/has + the past participle of the verb.",
+    "ar_ly": "هذه هي القاعدة اللي في المربّع: have ولا has + التصريف الثالث. الترتيب في الجملة: الفاعل + have/has + التصريف الثالث + باقي الجملة.",
+    "label_ar": "مربّع القاعدة ص32"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 32,
+    "audio_needed": true,
+    "instruction": "Sing a song.",
+    "answers_ar": "الأغنية ما فيهاش فراغات — كلماتها مطبوعة كاملة تحت الصور، والطالب يقراها ويغنّيها مع المقطع الصوتي 22 للدرس. الصور: السطر الأول 1 تنظيف الشباك 2 غسل الأرضية 3 كنس الممشى 4 صبغ الباب، وتحته زوز صور صغار: سقي الزرع، والكلام في التلفون. والأغنية تزيد سقي الزرع والكلام مع الأعمام والخالات.",
+    "verify_note_ar": "الصفحة مقروءة كاملة بالزوم: الأغنية نص مفتوح مافيش فيها حلول، وتحتها زوز صور صغار (سقي الزرع + التلفون) مش أربع صور بس. المقطع الرسمي 22 (كتاب المعلم ص58)، ونصه في Transcripts كتاب الحصة ص93+.",
+    "audio_track": 22,
+    "why_ar": "درس اليوم على زمن جديد: المضارع التام (have/has + التصريف الثالث). فكرتو: حاجة صارت في الماضي ونتيجتها باينة توا. الأغنية كلها بهذا الشكل (I've washed…)، فغنّيها وركّز على الفعل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 32,
+    "audio_needed": false,
+    "instruction": "Ask and answer. (1 How many different past participles can you find on page 32? 2 What do you add to the verb to make a past participle? 3 Two past participles are different. Can you find them?)",
+    "answers_ar": "1 الصفحة فيها 13 موضع للتصريف الثالث، بس 12 كلمة مختلفة: washed تجي مرتين (في الأغنية «I've washed the floor» وفي مربّع القاعدة «He has not washed the car»). الأغنية: cleaned, washed, swept, painted, finished, tidied, watered, talked (8). وتمارين الصفحة: cooked, mixed, helped, watched (4). 2 نزيدو -ed لآخر الفعل. 3 الكلمتين المختلفتين: swept (من sweep) و tidied (الـ y ولّت i قبل -ed).",
+    "verify_note_ar": "الحل من كتاب المعلم ص56، والأغنية ومربّع القاعدة مقروءين من الصفحة نفسها ص32.",
+    "why_ar": "العدّ: washed تجي مرتين (في الأغنية وفي مربّع القاعدة)، فالمواضع 13 والكلمات المختلفة 12. والقاعدة: التصريف الثالث هو اللي يجي بعد have/has، مش الماضي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 32,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on pages 28 and 29 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على الصفحتين 28 و 29.",
+    "why_ar": "إحالة: تمارين A–C ص28–29، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 28,
+    "lesson_code": "3.1",
+    "audio_needed": false,
+    "instruction": "Write sentences. Use the verbs in the box. What have these people done? (climb, paint, finish, wash)",
+    "why_ar": "الصورة تقولك الفعل، والفاعل يقولك المساعد: he/she/it تاخذ has، و I/you/we/they تاخذ have. وبعدها الفعل في التصريف الثالث (climbed، مش climb).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "He has climbed a mountain.",
+      "why_ar": "ولد على قمة جبل ولافتة THE TOP — الفعل climb > climbed، والفاعل he فاستعملنا has."
+     },
+     {
+      "n": 2,
+      "answer": "She has finished her dinner.",
+      "why_ar": "بنت خلّصت ماكلتها والصحن فارغ — finish > finished، والفاعل she فاستعملنا has."
+     },
+     {
+      "n": 3,
+      "answer": "She has painted a picture.",
+      "why_ar": "بنت ماسكة ريشة وورقة فيها رسمة زرع — paint > painted."
+     },
+     {
+      "n": 4,
+      "answer": "He has washed the car.",
+      "why_ar": "ولد غسل السيارة بالماء والصابون — wash > washed."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص57 (Exercise A: 1 He has climbed a mountain. 2 She has finished her dinner. 3 She has painted a picture. 4 He has washed a car.)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 28,
+    "lesson_code": "3.1",
+    "audio_needed": false,
+    "instruction": "Answer the questions. (1 Have you watched TV today? 2 How many times have you washed your hands today? 3 How many people have you talked to today?)",
+    "why_ar": "سؤال Have you…? جوابو القصير Yes, I have / No, I haven't، مش Yes, I do. علاش؟ لأن السؤال بدا بـ have، فالجواب يرجع بنفس المساعد.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "نموذج: Yes, I have. / No, I haven't.",
+      "why_ar": "سؤال بـ Have you…؟ جوابه القصير بـ have ولا haven't، مش بـ do."
+     },
+     {
+      "n": 2,
+      "answer": "نموذج: I have washed my hands three times today.",
+      "why_ar": "العدد يجي بعد الفعل: I have washed my hands + العدد + times + today."
+     },
+     {
+      "n": 3,
+      "answer": "نموذج: I have talked to four people today: my mother, my father, my sister and my friend.",
+      "why_ar": "نعدّد الناس بأسمائهم عشان الجواب يبان طبيعي."
+     }
+    ],
+    "verify_note_ar": "أسئلة شخصية، والأجوبة نماذج من كتاب المعلم ص57."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 29,
+    "lesson_code": "3.1",
+    "audio_needed": false,
+    "instruction": "Complete this table. (Infinitive / Past tense / Past participle — regular verbs: cook, clean, paint, talk, mix; irregular verbs: see, hear, give, do, forget, go, eat, drink, buy)",
+    "why_ar": "الجدول بثلاث خانات: المصدر، الماضي، التصريف الثالث. المنتظم ياخذ -ed في الزوز، والشاذ يتبدل مرتين (go – went – gone).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "cook – cooked – cooked",
+      "why_ar": "منتظم، مكتوب في الجدول كنموذج."
+     },
+     {
+      "n": 2,
+      "answer": "clean – cleaned – cleaned",
+      "why_ar": "منتظم: +ed."
+     },
+     {
+      "n": 3,
+      "answer": "paint – painted – painted",
+      "why_ar": "منتظم: +ed."
+     },
+     {
+      "n": 4,
+      "answer": "talk – talked – talked",
+      "why_ar": "منتظم: +ed."
+     },
+     {
+      "n": 5,
+      "answer": "mix – mixed – mixed",
+      "why_ar": "منتظم: +ed (ننطقها /mɪkst/)."
+     },
+     {
+      "n": 6,
+      "answer": "see – saw – seen",
+      "why_ar": "شاذ: saw في الماضي و seen في التصريف الثالث."
+     },
+     {
+      "n": 7,
+      "answer": "hear – heard – heard",
+      "why_ar": "شاذ: heard في الاثنين، وننطقها /hɜːd/."
+     },
+     {
+      "n": 8,
+      "answer": "give – gave – given",
+      "why_ar": "شاذ: gave ثم given."
+     },
+     {
+      "n": 9,
+      "answer": "do – did – done",
+      "why_ar": "شاذ: did ثم done."
+     },
+     {
+      "n": 10,
+      "answer": "forget – forgot – forgotten",
+      "why_ar": "شاذ: forgot ثم forgotten (بزوز t)."
+     },
+     {
+      "n": 11,
+      "answer": "go – went – gone",
+      "why_ar": "شاذ: went ثم gone."
+     },
+     {
+      "n": 12,
+      "answer": "eat – ate – eaten",
+      "why_ar": "شاذ: ate ثم eaten."
+     },
+     {
+      "n": 13,
+      "answer": "drink – drank – drunk",
+      "why_ar": "شاذ: drank ثم drunk."
+     },
+     {
+      "n": 14,
+      "answer": "buy – bought – bought",
+      "why_ar": "شاذ: bought في الاثنين، وننطقها /bɔːt/."
+     }
+    ],
+    "verify_note_ar": "الحل من كتاب المعلم ص57 (Exercise C)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u3-l1-img1",
+    "path": "prep2/u3/images/prep2-u3-l1-cb-song.jpg",
+    "caption_ar": "أغنية الدرس: أربع صور وستة أسطر على الشغل اللي خلّصو (كتاب الحصة ص32)",
+    "w": 800,
+    "h": 738,
+    "bytes": 72948
+   },
+   {
+    "id": "prep2-u3-l1-img2",
+    "path": "prep2/u3/images/prep2-u3-l1-grammar.jpg",
+    "caption_ar": "مربّع القاعدة: المضارع التام have/has + التصريف الثالث (ص32)",
+    "w": 800,
+    "h": 457,
+    "bytes": 39503
+   },
+   {
+    "id": "prep2-u3-l1-img3",
+    "path": "prep2/u3/images/prep2-u3-l1-wb-pictures.jpg",
+    "caption_ar": "تمارين A و B: أربع صور نكتب عليها He has…، وثلاثة أسئلة على نفسك (كتاب الواجب ص28)",
+    "w": 800,
+    "h": 597,
+    "bytes": 53469
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس أغنية مش نص قراءة. الصوت اختياري: الأغنية بصوت واضح وسرعة 0.95 المقطع الرسمي رقم 22. الصوت ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "I have cleaned the windows.",
+     "I has cleaned the windows.",
+     "I have clean the windows."
+    ],
+    "answer": "I have cleaned the windows.",
+    "why_ar": "مع I نستعملو have، وبعدها التصريف الثالث cleaned."
+   },
+   {
+    "q_en": "What is the past participle of 'sweep'?",
+    "options": [
+     "sweeped",
+     "swept",
+     "sweeping"
+    ],
+    "answer": "swept",
+    "why_ar": "sweep فعل شاذ: sweep – swept – swept."
+   },
+   {
+    "q_en": "We use the present perfect to talk about ___.",
+    "options": [
+     "things that have happened just now or today",
+     "things that will happen tomorrow",
+     "things that happen every day"
+    ],
+    "answer": "things that have happened just now or today",
+    "why_ar": "المضارع التام على حاجة صارت توا ولا اليوم ولا هذا الأسبوع."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

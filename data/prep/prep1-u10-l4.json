@@ -1,0 +1,326 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 10 — الدرس 10.4 (At the Museum). المصدر: كتاب الحصة ص80، وكتاب الواجب ص76. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u10",
+  "order": 10,
+  "title_en": "A long time ago",
+  "title_ar": "من زمان بعيد",
+  "course_book_pages": [
+   77,
+   84
+  ],
+  "workbook_pages": [
+   74,
+   81
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u10-l4",
+  "order": 4,
+  "code": "10.4",
+  "title_en": "At the Museum",
+  "title_ar": "في المتحف — نسألو على الطريق",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 80,
+    "pdf_page": 82
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "76-77",
+    "pdf_page": 76
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسأل على الطريق: Can you tell me the way to …?",
+   "يفهم ويستعمل next to · go straight on · past",
+   "يعرف أوض المتحف: plant room · dinosaur room · animal room · Roman room · Egyptian room · cafe · shop",
+   "يرتّب كلمات مبعثرة ويكتب أسئلة صحيحة في الماضي"
+  ],
+  "vocabulary": [
+   {
+    "en": "museum",
+    "ar_ly": "متحف",
+    "ipa": "/mjuˈziːəm/",
+    "example": "At the Museum",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "room",
+    "ar_ly": "أوضة / قاعة",
+    "ipa": "/ruːm/",
+    "example": "the dinosaur room",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "entrance",
+    "ar_ly": "المدخل",
+    "ipa": "/ˈentrəns/",
+    "example": "the entrance",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cafe",
+    "ar_ly": "كافيه",
+    "ipa": "/ˈkæfeɪ/",
+    "example": "the cafe",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "shop",
+    "ar_ly": "محل / دكان",
+    "ipa": "/ʃɒp/",
+    "example": "the shop",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "straight on",
+    "ar_ly": "دغري",
+    "ipa": "/streɪt ɒn/",
+    "example": "Go straight on.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "past",
+    "ar_ly": "عدّي / فات",
+    "ipa": "/pɑːst/",
+    "example": "past the Egyptian room",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "next to",
+    "ar_ly": "جنب",
+    "ipa": "/nekst tə/",
+    "example": "It's next to the plant room.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "way",
+    "ar_ly": "طريق",
+    "ipa": "/weɪ/",
+    "example": "the way to the dinosaur exhibition",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plant",
+    "ar_ly": "نبتة",
+    "ipa": "/plɑːnt/",
+    "example": "the plant room",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "animal",
+    "ar_ly": "حيوان",
+    "ipa": "/ˈænɪml/",
+    "example": "the animal room",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Egyptian",
+    "ar_ly": "مصري",
+    "ipa": "/ɪˈdʒɪpʃn/",
+    "example": "the Egyptian room",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "السؤال على الطريق",
+    "explain_ar": "Excuse me, can you tell me the way to the dinosaur exhibition? — نبداو بـ Excuse me، ونستعملو the way to + المكان."
+   },
+   {
+    "point": "الجواب بالاتجاهات",
+    "explain_ar": "It's next to the plant room. Go straight on past the Egyptian room and the Roman room. — next to (جنب) · straight on (دغري) · past (عدّي)."
+   },
+   {
+    "point": "أسئلة الماضي",
+    "explain_ar": "Did you go to the museum? · What did you see? · What did you think of it? — بعد did الفعل مصدر."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Excuse me, can you tell me the way to the dinosaur exhibition?",
+    "ar_ly": "لو سمحت، تقدر تقول لي وين معرض الديناصورات؟",
+    "label_ar": "الحوار (ص80)"
+   },
+   {
+    "en": "Yes, it's next to the plant room.",
+    "ar_ly": "إي، جنب أوضة النباتات.",
+    "label_ar": "الحوار (ص80)"
+   },
+   {
+    "en": "Go straight on past the Egyptian room and the Roman room.",
+    "ar_ly": "امشي دغري وعدّي أوضة مصر وأوضة الرومان.",
+    "label_ar": "الحوار (ص80)"
+   },
+   {
+    "en": "Where can you find these things?",
+    "ar_ly": "وين تلقى هالحوايج؟",
+    "label_ar": "تعليمة التمرين (ص80)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 80,
+    "instruction": "Where can you find these things?",
+    "answers_ar": "1 الجرّة الطينية القديمة → Egyptian room (وأوضة الرومان كذلك تنفع: الاثنين آثار قديمة). · 2 الحجرة اللي فيها أثر حشرة/نبتة (حفرية) → dinosaur room. · 3 الكوب والفنجان → cafe.",
+    "why_ar": "نحددو وين نلقاو الحوايج: الجرّة الطينية في الأوضة المصرية، والحفرية في أوضة الديناصورات، والكوب في المقهى. علاش؟ لأن كل أوضة عندها نوع آثارها.",
+    "audio_needed": false,
+    "verify_note_ar": "الكتاب ما فيهوش مفتاح للتمرين. الجواب مبني على أسماء الأوضة والخريطة، والجرّة الطينية تنفع أوضة الرومان كذلك — ما نأكدوش وحدة منهم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 80,
+    "instruction": "Read the conversation.",
+    "answers_ar": "الحوار مطبوع كامل، ما فيهوش فراغات.",
+    "why_ar": "الحوار مطبوع كامل. علاش نقراه؟ لأنه يورينا كيفاش نسألو على الطريق في المتحف: Can you tell me the way to…?",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 80,
+    "instruction": "Practise similar conversations with a partner about the other rooms.",
+    "answers_ar": "تدريب حرّ: Excuse me, can you tell me the way to the Egyptian room? — Yes, it's next to the Roman room. Go straight on past the cafe.",
+    "why_ar": "نفس الحوار على أوض ثانية: it's next to the Roman room. علاش next to؟ لأنها تحدد المكان بدقة أكثر من near.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 76,
+    "lesson_code": "10.4",
+    "instruction": "Put the words into the correct order to make questions.",
+    "answers_ar": "1 What did you see? · 2 Did you go to the museum yesterday? · 3 What did you think of it? · 4 Will you go back? · 5 Did you do anything else?",
+    "why_ar": "نرتبو الكلمات باش نصنعو أسئلة: What did you see? علاش did؟ لأن السؤال في الماضي، والفعل بعده مجرد.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 76,
+    "lesson_code": "10.4",
+    "instruction": "Now read and complete the conversation.",
+    "answers_ar": "A: Did you go to the museum yesterday? — B: Yes, I did. · A: What did you think of it? — B: I liked it. It was really good. · A: What did you see? — B: I saw some dinosaurs and some very old things in the Roman room. · A: Did you buy anything? — B: Yes, I bought some model dinosaurs in the shop. · A: Will you go back? — B: Yes, I want to go to the Egyptian room next time.",
+    "why_ar": "نكمّلو الحوار: Yes, I did. — I liked it. علاش liked وbought وsaw؟ لأن كلهم ماضي، والجواب لازم يطابق السؤال.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 77,
+    "lesson_code": "10.4",
+    "instruction": "Circle the odd one out. Say why. Look at the questions in the box.",
+    "answers_ar": "1 ice-cream (مش فاكهة — مثال مطبوع) · 2 oil (ما يتشربش) · 3 salad (ما يتطبخش) · 4 shop (ما يتلبسش) · 5 nice (مش لون) · 6 book (ما يتكتبش بيه) · 7 toy (ما يتقراش) · 8 plane (مش حيوان) · 9 run (مش اتجاه) · 10 stripes (مش لبسة) · 11 shelf (مش نبتة) · 12 tail (مش من جسم الإنسان)",
+    "why_ar": "نختارو الغريب ونقولو علاش: ice-cream (مش فاكهة)، oil (ما يتشربش). علاش نعلّلو؟ لأن السؤال يقول Say why — والسبب هو اللي يبيّن إنك فهمت الفئة.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u10-l4-img1",
+    "path": "prep1/u10/images/prep1-u10-l4-cb-a.jpg",
+    "caption_ar": "تمرين A — خريطة المتحف والأغراض الثلاثة (كتاب الحصة ص80)",
+    "w": 800,
+    "h": 973,
+    "bytes": 47386
+   },
+   {
+    "id": "prep1-u10-l4-img2",
+    "path": "prep1/u10/images/prep1-u10-l4-cb-b.jpg",
+    "caption_ar": "تمرين B و C — حوار السؤال على الطريق (كتاب الحصة ص80)",
+    "w": 800,
+    "h": 371,
+    "bytes": 35340
+   },
+   {
+    "id": "prep1-u10-l4-img3",
+    "path": "prep1/u10/images/prep1-u10-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — نرتّبو الكلمات ونكتبو أسئلة صحيحة (كتاب الواجب ص76)",
+    "w": 800,
+    "h": 387,
+    "bytes": 26794
+   },
+   {
+    "id": "prep1-u10-l4-img4",
+    "path": "prep1/u10/images/prep1-u10-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — نكمّلو الحوار بأسئلة مناسبة (كتاب الواجب ص76)",
+    "w": 800,
+    "h": 626,
+    "bytes": 39826
+   },
+   {
+    "id": "prep1-u10-l4-img5",
+    "path": "prep1/u10/images/prep1-u10-l4-wb-b2.jpg",
+    "caption_ar": "تمرين B — آخر سطر في الحوار (كتاب الواجب ص77)",
+    "w": 800,
+    "h": 292,
+    "bytes": 17369
+   },
+   {
+    "id": "prep1-u10-l4-img6",
+    "path": "prep1/u10/images/prep1-u10-l4-wb-c.jpg",
+    "caption_ar": "تمرين C — نختارو الكلمة اللي ما تناسبش ونقولو علاش (كتاب الواجب ص77)",
+    "w": 800,
+    "h": 1147,
+    "bytes": 61897
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "___ can you find these things?",
+    "options": "Where|What|Who",
+    "answer": "Where",
+    "why_ar": "نسألو على المكان بـ Where."
+   },
+   {
+    "q_en": "The dinosaur room is next ___ the plant room.",
+    "options": "to|at|on",
+    "answer": "to",
+    "why_ar": "next to = جنب."
+   },
+   {
+    "q_en": "Go straight ___ past the cafe.",
+    "options": "on|in|to",
+    "answer": "on",
+    "why_ar": "go straight on = امشي دغري."
+   },
+   {
+    "q_en": "___ you go to the museum yesterday?",
+    "options": "Did|Do|Were",
+    "answer": "Did",
+    "why_ar": "السؤال في الماضي بـ Did + مصدر."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "10.4 CB A — الكتاب ما فيهوش مفتاح، والجرّة الطينية تنفع Egyptian room ولا Roman room؛ الحل مبني على الخريطة وأسماء الأوضة."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص80 كصورة (1 يناير 2027).",
+   "workbook_answers — من ص76 و77."
+  ],
+  "lesson_id": "prep1-u10-l4"
+ }
+}

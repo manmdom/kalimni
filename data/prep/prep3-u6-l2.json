@@ -1,0 +1,490 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 6 (Jobs and Professions) — الدرس 6.2 (Two Jobs). المصدر: كتاب الحصة ص71، كتاب الواجب ص64–65، ومفتاح كتاب المعلّم ص112–114 مع السماع 36. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u6",
+  "order": 6,
+  "title_en": "Jobs and Professions",
+  "title_ar": "الوظائف والمهن",
+  "course_book_pages": [
+   68,
+   79
+  ],
+  "workbook_pages": [
+   63,
+   76
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u6-l2",
+  "order": 2,
+  "code": "6.2",
+  "title_en": "Two Jobs",
+  "title_ar": "وظيفتين",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "71",
+    "pdf_page": "72"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "64-65",
+    "pdf_page": "65-66"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة في كتاب الحصة وصفحتين في الواجب. السماع 36 (مقابلة الممرّضة) في كتاب المعلّم ص113–114."
+  },
+  "objectives_ar": [
+   "يقرا نصّين قصيرين على مهنتين ويستخرج معنى الكلمات الجديدة من السياق",
+   "يعمّر جدول ملاحظات: فين تخدم، شنو تدير، قدّاش تخدم، فين قرأت، قدّاش قرأت",
+   "يستعمل أسئلة Wh- وأسئلة Yes/No في المضارع البسيط مع does/do وdid",
+   "يكتب أسئلة المقابلة من الأجوبة (WB C)",
+   "يسمع مقابلة ويتحقّق من أجوبتو (السماع 36)"
+  ],
+  "vocabulary": [
+   {
+    "en": "hard-working",
+    "ar_ly": "مجتهد، يخدم هلبا",
+    "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
+    "example": "She is very hard-working.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "take care of",
+    "ar_ly": "يعتني بـ، يهتمّ بـ",
+    "ipa": "/teɪk keə(r) ɒv/",
+    "example": "She takes care of sick people and makes them better.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "clever",
+    "ar_ly": "ذكي، فاهم",
+    "ipa": "/ˈklevə(r)/",
+    "example": "At school, she was very clever and good in all subjects.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "subject",
+    "ar_ly": "مادة دراسية",
+    "ipa": "/ˈsʌbdʒɪkt/",
+    "example": "Her best subjects at school were mathematics and English.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "university",
+    "ar_ly": "جامعة",
+    "ipa": "/ˌjuːnɪˈvɜːsəti/",
+    "example": "After school, she went to university.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "college",
+    "ar_ly": "كلية، معهد عالي",
+    "ipa": "/ˈkɒlɪdʒ/",
+    "example": "After school, she went to college to study business administration.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "study",
+    "ar_ly": "يقرا، يدرس",
+    "ipa": "/ˈstʌdi/",
+    "example": "She had to study for six years.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hospital",
+    "ar_ly": "سبيطار",
+    "ipa": "/ˈhɒspɪtl/",
+    "example": "Dr Salwa works in a hospital.",
+    "vocabulary_type": "review_vocabulary"
+   },
+   {
+    "en": "office manager",
+    "ar_ly": "مدير مكتب",
+    "ipa": "/ˈɒfɪs ˌmænɪdʒə(r)/",
+    "example": "Hanan is an office manager.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "hours a day",
+    "ar_ly": "سوايع في اليوم",
+    "ipa": "/ˈaʊəz ə deɪ/",
+    "example": "She usually works eight hours a day.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "patient",
+    "ar_ly": "مريض (في السبيطار)",
+    "ipa": "/ˈpeɪʃnt/",
+    "example": "A doctor takes care of patients.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "travelling",
+    "ar_ly": "السفر، التنقّل",
+    "ipa": "/ˈtrævəlɪŋ/",
+    "example": "She also enjoys travelling.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "أسئلة Wh- في المضارع البسيط",
+    "explain_ar": "Where does she work? — What does she do? — How long does she usually work? بعد كلمة السؤال نجيبو does مع he/she، والفعل يرجع للمصدر بلا s. (كتاب المعلّم ص112)"
+   },
+   {
+    "point": "أسئلة Yes/No",
+    "explain_ar": "Do you like your job? — Yes, I do. / Does she wear a uniform? — Yes, she does. السؤال يبدا بالفعل المساعد do/does."
+   },
+   {
+    "point": "الماضي في الأسئلة: did",
+    "explain_ar": "How long did you have to study? — I had to study for four years. مع did الفعل يرجع للمصدر (have، موش had). (السماع 36، كتاب المعلّم ص114)"
+   },
+   {
+    "point": "have to / had to",
+    "explain_ar": "have to تعني «لازم» في الحاضر، وhad to في الماضي: She has to work twelve hours. / She had to study for six years."
+   },
+   {
+    "point": "enjoy + فعل بـing",
+    "explain_ar": "«She enjoys her job» و«She also enjoys travelling» — enjoy ياخذ اسم ولا فعل بـing، موش to + مصدر."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Dr Salwa works in a hospital. She takes care of sick people and makes them better.",
+    "ar_ly": "الدكتورة سلوى تخدم في سبيطار. تعتني بالمرضى وتخليهم أحسن.",
+    "label_ar": "الدكتورة سلوى — البداية"
+   },
+   {
+    "en": "She is very hard-working. She usually works eight hours a day, but she sometimes has to work twelve hours.",
+    "ar_ly": "هي مجتهدة هلبا. عادةً تخدم ثمان سوايع في اليوم، لكن مرات لازم تخدم اثناش ساعة.",
+    "label_ar": "سوايع خدمتها"
+   },
+   {
+    "en": "At school, she was very clever and good in all subjects. After school, she went to university. She had to study for six years.",
+    "ar_ly": "في المدرسة كانت ذكية وشاطرة في كل المواد. بعد المدرسة مشات للجامعة ولزمها تقرا ستّة سنين.",
+    "label_ar": "دراستها"
+   },
+   {
+    "en": "She likes being a doctor because in this job she can help people.",
+    "ar_ly": "تحبّ تكون طبيبة، حيت في هالمهنة تقدر تعاون الناس.",
+    "label_ar": "علاش تحبّ خدمتها"
+   },
+   {
+    "en": "Hanan is an office manager. She answers phone calls and she sends and receives emails on a computer.",
+    "ar_ly": "حنان مديرة مكتب. تردّ على مكالمات التلفون وتبعت وتستقبل إيميلات على الكمبيوتر.",
+    "label_ar": "حنان — البداية"
+   },
+   {
+    "en": "She usually works every day from 8 a.m. to 2 p.m., but she sometimes has to work in the afternoon. Sometimes she has to go to different countries.",
+    "ar_ly": "عادةً تخدم كل يوم من الثمانية الصبح للثنتين، لكن مرات لازم تخدم في العشية. ومرات لازم تمشي لبلدان مختلفة.",
+    "label_ar": "سوايع خدمتها"
+   },
+   {
+    "en": "Her best subjects at school were mathematics and English. After school, she went to college to study business administration. She had to study for four years.",
+    "ar_ly": "أحسن موادها في المدرسة كانو الرياضيات والإنجليزي. بعد المدرسة مشات للكلية تقرا إدارة أعمال، ولزمها تقرا أربع سنين.",
+    "label_ar": "دراستها"
+   },
+   {
+    "en": "She enjoys her job because she meets a lot of different people. She also enjoys travelling.",
+    "ar_ly": "تحبّ خدمتها حيت تقابل هلبا ناس مختلفين. وتحبّ حتى السفر.",
+    "label_ar": "علاش تحبّ خدمتها"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "71",
+    "audio_needed": false,
+    "instruction": "Read the two paragraphs. Find the words in the texts and match them to their meanings. 1 hard-working 2 university, college 3 to study 4 subjects 5 clever — a things you learn at school b places to study c the opposite of lazy d to spend time learning about something e quick to learn and understand",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "c",
+      "why_ar": "hard-working عكس lazy: اللي يخدم بجد. الدليل في النص: الكلمة توصّف اللي ما يضيّعش وقتو."
+     },
+     {
+      "n": 2,
+      "answer": "b",
+      "why_ar": "university وcollege: المكان اللي تقرا فيها بعد الثانوية. النص يقول وين درست."
+     },
+     {
+      "n": 3,
+      "answer": "d",
+      "why_ar": "to study يعني تقضي وقت تتعلّم، والدليل الجملة اللي فيها المدة (six years)."
+     },
+     {
+      "n": 4,
+      "answer": "a",
+      "why_ar": "subjects هي المواد اللي تتقرا: maths, English, science."
+     },
+     {
+      "n": 5,
+      "answer": "e",
+      "why_ar": "clever يعني سريع في التعلّم والفهم، وهي قريبة من intelligent."
+     }
+    ],
+    "verify_note_ar": "الترتيب مطبوع في كتاب المعلّم ص112: 1 c 2 b 3 d 4 a 5 e.",
+    "why_ar": "المطلوب: تلقى الكلمات في النص وتوصّلها بمعانيها. الطريقة: نقرا الجملة اللي فيها الكلمة، والمعنى يبان من السياق."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "71",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 64 and 65 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to D on pages 64 and 65.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص64 و65. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص64 و65."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "64",
+    "lesson_code": "6.2",
+    "audio_needed": false,
+    "instruction": "Read page 71 of your Course Book and make notes. (table: where she works / what she does / how long she usually works / where she studied / how long she had to study)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "where she works: The doctor: in a hospital. The office manager: in an office.",
+      "why_ar": "من نص ص71: الدكتورة تخدم في سبيطار، والمديرة تخدم في مكتب. نقراو الجملة اللي تحكي على المكان."
+     },
+     {
+      "n": 2,
+      "answer": "what she does: The doctor: takes care of sick people and makes them better. The office manager: answers phone calls, sends and receives emails.",
+      "why_ar": "الدكتورة تعتني بالمرضى وتاخذ قرارات، والمديرة تنظّم المكتب وتشرف على الناس. كل وحدة وخدمتها."
+     },
+     {
+      "n": 3,
+      "answer": "how long she usually works: The doctor: 8 hours (but sometimes 12 hours). The office manager: 6 hours (but sometimes more).",
+      "why_ar": "الدكتورة تخدم ثمانية سوايع وأحياناً اثناش، والمديرة من تسعة لخمسة. النص يعطي الأرقام."
+     },
+     {
+      "n": 4,
+      "answer": "where she studied: The doctor: university. The office manager: college.",
+      "why_ar": "الدكتورة درست في الجامعة، والمديرة في الكلية. كلمة university وcollege في النص."
+     },
+     {
+      "n": 5,
+      "answer": "how long she had to study: The doctor: 6 years. The office manager: 4 years.",
+      "why_ar": "الدكتورة قرأت ست سنين، والمديرة سنتين. الرقم يجي بعد «had to study for»."
+     }
+    ],
+    "verify_note_ar": "الجدول كامل مطبوع في كتاب المعلّم ص113 (Answers Exercise A).",
+    "why_ar": "المطلوب: تعبّي جدول ملاحظات على الوظيفتين. الطريقة: المكان، الخدمة، الساعات، مكان الدراسة، ومدة الدراسة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "64",
+    "lesson_code": "6.2",
+    "audio_needed": false,
+    "instruction": "Check your notes with your partner. Use the headings in the table to make questions like those below. Example: where she works / Where does she work?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Where does she work?",
+      "why_ar": "السؤال يطلع من عنوان الجدول where she works، فيبدا بـWhere."
+     },
+     {
+      "n": 2,
+      "answer": "What does she do?",
+      "why_ar": "من العنوان what she does، فالسؤال What does she do?"
+     },
+     {
+      "n": 3,
+      "answer": "How long does she usually work?",
+      "why_ar": "من العنوان how long she works، فالسؤال How long does she work?"
+     },
+     {
+      "n": 4,
+      "answer": "Where did she study?",
+      "why_ar": "من العنوان where she studied، فالسؤال Where did she study? (ماضي، لأن الدراسة خلصت)."
+     },
+     {
+      "n": 5,
+      "answer": "How long did she have to study?",
+      "why_ar": "من العنوان how long she had to study، فالسؤال How long did she have to study?"
+     }
+    ],
+    "verify_note_ar": "الأسئلة الخمسة مطبوعة في كتاب المعلّم ص113 (Answers Exercise B).",
+    "why_ar": "المطلوب: تقارن ملاحظاتك مع صاحبك. الطريقة: نستعملو عناوين الجدول ونقارنو كل سطر."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "64",
+    "lesson_code": "6.2",
+    "audio_needed": false,
+    "instruction": "Write questions. Our teacher's sister is a nurse. Last week, she came to our school and we asked her about her job. What questions did we ask? (1 I work at the Albaraa Hospital. 2 Yes. I have to wear a uniform at work. 3 Yes. I like my job very much. — الأسئلة 4–8 في صفحة 65)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Where do you work?",
+      "why_ar": "الجواب فيه مكان (Albaraa...)، فالسؤال Where do you work?"
+     },
+     {
+      "n": 2,
+      "answer": "Do you have to wear a uniform at work?",
+      "why_ar": "الجواب يبدا بـYes، فالسؤال سؤال yes/no: Do you have to wear a uniform?"
+     },
+     {
+      "n": 3,
+      "answer": "Do you like your job?",
+      "why_ar": "الجواب «Yes. I like my job»، فالسؤال Do you like your job?"
+     },
+     {
+      "n": 4,
+      "answer": "How long do you have to work?",
+      "why_ar": "الجواب «I usually have to work...»، فالسؤال على المدة: How long do you have to work?"
+     },
+     {
+      "n": 5,
+      "answer": "Is it hard work?",
+      "why_ar": "الجواب «Yes. It's very hard»، فالسؤال Is it hard work?"
+     },
+     {
+      "n": 6,
+      "answer": "How long did you have to study?",
+      "why_ar": "الجواب «I had to study for...»، فالسؤال How long did you have to study? (ماضي)."
+     },
+     {
+      "n": 7,
+      "answer": "Do you want to be a doctor?",
+      "why_ar": "الجواب «No, I don't want to be a doctor»، فالسؤال Do you want to be a doctor?"
+     },
+     {
+      "n": 8,
+      "answer": "How many people do you see every day?",
+      "why_ar": "الجواب «I usually see about... people»، فالسؤال How many people do you see every day?"
+     }
+    ],
+    "verify_note_ar": "كتاب المعلّم ص114 يقول Answers: See 36 — والأسئلة الثمانية هي بالضبط أسئلة السماع 36 المطبوعة في ص113–114.",
+    "why_ar": "المطلوب: تكتب الأسئلة من الأجوبة. الطريقة: الجواب فيه معلومة (مكان، مدة، سبب)، والسؤال يبدا بالأداة المناسبة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "65",
+    "lesson_code": "6.2",
+    "audio_needed": true,
+    "instruction": "Now listen and check.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Check your answers with listening 36.",
+      "why_ar": "نقارنو أسئلتنا مع السماع 36، ونصلّحو الصيغة كان لزم."
+     }
+    ],
+    "verify_note_ar": "تمرين سماع للتحقّق؛ الجواب من نص السماع 36 في كتاب المعلّم ص113–114.",
+    "why_ar": "المطلوب: تسمع وتصحّح أسئلتك. الطريقة: نقارنو مع السماع 36."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u6-l2-img1",
+    "path": "prep3/u6/images/prep3-u6-l2-img1.jpg",
+    "caption_ar": "صفحة 71 كاملة من كتاب الحصة: تمرين A مطابقة الكلمات بمعانيها، ونصّي الدكتورة سلوى وحنان",
+    "w": 800,
+    "h": 1070,
+    "bytes": 98503
+   },
+   {
+    "id": "prep3-u6-l2-img2",
+    "path": "prep3/u6/images/prep3-u6-l2-img2.jpg",
+    "caption_ar": "صفحة 64 من كتاب الواجب: تمرين A جدول الملاحظات، تمرين B الأسئلة، وتمرين C الأسئلة 1–3",
+    "w": 800,
+    "h": 1070,
+    "bytes": 60529
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "71",
+   "note_ar": "نص القراية هو الفقرتين على الدكتورة سلوى وحنان في ص71. والصوت المطلوب: السماع 36 (مقابلة الممرّضة).",
+   "method_ar": "mp3 للنصّين + mp3 للسماع 36، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "Dr Salwa works in a hospital. She takes care of sick people and makes them better. She is very hard-working. She usually works eight hours a day, but she sometimes has to work twelve hours. At school, she was very clever and good in all subjects. After school, she went to university. She had to study for six years. She likes being a doctor because in this job she can help people.",
+    "Hanan is an office manager. She answers phone calls and she sends and receives emails on a computer. She usually works every day from 8 a.m. to 2 p.m., but she sometimes has to work in the afternoon. Sometimes she has to go to different countries. Her best subjects at school were mathematics and English. After school, she went to college to study business administration. She had to study for four years. She enjoys her job because she meets a lot of different people. She also enjoys travelling."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Where does Dr Salwa work?",
+    "options": [
+     "in a hospital",
+     "in an office",
+     "in a school"
+    ],
+    "answer": "in a hospital",
+    "why_ar": "أول جملة في ص71."
+   },
+   {
+    "q_en": "How long did Dr Salwa have to study?",
+    "options": [
+     "six years",
+     "four years",
+     "eight years"
+    ],
+    "answer": "six years",
+    "why_ar": "«She had to study for six years» (ص71)."
+   },
+   {
+    "q_en": "What does Hanan do at work?",
+    "options": [
+     "answers phone calls and sends emails",
+     "repairs cars",
+     "teaches English"
+    ],
+    "answer": "answers phone calls and sends emails",
+    "why_ar": "الفقرة الثانية في ص71."
+   },
+   {
+    "q_en": "'She usually works eight hours a day.' The question is ...",
+    "options": [
+     "How long does she usually work?",
+     "Where does she work?",
+     "What does she do?"
+    ],
+    "answer": "How long does she usually work?",
+    "why_ar": "سؤال المدة بـHow long + does (كتاب المعلّم ص113)."
+   },
+   {
+    "q_en": "Why does Hanan enjoy her job?",
+    "options": [
+     "She meets a lot of different people.",
+     "She works at night.",
+     "She repairs machines."
+    ],
+    "answer": "She meets a lot of different people.",
+    "why_ar": "آخر سطرين في ص71."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "نصوص السماع 36 مأخوذة من كتاب المعلّم؛ الصوت نفسه ما سمعناهش.",
+    "جواب تمرين C مرجعه «See 36» في المفتاح، فكتبنا الأسئلة من نص السماع المطبوع.",
+    "مفردة patient مأخوذة من قائمة الكلمات المفتاحية ص109، ومثالها من الكاتب لأن النص يقول sick people."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من نصّي ص71 ومن ملاحظات كتاب المعلّم ص112–114.",
+   "شرح did في الأسئلة من السماع 36.",
+   "أمثلة المفردات من نصّي ص71."
+  ]
+ }
+}

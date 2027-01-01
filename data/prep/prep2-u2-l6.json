@@ -1,0 +1,406 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.6 (Different Schools). المصدر: كتاب الحصة 25، وكتاب الواجب 21–23. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l6",
+  "order": 6,
+  "code": "2.6",
+  "title_en": "Different Schools",
+  "title_ar": "مدارس مختلفة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 25,
+    "pdf_page": 26,
+    "page_range_ar": "25"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 21,
+    "pdf_page": 22,
+    "page_range_ar": "21–23"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم (شفناه على الفوتر): الواجب ص19 = PDF 20، ص20 = PDF 21، ص21 = PDF 22، ص22 = PDF 23، ص23 = PDF 24؛ والحصة ص23 = PDF 24، ص24 = PDF 25، ص25 = PDF 26."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا نص على السنة الدراسية في إنجلترا وفي ليبيا ويفهم الفرق",
+   "يتعلم كلمات: term, semester, half-term, fortnight, skateboard, explain",
+   "يفهم من السياق معنى nobody و for example",
+   "يكتب فقرة صح بالحروف الكبيرة والفواصل"
+  ],
+  "vocabulary": [
+   {
+    "en": "skateboard",
+    "ar_ly": "سكيتبورد (لوح)",
+    "ipa": "/ˈskeɪtbɔːd/",
+    "example": "Another boy was playing on a skateboard.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "explain",
+    "ar_ly": "يشرح / يفسّر",
+    "ipa": "/ɪkˈspleɪn/",
+    "example": "Simon explained the school year in England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "term",
+    "ar_ly": "فصل دراسي (في إنجلترا)",
+    "ipa": "/tɜːm/",
+    "example": "There are three terms in the school year in England.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "semester",
+    "ar_ly": "فصل دراسي (في ليبيا)",
+    "ipa": "/sɪˈmestə/",
+    "example": "We don't have terms. We have semesters.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "half-term",
+    "ar_ly": "عطلة نص الفصل",
+    "ipa": "/hɑːf tɜːm/",
+    "example": "We have one week's holiday in the middle of each term.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fortnight",
+    "ar_ly": "أسبوعين",
+    "ipa": "/ˈfɔːtnaɪt/",
+    "example": "The students have a fortnight's holiday at Christmas.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "holiday",
+    "ar_ly": "عطلة",
+    "ipa": "/ˈhɒlədeɪ/",
+    "example": "I'm on holiday here.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "nobody",
+    "ar_ly": "حتى حد / ما حد",
+    "ipa": "/ˈnəʊbədi/",
+    "example": "Nobody was playing with Simon.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "for example",
+    "ar_ly": "مثلاً",
+    "ipa": "/fər ɪɡˈzɑːmpl/",
+    "example": "Some holidays are at the same time every year, Independence Day for example.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Christmas",
+    "ar_ly": "عيد الميلاد (الكريسماس)",
+    "ipa": "/ˈkrɪsməs/",
+    "example": "They have a fortnight's holiday at Christmas.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Eid Alfitr",
+    "ar_ly": "عيد الفطر",
+    "ipa": "/iːd æl ˈfɪtr/",
+    "example": "Other holidays are at different times every year. Eid Alfitr, for example.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الحروف الكبيرة (capital letters)",
+    "explain_ar": "نكتبو بحرف كبير: أول الجملة، الاسم I، أسماء البلاد والمدن (Libya, England, Tripoli)، الشهور (December)، أيام الأسبوع (Wednesday)، والأعياد (Independence Day, Eid Alfitr)."
+   },
+   {
+    "point": "الفواصل (commas)",
+    "explain_ar": "في القائمة نحطو فاصلة بين العناصر و and قبل الأخير: Wednesday, Thursday and Friday. وفي الجملة الطويلة الفاصلة تفصل الفكرة: My parents, my sister Amal and I sometimes go to London."
+   },
+   {
+    "point": "have / don't have",
+    "explain_ar": "الإنجليزي عندهم three terms، واحنا عندنا semesters. النفي: We don't have terms. والسؤال: Do you go to school? — Yes, we do."
+   }
+  ],
+  "explain": [
+   {
+    "en": "One afternoon, Yassir was playing in the park. It was December and it was windy. Another boy was playing on a skateboard. He was playing alone. He was not from Libya. 'Hello,' said Yassir. 'My name's Yassir. Where are you from?' The other boy was from England and his name was Simon. 'My father works in Tripoli,' he said. 'I'm on holiday here.'",
+    "ar_ly": "عصرية، ياسر كان يلعب في الحديقة. الشهر ديسمبر وفيه ريح. ولد ثاني كان يلعب بالسكيتبورد وحده، ومش من ليبيا. ياسر قال له: أهلا، أنا ياسر، منين انت؟ الولد من إنجلترا واسمه سايمون. قال: بابا يخدم في طرابلس، وأنا في عطلة هنا.",
+    "label_ar": "القصة ص25 — البداية"
+   },
+   {
+    "en": "Simon explained. There are three terms in the school year in England – the autumn term, the spring term and the summer term. The students have a fortnight's holiday at Christmas and two weeks' holiday in spring. They also have six weeks' holiday in summer. The school year begins in September. 'And we have one week's holiday in the middle of each term. That's called a half-term holiday,' Simon added.",
+    "ar_ly": "سايمون شرح: السنة الدراسية في إنجلترا ثلاثة فصول (terms): الخريف والربيع والصيف. وعندهم أسبوعين عطلة في الكريسماس، وأسبوعين في الربيع، وستة أسابيع في الصيف. والسنة تبدا في سبتمبر. وفي وسط كل فصل عطلة أسبوع اسمها half-term.",
+    "label_ar": "القصة ص25 — شرح سايمون"
+   },
+   {
+    "en": "'We don't have terms. We have semesters,' Yassir began. 'Some of our holidays are at the same time every year. Independence Day, for example. But other holidays are at different times every year. Eid Alfitr, for example.' 'What's Eid Alfitr?' asked Simon.",
+    "ar_ly": "ياسر قال: احنا ما عندناش terms، عندنا semesters (فصول دراسية). بعض العطل تجي في نفس الوقت كل سنة، مثل عيد الاستقلال. وبعضها يتبدّل كل سنة، مثل عيد الفطر. سأله سايمون: شنو عيد الفطر؟",
+    "label_ar": "القصة ص25 — شرح ياسر"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 25,
+    "audio_needed": false,
+    "instruction": "Read and answer the questions. 1 How many half-term holidays does Simon have in a year? 2 Which holidays are at the same time every year in Libya?",
+    "answers_ar": "1 Three half-term holidays (واحد في وسط كل فصل من الفصول الثلاثة). 2 Independence Day (24 ديسمبر) — الكتاب يعطي عيد الاستقلال بس. إضافة من الكاتب (من ملاحظة كتاب المعلم ص46): الطلبة يقدر يذكرو كذلك 17 فبراير، وعيد العمال 1 مايو، ويوم التحرير 23 أكتوبر، ويوم الشهيد 16 سبتمبر.",
+    "verify_note_ar": "السؤالين مطبوعين في أسفل ص25 (كانو مقصوصين في القصّة)؛ الأجوبة من كتاب المعلم ص46.",
+    "why_ar": "الجواب من النص: عدد العطل مذكور، والعيد بالاسم والتاريخ. دوّر على الكلمة المفتاحية في السؤال واقرا سطرها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 25,
+    "audio_needed": false,
+    "instruction": "Make a calendar for your school year. Talk about your school year to your class.",
+    "answers_ar": "مشروع مفتوح: الطالب يعمل روزنامة لسنته الدراسية (الفصول، العطل، الأعياد) ويحكي عليها للفصل. مافيش جواب كتابي.",
+    "why_ar": "مشروع: تعمل روزنامة لسنتك. ما فيه جواب كتابي، والتقييم على العرض."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 25,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to D on pages 21, 22 and 23 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A إلى D محلولين تحت في workbook_answers على صفحات 21 و 22 و 23.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين A–D ص21–23، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 21,
+    "lesson_code": "2.6",
+    "audio_needed": false,
+    "instruction": "Read page 25 of your Course Book and answer these questions. Write short answers. 1 What season is it? 2 Who is Simon playing with? 3 Who speaks first? 4 Who is on holiday? 5 What are the three parts of the school year in England called? 6 How many half-term holidays does Simon have in a year? 7 How many weeks' holiday does Simon have every year?",
+    "why_ar": "جواب قصير: اسم ولا كلمة. تلقاله في الجملة اللي فيها الكلمة المفتاحية، وما تزيدش شرح.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Winter.",
+      "why_ar": "الشهر ديسمبر، فهو الشتا."
+     },
+     {
+      "n": 2,
+      "answer": "Nobody.",
+      "why_ar": "He was playing alone = كان يلعب وحده."
+     },
+     {
+      "n": 3,
+      "answer": "Yassir.",
+      "why_ar": "'Hello,' said Yassir — ياسر بدا الكلام."
+     },
+     {
+      "n": 4,
+      "answer": "Simon.",
+      "why_ar": "سايمون قال I'm on holiday here."
+     },
+     {
+      "n": 5,
+      "answer": "Terms (the autumn term, the spring term and the summer term).",
+      "why_ar": "من شرح سايمون."
+     },
+     {
+      "n": 6,
+      "answer": "Three.",
+      "why_ar": "واحد في كل فصل: one week's holiday in the middle of each term."
+     },
+     {
+      "n": 7,
+      "answer": "Thirteen.",
+      "why_ar": "6 أسابيع صيف + أسبوعين ربيع + أسبوعين كريسماس + 3 أسابيع half-term = 13."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص47."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 22,
+    "lesson_code": "2.6",
+    "audio_needed": false,
+    "instruction": "Look at page 25 again. What kind of words begin with CAPITAL LETTERS? Where do you need to add commas? Now write this paragraph correctly.",
+    "why_ar": "الحروف الكبيرة: أول الجملة، وأسماء الناس والبلدان والشهور والأعياد. علاش؟ لأن الإنجليزية تكبّر هذي بالذات.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "My parents, my sister Amal and I sometimes go to London in winter. We leave Libya in November and stay in England for five weeks. We always come back for Independence Day. That's in December. This year it was on Wednesday, so we had a long weekend – Wednesday, Thursday and Friday.",
+      "why_ar": "النص الصح من كتاب المعلم ص47: حروف كبيرة على أسماء البلاد والشهور والأيام والعيد، وفاصلة بعد parents وفاصلة قبل and."
+     }
+    ],
+    "verify_note_ar": "الجواب من كتاب المعلم ص47."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 22,
+    "lesson_code": "2.6",
+    "audio_needed": false,
+    "instruction": "Read and complete this paragraph about the school year in Libya.",
+    "why_ar": "فقرة على السنة الدراسية في ليبيا: تبدا سبتمبر، وفيها فصول (semesters). الكلمات من الصندوق، والزمن مضارع.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "September",
+      "why_ar": "السنة الدراسية تبدا في سبتمبر."
+     },
+     {
+      "n": 2,
+      "answer": "semesters",
+      "why_ar": "في ليبيا عندنا فصول دراسية (semesters) مش terms."
+     },
+     {
+      "n": 3,
+      "answer": "semesters",
+      "why_ar": "Between the semesters = بين الفصلين."
+     },
+     {
+      "n": 4,
+      "answer": "two",
+      "why_ar": "عطلة أسبوعين بين الفصلين."
+     },
+     {
+      "n": 5,
+      "answer": "January",
+      "why_ar": "عطلة نص السنة عادةً في يناير."
+     },
+     {
+      "n": 6,
+      "answer": "Independence Day",
+      "why_ar": "عيد ثابت كل سنة."
+     },
+     {
+      "n": 7,
+      "answer": "Eid Alfitr",
+      "why_ar": "عيد يتبدّل وقته كل سنة."
+     },
+     {
+      "n": 8,
+      "answer": "summer",
+      "why_ar": "أطول عطلة في الصيف."
+     },
+     {
+      "n": 9,
+      "answer": "twelve",
+      "why_ar": "عطلة الصيف حوالي 12 أسبوع."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص47."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 23,
+    "lesson_code": "2.6",
+    "audio_needed": false,
+    "instruction": "Write the words in the box under the correct headings. (Holidays / Months / Weather words / Seasons / How often?)",
+    "why_ar": "التصنيف تحت العناوين: Holidays ولا Months ولا Days. اقرا الكلمة وقول نوعها قبل ما تحطها.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Holidays: Eid Alfitr, half-term, Independence Day, weekend",
+      "why_ar": "كلمات العطل."
+     },
+     {
+      "n": 2,
+      "answer": "Months: February, January, July, March, October",
+      "why_ar": "شهور."
+     },
+     {
+      "n": 3,
+      "answer": "Weather words: cloudy, rain, snow, sunny, windy",
+      "why_ar": "كلمات الجو."
+     },
+     {
+      "n": 4,
+      "answer": "Seasons: autumn, spring, summer, winter",
+      "why_ar": "الفصول الأربعة."
+     },
+     {
+      "n": 5,
+      "answer": "How often?: always, never, often, sometimes, usually",
+      "why_ar": "ظروف التكرار."
+     }
+    ],
+    "verify_note_ar": "التوزيع من صندوق الكلمات في الصفحة؛ كتاب المعلم يعطي نفس الجدول."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l6-img1",
+    "path": "prep2/u2/images/prep2-u2-l6-cb-school-story.jpg",
+    "caption_ar": "قصة ياسر وسايمون على المدرسة في إنجلترا وليبيا (كتاب الحصة ص25)",
+    "w": 800,
+    "h": 890,
+    "bytes": 109487
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس فيه قصة قصيرة (ص25) بس مش نص قراءة طويل في الـJSON. الصوت اختياري، وما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "How many terms are there in the school year in England?",
+    "options": [
+     "Three",
+     "Two",
+     "Four"
+    ],
+    "answer": "Three",
+    "why_ar": "autumn, spring و summer."
+   },
+   {
+    "q_en": "In Libya we have ___, not terms.",
+    "options": [
+     "semesters",
+     "fortnights",
+     "half-terms"
+    ],
+    "answer": "semesters",
+    "why_ar": "في ليبيا فصول دراسية اسمها semesters."
+   },
+   {
+    "q_en": "Which word needs a capital letter?",
+    "options": [
+     "december",
+     "holiday",
+     "school"
+    ],
+    "answer": "december",
+    "why_ar": "أسماء الشهور تبدا بحرف كبير: December."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

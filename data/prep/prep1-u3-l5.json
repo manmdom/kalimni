@@ -1,0 +1,422 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.5 (What do they like doing?). المصدر: كتاب الحصة ص25، وكتاب الواجب ص23. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l5",
+  "order": 5,
+  "code": "3.5",
+  "title_en": "What do they like doing?",
+  "title_ar": "شن يحبّو يعملو؟ — like + الفعل بـ ing",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 25,
+    "pdf_page": 27
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 23,
+    "pdf_page": 23
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يحكي شن يحب يعمل: He likes playing computer games",
+   "ينفي: He doesn't like riding horses",
+   "يفهم النص ويوصّل الجملة بالشخص الصح",
+   "يكتب جمل عن عايلته بـ likes / doesn't like"
+  ],
+  "vocabulary": [
+   {
+    "en": "like",
+    "ar_ly": "يحب",
+    "ipa": "/laɪk/",
+    "example": "She likes making cakes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "don't / doesn't like",
+    "ar_ly": "ما يحبّش",
+    "ipa": "/ˈdʌznt laɪk/",
+    "example": "He doesn't like riding horses.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "riding",
+    "ar_ly": "ركوب (الخيل)",
+    "ipa": "/ˈraɪdɪŋ/",
+    "example": "He doesn't like riding horses.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "making cakes",
+    "ar_ly": "يعمل كيك",
+    "ipa": "/ˈmeɪkɪŋ keɪks/",
+    "example": "She likes making cakes.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "driving",
+    "ar_ly": "يسوق",
+    "ipa": "/ˈdraɪvɪŋ/",
+    "example": "He likes driving his new car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "swimming",
+    "ar_ly": "عوم",
+    "ipa": "/ˈswɪmɪŋ/",
+    "example": "She doesn't like swimming.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "like + الفعل + ing",
+    "explain_ar": "بعد like الفعل ياخذ ing: He likes playing computer games. She likes making cakes. (مش He likes play)."
+   },
+   {
+    "point": "النفي: doesn't like",
+    "explain_ar": "مع he/she/it نستعملو doesn't like + ing: He doesn't like riding horses. She doesn't like swimming. مع I/they: don't like."
+   }
+  ],
+  "explain": [
+   {
+    "en": "1 He likes playing computer games. 2 She likes making cakes. 3 He likes driving his new car. 4 He doesn't like riding horses. 5 She likes going to the beach, but she doesn't like swimming. 6 They like walking. 7 She likes reading, but she doesn't like writing.",
+    "ar_ly": "١ يحب يلعب ألعاب كمبيوتر. ٢ تحب تعمل كيك. ٣ يحب يسوق كرهبته الجديدة. ٤ ما يحبش ركوب الخيل. ٥ تحب تمشي للبحر، بس ما تحبش العوم. ٦ يحبّو المشي. ٧ تحب تقرا، بس ما تحبش الكتابة.",
+    "label_ar": "الجمل المطبوعة في الكتاب (ص25)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 25,
+    "instruction": "Read and answer. Who is it?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Mustafa",
+      "why_ar": "قاعد يلعب ألعاب كمبيوتر (Game Over على الشاشة)."
+     },
+     {
+      "n": 2,
+      "answer": "Sameera",
+      "why_ar": "ماسكة كيكة كبيرة."
+     },
+     {
+      "n": 3,
+      "answer": "Fahmi",
+      "why_ar": "يسوق كرهبة حمرا جديدة."
+     },
+     {
+      "n": 4,
+      "answer": "Naser",
+      "why_ar": "الصورة الوحيدة اللي فيها حصان هي مال ناصر — والجملة منفية (ما يحبش ركوب الخيل)، بس ما فمّاش صورة ثانية بحصان."
+     },
+     {
+      "n": 5,
+      "answer": "Huda",
+      "why_ar": "قاعدة على الرملة في البحر وأطفال يعومو — تحب البحر وما تحبش العوم."
+     },
+     {
+      "n": 6,
+      "answer": "The two women walking",
+      "why_ar": "الصورة الوحيدة اللي فيها زوز نسوان يمشو؛ الأسماء ما هيش مطبوعة حذاها في الصفحة (They like walking)."
+     },
+     {
+      "n": 7,
+      "answer": "Fatima",
+      "why_ar": "ماسكة كتاب وقاعدة تقرا، وقدّامها ورقة وقلم — تحب القراية وما تحبش الكتابة."
+     }
+    ],
+    "why_ar": "نقرا الوصف ونختار الشخص: الوصف يقول شنو يحب (likes fishing، likes reading). علاش؟ لأن like + الفعل بـ ing هي اللي تقول الهواية، والصورة تعطينا الاسم.",
+    "verify_note_ar": "الكتاب ما فيهوش مفتاح مطبوع. التوصيل من الصور: الكيك لساميرة، الكمبيوتر لمصطفى، الكرهبة لفحمي، البحر لهودة، المشي لعليا ومريم، الكتاب لفاطمة، والحصان لناصر (بالاستبعاد، لأن جمله منفية)."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 25,
+    "instruction": "Make sentences about people in your family.",
+    "answers_ar": "تمرين كتابة شخصية من الصندوق: My mum likes … / My dad likes … / My brother/sister likes … نموذج: My mum likes making cakes. My dad likes reading the newspaper. My sister likes playing computer games.",
+    "audio_needed": false,
+    "why_ar": "نكتبو على عايلتنا: My mum likes making cakes. علاش likes فيها s؟ لأن mum = she. وعلاش making بـ ing؟ لأن بعد like الفعل ياخذ ing دايماً."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 23,
+    "lesson_code": "3.5",
+    "instruction": "Write the words. (ride, drive, fly, sing, paint, read, write, speak, play, swim, make)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "read",
+      "why_ar": "واحدة ماسكة كتاب مفتوح وتقرا."
+     },
+     {
+      "n": 2,
+      "answer": "play",
+      "why_ar": "واحد قاعد قدّام جهاز/شاشة ويلعب — أوضح إشارة لكلمة play."
+     },
+     {
+      "n": 3,
+      "answer": "make",
+      "why_ar": "واحدة تعمل شاي/أكل: بريق وكيسات وكيسان على الطاولة."
+     },
+     {
+      "n": 4,
+      "answer": "ride",
+      "why_ar": "إيد على رسن الحصان — ride a horse."
+     },
+     {
+      "n": 5,
+      "answer": "write",
+      "why_ar": "إيد ماسكة قلم وتكتب على ورقة."
+     },
+     {
+      "n": 6,
+      "answer": "sing",
+      "why_ar": "فم مفتوح ويضحك/يغنّي."
+     },
+     {
+      "n": 7,
+      "answer": "drive",
+      "why_ar": "إيدين على ستيرينغ الكرهبة."
+     },
+     {
+      "n": 8,
+      "answer": "swim",
+      "why_ar": "سمكة تعوم في الما."
+     },
+     {
+      "n": 9,
+      "answer": "paint",
+      "why_ar": "واحدة تدهن بالفرشة على جدار/لوحة."
+     },
+     {
+      "n": 10,
+      "answer": "speak",
+      "why_ar": "زوز يتكلمو مع بعض."
+     },
+     {
+      "n": 11,
+      "answer": "fly",
+      "why_ar": "طير باجنحته مفتوحة."
+     }
+    ],
+    "why_ar": "نكتبو الأفعال من الصور: read, play, make, ride, write, sing, drive, swim, paint, speak. علاش؟ لأن هذي الأفعال هي اللي باش نستعملوها بعد like في التمارين الجاية.",
+    "verify_note_ar": "الصور من سكان أبيض وأسود؛ الصورة 2 (شخص قدّام شاشة) هي الأقل وضوحاً، وربطناها بـ play لأنها الفعل الوحيد الباقي اللي يناسبها."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 24,
+    "lesson_code": "3.5",
+    "instruction": "Spelling: Add -ing to the verbs.",
+    "answers": [
+     {
+      "n": "walk",
+      "answer": "walking (محلول)"
+     },
+     {
+      "n": "speak",
+      "answer": "speaking"
+     },
+     {
+      "n": "read",
+      "answer": "reading"
+     },
+     {
+      "n": "paint",
+      "answer": "painting"
+     },
+     {
+      "n": "play",
+      "answer": "playing"
+     },
+     {
+      "n": "sing",
+      "answer": "singing"
+     },
+     {
+      "n": "fish",
+      "answer": "fishing"
+     },
+     {
+      "n": "go",
+      "answer": "going"
+     },
+     {
+      "n": "cook",
+      "answer": "cooking"
+     },
+     {
+      "n": "listen",
+      "answer": "listening"
+     },
+     {
+      "n": "eat",
+      "answer": "eating"
+     },
+     {
+      "n": "draw",
+      "answer": "drawing"
+     },
+     {
+      "n": "drink",
+      "answer": "drinking"
+     },
+     {
+      "n": "wear",
+      "answer": "wearing"
+     },
+     {
+      "n": "buy",
+      "answer": "buying"
+     },
+     {
+      "n": "make",
+      "answer": "making (محلول)"
+     },
+     {
+      "n": "write",
+      "answer": "writing"
+     },
+     {
+      "n": "run",
+      "answer": "running"
+     },
+     {
+      "n": "swim",
+      "answer": "swimming (محلول)"
+     },
+     {
+      "n": "fly",
+      "answer": "flying (محلول)"
+     },
+     {
+      "n": "get",
+      "answer": "getting"
+     }
+    ],
+    "why_ar": "نزيدو ing على الفعل: walk ← walking، read ← reading. علاش بعض الأفعال تحذف حرف؟ لأن الـ e الساكتة تنحذف قبل ing (make ← making)، وبعضها نضعّفو الحرف الأخير (swim ← swimming) — وهذا باش ناخذوه بالتفصيل في 5.4."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 24,
+    "lesson_code": "3.5",
+    "instruction": "Listen to Aisha. Put a tick or a cross in each box.",
+    "answers_ar": "أربع خانات: shopping، making cakes، reading and writing، painting. التمرين سماع: ✓ للحاجة اللي تحبها عايشة و✗ للي ما تحبّهاش. ما ينحلش بلا الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "audio_needed": true,
+    "why_ar": "سماع: ✓ للي تحبها عايشة و✗ للي ما تحبّهاش. علاش ما نخمّنوش؟ لأن الجواب في الصوت مش في الصفحة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l5-img1",
+    "path": "prep1/u3/images/prep1-u3-l5-cb-a.jpg",
+    "caption_ar": "تمرين A — سبع جمل عن اللي يحبّوه الناس (كتاب الحصة ص25)",
+    "w": 800,
+    "h": 1177,
+    "bytes": 120798
+   },
+   {
+    "id": "prep1-u3-l5-img2",
+    "path": "prep1/u3/images/prep1-u3-l5-cb-pics.jpg",
+    "caption_ar": "صور تمرين A — ناصر، هودة، فاطمة، فحمي، ساميرة، مصطفى، عليا ومريم (ص25)",
+    "w": 800,
+    "h": 620,
+    "bytes": 84195
+   },
+   {
+    "id": "prep1-u3-l5-img3",
+    "path": "prep1/u3/images/prep1-u3-l5-wb-a.jpg",
+    "caption_ar": "تمرين A — إحدى عشر صورة وفعل (كتاب الواجب ص23)",
+    "w": 800,
+    "h": 552,
+    "bytes": 49216
+   },
+   {
+    "id": "prep1-u3-l5-img4",
+    "path": "prep1/u3/images/prep1-u3-l5-wb-cex.jpg",
+    "caption_ar": "تمرين C — Listen to Aisha (كتاب الواجب ص24)",
+    "w": 800,
+    "h": 244,
+    "bytes": 19218
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "She likes ___ cakes.",
+    "options": [
+     "making",
+     "make",
+     "makes"
+    ],
+    "answer": "making",
+    "why_ar": "بعد like الفعل + ing."
+   },
+   {
+    "q_en": "He ___ like riding horses.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    "answer": "doesn't",
+    "why_ar": "مع he النفي doesn't."
+   },
+   {
+    "q_en": "run + ing = ___",
+    "options": [
+     "running",
+     "runing",
+     "runnning"
+    ],
+    "answer": "running",
+    "why_ar": "نضعّفو الحرف الأخير: run → running."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "workbook_answers C (Listen to Aisha) — تمرين سماع بلا مفتاح ولا صوت.",
+    "course_book_answers A — الكتاب ما فيهوش مفتاح؛ التوصيل من الصور (والصورة 4 بالاستبعاد)."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص25 و23–24 كصور (1 يناير 2027).",
+   "الصورة 2 في WB A (play) هي الأقل وضوحاً — مذكورة في verify_note_ar."
+  ]
+ }
+}

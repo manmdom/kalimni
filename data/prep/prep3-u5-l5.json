@@ -1,0 +1,529 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 5 (Communication and Sharing Information) — الدرس 5.5 (Great Inventions). المصدر: كتاب الحصة ص62، كتاب الواجب ص57، ومفتاح كتاب المعلّم ص99–100. الصفحات مقروءة كصور 200dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u5",
+  "order": 5,
+  "title_en": "Communication and Sharing Information",
+  "title_ar": "التواصل وتبادل المعلومات",
+  "course_book_pages": [
+   54,
+   67
+  ],
+  "workbook_pages": [
+   51,
+   62
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u5-l5",
+  "order": 5,
+  "code": "5.5",
+  "title_en": "Great Inventions",
+  "title_ar": "اختراعات عظيمة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "62",
+    "pdf_page": "63"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "57",
+    "pdf_page": "58"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1. الدرس صفحة وحدة في كتاب الحصة وصفحة وحدة في الواجب. صندوق القواعد (Tenses: Active vs passive) في نفس الصفحة 62."
+  },
+  "objectives_ar": [
+   "يقرا مقطعين مرجعيين على مخترعين: جون بيرد وماركوني",
+   "يلقط المعلومة بسرعة من النص (scan) ويجاوب على أسئلة what/who/when",
+   "يفرّق بين الماضي المعلوم والماضي المجهول (was/were + التصريف الثالث)",
+   "يستعمل was able to باش يحكي على قدرة في الماضي",
+   "يقلّب على معنى كلمة من النص بلا قاموس (first, invent, ship, distance, wires)"
+  ],
+  "vocabulary": [
+   {
+    "en": "alive",
+    "ar_ly": "حيّ",
+    "ipa": "/əˈlaɪv/",
+    "example": "Is he alive or dead?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "however",
+    "ar_ly": "لكن، مع هذا",
+    "ipa": "/haʊˈevə/",
+    "example": "In 1927, however, he was able to send moving pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wire",
+    "ar_ly": "سلك",
+    "ipa": "/ˈwaɪə/",
+    "example": "He used wires to carry the pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "distance",
+    "ar_ly": "مسافة",
+    "ipa": "/ˈdɪstəns/",
+    "example": "He sent a radio message over a distance of more than 1.5 kilometres.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "moving",
+    "ar_ly": "متحرّك",
+    "ipa": "/ˈmuːvɪŋ/",
+    "example": "In 1927 he was able to send moving pictures.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ship",
+    "ar_ly": "سفينة، باخرة",
+    "ipa": "/ʃɪp/",
+    "example": "He sent a message from land to a ship at sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "radio waves",
+    "ar_ly": "موجات الراديو",
+    "ipa": "/ˈreɪdiəʊ weɪvz/",
+    "example": "He sent pictures to America using radio waves.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "screen",
+    "ar_ly": "شاشة",
+    "ipa": "/skriːn/",
+    "example": "He showed pictures on a television screen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "develop",
+    "ar_ly": "يطوّر",
+    "ipa": "/dɪˈveləp/",
+    "example": "He helped to develop colour television.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "continue",
+    "ar_ly": "يكمّل",
+    "ipa": "/kənˈtɪnjuː/",
+    "example": "Baird continued working on television.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "first",
+    "ar_ly": "الأول",
+    "ipa": "/fɜːst/",
+    "example": "He was the first person to show pictures on a television screen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "invent",
+    "ar_ly": "يخترع",
+    "ipa": "/ɪnˈvent/",
+    "example": "Who invented television?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "invention",
+    "ar_ly": "اختراع",
+    "ipa": "/ɪnˈvenʃ(ə)n/",
+    "example": "After the invention of the telephone, inventors worked on radio waves.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "inventor",
+    "ar_ly": "مخترع",
+    "ipa": "/ɪnˈventə/",
+    "example": "Baird was a Scottish inventor.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "telephone wires",
+    "ar_ly": "أسلاك التلفون",
+    "ipa": "/ˈtelɪfəʊn ˈwaɪəz/",
+    "example": "He sent moving pictures from London to Scotland using telephone wires.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "television",
+    "ar_ly": "تلفزة",
+    "ipa": "/ˈtelɪvɪʒ(ə)n/",
+    "example": "Television was invented by John Logie Baird.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "المبني للمجهول في الماضي: was/were + التصريف الثالث",
+    "explain_ar": "«The radio was invented by Marconi» و«Pictures were shown on a television screen». الفاعل المفرد ياخذ was، والجمع ياخذ were، وبعدهم التصريف الثالث دايماً."
+   },
+   {
+    "point": "من المعلوم للمجهول",
+    "explain_ar": "المفعول في الجملة المعلومة يولّي فاعل في المجهولة: «Marconi invented the radio» تصير «The radio was invented by Marconi». وإذا ما نحبوش نذكرو اللي دار الفعل، نحيّدو by + الاسم."
+   },
+   {
+    "point": "was/were able to = قدر في الماضي",
+    "explain_ar": "«In 1927, however, he was able to send moving pictures» — كان قادر. نستعملوها لما نحكيو على نجاح في الماضي، وخاصة في حاجة صعيبة."
+   },
+   {
+    "point": "الفرق بين المبني للمجهول في الحاضر والماضي",
+    "explain_ar": "في درس 5.4 شفنا is/are + التصريف الثالث (حاجة تصير توا ولا كل مرة)، وهنا was/were + التصريف الثالث (حاجة صارت في وقت معيّن في الماضي: 1926، 1896، 1902)."
+   },
+   {
+    "point": "however وترتيبها في الجملة",
+    "explain_ar": "however تعني «لكن، مع هذا»، وتجي في وسط الجملة بين زوز فواصل: «The pictures were not very good. In 1927, however, he was able to send moving pictures»."
+   }
+  ],
+  "explain": [
+   {
+    "en": "John Logie Baird, 1888-1946. In London in 1926, Baird, a Scottish inventor, was the first person to show pictures on a television screen.",
+    "ar_ly": "جون لوجي بيرد (1888–1946). في لندن سنة 1926، بيرد، وهو مخترع أسكتلندي، كان أول واحد يورّي صور على شاشة تلفزة.",
+    "label_ar": "المقطع 1 — بيرد والتلفزة 1926"
+   },
+   {
+    "en": "The pictures were not very good and they did not move. In 1927, however, he was able to send moving pictures from London to Scotland using telephone wires. The following year, he sent pictures to America using radio waves.",
+    "ar_ly": "الصور ما كانوش مليحين وما كانوش يتحركو. لكن في 1927 قدر يبعت صور متحركة من لندن لأسكتلندا بأسلاك التلفون، والسنة اللي بعدها بعث صور لأمريكا بموجات الراديو.",
+    "label_ar": "المقطع 1 — 1927 و1928"
+   },
+   {
+    "en": "Baird continued working and, finally, he helped to develop colour television.",
+    "ar_ly": "بيرد كمّل خدمتو، وفي الآخر ساعد في تطوير التلفزة الملوّنة.",
+    "label_ar": "المقطع 1 — التلفزة الملوّنة"
+   },
+   {
+    "en": "Guglielmo Marconi, 1874-1937. After the invention of the telephone by Alexander Bell (1847-1922), inventors worked on radio waves instead of electric signals to carry sound. Marconi, an Italian, was the first to do this.",
+    "ar_ly": "غولييلمو ماركوني (1874–1937). بعد اختراع التلفون على يد ألكسندر بيل (1847–1922)، المخترعين خدمو على موجات الراديو بدل الإشارات الكهربائية باش ينقلو الصوت. وماركوني، وهو إيطالي، كان أول واحد يديرها.",
+    "label_ar": "المقطع 2 — ماركوني وموجات الراديو"
+   },
+   {
+    "en": "In 1896, he sent a radio message over a distance of more than 1.5 kilometres. The following year, he sent a message from land to a ship at sea, a distance of 29 kilometres. Finally, in 1902, he sent a radio message from America to England.",
+    "ar_ly": "في 1896 بعث رسالة راديو على مسافة أكثر من 1.5 كم. والسنة اللي بعدها بعث رسالة من البرّ لسفينة في البحر على مسافة 29 كم. وفي الآخر، في 1902، بعث رسالة راديو من أمريكا لإنجلترا.",
+    "label_ar": "المقطع 2 — 1896 و1897 و1902"
+   },
+   {
+    "en": "Tenses: Active vs passive. Marconi invented the radio. The radio was invented by Marconi. Baird showed pictures on a television screen. Pictures were shown on a television screen by Baird.",
+    "ar_ly": "المعلوم والمجهول في الماضي: ماركوني اخترع الراديو، والراديو تخترع على يد ماركوني. بيرد ورّى صور على الشاشة، والصور تورّات على الشاشة على يد بيرد.",
+    "label_ar": "صندوق القواعد — active vs passive"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "62",
+    "audio_needed": false,
+    "instruction": "Study the extracts below. Where do you think they come from? 1 a dictionary? 2 a story book? 3 a reference site?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "3 a reference site",
+      "why_ar": "المقطعين فيهم تواريخ ميلاد ووفاة وأسماء مخترعين، وهذا شكل صفحة مرجعية على الإنترنت، فالجواب 3 a reference site."
+     }
+    ],
+    "verify_note_ar": "الجواب مطبوع في كتاب المعلّم ص99: 3 a reference site، مع تعليل نوع النص.",
+    "why_ar": "المطلوب: تعرف مصدر المقطعين. الطريقة: شكل النص (تواريخ، أسماء مخترعين) يدلّك على صفحة مرجعية."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "62",
+    "audio_needed": false,
+    "instruction": "Scan the first extract and quickly find the answers to these questions. 1 Who invented television? 2 What was his nationality? 3 When did he invent it? 4 Is he alive or dead?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "John Baird invented television.",
+      "why_ar": "أول جملة في المقطع الأول: «Baird, a Scottish inventor, invented television»: جون بيرد هو اللي اخترع التلفزة."
+     },
+     {
+      "n": 2,
+      "answer": "He was Scottish.",
+      "why_ar": "«a Scottish inventor»: أسكتلندي، والكلمة نفسها في النص."
+     },
+     {
+      "n": 3,
+      "answer": "He invented it in 1926.",
+      "why_ar": "«In London in 1926... was the first television picture sent»: سنة 1926."
+     },
+     {
+      "n": 4,
+      "answer": "He is dead.",
+      "why_ar": "التواريخ تحت الاسم 1888-1946: 1946 سنة وفاتو، يعني مات."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الأربعة مطبوعة في كتاب المعلّم ص99.",
+    "why_ar": "المطلوب: تلقى أجوبة بسرعة من المقطع الأول. الطريقة: نقرا السؤال، ونقلّبو على الاسم ولا التاريخ في النص."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "62",
+    "audio_needed": false,
+    "instruction": "Now ask and answer about the radio.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Who invented the radio? Guglielmo Marconi invented the radio.",
+      "why_ar": "من المقطع الثاني: ماركوني هو اللي اخترع الراديو. السؤال بـWho، فالجواب اسم شخص."
+     },
+     {
+      "n": 2,
+      "answer": "What was his nationality? He was Italian.",
+      "why_ar": "«Marconi, an Italian»: إيطالي، والجواب يبدا بـHe was."
+     },
+     {
+      "n": 3,
+      "answer": "When did he send the first radio message? In 1896.",
+      "why_ar": "«In 1896, he sent a radio message»: سنة 1896، والسؤال When."
+     },
+     {
+      "n": 4,
+      "answer": "Was the radio invented before or after the telephone? After the telephone.",
+      "why_ar": "«After the invention of the telephone»: الراديو جاء بعد التلفون، فالجواب After."
+     }
+    ],
+    "verify_note_ar": "تمرين حوار زوز زوز؛ كتاب المعلّم ص100 يعطي مثال السؤال والجواب (Who invented the radio? / What was his nationality?).",
+    "why_ar": "المطلوب: تسأل وتجاوب على ماركوني والراديو. الطريقة: Who، What nationality، When، Before/After."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "62",
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to C on page 57 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises A to C on page 57.",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص57. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص57."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "57",
+    "lesson_code": "5.5",
+    "audio_needed": false,
+    "instruction": "Find these words on page 62 of your Course Book. 1 the opposite of 'last' 2 verb from the noun: invention 3 a large boat 4 the next year 5 how far one place is from another 6 Baird first used telephone ___ to send pictures, then radio ___.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "first",
+      "why_ar": "عكس last (الأخير) هو first (الأول)."
+     },
+     {
+      "n": 2,
+      "answer": "invent",
+      "why_ar": "الاسم invention والفعل invent: الاختراع والفعل يخترع."
+     },
+     {
+      "n": 3,
+      "answer": "ship",
+      "why_ar": "ship هي السفينة الكبيرة، وهي في نص ماركوني."
+     },
+     {
+      "n": 4,
+      "answer": "the following year",
+      "why_ar": "«The following year» يعني السنة اللي بعدها."
+     },
+     {
+      "n": 5,
+      "answer": "distance",
+      "why_ar": "distance هي المسافة بين زوز بلاصات."
+     },
+     {
+      "n": 6,
+      "answer": "wires, waves",
+      "why_ar": "wires هي الأسلاك، وwaves هي الموجات: «using telephone wires» و«using radio waves»."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص100، وكل كلمة موجودة حرفياً في نص ص62.",
+    "why_ar": "المطلوب: تلقى كلمات في النص. الطريقة: كل كلمة عندها تعريف ولا عكس، ونقلّبو عليها في ص62."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "57",
+    "lesson_code": "5.5",
+    "audio_needed": false,
+    "instruction": "Are the sentences true (T) or false (F)? 1 John Baird died in 1888. 2 Baird sent moving pictures to America in 1928. 3 Marconi invented the telephone. 4 Marconi used radio waves to carry sound. 5 In 1902, Marconi sent a radio message to America.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "F",
+      "why_ar": "F: 1888 هي سنة ميلادو، ومات في 1946. نقراو التاريخين مليح."
+     },
+     {
+      "n": 2,
+      "answer": "T",
+      "why_ar": "T: «The following year, he sent...» يعني السنة اللي بعد 1926."
+     },
+     {
+      "n": 3,
+      "answer": "F (Alexander Bell invented the telephone.)",
+      "why_ar": "F: ألكسندر بيل اخترع التلفون، وماركوني خدم على الراديو."
+     },
+     {
+      "n": 4,
+      "answer": "T",
+      "why_ar": "T: «inventors worked on radio waves»: بزاف مخترعين خدمو على نفس الفكرة."
+     },
+     {
+      "n": 5,
+      "answer": "F (He sent a radio message from America to England.)",
+      "why_ar": "F: في 1902 بعث رسالة من أمريكا لإنجلترا، والجملة تقول العكس."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص100: 2 T، 3 F، 4 T، 5 F، والجملة 1 محلولة F في الكتاب.",
+    "why_ar": "المطلوب: تحكم T ولا F. الطريقة: نقرا الجملة ونقارنوها بالنص حرف بحرف."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "57",
+    "lesson_code": "5.5",
+    "audio_needed": false,
+    "instruction": "Study the Functional grammar box on page 62 of your Course Book. Then complete the second sentences so they have the same meaning as the first sentences. 1 Mesopotamians invented the wheel around 3500 BCE. 2 The earliest compasses were made in China. 3 Sir Tim Berners-Lee invented the World Wide Web in 1989.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The wheel was invented by Mesopotamians around 3500 BCE.",
+      "why_ar": "من معلوم لمجهول: المفعول (the wheel) يمشي في الأول، وwas + invented، وby Mesopotamians في الآخر."
+     },
+     {
+      "n": 2,
+      "answer": "The Chinese made the earliest compasses.",
+      "why_ar": "هذي مجهولة في الأصل (the Chinese فاعل معروف)، فنحوّلوها لمعلوم: The Chinese made the earliest compasses."
+     },
+     {
+      "n": 3,
+      "answer": "The World Wide Web was invented by Sir Tim Berners-Lee in 1989.",
+      "why_ar": "مثل الأولى: was + invented + by Sir Tim Berners-Lee + in 1989."
+     }
+    ],
+    "verify_note_ar": "الحلول مطبوعة في كتاب المعلّم ص100، وملاحظة المفتاح: الجملة 2 مجهولة في الأصل فالجواب معلوم.",
+    "why_ar": "المطلوب: تحوّل الجُمل بين المعلوم والمجهول. القاعدة: المفعول يمشي في الأول، وwas/were + التصريف الثالث."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u5-l5-img1",
+    "path": "prep3/u5/images/prep3-u5-l5-img1.jpg",
+    "caption_ar": "صفحة 62 كاملة من كتاب الحصة: تمرين A بالمقطعين، أسئلة B، تمرين C، وصندوق القواعد",
+    "w": 800,
+    "h": 1070,
+    "bytes": 102172
+   },
+   {
+    "id": "prep3-u5-l5-img3",
+    "path": "prep3/u5/images/prep3-u5-l5-img3.jpg",
+    "caption_ar": "المقطع الأول مكبّر: جون لوجي بيرد وصور التلفزة من 1926 لـ1928",
+    "w": 800,
+    "h": 238,
+    "bytes": 31321
+   },
+   {
+    "id": "prep3-u5-l5-img4",
+    "path": "prep3/u5/images/prep3-u5-l5-img4.jpg",
+    "caption_ar": "المقطع الثاني مكبّر: غولييلمو ماركوني ورسائل الراديو من 1896 لـ1902",
+    "w": 800,
+    "h": 250,
+    "bytes": 32608
+   },
+   {
+    "id": "prep3-u5-l5-img2",
+    "path": "prep3/u5/images/prep3-u5-l5-img2.jpg",
+    "caption_ar": "صفحة 57 من كتاب الواجب: تمرين A قلّب على الكلمات، تمرين B صح أو غلط، وتمرين C تحويل الجمل",
+    "w": 800,
+    "h": 1070,
+    "bytes": 63055
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "62",
+   "note_ar": "نص القراية مقطعين مرجعيين: جون بيرد (1888–1946) وماركوني (1874–1937). الصوت: قارئ واحد، ووقفة بين المقطعين.",
+   "method_ar": "mp3 لكل مقطع + mp3 للمقطعين كاملين، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "John Logie Baird, 1888-1946. In London in 1926, Baird, a Scottish inventor, was the first person to show pictures on a television screen. The pictures were not very good and they did not move. In 1927, however, he was able to send moving pictures from London to Scotland using telephone wires. The following year, he sent pictures to America using radio waves. Baird continued working and, finally, he helped to develop colour television.",
+    "Guglielmo Marconi, 1874-1937. After the invention of the telephone by Alexander Bell (1847-1922), inventors worked on radio waves instead of electric signals to carry sound. Marconi, an Italian, was the first to do this. In 1896, he sent a radio message over a distance of more than 1.5 kilometres. The following year, he sent a message from land to a ship at sea, a distance of 29 kilometres. Finally, in 1902, he sent a radio message from America to England."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Who invented television?",
+    "options": [
+     "John Logie Baird",
+     "Guglielmo Marconi",
+     "Alexander Bell"
+    ],
+    "answer": "John Logie Baird",
+    "why_ar": "المقطع الأول (ص62)."
+   },
+   {
+    "q_en": "Baird was ...",
+    "options": [
+     "Scottish",
+     "Italian",
+     "English"
+    ],
+    "answer": "Scottish",
+    "why_ar": "«a Scottish inventor»، وماركوني هو الإيطالي."
+   },
+   {
+    "q_en": "'The radio was invented by Marconi.' This sentence is in ...",
+    "options": [
+     "the past passive",
+     "the present passive",
+     "the active"
+    ],
+    "answer": "the past passive",
+    "why_ar": "was + invented: مجهول في الماضي."
+   },
+   {
+    "q_en": "In 1902, Marconi sent a radio message from ...",
+    "options": [
+     "America to England",
+     "England to America",
+     "Libya to Italy"
+    ],
+    "answer": "America to England",
+    "why_ar": "آخر جملة في المقطع الثاني."
+   },
+   {
+    "q_en": "Baird used telephone ... to send moving pictures.",
+    "options": [
+     "wires",
+     "waves",
+     "screens"
+    ],
+    "answer": "wires",
+    "why_ar": "«using telephone wires»، وبعدها في 1928 استعمل radio waves."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين C حوار مفتوح: كتاب المعلّم ص100 يعطي مثال واحد فقط (Who invented the radio? / What was his nationality?)، والأسئلة الزايدة من الكاتب.",
+    "السؤال «When did he invent the radio?» ما عندوش جواب صريح في النص؛ النص يعطي 1896 كأول رسالة راديو، ولهذا كتبنا السؤال على أول رسالة.",
+    "تواريخ الميلاد والوفاة مكتوبة كيما في الكتاب بصيغة 1888-1946.",
+    "السماع 33 ما مذكورش ولا مرة في دروس الوحدة 5: الأرقام المستعملة هي 30 (واجب l2)، 31 و32 (l7)، 34 (واجب l8). ما لقيناش نص 33 في كتاب المعلّم اللي عندنا، فما زدناش تخمين ولا تمرين من عندنا — الرقم يحتاج تأكيد من الكتاب الأصلي (يمكن تمرين سماع ناقص، ويمكن الرقم ما يخصّش الوحدة)."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وgrammar وexplain وquiz — صياغة الكاتب من المقطعين ومن صندوق القواعد ص62.",
+   "شرح however وwas able to من الجمل نفسها اللي في النص.",
+   "أمثلة المفردات كلها من نص ص62 ومن تمرين الواجب A."
+  ]
+ }
+}

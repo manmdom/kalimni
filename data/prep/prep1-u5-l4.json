@@ -1,0 +1,388 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 5 — الدرس 5.4 (What are the boys doing?). المصدر: كتاب الحصة ص40، وكتاب الواجب ص37. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u5",
+  "order": 5,
+  "title_en": "Clothes and shopping",
+  "title_ar": "الهدوم والتسوّق",
+  "course_book_pages": [
+   37,
+   44
+  ],
+  "workbook_pages": [
+   35,
+   42
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u5-l4",
+  "order": 4,
+  "code": "5.4",
+  "title_en": "What are the boys doing?",
+  "title_ar": "شنو يعملو الولاد؟ — قراية ووصف",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 40,
+    "pdf_page": 42
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": "37–38",
+    "pdf_page": 38
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يقرا نص قصير ويطلّع منّو المعلومات (شكون هو)",
+   "يوصف اللي يعملو الناس في صورة بالمضارع المستمر",
+   "يكتب -ing صح: eating / driving / swimming (تضعيف الحرف)",
+   "يقارن بين صورتين ويكتب الفرق بجمل"
+  ],
+  "vocabulary": [
+   {
+    "en": "café",
+    "ar_ly": "مقهى",
+    "ipa": "/ˈkæfeɪ/",
+    "example": "The boys are in a café.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "orange juice",
+    "ar_ly": "عصير برتقال",
+    "ipa": "/ˈɒrɪndʒ dʒuːs/",
+    "example": "He is drinking orange juice.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "newspaper",
+    "ar_ly": "جريدة",
+    "ipa": "/ˈnjuːzpeɪpə/",
+    "example": "He's reading a newspaper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "magazine",
+    "ar_ly": "مجلة",
+    "ipa": "/ˌmæɡəˈziːn/",
+    "example": "Mum is reading a magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "picture",
+    "ar_ly": "صورة / رسمة",
+    "ipa": "/ˈpɪktʃə/",
+    "example": "He's drawing a picture.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "apple",
+    "ar_ly": "تفاحة",
+    "ipa": "/ˈæpl/",
+    "example": "He is eating an apple.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "evening",
+    "ar_ly": "مسا / عشية",
+    "ipa": "/ˈiːvnɪŋ/",
+    "example": "It's 7 o'clock in the evening.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "-ing spelling",
+    "explain_ar": "عادي: eat → eating, read → reading, play → playing. نحذفو e: drive → driving, write → writing, have → having. نضعّفو الحرف: swim → swimming, shop → shopping, sit → sitting."
+   },
+   {
+    "point": "وصف صورة",
+    "explain_ar": "نبداو باللي باين: The boys are in a café. بعدها كل واحد: Ali is wearing … He is drinking …"
+   },
+   {
+    "point": "المقارنة",
+    "explain_ar": "In picture 1, the man is reading a book. In picture 2, he is reading a newspaper. — نستعملو نفس الجملة بالزوز صور ونبدّلو الحاجة اللي اختلفت."
+   }
+  ],
+  "explain": [
+   {
+    "en": "It's 7 o'clock in the evening. The boys are in a café.",
+    "ar_ly": "الساعة سبعة في المسا. الولاد في مقهى.",
+    "label_ar": "نص مطبوع في الكتاب (A)"
+   },
+   {
+    "en": "Ali is wearing blue trousers and a white shirt. He is drinking orange juice.",
+    "ar_ly": "علي لابس بنطلون أزرق وقميص أبيض. يشرب في عصير برتقال.",
+    "label_ar": "نص مطبوع في الكتاب (A)"
+   },
+   {
+    "en": "Ahmed is wearing a purple shirt and grey trousers. He is eating an apple.",
+    "ar_ly": "أحمد لابس قميص بنفسجي وبنطلون رمادي. ياكل في تفاحة.",
+    "label_ar": "نص مطبوع في الكتاب (A)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 40,
+    "instruction": "Read and find Ali and Ahmed.",
+    "answers": [
+     {
+      "n": "Ali",
+      "answer": "الولد الأول على اليسار",
+      "why_ar": "قميص أبيض وبنطلون أزرق، ماسك كاس عصير برتقال — مطابق للنص."
+     },
+     {
+      "n": "Ahmed",
+      "answer": "الولد الثاني من اليسار",
+      "why_ar": "قميص بنفسجي وبنطلون رمادي، ياكل في تفاحة — مطابق للنص."
+     }
+    ],
+    "why_ar": "نلقاو علي وأحمد من الوصف: كل وصف يقول اللون والهدوم. علاش؟ لأن الوجوه ما تنعرفش، واللبس هو الدليل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 40,
+    "instruction": "Talk about Omar and Hasan. Omar is wearing black …",
+    "answers_ar": "الولدين الباقيين: عمر = اللي لابس بنطلون أسود وقميص أخضر غامق (ياكل في آيس كريم) → Omar is wearing black trousers and a dark green shirt. He is eating an ice-cream. / حسن = اللي لابس قميص أحمر وجينز أزرق، وعلبة كولا على الطاولة قدّامه → Hasan is wearing a red shirt and blue jeans. There's a cola can in front of him.",
+    "why_ar": "نوصفو عمر وحسن: Omar is wearing black trousers. علاش نذكر اللون قبل الاسم؟ لأن الترتيب في الإنجليزي: اللون قبل الاسم (black trousers) — وهذا اللي باش نبنيو عليه في 5.5.",
+    "verify_note_ar": "بداية الجملة المطبوعة في التمرين «Omar is wearing black …» تحسم: عمر هو اللي لابس بنطلون أسود (الصبي الثالث)، وحسن الرابع. ماشي استبعاد."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 40,
+    "instruction": "Close your book and try to remember. Ask and answer the questions. What is … doing? / What is he wearing?",
+    "answers_ar": "حوار حفظ. نماذج: What is Ali doing? — He's drinking orange juice. What is he wearing? — He's wearing a white shirt and blue trousers. / What is Ahmed doing? — He's eating an apple.",
+    "audio_needed": false,
+    "why_ar": "تمرين حفظ: نسكّرو الكتاب ونتذكرو شنو يدير كل واحد. علاش؟ لأن اللي يفهم الصورة يقدر يحكي عليها بلا ما يشوف."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 37,
+    "lesson_code": "5.4",
+    "instruction": "Complete the tables. Look at the spelling patterns.",
+    "answers": [
+     {
+      "n": "eat",
+      "answer": "eating"
+     },
+     {
+      "n": "read",
+      "answer": "reading"
+     },
+     {
+      "n": "drink",
+      "answer": "drinking"
+     },
+     {
+      "n": "play",
+      "answer": "playing"
+     },
+     {
+      "n": "wear",
+      "answer": "wearing"
+     },
+     {
+      "n": "talk",
+      "answer": "talking"
+     },
+     {
+      "n": "drive",
+      "answer": "driving",
+      "why_ar": "نحذفو الـ e."
+     },
+     {
+      "n": "ride",
+      "answer": "riding",
+      "why_ar": "نحذفو الـ e."
+     },
+     {
+      "n": "have",
+      "answer": "having",
+      "why_ar": "نحذفو الـ e."
+     },
+     {
+      "n": "write",
+      "answer": "writing",
+      "why_ar": "نحذفو الـ e."
+     },
+     {
+      "n": "swim",
+      "answer": "swimming",
+      "why_ar": "نضعّفو الـ m."
+     },
+     {
+      "n": "shop",
+      "answer": "shopping",
+      "why_ar": "نضعّفو الـ p."
+     },
+     {
+      "n": "sit",
+      "answer": "sitting",
+      "why_ar": "نضعّفو الـ t."
+     }
+    ],
+    "why_ar": "نزيدو ing على الأفعال: eat ← eating، drive ← driving، write ← writing. علاش بعضهم نحذفو الـ e؟ لأن الـ e الساكتة تنحذف قبل ing — قاعدة إملائية مهمة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 38,
+    "lesson_code": "5.4",
+    "instruction": "Circle four differences between pictures 1 and 2.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "الراجل: في صورة 1 يقرا كتاب، وفي صورة 2 يقرا جريدة.",
+      "why_ar": "محلول في الكتاب كنموذج."
+     },
+     {
+      "n": 2,
+      "answer": "المرا اللي في نص الطاولة: في صورة 1 تشرب في كأس طويلة بقصبة، وفي صورة 2 تاكل في تفاحة.",
+      "why_ar": "الكأس الطويلة معاها شفّاطة في الصورة 1، وفي الصورة 2 ماسكة تفاحة."
+     },
+     {
+      "n": 3,
+      "answer": "المرا اللي بالشال: في صورة 1 كاس طويل بقصبة، وفي صورة 2 كاس صغير بلا قصبة.",
+      "why_ar": "نقارنو نفس الحاجة في الزوز صور: حجم الكاس والقصبة."
+     },
+     {
+      "n": 4,
+      "answer": "الولد: في صورة 1 يكتب بقلم على ورقة، وفي صورة 2 ماسك الورقة بيدّيه بلا قلم.",
+      "why_ar": "القلم باين في إيده في صورة 1 وماشي في صورة 2."
+     }
+    ],
+    "why_ar": "نلقاو أربع فروقات بين الصورتين. علاش؟ لأن المقارنة تحتاج نتفرجو في كل حاجة: الراجل، المرا، الكاس، الولد."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 38,
+    "lesson_code": "5.4",
+    "instruction": "Write sentences.",
+    "answers_ar": "نكتبو الفروقات بجمل. النموذج المطبوع: In picture 1, the man is reading a book. In picture 2, he is reading a newspaper. / In picture 1, the woman is drinking a milkshake. In picture 2, she is eating an apple.",
+    "why_ar": "نكتبو الفروقات بجمل: In picture 1, the man is reading a book. In picture 2, he is reading a newspaper. علاش In picture 1؟ لأنها تحدد أي صورة، وعلاش is reading؟ لأن الوصف في اللحظة."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u5-l4-img1",
+    "path": "prep1/u5/images/prep1-u5-l4-cb-a-pic.jpg",
+    "caption_ar": "تمرين A — أربعة ولاد على طاولة في مقهى (كتاب الحصة ص40)",
+    "w": 800,
+    "h": 789,
+    "bytes": 82447
+   },
+   {
+    "id": "prep1-u5-l4-img2",
+    "path": "prep1/u5/images/prep1-u5-l4-cb-a-text.jpg",
+    "caption_ar": "تمرين A — النص المطبوع عن علي وأحمد (كتاب الحصة ص40)",
+    "w": 800,
+    "h": 579,
+    "bytes": 64690
+   },
+   {
+    "id": "prep1-u5-l4-img3",
+    "path": "prep1/u5/images/prep1-u5-l4-cb-b-c.jpg",
+    "caption_ar": "تمرين B (عمر وحسن) و C (حفظ) (كتاب الحصة ص40)",
+    "w": 800,
+    "h": 439,
+    "bytes": 29875
+   },
+   {
+    "id": "prep1-u5-l4-img4",
+    "path": "prep1/u5/images/prep1-u5-l4-wb-a.jpg",
+    "caption_ar": "تمرين A — جداول -ing وقواعد الإملاء (كتاب الواجب ص37)",
+    "w": 800,
+    "h": 530,
+    "bytes": 42165
+   },
+   {
+    "id": "prep1-u5-l4-img5",
+    "path": "prep1/u5/images/prep1-u5-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — أربع فروقات بين الصورتين (كتاب الواجب ص38)",
+    "w": 800,
+    "h": 752,
+    "bytes": 104957
+   },
+   {
+    "id": "prep1-u5-l4-img6",
+    "path": "prep1/u5/images/prep1-u5-l4-wb-c.jpg",
+    "caption_ar": "تمرين C — اكتب جمل الفروقات (كتاب الواجب ص38)",
+    "w": 800,
+    "h": 752,
+    "bytes": 68120
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "He is ___ orange juice.",
+    "options": [
+     "drinking",
+     "drink",
+     "drinks"
+    ],
+    "answer": "drinking",
+    "why_ar": "بعد is نزيدو ing."
+   },
+   {
+    "q_en": "write → ___",
+    "options": [
+     "writing",
+     "writeing",
+     "writting"
+    ],
+    "answer": "writing",
+    "why_ar": "نحذفو الـ e قبل ing."
+   },
+   {
+    "q_en": "swim → ___",
+    "options": [
+     "swimming",
+     "swiming",
+     "swimeing"
+    ],
+    "answer": "swimming",
+    "why_ar": "نضعّفو الـ m."
+   },
+   {
+    "q_en": "In picture 1, he is reading a book. In picture 2, he is reading a ___.",
+    "options": [
+     "newspaper",
+     "magazine",
+     "letter"
+    ],
+    "answer": "newspaper",
+    "why_ar": "الجريدة = newspaper."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي لأولى إعدادي — تمرين A في كتاب الحصة نص مقروء مش سماع."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "course_book_answers — من قراءة ص40 كصورة (1 يناير 2027).",
+   "workbook_answers A — جداول الإملاء من ص37، والقواعد متحققة."
+  ]
+ }
+}

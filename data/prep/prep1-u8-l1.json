@@ -1,0 +1,341 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 8 — الدرس 8.1 (Things to eat). المصدر: كتاب الحصة ص61، وكتاب الواجب ص57. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u8",
+  "order": 8,
+  "title_en": "Food and Health",
+  "title_ar": "الأكل والصحة",
+  "course_book_pages": [
+   61,
+   68
+  ],
+  "workbook_pages": [
+   57,
+   64
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u8-l1",
+  "order": 1,
+  "code": "8.1",
+  "title_en": "Things to eat",
+  "title_ar": "الأكل — نطلب بالـ Can I have …؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 61,
+    "pdf_page": 63
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 57,
+    "pdf_page": 57
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي أكلات الكتاب: fish, dates, rice, chicken, soup, cheese, orange, banana, sweets, salad, eggs",
+   "يطلب بأدب: Can I have an apple, please? ويجاوب Yes, you can. / No, sorry.",
+   "يفرّق بين a مع الواحد المعدود و some مع الكمية والجمع",
+   "يفهم ليش الجواب No, sorry. They're finished. (خلّصو)"
+  ],
+  "vocabulary": [
+   {
+    "en": "fish",
+    "ar_ly": "حوت",
+    "ipa": "/fɪʃ/",
+    "example": "I like fish.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dates",
+    "ar_ly": "تمر",
+    "ipa": "/deɪts/",
+    "example": "We eat dates in Libya.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "rice",
+    "ar_ly": "رز",
+    "ipa": "/raɪs/",
+    "example": "Can I have some rice, please?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "chicken",
+    "ar_ly": "دجاج",
+    "ipa": "/ˈtʃɪkɪn/",
+    "example": "There's chicken for lunch.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "soup",
+    "ar_ly": "شوربة",
+    "ipa": "/suːp/",
+    "example": "A bowl of soup, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cheese",
+    "ar_ly": "جبن",
+    "ipa": "/tʃiːz/",
+    "example": "I'd like some cheese.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sweets",
+    "ar_ly": "حلويات",
+    "ipa": "/swiːts/",
+    "example": "Don't eat too many sweets.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "salad",
+    "ar_ly": "سلطة",
+    "ipa": "/ˈsæləd/",
+    "example": "Some salad, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "banana",
+    "ar_ly": "موزة",
+    "ipa": "/bəˈnɑːnə/",
+    "example": "Can I have a banana?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "orange",
+    "ar_ly": "برتقالة",
+    "ipa": "/ˈɒrɪndʒ/",
+    "example": "Two oranges, please.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "finished",
+    "ar_ly": "خلّص / ما بقاش",
+    "ipa": "/ˈfɪnɪʃt/",
+    "example": "Sorry, they're finished.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Can I have …?",
+    "ar_ly": "نقدر ناخد …؟",
+    "ipa": "/kən aɪ hæv/",
+    "example": "Can I have an apple, please?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الطلب بأدب",
+    "explain_ar": "Can I have + اللي تبي + please؟ والجواب: Yes, you can. أو No, sorry."
+   },
+   {
+    "point": "a و an",
+    "explain_ar": "a قبل الحرف الساكن: a banana, a sandwich. و an قبل حرف العلّة: an apple, an egg, an orange."
+   },
+   {
+    "point": "some",
+    "explain_ar": "some للكمية والجمع: some rice, some cheese, some sweets, some eggs. ما نقولوش a rice."
+   },
+   {
+    "point": "They're finished",
+    "explain_ar": "معناها خلّصو ما بقاش منهم. نقولوها في الجواب اللي فيه No."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Can I have an apple, please? — Yes, you can.",
+    "ar_ly": "نقدر ناخد تفاحة، لو سمحت؟ — إي، تقدر.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص61)"
+   },
+   {
+    "en": "Can I have some sweets, please? — No, sorry. They're finished.",
+    "ar_ly": "نقدر ناخد شوية حلويات؟ — لا، معليش. خلّصو.",
+    "label_ar": "جمل مطبوعة في الكتاب (ص61)"
+   },
+   {
+    "en": "an egg / three eggs / some eggs / some salad / some cheese",
+    "ar_ly": "بيضة / ثلاث بيضات / شوية بيض / شوية سلطة / شوية جبن",
+    "label_ar": "صندوق Look! (ص61)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 61,
+    "instruction": "Name the food.",
+    "answers_ar": "الأكلات في الرسمة: fish، dates، rice، chicken، soup، sweets، cheese، orange، banana.",
+    "why_ar": "أسماء الأكل: fish، dates، rice، chicken، soup، sweets، cheese. علاش بعضها بلا a؟ لأن rice وcheese وsoup غير معدودة، ما نعدّوهاش حبة حبة.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 61,
+    "instruction": "Look and say.",
+    "answers_ar": "1 Can I have an apple, please? — Yes, you can. · 2 Can I have some sweets, please? — No, sorry. They're finished.",
+    "why_ar": "الطلب: Can I have an apple? — Yes, you can. وCan I have some sweets? — No, sorry. They're finished. علاش an مرة وsome مرة؟ لأن apple وحدة معدودة تاخذ an، وsweets جمع تاخذ some.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 61,
+    "instruction": "Ask and answer more questions.",
+    "answers_ar": "أسئلة مفتوحة للطالب: Can I have a banana, please? / Can I have some cheese, please? والجواب Yes, you can. أو No, sorry. They're finished.",
+    "why_ar": "نسألو بنفس القالب: Can I have a banana? / Can I have some cheese? والجواب Yes, you can أو No, sorry. علاش can في الجواب؟ لأن السؤال بدا بـ Can، والجواب يتبعو.",
+    "audio_needed": false
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 57,
+    "lesson_code": "8.1",
+    "instruction": "Complete the words.",
+    "answers_ar": "1 cheese · 2 a sweet · 3 some eggs · 4 some rice · 5 some bread · 6 two tomatoes.",
+    "why_ar": "نكمّلو الكلمات: cheese، a sweet، some eggs، some rice. علاش a مرة وsome مرة؟ لأن اللي وحدة تاخذ a، واللي جمع ولا غير معدود ياخذ some.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "B",
+    "printed_page": 57,
+    "lesson_code": "8.1",
+    "instruction": "Write a or some.",
+    "answers_ar": "Can I have a sweet? — Yes, you can. · Can I have some rice? — No, sorry. It's finished.",
+    "why_ar": "نكتبو a ولا some: a sweet (وحدة)، some rice (غير معدود). علاش؟ لأن a للمعدود المفرد بس، وsome للباقي.",
+    "audio_needed": false
+   },
+   {
+    "exercise": "C",
+    "printed_page": 57,
+    "lesson_code": "8.1",
+    "instruction": "Listen and repeat.",
+    "answers_ar": "تمرين سماع: الصوت مش متوفر معانا، والصوت الرسمي هو اللي يعطينا النطق الصح — ما نخمّنوش.",
+    "audio_needed": true,
+    "why_ar": "سماع: النطق الصح من الصوت الرسمي. علاش ما نخمّنوش؟ لأن النطق ما يتقراش من الكتابة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 57,
+    "lesson_code": "8.1",
+    "instruction": "Say the words. ch or sh?",
+    "answers_ar": "كلمات ch: cheetah, chop, chicken, chocolate, cheese, chair. كلمات sh: shoes, short, shirt, shelf.",
+    "why_ar": "نفرقو ch وsh: chicken وcheese فيهم ch، وshoes وshirt فيهم sh. علاش؟ لأن الحرفين يختلفو في النطق: ch «تش» وsh «ش».",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u8-l1-img1",
+    "path": "prep1/u8/images/prep1-u8-l1-cb-ab.jpg",
+    "caption_ar": "تمرين A و B — أسماء الأكل وطلبات الطعام (كتاب الحصة ص61)",
+    "w": 800,
+    "h": 956,
+    "bytes": 113815
+   },
+   {
+    "id": "prep1-u8-l1-img2",
+    "path": "prep1/u8/images/prep1-u8-l1-cb-c.jpg",
+    "caption_ar": "تمرين C — أسئلة وأجوبة إضافية على الأكل (كتاب الحصة ص61)",
+    "w": 800,
+    "h": 827,
+    "bytes": 94663
+   },
+   {
+    "id": "prep1-u8-l1-img3",
+    "path": "prep1/u8/images/prep1-u8-l1-wb-a.jpg",
+    "caption_ar": "تمرين A — كمّل الحروف الناقصة (كتاب الواجب ص57)",
+    "w": 800,
+    "h": 698,
+    "bytes": 60995
+   },
+   {
+    "id": "prep1-u8-l1-img4",
+    "path": "prep1/u8/images/prep1-u8-l1-wb-b.jpg",
+    "caption_ar": "تمرين B — a أو some (كتاب الواجب ص57)",
+    "w": 800,
+    "h": 525,
+    "bytes": 26154
+   },
+   {
+    "id": "prep1-u8-l1-img5",
+    "path": "prep1/u8/images/prep1-u8-l1-wb-d.jpg",
+    "caption_ar": "تمرين D — كلمات ch و sh (كتاب الواجب ص57)",
+    "w": 800,
+    "h": 324,
+    "bytes": 29549
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الكلمات والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Can I have ___ apple, please?",
+    "options": [
+     "a",
+     "an",
+     "some"
+    ],
+    "answer": "an",
+    "why_ar": "apple تبدا بحرف علّة، فنستعملو an."
+   },
+   {
+    "q_en": "Can I have ___ rice, please?",
+    "options": [
+     "a",
+     "an",
+     "some"
+    ],
+    "answer": "some",
+    "why_ar": "rice كمية ما نعدّوهاش، فمعاها some."
+   },
+   {
+    "q_en": "— Can I have some sweets? — No, sorry. They're ___.",
+    "options": [
+     "finished",
+     "happy",
+     "hungry"
+    ],
+    "answer": "finished",
+    "why_ar": "معناها خلّصو، وهذا سبب الرفض."
+   },
+   {
+    "q_en": "three ___",
+    "options": [
+     "egg",
+     "eggs",
+     "an egg"
+    ],
+    "answer": "eggs",
+    "why_ar": "بعد الرقم 3 الجمع بلا a ولا an."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "8.1 واجب C — سماع بلا صوت رسمي، ما انحلّش.",
+    "8.1 واجب A — الصور صغيرة؛ الكلمات انقرت من الحروف الظاهرة والصورة، ولو حرف ما بانش نكتبوه ناقص."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives/explain — صياغة الكاتب.",
+   "course_book_answers — من ص61 كصورة (1 يناير 2027).",
+   "workbook_answers — ص57؛ C مقيّد بغياب الصوت."
+  ]
+ }
+}

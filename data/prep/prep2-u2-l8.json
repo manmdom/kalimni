@@ -1,0 +1,508 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 2 — الدرس 2.8 (New Year's Day in London). المصدر: كتاب الحصة 27، وكتاب الواجب 25–27. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u2",
+  "order": 2,
+  "title_en": "Seasons and Nature",
+  "title_ar": "الفصول والطبيعة",
+  "course_book_pages": [
+   18,
+   29
+  ],
+  "workbook_pages": [
+   14,
+   27
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u2-l8",
+  "order": 8,
+  "code": "2.8",
+  "title_en": "New Year's Day in London",
+  "title_ar": "يوم رأس السنة في لندن",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 27,
+    "pdf_page": 28,
+    "page_range_ar": "27"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 25,
+    "pdf_page": 26,
+    "page_range_ar": "25–27"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص26 = PDF 27، ص27 = PDF 28؛ الواجب ص24 = PDF 25، ص25 = PDF 26، ص26 = PDF 27، ص27 = PDF 28."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يقرا قصة يوم رأس السنة في لندن ويستمتع بيها",
+   "يفهم كلمات جديدة من السياق: midnight, New Year's Eve, cabin, view, frightened",
+   "يوصف اللي شافه ياسر من فوق عجلة لندن",
+   "يحكي على عيد في ليبيا: شنو يعملو الناس ووين يروحو"
+  ],
+  "vocabulary": [
+   {
+    "en": "New Year's Day",
+    "ar_ly": "أول يوم في السنة (رأس السنة)",
+    "ipa": "/njuː jɪəz deɪ/",
+    "example": "I'll never forget January the first.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "New Year's Eve",
+    "ar_ly": "ليلة رأس السنة",
+    "ipa": "/njuː jɪəz iːv/",
+    "example": "New Year's Eve is the last day of the old year.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "midnight",
+    "ar_ly": "نص الليل",
+    "ipa": "/ˈmɪdnaɪt/",
+    "example": "At midnight, they hold hands and sing a special song.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "the London Eye",
+    "ar_ly": "عجلة لندن (عجلة كبيرة)",
+    "ipa": "/ðə ˈlʌndən aɪ/",
+    "example": "We wanted to go on the London Eye.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "wheel",
+    "ar_ly": "عجلة",
+    "ipa": "/wiːl/",
+    "example": "That's a big wheel that takes you up in the air.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cabin",
+    "ar_ly": "الكابينة / المقصورة",
+    "ipa": "/ˈkæbɪn/",
+    "example": "We got into one of the cabins.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "view",
+    "ar_ly": "المنظر",
+    "ipa": "/vjuː/",
+    "example": "People say that the view from the top is fantastic.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fantastic",
+    "ar_ly": "رهيب / رائع",
+    "ipa": "/fænˈtæstɪk/",
+    "example": "The view from the top is fantastic.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "frightened",
+    "ar_ly": "خايف",
+    "ipa": "/ˈfraɪtnd/",
+    "example": "Are you frightened, Hala?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "thick",
+    "ar_ly": "كثيف / غليظ",
+    "ipa": "/θɪk/",
+    "example": "The snow got thicker and thicker.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "celebrate",
+    "ar_ly": "يحتفل",
+    "ipa": "/ˈselɪbreɪt/",
+    "example": "English people celebrate the new year in London.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "forecast",
+    "ar_ly": "نشرة الجو / التوقعات",
+    "ipa": "/ˈfɔːkɑːst/",
+    "example": "I heard the weather forecast.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "seaside",
+    "ar_ly": "الساحل / البحر",
+    "ipa": "/ˈsiːsaɪd/",
+    "example": "After four weeks we went to the seaside.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "umbrella",
+    "ar_ly": "مظلّة",
+    "ipa": "/ʌmˈbrelə/",
+    "example": "The first things we bought were umbrellas and warm clothes.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "الماضي البسيط في الحكي",
+    "explain_ar": "القصة كلها ماضي: was, went, saw, got, started, reached, turned, took. الأفعال الشاذة نحفظوها: go > went, see > saw, get > got, take > took."
+   },
+   {
+    "point": "المقارنة المتزايدة: -er and -er",
+    "explain_ar": "As we went higher and higher, the snow got thicker and thicker = كل ما طلعنا أعلى، الثلج يولّي أكثف. الشكل: صفة + er and صفة + er."
+   },
+   {
+    "point": "could / couldn't",
+    "explain_ar": "could = كان يقدر (ماضي can): We could see nothing but snow. couldn't = ما كانش يقدر: We couldn't see the ground."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I'll never forget January the first. I was in London with my parents and older sister, Hala. We wanted to go on the London Eye. That's a big wheel that takes you up in the air above London. It is 135 metres high and is next to the River Thames. People say that the view from the top is fantastic. You can see all over London – and London is over 80 kilometres wide.",
+    "ar_ly": "عمري ما ننسى أول يناير. كنت في لندن مع والديّ وأختي الكبيرة هالة. حبينا نطلعو عجلة لندن: عجلة كبيرة ترفعك في الهوا فوق لندن، طولها 135 متر وجنب نهر التايمز. يقولوا المنظر من فوق رهيب، وتشوف لندن كلها، ولندن عرضها أكثر من 80 كيلومتر.",
+    "label_ar": "القصة ص27 — البداية"
+   },
+   {
+    "en": "We went out after breakfast. It was cloudy and cold. There were not many people in the street because the evening before was New Year's Eve, the last day of the old year. On New Year's Eve, people there have a party. They visit friends or walk round the streets. At midnight, they hold hands and sing a special song. They go to bed late.",
+    "ar_ly": "طلعنا بعد الفطور. الجو مغيّم وبارد، والناس في الشارع قليلين، خاطر الليلة اللي قبلها كانت ليلة رأس السنة، آخر يوم في السنة القديمة. في هذي الليلة الناس يعملو حفلة، يزورو الصحاب ولا يتمشّو في الشوارع، وفي نص الليل يمسكو في إيدين بعض وينشدو أغنية خاصة، وينامو متأخرين.",
+    "label_ar": "القصة ص27 — الشارع"
+   },
+   {
+    "en": "At the London Eye, we got into one of the cabins. As the door closed, it started to snow. 'Look, Hala! It's snowing!' I shouted. We started to go up and up. As we went higher and higher, the snow got thicker and thicker. When we reached the top, we could see nothing but snow. We could not see the ground. We could not see the famous view. Only snow. We were in a white cloud.",
+    "ar_ly": "في عجلة لندن دخلنا وحدة من الكبائن. أول ما تسكّر الباب بدا يثلج. صحت: شوفي يا هالة، تثلج! وبدينا نطلعو ونطلعو، وكل ما طلعنا أعلى الثلج يولّي أكثف. لما وصلنا الفوق ما شفنا حتى حاجة غير الثلج، لا الأرض ولا المنظر المشهور. غير ثلج. كنا في سحابة بيضا.",
+    "label_ar": "القصة ص27 — فوق العجلة"
+   },
+   {
+    "en": "'Are you frightened, Hala?' I asked. 'No,' she said. 'Are you?' I said nothing. Mum and Dad said nothing. The wheel turned slowly and took us back to the ground. It was still snowing. It snowed all day. No, I'll never forget New Year's Day in London!",
+    "ar_ly": "سألتها: خايفة يا هالة؟ قالت: لا، وانت؟ ما قلتش حاجة، وأمي وأبوي ما قالوش حاجة. العجلة دارت بشوية ورجّعتنا للأرض، والثلج مازال يثلج. ثلج النهار كله. لا، عمري ما ننسى يوم رأس السنة في لندن!",
+    "label_ar": "القصة ص27 — النهاية"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 27,
+    "audio_needed": true,
+    "instruction": "Listen and read Yassir's story and answer the questions. 1 What did Yassir see from the top of the big wheel? 2 Was he happy that he went on the London Eye?",
+    "answers_ar": "1 snow / white cloud (ما شاف غير الثلج، كان في سحابة بيضا). 2 جواب مفتوح حسب تفسير الطالب، وكتاب المعلم يعطي ثلاث تفسيرات: كان زعلان خاطر ما شافش المنظر / كان خايف وقتها وفرحان بعدين / كان خايف وما عجبوش. والأهم إن الطالب يعلّل بكلام من النص.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص50. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
+    "why_ar": "السؤال الأول من النص (شاف ثلج وسحابة بيضا). والثاني مفتوح: تختار تفسير وتعلّلو بجملة من النص، لأن النص ما يقولش صراحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 27,
+    "audio_needed": false,
+    "instruction": "Discuss. Would you like to go to the London Eye?",
+    "answers_ar": "نشاط كلام مفتوح: الطالب يقول رأيه ويعلّل (Yes, I would, because… / No, I wouldn't, because I'm afraid of heights).",
+    "why_ar": "نشاط كلام: تقول رأيك وتعلّلو بـ because. ما فيه جواب صح أو غلط."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 27,
+    "audio_needed": false,
+    "instruction": "Talk about a festival in Libya. What do people do? Where do they go?",
+    "answers_ar": "نشاط كلام في مجموعات. نموذج: In Eid Alfitr people pray in the morning, visit their family, give money to children and eat sweets. وفي عيد الأضحى يذبحو ويوزّعو اللحم. والمكان: الجامع، بيت الجدة، الحدائق، الساحل.",
+    "verify_note_ar": "من كتاب المعلم ص51 (مجموعات + واحد يكتب الملاحظات).",
+    "why_ar": "توصف عيد في ليبيا: وين، وشنو يعملو الناس. ما فيه جواب ثابت، والتصحيح على الجمل الكاملة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 27,
+    "audio_needed": false,
+    "instruction": "Now do Exercises A to E on pages 25, 26 and 27 of the Workbook.",
+    "answers_ar": "إحالة لكتاب الواجب: تمارين A إلى E محلولين تحت في workbook_answers على صفحات 25 و 26 و 27.",
+    "verify_note_ar": "إحالة لكتاب الواجب، مش تمرين جديد.",
+    "why_ar": "إحالة: تمارين A–E ص25–27، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 25,
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Complete the information sheet below. (1 Title 2 Characters 3 What is it about? 4 Why I liked/didn't like the story 5 New words)",
+    "why_ar": "ورقة معلومات: العنوان، الشخصيات، والملخّص. نفس تمرين ١.٨ A: الفكرة الكبيرة بس، مش كل التفاصيل.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "New Year's Day in London",
+      "why_ar": "عنوان القصة."
+     },
+     {
+      "n": 2,
+      "answer": "Yassir, Hala and their parents",
+      "why_ar": "ياسر وهالة وأبوه وأمه."
+     },
+     {
+      "n": 3,
+      "answer": "The story is about what Yassir's family did on New Year's Day in London.",
+      "why_ar": "ملخص في جملة."
+     },
+     {
+      "n": 4,
+      "answer": "نموذج: I liked the story because I learned about a place in London and what English people do to celebrate the new year.",
+      "why_ar": "رأي الطالب مع تعليل."
+     },
+     {
+      "n": 5,
+      "answer": "midnight, New Year's Eve, New Year's Day (وزيد اللي شافه الطالب: cabin, view, frightened, thick)",
+      "why_ar": "كلمات جديدة من القصة."
+     }
+    ],
+    "verify_note_ar": "النموذج من كتاب المعلم ص51."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 25,
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Which words go together? (moon, warm, snow, cold, season, holiday, 25 degrees, half-term, sun, autumn)",
+    "why_ar": "الكلمات اللي تمشي مع بعض: moon مع sun (حوايج في السماء)، و snow مع cold. الربط بالمعنى مش بالحروف.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "moon, sun",
+      "why_ar": "معطى في الصفحة: حاجتين في السماء."
+     },
+     {
+      "n": 2,
+      "answer": "snow, cold",
+      "why_ar": "الثلج والبرد يمشيو مع بعض."
+     },
+     {
+      "n": 3,
+      "answer": "season, autumn",
+      "why_ar": "الخريف فصل من الفصول."
+     },
+     {
+      "n": 4,
+      "answer": "half-term, holiday",
+      "why_ar": "half-term عطلة صغيرة."
+     },
+     {
+      "n": 5,
+      "answer": "25 degrees, warm",
+      "why_ar": "25 درجة = جو دافي."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص51."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 26,
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Write the missing words and fill in this word tree. (1 In England, it usually … in winter. 2 At the end of Ramadan, we … our fast. 3 … is the fifth month. 4 My mother's sister is my … 5 There are three … in the school year in England. 6 The opposite of 'lend' is … 7 The opposite of 'closed' is … 8 The opposite of 'never' is … 9 … comes after winter. 10 The opposite of 'wet' is …)",
+    "why_ar": "شجرة الكلمات: كل وصف يدلّك على الكلمة. اقرا الوصف وخمّن، وبعدها شوف الحروف اللي عندك.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "snows",
+      "why_ar": "في إنجلترا تثلج في الشتا."
+     },
+     {
+      "n": 2,
+      "answer": "break",
+      "why_ar": "break our fast = نفطرو."
+     },
+     {
+      "n": 3,
+      "answer": "May",
+      "why_ar": "مايو الشهر الخامس."
+     },
+     {
+      "n": 4,
+      "answer": "aunt",
+      "why_ar": "أخت الأم = خالة (aunt)."
+     },
+     {
+      "n": 5,
+      "answer": "terms",
+      "why_ar": "ثلاثة فصول دراسية في إنجلترا."
+     },
+     {
+      "n": 6,
+      "answer": "borrow",
+      "why_ar": "عكس lend (يقرّض) هو borrow (يستقرض)."
+     },
+     {
+      "n": 7,
+      "answer": "open",
+      "why_ar": "عكس closed."
+     },
+     {
+      "n": 8,
+      "answer": "always",
+      "why_ar": "عكس never."
+     },
+     {
+      "n": 9,
+      "answer": "Spring",
+      "why_ar": "الربيع يجي بعد الشتا."
+     },
+     {
+      "n": 10,
+      "answer": "dry",
+      "why_ar": "عكس wet (مبلول) هو dry (ناشف)."
+     },
+     {
+      "n": 11,
+      "answer": "الكلمة المخفية في العمود: SKATEBOARD",
+      "why_ar": "الحروف من الفراغات: S-K-A-T-E-B-O-A-R-D، والسؤال تحتها «Do you have one of these?»."
+     }
+    ],
+    "verify_note_ar": "الأجوبة والكلمة المخفية من كتاب المعلم ص51."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 26,
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Write a paragraph about what you did on a special day. Choose one of these: a friend's birthday / Eid Aladha / Independence Day.",
+    "why_ar": "فقرة على يوم خاص: كل الأفعال ماضي، وترتيب الأحداث بالتسلسل (first، then، after that).",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "نموذج من كتاب المعلم ص52: Last weekend it was my best friend Mona's birthday. We celebrated it by having a picnic in the park with our whole class. Mona's favourite subject at school is art, so I bought her a box of colouring pencils as a present. The weather was very hot and sunny. We played games and ate ice cream all afternoon.",
+      "why_ar": "نموذج فيه كل عناصر الفقرة: وقت، مكان، ناس، هدية، جو، نشاط."
+     }
+    ],
+    "verify_note_ar": "النموذج من كتاب المعلم ص52."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 27,
+    "lesson_code": "2.8",
+    "audio_needed": false,
+    "instruction": "Read about Majid's holiday in England and answer the questions. Write short answers. (1 What season was it? 2 Why did they have to buy warm clothes? 3 Which month will be sunny and hot? 4 How many different things did they do in London? 5 What is the Arabic word for 'sea'? 6 How many different things did they do at the seaside? 7 What was the temperature on the hottest day? 8 What month did they come back to Libya?)",
+    "why_ar": "الجواب من النص: الموسم من التاريخ (أول يوليو = صيف)، والسبب من جملة The weather was terrible.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Summer.",
+      "why_ar": "سافرو أول يوليو وكان الجو بارد وممطر، فالموسم صيف."
+     },
+     {
+      "n": 2,
+      "answer": "Because the weather was terrible.",
+      "why_ar": "النص يقول The weather was terrible، واشتروا مظلات وجاكيتات."
+     },
+     {
+      "n": 3,
+      "answer": "August.",
+      "why_ar": "أبوه قال Next month it will be sunny and hot، والشهر الجاي بعد يوليو هو أغسطس."
+     },
+     {
+      "n": 4,
+      "answer": "Four.",
+      "why_ar": "museums, cinemas, shopping, boat on a lake = أربع حوايج."
+     },
+     {
+      "n": 5,
+      "answer": "بحر",
+      "why_ar": "الكلمة العربية لـ sea."
+     },
+     {
+      "n": 6,
+      "answer": "Three.",
+      "why_ar": "لعبو على الرملة، عومو في البحر، وركبو الشراع = ثلاث."
+     },
+     {
+      "n": 7,
+      "answer": "32 degrees.",
+      "why_ar": "One day it was 32 degrees."
+     },
+     {
+      "n": 8,
+      "answer": "August.",
+      "why_ar": "سافرو 1 يوليو وقعدو شهر، ورجعو بداية الشهر الجاي: يوليو + شهر = أغسطس، مش سبتمبر."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص52 (القراءة مراجعة للوحدة كلها)."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u2-l8-img1",
+    "path": "prep2/u2/images/prep2-u2-l8-cb-london-story.jpg",
+    "caption_ar": "قصة يوم رأس السنة في لندن مع صورة عجلة لندن (كتاب الحصة ص27)",
+    "w": 800,
+    "h": 1058,
+    "bytes": 134261
+   },
+   {
+    "id": "prep2-u2-l8-img2",
+    "path": "prep2/u2/images/prep2-u2-l8-wb-word-tree.jpg",
+    "caption_ar": "شجرة الكلمات: الفراغات العشرة والكلمة المخفية (كتاب الواجب ص26)",
+    "w": 800,
+    "h": 790,
+    "bytes": 53161
+   },
+   {
+    "id": "prep2-u2-l8-img3",
+    "path": "prep2/u2/images/prep2-u2-l8-wb-majid-text.jpg",
+    "caption_ar": "نص عطلة ماجد في إنجلترا والأسئلة الثمانية (كتاب الواجب ص27)",
+    "w": 800,
+    "h": 1152,
+    "bytes": 93240
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة (قصة يوم رأس السنة في لندن، ص27) والمقطع 21 هو نفس النص مقروء. الصوت ما تولّدش توا — الحقل جاهز للمرحلة الجاية.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Where did Yassir go in London?",
+    "options": [
+     "the London Eye",
+     "the museum",
+     "the seaside"
+    ],
+    "answer": "the London Eye",
+    "why_ar": "القصة كلها على عجلة لندن."
+   },
+   {
+    "q_en": "What did he see from the top?",
+    "options": [
+     "only snow",
+     "the whole city",
+     "the river"
+    ],
+    "answer": "only snow",
+    "why_ar": "We could see nothing but snow."
+   },
+   {
+    "q_en": "The snow got ___ and thicker.",
+    "options": [
+     "thicker",
+     "thick",
+     "thickest"
+    ],
+    "answer": "thicker",
+    "why_ar": "المقارنة المتزايدة: thicker and thicker."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

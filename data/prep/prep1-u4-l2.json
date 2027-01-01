@@ -1,0 +1,412 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 4 — الدرس 4.2 (My home). المصدر: كتاب الحصة ص30، وكتاب الواجب ص28. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u4",
+  "order": 4,
+  "title_en": "At home and around town",
+  "title_ar": "في البيت وحول المدينة",
+  "course_book_pages": [
+   29,
+   36
+  ],
+  "workbook_pages": [
+   27,
+   34
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u4-l2",
+  "order": 2,
+  "code": "4.2",
+  "title_en": "My home",
+  "title_ar": "بيتي — الغرف ووين كل واحد",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 30,
+    "pdf_page": 32
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 28,
+    "pdf_page": 28
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يسمّي غرف البيت: kitchen, bedroom, dining room, bathroom, sitting room, toilet",
+   "يفرّق بين upstairs و downstairs",
+   "يسأل Where's …? ويجاوب بالغرفة: He's in the kitchen.",
+   "يستعمل There's / There are و How many … are there?"
+  ],
+  "vocabulary": [
+   {
+    "en": "kitchen",
+    "ar_ly": "مطبخ",
+    "ipa": "/ˈkɪtʃɪn/",
+    "example": "My father is in the kitchen.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bedroom",
+    "ar_ly": "غرفة نوم",
+    "ipa": "/ˈbedruːm/",
+    "example": "There are three bedrooms.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "dining room",
+    "ar_ly": "غرفة سفرة",
+    "ipa": "/ˈdaɪnɪŋ ruːm/",
+    "example": "She is in the dining room.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "bathroom",
+    "ar_ly": "حمّام",
+    "ipa": "/ˈbɑːθruːm/",
+    "example": "The bathroom is upstairs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sitting room",
+    "ar_ly": "قاعة الجلوس",
+    "ipa": "/ˈsɪtɪŋ ruːm/",
+    "example": "There's a sofa in the sitting room.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "toilet",
+    "ar_ly": "بيت الراحة (تواليت)",
+    "ipa": "/ˈtɔɪlət/",
+    "example": "The toilet is next to the bathroom.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "upstairs",
+    "ar_ly": "فوق (الطابق العلوي)",
+    "ipa": "/ˌʌpˈsteəz/",
+    "example": "The bedrooms are upstairs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "downstairs",
+    "ar_ly": "تحت (الطابق الأرضي)",
+    "ipa": "/ˌdaʊnˈsteəz/",
+    "example": "The kitchen is downstairs.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "village",
+    "ar_ly": "قرية",
+    "ipa": "/ˈvɪlɪdʒ/",
+    "example": "I live in a village.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "near the sea",
+    "ar_ly": "قريب من البحر",
+    "ipa": "/nɪə ðə siː/",
+    "example": "Our house is near the sea.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "There's / There are",
+    "explain_ar": "There's = فيه (حاجة وحدة): There's a sofa. There are = فيهم (زوز ولا أكثر): There are three bedrooms."
+   },
+   {
+    "point": "Where's …? + in",
+    "explain_ar": "Where's your father? — He's in the kitchen. الغرفة تاخذ in: in the kitchen / in the sitting room / in the bedroom."
+   },
+   {
+    "point": "upstairs / downstairs",
+    "explain_ar": "upstairs = الطابق الفوقاني، downstairs = الطابق الأرضي. نقولو: The bathroom is upstairs. ما نقولوش in upstairs."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I live in a house in a village. Our house is big and it is near the sea. Downstairs, there is a kitchen, a dining room and a sitting room. Upstairs, there are three bedrooms, a bathroom and a toilet.",
+    "ar_ly": "نسكن في بيت في قرية. بيتنا كبير وقريب من البحر. تحت فيه مطبخ وغرفة سفرة وقاعة جلوس. وفوق فيه تلات غرف نوم وحمّام وتواليت.",
+    "label_ar": "نص القراءة المطبوع في الكتاب (C)"
+   },
+   {
+    "en": "Where's Fatima's father? — He's in the living room.",
+    "ar_ly": "وين بابا فاطمة؟ — في قاعة الجلوس.",
+    "label_ar": "نص مطبوع في تمرين D"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 30,
+    "instruction": "How many people are in the picture? Where are they?",
+    "answers_ar": "ستة أشخاص: واحد في غرفة النوم (1) يقرا على المكتب، زوز في الحمّام (2) — واحدة تغسل وجهها وواحد يحلق، واحدة في قاعة الجلوس (4) تقرا على الكرسي، واحد في المطبخ (5) ياكل/يشرب، وواحدة في غرفة السفرة (6) تقرا.",
+    "why_ar": "نحسبو الناس في الصورة: ستة، وكل واحد في غرفة. علاش نبداو بالعدد؟ لأن السؤال الأول «قداش» والثاني «وين» — نجاوبو على قداش قبل وين."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 30,
+    "instruction": "Find these places and write the numbers.",
+    "answers": [
+     {
+      "n": "kitchen",
+      "answer": "5"
+     },
+     {
+      "n": "bedroom",
+      "answer": "1"
+     },
+     {
+      "n": "dining room",
+      "answer": "6"
+     },
+     {
+      "n": "bathroom",
+      "answer": "2"
+     },
+     {
+      "n": "sitting room",
+      "answer": "4"
+     },
+     {
+      "n": "toilet",
+      "answer": "3"
+     }
+    ],
+    "why_ar": "نكتبو رقم الغرفة حدا اسمها: kitchen 5، bedroom 1. علاش الأرقام؟ لأن الغرف مرقّمة في الصورة، والرقم هو اللي يوصّل الاسم بالغرفة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 30,
+    "instruction": "Now read about Fatima's house.",
+    "answers_ar": "نص قراءة: بيت في قرية قريب من البحر. تحت: مطبخ، غرفة سفرة، قاعة جلوس. فوق: تلات غرف نوم، حمّام، تواليت. في الصورة: الأب، الأم وتلات إخوة.",
+    "audio_needed": true,
+    "why_ar": "نص القراية يوصف بيت فاطمة: تحت مطبخ وغرفة سفرة وقاعة جلوس، وفوق ثلاث غرف نوم وحمّام وتواليت. علاش نرتّبو تحت وفوق؟ لأن البيت في النص مقسوم بطابقين، والترتيب يعاونّا نلقاو المعلومة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 30,
+    "instruction": "Match the questions and answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "d) He's in the living room.",
+      "why_ar": "سؤال على شخص → He's."
+     },
+     {
+      "n": 2,
+      "answer": "c) It's upstairs, next to the toilet.",
+      "why_ar": "الحمّام فوق حدا التواليت."
+     },
+     {
+      "n": 3,
+      "answer": "b) There's a sofa and a television.",
+      "why_ar": "سؤال What's in…? يبدا بـ There's."
+     },
+     {
+      "n": 4,
+      "answer": "a) There are three.",
+      "why_ar": "How many bedrooms? → العدد 3، والجواب المختصر There are three."
+     }
+    ],
+    "why_ar": "نوصلو السؤال بالجواب: Where's he? ← He's in the living room، وHow many bedrooms? ← There are three. علاش؟ لأن كل سؤال يبي نوع جواب مختلف: مكان، ولا عدد، ولا وصف."
+   },
+   {
+    "exercise": "E",
+    "printed_page": 30,
+    "instruction": "Draw and describe your home. Ask questions about your partner's home.",
+    "answers_ar": "تمرين حر: يرسم بيته ويكتب 3–5 جمل. نموذج: I live in a flat. Downstairs, there is a kitchen and a sitting room. Upstairs, there are two bedrooms and a bathroom.",
+    "audio_needed": false,
+    "why_ar": "نرسم بيتنا ونوصفوه: I live in a flat. Downstairs there is… Upstairs there are… علاش there is وthere are؟ لأن there is للمفرد وthere are للجمع — نفس اللي خذيناه في 4.1."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 28,
+    "lesson_code": "4.2",
+    "instruction": "Add one more word to each group.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "bathroom: toilet, wash basin, bath",
+      "why_ar": "الحمّام فيه تواليت ومغسلة وبانيو."
+     },
+     {
+      "n": 2,
+      "answer": "kitchen: cooker, sink, fridge",
+      "why_ar": "المطبخ فيه طبّاخة وحوض وثلاجة."
+     },
+     {
+      "n": 3,
+      "answer": "bedroom: desk, lamp, bed",
+      "why_ar": "غرفة النوم فيها مكتب ولمبة وسرير."
+     },
+     {
+      "n": 4,
+      "answer": "sitting room: sofa, bookcase, television",
+      "why_ar": "قاعة الجلوس فيها كنبة ومكتبة وتلفزة."
+     },
+     {
+      "n": 5,
+      "answer": "dining room: shelf, chair, table",
+      "why_ar": "غرفة السفرة فيها رفّة وكراسي وطاولة."
+     }
+    ],
+    "why_ar": "نزيدو كلمة وحدة لكل مجموعة: bathroom فيها bath وtoilet، فنزيدو wash basin. علاش؟ لأن كل مجموعة غرفة، والكلمة الجديدة لازم تكون من نفس الغرفة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 28,
+    "lesson_code": "4.2",
+    "instruction": "Look at the pictures and answer the questions.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "She is in the dining room.",
+      "why_ar": "الصورة فيها طاولة سفرة وكراسي."
+     },
+     {
+      "n": 2,
+      "answer": "He is in the kitchen.",
+      "why_ar": "الصورة فيها طبّاخة وحوض ومطبخ."
+     },
+     {
+      "n": 3,
+      "answer": "He is in the bathroom.",
+      "why_ar": "الصورة فيها بانيو وتواليت ومغسلة."
+     },
+     {
+      "n": 4,
+      "answer": "He is in the bedroom.",
+      "why_ar": "الصورة فيها سرير ودولاب."
+     }
+    ],
+    "why_ar": "نجاوبو من الصورة: She is in the dining room. علاش in؟ لأن الشخص داخل الغرفة، وin هي اللي تقول «في»."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u4-l2-img1",
+    "path": "prep1/u4/images/prep1-u4-l2-cb-a-b.jpg",
+    "caption_ar": "تمرين A و B — رسمة البيت المقطّعة وأرقام الغرف (كتاب الحصة ص30)",
+    "w": 800,
+    "h": 599,
+    "bytes": 73488
+   },
+   {
+    "id": "prep1-u4-l2-img2",
+    "path": "prep1/u4/images/prep1-u4-l2-cb-c.jpg",
+    "caption_ar": "تمرين C — نص بيت فاطمة (كتاب الحصة ص30)",
+    "w": 800,
+    "h": 300,
+    "bytes": 33676
+   },
+   {
+    "id": "prep1-u4-l2-img3",
+    "path": "prep1/u4/images/prep1-u4-l2-cb-d.jpg",
+    "caption_ar": "تمرين D — توصيل الأسئلة بالأجوبة (كتاب الحصة ص30)",
+    "w": 800,
+    "h": 426,
+    "bytes": 45382
+   },
+   {
+    "id": "prep1-u4-l2-img4",
+    "path": "prep1/u4/images/prep1-u4-l2-cb-e.jpg",
+    "caption_ar": "تمرين E — ارسم ووصف بيتك (كتاب الحصة ص30)",
+    "w": 800,
+    "h": 257,
+    "bytes": 31148
+   },
+   {
+    "id": "prep1-u4-l2-img5",
+    "path": "prep1/u4/images/prep1-u4-l2-wb-a.jpg",
+    "caption_ar": "تمرين A — زيد كلمة لكل مجموعة (كتاب الواجب ص28)",
+    "w": 800,
+    "h": 726,
+    "bytes": 43673
+   },
+   {
+    "id": "prep1-u4-l2-img6",
+    "path": "prep1/u4/images/prep1-u4-l2-wb-b.jpg",
+    "caption_ar": "تمرين B — وين كل واحد؟ أربع صور (كتاب الواجب ص28)",
+    "w": 800,
+    "h": 1317,
+    "bytes": 80228
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "There ___ three bedrooms upstairs.",
+    "options": [
+     "are",
+     "is",
+     "be"
+    ],
+    "answer": "are",
+    "why_ar": "three = جمع → There are."
+   },
+   {
+    "q_en": "Where's your mother? — She's ___ the kitchen.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "why_ar": "داخل غرفة → in."
+   },
+   {
+    "q_en": "The bathroom is ___ (الطابق الفوقاني).",
+    "options": [
+     "upstairs",
+     "downstairs",
+     "outside"
+    ],
+    "answer": "upstairs",
+    "why_ar": "فوق = upstairs."
+   },
+   {
+    "q_en": "___ a sofa and a television in the sitting room.",
+    "options": [
+     "There's",
+     "There are",
+     "They're"
+    ],
+    "answer": "There's",
+    "why_ar": "a sofa = حاجة وحدة → There's."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "ما فيهاش صوت رسمي: تمرين C (نص بيت فاطمة) و A في كتاب الحصة يحتاجو تسجيل من عندنا — الحل مكتوب، الصوت مش متوفر.",
+    "تمرين A في كتاب الحصة: عدد الناس (6) محسوب من الرسمة — إذا في شخص زايد/ناقص في النسخة المطبوعة يحتاج تعديل."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب.",
+   "vocabulary — زدنا village و near the sea من نص القراءة.",
+   "course_book_answers — من قراءة ص30 كصورة (1 يناير 2027)، والأرقام 1–6 متحققة من الرسمة."
+  ]
+ }
+}

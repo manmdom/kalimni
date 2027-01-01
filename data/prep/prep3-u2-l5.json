@@ -1,0 +1,504 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 2 — الدرس 2.5 (Jalal's Story). المصدر: كتاب الحصة ص28، وكتاب الواجب ص23–25. الأجوبة مقارنة بمفتاح كتاب المعلّم ص50–52. الصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u2",
+  "order": 2,
+  "title_en": "Health Matters",
+  "title_ar": "الصحة مهمة",
+  "course_book_pages": [
+   22,
+   33
+  ],
+  "workbook_pages": [
+   17,
+   31
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u2-l5",
+  "order": 5,
+  "code": "2.5",
+  "title_en": "Jalal's Story",
+  "title_ar": "حكاية جلال",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "28",
+    "pdf_page": "29"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "23-25",
+    "pdf_page": "24-26"
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1."
+  },
+  "objectives_ar": [
+   "يقرا قصة قصيرة ويطلّع الفكرة العامة بسرعة (reading for gist) وبعدها يفهم التفاصيل",
+   "يفسّر معاني كلمات من السياق: an hour or so, unusual, surprised, fault",
+   "يستعمل want + مفعول + to + فعل: He wants me to play with him",
+   "يفهم علامات التصحيح (sp. gr. p. n.p. join) ويصلّح مسوّدة فقرة",
+   "يفهم تعبير «You are a pain» اللي ما معناها حرفي"
+  ],
+  "vocabulary": [
+   {
+    "en": "an hour or so",
+    "ar_ly": "ساعة ولا حواليها",
+    "ipa": "/ən ˈaʊər ɔː ˈsəʊ/",
+    "example": "I have to look after my little brother for an hour or so.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "unusual",
+    "ar_ly": "مش عادي",
+    "ipa": "/ʌnˈjuːʒuəl/",
+    "example": "That was very unusual.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "surprised",
+    "ar_ly": "متفاجئ",
+    "ipa": "/səˈpraɪzd/",
+    "example": "I was very surprised when my father called an ambulance.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fault",
+    "ar_ly": "غلطة / ذنب",
+    "ipa": "/fɔːlt/",
+    "example": "Ibrahim nearly died and it was my fault.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "appendix",
+    "ar_ly": "الزائدة الدودية",
+    "ipa": "/əˈpendɪks/",
+    "example": "The doctors took out Ibrahim's appendix.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "save",
+    "ar_ly": "ينقذ",
+    "ipa": "/seɪv/",
+    "example": "They saved his life.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ambulance",
+    "ar_ly": "كرهبة الإسعاف",
+    "ipa": "/ˈæmbjələns/",
+    "example": "My father called an ambulance.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "look after",
+    "ar_ly": "يعتني بـ",
+    "ipa": "/ˌlʊk ˈɑːftə(r)/",
+    "example": "I sometimes have to look after my little brother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "be a pain",
+    "ar_ly": "يكون مزعج / يوجع في الراس",
+    "ipa": "/biː ə ˈpeɪn/",
+    "example": "You can be a pain when you say that again and again.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "believe",
+    "ar_ly": "يصدّق",
+    "ipa": "/bɪˈliːv/",
+    "example": "You should always believe your brother.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "in pain",
+    "ar_ly": "في وجع",
+    "ipa": "/ɪn ˈpeɪn/",
+    "example": "Can't you see? Ibrahim is in pain.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "frightened",
+    "ar_ly": "خايف",
+    "ipa": "/ˈfraɪtnd/",
+    "example": "I was very frightened.",
+    "vocabulary_type": "helper_vocabulary"
+   },
+   {
+    "en": "draft",
+    "ar_ly": "مسوّدة",
+    "ipa": "/drɑːft/",
+    "example": "This was the draft of paragraph 1 of Jalal's story.",
+    "vocabulary_type": "helper_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "want + مفعول + to + فعل",
+    "explain_ar": "He wants me to play with him. / I want him to play by himself. بعد want يجي المفعول (me, him, us) وبعدها to + الفعل. ما نقولوش He wants me play."
+   },
+   {
+    "point": "علامات التصحيح في المسوّدة",
+    "explain_ar": "join = وصّل الجُمل بحرف ربط · gr. = غلطة في القواعد · p. = غلطة في الترقيم · sp. = غلطة في التهجئة · n.p. = فقرة جديدة."
+   }
+  ],
+  "explain": [
+   {
+    "en": "I sometimes have to look after my little brother for an hour or so when my parents go out. Ibrahim is ten.",
+    "ar_ly": "مرّات لازم نعتني بأخويا الصغير ساعة ولا حواليها لما يخرجو بويّا وأمي. إبراهيم عندو عشر سنين.",
+    "label_ar": "البداية — جلال وإبراهيم"
+   },
+   {
+    "en": "He always wants me to play with him, but I want him to play by himself.",
+    "ar_ly": "دائماً يحب نلعب معاه، وأنا نحب يلعب بروحو.",
+    "label_ar": "الخلاف"
+   },
+   {
+    "en": "One day when I was playing a computer game, he said again and again, 'Jalal, I feel sick. I've got a pain in my stomach.'",
+    "ar_ly": "نهار من النهارات، وأنا نلعب في لعبة كمبيوتر، قال لي مرّة ورا مرّة: «جلال، نحسّ نستفرغ، عندي وجع في بطني».",
+    "label_ar": "إبراهيم يشكي"
+   },
+   {
+    "en": "'You always say that, Ibrahim. There's nothing wrong with you,' I said angrily. 'You haven't got a pain. You are a pain. Sit down and watch that video.'",
+    "ar_ly": "«إنت دايماً تقول هكي يا إبراهيم، ما بيكش حاجة»، قلت له وأنا معصّب. «ما عندكش وجع، إنت الوجع بروحك. اقعد واتفرّج في الفيديو».",
+    "label_ar": "جلال ما صدّقوش"
+   },
+   {
+    "en": "Ibrahim started crying and an hour later he was still crying loudly. I gave him a bag of crisps, but he didn't stop and he didn't eat the crisps. That was very unusual.",
+    "ar_ly": "إبراهيم بدا يبكي، وبعد ساعة مازال يبكي بصوت عالي. عطيتو كيس شيبس، بس ما وقفش وما كلاهش. هذا كان مش عادي بالمرّة.",
+    "label_ar": "الأمور تولّي خايبة"
+   },
+   {
+    "en": "I was shouting at him when my parents came home. They were very angry with me. I was very surprised when my father called an ambulance.",
+    "ar_ly": "وأنا نصرّخ عليه، جو بويّا وأمي. زعفوا عليّا هلبا. وتفاجأت لما بويّا عيّط للإسعاف.",
+    "label_ar": "الأهل يوصلو"
+   },
+   {
+    "en": "'Something is wrong,' my mother said. 'Can't you see? Ibrahim is in pain.'",
+    "ar_ly": "قالت أمي: «فما حاجة غلط. ما تشوفش؟ إبراهيم في وجع».",
+    "label_ar": "كلام الأم"
+   },
+   {
+    "en": "A few hours later, the doctors took out Ibrahim's appendix. They saved his life.",
+    "ar_ly": "بعد شوية سوايع، الأطباء طلّعو الزائدة الدودية متاع إبراهيم، وأنقذو حياته.",
+    "label_ar": "العمليّة"
+   },
+   {
+    "en": "I was very frightened. Ibrahim nearly died and it was my fault. I learned a lesson that day.",
+    "ar_ly": "خفت هلبا. إبراهيم كاد يموت، والغلطة غلطتي. تعلّمت درس في هداك النهار.",
+    "label_ar": "الدرس"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "28",
+    "audio_needed": false,
+    "instruction": "Jalal wrote this story for the school magazine. Read it quickly and say what the story is about.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The story is about when Jalal's brother Ibrahim was unwell.",
+      "why_ar": "القصة تحكي على النهار اللي مرض فيه إبراهيم، والغلطة اللي دارها جلال لما ما سمعش كلامو."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص50 (Possible answer).",
+    "why_ar": "المطلوب: تقرا القصة وتقول على شنو تحكي. الطريقة: نجمعو الأحداث الكبيرة، موش التفاصيل."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "28",
+    "audio_needed": false,
+    "instruction": "Discuss which of these lessons you think Jalal learned. 1 You should always believe your brother. 2 You should always listen to your brother. 3 You should always play with your brother.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Number 2 is the best answer: You should always listen to your brother.",
+      "why_ar": "الجواب 2: إبراهيم كان يقول «I feel sick» وجلال ما سمعش، فالتعلّم هو يسمع لخوه. الباقي (تثق في روحك، ما تلعبش) ما عندهمش دليل في القصة."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص50 (Elicit that number 2 is the best answer).",
+    "why_ar": "المطلوب: تختار التعلّم اللي خذا جلال من القصة. الطريقة: نختارو الجواب اللي عندو دليل في القصة."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "28",
+    "audio_needed": false,
+    "instruction": "You know the meaning of pain, but what do you think Jalal means when he says: You are a pain?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "It means: You give me a pain because you are a nuisance.",
+      "why_ar": "تعبير دارج: «You are a pain» ما يعني وجع حقيقي، يعني إنت مزعج وتتعبني."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص51.",
+    "why_ar": "المطلوب: تفهم تعبير «You are a pain». الطريقة: التعبير ما يتقراش حرفياً، معناه مزعج."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "28",
+    "audio_needed": false,
+    "instruction": "Now do Exercises C and D on pages 24 and 25 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "See Workbook Exercises C and D (pages 24-25).",
+      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص24 و25. الحل كامل تحت في تبويب الواجب."
+     }
+    ],
+    "why_ar": "التمرين يحوّل للواجب ص24 و25."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "23",
+    "lesson_code": "2.5",
+    "audio_needed": false,
+    "instruction": "Answer these questions about Jalal's story on page 28 of your Course Book.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "a No, he doesn't. b '... I want him to play by himself.'",
+      "why_ar": "«I want him to play by himself»: جلال يحب يلعب بروحو، فالجواب No."
+     },
+     {
+      "n": 2,
+      "answer": "a He said he felt sick many times. b '... again and again ...'",
+      "why_ar": "«he said again and again»: إبراهيم قالها مرات كثيرة، والدليل again and again."
+     },
+     {
+      "n": 3,
+      "answer": "No, he didn't.",
+      "why_ar": "جلال رد عليه «There's nothing wrong with you»، يعني ما صدّقوش."
+     },
+     {
+      "n": 4,
+      "answer": "It refers to the fact that Ibrahim didn't eat the crisps.",
+      "why_ar": "الجملة «he didn't stop and he didn't eat the crisps» تحكي على الشيبس اللي ما كلاش."
+     },
+     {
+      "n": 5,
+      "answer": "He had to go to hospital.",
+      "why_ar": "«They took him to hospital»: الإسعاف خذاه والعمليّة صارت في السبيطار."
+     },
+     {
+      "n": 6,
+      "answer": "No, he didn't.",
+      "why_ar": "«They saved his life»: نجّاو حياتو، فما ماتش."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص50 (Answers WB A 1–6).",
+    "why_ar": "المطلوب: تجاوب على أسئلة على القصة بأدلة. الطريقة: نكتبو الجواب ونزيدو الجملة اللي في النص."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "24",
+    "lesson_code": "2.5",
+    "audio_needed": false,
+    "instruction": "Choose and tick the best meanings of these words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "an hour or so - b about an hour",
+      "why_ar": "or so = حوالي: an hour or so تعني حوالي ساعة، موش ساعة بالضبط."
+     },
+     {
+      "n": 2,
+      "answer": "unusual - c what someone does not usually do",
+      "why_ar": "un + usual: اللاحقة un- تعطي العكس، فunusual يعني مش عادي."
+     },
+     {
+      "n": 3,
+      "answer": "Jalal was surprised - c He was shocked because something unexpected happened.",
+      "why_ar": "surprised يعني متفاجئ من حاجة ما كانتش في الحسبان، موش غضبان ولا فرحان."
+     },
+     {
+      "n": 4,
+      "answer": "my fault - b something bad that happened because of me",
+      "why_ar": "my fault يعني الغلطة اللي صارت بسببي، والفاعل هو اللي يتحمّل."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص50 (Answers WB B).",
+    "why_ar": "المطلوب: تختار المعنى الصح للكلمة. الطريقة: نقرا الجملة اللي فيها الكلمة، ونشوفو أي معنى يمشي."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "24",
+    "lesson_code": "2.5",
+    "audio_needed": false,
+    "instruction": "Use the table to write four sentences like this one: My brother wants me to play with him.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "My friend wants me to go to the park.",
+      "why_ar": "التركيب: want + المفعول + to + الفعل: My friend wants me to go. المفعول يجي قبل to."
+     },
+     {
+      "n": 2,
+      "answer": "Our teacher wants us to work harder.",
+      "why_ar": "نفس التركيب: wants us to work harder، والمفعول us قبل to."
+     },
+     {
+      "n": 3,
+      "answer": "My mother wants me to ride my bike more carefully.",
+      "why_ar": "wants me to ride: المفعول me، والفعل بعد to بلا ing."
+     },
+     {
+      "n": 4,
+      "answer": "My father wants you to help him in the garden.",
+      "why_ar": "wants you to help: المفعول you، والفعل بـto."
+     }
+    ],
+    "verify_note_ar": "مطابق لمفتاح كتاب المعلّم ص51 (Possible answers WB C).",
+    "why_ar": "المطلوب: تكتب جُمل بالتركيب want + مفعول + to + فعل. الطريقة: ناخذو كلمة من كل عمود ونركّبو الجملة."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "25",
+    "lesson_code": "2.5",
+    "audio_needed": false,
+    "instruction": "This was the draft of paragraph 1 of Jalal's story. Look at the marks and work out what they mean. Try to correct the paragraph and make it better.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "The marks: join = join the sentences with a conjunction; gr. = grammar mistake; p. = punctuation mistake; sp. = spelling mistake; n.p. = start a new paragraph.",
+      "why_ar": "العلامات على المسوّدة: join يعني اربط الجُمل، gr. غلطة قواعد، p. ترقيم، sp. إملاء."
+     },
+     {
+      "n": 2,
+      "answer": "Corrected: I sometimes have to look after my little brother for an hour or so when my parents go out. Ibrahim is ten. He always wants me to play with him, but I want him to play by himself. One day when I was playing a computer game, he said again and again, 'Jalal, I feel sick. I've got a pain in my stomach.'\n\n'You always say that, Ibrahim. There's nothing wrong with you,' I said angrily. 'You haven't got a pain. You are a pain. Sit down and watch that video.'",
+      "why_ar": "التصحيح: parents (جمع)، was playing (ماضي مستمر)، ونقطة في آخر الجملة."
+     }
+    ],
+    "why_ar": "المطلوب: تفهم علامات التصحيح على المسوّدة وتصحّح. الطريقة: join اربط، gr. قواعد، p. ترقيم، sp. إملاء."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u2-l5-img1",
+    "path": "prep3/u2/images/prep3-u2-l5-img1.jpg",
+    "caption_ar": "صفحة 28 كاملة: قصة «A true story» متاع جلال عبدالله، الصورتين، والتمارين A وB وC",
+    "w": 800,
+    "h": 1070,
+    "bytes": 107066
+   },
+   {
+    "id": "prep3-u2-l5-img2",
+    "path": "prep3/u2/images/prep3-u2-l5-img2.jpg",
+    "caption_ar": "أسفل صفحة الواجب 23: تمرين A — ستة أسئلة على القصة",
+    "w": 800,
+    "h": 573,
+    "bytes": 32079
+   },
+   {
+    "id": "prep3-u2-l5-img3",
+    "path": "prep3/u2/images/prep3-u2-l5-img3.jpg",
+    "caption_ar": "صفحة الواجب 24 كاملة: تمرين B (معاني الكلمات) وC (أربع جُمل من الجدول)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 58103
+   },
+   {
+    "id": "prep3-u2-l5-img4",
+    "path": "prep3/u2/images/prep3-u2-l5-img4.jpg",
+    "caption_ar": "صفحة الواجب 25: مسوّدة الفقرة الأولى بعلامات التصحيح (join, gr., p., sp., n.p.)",
+    "w": 800,
+    "h": 573,
+    "bytes": 40029
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "source_printed_page": "28",
+   "note_ar": "نص القراءة: A true story by Jalal Abdullah. الصوت: قراءة واضحة، سرعة 0.95، بتوقّف قصير بين الفقرات وبين الكلام المباشر.",
+   "method_ar": "mp3 لكل فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": [
+    "A true story, by Jalal Abdullah",
+    "I sometimes have to look after my little brother for an hour or so when my parents go out. Ibrahim is ten. He always wants me to play with him, but I want him to play by himself. One day when I was playing a computer game, he said again and again, 'Jalal, I feel sick. I've got a pain in my stomach.'",
+    "'You always say that, Ibrahim. There's nothing wrong with you,' I said angrily. 'You haven't got a pain. You are a pain. Sit down and watch that video.'",
+    "Ibrahim started crying and an hour later he was still crying loudly. I gave him a bag of crisps, but he didn't stop and he didn't eat the crisps. That was very unusual. I was shouting at him when my parents came home. They were very angry with me. I was very surprised when my father called an ambulance.",
+    "'Something is wrong,' my mother said. 'Can't you see? Ibrahim is in pain.'",
+    "A few hours later, the doctors took out Ibrahim's appendix. They saved his life.",
+    "I was very frightened. Ibrahim nearly died and it was my fault. I learned a lesson that day."
+   ]
+  },
+  "quiz": [
+   {
+    "q_en": "Who is Ibrahim?",
+    "options": [
+     "Jalal's little brother",
+     "Jalal's friend",
+     "Jalal's cousin"
+    ],
+    "answer": "Jalal's little brother",
+    "why_ar": "«my little brother ... Ibrahim is ten»."
+   },
+   {
+    "q_en": "What did Ibrahim say again and again?",
+    "options": [
+     "I feel sick. I've got a pain in my stomach.",
+     "I want a computer game.",
+     "I am hungry."
+    ],
+    "answer": "I feel sick. I've got a pain in my stomach.",
+    "why_ar": "من النص."
+   },
+   {
+    "q_en": "Why did Jalal think Ibrahim was not ill?",
+    "options": [
+     "Because he always said that.",
+     "Because he was playing.",
+     "Because he ate the crisps."
+    ],
+    "answer": "Because he always said that.",
+    "why_ar": "«You always say that, Ibrahim.»"
+   },
+   {
+    "q_en": "What was really wrong with Ibrahim?",
+    "options": [
+     "His appendix",
+     "His tooth",
+     "His ear"
+    ],
+    "answer": "His appendix",
+    "why_ar": "«the doctors took out Ibrahim's appendix»."
+   },
+   {
+    "q_en": "What does 'You are a pain' mean here?",
+    "options": [
+     "You are a nuisance (مزعج).",
+     "You are ill.",
+     "You are tired."
+    ],
+    "answer": "You are a nuisance (مزعج).",
+    "why_ar": "تعبير دارج — مفتاح كتاب المعلّم ص51."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "تمرين B في كتاب الحصة مناقشة — الجواب الأنسب هو 2 والباقي للنقاش.",
+    "تمرين الواجب D: الكتاب يطلب تصحيح من الطالب، والنص المصحّح نموذج مبني على علامات المسوّدة."
+   ],
+   "status_ar": "مبني على أنماط 1 يناير 2027، مستنّي مراجعة المودل الثاني."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب من القصة.",
+   "شرح want + مفعول + to + فعل وعلامات التصحيح من ملاحظات كتاب المعلّم ص51.",
+   "أمثلة المفردات كلها من نص القصة."
+  ]
+ }
+}

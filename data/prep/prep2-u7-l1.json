@@ -1,0 +1,391 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 7 — الدرس 7.1 (Instructions). المصدر: كتاب الحصة 76، وكتاب الواجب 75. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u7",
+  "order": 7,
+  "title_en": "Danger!",
+  "title_ar": "خطر!",
+  "course_book_pages": [
+   76,
+   84
+  ],
+  "workbook_pages": [
+   75,
+   86
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u7-l1",
+  "order": 1,
+  "code": "7.1",
+  "title_en": "Instructions",
+  "title_ar": "التعليمات",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 76,
+    "pdf_page": 77,
+    "page_range_ar": "76"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 75,
+    "pdf_page": 76,
+    "page_range_ar": "75"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص76 = PDF 77، ص84 = PDF 85؛ الواجب ص75 = PDF 76، ص86 = PDF 87؛ المعلم ص128 = PDF 129، ص137 = PDF 138."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "التلميذ يفرّق بين ثلاث حالات نستعملو فيهم صيغة الأمر: تعليمة (instruction)، أمر (order)، تحذير (warning).",
+   "يعرف إن صيغة الأمر هي الفعل في شكله الأساسي (base form) بلا فاعل وبلا to.",
+   "يصنع الأمر المنفي بـ Don't / Do not أو Never قبل الفعل.",
+   "يقرا ست تعليمات ويطابقهم مع الست صور اللي يقابلوا معناهم.",
+   "يستعمل please باش يلطّف الأمر.",
+   "يكتب أربع جمل أمر من أفعال معطاة، ويعرف نوع كل جملة (أمر ولا تعليمة ولا تحذير)."
+  ],
+  "vocabulary": [
+   {
+    "en": "instruction",
+    "ar_ly": "تعليمة / تعليمات (كيفاش نعملو حاجة خطوة خطوة)",
+    "ipa": "/ɪnˈstrʌkʃn/",
+    "example": "Read the instructions before you start.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "order",
+    "ar_ly": "أمر (كلام قوي نطلب بيه حاجة من حد)",
+    "ipa": "/ˈɔːdə(r)/",
+    "example": "«Come here!» is an order.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "warning",
+    "ar_ly": "تحذير (نقولو لحد باش ما يأذيش روحه)",
+    "ipa": "/ˈwɔːnɪŋ/",
+    "example": "«Look both ways before you cross the road» is a warning.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "imperative",
+    "ar_ly": "صيغة الأمر",
+    "ipa": "/ɪmˈperətɪv/",
+    "example": "«Mix» and «Don't mix» are imperatives.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "keep off",
+    "ar_ly": "ابقى بعيد على / ما تمشيش فوق",
+    "ipa": "/ˌkiːp ˈɒf/",
+    "example": "Keep off the grass.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "grass",
+    "ar_ly": "عشب / زرع قصير في الحديقة",
+    "ipa": "/ɡrɑːs/",
+    "example": "Don't walk on the grass.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "space",
+    "ar_ly": "مكان فاضي / مساحة",
+    "ipa": "/speɪs/",
+    "example": "Don't write in this space.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mix",
+    "ar_ly": "يخلّط / يخلط",
+    "ipa": "/mɪks/",
+    "example": "Add water and mix with the flour.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "flour",
+    "ar_ly": "طحين / دقيق",
+    "ipa": "/ˈflaʊə(r)/",
+    "example": "Mix the water with the flour.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plenty of",
+    "ar_ly": "هلبا من / كمية كبيرة من",
+    "ipa": "/ˈplenti əv/",
+    "example": "Eat plenty of fruit and vegetables.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "plate",
+    "ar_ly": "طبق / صحن",
+    "ipa": "/pleɪt/",
+    "example": "Don't put hot plates on the table.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "keys",
+    "ar_ly": "مفاتيح",
+    "ipa": "/kiːz/",
+    "example": "Don't leave keys in the car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "leave",
+    "ar_ly": "يخلّي / ينسى حاجة في مكان",
+    "ipa": "/liːv/",
+    "example": "Don't leave your bag in the car.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "polite",
+    "ar_ly": "مؤدّب / فيه احترام",
+    "ipa": "/pəˈlaɪt/",
+    "example": "«Come here, please» is more polite.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "صيغة الأمر (The imperative)",
+    "explain_ar": "صيغة الأمر هي الفعل في شكله الأساسي، بلا فاعل وبلا to. ما نقولوش «You mix» ولا «to mix» — نقولو غير «Mix». نستعملوها في ثلاث حالات: تعليمة في وصفة ولا في امتحان (Mix two eggs with the flour and water.)، أمر (Come here.)، تحذير (Look both ways before you cross the road.)."
+   },
+   {
+    "point": "الأمر المنفي: Don't / Do not / Never",
+    "explain_ar": "باش ننفي الأمر نزيدو Don't (ولا Do not في الكلام الرسمي) ولا Never قبل الفعل: Don't talk, please. / Never do that again. Never أقوى من Don't: Don't = ما تعملش، Never = عمرك ما تعمل. ومهم: بعد Never الفعل يبقى في الإثبات، ما نقولوش «Never don't do that»."
+   },
+   {
+    "point": "please والأدب في الأمر",
+    "explain_ar": "الأمر بلا please يقدر يطلع خشن. «Come here, please.» أكثر تأدّب من «Come here.». في القسم والإنجليزي المحترم نزيدو please في الآخر ولا في الأول، خاصة في الطلبات."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو موضوع الدرس؟",
+    "en": "Instructions",
+    "ar_ly": "الدرس هذا على اللغة اللي نستعملوها لما نطلبوا من حد يعمل حاجة: في وصفة، في لافتة، في القسم، ولا في تحذير. نقراو ست تعليمات ونطابقوهم مع صورهم، ونتعلّمو كيفاش نصنعو الأمر وننفوه."
+   },
+   {
+    "label_ar": "ثلاث حالات لصيغة الأمر",
+    "en": "Instruction / order / warning",
+    "ar_ly": "التعليمة (instruction) تقول كيفاش نعملو حاجة، كيف الوصفة: Add water and mix with the flour. الأمر (order) طلب قوي من حد: Give me your Workbook! التحذير (warning) ينبّهك على خطر: Look both ways before you cross the road. الزوز الأولين على حاجة نعملوها، والثالث على حاجة نخافو منها."
+   },
+   {
+    "label_ar": "كيفاش ننفي الأمر",
+    "en": "Don't / Never",
+    "ar_ly": "نزيدو Don't ولا Never قبل الفعل: Don't write in this space. / Never drink sea water. الفعل يبقى في شكله الأساسي. وNever أقوى: معناها عمرك ما، مش غير ما تعملش هالمرة."
+   },
+   {
+    "label_ar": "لافتات نشوفوها كل يوم",
+    "en": "Signs around us",
+    "ar_ly": "التعليمات موجودة في كل مكان: Keep off the grass في الحديقة، Don't write in this space في ورقة امتحان، Don't leave keys in the car في الكرهبة، Eat plenty of fruit and vegetables في بوستر الصحة، Don't put hot plates on the table في الدار. لما تشوف لافتة، فكّر: هذي تعليمة ولا أمر ولا تحذير؟"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 76,
+    "instruction": "Talk about the pictures. Then read and match the instructions to the pictures.",
+    "answers_ar": [
+     "1 = D — «Keep off the grass.» / الصورة D فيها راجل يقول لثلاثة صغار ابقاو بعيد على الزرع.",
+     "2 = E — «Don't write in this space.» / الصورة E ورق مكتوب عليه DON'T WRITE IN THIS SPACE.",
+     "3 = A — «Add water and mix with the flour.» / الصورة A فيها يد تصبّ الما على الطحين.",
+     "4 = F — «Eat plenty of fruit and vegetables.» / الصورة F بوستر مكتوب عليه HEALTHY EATING وفيه فواكه وخضرة.",
+     "5 = B — «Don't leave keys in the car.» / الصورة B فيها مفتاح محطوط في السويتش.",
+     "6 = C — «Don't put hot plates on the table.» / الصورة C فيها مرا شايلة طبق سخون لابسة قفاز ومقرّبة على الطاولة."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "طابقت التعليمات الستة والصور الستة وحدة وحدة على صفحة 76. ترتيب الأجوبة ما يمشيش مع ترتيب الأرقام، فالتلميذ لازم يرجع للصورة مش يكتب 1،2،3،4،5،6 على الترتيب.",
+    "why_ar": "التوصيل من الأمر: كل صورة توري مكان (زرع، ورقة، طاولة)، والجملة أمر ولا نهي. ابدا بالجملة اللي فيها اسم الحاجة اللي في الصورة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 76,
+    "instruction": "Talk about warnings you see at home, at school, in the street or in the park.",
+    "answers_ar": [
+     "نشاط نقاش في الثنائيات، ما فيهش جواب واحد. نماذج ممكنة: في الدار «Don't touch the hot plate!»، في القسم «Don't write on the desk!»، في الشارع «Stop!» و«Don't cross here!» و«No parking»، في الحديقة «Keep off the grass!» و«Don't feed the animals!»، وفي أي مكان «No smoking» و«Wet floor».",
+     "نقترحو على التلميذ يختار تحذير واحد ويقول شنو يصير إذا ما سمعناش بيه."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "نشاط شفهي (كتاب المعلم ص126)، والأمثلة من عندنا من لافتات عادية.",
+    "why_ar": "نشاط نقاش: تجمع التحذيرات اللي تشوفها في المكان وتقولها بصيغة الأمر (Don't… / Stop!). ما فيه جواب واحد."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 76,
+    "instruction": "Now do Exercises A and B on page 75 of the Workbook.",
+    "answers_ar": [
+     "إحالة على كتاب الواجب ص75، والحل تحت في تمرين A وتمرين B."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمرين A و B ص75، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 75,
+    "lesson_code": "7.1",
+    "audio_needed": false,
+    "instruction": "Read about giving orders and instructions. Then write four imperative sentences. Choose from the verbs in the box.",
+    "why_ar": "الأمر المباشر يبدا بالفعل بلا فاعل (Give me your Workbook!). والقاعدة: الأمر في الإنجليزي يجي بصيغة المصدر، والفاعل مفهوم (you).",
+    "answers": [
+     {
+      "n": "1",
+      "answer": "Give me your Workbook! (أمر)",
+      "why_ar": "نموذج من كتاب المعلم ص127. أمر مباشر، الفعل give في أوله."
+     },
+     {
+      "n": "2",
+      "answer": "Keep milk in the fridge. (تعليمة)",
+      "why_ar": "نموذج من كتاب المعلم ص127. تعليمة على كيفاش نخزّنو الحليب."
+     },
+     {
+      "n": "3",
+      "answer": "Never drink sea water! (تحذير)",
+      "why_ar": "نموذج من كتاب المعلم ص127. تحذير بـ Never والفعل بعدها في الإثبات."
+     },
+     {
+      "n": "4",
+      "answer": "Don't do your homework in class. (أمر منفي)",
+      "why_ar": "نموذج من كتاب المعلم ص127. أمر منفي بـ Don't."
+     }
+    ],
+    "verify_note_ar": "الأجوبة الأربعة من كتاب المعلم ص127 ومكتوبة كـ possible answers، يعني التلميذ يقدر يكتب غيرها بشرط يستعمل فعل من الصندوق والصيغة تكون أمر صحيحة. سؤال مفتوح ما فيهوش جواب واحد."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 75,
+    "lesson_code": "7.1",
+    "audio_needed": false,
+    "instruction": "Match the conditions to the orders or instructions.",
+    "why_ar": "التوصيل بالسبب: البرد > جاكيت، والشمس > قبعة. والشرط هو اللي يحدد الأمر.",
+    "answers": [
+     {
+      "n": "1 It's cold outside.",
+      "answer": "b Put your jacket on.",
+      "why_ar": "برد لبرا = لبس جاكيتتك."
+     },
+     {
+      "n": "2 We have an exam tomorrow.",
+      "answer": "e Do some revision.",
+      "why_ar": "امتحان بكرة = راجع دروسك."
+     },
+     {
+      "n": "3 You shouldn't walk on the grass.",
+      "answer": "a Stay off the grass!",
+      "why_ar": "ما تمشيش على الزرع = ابقى بعيد على الزرع."
+     },
+     {
+      "n": "4 You made a mess in your room.",
+      "answer": "c Clean up after yourself.",
+      "why_ar": "وسّخت أودتك = نظّف موراك."
+     },
+     {
+      "n": "5 You have to wake up early.",
+      "answer": "d Go to bed early tonight.",
+      "why_ar": "لازم تصحى بكري = ارقد بكري الليلة."
+     }
+    ],
+    "verify_note_ar": "الحلول من كتاب المعلم ص127، وطابقتها مع الصور والنص في كتاب الواجب ص75."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u7-l1-img1",
+    "path": "prep2/u7/images/l1_cb_instr.jpg",
+    "caption_ar": "التعليمات الستة في التمرين A (كتاب الحصة ص76): Keep off the grass / Don't write in this space / Add water and mix with the flour / Eat plenty of fruit and vegetables / Don't leave keys in the car / Don't put hot plates on the table",
+    "w": 800,
+    "h": 129,
+    "bytes": 10602
+   },
+   {
+    "id": "prep2-u7-l1-img2",
+    "path": "prep2/u7/images/l1_cb_pics1.jpg",
+    "caption_ar": "صور التمرين A: A صبّ الما على الطحين، B مفتاح في السويتش، C طبق سخون على الطاولة (ص76)",
+    "w": 800,
+    "h": 499,
+    "bytes": 44945
+   },
+   {
+    "id": "prep2-u7-l1-img3",
+    "path": "prep2/u7/images/l1_cb_pics2.jpg",
+    "caption_ar": "صور التمرين A: D راجل يقول لصغار ابقاو بعيد على الزرع، E ورق مكتوب عليه DON'T WRITE IN THIS SPACE، F بوستر HEALTHY EATING (ص76)",
+    "w": 800,
+    "h": 492,
+    "bytes": 50633
+   },
+   {
+    "id": "prep2-u7-l1-img4",
+    "path": "prep2/u7/images/l1_wb_a.jpg",
+    "caption_ar": "تمرين A: صندوق القاعدة على صيغة الأمر (imperative) مع الأفعال الثمانية والخطوط الأربعة (كتاب الواجب ص75)",
+    "w": 800,
+    "h": 603,
+    "bytes": 44523
+   },
+   {
+    "id": "prep2-u7-l1-img5",
+    "path": "prep2/u7/images/l1_wb_b.jpg",
+    "caption_ar": "تمرين B: نطابق خمس حالات (conditions) مع الأمر ولا التعليمة المناسبة (ص75)",
+    "w": 800,
+    "h": 534,
+    "bytes": 27704
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس هذا ما فيهوش نص قراءة طويل — فيه تعليمات وجمل قصيرة وصور. ما يحتاجش ملف صوت نص، غير القراءة العادية في القسم.",
+   "method_ar": null
+  },
+  "quiz": [
+   {
+    "q_en": "Which one is a warning?",
+    "options": [
+     "Mix the flour with the water.",
+     "Look both ways before you cross the road.",
+     "Give me your book, please."
+    ],
+    "answer": 1,
+    "why_ar": "التحذير ينبّهك على خطر. الأولى تعليمة والثالثة أمر مؤدّب."
+   },
+   {
+    "q_en": "Which sentence is correct?",
+    "options": [
+     "Don't to write in this space.",
+     "Don't writing in this space.",
+     "Don't write in this space."
+    ],
+    "answer": 2,
+    "why_ar": "بعد Don't الفعل يجي في شكله الأساسي بلا to وبلا ing."
+   },
+   {
+    "q_en": "What is the base form of the verb in «Keep off the grass»?",
+    "options": [
+     "keep",
+     "off",
+     "grass"
+    ],
+    "answer": 0,
+    "why_ar": "صيغة الأمر هي الفعل الأساسي، وهنا الفعل keep. off وgrass مش أفعال."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "زدنا شرح ثلاث حالات صيغة الأمر (تعليمة / أمر / تحذير) بثلاث جمل من الكتاب نفسه، خاطر التلميذ يخلط بيناتهم بسهولة.",
+   "زدنا في حل تمرين A تنبيه إن ترتيب الأجوبة ما يمشيش مع ترتيب الأرقام (1=D، 2=E…) خاطر هذا أكثر غلطة تصير في هذا النوع من التمارين."
+  ]
+ }
+}

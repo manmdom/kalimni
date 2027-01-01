@@ -1,0 +1,421 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 4 — الدرس 4.4 (Writing a Story). المصدر: كتاب الحصة 47، وكتاب الواجب 45–46. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u4",
+  "order": 4,
+  "title_en": "Fun with English 1",
+  "title_ar": "مرح مع الإنجليزي 1",
+  "course_book_pages": [
+   42,
+   48
+  ],
+  "workbook_pages": [
+   41,
+   46
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u4-l4",
+  "order": 4,
+  "code": "4.4",
+  "title_en": "Writing a Story",
+  "title_ar": "نكتبو قصة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 47,
+    "pdf_page": 48,
+    "page_range_ar": "47"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 45,
+    "pdf_page": 46,
+    "page_range_ar": "45–46"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع. دليل الترقيم: الحصة ص44 = PDF 45، ص47 = PDF 48؛ الواجب ص41 = PDF 42، ص46 = PDF 47."
+  },
+  "has_reading_passage": true,
+  "objectives_ar": [
+   "يحكي قصة من ست صور بالترتيب وبالماضي البسيط",
+   "يقرا قصة فوزي القصيرة ويجاوب على أسئلة المعلمة التسعة",
+   "يفهم إنو القصة المملّة تنقصها التفاصيل: الوقت، المكان، الإحساس، الوصف",
+   "يستعمل الصفات والظروف باش يخلّي الكتابة مثيرة (Being creative)",
+   "يكمّل قصة ناقصة بتفاصيل من عندو ويحسّن قصة قصيرة"
+  ],
+  "vocabulary": [
+   {
+    "en": "exhausted",
+    "ar_ly": "مجهود / ميّت من التعب",
+    "ipa": "/ɪgˈzɔːstɪd/",
+    "example": "I'm exhausted. I've worked all day.",
+    "vocabulary_type": "adjective"
+   },
+   {
+    "en": "hate",
+    "ar_ly": "يكره (ما يحبّش بالكل)",
+    "ipa": "/heɪt/",
+    "example": "I hate chocolate ice cream.",
+    "vocabulary_type": "verb"
+   },
+   {
+    "en": "atlas",
+    "ar_ly": "أطلس / كتاب خرائط",
+    "ipa": "/ˈætləs/",
+    "example": "He opened his atlas and looked at the map.",
+    "vocabulary_type": "noun"
+   },
+   {
+    "en": "thoroughly",
+    "ar_ly": "بشكل كامل ومزيان",
+    "ipa": "/ˈθʌrəli/",
+    "example": "She washed the floor thoroughly.",
+    "vocabulary_type": "adverb"
+   },
+   {
+    "en": "furious",
+    "ar_ly": "غضبان هلبا",
+    "ipa": "/ˈfjʊəriəs/",
+    "example": "His father was furious.",
+    "vocabulary_type": "adjective"
+   },
+   {
+    "en": "reply",
+    "ar_ly": "يرد / يجاوب",
+    "ipa": "/rɪˈplaɪ/",
+    "example": "Of course, he replied.",
+    "vocabulary_type": "verb"
+   },
+   {
+    "en": "instead",
+    "ar_ly": "بدل منها / في مكانها",
+    "ipa": "/ɪnˈsted/",
+    "example": "There were no strawberries, so I got bananas instead.",
+    "vocabulary_type": "adverb"
+   },
+   {
+    "en": "tray",
+    "ar_ly": "صينية",
+    "ipa": "/treɪ/",
+    "example": "The waiter put the plates on a tray.",
+    "vocabulary_type": "noun"
+   },
+   {
+    "en": "mobile",
+    "ar_ly": "موبايل / تليفون",
+    "ipa": "/ˈməʊbaɪl/",
+    "example": "He called the police on his mobile.",
+    "vocabulary_type": "noun"
+   },
+   {
+    "en": "helicopter",
+    "ar_ly": "هليكوبتر / طيّارة مروحية",
+    "ipa": "/ˈhelɪkɒptə(r)/",
+    "example": "A helicopter came to take him to hospital.",
+    "vocabulary_type": "noun"
+   },
+   {
+    "en": "interesting",
+    "ar_ly": "مثير للاهتمام",
+    "ipa": "/ˈɪntrəstɪŋ/",
+    "example": "It's a very interesting story.",
+    "vocabulary_type": "adjective"
+   },
+   {
+    "en": "detail",
+    "ar_ly": "تفصيل / تفصيل صغير",
+    "ipa": "/ˈdiːteɪl/",
+    "example": "Add more details to make it better.",
+    "vocabulary_type": "noun"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Past simple في الحكي",
+    "explain_ar": "القصة تتحكى بالماضي البسيط: We were in the desert. We found some water. Then we saw a snake. الأفعال الشاذة: see > saw، find > found، bite > bit، come > came."
+   },
+   {
+    "point": "Past continuous للخلفية",
+    "explain_ar": "نستعملوه للحدث الطويل اللي كان ماشي: We were looking for animals. The sun was very strong. وهو اللي يتقطع بالحدث القصير: We were walking slowly when we saw a snake."
+   },
+   {
+    "point": "Being creative — نزيدو تفاصيل",
+    "explain_ar": "القصة القصيرة تبان مملّة. نزيدو: متى (one day last summer)، مع منو (with my friend Youssef)، كيفاش كان الجو (It was over 40 degrees)، كيفاش كان يحسّ (tired، thirsty)، ووصف الحاجة (black and brown، about half a metre long). التفاصيل هي اللي تخلّي القاري يشوف المشهد."
+   }
+  ],
+  "explain": [
+   {
+    "label_ar": "شنو هذا الدرس؟",
+    "en": "Writing a Story",
+    "ar_ly": "الدرس يعلّمك تكتب قصة. يبدا بست صور على قصة في الصحراء، وبعدها قصة فوزي القصيرة اللي كل تلميذ قال عليها (boring، not very interesting)، وأسئلة المعلمة اللي تبيّن شنو ناقص في القصة. في الآخر نتعلّمو نزيدو التفاصيل."
+   },
+   {
+    "label_ar": "التمرين A: الصور",
+    "en": "Tell the story from the pictures",
+    "ar_ly": "ست صور بالترتيب: فوزي وصاحبه في الصحراء، الشمس قوية، لقاو ماء، حنش، عضّة، والإسعاف بالهليكوبتر. نحكيو القصة بالماضي البسيط، ونستعملو mobile و helicopter."
+   },
+   {
+    "label_ar": "التمرين B: أسئلة المعلمة",
+    "en": "Answer the teacher's questions",
+    "ar_ly": "المعلمة تسأل تسعة أسئلة على قصة فوزي: Who and why? Why? What was it like? What did it look like? Who? How did he feel? When? How did you feel? What happened next? كل سؤال يبيّن تفصيل ناقص في القصة الأصلية، وهذا هو مفتاح الدرس: القصة بلا تفاصيل تبقى مملّة."
+   },
+   {
+    "label_ar": "Writing tip: Being creative",
+    "en": "Make your writing more interesting",
+    "ar_ly": "نستعملو صفات (black and brown، very hot) وظروف (slowly، thoroughly) ونتكلّمو على الإحساس (tired، thirsty، furious). الجملة The sun was very strong and it was very hot. It was over 40 degrees. أقوى من It was hot."
+   },
+   {
+    "label_ar": "ترتيب القصة",
+    "en": "Beginning, middle, end",
+    "ar_ly": "القصة لازم يكون فيها بداية (وين ووقتاش ومع منو)، ووسط (المشكلة)، ونهاية (كيفاش تحلّت). في تمرين D نكمّلو النهاية بأسئلة كتاب المعلم: شنو عمل الحنش؟ شنو عمل يوسف؟ هل عضّوه؟ كيفاش طلبو الشرطة؟ قداش استنّو؟"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 47,
+    "instruction": "Look at the pictures and tell the story.",
+    "answers_ar": [
+     "نموذج: One day last summer, Fawzi and Youssef were in the desert. They were looking for animals. The sun was very hot. They were thirsty, so they looked for water. Then they saw a snake near the water. The snake bit Youssef. Fawzi called the police on his mobile. A helicopter came and took Youssef to hospital.",
+     "الكلمات المطلوبة: mobile (التليفون)، helicopter (الطيّارة المروحية)."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "تمرين حكي حرّ على الصور؛ النموذج من عندنا ويتبع ترتيب الصور الستة في الصفحة.",
+    "why_ar": "حكي قصة من الصور: كل صورة خطوة (مشيو للصحراء > عطشو > الحنش عضّ > تلفنو > الطيارة). والمطلوب الماضي المستمر مع الماضي البسيط: was looking / saw."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 47,
+    "instruction": "Read Fawzi's story and answer the teacher's questions.",
+    "answers_ar": [
+     "1) Who and why? — Fawzi وYoussef، مشيو للصحراء يدوّرو على حيوانات.",
+     "2) Why? — حبّو يشوفو الحيوانات ويلقاو ماء.",
+     "3) What was it like? — الجو كان حارّ هلبا، فوق الأربعين درجة.",
+     "4) What did it look like? — الحنش كان أسود وبني، طوله تقريباً نص متر.",
+     "5) Who? — اللي عضّ هو الحنش، واللي تعضّ هو يوسف (It bit my friend).",
+     "6) How did he feel? — يوسف تعبان وعطشان وخايف بعد العضّة.",
+     "7) When? — نهار من أيام الصيف اللي فات.",
+     "8) How did you feel? — فوزي (الراوي) كان خايف ومتفاجئ على صاحبه.",
+     "9) What happened next? — فوزي اتصل بالشرطة بالموبايل، وجات الهليكوبتر خذات يوسف للمستشفى."
+    ],
+    "audio_needed": false,
+    "verify_note_ar": "الأسئلة التسعة موجودة في الصفحة (وقصّيناها في الصورة)؛ الأجوبة من قصة فوزي نفسها ومن الصور. واللي تعضّ هو يوسف وفوزي هو اللي عيّط للشرطة — زي نص الكتاب في تمرين الواجب D.",
+    "why_ar": "كل جواب من النص: الأسئلة على التفاصيل (من، علاش، كيف، شكل الحنش). دوّر على الكلمة المفتاحية في السؤال."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 47,
+    "instruction": "Do exercises A–D in your Workbook, pages 45–46.",
+    "answers_ar": [
+     "التمارين محلولة تحت في خانات كتاب الواجب."
+    ],
+    "audio_needed": false,
+    "why_ar": "إحالة: تمارين A–D ص45–46، محلولين تحت في تبويب الواجب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 45,
+    "lesson_code": "4.4",
+    "audio_needed": false,
+    "instruction": "Choose and tick the correct meaning of the underlined words.",
+    "why_ar": "المعنى من الدليل: exhausted مع worked all day and all night = ميّت من التعب. الدليل هو اللي يحدد المعنى.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "c — very tired",
+      "why_ar": "exhausted معناها ميّت من التعب، والدليل: worked all day and all night."
+     },
+     {
+      "n": 2,
+      "answer": "c — don't like at all",
+      "why_ar": "hate = يكره، والدليل: I don't want any."
+     },
+     {
+      "n": 3,
+      "answer": "b — a book of maps",
+      "why_ar": "atlas كتاب خرائط، والدليل: looked at the map."
+     },
+     {
+      "n": 4,
+      "answer": "a — very well",
+      "why_ar": "thoroughly = بشكل كامل، والدليل: It's so clean!"
+     },
+     {
+      "n": 5,
+      "answer": "c — very angry",
+      "why_ar": "furious = غضبان هلبا، والدليل: You're late! he shouted."
+     },
+     {
+      "n": 6,
+      "answer": "a — answered",
+      "why_ar": "replied = ردّ، وهي نفس معنى answered."
+     },
+     {
+      "n": 7,
+      "answer": "b — in their place",
+      "why_ar": "instead = بدل منها."
+     },
+     {
+      "n": 8,
+      "answer": "c — something for carrying things on",
+      "why_ar": "tray = صينية، والدليل: plates and glasses."
+     }
+    ],
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص79–80 (WB A) ومطابقة للخيارات في الصفحة."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 45,
+    "lesson_code": "4.4",
+    "audio_needed": false,
+    "instruction": "Write your own sentences with the new words. Use your notebook.",
+    "why_ar": "تكتب جمل من عندك بالكلمات الجديدة: التقييم على الاستعمال الصح مش على الطول.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب شخصي، مثال: I was exhausted after football training.",
+      "why_ar": "كتاب المعلم: own sentences؛ التصحيح على المعنى والزمن."
+     }
+    ],
+    "verify_note_ar": "ما فيش مفتاح ثابت."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 46,
+    "lesson_code": "4.4",
+    "audio_needed": false,
+    "instruction": "Answer the questions and give a reason.",
+    "why_ar": "جواب شخصي مع تبرير: تقول رأيك وتعلّلو بـ because، والدليل من القصة.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "جواب شخصي مع تبرير، مثال: I think Fawzi is the luckiest because the helicopter came quickly.",
+      "why_ar": "لازم الجواب يكون بصيغة التفضيل (luckiest، friendliest، happiest، noisiest) + because."
+     }
+    ],
+    "verify_note_ar": "كتاب المعلم: own answers with reason؛ الكلمات المطلوبة: luckiest، friendliest، happiest، noisiest."
+   },
+   {
+    "exercise": "D",
+    "printed_page": 46,
+    "lesson_code": "4.4",
+    "audio_needed": false,
+    "instruction": "Underline the details that make the story better. Then finish the story.",
+    "why_ar": "التفاصيل اللي تحسّن القصة: الزمان والمكان والأسماء والوصف (one day last summer، with my friend). نسطّرو عليها، وبعدها نكمّلو القصة بنفس الأسلوب.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "التفاصيل الزايدة اللي نسطّرو عليها: one day last summer / with my friend, Youssef / We were looking for animals / The sun was very strong and it was very hot. It was over 40 degrees / We were both tired, so we were walking slowly / We were also very thirsty and we had to find something to drink / but it was brown and horrible. We could not drink it / Suddenly we saw a snake near the water. It was black and brown and about half a metre long.",
+      "why_ar": "كل وحدة تزيد وقت، مكان، وصف، أو إحساس، وهذا اللي يخلّي القصة حيّة."
+     },
+     {
+      "n": 2,
+      "answer": "نموذج للنهاية: The snake bit Youssef's leg. He shouted, and I pulled him away. I called the police on my mobile. We waited for about twenty minutes. Then a helicopter came and took Youssef to hospital. The doctor was very kind. Today Youssef is fine, but he doesn't like snakes!",
+      "why_ar": "النهاية تجاوب على أسئلة كتاب المعلم: شنو عمل الحنش، شنو عمل يوسف، كيفاش طلبو النجدة، قداش استنّو، وكيفاش رجعو للدار."
+     }
+    ],
+    "verify_note_ar": "قائمة التفاصيل من كتاب المعلم ص80–81؛ النهاية نموذج من عندنا والتلميذ يكتب نسختو."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u4-l4-img1",
+    "path": "prep2/u4/images/l4_pictures.jpg",
+    "caption_ar": "الصور الستة لقصة فوزي في الصحراء بالكلمات mobile و helicopter (كتاب الحصة ص47)",
+    "w": 800,
+    "h": 542,
+    "bytes": 58075
+   },
+   {
+    "id": "prep2-u4-l4-img2",
+    "path": "prep2/u4/images/l4_fawzi_story.jpg",
+    "caption_ar": "قصة فوزي القصيرة وآراء التلاميذ وأسئلة المعلمة التسعة (ص47)",
+    "w": 800,
+    "h": 641,
+    "bytes": 60768
+   },
+   {
+    "id": "prep2-u4-l4-img3",
+    "path": "prep2/u4/images/l4_writing_tip.jpg",
+    "caption_ar": "مربّع Writing tip: Being creative — نستعملو الصفات والظروف باش القاري يشوف المشهد (ص47)",
+    "w": 800,
+    "h": 111,
+    "bytes": 13016
+   },
+   {
+    "id": "prep2-u4-l4-img4",
+    "path": "prep2/u4/images/wb_l4a_meaning.jpg",
+    "caption_ar": "تمرين A: ثماني كلمات مسطّرة نختارو معناها الصح من ثلاثة (كتاب الواجب ص45)",
+    "w": 800,
+    "h": 730,
+    "bytes": 67015
+   },
+   {
+    "id": "prep2-u4-l4-img5",
+    "path": "prep2/u4/images/wb_l4d_story.jpg",
+    "caption_ar": "تمرين D: النسخة المحسّنة من قصة فوزي بالتفاصيل الزايدة (كتاب الواجب ص46)",
+    "w": 800,
+    "h": 594,
+    "bytes": 39730
+   }
+  ],
+  "reading_audio": {
+   "has_passage": true,
+   "note_ar": "الدرس فيه نص قراءة (قصة فوزي والنسخة المحسّنة منها) وله صوت قراءة مطلوب.",
+   "method_ar": "النص من كتاب الحصة ص47 وكتاب الواجب ص46؛ الصوت يتولّد لاحقاً بنفس طريقة باقي دروس القراءة (ما تولّدناش صوت توا)."
+  },
+  "quiz": [
+   {
+    "q_en": "Which sentence makes the story more interesting?",
+    "options": [
+     "It was hot.",
+     "The sun was very strong and it was over 40 degrees.",
+     "We were in the desert."
+    ],
+    "answer": "The sun was very strong and it was over 40 degrees.",
+    "why_ar": "فيها تفصيل ورقم يخلّي القاري يحسّ بالجو."
+   },
+   {
+    "q_en": "'Furious' means ____.",
+    "options": [
+     "very happy",
+     "very angry",
+     "very tired"
+    ],
+    "answer": "very angry",
+    "why_ar": "من الجملة: You're late! he shouted."
+   },
+   {
+    "q_en": "Finish: We ____ walking slowly when we saw a snake.",
+    "options": [
+     "was",
+     "were",
+     "are"
+    ],
+    "answer": "were",
+    "why_ar": "We جمع > were + الفعل + ing."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "تمرين زايد: نكتبو قصة من ست جمل على يوم في الصحراء، ونزيدو فيها ثلاثة تفاصيل (وقت، وصف، إحساس).",
+   "ورشة في القسم: قصة قصيرة بلا تفاصيل، والتلاميذ يحسّنوها بزيادة صفات وظروف."
+  ]
+ }
+}

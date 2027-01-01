@@ -1,0 +1,380 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثانية إعدادي — الوحدة 1 — الدرس 1.2 (Joe's Holiday Album). المصدر: كتاب الحصة 10، وكتاب الواجب 5. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep2",
+  "title_ar": "ثانية إعدادي",
+  "title_en": "Preparatory 2",
+  "school_grade": 8
+ },
+ "unit": {
+  "id": "prep2-u1",
+  "order": 1,
+  "title_en": "My Spare Time",
+  "title_ar": "وقت فراغي",
+  "course_book_pages": [
+   6,
+   17
+  ],
+  "workbook_pages": [
+   4,
+   13
+  ]
+ },
+ "lesson": {
+  "id": "prep2-u1-l2",
+  "order": 2,
+  "code": "1.2",
+  "title_en": "Joe's Holiday Album",
+  "title_ar": "ألبوم عطلة جو",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 2 — Course Book",
+    "printed_page": 10,
+    "pdf_page": 11,
+    "page_range_ar": "10"
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 2 — Workbook",
+    "printed_page": 5,
+    "pdf_page": 6,
+    "page_range_ar": "5"
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 1. كتاب الواجب: المطبوعة = PDF ناقص 1. كتاب المعلم: المطبوعة = PDF ناقص 1. دليل الترقيم (شفناه بأعيننا على الفوتر): كتاب الواجب ص8 = PDF 9، ص9 = PDF 10، ص12 = PDF 13، ص14 = PDF 15؛ وكتاب الحصة ص8 = PDF 9، ص12 = PDF 13، ص16 = PDF 17. يعني المطبوعة = PDF ناقص 1 في الزوز."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يوصف الأماكن بصفات: amazing, interesting, exciting, fantastic, great, beautiful",
+   "يسمع مونولوج ويعرف يرتّب الصور حسب الترتيب اللي حكى فيه جو",
+   "يفهم كلمات جديدة من السياق: mosaics, sculptures, forum, amphitheatre",
+   "يستعمل الماضي البسيط في الحكاية على السفر: visited, went, saw, took"
+  ],
+  "vocabulary": [
+   {
+    "en": "album",
+    "ar_ly": "ألبوم",
+    "ipa": "/ˈælbəm/",
+    "example": "These are some of the photos in his album.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "amazing",
+    "ar_ly": "مذهل",
+    "ipa": "/əˈmeɪzɪŋ/",
+    "example": "Park Guell is amazing.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "interesting",
+    "ar_ly": "مثير للاهتمام",
+    "ipa": "/ˈɪntrəstɪŋ/",
+    "example": "It was interesting to hear about Big Ben.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "exciting",
+    "ar_ly": "حماسي",
+    "ipa": "/ɪkˈsaɪtɪŋ/",
+    "example": "Victoria Falls is the most exciting place.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "fantastic",
+    "ar_ly": "رهيب / خيالي",
+    "ipa": "/fænˈtæstɪk/",
+    "example": "I think the pyramids are fantastic.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "great",
+    "ar_ly": "رائع",
+    "ipa": "/ɡreɪt/",
+    "example": "It was great!",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "beautiful",
+    "ar_ly": "زوين",
+    "ipa": "/ˈbjuːtɪfl/",
+    "example": "Leptis Magna is still beautiful today.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "huge",
+    "ar_ly": "ضخم",
+    "ipa": "/hjuːdʒ/",
+    "example": "There is a huge amphitheatre.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "sculptures",
+    "ar_ly": "منحوتات",
+    "ipa": "/ˈskʌlptʃəz/",
+    "example": "There are sculptures and statues.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "mosaics",
+    "ar_ly": "فسيفساء",
+    "ipa": "/məʊˈzeɪɪks/",
+    "example": "The statues are covered with mosaics.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "forum",
+    "ar_ly": "ساحة عامة",
+    "ipa": "/ˈfɔːrəm/",
+    "example": "You can still see the forum.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "amphitheatre",
+    "ar_ly": "مدرّج روماني",
+    "ipa": "/ˈæmfɪθɪətə/",
+    "example": "The amphitheatre is in great condition.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "ground",
+    "ar_ly": "الأرض",
+    "ipa": "/ɡraʊnd/",
+    "example": "The ground was too soft.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Adjectives (الصفات)",
+    "explain_ar": "الصفة ما تتبدلش مع المفرد والجمع: a beautiful city / beautiful cities. وتجي قبل الاسم (a fantastic place) ولا بعد verb be (The place is fantastic). ما نقولوش The place fantastic."
+   },
+   {
+    "point": "more than / the biggest",
+    "explain_ar": "للمقارنة: more than = أكثر من (more than 100 pyramids)، و the biggest = الأكبر (the biggest bell in the UK). biggest تجي قبل الاسم ولا بعد be."
+   },
+   {
+    "point": "Past simple في الحكاية",
+    "explain_ar": "جو يحكي على حاجات عدّت: I visited Spain, we spent a week, I took lots of photos, we saw, I loved. الأفعال كلها ماضي، والصفات هي اللي توصف المكان."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Joe travels a lot. The six photos: The Pyramids, Egypt / Big Ben, London / Leptis Magna, Libya / Leaning Tower of Pisa, Italy / Victoria Falls, Zimbabwe / Park Guell, Barcelona.",
+    "ar_ly": "جو يسافر هلبا. الست صور: الأهرامات في مصر / بيغ بن في لندن / لبدة الكبرى في ليبيا / برج بيزا المايل في إيطاليا / شلالات فيكتوريا في زيمبابوي / بارك غويل في برشلونة.",
+    "label_ar": "ملخّص من الكاتب للصور ص10"
+   },
+   {
+    "en": "Park Guell, Barcelona: There are sculptures and statues covered with mosaics, tiny pieces of stone. I loved the buildings. I want to go back to Barcelona one day.",
+    "ar_ly": "بارك غويل في برشلونة: فيها منحوتات وتماثيل مغطّية بالفسيفساء، يعني قطع صغيرة من الحجر. عجبتني المباني. نحب نرجع لبرشلونة يوم من الأيام.",
+    "label_ar": "بارك غويل في برشلونة (المقطع 2)"
+   },
+   {
+    "en": "The Leaning Tower of Pisa was built in the 12th century and started leaning right away because the ground was too soft. Big Ben is the name of the bell inside, not the clock. The bell weighs more than 13 tons and it was the biggest bell in the UK.",
+    "ar_ly": "برج بيزا انبنى في القرن 12 وبدا يميل على طول خاطر الأرض كانت طرية هلبا. بيغ بن هو اسم الجرس اللي داخل، مش الساعة. الجرس وزنو أكثر من 13 طن وكان أكبر جرس في بريطانيا.",
+    "label_ar": "بيغ بن في لندن (المقطع 2)"
+   },
+   {
+    "en": "The pyramids were built over three thousand years ago and there are more than 100 in all. Victoria Falls: the water drops for over 100 metres and the noise is really loud.",
+    "ar_ly": "الأهرامات انبنو أكثر من ثلاثة آلاف سنة، وفيهم أكثر من 100 هرم مش 2 ولا 3. شلالات فيكتوريا: الماي يطيح أكثر من 100 متر والصوت عالي هلبا.",
+    "label_ar": "الأهرامات وشلالات فيكتوريا (المقطع 2)"
+   },
+   {
+    "en": "Leptis Magna was one of the most beautiful cities of the Roman Empire. It is the birthplace of Septimius Severus, who became Emperor of Rome in 193 AD. Today you can still see the forum, marketplaces and a huge amphitheatre.",
+    "ar_ly": "لبدة الكبرى كانت من أزين مدن الإمبراطورية الرومانية، وفيها انولد سيبتيموس سيفيروس اللي ولّى إمبراطور روما سنة 193 ميلادية. لليوم تشوف فيها الساحة والأسواق والمدرّج الضخم.",
+    "label_ar": "لبدة الكبرى في ليبيا (المقطع 2)"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 10,
+    "instruction": "Talk about the photos. What do you think Joe says about the places in the photos? Use these words: amazing, interesting, exciting, fantastic, great, beautiful",
+    "answers_ar": "توقّع حر قبل الاستماع، مافيش جواب واحد. الصفات اللي قالها جو فعلاً في المقطع 2: amazing (Park Guell)، great (برج بيزا)، beautiful (لبدة الكبرى)، fantastic (الأهرامات)، exciting (شلالات فيكتوريا)، interesting (بيغ بن).",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "درس اليوم على الصفات: الكلمة اللي توصف المكان (amazing, beautiful, exciting). قبل ما تسمع، خمّن انت شنو يقول جو على كل بلاد. ما فيه جواب غلط، لأن هذا تحضير، وبعدها تسمع وتقارن."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 10,
+    "instruction": "Listen and number the photos in the order Joe talks about them.",
+    "answers_ar": "1 Park Guell, Barcelona / 2 Leaning Tower of Pisa, Italy / 3 Leptis Magna / 4 Big Ben, London / 5 The Pyramids, Egypt / 6 Victoria Falls, Zimbabwe.",
+    "audio_needed": true,
+    "verify_note_ar": "محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "why_ar": "الترتيب يجي من الصوت: كل مرة يذكر جو بلاد، تكتب رقمها. ابدا بالبلاد اللي تعرفها من الصورة، والباقي يجي بالتسلسل."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 5,
+    "lesson_code": "1.2",
+    "instruction": "Listen to Joe talking about his photos again. Write one word he uses to describe each thing.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "great (وكذلك famous, soft)",
+      "why_ar": "برج بيزا: الكلمة من الصندوق هي great. جو قال كذلك famous، و soft على الأرض."
+     },
+     {
+      "n": 2,
+      "answer": "beautiful (وكذلك historical, famous, huge)",
+      "why_ar": "لبدة الكبرى: beautiful من الصندوق، وكذلك historical و famous و huge."
+     },
+     {
+      "n": 3,
+      "answer": "exciting (وكذلك loud)",
+      "why_ar": "شلالات فيكتوريا: exciting من الصندوق، وكذلك loud على الصوت."
+     },
+     {
+      "n": 4,
+      "answer": "interesting (وكذلك favourite, biggest)",
+      "why_ar": "بيغ بن: interesting من الصندوق، وكذلك favourite و biggest."
+     },
+     {
+      "n": 5,
+      "answer": "fantastic (وكذلك young, clever, big)",
+      "why_ar": "الأهرامات: fantastic من الصندوق، وكذلك young و clever و big."
+     },
+     {
+      "n": 6,
+      "answer": "amazing (وكذلك nice, favourite)",
+      "why_ar": "بارك غويل: amazing من الصندوق، وكذلك nice و favourite."
+     }
+    ],
+    "why_ar": "الكلمات في الصندوق هي الصفات. علاش great لبرج بيزا؟ لأن جو قالها بالضبط، والصفة لازم تكون من الصندوق. ولو قال كلمة ثانية برّا الصندوق (famous, soft) فهي معلومة زايدة مش جواب.",
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص21. دليل الصفحة: الفوتر المطبوع ص5 شفناه على PDF 6. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": 5,
+    "lesson_code": "1.2",
+    "instruction": "Listen again. This time, note down any facts you hear.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Park Guell في برشلونة: sculptures وstatues مغطّية بـ mosaics، و Joe حبّ المباني وغادي يرجع لبرشلونة.",
+      "why_ar": "حقيقة سمعها الطالب من المقطع 2."
+     },
+     {
+      "n": 2,
+      "answer": "برج بيزا: انبنى في القرن 12 وبدا يميل خاطر الأرض كانت طرية.",
+      "why_ar": "الحقيقة موجودة في كلام جو."
+     },
+     {
+      "n": 3,
+      "answer": "لبدة الكبرى: مدينة رومانية قديمة، فيها forum وmarketplaces وamphitheatre ضخم.",
+      "why_ar": "جو وصفها بـ historical site."
+     },
+     {
+      "n": 4,
+      "answer": "بيغ بن: اسم الجرس مش الساعة، وزنو أكثر من 13 طن، وكان أكبر جرس في بريطانيا.",
+      "why_ar": "الحقيقة اللي عجبت جو."
+     },
+     {
+      "n": 5,
+      "answer": "الأهرامات: أكثر من 3000 سنة، وأكثر من 100 هرم.",
+      "why_ar": "جو قال إن الصور توري 2 ولا 3 بس."
+     },
+     {
+      "n": 6,
+      "answer": "شلالات فيكتوريا: الماي يطيح أكثر من 100 متر والصوت عالي.",
+      "why_ar": "أكثر مكان exciting عنده."
+     }
+    ],
+    "why_ar": "هنا تكتب الحقائق: معلومة على كل مكان (وين، شنو فيه، شني صار فيه). الفرق بين هذا وتمرين A: A ياخذ صفة وحدة، وهذا ياخذ معلومة كاملة.",
+    "verify_note_ar": "الأجوبة المقترحة من كتاب المعلم ص21. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93–94).",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": 5,
+    "lesson_code": "1.2",
+    "instruction": "What do these words mean?",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "sculptures = منحوتات: حوايج ولا أشكال مصنوعة من خشب ولا طين ولا معدن.",
+      "why_ar": "تعريف كتاب المعلم ص21."
+     },
+     {
+      "n": 2,
+      "answer": "mosaics = فسيفساء: قطع صغيرة من الزجاج ولا الفخار تتلزق وتعطي صورة.",
+      "why_ar": "تعريف كتاب المعلم ص21."
+     },
+     {
+      "n": 3,
+      "answer": "ground = الأرض اللي نمشيو عليها.",
+      "why_ar": "تعريف كتاب المعلم ص21."
+     },
+     {
+      "n": 4,
+      "answer": "forum = ساحة عامة في المدينة الرومانية.",
+      "why_ar": "تعريف كتاب المعلم ص21."
+     }
+    ],
+    "why_ar": "المعنى من السياق: sculptures و mosaics و forum كلهم كلمات على حوايج في الأماكن القديمة. شوف الصورة واقرا الجملة اللي فيها الكلمة، وبعدها ارجع لتعريف كتاب المعلم ص21 كان ما زال مش واضح.",
+    "verify_note_ar": "التعريفات من كتاب المعلم ص21."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep2-u1-l2-img1",
+    "path": "prep2/u1/images/prep2-u1-l2-cb-photos.jpg",
+    "caption_ar": "الست صور من ألبوم جو مع أسماء الأماكن (كتاب الحصة ص10)",
+    "w": 800,
+    "h": 893,
+    "bytes": 72279
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الصوت اختياري: الجمل بصوت واضح، سرعة 0.95–1.0. ما تولّدش توا.",
+   "method_ar": "mp3 لكل جملة/فقرة + ملف كامل، ويُشار إليه بـ audio.url في JSON."
+  },
+  "quiz": [
+   {
+    "q_en": "Leptis Magna is a ___ place. I loved the old buildings.",
+    "options": [
+     "beautiful",
+     "beautifully",
+     "beauty"
+    ],
+    "answer": "beautiful",
+    "why_ar": "المطلوب صفة بعد الاسم، والصفة هي beautiful."
+   },
+   {
+    "q_en": "The ground was too ___, so the tower started to lean.",
+    "options": [
+     "soft",
+     "softly",
+     "softness"
+    ],
+    "answer": "soft",
+    "why_ar": "بعد was يجي صفة: the ground was soft."
+   },
+   {
+    "q_en": "There are ___ than 100 pyramids in Egypt.",
+    "options": [
+     "more",
+     "most",
+     "much"
+    ],
+    "answer": "more",
+    "why_ar": "more than = أكثر من."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — الحلول من قراءة الصفحات كصور بدقة 300dpi ومطابقتها بكتاب المعلم (1 يناير 2027)."
+  ]
+ }
+}

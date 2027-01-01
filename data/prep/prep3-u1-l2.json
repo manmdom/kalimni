@@ -1,0 +1,413 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "ثالثة إعدادي — الوحدة 1 — الدرس 1.2 (A New Project). المصدر: كتاب الحصة ص9، وكتاب الواجب ص5. كل الأجوبة مقارنة بمفتاح كتاب المعلّم (ص21–22)، وأجوبة السماع مأخوذة من النص المطبوع في آخر كتاب الحصة (Transcripts ص101 — Unit 1 Lesson 2)، والصفحات مقروءة كصور 300dpi. ملفات PDF متاع الوزارة ما تترفعش للموقع، وصور صفحات الكتاب مسموحة (قرار محمد 1 يناير 2027).",
+ "grade": {
+  "id": "prep3",
+  "title_ar": "ثالثة إعدادي",
+  "title_en": "Preparatory 3",
+  "school_grade": 9
+ },
+ "unit": {
+  "id": "prep3-u1",
+  "order": 1,
+  "title_en": "A School Magazine",
+  "title_ar": "مجلة المدرسة",
+  "course_book_pages": [
+   8,
+   21
+  ],
+  "workbook_pages": [
+   4,
+   14
+  ]
+ },
+ "lesson": {
+  "id": "prep3-u1-l2",
+  "order": 2,
+  "code": "1.2",
+  "title_en": "A New Project",
+  "title_ar": "مشروع جديد — اقتراحات مؤدبة",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 3 — Course Book",
+    "printed_page": "9",
+    "pdf_page": 10
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 3 — Workbook",
+    "printed_page": "5",
+    "pdf_page": 6
+   },
+   "note_ar": "الصفحة المطبوعة = صفحة PDF ناقص 1 في الكتابين. تمرين الواجب A سماع، ونصّه مطبوع في Transcripts ص101."
+  },
+  "objectives_ar": [
+   "يتعلم كلمات خدمة المجلة: article, cover, edit, editor, print, printer, report, reporter",
+   "يفهم الحوار ويطلع منو شنو قرّرو الولاد",
+   "يقترح بأدب: Why don't we…? / Shall we…? / Let's…",
+   "يعرف الفرق بين report (فعل/اسم) وreporter (شخص)"
+  ],
+  "vocabulary": [
+   {
+    "en": "article",
+    "ar_ly": "مقال",
+    "ipa": "/ˈɑːtɪkl/",
+    "example": "Let's have articles about the school.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "cover",
+    "ar_ly": "غلاف (برا الكتاب ولا المجلة)",
+    "ipa": "/ˈkʌvə(r)/",
+    "example": "The photo is on the cover of the magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "edit",
+    "ar_ly": "يصلّح ويعدّل في الكتابة",
+    "ipa": "/ˈedɪt/",
+    "example": "The teacher edits our writing.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "editor",
+    "ar_ly": "محرّر (اللي يصلّح كتابة الناس)",
+    "ipa": "/ˈedɪtə(r)/",
+    "example": "Mazin is the editor of the magazine.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "print",
+    "ar_ly": "يطبع",
+    "ipa": "/prɪnt/",
+    "example": "They print the magazine on paper.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "printer",
+    "ar_ly": "طابع (شخص يطبع كمهنة) / آلة تطبع",
+    "ipa": "/ˈprɪntə(r)/",
+    "example": "A printer is a machine that prints.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "report",
+    "ar_ly": "تقرير (اسم) / يوصف حاجة صارت (فعل)",
+    "ipa": "/rɪˈpɔːt/",
+    "example": "He writes a report about the match.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "reporter",
+    "ar_ly": "مراسل — اللي يكتب التقارير",
+    "ipa": "/rɪˈpɔːtə(r)/",
+    "example": "Layth wants to be a reporter.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "photographer",
+    "ar_ly": "مصوّر",
+    "ipa": "/fəˈtɒɡrəfə(r)/",
+    "example": "Tariq is a good photographer.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "photograph",
+    "ar_ly": "صورة (فوتوغرافية)",
+    "ipa": "/ˈfəʊtəɡrɑːf/",
+    "example": "He takes a photograph of the team.",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Asking for and making suggestions — الاقتراح بأدب",
+    "explain_ar": "ثلاث طرق نمشي بيهم لما نقترحو حاجة: 1) Why don't we + الفعل؟ (علاش ما…؟) — Why don't we start a magazine? 2) Shall we + الفعل؟ — What sections shall we have? 3) Let's + الفعل (خلي…). الفعل دايمًا يجي بعدهم بلا to وبلا ing: Let's have، مش Let's to have."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Mazin shows Usama a magazine from the girls' school and suggests starting a magazine.",
+    "ar_ly": "مازن ورّا أسامة مجلة من مدرسة البنات واقترح عليه يبداو مجلة متاعهم.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Usama is not sure: it will be a lot of hard work. Layth says it will be fun.",
+    "ar_ly": "أسامة ما كانش متأكد: قال ح تكون خدمة هلبا. ليث قال ليه ح تكون حاجة تفرّح.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "They need an editor. Layth suggests Mazin because he is good at English and good at telling people what to do.",
+    "ar_ly": "نحتاجو محرّر. ليث اقترح مازن خاطرو مليح في الإنجليزي ومليح يقول للناس شنو يديرو.",
+    "label_ar": "ملخّص من الكاتب"
+   },
+   {
+    "en": "Layth and Usama become reporters. Tariq has a camera, so he will be the photographer.",
+    "ar_ly": "ليث وأسامة ولّاو مراسلين. طارق عندو كاميرا، فولّى هو المصوّر.",
+    "label_ar": "ملخّص من الكاتب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "9",
+    "instruction": "Study the words and their definitions then answer the questions below.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "(n.) means noun (اسم) and (v.) means verb (فعل).",
+      "why_ar": "(n.) حرفين بين قوسين، ومعناهم noun يعني اسم. و(v.) يعني verb فعل. الكتاب يحطّهم باش تقولك الكلمة اسم ولا فعل، وكل واحد يتستعمل في مكان مختلف في الجملة."
+     },
+     {
+      "n": 2,
+      "answer": "Two: (1) somebody who prints as a job, (2) a machine that prints.",
+      "why_ar": "printer عندها معنيين في القاموس، والقاموس يرقّمهم: 1 الشخص اللي يطبع كخدمة، 2 الآلة اللي تطبع. كلمة وحدة ومعنيين، والرقم هو اللي يفرّقهم."
+     },
+     {
+      "n": 3,
+      "answer": "report (v.) = to describe an event. reporter (n.) = the person who writes reports.",
+      "why_ar": "report فعل، يعني يوصّف حادثة. وكان زدنا -er تولّي reporter، يعني الشخص اللي يكتب التقارير. اللاحقة -er تحوّل الفعل لصاحب الخدمة: print تولّي printer."
+     }
+    ],
+    "audio_needed": false,
+    "why_ar": "المطلوب: تقرا كلمات وتعريفاتها وتجاوب. الطريقة: نعرفو نوع الكلمة من (n.) و(v.)، ونقارنو المعاني المرقّمة في القاموس."
+   },
+   {
+    "exercise": "B",
+    "printed_page": "9",
+    "instruction": "Listen and answer these questions. Then listen again and do Exercises A and B on page 5 of the Workbook.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "They are talking about a magazine from the girls' school, and about starting their own magazine.",
+      "why_ar": "أول كلام في السماع: مازن وأسامة يتكلّمو على مجلة مدرسة البنات، وبعدها على فكرة إنهم يديرو مجلة روحهم. الجواب لازم يجمع الفكرتين، موش وحدة بس."
+     },
+     {
+      "n": 2,
+      "answer": "They decide to start a magazine: Mazin is the editor, Layth and Usama are reporters, and Tariq is the photographer.",
+      "why_ar": "الأدوار تطلع من كلامهم على روحهم: مازن قال «I'll be the editor»، ليبت وأسامة reporters، وطارق عندو كاميرا فولّى photographer. كل واحد قال شنو يحب يدير."
+     }
+    ],
+    "audio_needed": true,
+    "verify_note_ar": "الأجوبة من نص السماع المطبوع (Transcripts ص101) ومن مفتاح كتاب المعلّم ص21 — مش تخمين.",
+    "why_ar": "المطلوب: تسمع محادثة وتجاوب على سؤالين. الطريقة: نسمعو الفكرة العامة في الأول، وبعدها التفاصيل (شكون يدير شنو)."
+   },
+   {
+    "exercise": "C",
+    "printed_page": "9",
+    "instruction": "Your project this year is to write your own English magazine. Decide on these things in groups, then as a class:",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "We will have jokes, sports reports, school news and a problem page.",
+      "why_ar": "هذا خدمة جماعية، فما فماش جواب واحد صح. المهم جملة كاملة. مثال: «ح نعملو نكت وتقارير رياضة وأخبار المدرسة»."
+     },
+     {
+      "n": 2,
+      "answer": "The best students for the team are the ones who write well and work hard.",
+      "why_ar": "مثال ممكن: الفريق هو اللي يكتب مليح ويخدم بجد. القرار متاع القسم، وكان بدّلتو ما فماش مشكل."
+     },
+     {
+      "n": 3,
+      "answer": "The name of our magazine is 'Our School Magazine'.",
+      "why_ar": "مثال على الاسم: Our School Magazine. الاسم يختاروه التلاميذ، فما فماش جواب ثابت."
+     }
+    ],
+    "audio_needed": false,
+    "why_ar": "المطلوب: خدمة جماعي على مشروع المجلة. ما فماش جواب واحد صح، والمهم جملة كاملة وسبب."
+   },
+   {
+    "exercise": "D",
+    "printed_page": "9",
+    "instruction": "Study the Functional grammar box below then do Exercise C on page 5 of the Workbook.",
+    "audio_needed": false,
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Why don't we start a magazine? / Let's start a magazine.",
+      "why_ar": "قاعدة الاقتراح: نقولو Why don't we + الفعل بلا to، ولا Let's + الفعل بلا to. الاقتراح يجي زي سؤال ولا زي دعوة، والفعل يبقى في صورته."
+     },
+     {
+      "n": 2,
+      "answer": "What sections shall we have?",
+      "why_ar": "باش نسألو على القرار نقولو shall we: What sections shall we have? كلمة shall تجي مع I وwe وقت الاقتراح والسؤال على الرأي."
+     },
+     {
+      "n": 3,
+      "answer": "Let's have articles about the school.",
+      "why_ar": "Let's + فعل بلا to = اقتراح. هنا «خلّينا نديرو مقالات على المدرسة». لاحظ: ما نقولوش Let's to have."
+     }
+    ],
+    "why_ar": "المطلوب: تستعمل قاعدة الاقتراح. القاعدة: Why don't we + الفعل، ولا Let's + الفعل بلا to."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": "5",
+    "lesson_code": "1.2",
+    "instruction": "Listen to Track 2 again and answer these questions. Write short answers.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Usama.",
+      "why_ar": "أسامة هو اللي تردّد وقال «It'll be a lot of hard work» قبل ما يوافق. السؤال على اللي ما كانش متحمّس في الأول، موش على اللي وافق."
+     },
+     {
+      "n": 2,
+      "answer": "Mazin. Labib (the name in the Workbook; Layth in the printed transcript) suggested him because he is good at English and good at telling people what to do.",
+      "why_ar": "ليبت قال لمازن «you're good at English. Why don't you be the editor?». الاسم والصفة في نفس الجملة يدلّوك على الجواب."
+     },
+     {
+      "n": 3,
+      "answer": "Reporters.",
+      "why_ar": "ليبت وأسامة طلبوا يكونو reporters: «But I want to be a reporter» و«Can I be a reporter, too?». كلمة want وCan I تورّي الطلب."
+     },
+     {
+      "n": 4,
+      "answer": "Photographer.",
+      "why_ar": "طارق قال «You have a camera, don't you?» وبعدها «I'm a photographer». الكاميرا هي الدليل، واللي عندو كاميرا يصور."
+     }
+    ],
+    "why_ar": "المطلوب: تسمع وتجاوب بأسئلة قصيرة. الطريقة: نكتبو كلمة ولا جملة قصيرة، موش جملة كاملة، لأن السؤال يقول short answers.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "B",
+    "printed_page": "5",
+    "lesson_code": "1.2",
+    "instruction": "Listen again and underline the strong syllable in these words.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "magazine — magaZINE",
+      "why_ar": "magazine: النبرة على المقطع الأخير ZINE، لأنه مقطع قوي وفيه حرف علة طويل. المقاطع اللي قبلو ضعيفة، فما نضغطوش عليهم."
+     },
+     {
+      "n": 2,
+      "answer": "reporter — rePORter",
+      "why_ar": "rePORter: النبرة على POR، موش على re. الفعل report ينبر على POR، والاسم يبقى نفس النبرة."
+     },
+     {
+      "n": 3,
+      "answer": "interview — INterview",
+      "why_ar": "INterview: النبرة على أول مقطع IN. الأسماء المركّبة من كلمتين تنبر غالباً على الأولى."
+     },
+     {
+      "n": 4,
+      "answer": "photograph — PHOtograph",
+      "why_ar": "PHOtograph: النبرة على أول مقطع. لاحظ إن الكلمة تتقسم PHO-to-graph، والنبرة في الأول."
+     },
+     {
+      "n": 5,
+      "answer": "photographer — phoTOgrapher",
+      "why_ar": "phoTOgrapher: لما زدنا -er النبرة تحرّكت لـTO. نفس الجذر، بس النبرة تبدّلت، ولهذا لازم تسمعها وتحفظها."
+     }
+    ],
+    "why_ar": "المطلوب: تحدّد المقطع القوي في كل كلمة. الطريقة: الكلمة تتقسم مقاطع، والمقطع اللي نضغطو عليه هو القوي.",
+    "audio_needed": true
+   },
+   {
+    "exercise": "C",
+    "printed_page": "5",
+    "lesson_code": "1.2",
+    "instruction": "Make your own suggestions to: 1 go to an Italian restaurant. 2 have an essay about historical places in Libya in the school magazine.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Why don't we go to an Italian restaurant tonight? / Let's go to an Italian restaurant.",
+      "why_ar": "نفس قاعدة الاقتراح: Why don't we + الفعل، ولا Let's + الفعل بلا to. المطلوب اقتراح على المطعم الإيطالي، فتقول: Why don't we go to an Italian restaurant?"
+     },
+     {
+      "n": 2,
+      "answer": "Let's have an essay about historical places in Libya in the school magazine.",
+      "why_ar": "نفس الطريقة: Let's have + الاسم، يعني «خلّينا نديرو مقال على الأماكن التاريخية». جواب الكتاب: Let's have an essay about historical places in Libya."
+     }
+    ],
+    "why_ar": "المطلوب: تدير اقتراحات على المواقف المعطية. القاعدة: Why don't we + الفعل، ولا Let's + الفعل بلا to.",
+    "audio_needed": false
+   }
+  ],
+  "images": [
+   {
+    "id": "prep3-u1-l2-img1",
+    "path": "prep3/u1/images/prep3-u1-l2-img1.jpg",
+    "caption_ar": "صفحة 9 كاملة: كلمات المجلة وتعريفاتها، تمارين A وB وC وD، وصورة الحوار، وصندوق الاقتراح (كتاب الحصة ص9)",
+    "w": 800,
+    "h": 1070,
+    "bytes": 101376
+   },
+   {
+    "id": "prep3-u1-l2-img2",
+    "path": "prep3/u1/images/prep3-u1-l2-img2.jpg",
+    "caption_ar": "تمارين A (سماع) وB (النبرة) وC (اقتراحات) — كتاب الواجب ص5",
+    "w": 800,
+    "h": 638,
+    "bytes": 43861
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "ما فيهوش نص قراءة. الصوت اختياري للحوار، سرعة عادية.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا.",
+   "reading_text": []
+  },
+  "quiz": [
+   {
+    "q_en": "___ we start a magazine?",
+    "options": [
+     "Why don't",
+     "Why not we",
+     "Let's"
+    ],
+    "answer": "Why don't",
+    "why_ar": "الاقتراح: Why don't we + فعل."
+   },
+   {
+    "q_en": "Somebody who edits writing is an ___.",
+    "options": [
+     "editor",
+     "edit",
+     "edition"
+    ],
+    "answer": "editor",
+    "why_ar": "الشخص اللي يدير الخدمة ياخذ -or/-er: editor."
+   },
+   {
+    "q_en": "How many meanings does 'printer' have?",
+    "options": [
+     "one",
+     "two",
+     "three"
+    ],
+    "answer": "two",
+    "why_ar": "شخص يطبع كمهنة، وآلة تطبع."
+   },
+   {
+    "q_en": "The outside of a magazine is the ___.",
+    "options": [
+     "cover",
+     "article",
+     "report"
+    ],
+    "answer": "cover",
+    "why_ar": "الغلاف = cover."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": "مراجعة مودل ثاني (تقرير 1 يناير 2027)",
+   "review_result": "بنود l2 اتصلّحوا كلهم في هذي النسخة",
+   "unverified_items": [
+    "اسم الشخص في كتاب الواجب ص5 «Labib» وفي النص المطبوع Transcripts ص101 «Layth» — ما سمعناش التراك نفسه؛ الأرجح نفس الشخص ونفس الدور.",
+    "أجوبة السماع (CB B وWB A وWB B) متأكدة من النص المطبوع ومفتاح المعلّم، مش من سماع التراك."
+   ],
+   "status_ar": "مصحّح حسب مراجعة 1 يناير 2027 — جاهز لمراجعة ثانية."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain وquiz — صياغة الكاتب.",
+   "الحلول مطابقة على مفتاح كتاب المعلّم (ص21–22) ونص السماع (Transcripts ص101).",
+   "فرق الاسم Labib/Layth مسجّل في meta.unverified_items."
+  ]
+ }
+}

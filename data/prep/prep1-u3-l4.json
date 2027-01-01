@@ -1,0 +1,264 @@
+{
+ "schema_version": "1.0",
+ "sample": false,
+ "note_ar": "أولى إعدادي — الوحدة 3 — الدرس 3.4 (Can I borrow your ruler?). المصدر: كتاب الحصة ص24، وكتاب الواجب ص22. أرقام الصفحات المطبوعة داخل الكتاب. الكتب مرجع فقط ولا تُنشر ولا تُرفع للموقع.",
+ "grade": {
+  "id": "prep1",
+  "title_ar": "أولى إعدادي",
+  "title_en": "Preparatory 1",
+  "school_grade": 7
+ },
+ "unit": {
+  "id": "prep1-u3",
+  "order": 3,
+  "title_en": "Likes and dislikes",
+  "title_ar": "اللي نحبّه واللي ما نحبّوش",
+  "course_book_pages": [
+   21,
+   28
+  ],
+  "workbook_pages": [
+   20,
+   26
+  ]
+ },
+ "lesson": {
+  "id": "prep1-u3-l4",
+  "order": 4,
+  "code": "3.4",
+  "title_en": "Can I borrow your ruler?",
+  "title_ar": "نقدر نستلف مسطرتك؟",
+  "sources": {
+   "course_book": {
+    "book": "English for Libya — Preparatory 1 — Course Book",
+    "printed_page": 24,
+    "pdf_page": 26
+   },
+   "workbook": {
+    "book": "English for Libya — Preparatory 1 — Workbook",
+    "printed_page": 22,
+    "pdf_page": 22
+   },
+   "note_ar": "كتاب الحصة: الصفحة المطبوعة = صفحة PDF ناقص 2. كتاب الواجب: المطبوعة = PDF."
+  },
+  "has_reading_passage": false,
+  "objectives_ar": [
+   "يطلب حاجة بالإنجليزي: Can I borrow …?",
+   "يفهم الرفض ويعرف سببه: No, sorry. / I need it.",
+   "يكمّل حوار بالكلمات المناسبة",
+   "يفرّق بين Can I have (ناخذ) و Can I borrow (نستلف ونرجّع)"
+  ],
+  "vocabulary": [
+   {
+    "en": "borrow",
+    "ar_ly": "يستلف",
+    "ipa": "/ˈbɒrəʊ/",
+    "example": "Can I borrow your ruler?",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "need",
+    "ar_ly": "يحتاج",
+    "ipa": "/niːd/",
+    "example": "Sorry. I need it.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Sorry.",
+    "ar_ly": "سامحني / للأسف",
+    "ipa": "/ˈsɒri/",
+    "example": "No, sorry. It's my brother's.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Here you are.",
+    "ar_ly": "خوذ",
+    "ipa": "/hɪə juː ɑː/",
+    "example": "Yes. Here you are.",
+    "vocabulary_type": "lesson_vocabulary"
+   },
+   {
+    "en": "Why not?",
+    "ar_ly": "علاش لا؟",
+    "ipa": "/waɪ nɒt/",
+    "example": "Oh, why not?",
+    "vocabulary_type": "lesson_vocabulary"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Can I borrow …? — Yes, here you are. / No, sorry.",
+    "explain_ar": "لما تطلب حاجة من صاحبك: Can I borrow your ruler? الجواب: Yes. Here you are. ولا No, sorry. I need it. / It's my brother's. / I only have one."
+   },
+   {
+    "point": "borrow ≠ have",
+    "explain_ar": "Can I borrow = نستلف ونرجّع. Can I have = ناخذ (في الدكان مثلاً). ما نخلطوش بينهم."
+   }
+  ],
+  "explain": [
+   {
+    "en": "Hasan: Can I borrow your ruler, Ali? — Ali: Yes. Here you are. / Khalid: Can I borrow that CD, Naser? — Naser: No, you can't. / Khalid: Oh, why not? / Aisha: Is that a new book, Fatima? — Fatima: Yes, it is. / Aisha: Can I borrow it?",
+    "ar_ly": "حسن: نقدر نستلف مسطرتك يا علي؟ — علي: إي، خوذ. / خالد: نقدر نستلف هذاك السي دي يا ناصر؟ — ناصر: لا، ما تقدرش. / خالد: علاش لا؟ / عايشة: هذا كتاب جديد يا فاطمة؟ — فاطمة: إي. / عايشة: نقدر نستلفه؟",
+    "label_ar": "نص مطبوع في الكتاب"
+   }
+  ],
+  "course_book_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 24,
+    "instruction": "Read the conversations and complete them with 1, 2 or 3.",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "3 — «No, sorry. I only have one.»",
+      "why_ar": "علي عطاه المسطرة، وبعدين طلب منه القلم. عندوش غير قلم واحد، فما يقدرش يعطيه."
+     },
+     {
+      "n": 2,
+      "answer": "2 — «I need it.»",
+      "why_ar": "ناصر قال لا، وخالد سأل علاش. السبب: يحتاجه."
+     },
+     {
+      "n": 3,
+      "answer": "1 — «No, sorry. It's my brother's.»",
+      "why_ar": "الكتاب جديد، بس مش حقها — حق خوها، فما تقدرش تعطيه."
+     }
+    ],
+    "why_ar": "نكمّلو كل حوار بالجواب المناسب (1، 2 ولا 3). علاش؟ لأن كل رفض عندو سبب: I need it (محتاجه)، It's my brother's (حق أخويا)، I only have one (عندي وحدة بس). السبب هو اللي يوصّل للرقم."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 24,
+    "instruction": "Now listen and check.",
+    "answers_ar": "تمرين سماع للتأكيد على حل A. الحل مكتوب فوق من الحوار المطبوع، بس التأكيد النهائي يحتاج الصوت الرسمي (غير متوفر لأولى إعدادي).",
+    "audio_needed": true,
+    "why_ar": "سماع للتأكيد على الحل. علاش ما نأكدوش؟ لأن الصوت هو اللي يقول، وهو مش متوفر."
+   },
+   {
+    "exercise": "C",
+    "printed_page": 24,
+    "instruction": "Practise similar conversations.",
+    "answers_ar": "الصور: قلم ✓، ساعة ✗، بلوزة (sweater) ✓، بسكليت ✗. نموذج: Can I borrow your pen? — Yes, here you are. / Can I borrow your watch? — No, sorry. I need it. / Can I borrow your sweater? — Yes, here you are. / Can I borrow your bike? — No, sorry. It's my brother's.",
+    "audio_needed": false,
+    "why_ar": "نفس قالب الطلب: Can I borrow your…? والجواب Yes, here you are. ولا No, sorry. + السبب. علاش السبب؟ لأن الرفض بلا سبب يزعّل، والإنجليزي دايماً يعطي سبب."
+   }
+  ],
+  "workbook_answers": [
+   {
+    "exercise": "A",
+    "printed_page": 22,
+    "lesson_code": "3.4",
+    "instruction": "Read the conversations and fill the gaps with the words in the box. (can, can't, need, have, borrow, here)",
+    "answers": [
+     {
+      "n": 1,
+      "answer": "Can I have a cake please? — Yes. Here you are."
+     },
+     {
+      "n": 2,
+      "answer": "Can I borrow your book? — Sorry. I need it."
+     },
+     {
+      "n": 3,
+      "answer": "Can I borrow this CD? — No, you can't. It's my sister's."
+     }
+    ],
+    "why_ar": "نختارو الكلمة من الصندوق: can، can't، need. علاش can't في الثالث؟ لأن الجواب No, you can't — والرفض يتبع can't. وعلاش need في الثاني؟ لأن السبب I need it."
+   },
+   {
+    "exercise": "B",
+    "printed_page": 23,
+    "lesson_code": "3.4",
+    "instruction": "Write similar conversations.",
+    "answers_ar": "تمرين كتابة شخصية بأربع صور: كاس ما، قلم، ممحاة (rubber)، مسطرة. نموذج: Can I have a glass of water, please? — Yes. Here you are. / Can I borrow your pen? — Sorry. I need it. / Can I borrow your rubber? — Yes, here you are. / Can I borrow your ruler? — No, sorry. I only have one.",
+    "audio_needed": false,
+    "why_ar": "نكتبو حوارات على أربع صور بنفس القالب: طلب، جواب، سبب. علاش نبدّلو الحوايج؟ لأن الطلب يتكرر كل يوم: قلم، ممحاة، مسطرة، كاس ما."
+   }
+  ],
+  "images": [
+   {
+    "id": "prep1-u3-l4-img1",
+    "path": "prep1/u3/images/prep1-u3-l4-cb-a.jpg",
+    "caption_ar": "تمرين A — ثلاث محادثات ناقصة (كتاب الحصة ص24)",
+    "w": 800,
+    "h": 837,
+    "bytes": 75264
+   },
+   {
+    "id": "prep1-u3-l4-img2",
+    "path": "prep1/u3/images/prep1-u3-l4-cb-c.jpg",
+    "caption_ar": "تمرين C — صور للطلب بالصح والغلط (كتاب الحصة ص24)",
+    "w": 800,
+    "h": 398,
+    "bytes": 32885
+   },
+   {
+    "id": "prep1-u3-l4-img3",
+    "path": "prep1/u3/images/prep1-u3-l4-wb-a1.jpg",
+    "caption_ar": "تمرين A — إكمال المحادثات بالكلمات (كتاب الواجب ص22)",
+    "w": 800,
+    "h": 508,
+    "bytes": 28375
+   },
+   {
+    "id": "prep1-u3-l4-img4",
+    "path": "prep1/u3/images/prep1-u3-l4-wb-b.jpg",
+    "caption_ar": "تمرين B — كتابة محادثات مشابهة (كتاب الواجب ص23)",
+    "w": 800,
+    "h": 1184,
+    "bytes": 28353
+   }
+  ],
+  "reading_audio": {
+   "has_passage": false,
+   "note_ar": "الدرس ما فيهوش نص قراءة طويل. الصوت اختياري: الأرقام والجمل بصوت واضح، سرعة 0.95–1.0.",
+   "method_ar": "mp3 لكل جملة + ملف كامل، ويُشار إليه بـ audio.url في JSON. ما تولّدش توا."
+  },
+  "quiz": [
+   {
+    "q_en": "Can I ___ your ruler? — Yes. Here you are.",
+    "options": [
+     "borrow",
+     "borrowing",
+     "borrowed"
+    ],
+    "answer": "borrow",
+    "why_ar": "بعد Can نستعملو الفعل بلا إضافة: borrow."
+   },
+   {
+    "q_en": "Can I borrow that CD? — No, you ___.",
+    "options": [
+     "can't",
+     "don't",
+     "aren't"
+    ],
+    "answer": "can't",
+    "why_ar": "الرفض: No, you can't."
+   },
+   {
+    "q_en": "Sorry. I ___ it. (محتاجه)",
+    "options": [
+     "need",
+     "borrow",
+     "have"
+    ],
+    "answer": "need",
+    "why_ar": "need = يحتاج."
+   }
+  ],
+  "meta": {
+   "authored_by": "Instinct (مرحلة بناء المنهج)",
+   "reviewed_by": null,
+   "review_result": null,
+   "unverified_items": [
+    "course_book_answers B (Now listen and check) — تمرين سماع بلا صوت رسمي."
+   ],
+   "status_ar": "جاهز للمراجعة بمودل ثاني قبل النشر."
+  },
+  "author_additions_ar": [
+   "objectives_ar وexplain — صياغة الكاتب، مش نص مطبوع في الكتاب.",
+   "course_book_answers/workbook_answers — من قراءة ص24 و22–23 كصور (1 يناير 2027).",
+   "workbook B — تمرين كتابة حرة؛ النموذج للتوضيح بس."
+  ]
+ }
+}

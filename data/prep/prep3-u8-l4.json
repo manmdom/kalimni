@@ -188,16 +188,16 @@
       "n": 1,
       "answer": "Example: My writing is better now. I can write about the past, the present and the future, and I can write more interesting sentences than before.",
       "answer_type": "example",
-      "why_ar": "سؤال شخصي: كتابتك أحسنت ولا لا، وشنو مشاكلك. هذا مثال، والمهم تكون صادق وتعلّل."
+      "why_ar": "سؤال شخصي: هل تحسنت كتابتك وما مشاكلك. وهذا مثال، والمهم أن تكون صادقًا وتعلل."
      },
      {
       "n": 2,
       "answer": "Example: I still find spelling difficult, so I am learning ten new words a week with my friend. We test each other on Monday and Wednesday.",
       "answer_type": "example",
-      "why_ar": "مثال على المشاكل والحلول: الإملاء صعيب، فبدا يتعلّم عشر كلمات في الأسبوع مع صاحبو."
+      "why_ar": "مثال على المشاكل والحلول: الإملاء صعب، فبدأ يتعلم عشر كلمات في الأسبوع مع زميله."
      }
     ],
-    "why_ar": "المطلوب: تجاوب على سؤالين على كتابتك. الطريقة: تكون صادق وتعلّل، وهذا مثال.",
+    "why_ar": "المطلوب: تجيب عن سؤالين عن كتابتك. والطريقة: تكون صادقًا وتعلل، وهذا مثال.",
     "instruction_ar": "أجب عن هذه الأسئلة: هل كتابتك أفضل الآن مما كانت في بداية السنة؟ هل عندك مشكلات؟ وإن كانت، فماذا تفعل حيالها؟"
    },
    {
@@ -219,15 +219,15 @@
      {
       "n": 3,
       "answer": "Example: Commas: in a list, like maths, English and Arabic, and after said when we write speech.",
-      "why_ar": "الفاصلة تجي في القائمة (maths, English and Arabic)، وبعد said في الكلام المنقول."
+      "why_ar": "الفاصلة تأتي في القائمة (maths, English and Arabic)، وبعد said في الكلام المنقول."
      },
      {
       "n": 4,
       "answer": "Example: Ask yourself: Am I writing about the present, the past or the future? Then check the tense words: yesterday, last week, tomorrow, now.",
-      "why_ar": "تلميح 3: نسألو روحنا على الزمن (present, past, future) ونشوفو كلمات Yesterday وTomorrow."
+      "why_ar": "تلميح 3: نسأل أنفسنا عن الزمن (present أو past أو future) وننظر إلى كلمات Yesterday وTomorrow."
      }
     ],
-    "why_ar": "المطلوب: تقرا تلميحات تحسين الكتابة وتجاوب. الطريقة: كل تلميح يعطي قاعدة (إملاء، ترقيم، قواعد، ربط، صفات).",
+    "why_ar": "المطلوب: تقرأ تلميحات تحسين الكتابة وتجيب. والطريقة: كل تلميح يعطي قاعدة (إملاء وترقيم وقواعد وربط وصفات).",
     "instruction_ar": "اقرأ نصائح تحسين الكتابة من مجلة مدرستك، ثم أجب عن الأسئلة."
    },
    {
@@ -239,10 +239,10 @@
      {
       "n": 1,
       "answer": "'You've done well in maths, English and Arabic,' my mother said.",
-      "why_ar": "الجملة الصح: 'You've done well in maths, English and Arabic,' my mother said. حرف كبير في You've، شرطة عليا، فاصلة قبل التنصيص، وحروف كبيرة في English وArabic."
+      "why_ar": "الجملة الصحيحة: 'You've done well in maths, English and Arabic,' my mother said. وفيها حرف كبير في You've وشرطة عليا وفاصلة قبل التنصيص وحروف كبيرة في English وArabic."
      }
     ],
-    "why_ar": "المطلوب: تصحّح جملة بلا ترقيم. القاعدة: حرف كبير، شرطة عليا، فاصلة قبل التنصيص، وحروف كبيرة في الأسماء.",
+    "why_ar": "المطلوب: تصحح جملة بلا ترقيم. والقاعدة: حرف كبير وشرطة عليا وفاصلة قبل التنصيص وحروف كبيرة في الأسماء.",
     "instruction_ar": "اكتب هذه الجملة كتابة صحيحة: youve done well in maths english and arabic my mother said"
    },
    {
@@ -254,20 +254,20 @@
      {
       "n": 1,
       "answer": "Ameen was very sad when his grandfather died.",
-      "why_ar": "when للوقت: الأب حزين وقت ما مات جدّو. والكتاب يقبل because حتى."
+      "why_ar": "when للوقت: الأب حزين وقت ما مات جده. والكتاب يقبل because أيضًا."
      },
      {
       "n": 2,
       "answer": "Hanan enjoys her job because she meets a lot of different people.",
-      "why_ar": "because للسبب: هنان تحب خدمتها لأنها تقابل ناس مختلفين."
+      "why_ar": "because للسبب: هنان تحب عملها لأنها تقابل ناسًا مختلفين."
      },
      {
       "n": 3,
       "answer": "Marwa is very good at English, but she isn't good at maths.",
-      "why_ar": "but للتناقض: شاطرة في الإنجليزي، بس موش في الرياضيات."
+      "why_ar": "but للتناقض: جيدة في الإنجليزية، لكنها ليست كذلك في الرياضيات."
      }
     ],
-    "why_ar": "المطلوب: تربط جملتين. القاعدة: when للوقت، because للسبب، but للتناقض.",
+    "why_ar": "المطلوب: تربط جملتين. والقاعدة: when للوقت، وbecause للسبب، وbut للتناقض.",
     "instruction_ar": "اربط هذه الجمل."
    },
    {
@@ -280,16 +280,16 @@
       "n": 1,
       "answer": "Example: interesting book, lovely place, exciting match, beautiful garden, delicious food.",
       "answer_type": "example",
-      "why_ar": "أمثلة على الصفات مع الأسماء: interesting book، lovely place، exciting match، beautiful garden، delicious food."
+      "why_ar": "أمثلة على الصفات مع الأسماء: interesting book وlovely place وexciting match وbeautiful garden وdelicious food."
      },
      {
       "n": 2,
       "answer": "Example: boring film, friendly neighbour, polite waiter, funny story, noisy street, quiet room, popular singer.",
       "answer_type": "example",
-      "why_ar": "تكملة: boring film، friendly neighbour، polite waiter، funny story، noisy street، quiet room، popular singer."
+      "why_ar": "تكملة: boring film وfriendly neighbour وpolite waiter وfunny story وnoisy street وquiet room وpopular singer."
      }
     ],
-    "why_ar": "المطلوب: تختار أسماء تمشي مع الصفات. الطريقة: interesting book، lovely place، والصفة تجي قبل الاسم.",
+    "why_ar": "المطلوب: تختار أسماء تناسب الصفات. والطريقة: interesting book وlovely place، والصفة تأتي قبل الاسم.",
     "instruction_ar": "فكّر في أسماء يمكن استعمالها مع هذه الصفات."
    },
    {
@@ -302,16 +302,16 @@
       "n": 1,
       "answer": "Example: shout loudly, cry sadly, run quickly, laugh happily.",
       "answer_type": "example",
-      "why_ar": "أمثلة على الظروف مع الأفعال: shout loudly، cry sadly، run quickly، laugh happily."
+      "why_ar": "أمثلة على الظروف مع الأفعال: shout loudly وcry sadly وrun quickly وlaugh happily."
      },
      {
       "n": 2,
       "answer": "Example: listen carefully, write neatly, swim fast.",
       "answer_type": "example",
-      "why_ar": "تكملة: listen carefully، write neatly، swim fast. الظرف يقول كيفاش صار الفعل."
+      "why_ar": "تكملة: listen carefully وwrite neatly وswim fast. والظرف يقول كيف حدث الفعل."
      }
     ],
-    "why_ar": "المطلوب: تختار ظروف تمشي مع الأفعال. الطريقة: shout loudly، cry sadly، والظرف يوصّف الفعل.",
+    "why_ar": "المطلوب: تختار ظروفًا تناسب الأفعال. والطريقة: shout loudly وcry sadly، والظرف يوصف الفعل.",
     "instruction_ar": "فكّر في ظروف يمكن استعمالها مع هذه الأفعال."
    },
    {
@@ -323,10 +323,10 @@
      {
       "n": 1,
       "answer": "See Workbook pages 91 and 92, Exercise A.",
-      "why_ar": "هذا التمرين يقولك كمّل في الواجب ص91 و92. الحل كامل تحت في تبويب الواجب."
+      "why_ar": "هذا التمرين يقول أكمل في الواجب صفحتي 91 و92. والحل كامل تحت في تبويب الواجب."
      }
     ],
-    "why_ar": "التمرين يحوّل للواجب ص91 و92.",
+    "why_ar": "التمرين يحيل إلى الواجب صفحتي 91 و92.",
     "instruction_ar": "الآن حلّ التمرين A في الصفحتين 91 و92 من كتاب الواجب."
    }
   ],
@@ -341,22 +341,22 @@
       "n": 1,
       "answer": "The best day of my life was my birthday last year.",
       "answer_type": "example",
-      "why_ar": "الجملة المفتاحية مثال: «The best day of my life was my birthday last year». تنكتب في الصندوق الوسط."
+      "why_ar": "الجملة المفتاحية مثال: «The best day of my life was my birthday last year». وتُكتب في الصندوق الأوسط."
      },
      {
       "n": 2,
       "answer": "Example notes: my parents gave me a new bike; I went to the sea with my friend Tareq; we had races; we went to my favourite restaurant with all my family; I felt so happy.",
       "answer_type": "example",
-      "why_ar": "الملاحظات في الصناديق: شنو صار، مع شكون، وكيفاش حسّيت. كل صندوق فكرة."
+      "why_ar": "الملاحظات في الصناديق: ما حدث ومع من وكيف شعرت. وكل صندوق فكرة."
      },
      {
       "n": 3,
       "answer": "Example: The best day of my life was my birthday last year. My parents gave me a beautiful new bike. It was a complete surprise! I took it to the seafront with my best friend Tareq. We had races and we rode very fast. It was so exciting! Then I went to my favourite restaurant with my parents, my sister, my grandparents and all my friends. They gave me more presents and we had a delicious meal. I felt so happy. It was a very special day.",
       "answer_type": "example",
-      "why_ar": "الفقرة النموذج: جملة مفتاحية، بعدها الأحداث بالترتيب، وبعدها الإحساس (It was so exciting!). حوالي 80 كلمة."
+      "why_ar": "الفقرة النموذج: جملة مفتاحية ثم الأحداث بالترتيب ثم الشعور (It was so exciting!). وحوالي 80 كلمة."
      }
     ],
-    "why_ar": "المطلوب: تكتب فقرة 80 كلمة. الطريقة: جملة مفتاحية، ملاحظات، مسوّدة، تصحيح، وبعدها النسخة النهائية.",
+    "why_ar": "المطلوب: تكتب فقرة من 80 كلمة. والطريقة: جملة مفتاحية ثم ملاحظات ثم مسودة ثم تصحيح ثم النسخة النهائية.",
     "instruction_ar": "اكتب فقرة من نحو 80 كلمة عن «أفضل يوم في حياتي»."
    }
   ],
@@ -400,7 +400,7 @@
      "'You've done well in maths English and Arabic' my mother said."
     ],
     "answer": "'You've done well in maths, English and Arabic,' my mother said.",
-    "why_ar": "شرطة عليا في You've، فاصلة قبل التنصيص، وحروف كبيرة في English و Arabic. (كتاب المعلّم ص159)",
+    "why_ar": "شرطة عليا في You've، وفاصلة قبل التنصيص، وحروف كبيرة في English وArabic، كما في كتاب المعلم صفحة 159.",
     "q_ar": "أي جملة علامات ترقيمها صحيحة؟"
    },
    {
@@ -411,7 +411,7 @@
      "so"
     ],
     "answer": "because",
-    "why_ar": "السبب بـ because. (ص159)",
+    "why_ar": "السبب بـbecause، صفحة 159.",
     "q_ar": "اختر أفضل كلمة ربط: Hanan enjoys her job ___ she meets a lot of different people."
    },
    {
@@ -422,7 +422,7 @@
      "quiet"
     ],
     "answer": "loudly",
-    "why_ar": "الظرف يوصّف الفعل: shout loudly. lovely و quiet صفات. (ص159)",
+    "why_ar": "الظرف يوصف الفعل: shout loudly. وlovely وquiet صفتان، كما في صفحة 159.",
     "q_ar": "اختر أفضل ظرف للفعل shout."
    },
    {
@@ -433,7 +433,7 @@
      "Only the last word in a sentence starts with a capital letter."
     ],
     "answer": "Names of people and places start with a capital letter.",
-    "why_ar": "تلميح 2 في كتاب الحصة ص99: الحرف الكبير في أول الجملة وفي الأسماء.",
+    "why_ar": "تلميح 2 في كتاب الحصة صفحة 99: الحرف الكبير في أول الجملة وفي الأسماء.",
     "q_ar": "أي جملة عن الحروف الكبيرة صحيحة؟"
    }
   ],

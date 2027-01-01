@@ -150,7 +150,8 @@
      }
     ],
     "why_ar": "أين نشتري هذه الأشياء؟ الأوشحة في متجر الملابس، وعصير الليمون في المقهى. ولماذا؟ لأن كل شيء يُباع في مكانه، وهذا ما يفرق بين المتاجر.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "من أين يمكنك شراء هذه الأشياء؟"
    },
    {
     "exercise": "B",
@@ -184,7 +185,8 @@
      }
     ],
     "why_ar": "نطابق الجمل بالصور: المقهى والمدرسة والبيت ومتجر الأحذية والسوق. ولماذا؟ لأن كل جملة تذكر مكانًا، والصورة هي الدليل.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اربط الجمل بالصور الصحيحة."
    },
    {
     "exercise": "C",
@@ -192,7 +194,8 @@
     "instruction": "Ask and answer questions about yourselves. Where were you yesterday at 4 o'clock?",
     "answers_ar": "أسئلة شخصية. نموذج: Where were you yesterday at four o'clock? — I was at home. / I was at school. / I was in the café.",
     "audio_needed": false,
-    "why_ar": "was وwere للماضي: «Where were you yesterday at 4 o'clock? — I was at home». ولماذا was مع I؟ لأن I تأخذ was، وyou وwe وthey يأخذن were، وهذا فرق مهم."
+    "why_ar": "was وwere للماضي: «Where were you yesterday at 4 o'clock? — I was at home». ولماذا was مع I؟ لأن I تأخذ was، وyou وwe وthey يأخذن were، وهذا فرق مهم.",
+    "instruction_ar": "اسأل وأجب عن أسئلة عن أنفسكم: Where were you yesterday at 4 o'clock؟"
    }
   ],
   "workbook_answers": [
@@ -202,7 +205,8 @@
     "lesson_code": "5.6",
     "instruction": "Fill in the tables. (Where / was / I / yesterday? + was–were)",
     "answers_ar": "جدول was/were: I was، you were، he was، she was، it was، we were، they were. والسؤال: Where was I? / Where were you? / Where was he? …",
-    "why_ar": "جدول was وwere: I was وyou were وhe was وshe was وit was وwe were وthey were. ولماذا was مرة وwere مرة؟ لأن was للمفرد (I وhe وshe وit)، وwere للجمع ولـyou."
+    "why_ar": "جدول was وwere: I was وyou were وhe was وshe was وit was وwe were وthey were. ولماذا was مرة وwere مرة؟ لأن was للمفرد (I وhe وshe وit)، وwere للجمع ولـyou.",
+    "instruction_ar": "أكمل الجداول. (Where / was / I / yesterday؟ + was–were)"
    },
    {
     "exercise": "B",
@@ -226,7 +230,8 @@
       "why_ar": "Mum مفردة فتأخذ was. والصورة الثالثة بيت صغير أبيض ببابين، وهو البيت."
      }
     ],
-    "why_ar": "نكتب جملًا بالماضي: «Aisha was at the supermarket». ولماذا was مرة وwere مرة؟ لأن Aisha مفردة، وthe boys جمع فيأخذ were."
+    "why_ar": "نكتب جملًا بالماضي: «Aisha was at the supermarket». ولماذا was مرة وwere مرة؟ لأن Aisha مفردة، وthe boys جمع فيأخذ were.",
+    "instruction_ar": "اكتب جملًا: Where were they yesterday؟"
    }
   ],
   "images": [
@@ -285,7 +290,8 @@
      "am"
     ],
     "answer": "was",
-    "why_ar": "I تأخذ was."
+    "why_ar": "I تأخذ was.",
+    "q_ar": "أنا ___ في المدرسة أمس."
    },
    {
     "q_en": "They ___ at the beach yesterday.",
@@ -295,7 +301,8 @@
      "is"
     ],
     "answer": "were",
-    "why_ar": "They تأخذ were."
+    "why_ar": "They تأخذ were.",
+    "q_ar": "هم ___ على الشاطئ أمس."
    },
    {
     "q_en": "Where ___ you yesterday?",
@@ -305,7 +312,8 @@
      "are"
     ],
     "answer": "were",
-    "why_ar": "you تأخذ were."
+    "why_ar": "you تأخذ were.",
+    "q_ar": "أين ___ أنت أمس؟"
    },
    {
     "q_en": "half past five =",
@@ -315,7 +323,8 @@
      "4:45"
     ],
     "answer": "5:30",
-    "why_ar": "half past تعني «والنصف»."
+    "why_ar": "half past تعني «والنصف».",
+    "q_ar": "half past five ="
    }
   ],
   "meta": {

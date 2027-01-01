@@ -150,7 +150,8 @@
     "instruction": "Say the words. Practise the pronunciation.",
     "answers_ar": "ست صور مع الأسماء: A علياء تسوق عربية، B خالد يستقل الحافلة، C سميرة تمشي للمدرسة، D حسن يركب الدرّاجة، E ليلى في التاكسي، F عمر يجري للمدرسة. الطالب ينطق: car, bus, walk, bike/cycle, taxi, run.",
     "audio_needed": true,
-    "why_ar": "أسماء المواصلات: car وbus وwalk وbike وtaxi وrun. ولماذا walk وrun بدون by؟ لأن by تأتي مع المركبة، والمشي والجري حركة بالقدمين، فنقول I walk لا by walk."
+    "why_ar": "أسماء المواصلات: car وbus وwalk وbike وtaxi وrun. ولماذا walk وrun بدون by؟ لأن by تأتي مع المركبة، والمشي والجري حركة بالقدمين، فنقول I walk لا by walk.",
+    "instruction_ar": "قل الكلمات وتدرّب على النطق."
    },
    {
     "exercise": "B",
@@ -188,7 +189,8 @@
       "why_ar": "عمر يجري وحقيبته على ظهره، أي runs to school."
      }
     ],
-    "why_ar": "نطابق كل جملة بصورتها: علياء by car، وخالد by bus، وسميرة walk. ولماذا بالاسم؟ لأن كل صورة لها اسم، والجملة تذكر الاسم والمواصلة."
+    "why_ar": "نطابق كل جملة بصورتها: علياء by car، وخالد by bus، وسميرة walk. ولماذا بالاسم؟ لأن كل صورة لها اسم، والجملة تذكر الاسم والمواصلة.",
+    "instruction_ar": "اقرأ واربط الجمل بالصور."
    },
    {
     "exercise": "C",
@@ -196,7 +198,8 @@
     "instruction": "Ask and answer questions about travel. How do you travel to school / the mosque / the mall?",
     "answers_ar": "حوار حر. نماذج: How do you travel to school? — I walk to school. / How do you travel to the mosque? — I go by car. / How do you travel to the mall? — I go by bus.",
     "why_ar": "السؤال How do you travel to…؟ والجواب I walk أو I go by bus. ولماذا؟ لأن السؤال عن الطريقة، والجواب يجب أن يذكر الطريقة لا المكان فقط.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اسأل وأجب عن أسئلة حول التنقّل: How do you travel to school / the mosque / the mall؟"
    }
   ],
   "workbook_answers": [
@@ -232,7 +235,8 @@
       "why_ar": "b ثم oa ثم t، والصورة C وفيها قارب في الماء."
      }
     ],
-    "why_ar": "نكمل الحروف ونصل الكلمة بالصورة: taxi وbus وcar وbike وboat. ولماذا boat مختلفة؟ لأنها مواصلة في الماء والباقي على الطريق، وهذا يفرق في المعنى."
+    "why_ar": "نكمل الحروف ونصل الكلمة بالصورة: taxi وbus وcar وbike وboat. ولماذا boat مختلفة؟ لأنها مواصلة في الماء والباقي على الطريق، وهذا يفرق في المعنى.",
+    "instruction_ar": "اكتب الحروف المتحركة واربط الكلمات بالصور."
    },
    {
     "exercise": "B",
@@ -261,7 +265,8 @@
       "why_ar": "I ثم walk or run ثم to school."
      }
     ],
-    "why_ar": "نرتب الكلمات لنصنع جملة: «He goes to the bank by car». ولماذا هذا الترتيب؟ لأن الإنجليزية تبدأ بالفاعل ثم الفعل ثم المكان ثم الطريقة (by car)."
+    "why_ar": "نرتب الكلمات لنصنع جملة: «He goes to the bank by car». ولماذا هذا الترتيب؟ لأن الإنجليزية تبدأ بالفاعل ثم الفعل ثم المكان ثم الطريقة (by car).",
+    "instruction_ar": "رتّب الكلمات ترتيبًا صحيحًا لتكوين جمل."
    },
    {
     "exercise": "C",
@@ -270,7 +275,8 @@
     "instruction": "Write a sentence. How do you travel to school?",
     "answers_ar": "تمرين حر. نموذج: I walk to school. / I go to school by bus. / I go to school by car with my father.",
     "audio_needed": false,
-    "why_ar": "نكتب جملة عن طريقتنا إلى المدرسة: «I walk to school». ولماذا بدون by؟ لأن by للمركبة، والمشي لا يأخذ by."
+    "why_ar": "نكتب جملة عن طريقتنا إلى المدرسة: «I walk to school». ولماذا بدون by؟ لأن by للمركبة، والمشي لا يأخذ by.",
+    "instruction_ar": "اكتب جملة: How do you travel to school؟"
    }
   ],
   "images": [
@@ -329,7 +335,8 @@
      "in"
     ],
     "answer": "by",
-    "why_ar": "الوسيلة تأخذ by كما في by car."
+    "why_ar": "الوسيلة تأخذ by كما في by car.",
+    "q_ar": "هي تذهب إلى العمل ___ السيارة."
    },
    {
     "q_en": "He ___ to school every day. (على ساقيه)",
@@ -339,7 +346,8 @@
      "walk"
     ],
     "answer": "walks",
-    "why_ar": "مع he يأخذ الفعل s، فتصير walks."
+    "why_ar": "مع he يأخذ الفعل s، فتصير walks.",
+    "q_ar": "هو ___ إلى المدرسة كل يوم. (على ساقيه)"
    },
    {
     "q_en": "How do you travel to the mall? — I go ___ bus.",
@@ -349,7 +357,8 @@
      "on"
     ],
     "answer": "by",
-    "why_ar": "بالحافلة تعني by bus."
+    "why_ar": "بالحافلة تعني by bus.",
+    "q_ar": "كيف تسافر إلى المركز التجاري؟ — أذهب ___ الحافلة."
    },
    {
     "q_en": "He is ___ late. (دايماً)",
@@ -359,7 +368,8 @@
      "never"
     ],
     "answer": "always",
-    "why_ar": "always تعني «دائمًا»."
+    "why_ar": "always تعني «دائمًا».",
+    "q_ar": "هو ___ متأخر. (دايماً)"
    }
   ],
   "meta": {

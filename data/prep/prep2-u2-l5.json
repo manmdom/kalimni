@@ -166,7 +166,8 @@
     "instruction": "Look at the pictures and name the places.",
     "answers_ar": "1 mountains / 2 a city / 3 a town / 4 a river / 5 a village / 6 an island / 7 a lake / 8 the coast.",
     "verify_note_ar": "الأجوبة من كتاب المعلم ص44.",
-    "why_ar": "أسماء الأماكن من الصورة: city كبيرة، وtown أصغر، وvillage صغيرة، وisland أرض في البحر، وcoast حيث يلتصق البحر بالبر."
+    "why_ar": "أسماء الأماكن من الصورة: city كبيرة، وtown أصغر، وvillage صغيرة، وisland أرض في البحر، وcoast حيث يلتصق البحر بالبر.",
+    "instruction_ar": "انظر إلى الصور وسمِّ الأماكن."
    },
    {
     "exercise": "B",
@@ -175,7 +176,8 @@
     "instruction": "Listen and repeat.",
     "answers_ar": "نص المقطع 19: I live in a town. / I live in a village. / I live in a city. / I live in the mountains. / I live on a river. / I live on a lake. / I live on an island. / I live on the coast.",
     "verify_note_ar": "نص المقطع 19 من كتاب المعلم ص45. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
-    "why_ar": "القاعدة: in مع town وvillage وcity والجبال، وon مع river وlake وisland وcoast. وكل كلمة تُحفظ مع حرفها."
+    "why_ar": "القاعدة: in مع town وvillage وcity والجبال، وon مع river وlake وisland وcoast. وكل كلمة تُحفظ مع حرفها.",
+    "instruction_ar": "استمع وكرّر."
    },
    {
     "exercise": "C",
@@ -183,7 +185,8 @@
     "audio_needed": false,
     "instruction": "Ask and answer about what you will be doing in the holidays.",
     "answers_ar": "نشاط كلام. النموذج: Will you be staying on an island in the holidays? — No, I will be visiting my friends in a village. وكل طالب يسأل صاحبه ويجاوب بـ will be + -ing.",
-    "why_ar": "تسأل عن العطلة بـwill be ثم ing كما في «Will you be staying…؟» والجواب بالصيغة نفسها. وهي القاعدة نفسها التي في درس 2.4."
+    "why_ar": "تسأل عن العطلة بـwill be ثم ing كما في «Will you be staying…؟» والجواب بالصيغة نفسها. وهي القاعدة نفسها التي في درس 2.4.",
+    "instruction_ar": "اسأل وأجب عمّا ستفعله في العطلة."
    },
    {
     "exercise": "D",
@@ -192,7 +195,8 @@
     "instruction": "Now do Exercises A and B on page 21 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين A و B محلولين تحت في workbook_answers على صفحة 21.",
     "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
-    "why_ar": "إحالة: التمرينان A وB صفحة 21 محلولان تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمرينان A وB صفحة 21 محلولان تحت في تبويب الواجب.",
+    "instruction_ar": "الآن حلّ التمرينين A وB في صفحة 21 من كتاب الواجب."
    }
   ],
   "workbook_answers": [
@@ -235,7 +239,8 @@
       "why_ar": "take تصير taking."
      }
     ],
-    "verify_note_ar": "الأجوبة من كتاب المعلم ص45."
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص45.",
+    "instruction_ar": "أكمل الجمل (بالمستقبل المستمر) مستعملًا الكلمات بين القوسين."
    },
    {
     "exercise": "B",
@@ -266,7 +271,8 @@
       "why_ar": "تاريخ بالكلمات لا بالأرقام."
      }
     ],
-    "verify_note_ar": "الأجوبة شخصية (كتاب المعلم ص45 يقول Students' own answers)؛ النماذج على شكل الصفحة."
+    "verify_note_ar": "الأجوبة شخصية (كتاب المعلم ص45 يقول Students' own answers)؛ النماذج على شكل الصفحة.",
+    "instruction_ar": "أكمل الجمل بمعلومات صحيحة عن نفسك. (Next year, I ___ years old. / I ___ in grade ___. / My friend's birthday is on ___. / My birthday is on ___. )"
    }
   ],
   "images": [
@@ -293,7 +299,8 @@
      "at"
     ],
     "answer": "on",
-    "why_ar": "الجزيرة كأنها سطح، فنجيب on."
+    "why_ar": "الجزيرة كأنها سطح، فنجيب on.",
+    "q_ar": "أنا أسكن ___ جزيرة."
    },
    {
     "q_en": "I will be ___ in the mountains in the holidays.",
@@ -303,7 +310,8 @@
      "walked"
     ],
     "answer": "walking",
-    "why_ar": "بعد will be يأخذ الفعل صيغة ing."
+    "why_ar": "بعد will be يأخذ الفعل صيغة ing.",
+    "q_ar": "سأكون ___ في الجبال في العطلة."
    },
    {
     "q_en": "Which place is bigger: a city or a village?",
@@ -313,7 +321,8 @@
      "the same"
     ],
     "answer": "a city",
-    "why_ar": "city مدينة كبيرة، وvillage قرية صغيرة."
+    "why_ar": "city مدينة كبيرة، وvillage قرية صغيرة.",
+    "q_ar": "أي مكان أكبر: المدينة أم القرية؟"
    }
   ],
   "meta": {

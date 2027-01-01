@@ -214,7 +214,8 @@
     "answers_ar": "التواريخ التي قيلت: 6th May · the first of May · the twenty fifth of May · the thirtieth of May. فندوّرو في تقويم مايو على 1 و 6 و 25 و 30.",
     "why_ar": "التواريخ التي قيلت: 6th May وthe first of May وthe twenty fifth of May وthe thirtieth of May. ولماذا نبحث في التقويم؟ لأن التقويم يبين كل رقم في خانته.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحل مبني على الجمل المطبوعة في نفس الصفحة، لا تخمين فيه."
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحل مبني على الجمل المطبوعة في نفس الصفحة، لا تخمين فيه.",
+    "instruction_ar": "استمع وحدّد التواريخ، وضع دائرة حول التواريخ في التقويم."
    },
    {
     "exercise": "B",
@@ -222,7 +223,8 @@
     "instruction": "Say these dates.",
     "answers_ar": "the third of May · the twenty-fourth of May · the nineteenth of May · the thirty-first of May.",
     "why_ar": "التاريخ يُقرأ: the ثم العدد الترتيبي ثم of ثم الشهر، كما في the third of May. ولماذا الترتيبي؟ لأن اليوم رقم في الشهر لا عدد معدود، فنقول third لا three.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "قل هذه التواريخ."
    },
    {
     "exercise": "C",
@@ -230,7 +232,8 @@
     "instruction": "Look at the calendar. Ask and answer questions.",
     "answers_ar": "حسب تقويم الكتاب: 1 مايو = Monday · 5 مايو = Friday · 6 مايو = Saturday · 19 مايو = Friday · 25 مايو = Thursday · 30 مايو = Tuesday · 31 مايو = Wednesday. مثال السؤال والجواب: What day is the fifth of May? — It's a Friday.",
     "why_ar": "السؤال: «What day is the fifth of May? — It's a Friday». ولماذا نرجع إلى التقويم؟ لأن اليوم مرتبط بالتاريخ، والتقويم هو الذي يذكره.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر إلى التقويم واسأل وأجب عن أسئلة."
    },
    {
     "exercise": "D",
@@ -238,7 +241,8 @@
     "instruction": "What is the date today?",
     "answers_ar": "جواب حرّ: It's the first of January. (الطالب يقول تاريخ اليوم الذي هو فيه.)",
     "why_ar": "تاريخ اليوم يتغير كل يوم، فالجواب من التقويم لا من الكتاب: «It's the first of January». ولماذا؟ لأن السؤال عن اليوم الذي أنت فيه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ما تاريخ اليوم؟"
    }
   ],
   "workbook_answers": [
@@ -249,7 +253,8 @@
     "instruction": "Match the numbers and the words.",
     "answers_ar": "1st – first · 2nd – second · 3rd – third · 4th – fourth · 5th – fifth · 6th – sixth · 7th – seventh · 8th – eighth · 9th – ninth · 10th – tenth · 11th – eleventh · 12th – twelfth.",
     "why_ar": "نصل الرقم بالكلمة: 1st مع first، و2nd مع second، و3rd مع third. ولماذا هذه مختلفة؟ لأن الأعداد الترتيبية الأولى شاذة، والباقي يأخذ th.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اربط الأرقام بالكلمات."
    },
    {
     "exercise": "B",
@@ -258,7 +263,8 @@
     "instruction": "Say these numbers.",
     "answers_ar": "15th – fifteenth · 20th – twentieth · 30th – thirtieth (مكتوبة في الكتاب كنموذج).",
     "why_ar": "15th هي fifteenth، و20th هي twentieth، و30th هي thirtieth. ولماذا twentieth فيها i؟ لأن twenty تتحول إلى twentieth قبل th.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "قل هذه الأرقام."
    },
    {
     "exercise": "C",
@@ -267,7 +273,8 @@
     "instruction": "Write the dates in words.",
     "answers_ar": "20th May → the twentieth of May (نموذج في الكتاب) · 30th July → the thirtieth of July · 24th September → the twenty-fourth of September · 22nd August → the twenty-second of August · 19th February → the nineteenth of February · 27th March → the twenty-seventh of March.",
     "why_ar": "نكتب التاريخ بالكلمات: 20th May تصير the twentieth of May. ولماذا the وof؟ لأن هذا هو ترتيب التاريخ في الإنجليزية.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب التواريخ بالكلمات."
    }
   ],
   "images": [
@@ -326,7 +333,8 @@
      "at"
     ],
     "answer": "on",
-    "why_ar": "قبل اليوم نستعمل on كما في on Monday."
+    "why_ar": "قبل اليوم نستعمل on كما في on Monday.",
+    "q_ar": "1 مايو ___ الاثنين."
    },
    {
     "q_en": "12 → the ___ of May",
@@ -336,7 +344,8 @@
      "twelfthth"
     ],
     "answer": "twelfth",
-    "why_ar": "twelve تصير twelfth، فنبدل ve بـf."
+    "why_ar": "twelve تصير twelfth، فنبدل ve بـf.",
+    "q_ar": "12 → ___ مايو"
    },
    {
     "q_en": "20th = the ___",
@@ -346,7 +355,8 @@
      "twentith"
     ],
     "answer": "twentieth",
-    "why_ar": "العشرات تأخذ ieth كما في twentieth."
+    "why_ar": "العشرات تأخذ ieth كما في twentieth.",
+    "q_ar": "20th = ___"
    },
    {
     "q_en": "It's my birthday ___ 6th May.",
@@ -356,7 +366,8 @@
      "at"
     ],
     "answer": "on",
-    "why_ar": "قبل التاريخ نستعمل on."
+    "why_ar": "قبل التاريخ نستعمل on.",
+    "q_ar": "عيد ميلادي ___ 6 مايو."
    }
   ],
   "meta": {

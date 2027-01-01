@@ -116,7 +116,8 @@
     "instruction": "Listen and follow the conversation.",
     "answers_ar": "الحوار كامل: What do you want to do today, Ali? / I don't know. / Do you want to go to the beach? / No, it's too cold. Let's go to the park. / That's a good idea. — علي رفض البحر لأنه بارد، واقترح الحديقة.",
     "audio_needed": true,
-    "why_ar": "السؤال: Do you want to ثم الفعل، والجواب No, it's too cold، والاقتراح Let's ثم الفعل. ولماذا to بعد want؟ لأن want تأخذ to دائمًا. ولماذا let's بدون to؟ لأنها اقتراح مباشر."
+    "why_ar": "السؤال: Do you want to ثم الفعل، والجواب No, it's too cold، والاقتراح Let's ثم الفعل. ولماذا to بعد want؟ لأن want تأخذ to دائمًا. ولماذا let's بدون to؟ لأنها اقتراح مباشر.",
+    "instruction_ar": "استمع وتابع المحادثة."
    },
    {
     "exercise": "B",
@@ -124,7 +125,8 @@
     "instruction": "Make conversations.",
     "answers_ar": "الصندوق: Ask: Do you want to …? Answer: No, it's too cold. / It's too hot. / I don't like … / I can't … Suggest: Let's … — والصور: تنس الطاولة، الرسم، ألعاب الكمبيوتر، التسوّق، الكرة، الكيك. نماذج: Do you want to play table tennis? — No, it's too hot. Let's go shopping. / Do you want to make a cake? — No, I can't cook. Let's play computer games.",
     "audio_needed": false,
-    "why_ar": "نبدل الفكرة والسبب: too hot وtoo cold وI can't، ثم نقترح بديلًا بـLet's. ولماذا نقترح بديلًا؟ لأن الرفض بدون اقتراح يوقف الحوار."
+    "why_ar": "نبدل الفكرة والسبب: too hot وtoo cold وI can't، ثم نقترح بديلًا بـLet's. ولماذا نقترح بديلًا؟ لأن الرفض بدون اقتراح يوقف الحوار.",
+    "instruction_ar": "كوّن محادثات."
    }
   ],
   "workbook_answers": [
@@ -135,7 +137,8 @@
     "instruction": "Read the sentences. Then listen and circle true (T) or false (F).",
     "answers_ar": "خمس جمل: 1 Salwa wants to go to the beach. 2 Aisha wants to go to the beach. 3 Salwa doesn't want to make a cake. 4 Aisha can't cook. 5 Aisha likes shopping. — كلها T/F والتمرين سماع: لا يُحلّ بدون الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
-    "why_ar": "تمرين سماع: نسمع الجمل ونعلّم T أو F. ولماذا لا نجيب؟ لأن الحكم على الجملة يأتي من الصوت، وهو غير متوفر."
+    "why_ar": "تمرين سماع: نسمع الجمل ونعلّم T أو F. ولماذا لا نجيب؟ لأن الحكم على الجملة يأتي من الصوت، وهو غير متوفر.",
+    "instruction_ar": "اقرأ الجمل، ثم استمع وضع دائرة حول صحيح (T) أو خاطئ (F)."
    },
    {
     "exercise": "B",
@@ -161,7 +164,8 @@
      }
     ],
     "why_ar": "نكتب حوارًا كاملًا في أربعة أسطر: سؤال ثم رفض بسببه ثم اقتراح ثم موافقة. ولماذا الترتيب نفسه؟ لأن حوار الكتاب يسير هكذا، والتمرين يطلب القالب نفسه.",
-    "verify_note_ar": "الحل مبني على الكلمات المفتاحية المطبوعة تحت الصور وعلى نموذج الحوار في كتاب الحصة ص27."
+    "verify_note_ar": "الحل مبني على الكلمات المفتاحية المطبوعة تحت الصور وعلى نموذج الحوار في كتاب الحصة ص27.",
+    "instruction_ar": "اكتب محادثة."
    }
   ],
   "images": [
@@ -212,7 +216,8 @@
      "Is"
     ],
     "answer": "Do",
-    "why_ar": "السؤال يبدأ بـDo you want to."
+    "why_ar": "السؤال يبدأ بـDo you want to.",
+    "q_ar": "___ تريد الذهاب إلى الشاطئ؟"
    },
    {
     "q_en": "No, it's ___ cold.",
@@ -222,7 +227,8 @@
      "two"
     ],
     "answer": "too",
-    "why_ar": "too تعني «أكثر من اللازم»."
+    "why_ar": "too تعني «أكثر من اللازم».",
+    "q_ar": "لا، الجو ___ بارد."
    },
    {
     "q_en": "___ go to the park.",
@@ -232,7 +238,8 @@
      "Lets"
     ],
     "answer": "Let's",
-    "why_ar": "الاقتراح يكون بـLet's ثم الفعل."
+    "why_ar": "الاقتراح يكون بـLet's ثم الفعل.",
+    "q_ar": "هيا ___ إلى الحديقة."
    }
   ],
   "meta": {

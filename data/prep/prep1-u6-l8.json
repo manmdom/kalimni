@@ -158,7 +158,8 @@
       "why_ar": "الورق يغير لونه في الخريف."
      }
     ],
-    "why_ar": "نختار الجواب الصحيح من معلومات الوحدة: six وcheetahs وgoats. ولماذا؟ لأنها حقائق مذكورة في الصفحات السابقة، والجواب من الوحدة لا من التخمين."
+    "why_ar": "نختار الجواب الصحيح من معلومات الوحدة: six وcheetahs وgoats. ولماذا؟ لأنها حقائق مذكورة في الصفحات السابقة، والجواب من الوحدة لا من التخمين.",
+    "instruction_ar": "اقرأ واختر أجوبة للأسئلة."
    },
    {
     "exercise": "B",
@@ -166,7 +167,8 @@
     "instruction": "Compare your answers with a partner.",
     "answers_ar": "مقارنة شفوية مع الزميل.",
     "audio_needed": false,
-    "why_ar": "مقارنة شفوية: نقارن أجوبتنا بأجوبة الزميل. ولماذا؟ لأن الاختلاف يبين لنا أين أخطأنا."
+    "why_ar": "مقارنة شفوية: نقارن أجوبتنا بأجوبة الزميل. ولماذا؟ لأن الاختلاف يبين لنا أين أخطأنا.",
+    "instruction_ar": "قارن أجوبتك بأجوبة زميلك."
    }
   ],
   "workbook_answers": [
@@ -176,7 +178,8 @@
     "lesson_code": "6.8",
     "instruction": "Complete the chart to describe the seasons in Libya. (Which months? / What's the weather like? / What do you see?)",
     "answers_ar": "نموذج كامل: spring — March–May، warm and windy (محلول في الكتاب)، ورد وأعشاب خضرا. summer — June–August (محلول في الكتاب)، hot and dry، شمس وبحر. autumn — September–November، cooler and windy، ورق يبدّل لون. winter — December–February، cold and rainy، مطر وسحاب.",
-    "why_ar": "نملأ الجدول: spring من March إلى May، وsummer من June إلى August. ولماذا؟ لأن الجدول يجمع الشهور والطقس والمظاهر في مكان واحد، والفقرة التالية تُبنى عليه."
+    "why_ar": "نملأ الجدول: spring من March إلى May، وsummer من June إلى August. ولماذا؟ لأن الجدول يجمع الشهور والطقس والمظاهر في مكان واحد، والفقرة التالية تُبنى عليه.",
+    "instruction_ar": "أكمل الجدول لوصف الفصول في ليبيا. (أي الشهور؟ / كيف حال الطقس؟ / ماذا ترى؟)"
    },
    {
     "exercise": "D",
@@ -184,7 +187,8 @@
     "lesson_code": "6.8",
     "instruction": "Now write about the seasons in Libya.",
     "answers_ar": "نموذج: Spring is in March, April and May. The weather is warm and windy. In spring, there are green plants and flowers. / Summer is in June, July and August. The weather is very hot and dry. In summer, we go to the beach. / Autumn is in September, October and November. The weather is cooler and windy. In autumn, the leaves change colour. / Winter is in December, January and February. The weather is cold and rainy. In winter, there are clouds and rain.",
-    "why_ar": "نكتب فقرة عن الفصول في ليبيا: «Spring is in March, April and May. The weather is warm and windy». ولماذا نبدأ بالشهور ثم الطقس؟ لأن الترتيب نفسه الذي في الجدول قبله."
+    "why_ar": "نكتب فقرة عن الفصول في ليبيا: «Spring is in March, April and May. The weather is warm and windy». ولماذا نبدأ بالشهور ثم الطقس؟ لأن الترتيب نفسه الذي في الجدول قبله.",
+    "instruction_ar": "الآن اكتب عن الفصول في ليبيا."
    }
   ],
   "images": [
@@ -219,7 +223,8 @@
      "eight"
     ],
     "answer": "six",
-    "why_ar": "الحشرات لها ست قوائم."
+    "why_ar": "الحشرات لها ست قوائم.",
+    "q_ar": "الفراشة لها ___ أرجل."
    },
    {
     "q_en": "___ can run very fast.",
@@ -229,7 +234,8 @@
      "Goats"
     ],
     "answer": "Cheetahs",
-    "why_ar": "الفهد."
+    "why_ar": "الفهد.",
+    "q_ar": "___ يستطيع العدو بسرعة كبيرة."
    },
    {
     "q_en": "Leaves change colour in ___ .",
@@ -239,7 +245,8 @@
      "summer"
     ],
     "answer": "autumn",
-    "why_ar": "الخريف."
+    "why_ar": "الخريف.",
+    "q_ar": "الأوراق تتغير ألوانها في ___ ."
    },
    {
     "q_en": "Which animal sometimes eats paper?",
@@ -249,7 +256,8 @@
      "snakes"
     ],
     "answer": "goats",
-    "why_ar": "العنز."
+    "why_ar": "العنز.",
+    "q_ar": "أي حيوان يأكل الورق أحيانًا؟"
    }
   ],
   "meta": {

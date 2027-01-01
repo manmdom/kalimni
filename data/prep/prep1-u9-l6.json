@@ -178,7 +178,8 @@
     "answers_ar": "الحوار: الراديو يقول إن الجو سيكون مشمسًا وحارًا — سام يقترح البحيرة — جو يوافق ويقترح أن يدعو توم — المشي يستغرق نحو ساعتين — جو يأخذ قصبة الصيد — نزهة — جو يتّصل بتوم.",
     "why_ar": "الحوار: الجو سيكون مشمسًا، وسام يقترح البحيرة، وجو يقترح دعوة توم. ولماذا كل واحد يقترح؟ لأن القرار يُبنى بالاقتراح والموافقة.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي غير متوفر. النص مطبوع كامل في الصفحة، والحل من النص."
+    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي غير متوفر. النص مطبوع كامل في الصفحة، والحل من النص.",
+    "instruction_ar": "استمع وتابع المحادثة."
    },
    {
     "exercise": "B",
@@ -186,7 +187,8 @@
     "instruction": "What do you do at weekends? What did you do last weekend?",
     "answers_ar": "جواب حرّ من الطالب: At weekends I play football and visit my grandmother. / Last weekend I went to the beach with my family. — الصورة تعاون: please have your picnic here · fishing · swimming · toilets.",
     "why_ar": "نتحدث عن نهاية الأسبوع: «At weekends I play football»، و«Last weekend I went to the beach». ولماذا حاضر مرة وماضٍ مرة؟ لأن at weekends عادة، وlast weekend مرة واحدة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ماذا تفعل في نهاية الأسبوع؟ وماذا فعلت نهاية الأسبوع الماضي؟"
    }
   ],
   "workbook_answers": [
@@ -197,7 +199,8 @@
     "instruction": "Sounds and letters: c, k, ck",
     "answers_ar": "1. cat · cake · camera · colour · car · cold · cousin · 2. kilo · 3. jacket · sock · black.",
     "why_ar": "c وk وck تُنطق كلها /k/. ولماذا نتعلمها؟ لأن الصوت نفسه يُكتب بثلاث طرق، والقراءة تعتمد على الصوت لا على الحرف.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الأصوات والحروف: c وk وck"
    },
    {
     "exercise": "B",
@@ -206,7 +209,8 @@
     "instruction": "Answer the questions.",
     "answers_ar": "1. What do you usually do at weekends? → جواب حرّ: I usually play football and watch TV. · 2. What did you do last weekend? → جواب حرّ: I visited my cousin and we went to the park.",
     "why_ar": "أسئلة عن نهاية الأسبوع: «What do you usually do? — I usually…». ولماذا usually؟ لأنها تصف العادة لا المرة الواحدة. والسؤال الثاني في الماضي: What did you do؟",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أجب عن الأسئلة."
    }
   ],
   "images": [
@@ -257,7 +261,8 @@
      "was"
     ],
     "answer": "will",
-    "why_ar": "الكلام عن المستقبل يكون بـwill ثم الفعل."
+    "why_ar": "الكلام عن المستقبل يكون بـwill ثم الفعل.",
+    "q_ar": "الجو ___ مشمسًا غدًا."
    },
    {
     "q_en": "How long will it ___? — Two hours.",
@@ -267,7 +272,8 @@
      "took"
     ],
     "answer": "take",
-    "why_ar": "بعد will يأتي الفعل بدون تغيير."
+    "why_ar": "بعد will يأتي الفعل بدون تغيير.",
+    "q_ar": "كم ___ ؟ — ساعتان."
    },
    {
     "q_en": "We'll ___ to the lake.",
@@ -277,7 +283,8 @@
      "went"
     ],
     "answer": "go",
-    "why_ar": "will ثم الفعل الأساسي."
+    "why_ar": "will ثم الفعل الأساسي.",
+    "q_ar": "نحن ___ إلى البحيرة."
    },
    {
     "q_en": "bla___ (لون)",
@@ -287,7 +294,8 @@
      "c"
     ],
     "answer": "ck",
-    "why_ar": "في آخر الكلمة نكتب ck كما في black."
+    "why_ar": "في آخر الكلمة نكتب ck كما في black.",
+    "q_ar": "bla___ (لون)"
    }
   ],
   "meta": {

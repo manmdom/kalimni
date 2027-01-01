@@ -193,7 +193,8 @@
     "instruction": "Look at the pictures. Put the letters in the right order to make the words.",
     "answers_ar": "1 tail · 2 neck · 3 leaves · 4 plants",
     "why_ar": "نرتب الحروف: tail وneck وleaves وplants. ولماذا؟ لأن الكلمة يجب أن تكون كلمة معروفة، والحروف المبعثرة هي التي تجعلك تفكر.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر إلى الصور، ورتّب الحروف ترتيبًا صحيحًا لتكوين الكلمات."
    },
    {
     "exercise": "B",
@@ -201,7 +202,8 @@
     "instruction": "What do you know about dinosaurs? Talk about the pictures. Then read and answer the questions in your Workbook.",
     "answers_ar": "النصّين مطبوعين كاملين في الصفحة. الأسئلة في الواجب ص75 (تمرين A) — الجواب تحت.",
     "why_ar": "النصان مطبوعان في الصفحة والأسئلة في الواجب. ولماذا؟ لأن الجواب من النص: twenty metres long وfour legs وate leaves.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ماذا تعرف عن الديناصورات؟ تحدّث عن الصور، ثم اقرأ وأجب عن الأسئلة في كتاب الواجب."
    }
   ],
   "workbook_answers": [
@@ -212,7 +214,8 @@
     "instruction": "Answer the questions. (CB page 79)",
     "answers_ar": "1 It was about twenty metres long. · 2 It had four legs. · 3 It ate leaves and plants.",
     "why_ar": "نجيب من النص: «It was about twenty metres long». ولماذا was؟ لأن الديناصورات عاشت قديمًا، فالفعل في الماضي.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أجب عن الأسئلة. (كتاب الحصة ص79)"
    },
    {
     "exercise": "B",
@@ -221,7 +224,8 @@
     "instruction": "Write the questions.",
     "answers_ar": "1 How many arms did this dinosaur have? · 2 What did it eat? · 3 How long was it?",
     "why_ar": "نكتب الأسئلة: «How many arms did this dinosaur have?». ولماذا did؟ لأن السؤال في الماضي، والفعل يعود مجردًا أي have لا had.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب الأسئلة."
    }
   ],
   "images": [
@@ -268,25 +272,29 @@
     "q_en": "ital → ?",
     "options": "tail|late|tailt",
     "answer": "tail",
-    "why_ar": "الحروف t وa وi وl."
+    "why_ar": "الحروف t وa وi وl.",
+    "q_ar": "ital → ؟"
    },
    {
     "q_en": "It ___ four legs.",
     "options": "have|had|has",
     "answer": "had",
-    "why_ar": "ماضي have هو had."
+    "why_ar": "ماضي have هو had.",
+    "q_ar": "هو ___ أربع أرجل."
    },
    {
     "q_en": "How long ___ it?",
     "options": "was|were|did",
     "answer": "was",
-    "why_ar": "نسأل عن الطول بـwas."
+    "why_ar": "نسأل عن الطول بـwas.",
+    "q_ar": "كم ___ طوله؟"
    },
    {
     "q_en": "What did it ___? — It ate meat.",
     "options": "ate|eat|eats",
     "answer": "eat",
-    "why_ar": "بعد did يعود الفعل إلى المصدر."
+    "why_ar": "بعد did يعود الفعل إلى المصدر.",
+    "q_ar": "ماذا ___ هو؟ — كان يأكل اللحم."
    }
   ],
   "meta": {

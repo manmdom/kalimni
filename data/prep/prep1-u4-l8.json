@@ -149,7 +149,8 @@
     "instruction": "Listen and follow the story.",
     "answers_ar": "القصة مطبوعة كاملة (أربع صور + الحوار)، فلا تحتاج الصوت: الأستاذ يعطي علي رسالة ليوصّلها إلى المصرف، فيمرّ عليّ بصديقه عبدالله الذي عنده درّاجة جديدة، وينشغل بها وينحني لينظر إليها، فتسقط الرسالة على الأرض. بعدها يصل إلى المصرف ويكتشف أن الرسالة ضاعت.",
     "why_ar": "القصة مطبوعة كاملة: المعلم يعطي علي رسالة للمصرف، فينشغل بدراجة عبدالله وينساها، فتسقط الرسالة. ولماذا نقرأها؟ لأن السؤال التالي عن نهاية القصة، والقصة هي الدليل.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وتابع القصة."
    },
    {
     "exercise": "B",
@@ -173,7 +174,8 @@
      }
     ],
     "why_ar": "الجواب b أي «At Abdullah's». ولماذا؟ لأن الرسالة سقطت حيث كان واقفًا مع عبدالله، ووصل المصرف بدون رسالة. والأدلة من القصة لا من التخمين.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اختر النهاية الأفضل: Where is the letter؟ (a) At school. (b) At Abdullah's. (c) At the bank."
    }
   ],
   "workbook_answers": [
@@ -184,7 +186,8 @@
     "instruction": "Write directions to a place on the map in lesson 7. Use some of the words below.",
     "answers_ar": "تمرين كتابة حرة. نموذج (للمصرف): Walk along this street. Turn left at the supermarket. Go past the café and cross over. Turn right and go straight on. The bank is on your right.",
     "audio_needed": false,
-    "why_ar": "نكتب اتجاهات إلى مكان على خريطة الدرس السابع: Walk along ثم Turn left at ثم Go past ثم Cross ثم Turn right. ولماذا هذا الترتيب؟ لأنه ترتيب الخطوات في الخريطة."
+    "why_ar": "نكتب اتجاهات إلى مكان على خريطة الدرس السابع: Walk along ثم Turn left at ثم Go past ثم Cross ثم Turn right. ولماذا هذا الترتيب؟ لأنه ترتيب الخطوات في الخريطة.",
+    "instruction_ar": "اكتب اتجاهات إلى مكان على خريطة الدرس 7، واستعمل بعض الكلمات أدناه."
    },
    {
     "exercise": "B",
@@ -193,7 +196,8 @@
     "instruction": "Ask your partner to read the directions and find the place.",
     "answers_ar": "حوار حر: واحد يقرأ الاتجاهات والثاني يتبعهم على الخريطة ويقول المكان. لا يحتوي على كتابة.",
     "audio_needed": false,
-    "why_ar": "يقرأ أحدنا الاتجاهات ويتبع الآخر على الخريطة ثم يذكر المكان. ولماذا؟ لأن الاتجاهات تتأكد بالتطبيق لا بالحفظ."
+    "why_ar": "يقرأ أحدنا الاتجاهات ويتبع الآخر على الخريطة ثم يذكر المكان. ولماذا؟ لأن الاتجاهات تتأكد بالتطبيق لا بالحفظ.",
+    "instruction_ar": "اطلب من زميلك أن يقرأ الاتجاهات ويجد المكان."
    },
    {
     "exercise": "C",
@@ -227,7 +231,8 @@
       "why_ar": "kitchen غرفة في البيت، والباقي (hospital وmosque وpost office) أماكن في المدينة."
      }
     ],
-    "why_ar": "نختار الكلمة المختلفة في كل مجموعة: bus وbank وshelf وcar park وkitchen. ولماذا نبحث عن المختلفة؟ لأن السؤال يطلب معرفة الفئة، والمختلف لا ينتمي إليها."
+    "why_ar": "نختار الكلمة المختلفة في كل مجموعة: bus وbank وshelf وcar park وkitchen. ولماذا نبحث عن المختلفة؟ لأن السؤال يطلب معرفة الفئة، والمختلف لا ينتمي إليها.",
+    "instruction_ar": "ضع دائرة حول الكلمة الشاذة في كل مجموعة."
    }
   ],
   "images": [
@@ -286,7 +291,8 @@
      "walk"
     ],
     "answer": "do",
-    "why_ar": "الجواب المختصر على Do you هو Yes, I do."
+    "why_ar": "الجواب المختصر على Do you هو Yes, I do.",
+    "q_ar": "هل تمشي إلى البيت؟ — نعم، ___."
    },
    {
     "q_en": "Can you take this letter ___ the bank?",
@@ -296,7 +302,8 @@
      "on"
     ],
     "answer": "to",
-    "why_ar": "take … to تعني «يوصل إلى»."
+    "why_ar": "take … to تعني «يوصل إلى».",
+    "q_ar": "هل يمكنك أن تأخذ هذا الخطاب ___ المصرف؟"
    },
    {
     "q_en": "Odd one out: cinema / bookshop / mall / ___",
@@ -306,7 +313,8 @@
      "park"
     ],
     "answer": "bus",
-    "why_ar": "bus وسيلة نقل، والباقي أماكن."
+    "why_ar": "bus وسيلة نقل، والباقي أماكن.",
+    "q_ar": "الكلمة الشاذة: cinema / bookshop / mall / ___"
    },
    {
     "q_en": "It's time ___ go home.",
@@ -316,7 +324,8 @@
      "at"
     ],
     "answer": "to",
-    "why_ar": "It's time to ثم الفعل."
+    "why_ar": "It's time to ثم الفعل.",
+    "q_ar": "حان وقت ___ نذهب إلى البيت."
    }
   ],
   "meta": {

@@ -121,7 +121,8 @@
     "instruction": "Listen and identify the numbers you hear.",
     "answers_ar": "الأرقام المطبوعة: 173، 258، 369، 428، 7½، 9½. التمرين سماع: الطالب يسمع ويحدّد أي رقم سمع. لا يُحلّ بدون الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
-    "why_ar": "تمرين سماع: نسمع الرقم ونختاره من المطبوع (173 و258 و369 و428 و7½ و9½). ولماذا لا نجيب؟ لأن الصوت هو الذي يذكر الرقم، وهو غير متوفر."
+    "why_ar": "تمرين سماع: نسمع الرقم ونختاره من المطبوع (173 و258 و369 و428 و7½ و9½). ولماذا لا نجيب؟ لأن الصوت هو الذي يذكر الرقم، وهو غير متوفر.",
+    "instruction_ar": "استمع وحدّد الأرقام التي تسمعها."
    },
    {
     "exercise": "B",
@@ -129,14 +130,16 @@
     "instruction": "Say the numbers.",
     "answers_ar": "Look!: 101 = a hundred and one، 200 = two hundred، 5½ = five and a half. ونفس الشي: 173 = a hundred and seventy-three، 258 = two hundred and fifty-eight، 369 = three hundred and sixty-nine، 428 = four hundred and twenty-eight، 7½ = seven and a half، 9½ = nine and a half.",
     "audio_needed": false,
-    "why_ar": "فوق المئة نقول a hundred ثم and ثم الباقي، كما في a hundred and seventy-three. ولماذا and؟ لأنها تفصل المئة عن الباقي. و200 تُقال two hundred بدون and لأن لا باقي بعدها. والنصف يُقال and a half، كما في five and a half."
+    "why_ar": "فوق المئة نقول a hundred ثم and ثم الباقي، كما في a hundred and seventy-three. ولماذا and؟ لأنها تفصل المئة عن الباقي. و200 تُقال two hundred بدون and لأن لا باقي بعدها. والنصف يُقال and a half، كما في five and a half.",
+    "instruction_ar": "قل الأرقام."
    },
    {
     "exercise": "C",
     "printed_page": 22,
     "instruction": "Read the prices.",
     "answers_ar": "الأثمان من الصورة: البسكليت 80 LD، التلفزة 120 LD، الراديو 21 LD، الكمبيوتر 400 LD، السمّاعات (walkman) 30 LD، الجينز 12 LD، الكاميرا 48 LD، الموتوسيكل 400 LD، الساعة 15 LD، والسي ديات 1 LD each (الواحد بدينار).",
-    "why_ar": "نقرأ الثمن من الصورة: الدراجة 80 LD. ولماذا من الصورة؟ لأن كل شيء مكتوب بجانبه ثمنه، فلا نخمّن رقمًا من عندنا."
+    "why_ar": "نقرأ الثمن من الصورة: الدراجة 80 LD. ولماذا من الصورة؟ لأن كل شيء مكتوب بجانبه ثمنه، فلا نخمّن رقمًا من عندنا.",
+    "instruction_ar": "اقرأ الأسعار."
    },
    {
     "exercise": "D",
@@ -144,7 +147,8 @@
     "instruction": "Ask and answer questions about prices in pairs.",
     "answers_ar": "نموذج من الكتاب: How much is the television? — It's 120 LD. / How much are the CDs? — They're 1 LD each. نماذج ثانية: How much is the bike? — It's 80 LD. / How much is the watch? — It's 15 LD.",
     "audio_needed": false,
-    "why_ar": "السؤال: How much is ثم شيء مفرد، والجواب It's. وHow much are ثم أشياء جمع، والجواب They're. ولماذا الفرق؟ لأن is للمفرد وare للجمع. ولا نقول How much is the CDs، فهذا خطأ شائع."
+    "why_ar": "السؤال: How much is ثم شيء مفرد، والجواب It's. وHow much are ثم أشياء جمع، والجواب They're. ولماذا الفرق؟ لأن is للمفرد وare للجمع. ولا نقول How much is the CDs، فهذا خطأ شائع.",
+    "instruction_ar": "اسأل وأجب عن أسئلة حول الأسعار في ثنائيات."
    }
   ],
   "workbook_answers": [
@@ -185,7 +189,8 @@
       "why_ar": "الكاميرا 33 LD."
      }
     ],
-    "why_ar": "ستة أسئلة، وكل جواب يتبع سؤاله: is مع It's، وare مع They're. ولماذا؟ لأن الجواب يجب أن يطابق المفرد والجمع، والثمن من الصورة في الصفحة."
+    "why_ar": "ستة أسئلة، وكل جواب يتبع سؤاله: is مع It's، وare مع They're. ولماذا؟ لأن الجواب يجب أن يطابق المفرد والجمع، والثمن من الصورة في الصفحة.",
+    "instruction_ar": "بكم؟ أجب عن الأسئلة."
    }
   ],
   "images": [
@@ -228,7 +233,8 @@
      "am"
     ],
     "answer": "are",
-    "why_ar": "CDs جمع، فنسأل بـare."
+    "why_ar": "CDs جمع، فنسأل بـare.",
+    "q_ar": "كم ___ أسعار الأقراص؟ — كل واحد 1 د.ل."
    },
    {
     "q_en": "How much is the bag? — ___ 80 LD.",
@@ -238,7 +244,8 @@
      "He's"
     ],
     "answer": "It's",
-    "why_ar": "شيء واحد يأخذ It's."
+    "why_ar": "شيء واحد يأخذ It's.",
+    "q_ar": "كم سعر الحقيبة؟ — ___ 80 د.ل."
    },
    {
     "q_en": "5½ = five and a ___.",
@@ -248,7 +255,8 @@
      "hundred"
     ],
     "answer": "half",
-    "why_ar": "النصف يُقال a half."
+    "why_ar": "النصف يُقال a half.",
+    "q_ar": "5½ = five and a ___."
    }
   ],
   "meta": {

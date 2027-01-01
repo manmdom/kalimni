@@ -176,7 +176,8 @@
      }
     ],
     "why_ar": "نطابق كل جملة بالصورة. الجملة تذكر المهنة، والصورة تعرض أدواتها: doctor مع السماعة، وteacher مع الأوراق، وfarmer مع التراكتور. ولماذا نطابق بالأدوات؟ لأن الوجوه لا تُعرف، والأدوات هي الدليل.",
-    "verify_note_ar": "الصور مقروءة من ص15 بدقة 500dpi ومقارنة بصور ص16 (نفس الوجوه): A = 5، B = 1، C = 2، D = 6، E = 3، F = 4، G = 8، H = 7."
+    "verify_note_ar": "الصور مقروءة من ص15 بدقة 500dpi ومقارنة بصور ص16 (نفس الوجوه): A = 5، B = 1، C = 2، D = 6، E = 3، F = 4، G = 8، H = 7.",
+    "instruction_ar": "اقرأ الجمل واربطها بالصور الصحيحة."
    },
    {
     "exercise": "B",
@@ -184,7 +185,8 @@
     "instruction": "Point. Ask and answer questions in pairs.",
     "answers_ar": "تمرين كلام على نفس الصور: What does your father do? — He's a farmer. نماذج: What does your mother do? — She's a teacher. · What does your brother do? — He's a policeman. · What does your sister do? — She's a student. · What does your uncle do? — He's a shopkeeper. · What does your aunt do? — She's a nurse.",
     "audio_needed": false,
-    "why_ar": "السؤال عن المهنة: «What does your father do?» والجواب «He's a doctor». ولماذا does؟ لأن الفاعل هو he والـs لازمة. ولماذا a قبل المهنة؟ لأن المهنة مفرد معدود. وكما أخذنا في 2.1 فإن she تأخذ She's."
+    "why_ar": "السؤال عن المهنة: «What does your father do?» والجواب «He's a doctor». ولماذا does؟ لأن الفاعل هو he والـs لازمة. ولماذا a قبل المهنة؟ لأن المهنة مفرد معدود. وكما أخذنا في 2.1 فإن she تأخذ She's.",
+    "instruction_ar": "أشر. اسأل وأجب عن الأسئلة في ثنائيات."
    }
   ],
   "workbook_answers": [
@@ -236,7 +238,8 @@
      }
     ],
     "why_ar": "الحروف مبعثرة فنرتبها: chertae = teacher، وordtoc = doctor. ثم نصل الكلمة بالصورة التي فيها أداة المهنة. ولماذا نبدأ بالكلمة؟ لأن الحروف تعطي المهنة قبل الصورة.",
-    "verify_note_ar": "الصور مقروءة من ص14 بدقة 600dpi (1 يناير 2027)، والخط الموصول في الكتاب (1 ← 3) مقروء من الصفحة."
+    "verify_note_ar": "الصور مقروءة من ص14 بدقة 600dpi (1 يناير 2027)، والخط الموصول في الكتاب (1 ← 3) مقروء من الصفحة.",
+    "instruction_ar": "اكتب الكلمات واربطها بالصور."
    },
    {
     "exercise": "B",
@@ -265,7 +268,8 @@
       "why_ar": "الصورة أوراق، فهي معلمة، وAisha بنت فتأتي She's."
      }
     ],
-    "why_ar": "أربعة أسئلة، وكل جواب يبدأ بـHe's أو She's ثم a ثم المهنة. ولماذا He أو She؟ لأن السؤال يذكر father أو uncle للولد، وaunt للبنت. والقاعدة نفسها التي في 2.3 A."
+    "why_ar": "أربعة أسئلة، وكل جواب يبدأ بـHe's أو She's ثم a ثم المهنة. ولماذا He أو She؟ لأن السؤال يذكر father أو uncle للولد، وaunt للبنت. والقاعدة نفسها التي في 2.3 A.",
+    "instruction_ar": "أجب عن الأسئلة."
    }
   ],
   "images": [
@@ -316,7 +320,8 @@
      "is"
     ],
     "answer": "does",
-    "why_ar": "مع he/she/it في السؤال نستعمل does."
+    "why_ar": "مع he/she/it في السؤال نستعمل does.",
+    "q_ar": "ماذا ___ أبوك؟"
    },
    {
     "q_en": "My mother is ___ teacher.",
@@ -326,7 +331,8 @@
      "the"
     ],
     "answer": "a",
-    "why_ar": "قبل اسم المهنة تأتي a."
+    "why_ar": "قبل اسم المهنة تأتي a.",
+    "q_ar": "أمي ___ معلمة."
    },
    {
     "q_en": "My aunt is a nurse. ___ works in a hospital.",
@@ -336,7 +342,8 @@
      "It"
     ],
     "answer": "She",
-    "why_ar": "aunt امرأة، فتأتي She."
+    "why_ar": "aunt امرأة، فتأتي She.",
+    "q_ar": "خالتي ممرضة. هي ___ في مستشفى."
    }
   ],
   "meta": {

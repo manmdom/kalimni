@@ -143,7 +143,8 @@
     "instruction": "Say the words. Practise the correct pronunciation.",
     "answers_ar": "الصور: butterfly، rabbit، goat، horse، cheetah، elephant — كل كلمة مكتوبة فوق صورتها.",
     "audio_needed": false,
-    "why_ar": "أسماء الحيوانات مكتوبة فوق صورها: butterfly وrabbit وgoat وhorse وcheetah وelephant. ولماذا cheetah صعبة؟ لأنها تُنطق «تشيتا» وكتابتها مختلفة."
+    "why_ar": "أسماء الحيوانات مكتوبة فوق صورها: butterfly وrabbit وgoat وhorse وcheetah وelephant. ولماذا cheetah صعبة؟ لأنها تُنطق «تشيتا» وكتابتها مختلفة.",
+    "instruction_ar": "قل الكلمات. تدرّب على النطق الصحيح."
    },
    {
     "exercise": "B",
@@ -151,14 +152,16 @@
     "instruction": "Listen and follow. Then practise the conversations.",
     "answers_ar": "الحوار مطبوع كامل. الحيوان المطلوب في الآخر: **elephant** — أربع سقانين، وذنين كبار، تقدر تجري، ومش أرنب.",
     "why_ar": "الحوار يصف الحيوان خطوة خطوة: أربع قوائم؟ أذنان كبيرتان؟ يستطيع الجري؟ ثم elephant. ولماذا سؤال بعد سؤال؟ لأن كل سؤال يستبعد حيوانًا حتى يبقى واحد.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وتابع، ثم تدرّب على المحادثات."
    },
    {
     "exercise": "C",
     "printed_page": 46,
     "instruction": "Now you try! Ask and answer about other animals.",
     "answers_ar": "تمرين حر بنفس النمط: Has it got four legs? — Yes, it has. / Can it fly? — No, it can't. / Is it a goat? — Yes, it is.",
-    "why_ar": "نسأل بالنمط نفسه: «Has it got four legs? — Yes, it has»، و«Can it fly? — No, it can't». ولماذا يبدأ السؤال بـHas؟ لأن have got تصير Has it got في السؤال، والجواب يتبع has."
+    "why_ar": "نسأل بالنمط نفسه: «Has it got four legs? — Yes, it has»، و«Can it fly? — No, it can't». ولماذا يبدأ السؤال بـHas؟ لأن have got تصير Has it got في السؤال، والجواب يتبع has.",
+    "instruction_ar": "الآن جرّب أنت! اسأل وأجب عن حيوانات أخرى."
    }
   ],
   "workbook_answers": [
@@ -219,7 +222,8 @@
       "why_ar": "الحروف الناقصة i وa وe."
      }
     ],
-    "why_ar": "نكمل الحروف الناقصة في أسماء الحيوانات: elephant وcheetah وbutterfly. ولماذا؟ لأن الكتابة الصحيحة لازمة قبل استعمال الكلمة في الوصف."
+    "why_ar": "نكمل الحروف الناقصة في أسماء الحيوانات: elephant وcheetah وbutterfly. ولماذا؟ لأن الكتابة الصحيحة لازمة قبل استعمال الكلمة في الوصف.",
+    "instruction_ar": "اكتب الحروف المتحركة الناقصة."
    },
    {
     "exercise": "B",
@@ -243,7 +247,8 @@
       "why_ar": "الكلمات: small وarms وlegs وwalk وfly، والفراشة ليس لها ذراعان ولا قوائم."
      }
     ],
-    "why_ar": "نكمل الوصف بكلمات من الصندوق: «Its neck is long». ولماذا its لا it's؟ لأن its تعني «الخاص به» أي الملكية، وit's تعني it is، والفرق بينهما مهم وخطأ شائع."
+    "why_ar": "نكمل الوصف بكلمات من الصندوق: «Its neck is long». ولماذا its لا it's؟ لأن its تعني «الخاص به» أي الملكية، وit's تعني it is، والفرق بينهما مهم وخطأ شائع.",
+    "instruction_ar": "أكمل الأوصاف مستعملًا الكلمات في الصناديق."
    }
   ],
   "images": [
@@ -294,7 +299,8 @@
      "Can"
     ],
     "answer": "Is",
-    "why_ar": "«Is it…?» سؤال عن النوع."
+    "why_ar": "«Is it…?» سؤال عن النوع.",
+    "q_ar": "هل ___ أرنبًا؟"
    },
    {
     "q_en": "Has it got four legs? — Yes, it ___ .",
@@ -304,7 +310,8 @@
      "can"
     ],
     "answer": "has",
-    "why_ar": "السؤال بـHas، فالجواب بـhas."
+    "why_ar": "السؤال بـHas، فالجواب بـhas.",
+    "q_ar": "هل له أربع أرجل؟ — نعم، ___ ."
    },
    {
     "q_en": "___ elephant",
@@ -314,7 +321,8 @@
      "the a"
     ],
     "answer": "an",
-    "why_ar": "an تأتي قبل الحرف المتحرك."
+    "why_ar": "an تأتي قبل الحرف المتحرك.",
+    "q_ar": "___ فيل"
    },
    {
     "q_en": "A cheetah can run very ___ .",
@@ -324,7 +332,8 @@
      "long"
     ],
     "answer": "fast",
-    "why_ar": "fast تعني «بسرعة»."
+    "why_ar": "fast تعني «بسرعة».",
+    "q_ar": "الفهد يستطيع العدو ___ جدًا."
    }
   ],
   "meta": {

@@ -139,7 +139,8 @@
     "printed_page": 58,
     "instruction": "Read about Mustafa. Guess what happened next.",
     "answers_ar": "خرج مصطفى 4:45، ووصل الحديقة وانتظر ساعة، ولم يأتِ أصحابه، ثم رجع في السادسة، واتصل بأحمد في السابعة. التوقع: أحمد نسي أو كان مريضًا.",
-    "why_ar": "نقرأ قصة مصطفى ونحزر ما حدث بعدها: خرج في الرابعة إلا ربعًا، وانتظر ساعة، وعاد. ولماذا نحزر؟ لأن القصة تسأل «Guess»، والجواب يأتي في الصفحة التالية."
+    "why_ar": "نقرأ قصة مصطفى ونحزر ما حدث بعدها: خرج في الرابعة إلا ربعًا، وانتظر ساعة، وعاد. ولماذا نحزر؟ لأن القصة تسأل «Guess»، والجواب يأتي في الصفحة التالية.",
+    "instruction_ar": "اقرأ عن مصطفى وخمّن ما حدث بعد ذلك."
    },
    {
     "exercise": "B",
@@ -147,7 +148,8 @@
     "instruction": "What did Ahmed say? Talk about it with a partner. Then listen and check.",
     "answers_ar": "أحمد قال: «Sorry. I was ill.» أو «Sorry. I forgot.» — الجملتين في القائمة. «I was in the park» هي كلام مصطفى في الواجب، و«Where were you?» سؤال.",
     "why_ar": "أحمد قال: «Sorry. I was ill». ولماذا؟ لأن مصطفى انتظره ولم يأتِ، فلا بد أن يكون السبب عذرًا. وملاحظة: «I was in the park» كلام مصطفى لا كلام أحمد.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "ماذا قال أحمد؟ تحدّث عن ذلك مع زميلك، ثم استمع وتأكد."
    },
    {
     "exercise": "C",
@@ -175,7 +177,8 @@
       "why_ar": "At seven o'clock, Mustafa phoned Ahmed."
      }
     ],
-    "why_ar": "نجيب من النص: He went to the park وHe left at quarter to five وHe waited for an hour. ولماذا كل جواب فعل في الماضي؟ لأن القصة كلها في الماضي."
+    "why_ar": "نجيب من النص: He went to the park وHe left at quarter to five وHe waited for an hour. ولماذا كل جواب فعل في الماضي؟ لأن القصة كلها في الماضي.",
+    "instruction_ar": "أجب عن الأسئلة."
    }
   ],
   "workbook_answers": [
@@ -211,7 +214,8 @@
       "why_ar": "عاد في السادسة، والمكالمة كانت في السابعة."
      }
     ],
-    "why_ar": "صح أو خطأ على القصة: نرجع إلى النص. ولماذا؟ لأن الحكم على الجملة يأتي من القصة لا من الذاكرة."
+    "why_ar": "صح أو خطأ على القصة: نرجع إلى النص. ولماذا؟ لأن الحكم على الجملة يأتي من القصة لا من الذاكرة.",
+    "instruction_ar": "أي الجمل صحيحة وأيها خاطئة؟ اكتب T أو F."
    },
    {
     "exercise": "B",
@@ -219,7 +223,8 @@
     "lesson_code": "7.6",
     "instruction": "Correct the false sentences.",
     "answers_ar": "1. Mustafa left his house at quarter to five. / 3. He waited in the park for an hour. / 5. Mustafa went home at six o'clock.",
-    "why_ar": "نصحح الجمل الخاطئة: «Mustafa left his house at quarter to five». ولماذا نبدل الوقت وحده؟ لأن بقية الجملة صحيحة، والتصحيح يكون على الخطأ فقط."
+    "why_ar": "نصحح الجمل الخاطئة: «Mustafa left his house at quarter to five». ولماذا نبدل الوقت وحده؟ لأن بقية الجملة صحيحة، والتصحيح يكون على الخطأ فقط.",
+    "instruction_ar": "صحّح الجمل الخاطئة."
    },
    {
     "exercise": "C",
@@ -227,7 +232,8 @@
     "lesson_code": "7.6",
     "instruction": "Listen. Then practise Ahmed and Mustafa's telephone conversation.",
     "answers_ar": "Ahmed: Hello. This is Ahmed. / Mustafa: Where were you, Ahmed? / Ahmed: I was in the park. Where were you? / Mustafa: I was in the park. I waited for an hour. / Ahmed: Which park? / Mustafa: The park near my house. / Ahmed: Where's your house? / Mustafa: It's next to the café. / Ahmed: Oh, no! We weren't in that park. We were in the park behind the hospital!",
-    "why_ar": "نقرأ حوار الهاتف ونمثله. ولماذا؟ لأن «Where were you?» وجوابه «I was in the park» يوضحان الفرق بين المكانين، وهو سبب المشكلة كلها."
+    "why_ar": "نقرأ حوار الهاتف ونمثله. ولماذا؟ لأن «Where were you?» وجوابه «I was in the park» يوضحان الفرق بين المكانين، وهو سبب المشكلة كلها.",
+    "instruction_ar": "استمع، ثم تدرّب على محادثة أحمد ومصطفى الهاتفية."
    }
   ],
   "images": [
@@ -294,7 +300,8 @@
      "did"
     ],
     "answer": "were",
-    "why_ar": "you تأخذ were."
+    "why_ar": "you تأخذ were.",
+    "q_ar": "أين ___ أنت أمس؟"
    },
    {
     "q_en": "I ___ in the park.",
@@ -304,7 +311,8 @@
      "am"
     ],
     "answer": "was",
-    "why_ar": "I تأخذ was."
+    "why_ar": "I تأخذ was.",
+    "q_ar": "أنا ___ في الحديقة."
    },
    {
     "q_en": "He waited ___ an hour.",
@@ -314,7 +322,8 @@
      "in"
     ],
     "answer": "for",
-    "why_ar": "for تأتي مع المدة."
+    "why_ar": "for تأتي مع المدة.",
+    "q_ar": "انتظر ___ ساعة."
    },
    {
     "q_en": "___ time did he leave?",
@@ -324,7 +333,8 @@
      "Where"
     ],
     "answer": "What",
-    "why_ar": "What time تعني «في أي وقت»."
+    "why_ar": "What time تعني «في أي وقت».",
+    "q_ar": "___ وقت غادر؟"
    }
   ],
   "meta": {

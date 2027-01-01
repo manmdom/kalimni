@@ -165,7 +165,8 @@
     "instruction": "Say the words. Practise the correct pronunciation.",
     "answers_ar": "is / was born · move / moved house · fall / fell off",
     "why_ar": "ثلاثة تعبيرات: was born أي وُلد، وmoved house أي انتقل إلى بيت آخر، وfell off أي سقط عن. ولماذا نتعلمها؟ لأنها تتكرر في حكاية حياة علي.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "قل الكلمات. تدرّب على النطق الصحيح."
    },
    {
     "exercise": "B",
@@ -174,7 +175,8 @@
     "answers_ar": "الحوار مطبوع كامل في الصفحة: علي يحكي عن حياته — وُلد أخوه خالد وعمر علي سنتان، وبدأ المدرسة وعمره ست سنوات، وانتقلوا إلى منزل آخر وعمره سبع سنوات، وأتى بدرّاجة وعمره ثماني سنوات، وسقط عنها وجرح ذراعه وعمره تسع سنوات.",
     "why_ar": "الحوار: علي يحكي حياته من عمر سنتين إلى تسع. ولماذا بالعمر؟ لأن كل حدث مرتبط بعمر، والعمر هو الذي يرتب.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوار مطبوع كامل في نفس الصفحة، فلا تخمين فيه."
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوار مطبوع كامل في نفس الصفحة، فلا تخمين فيه.",
+    "instruction_ar": "استمع وتابع المحادثة."
    },
    {
     "exercise": "C",
@@ -182,7 +184,8 @@
     "instruction": "Ask and answer questions about Ali.",
     "answers_ar": "What happened when Ali was two? — His brother Khaled was born. · When Ali was six? — He started school. · When he was seven? — He moved house. · When he was eight? — He got a bike. · When he was nine? — He fell off his bike and hurt his arm.",
     "why_ar": "نسأل: «What happened when Ali was two? — His brother was born». ولماذا was؟ لأن السؤال في الماضي، والجواب في الماضي.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اسأل وأجب عن أسئلة حول علي."
    }
   ],
   "workbook_answers": [
@@ -194,7 +197,8 @@
     "answers_ar": "1 When Ali was two, his brother Khalid was born. · 2 When he was six, he started school. · 3 When he was seven, he moved house. · 4 When he was eight, he got a bike. · 5 When he was nine, he fell off it and hurt his arm.",
     "why_ar": "نكمل الجمل: «When Ali was two, his brother Khalid was born». ولماذا was born؟ لأنها صيغة ثابتة للميلاد، ولا نقول borned.",
     "audio_needed": false,
-    "verify_note_ar": "الأعمار كلها من التابسكريبت المطبوع: كتاب الواجب — Tapescript، Cassette section 54، ص89: «My brother Khalid was born when I was two» · «I started school when I was six» · «When I was seven, we moved house» · «I got a bike when I was eight» · «When I was nine, I fell off it and hurt my arm»."
+    "verify_note_ar": "الأعمار كلها من التابسكريبت المطبوع: كتاب الواجب — Tapescript، Cassette section 54، ص89: «My brother Khalid was born when I was two» · «I started school when I was six» · «When I was seven, we moved house» · «I got a bike when I was eight» · «When I was nine, I fell off it and hurt my arm».",
+    "instruction_ar": "أكمل الجمل عن حياة علي. (كتاب الحصة ص81)"
    },
    {
     "exercise": "B",
@@ -204,7 +208,8 @@
     "answers_ar": "sister was born 3 (معطى) · started school 6 · moved to a flat 4 · moved to a house 7 · brother was born 6 · got a camera 9",
     "why_ar": "تمرين سماع: نسمع فاطمة ونكتب الأعمار. ولماذا لا نخمّن؟ لأن الأعمار في الصوت لا في الصفحة.",
     "audio_needed": true,
-    "verify_note_ar": "الأعمار من التابسكريبت المطبوع: كتاب الواجب — Tapescript، Cassette section 55، ص89: «when I was three I remember my sister was born» · «when I was four I remember we moved» (لشقة) · «He was born when I was six» (الأخ) · «I started school when I was six» · «we moved just after that. I was seven» (لبيت) · «when I was nine I got my first camera»."
+    "verify_note_ar": "الأعمار من التابسكريبت المطبوع: كتاب الواجب — Tapescript، Cassette section 55، ص89: «when I was three I remember my sister was born» · «when I was four I remember we moved» (لشقة) · «He was born when I was six» (الأخ) · «I started school when I was six» · «we moved just after that. I was seven» (لبيت) · «when I was nine I got my first camera».",
+    "instruction_ar": "استمع إلى فاطمة واكتب الأعمار."
    }
   ],
   "images": [
@@ -267,25 +272,29 @@
     "q_en": "When Ali was two, his brother Khaled ___.",
     "options": "was born|born|is born",
     "answer": "was born",
-    "why_ar": "ماضي «يولد» هو was born."
+    "why_ar": "ماضي «يولد» هو was born.",
+    "q_ar": "عندما كان علي في الثانية، كان أخوه Khaled ___."
    },
    {
     "q_en": "I ___ off my bike and hurt my arm.",
     "options": "fall|fell|falled",
     "answer": "fell",
-    "why_ar": "ماضي fall هو fell."
+    "why_ar": "ماضي fall هو fell.",
+    "q_ar": "أنا ___ عن دراجتي وأصبت ذراعي."
    },
    {
     "q_en": "___ I was seven, we moved house.",
     "options": "When|What|Where",
     "answer": "When",
-    "why_ar": "When تربط الزمن بالحدث."
+    "why_ar": "When تربط الزمن بالحدث.",
+    "q_ar": "___ كان عمري سبع سنوات، انتقلنا إلى بيت آخر."
    },
    {
     "q_en": "Did you like school? — Yes, I ___.",
     "options": "did|do|was",
     "answer": "did",
-    "why_ar": "الجواب على Did يكون بـdid."
+    "why_ar": "الجواب على Did يكون بـdid.",
+    "q_ar": "هل أحببت المدرسة؟ — نعم، ___."
    }
   ],
   "meta": {

@@ -182,7 +182,8 @@
     "answers_ar": "الحوار مطبوع كامل في الصفحة، ولا يوجد فيه فراغات: Jack يقترح معرض الديناصورات، Lucy تقترح سفاري الطيور، بعدها مهرجان الطيّارات، وفي الآخر المطر يخلّيهم يمشيو لمعرض الديناصورات.",
     "why_ar": "الحوار مطبوع كامل: جاك يقترح الديناصورات، ولوسي الطيور، ثم مهرجان الطائرات، فيغيّر المطر القرار. ولماذا غيّر المطر القرار؟ لأن مهرجان الطائرات يحتاج جوًا بدون مطر.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوار مطبوع كامل في نفس الصفحة، فلا تخمين فيه."
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوار مطبوع كامل في نفس الصفحة، فلا تخمين فيه.",
+    "instruction_ar": "استمع وتابع المحادثة."
    },
    {
     "exercise": "B",
@@ -190,7 +191,8 @@
     "instruction": "Talk about the weather with a partner. Decide what to do.",
     "answers_ar": "تدريب حرّ بالنموذج: It's very sunny today. — Let's go to the beach. · It's raining. — Let's stay at home. · It's very windy. — Let's go to the kite festival.",
     "why_ar": "نتحدث عن الطقس ونقرر: «It's raining. — Let's stay at home». ولماذا Let's؟ لأنها اقتراح. ولماذا يتبع القرار الطقس؟ لأن كل نشاط يحتاج جوًا مناسبًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث عن الطقس مع زميلك، وقرّرا ما ستفعلانه."
    }
   ],
   "workbook_answers": [
@@ -201,7 +203,8 @@
     "instruction": "Which sentences are true? Which are false? Write T or F. (CB page 78)",
     "answers_ar": "1 F · 2 F · 3 F · 4 T",
     "why_ar": "صح أو خطأ على حوار 10.2: نرجع إلى الحوار. ولماذا؟ لأن الحكم يأتي من الكلام لا من الذاكرة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أي الجمل صحيحة وأيها خاطئة؟ اكتب T أو F. (كتاب الحصة ص78)"
    },
    {
     "exercise": "B",
@@ -210,7 +213,8 @@
     "instruction": "Correct the false sentences.",
     "answers_ar": "1 Lucy wants to go to the bird safari. · 2 Jack thinks birds aren't interesting. · 3 Windy days are good for flying kites. (ولا: Rainy days are not good for flying kites.)",
     "why_ar": "نصحح الجمل الخاطئة: «Lucy wants to go to the bird safari». ولماذا؟ لأن لوسي هي التي اقترحت الطيور، وجاك قال إنها لا تهمه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "صحّح الجمل الخاطئة."
    },
    {
     "exercise": "C",
@@ -219,7 +223,8 @@
     "instruction": "Answer the questions.",
     "answers_ar": "1 و 2 جواب حرّ: مثال — On sunny afternoons I play football outside. · On windy Fridays I fly my kite.",
     "why_ar": "نجيب: «On sunny afternoons I play football». ولماذا on؟ لأنها تأتي مع الأيام والوصف المرتبط بها.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أجب عن الأسئلة."
    }
   ],
   "images": [
@@ -266,25 +271,29 @@
     "q_en": "Birds aren't very interesting.",
     "options": "Jack قالها|Lucy قالتها|المدرس قالها",
     "answer": "Jack قالها",
-    "why_ar": "جاك هو الذي رفض سفاري الطيور."
+    "why_ar": "جاك هو الذي رفض سفاري الطيور.",
+    "q_ar": "الطيور ليست مثيرة جدًا للاهتمام."
    },
    {
     "q_en": "It's ___ cold, so Jack doesn't want to go out.",
     "options": "very|too|much",
     "answer": "too",
-    "why_ar": "too ثم صفة تعني أكثر من اللازم."
+    "why_ar": "too ثم صفة تعني أكثر من اللازم.",
+    "q_ar": "الجو ___ بارد، لذلك لا يريد Jack الخروج."
    },
    {
     "q_en": "Let's ___ to the dinosaur exhibition.",
     "options": "going|go|to go",
     "answer": "go",
-    "why_ar": "بعد Let's يأتي الفعل بدون to وبلا ing."
+    "why_ar": "بعد Let's يأتي الفعل بدون to وبلا ing.",
+    "q_ar": "هيا ___ إلى معرض الديناصورات."
    },
    {
     "q_en": "___ shall we do today?",
     "options": "What|Where|Who",
     "answer": "What",
-    "why_ar": "نسأل عن الفعل بـWhat."
+    "why_ar": "نسأل عن الفعل بـWhat.",
+    "q_ar": "___ نفعل اليوم؟"
    }
   ],
   "meta": {

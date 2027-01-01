@@ -160,7 +160,8 @@
     "answers_ar": "1 → B at school · 2 → F at the cinema · 3 → E at the clothes shop · 4 → A at home · 5 → D at the cafe · 6 → C at the doctor's",
     "why_ar": "نطابق الحوار بالصورة: at school وat the cinema وat the clothes shop. ولماذا؟ لأن كل حوار يذكر مكانًا، والصورة هي الدليل.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوارات الستّ مطبوعة كاملة في نفس الصفحة، فالتوصيل يتقرا منها بدون تخمين."
+    "verify_note_ar": "تمرين سماع: الصوت الرسمي غير متوفر معانا. الحوارات الستّ مطبوعة كاملة في نفس الصفحة، فالتوصيل يتقرا منها بدون تخمين.",
+    "instruction_ar": "استمع إلى المحادثات واربطها بالصور."
    },
    {
     "exercise": "C",
@@ -168,7 +169,8 @@
     "instruction": "Now practise the conversations.",
     "answers_ar": "تدريب حرّ: نقول الحوارات الستّة مع الزميل.",
     "why_ar": "نقرأ الحوارات الستة مع الزميل. ولماذا؟ لأن نبرة السؤال تختلف عن نبرة الجواب، والقراءة تثبتها.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الآن تدرّب على المحادثات."
    }
   ],
   "workbook_answers": [
@@ -179,7 +181,8 @@
     "instruction": "Ask and answer questions about Ali's favourite things.",
     "answers_ar": "sport: football · fruit: bananas · meat: meat (شيش كباب) · drink: milk · activity: reading · animal: camel · day: Friday (الجمعة محوّطة في التقويم)",
     "why_ar": "نجيب عن أفضليات علي من الصور: football وbananas وmilk. ولماذا من الصورة؟ لأن الأجوبة في الرسم، ولا نخمّن.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اسأل وأجب عن أسئلة حول الأشياء المفضّلة لعلي."
    },
    {
     "exercise": "B",
@@ -188,7 +191,8 @@
     "instruction": "Now ask questions about your partner's favourite things.",
     "answers_ar": "تدريب حرّ: What's your favourite fruit? — Bananas.",
     "why_ar": "نسأل صاحبنا: «What's your favourite fruit? — Bananas». ولماذا What's؟ لأنها اختصار What is، والسؤال عن شيء واحد.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الآن اسأل أسئلة عن الأشياء المفضّلة لزميلك."
    },
    {
     "exercise": "C",
@@ -197,7 +201,8 @@
     "instruction": "Sound and spelling practice C — Letter a has different sounds. Say the words in the box and write them in the correct places.",
     "answers_ar": "are /ɑː/: car · plant · glass · start — cake /eɪ/: date · grape · make · table — at /æ/: bag · cat · flat · map",
     "why_ar": "حرف a له ثلاثة أصوات: /ɑː/ في car، و/eɪ/ في cake، و/æ/ في bag. ولماذا؟ لأن النطق يتبع الكلمة لا الحرف.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تدريب الصوت والهجاء C — لحرف a أصوات مختلفة. قل الكلمات في الصندوق واكتبها في أماكنها الصحيحة."
    },
    {
     "exercise": "D",
@@ -206,7 +211,8 @@
     "instruction": "Make words with this sound: ea in teach.",
     "answers_ar": "1 tea · 2 eat · 3 read · 4 meat · 5 speak · 6 beach · 7 please",
     "why_ar": "ea تُنطق /iː/ في teach، فنجد كلمات بالصوت نفسه: tea وeat وread. ولماذا؟ لأن الحروف نفسها تعطي الصوت نفسه في الغالب.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "كوّن كلمات بهذا الصوت: ea في teach."
    },
    {
     "exercise": "E",
@@ -215,7 +221,8 @@
     "instruction": "Make words with this sound: er in teacher.",
     "answers_ar": "father · mother · brother · sister · driver",
     "why_ar": "er في teacher تُنطق /ə/، والصوت نفسه في father وmother وbrother. ولماذا؟ لأن المقطع الأخير في أسماء العائلة ضعيف دائمًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "كوّن كلمات بهذا الصوت: er في teacher."
    }
   ],
   "images": [
@@ -262,25 +269,29 @@
     "q_en": "You use these to write with.",
     "options": "pens and pencils|shoes|colours",
     "answer": "pens and pencils",
-    "why_ar": "الكتابة بالقلم والمسطرة."
+    "why_ar": "الكتابة بالقلم والمسطرة.",
+    "q_ar": "تستعمل هذه لتكتب بها."
    },
    {
     "q_en": "Green, yellow and brown are ___.",
     "options": "colours|fruit|clothes",
     "answer": "colours",
-    "why_ar": "هذه ألوان."
+    "why_ar": "هذه ألوان.",
+    "q_ar": "الأخضر والأصفر والبني ___."
    },
    {
     "q_en": "An animal with a very long neck.",
     "options": "a giraffe|a camel|a cat",
     "answer": "a giraffe",
-    "why_ar": "الزرافة رقبتها طويلة."
+    "why_ar": "الزرافة رقبتها طويلة.",
+    "q_ar": "حيوان برقبة طويلة جدًا."
    },
    {
     "q_en": "Ali's favourite sport is ___.",
     "options": "football|reading|milk",
     "answer": "football",
-    "why_ar": "الكرة في صورة الرياضة."
+    "why_ar": "الكرة في صورة الرياضة.",
+    "q_ar": "الرياضة المفضلة لعلي هي ___."
    }
   ],
   "meta": {

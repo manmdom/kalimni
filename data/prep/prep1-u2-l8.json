@@ -137,7 +137,8 @@
      }
     ],
     "why_ar": "نطابق كل جملة بصورتها. ولماذا؟ لأن كل جملة تصف شخصًا: عمره ومدينته وإخوته، والوصف هو الذي يوصل إلى الصورة.",
-    "verify_note_ar": "الكتاب لا يحتوي على مفتاح مطبوع للتمرين. التوصيل مستخرج من إشارات الصور نفسها (1 يناير 2027)، وأوضح إشارة هي السمّاعة الطبية في b."
+    "verify_note_ar": "الكتاب لا يحتوي على مفتاح مطبوع للتمرين. التوصيل مستخرج من إشارات الصور نفسها (1 يناير 2027)، وأوضح إشارة هي السمّاعة الطبية في b.",
+    "instruction_ar": "اقرأ الجمل واربطها بالصور الصحيحة."
    },
    {
     "exercise": "B",
@@ -145,7 +146,8 @@
     "instruction": "Talk about other people in pairs.",
     "answers_ar": "تمرين كلام. النموذج المطبوع: «She's got an older sister and a younger brother. She lives in a big flat. Who is she?» والجواب: Aisha! — الطالب يوصف واحد من الصف والثاني يخمّن (بدون تخمين في الكتاب: الجواب المطبوع Aisha).",
     "audio_needed": false,
-    "why_ar": "نصف شخصًا في الصف: «She's got an older sister and a younger brother. She lives in a big flat. Who is she?». ولماذا نبدأ بـShe's got؟ لأنها تصف العائلة، وlives تصف المكان، وبهما نعرف من هي."
+    "why_ar": "نصف شخصًا في الصف: «She's got an older sister and a younger brother. She lives in a big flat. Who is she?». ولماذا نبدأ بـShe's got؟ لأنها تصف العائلة، وlives تصف المكان، وبهما نعرف من هي.",
+    "instruction_ar": "تحدّث عن أشخاص آخرين في ثنائيات."
    }
   ],
   "workbook_answers": [
@@ -169,7 +171,8 @@
      }
     ],
     "why_ar": "نرتب الكلمات لنصنع سؤالًا: «Where do you live?». ولماذا do؟ لأنها الفعل المساعد في المضارع البسيط، وموضعها بعد أداة الاستفهام، وهي القاعدة نفسها التي في 1.6.",
-    "verify_note_ar": "الصفحة مقروءة من ص19 (1 يناير 2027)."
+    "verify_note_ar": "الصفحة مقروءة من ص19 (1 يناير 2027).",
+    "instruction_ar": "رتّب الكلمات ترتيبًا صحيحًا لتكوين أسئلة."
    },
    {
     "exercise": "B",
@@ -178,7 +181,8 @@
     "instruction": "Listen and check your answers. Who is speaking?",
     "answers_ar": "لا يُحلّ من الصفحة: التمرين سماع. الأسئلة الثلاثة في A هي الصح، لكن «من المتحدث» لا نعرفه بدون الصوت، والصوت الرسمي لأولى إعدادي غير متوفر.",
     "audio_needed": true,
-    "why_ar": "تمرين سماع: الأسئلة صحيحة، أما من يتكلم فلا نعرفه بدون صوت. ولماذا لا نخمّن؟ لأن الاسم غير مكتوب في الصفحة."
+    "why_ar": "تمرين سماع: الأسئلة صحيحة، أما من يتكلم فلا نعرفه بدون صوت. ولماذا لا نخمّن؟ لأن الاسم غير مكتوب في الصفحة.",
+    "instruction_ar": "استمع وتأكد من أجوبتك. من المتحدث؟"
    },
    {
     "exercise": "C",
@@ -187,7 +191,8 @@
     "instruction": "Work with a partner. Ask and answer the questions.",
     "answers_ar": "تمرين كلام. نموذج: Where do you live? — I live in Tripoli. / What do you do every day? — I go to school and I do my homework. / What do you do in the evening? — I sometimes watch TV and I always read a book.",
     "audio_needed": false,
-    "why_ar": "نجيب عن الأسئلة الثلاثة عن حياتنا: I live in… وI go to school… وI sometimes watch TV. ولماذا يبدأ الجواب بـI؟ لأن السؤال بـdo you، والجواب يعود إلى الفاعل you فيصير I."
+    "why_ar": "نجيب عن الأسئلة الثلاثة عن حياتنا: I live in… وI go to school… وI sometimes watch TV. ولماذا يبدأ الجواب بـI؟ لأن السؤال بـdo you، والجواب يعود إلى الفاعل you فيصير I.",
+    "instruction_ar": "اعمل مع زميلك، واسأل وأجب عن الأسئلة."
    }
   ],
   "images": [
@@ -230,7 +235,8 @@
      "Who"
     ],
     "answer": "Where",
-    "why_ar": "السؤال عن المكان يبدأ بـWhere."
+    "why_ar": "السؤال عن المكان يبدأ بـWhere.",
+    "q_ar": "___ تسكن؟ — أسكن في بنغازي."
    },
    {
     "q_en": "I work with animals. I ___ work in the city.",
@@ -240,7 +246,8 @@
      "sometimes"
     ],
     "answer": "never",
-    "why_ar": "«لا أعمل في المدينة أبدًا» يقابلها never."
+    "why_ar": "«لا أعمل في المدينة أبدًا» يقابلها never.",
+    "q_ar": "أعمل مع الحيوانات. أنا ___ أعمل في المدينة."
    },
    {
     "q_en": "What do you do ___ the evening?",
@@ -250,7 +257,8 @@
      "at"
     ],
     "answer": "in",
-    "why_ar": "أوقات اليوم تُقال in the evening وin the morning وin the afternoon."
+    "why_ar": "أوقات اليوم تُقال in the evening وin the morning وin the afternoon.",
+    "q_ar": "ماذا تفعل ___ المساء؟"
    }
   ],
   "meta": {

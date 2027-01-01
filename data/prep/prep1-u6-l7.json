@@ -171,7 +171,8 @@
     "instruction": "Listen and say the months of the year.",
     "answers_ar": "الشهور بالترتيب: January, February, March, April, May, June, July, August, September, October, November, December. ودائرة إنجلترا: spring (مارس–مايو)، summer (يونيو–أغسطس)، autumn (سبتمبر–نوفمبر)، winter (ديسمبر–فبراير).",
     "why_ar": "الشهور بالترتيب: January وFebruary حتى December. ولماذا نحفظها بالترتيب؟ لأن التواريخ والفصول تُبنى عليها. ودائرة إنجلترا تبين أي شهر في أي فصل.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وقل شهور السنة."
    },
    {
     "exercise": "B",
@@ -194,14 +195,16 @@
       "why_ar": "ديسمبر في الشتاء، والجو بارد."
      }
     ],
-    "why_ar": "نطابق السؤال بالجواب: «When is the summer? — It's from June to August». ولماذا from ثم to؟ لأنها تحدد البداية والنهاية، وهذا ما يحدد الفصل."
+    "why_ar": "نطابق السؤال بالجواب: «When is the summer? — It's from June to August». ولماذا from ثم to؟ لأنها تحدد البداية والنهاية، وهذا ما يحدد الفصل.",
+    "instruction_ar": "اربط الأسئلة بالأجوبة عن إنجلترا."
    },
    {
     "exercise": "C",
     "printed_page": 51,
     "instruction": "Ask and answer similar questions about Australia.",
     "answers_ar": "نماذج: When is the summer in Australia? — It's from December to February. / Which is the first month of winter? — It's June. / What's the weather like in July? — It's cold.",
-    "why_ar": "الأسئلة نفسها عن أستراليا: الصيف من ديسمبر إلى فبراير. ولماذا معكوسة؟ لأن أستراليا في نصف الكرة الآخر، فالفصول تنعكس."
+    "why_ar": "الأسئلة نفسها عن أستراليا: الصيف من ديسمبر إلى فبراير. ولماذا معكوسة؟ لأن أستراليا في نصف الكرة الآخر، فالفصول تنعكس.",
+    "instruction_ar": "اسأل وأجب عن أسئلة مشابهة عن أستراليا."
    }
   ],
   "workbook_answers": [
@@ -211,7 +214,8 @@
     "lesson_code": "6.7",
     "instruction": "Match the words.",
     "answers_ar": "Jan→January، Feb→February، Mar→March، Apr→April، May→May، Jun→June، Jul→July، Aug→August، Sep→September، Oct→October، Nov→November، Dec→December.",
-    "why_ar": "نصل الاختصار بالشهر: Jan مع January، وSep مع September. ولماذا؟ لأن الاختصارات تُستعمل في التواريخ، ولا بد من معرفتها."
+    "why_ar": "نصل الاختصار بالشهر: Jan مع January، وSep مع September. ولماذا؟ لأن الاختصارات تُستعمل في التواريخ، ولا بد من معرفتها.",
+    "instruction_ar": "اربط الكلمات."
    },
    {
     "exercise": "B",
@@ -219,7 +223,8 @@
     "lesson_code": "6.7",
     "instruction": "Write the months in the correct order.",
     "answers_ar": "1 January، 2 February، 3 March، 4 April، 5 May، 6 June، 7 July، 8 August، 9 September، 10 October، 11 November، 12 December.",
-    "why_ar": "نرتب الشهور: 1 January و2 February. ولماذا بالترتيب؟ لأن سؤال أول شهر وآخر شهر يحتاج الترتيب."
+    "why_ar": "نرتب الشهور: 1 January و2 February. ولماذا بالترتيب؟ لأن سؤال أول شهر وآخر شهر يحتاج الترتيب.",
+    "instruction_ar": "اكتب الشهور بالترتيب الصحيح."
    },
    {
     "exercise": "C",
@@ -258,7 +263,8 @@
       "why_ar": "من دائرة أستراليا، وهي معكوسة."
      }
     ],
-    "why_ar": "نجيب: «There are twelve months in a year»، و«January is the first month». ولماذا are؟ لأن twelve جمع، وmonths جمع فيأخذ are."
+    "why_ar": "نجيب: «There are twelve months in a year»، و«January is the first month». ولماذا are؟ لأن twelve جمع، وmonths جمع فيأخذ are.",
+    "instruction_ar": "أجب عن الأسئلة."
    }
   ],
   "images": [
@@ -317,7 +323,8 @@
      "ten"
     ],
     "answer": "twelve",
-    "why_ar": "اثنا عشر."
+    "why_ar": "اثنا عشر.",
+    "q_ar": "كم شهرًا في السنة؟"
    },
    {
     "q_en": "___ is the first month.",
@@ -327,7 +334,8 @@
      "June"
     ],
     "answer": "January",
-    "why_ar": "يناير أول شهر."
+    "why_ar": "يناير أول شهر.",
+    "q_ar": "___ هو الشهر الأول."
    },
    {
     "q_en": "In Australia the summer is from December to ___ .",
@@ -337,7 +345,8 @@
      "June"
     ],
     "answer": "February",
-    "why_ar": "الصيف عندهم من ديسمبر إلى فبراير."
+    "why_ar": "الصيف عندهم من ديسمبر إلى فبراير.",
+    "q_ar": "في أستراليا الصيف من ديسمبر إلى ___ ."
    },
    {
     "q_en": "The first month of autumn in England is ___ .",
@@ -347,7 +356,8 @@
      "November"
     ],
     "answer": "September",
-    "why_ar": "الخريف يبدأ في سبتمبر."
+    "why_ar": "الخريف يبدأ في سبتمبر.",
+    "q_ar": "أول شهر في الخريف في إنجلترا هو ___ ."
    }
   ],
   "meta": {

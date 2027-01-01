@@ -172,7 +172,8 @@
     "instruction": "Look at the pictures. Say what they are doing.",
     "answers_ar": "الصور الثمانية: make lunch · tidy the bedroom · sweep the floor · clean the kitchen · water the plants · wash the dishes · answer the telephone · look after the baby.",
     "why_ar": "الأفعال: make lunch وtidy the bedroom وsweep the floor وwater the plants وwash the dishes وanswer the telephone وlook after the baby. ولماذا لكل فعل غرضه؟ لأن عمل البيت له أفعال ثابتة، وكل فعل يأخذ غرضه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر إلى الصور وقل ماذا يفعلون."
    },
    {
     "exercise": "B",
@@ -180,7 +181,8 @@
     "instruction": "Look and say.",
     "answers_ar": "مثال الكتاب: I often look after the baby, but I never make lunch. والطالب يبني جمل مثلها بظروف التكرار.",
     "why_ar": "نبني جملًا بظروف التكرار: «I often look after the baby, but I never make lunch». ولماذا often وnever؟ لأنها تبين مقدار تكرار العمل، وموضعها قبل الفعل، كما أخذنا في 2.6.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر وقل."
    }
   ],
   "workbook_answers": [
@@ -192,7 +194,8 @@
     "answers_ar": "1 sweep the floor · 2 tidy your bedroom · 3 wash the dishes · 4 answer the telephone · 5 water the plants · 6 clean the kitchen · 7 look after the baby · 8 make lunch.",
     "why_ar": "نختار الفعل الصحيح: sweep the floor وwash the dishes. ولماذا؟ لأن لكل غرض فعلًا واحدًا يأتي معه عادة.",
     "audio_needed": false,
-    "verify_note_ar": "الكتاب مطبوع فيه «telephone» بدون the في بند 4؛ كتبنا الصيغة القياسية answer the telephone."
+    "verify_note_ar": "الكتاب مطبوع فيه «telephone» بدون the في بند 4؛ كتبنا الصيغة القياسية answer the telephone.",
+    "instruction_ar": "اختر الأفعال الأنسب لتكوين عبارات."
    },
    {
     "exercise": "B",
@@ -201,7 +204,8 @@
     "instruction": "Which verbs go with these words?",
     "answers_ar": "clothes → wash · the house → clean · questions → answer · your hands → wash · your sister → look after · your desk → tidy.",
     "why_ar": "نصل الأفعال بالكلمات: clothes مع wash، وquestions مع answer. ولماذا؟ لأن الفعل نفسه يخدم مع أكثر من غرض بشرط أن يناسب المعنى.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أي الأفعال تأتي مع هذه الكلمات؟"
    },
    {
     "exercise": "C",
@@ -210,7 +214,8 @@
     "instruction": "How often do you do these things?",
     "answers_ar": "جدول فيه 5 صور: tidy the bedroom، make lunch، wash the dishes، answer the telephone، water the plants — والطالب يأشّر always/often/sometimes/hardly ever/never.",
     "why_ar": "نؤشر كم مرة نفعل كل عمل: always وoften وsometimes وhardly ever وnever. ولماذا خمس درجات؟ لأن التكرار درجات لا نعم ولا لا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "كم مرة تفعل هذه الأشياء؟"
    }
   ],
   "images": [
@@ -269,7 +274,8 @@
      "often"
     ],
     "answer": "never",
-    "why_ar": "من لا يعرف الطبخ لا يصنع الغداء أبدًا."
+    "why_ar": "من لا يعرف الطبخ لا يصنع الغداء أبدًا.",
+    "q_ar": "أنا ___ أعدّ الغداء. لا أعرف الطبخ."
    },
    {
     "q_en": "She ___ helps her mother. Every day!",
@@ -279,7 +285,8 @@
      "never"
     ],
     "answer": "always",
-    "why_ar": "«كل يوم» تعني دائمًا."
+    "why_ar": "«كل يوم» تعني دائمًا.",
+    "q_ar": "هي ___ تساعد أمها. كل يوم!"
    },
    {
     "q_en": "___ the plants, please.",
@@ -289,7 +296,8 @@
      "Sweep"
     ],
     "answer": "Water",
-    "why_ar": "النبات يُسقى."
+    "why_ar": "النبات يُسقى.",
+    "q_ar": "___ النباتات من فضلك."
    },
    {
     "q_en": "a ___ kitchen",
@@ -299,7 +307,8 @@
      "wash"
     ],
     "answer": "clean",
-    "why_ar": "قبل الاسم تأتي الصفة clean."
+    "why_ar": "قبل الاسم تأتي الصفة clean.",
+    "q_ar": "مطبخ ___"
    }
   ],
   "meta": {

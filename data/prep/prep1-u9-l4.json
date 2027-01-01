@@ -204,7 +204,8 @@
     "instruction": "Talk about the pictures.",
     "answers_ar": "الواجهة فيها ثلاث خزائن: 1 عروستين وكرة قدم وشطرنج وسيارة لعبة وكور بللور · 2 دفاتر وأقلام وألوان وكنّاشات · 3 قميص وبنطلون وحزام وشال وبلوفر وصندل وتقاشر.",
     "why_ar": "الواجهة فيها ثلاث خزائن: ألعاب وقرطاسية وملابس. ولماذا نقسم؟ لأن كل خزانة فيها نوع، وهذا يساعدنا على اختيار هدية.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث عن الصور."
    },
    {
     "exercise": "B",
@@ -212,7 +213,8 @@
     "instruction": "Find these things.",
     "answers_ar": "الأشياء في الصندوق: a doll (عروسة في الخزانة الأولى) · toys (اللعب في الخزانة الأولى) · a box of paints (علبة الألوان في الخزانة الوسطى) · a scarf (الشال في الخزانة الثالثة) · a belt (الحزام في الخزانة الثالثة) · a book (كتاب/كنّاش في الخزانة الوسطى) · a chess game (الشطرنج في الخزانة الأولى) · a notebook (كنّاش في الخزانة الوسطى) · sandals (الصندل في الخزانة الثالثة).",
     "why_ar": "نجد الأشياء في الخزائن: a doll في الأولى، وa box of paints في الوسطى، وa scarf في الثالثة. ولماذا من الصورة؟ لأن كل شيء في موضعه، والصورة هي الدليل.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اعثر على هذه الأشياء."
    }
   ],
   "workbook_answers": [
@@ -223,7 +225,8 @@
     "instruction": "Label the pictures. Use the words in the box.",
     "answers_ar": "1 game (لعبة شطرنج) · 2 belt · 3 scarf · 4 toy (سيارة لعبة) · 5 jumper · 6 a box of paints · 7 a pair of sandals · 8 a pair of socks.",
     "why_ar": "نسمي الصور: game وbelt وscarf وtoy وjumper. ولماذا a pair of؟ لأن sandals وsocks اثنان، فلا نقول a sandal.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "سمِّ الصور مستعملًا الكلمات في الصندوق."
    },
    {
     "exercise": "B",
@@ -232,7 +235,8 @@
     "instruction": "Read and write the conversation. Use the sentences in the box.",
     "answers_ar": "A: What shall I buy for my brother? · B: **How old is he?** · A: He's fourteen. · B: **How about a box of paints?** · A: No. He doesn't like painting. · B: **How about this belt?** · A: No. It's too expensive. · B: **How about a pair of socks?** · A: That's a good idea! He needs new socks.",
     "why_ar": "نكمل الحوار بجمل من الصندوق: «How old is he? — He's fourteen». ولماذا نسأل عن العمر؟ لأن الهدية تتبع عمر الشخص، وهذا ما سنراه في 9.5.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ واكتب المحادثة مستعملًا الجمل في الصندوق."
    },
    {
     "exercise": "C",
@@ -241,7 +245,8 @@
     "instruction": "Read the conversation with a partner.",
     "answers_ar": "نفس حوار B كامل — قراية بصوت مع الزميل.",
     "why_ar": "نقرأ الحوار بصوت مع الزميل. ولماذا؟ لأن نبرة السؤال والرفض تختلف، والقراءة تثبتها.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ المحادثة مع زميلك."
    }
   ],
   "images": [
@@ -300,7 +305,8 @@
      "a pair of socks"
     ],
     "answer": "a box of paints",
-    "why_ar": "السبب في الجواب أنه يحب الرسم."
+    "why_ar": "السبب في الجواب أنه يحب الرسم.",
+    "q_ar": "ما رأيك في ___ ؟ — فكرة جيدة! هو يحب الرسم."
    },
    {
     "q_en": "a ___ of socks",
@@ -310,7 +316,8 @@
      "packet"
     ],
     "answer": "pair",
-    "why_ar": "الجوارب تأتي اثنين، فنقول a pair of socks."
+    "why_ar": "الجوارب تأتي اثنين، فنقول a pair of socks.",
+    "q_ar": "___ من الجوارب"
    },
    {
     "q_en": "It's ___ expensive. I can't buy it.",
@@ -320,7 +327,8 @@
      "two"
     ],
     "answer": "too",
-    "why_ar": "too expensive تعني «غالٍ أكثر من اللازم»."
+    "why_ar": "too expensive تعني «غالٍ أكثر من اللازم».",
+    "q_ar": "إنه ___ غالٍ. لا أستطيع شراءه."
    },
    {
     "q_en": "She ___ play with toys.",
@@ -330,7 +338,8 @@
      "isn't"
     ],
     "answer": "doesn't",
-    "why_ar": "مع she نستعمل doesn't والفعل بدون s."
+    "why_ar": "مع she نستعمل doesn't والفعل بدون s.",
+    "q_ar": "هي ___ تلعب بالألعاب."
    }
   ],
   "meta": {

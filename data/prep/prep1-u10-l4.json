@@ -178,7 +178,8 @@
     "answers_ar": "1 الجرّة الطينية القديمة → Egyptian room (وغرفة الرومان كذلك تنفع: كلتاهما آثار قديمة). · 2 الغرفة التي فيها أثر حشرة أو نبتة (حفرية) → dinosaur room. · 3 الكوب والفنجان → cafe.",
     "why_ar": "نحدد أين نجد الأشياء: الجرة الطينية في القاعة المصرية، والحفرية في قاعة الديناصورات، والكوب في المقهى. ولماذا؟ لأن لكل قاعة نوع آثارها.",
     "audio_needed": false,
-    "verify_note_ar": "الكتاب لا يحتوي على مفتاح للتمرين. الجواب مبني على أسماء الغرف والخريطة، والجرّة الطينية تنفع غرفة الرومان كذلك — ولا نؤكد أيًّا منهما."
+    "verify_note_ar": "الكتاب لا يحتوي على مفتاح للتمرين. الجواب مبني على أسماء الغرف والخريطة، والجرّة الطينية تنفع غرفة الرومان كذلك — ولا نؤكد أيًّا منهما.",
+    "instruction_ar": "أين تجد هذه الأشياء؟"
    },
    {
     "exercise": "B",
@@ -186,7 +187,8 @@
     "instruction": "Read the conversation.",
     "answers_ar": "الحوار مطبوع كامل، لا يحتوي على فراغات.",
     "why_ar": "الحوار مطبوع كامل. ولماذا نقرأه؟ لأنه يبين كيف نسأل عن الطريق في المتحف: «Can you tell me the way to…?».",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ المحادثة."
    },
    {
     "exercise": "C",
@@ -194,7 +196,8 @@
     "instruction": "Practise similar conversations with a partner about the other rooms.",
     "answers_ar": "تدريب حرّ: Excuse me, can you tell me the way to the Egyptian room? — Yes, it's next to the Roman room. Go straight on past the cafe.",
     "why_ar": "الحوار نفسه عن قاعات أخرى: «it's next to the Roman room». ولماذا next to؟ لأنها تحدد المكان بدقة أكثر من near.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تدرّب مع زميلك على محادثات مشابهة عن الغرف الأخرى."
    }
   ],
   "workbook_answers": [
@@ -205,7 +208,8 @@
     "instruction": "Put the words into the correct order to make questions.",
     "answers_ar": "1 What did you see? · 2 Did you go to the museum yesterday? · 3 What did you think of it? · 4 Will you go back? · 5 Did you do anything else?",
     "why_ar": "نرتب الكلمات لنصنع أسئلة: «What did you see?». ولماذا did؟ لأن السؤال في الماضي، والفعل بعده مجرد.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "رتّب الكلمات ترتيبًا صحيحًا لتكوين أسئلة."
    },
    {
     "exercise": "B",
@@ -214,7 +218,8 @@
     "instruction": "Now read and complete the conversation.",
     "answers_ar": "A: Did you go to the museum yesterday? — B: Yes, I did. · A: What did you think of it? — B: I liked it. It was really good. · A: What did you see? — B: I saw some dinosaurs and some very old things in the Roman room. · A: Did you buy anything? — B: Yes, I bought some model dinosaurs in the shop. · A: Will you go back? — B: Yes, I want to go to the Egyptian room next time.",
     "why_ar": "نكمل الحوار: «Yes, I did. — I liked it». ولماذا liked وbought وsaw؟ لأنها كلها ماضٍ، والجواب يجب أن يطابق السؤال.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الآن اقرأ وأكمل المحادثة."
    },
    {
     "exercise": "C",
@@ -223,7 +228,8 @@
     "instruction": "Circle the odd one out. Say why. Look at the questions in the box.",
     "answers_ar": "1 ice-cream (ليس فاكهة — مثال مطبوع) · 2 oil (لا يُشرب) · 3 salad (لا يُطبخ) · 4 shop (لا يُلبس) · 5 nice (ليس لون) · 6 book (لا يُكتب به) · 7 toy (لا يُقرأ) · 8 plane (ليس حيوان) · 9 run (ليس اتجاه) · 10 stripes (ليس لبسة) · 11 shelf (ليس نبتة) · 12 tail (ليس من جسم الإنسان)",
     "why_ar": "نختار المختلف ونذكر السبب: ice-cream لأنه ليس فاكهة، وoil لأنه لا يُشرب. ولماذا نعلل؟ لأن السؤال يقول Say why، والسبب هو الذي يبين أنك فهمت الفئة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ضع دائرة حول الكلمة الشاذة وقل لماذا. انظر إلى الأسئلة في الصندوق."
    }
   ],
   "images": [
@@ -286,25 +292,29 @@
     "q_en": "___ can you find these things?",
     "options": "Where|What|Who",
     "answer": "Where",
-    "why_ar": "نسأل عن المكان بـWhere."
+    "why_ar": "نسأل عن المكان بـWhere.",
+    "q_ar": "___ يمكنك أن تجد هذه الأشياء؟"
    },
    {
     "q_en": "The dinosaur room is next ___ the plant room.",
     "options": "to|at|on",
     "answer": "to",
-    "why_ar": "next to تعني «بجانب»."
+    "why_ar": "next to تعني «بجانب».",
+    "q_ar": "قاعة الديناصورات ___ قاعة النباتات."
    },
    {
     "q_en": "Go straight ___ past the cafe.",
     "options": "on|in|to",
     "answer": "on",
-    "why_ar": "go straight on تعني «امش مباشرة»."
+    "why_ar": "go straight on تعني «امش مباشرة».",
+    "q_ar": "امشِ مستقيمًا ___ متجاوزًا المقهى."
    },
    {
     "q_en": "___ you go to the museum yesterday?",
     "options": "Did|Do|Were",
     "answer": "Did",
-    "why_ar": "السؤال في الماضي يكون بـDid ثم المصدر."
+    "why_ar": "السؤال في الماضي يكون بـDid ثم المصدر.",
+    "q_ar": "___ تذهب إلى المتحف أمس؟"
    }
   ],
   "meta": {

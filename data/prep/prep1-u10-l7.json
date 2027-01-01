@@ -163,7 +163,8 @@
     "instruction": "Where were you yesterday? Talk about the places.",
     "answers_ar": "تدريب حرّ على ستّ صور: at home · at school · at the doctor's · at the cafe · at the clothes shop · at the cinema. نموذج: Where were you yesterday? — I was at the cafe with my brother.",
     "why_ar": "نتحدث عن الأمس: «Where were you yesterday? — I was at the café». ولماذا was؟ لأن yesterday ماضٍ، والفعل be في الماضي was أو were.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أين كنت أمس؟ تحدّث عن الأماكن."
    }
   ],
   "workbook_answers": [
@@ -175,7 +176,8 @@
     "answers_ar": "نموذج: This is a photo of me on the beach with my brothers and friends. Mustafa is wearing a yellow T-shirt and blue shorts. He is playing football. Omar is running next to him. Khalid is on the beach with them. The man is swimming in the sea. Hasan is sitting on the sand and he is drinking orange juice. A girl is sitting next to him. A woman is sitting next to her and she is reading a magazine.",
     "why_ar": "نصف صورة علي بجمل كاملة: Mustafa is wearing ثم He is playing. ولماذا نبدأ بالاسم؟ لأن لكل واحد في الصورة اسمًا، والوصف يتبع الاسم.",
     "audio_needed": false,
-    "verify_note_ar": "الكتاب طلب الخمسة بالاسم لكن ما حدّدش منو هو منو في الصورة. الصورة فيها ولدين + راجل عايم + بنت + ست؛ التوزيع في النموذج مقبول وغير مؤكَّد."
+    "verify_note_ar": "الكتاب طلب الخمسة بالاسم لكن ما حدّدش منو هو منو في الصورة. الصورة فيها ولدين + راجل عايم + بنت + ست؛ التوزيع في النموذج مقبول وغير مؤكَّد.",
+    "instruction_ar": "صف صورة علي. (كتاب الحصة ص82) اكتب عن مصطفى وخالد وعمر وحسن والرجل."
    },
    {
     "exercise": "B",
@@ -184,7 +186,8 @@
     "instruction": "Read and write the words. What are they?",
     "answers_ar": "1 pens and pencils · 2 colours · 3 coats / jumpers · 4 a giraffe · 5 fruit · 6 shoes · 7 a zoo · 8 hungry · 9 dinosaurs · 10 the doctor's / hospital",
     "why_ar": "نكتب الكلمات من الوصف: pens and pencils وcolours وa zoo. ولماذا؟ لأن كل تعريف يصف شيئًا، والكلمة هي الجواب.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ واكتب الكلمات. ما هي؟"
    }
   ],
   "images": [
@@ -231,25 +234,29 @@
     "q_en": "Where ___ you yesterday?",
     "options": "was|were|are",
     "answer": "were",
-    "why_ar": "مع you نستعمل were."
+    "why_ar": "مع you نستعمل were.",
+    "q_ar": "أين ___ أنت أمس؟"
    },
    {
     "q_en": "I ___ at home yesterday.",
     "options": "was|were|am",
     "answer": "was",
-    "why_ar": "مع I نستعمل was."
+    "why_ar": "مع I نستعمل was.",
+    "q_ar": "أنا ___ في البيت أمس."
    },
    {
     "q_en": "She's ill. She's at the ___.",
     "options": "doctor's|cafe|cinema",
     "answer": "doctor's",
-    "why_ar": "المريض يذهب إلى الطبيب."
+    "why_ar": "المريض يذهب إلى الطبيب.",
+    "q_ar": "هي مريضة، وهي في ___."
    },
    {
     "q_en": "We watched a film at the ___.",
     "options": "cinema|shop|school",
     "answer": "cinema",
-    "why_ar": "الفيلم في السينما."
+    "why_ar": "الفيلم في السينما.",
+    "q_ar": "شاهدنا فيلمًا في ___."
    }
   ],
   "meta": {

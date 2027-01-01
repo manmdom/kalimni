@@ -152,7 +152,8 @@
     "answers_ar": "الحوار: فاطمة تسأل ما تشري لهالة — لعبة مرفوضة (عمرها 13) · حزام مرفوض (غالي) · شال مرفوض (لم يعجبها) · علبة ألوان مقبولة (تحب الرسم) وقرّرت تشريها.",
     "why_ar": "الحوار: لعبة مرفوضة لأن عمره 13، وحزام غالٍ، وشال لم يعجبها، وعلبة ألوان مقبولة. ولماذا لكل رفض سببه؟ لأن الهدية يجب أن تناسب العمر والثمن والذوق.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي غير متوفر. النص مطبوع كامل في الصفحة، والحل من النص."
+    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي غير متوفر. النص مطبوع كامل في الصفحة، والحل من النص.",
+    "instruction_ar": "استمع وتابع المحادثة، ثم تدرّب عليها مع زميلك."
    },
    {
     "exercise": "D",
@@ -160,7 +161,8 @@
     "instruction": "Talk with a partner. Suggest and choose presents for the people below.",
     "answers_ar": "تدريب حرّ بالنموذج: How about some sandals for your mother? — No, they're too expensive. I'll get the scarf. — مع: your father · your little brother · your grandfather · your baby cousin · your friend. والتعبيرات: It's too … · He doesn't like … · She doesn't play with …",
     "why_ar": "نقترح: «How about some sandals for your mother? — No, they're too expensive». ولماذا How about؟ لأنها اقتراح ألطف من I want. ولماذا نذكر السبب؟ لأن الرفض بدون سبب لا يمشي.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث مع زميلك، واقترحا واختارا هدايا للأشخاص أدناه."
    }
   ],
   "workbook_answers": [
@@ -172,7 +174,8 @@
     "answers_ar": "التمرين سماع: ست صور (علبة شوكولاتة · شال · كتاب · حزام · علبة ألوان · عروسة) وستة أفراد (older sister · baby sister · mother · grandmother · father · grandfather). بدون الصوت لا نستطيع وصل الصورة بالشخص — لا نخمّن.",
     "verify_note_ar": "تمرين سماع بدون صوت رسمي: لم يُحلّ. الصور والأسماء مكتوبة، والتوصيل يحتاج الصوت.",
     "audio_needed": true,
-    "why_ar": "تمرين سماع: نسمع ونصل الصورة بالشخص. ولماذا لا نخمّن؟ لأن الصوت هو الذي يقول، وهو غير متوفر."
+    "why_ar": "تمرين سماع: نسمع ونصل الصورة بالشخص. ولماذا لا نخمّن؟ لأن الصوت هو الذي يقول، وهو غير متوفر.",
+    "instruction_ar": "استمع وارسم خطوطًا."
    },
    {
     "exercise": "B",
@@ -181,7 +184,8 @@
     "instruction": "What did you choose for your friends and family? (CB page 72)",
     "answers_ar": "جواب حرّ: I chose a box of paints for my sister. / I chose a scarf for my mother.",
     "why_ar": "نقول ما اخترناه ولماذا: «I chose a box of paints for my sister». ولماذا chose؟ لأنها ماضي choose، والاختيار قد حدث.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ماذا اخترت لأصدقائك وعائلتك؟ (كتاب الحصة ص72)"
    },
    {
     "exercise": "C",
@@ -190,7 +194,8 @@
     "instruction": "Write these sentences with the correct punctuation.",
     "answers_ar": "1. Ahmed is twelve. · 2. Khalid goes fishing every Saturday.",
     "why_ar": "نكتب الجمل بعلامات الترقيم: حرف كبير في البداية ونقطة في النهاية. ولماذا؟ لأن الجملة بدون علامات تبقى ناقصة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب هذه الجمل بعلامات الترقيم الصحيحة."
    }
   ],
   "images": [
@@ -249,7 +254,8 @@
      "an"
     ],
     "answer": "a pair of",
-    "why_ar": "الجوارب اثنان، فنقول a pair of socks."
+    "why_ar": "الجوارب اثنان، فنقول a pair of socks.",
+    "q_ar": "ما رأيك في ___ الجوارب؟ — فكرة جيدة! هو يحتاجها."
    },
    {
     "q_en": "___ goes fishing every Saturday.",
@@ -259,7 +265,8 @@
      "KHALID"
     ],
     "answer": "Khalid",
-    "why_ar": "أسماء الناس تبدأ بحرف كبير."
+    "why_ar": "أسماء الناس تبدأ بحرف كبير.",
+    "q_ar": "___ يذهب لصيد السمك كل سبت."
    },
    {
     "q_en": "Ahmed is twelve___",
@@ -269,7 +276,8 @@
      ","
     ],
     "answer": ".",
-    "why_ar": "الجملة خبرية، فتنتهي بنقطة."
+    "why_ar": "الجملة خبرية، فتنتهي بنقطة.",
+    "q_ar": "أحمد في الثانية عشرة ___"
    },
    {
     "q_en": "I'll ___ the paints. She likes painting.",
@@ -279,7 +287,8 @@
      "bought"
     ],
     "answer": "buy",
-    "why_ar": "بعد will أو 'll يأتي الفعل بدون تغيير: I'll buy."
+    "why_ar": "بعد will أو 'll يأتي الفعل بدون تغيير: I'll buy.",
+    "q_ar": "أنا ___ الألوان. هي تحب الرسم."
    }
   ],
   "meta": {

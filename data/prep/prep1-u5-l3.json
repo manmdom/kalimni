@@ -187,7 +187,8 @@
      }
     ],
     "why_ar": "المضارع المستمر: كل واحد يفعل شيئًا الآن. خالد يشرب، وهدى ونسرين تشاهدان. ولماذا is مرة وare مرة؟ لأن الفاعل مفرد مرة وجمع مرة. والقاعدة: am أو is أو are ثم الفعل ثم ing.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وأشر إلى الصورة الصحيحة: It's 5 o'clock."
    },
    {
     "exercise": "B",
@@ -195,7 +196,8 @@
     "instruction": "Now work with a friend. Close your book and ask questions.",
     "answers_ar": "حوار. النموذج المطبوع: Is Ahmed watching TV? — No. He's drawing a picture. نماذج: Is Khalid eating? — No, he's drinking water. / Are Huda and Nisrin watching TV? — Yes, they are. / Is Dad reading? — Yes, he is.",
     "why_ar": "نسأل ونجيب: «Is Ahmed watching TV? — No, he's drawing a picture». ولماذا No, he's؟ لأن السؤال بدأ بـIs، والجواب يتبعها، والنفي يبدأ بـNo ثم الجملة الصحيحة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الآن اعمل مع زميلك، وأغلق كتابك واسأل أسئلة."
    },
    {
     "exercise": "C",
@@ -203,7 +205,8 @@
     "instruction": "What are people in your family doing now?",
     "answers_ar": "حوار حر. نماذج: My father is reading. / My mother is cooking. / My brother is playing football. / I am doing my homework.",
     "why_ar": "نتحدث عن عائلتنا: «My father is reading». ولماذا is؟ لأن father تعني he. ولماذا ing؟ لأن الفعل في المضارع المستمر يأخذ ing دائمًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ماذا يفعل أفراد عائلتك الآن؟"
    }
   ],
   "workbook_answers": [
@@ -234,7 +237,8 @@
       "why_ar": "ولدان يلعبان الكرة على الرمل."
      }
     ],
-    "why_ar": "نكمل الجمل من الصورة: «Dad is swimming». ولماذا is مرة وare مرة؟ لأن Dad مفرد، وHasan and Ali اثنان فيأخذان are."
+    "why_ar": "نكمل الجمل من الصورة: «Dad is swimming». ولماذا is مرة وare مرة؟ لأن Dad مفرد، وHasan and Ali اثنان فيأخذان are.",
+    "instruction_ar": "انظر إلى الصورة وأكمل الجمل."
    },
    {
     "exercise": "B",
@@ -243,7 +247,8 @@
     "instruction": "Work with a partner. Student A – page 81, Student B – page 82. What are the girls doing? Tick your chart.",
     "answers_ar": "تمرين معلومات ناقصة (info gap) بين طالبين: كل واحد ينظر في صفحة مختلفة ويملأ الجدول بالسؤال. لا يحتوي على جواب واحد — الجواب عند كل طالب في صفحته (ص81/82).",
     "why_ar": "تمرين معلومات ناقصة: لكل طالب صفحة (81 أو 82) ويكمل الجدول بالسؤال. ولماذا؟ لأن الجواب موزع، ولا بد من السؤال لتجده، وهي الفكرة نفسها التي في 1.4.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اعمل مع زميلك: الطالب A صفحة 81 والطالب B صفحة 82. ماذا تفعل البنات؟ ضع علامة في جدولك."
    },
    {
     "exercise": "C",
@@ -252,7 +257,8 @@
     "instruction": "Ask and answer questions about your partner's pictures. Tick the other chart.",
     "answers_ar": "تكملة التمرين B: نفس الحوار. النموذج المطبوع: Is Amna watching TV? — No, she isn't.",
     "why_ar": "الحوار نفسه بالجواب القصير: «Is Amna watching TV? — No, she isn't». ولماذا she isn't؟ لأن Amna بنت، والجواب القصير يتبع is.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اسأل وأجب عن أسئلة حول صور زميلك، وضع علامة في الجدول الآخر."
    }
   ],
   "images": [
@@ -319,7 +325,8 @@
      "eat"
     ],
     "answer": "is eating",
-    "why_ar": "حدث يجري الآن، فالفعل في المضارع المستمر."
+    "why_ar": "حدث يجري الآن، فالفعل في المضارع المستمر.",
+    "q_ar": "الساعة الخامسة. فاطمة ___ مثلجات."
    },
    {
     "q_en": "___ they playing football? — Yes, they are.",
@@ -329,7 +336,8 @@
      "Do"
     ],
     "answer": "Are",
-    "why_ar": "they تأخذ Are."
+    "why_ar": "they تأخذ Are.",
+    "q_ar": "هل ___ يلعبون كرة القدم؟ — نعم."
    },
    {
     "q_en": "Dad is ___ the newspaper.",
@@ -339,7 +347,8 @@
      "reads"
     ],
     "answer": "reading",
-    "why_ar": "بعد is نضيف ing."
+    "why_ar": "بعد is نضيف ing.",
+    "q_ar": "أبي ___ الجريدة."
    },
    {
     "q_en": "Is Ahmed watching TV? — No. He's ___ a picture.",
@@ -349,7 +358,8 @@
      "draws"
     ],
     "answer": "drawing",
-    "why_ar": "drawing تعني «يرسم»."
+    "why_ar": "drawing تعني «يرسم».",
+    "q_ar": "هل أحمد يشاهد التلفاز؟ — لا، هو ___ صورة."
    }
   ],
   "meta": {

@@ -183,7 +183,8 @@
     ],
     "why_ar": "نطابق الجمل بالصور: camels في الصحراء، وgoats في الجبل، وmonkeys في الشجر. ولماذا؟ لأن كل جملة تذكر أين يعيش الحيوان، والصورة هي الدليل.",
     "verify_note_ar": "الجملة 4 (ورق وهدوم) تنطبق على العنز؛ لا يوجد فيها حيوان آخر في الصور يأكل ورقًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ الجمل واربطها بالصورة الصحيحة."
    },
    {
     "exercise": "B",
@@ -191,7 +192,8 @@
     "instruction": "Talk about other animals from the unit.",
     "answers_ar": "حوار حر: Snakes sometimes live in hot, dry places. / Fish always live in water. / Tigers usually live in jungles.",
     "audio_needed": false,
-    "why_ar": "نتحدث عن حيوانات أخرى: «Snakes sometimes live in hot, dry places». ولماذا sometimes وalways؟ لأنها تبين مقدار التكرار، وموضعها قبل الفعل، وهي القاعدة نفسها التي في 2.6."
+    "why_ar": "نتحدث عن حيوانات أخرى: «Snakes sometimes live in hot, dry places». ولماذا sometimes وalways؟ لأنها تبين مقدار التكرار، وموضعها قبل الفعل، وهي القاعدة نفسها التي في 2.6.",
+    "instruction_ar": "تحدّث عن حيوانات أخرى من الوحدة."
    }
   ],
   "workbook_answers": [
@@ -243,7 +245,8 @@
      }
     ],
     "why_ar": "نقرأ الوصف ونعرف الحيوان: monkeys وfish وgoats وcamels. ولماذا؟ لأن الوصف يذكر المكان والصفة، ولكل حيوان مكانه. والبند 8 غير مقروء في المصدر فلا نخمّن.",
-    "verify_note_ar": "كل البنود انحسمت من النصوص المطبوعة في 6.3."
+    "verify_note_ar": "كل البنود انحسمت من النصوص المطبوعة في 6.3.",
+    "instruction_ar": "اقرأ الجمل. ما هذه الحيوانات؟"
    },
    {
     "exercise": "B",
@@ -297,7 +300,8 @@
       "why_ar": "nasty سيئ وnice لطيف."
      }
     ],
-    "why_ar": "نكتب الأضداد: east–west وdry–wet وhot–cold. ولماذا الأضداد مهمة؟ لأنها تعطينا كلمة نصف بها الشيء بدون تكرار الكلمة نفسها."
+    "why_ar": "نكتب الأضداد: east–west وdry–wet وhot–cold. ولماذا الأضداد مهمة؟ لأنها تعطينا كلمة نصف بها الشيء بدون تكرار الكلمة نفسها.",
+    "instruction_ar": "اكتب الأضداد، واختر كلمات من الصندوق."
    },
    {
     "exercise": "C",
@@ -346,7 +350,8 @@
       "why_ar": "كلتاهما فيهما /ɪə/."
      }
     ],
-    "why_ar": "نجد أزواج الكلمات التي تُنطق بالصوت نفسه: walk–talk وdry–fly. ولماذا؟ لأن القافية تساعد على الحفظ والنطق الصحيح."
+    "why_ar": "نجد أزواج الكلمات التي تُنطق بالصوت نفسه: walk–talk وdry–fly. ولماذا؟ لأن القافية تساعد على الحفظ والنطق الصحيح.",
+    "instruction_ar": "اعثر على أزواج كلمات لها الصوت نفسه."
    }
   ],
   "images": [
@@ -405,7 +410,8 @@
      "sometimes"
     ],
     "answer": "always",
-    "why_ar": "always تعني «دائمًا»."
+    "why_ar": "always تعني «دائمًا».",
+    "q_ar": "هم ___ يعيشون في الماء. (دايماً)"
    },
    {
     "q_en": "The opposite of 'dry' is ___ .",
@@ -415,7 +421,8 @@
      "cold"
     ],
     "answer": "wet",
-    "why_ar": "dry ضدها wet."
+    "why_ar": "dry ضدها wet.",
+    "q_ar": "عكس 'dry' هو ___ ."
    },
    {
     "q_en": "Camels live in hot, ___ places.",
@@ -425,7 +432,8 @@
      "cold"
     ],
     "answer": "dry",
-    "why_ar": "الصحراء جافة."
+    "why_ar": "الصحراء جافة.",
+    "q_ar": "الجمال تعيش في أماكن حارة و___ ."
    },
    {
     "q_en": "___ live in trees and eat fruit.",
@@ -435,7 +443,8 @@
      "Camels"
     ],
     "answer": "Monkeys",
-    "why_ar": "القردة في الشجر."
+    "why_ar": "القردة في الشجر.",
+    "q_ar": "___ تعيش في الأشجار وتأكل الفاكهة."
    }
   ],
   "meta": {

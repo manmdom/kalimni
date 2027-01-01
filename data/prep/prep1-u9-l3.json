@@ -189,7 +189,8 @@
     "answers_ar": "الحوار كامل: فاطمة تقترح وعائشة ترفض أو توافق — 1 زيارة هالة: لا، هو ليس في البيت · 2 المتحف: لا، ذهبت إليه أمس · 3 التلفاز: عائشة لا تحبّ المشاهدة · 4 التسوق: فكرة جيدة، وفاطمة تريد أن تشتري هدية لهالة لعيد ميلادها السبت.",
     "why_ar": "الحوار: فاطمة تقترح وعائشة ترفض أو توافق. ولماذا لكل رفض سببه؟ لأن الرفض يجب أن يكون مع سبب: ليس في البيت، أو ذهبت إليه أمس، أو لا تحبه.",
     "audio_needed": true,
-    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي غير متوفر. النص مطبوع كامل في الصفحة، والحل من النص بدون تخمين."
+    "verify_note_ar": "تمرين سماع ومتابعة: الصوت الرسمي غير متوفر. النص مطبوع كامل في الصفحة، والحل من النص بدون تخمين.",
+    "instruction_ar": "استمع وتابع المحادثة، ثم تدرّب عليها مع زميلك."
    },
    {
     "exercise": "B",
@@ -197,7 +198,8 @@
     "instruction": "Work with a partner. Have a conversation about what you want to do this afternoon.",
     "answers_ar": "الصور الأربعة: 1 السينما · 2 مقهى/مطعم · 3 رف نظارات شمسية ملوّنة (close-up) · 4 البحر. تدريب حرّ: Shall we go to the cinema? — That's a good idea! / Would you like to go to the beach? — No, thanks. It's too hot.",
     "why_ar": "نقترح: «Shall we go to the cinema? — That's a good idea!». ولماذا Shall we؟ لأنها اقتراح، والجواب إما موافقة أو رفض بسببه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اعمل مع زميلك، وأجريا محادثة عمّا تريدان فعله بعد ظهر اليوم."
    }
   ],
   "workbook_answers": [
@@ -209,7 +211,8 @@
     "answers_ar": "1. Where are Fatima and Aisha? → They're at home. · 2. Is Hala at home today? → No, she isn't. · 3. Do the girls watch TV? → No, they don't. · 4. Does Aisha want to go shopping? → Yes, she does. · 5. What does Fatima want to buy? → A present for Hala.",
     "why_ar": "نجيب من الحوار: They're at home وNo, she isn't وYes, she does. ولماذا is مرة وdoes مرة؟ لأن is للسؤال عن الحال، وdoes للسؤال عن الفعل.",
     "verify_note_ar": "السؤال 1: النص يقول إنهم ليسوا في المدرسة وهم في عطلة، والرسمة تُظهرهم في البيت — كتبنا «at home» على هذا الأساس.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أجب عن الأسئلة. (كتاب الحصة ص71)"
    },
    {
     "exercise": "B",
@@ -218,7 +221,8 @@
     "instruction": "Work with a partner. Make conversations.",
     "answers_ar": "تدريب شفوي بنفس النموذج: What shall we do today? — Let's go to the park. — No, I did that yesterday. — OK. Would you like to play a game? — I don't think so. — OK. Shall we watch TV? — That's a good idea!",
     "why_ar": "نصنع حوارًا بالنموذج نفسه: «What shall we do today? — Let's go to the park». ولماذا Let's؟ لأنها اقتراح. ولماذا «No, I did that yesterday»؟ لأن الرفض دائمًا بسببه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اعمل مع زميلك وكوّنا محادثات."
    },
    {
     "exercise": "C",
@@ -227,7 +231,8 @@
     "instruction": "Now write a conversation.",
     "answers_ar": "نموذج: A: What shall we do today? B: Let's go to the museum. A: No, I did that yesterday. B: OK. Would you like to go shopping? A: I don't think so. B: OK. Shall we play a game? A: That's a good idea!",
     "why_ar": "نكتب الحوار في أسطر: سؤال ثم اقتراح ثم رفض ثم اقتراح ثانٍ ثم موافقة. ولماذا هذا الترتيب؟ لأن حوار الكتاب يسير هكذا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الآن اكتب محادثة."
    }
   ],
   "images": [
@@ -294,7 +299,8 @@
      "Are"
     ],
     "answer": "Shall",
-    "why_ar": "الاقتراح يكون بـShall we ثم الفعل."
+    "why_ar": "الاقتراح يكون بـShall we ثم الفعل.",
+    "q_ar": "هل ___ نذهب للتسوق؟"
    },
    {
     "q_en": "Would you like ___ visit Hala?",
@@ -304,7 +310,8 @@
      "at"
     ],
     "answer": "to",
-    "why_ar": "Would you like to ثم الفعل."
+    "why_ar": "Would you like to ثم الفعل.",
+    "q_ar": "هل تحب أن ___ هالة؟"
    },
    {
     "q_en": "I don't like ___ TV.",
@@ -314,7 +321,8 @@
      "watched"
     ],
     "answer": "watching",
-    "why_ar": "بعد like يأخذ الفعل صيغة ing."
+    "why_ar": "بعد like يأخذ الفعل صيغة ing.",
+    "q_ar": "لا أحب ___ التلفاز."
    },
    {
     "q_en": "— Shall we go to the park? — That's a good ___!",
@@ -324,7 +332,8 @@
      "day"
     ],
     "answer": "idea",
-    "why_ar": "الموافقة تكون «That's a good idea!»."
+    "why_ar": "الموافقة تكون «That's a good idea!».",
+    "q_ar": "— هل نذهب إلى الحديقة؟ — ___ جيدة!"
    }
   ],
   "meta": {

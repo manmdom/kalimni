@@ -176,7 +176,8 @@
     "instruction": "Talk about the pictures. What happened at the weekend?",
     "answers_ar": "القصة بالترتيب من الصور: 1 سام وجو وتوم ماشيين للبحيرة · 2 حبو يعملو نار، وسام ذهب يبحث عن حطب · 3 سام سقط من الصخر · 4 جو وتوم ينتظران، وسام لم يرجع · 5 توم وجد سامًا مجروحًا لا يقدر أن يمشي · 6 توم لم يستطع رفعها، فذهب جو ليأتي بمساعدة · 7 أوقف شاحنة · 8 ساعدوا سامًا على الصعود إلى الشاحنة، والسائق أعادهم.",
     "why_ar": "نرتب القصة من الصور: ذاهبون إلى البحيرة، ثم يسقط سام، ثم يجلب جو المساعدة. ولماذا بالترتيب؟ لأن كل صورة تكمل ما قبلها.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث عن الصور. ماذا حدث في نهاية الأسبوع؟"
    },
    {
     "exercise": "B",
@@ -184,7 +185,8 @@
     "instruction": "Tell the story. Use these words.",
     "answers_ar": "نموذج للسرد: Sam, Joe and Tom walked to the lake. They wanted to make a fire, so Sam looked for some wood. Sam fell and hurt his foot, so he couldn't walk. Sam didn't come back, so Tom went to look for him. Tom found him and tried to help. He couldn't carry Sam, so Joe went for help. He stopped a truck and the man drove the boys home. They helped Sam into the truck and the driver went back to the lake.",
     "why_ar": "نسرد القصة بكلمات الربط: so وand وthen. ولماذا so؟ لأنها تفيد النتيجة: «Sam fell, so he couldn't walk».",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "احكِ القصة مستعملًا هذه الكلمات."
    }
   ],
   "workbook_answers": [
@@ -195,7 +197,8 @@
     "instruction": "Join the parts of the sentences. (CB page 75)",
     "answers_ar": "1. Sam, Joe and Tom — walked to the lake. · 2. They wanted to make a fire, — so Sam looked for some wood. · 3. Sam fell and hurt his foot, — so he couldn't walk. · 4. Sam didn't come back, — so Tom went to look for him. · 5. He found Sam — and tried to help. · 6. He couldn't carry Sam, — so Joe went for help. · 7. He stopped a truck — and the man drove the boys home. · 8. They helped Sam into the truck — and the driver went back to the lake.",
     "why_ar": "نصل أجزاء الجملة: «Sam fell and hurt his foot, so he couldn't walk». ولماذا so؟ لأن الجزء الثاني نتيجة الأول.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اربط أجزاء الجمل. (كتاب الحصة ص75)"
    },
    {
     "exercise": "B",
@@ -205,7 +208,8 @@
     "answers_ar": "تمرين سماع للتصحيح: الصوت غير متوفر معانا — التصحيح يبقى على الحل المكتوب في A.",
     "verify_note_ar": "تمرين سماع بدون صوت رسمي؛ الحل في A انبنى من القصة في كتاب الحصة ص75.",
     "audio_needed": true,
-    "why_ar": "سماع للتصحيح: التصحيح على الحل المكتوب في A، والصوت غير متوفر عندنا."
+    "why_ar": "سماع للتصحيح: التصحيح على الحل المكتوب في A، والصوت غير متوفر عندنا.",
+    "instruction_ar": "الآن استمع إلى معلمك وتأكد من أجوبتك."
    },
    {
     "exercise": "C",
@@ -214,7 +218,8 @@
     "instruction": "Complete the verb table.",
     "answers_ar": "fall → fell · can → could · drive → drove · come → came · hurt → hurt · go → went · carry → carried · stop → stopped.",
     "why_ar": "جدول الماضي: fall تصير fell، وcan تصير could، وhurt تبقى hurt. ولماذا لم تتغير hurt؟ لأن في الإنجليزية أفعالًا شاذة لا تتغير، ولا بد من حفظها.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أكمل جدول الأفعال."
    }
   ],
   "images": [
@@ -273,7 +278,8 @@
      "and"
     ],
     "answer": "so",
-    "why_ar": "السقوط كان سبب أنه لا يستطيع المشي."
+    "why_ar": "السقوط كان سبب أنه لا يستطيع المشي.",
+    "q_ar": "سقط Sam وأصاب قدمه، ___ لم يستطع المشي."
    },
    {
     "q_en": "Tom found Sam, ___ he couldn't walk.",
@@ -283,7 +289,8 @@
      "because"
     ],
     "answer": "but",
-    "why_ar": "وجده لكنه لم يستطع المشي، فالتعارض يستدعي but."
+    "why_ar": "وجده لكنه لم يستطع المشي، فالتعارض يستدعي but.",
+    "q_ar": "وجد Tom سامًا، ___ لم يستطع المشي."
    },
    {
     "q_en": "go → ___",
@@ -293,7 +300,8 @@
      "gone"
     ],
     "answer": "went",
-    "why_ar": "go فعل شاذ، وماضيه went."
+    "why_ar": "go فعل شاذ، وماضيه went.",
+    "q_ar": "go → ___"
    },
    {
     "q_en": "carry → ___",
@@ -303,7 +311,8 @@
      "carrid"
     ],
     "answer": "carried",
-    "why_ar": "y تصير i قبل ed كما في carried."
+    "why_ar": "y تصير i قبل ed كما في carried.",
+    "q_ar": "carry → ___"
    }
   ],
   "meta": {

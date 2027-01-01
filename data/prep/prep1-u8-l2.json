@@ -176,7 +176,8 @@
     "instruction": "Look at the menu. Say the words.",
     "answers_ar": "كلمات المنيو في الرسمة: tea، coffee، apple juice، orange juice، water، sandwiches، biscuits، cake.",
     "why_ar": "كلمات القائمة: tea وcoffee وjuice وwater وsandwiches وbiscuits وcake. ولماذا نتعلمها؟ لأننا نحتاجها في الطلب بعد قليل.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر إلى قائمة الطعام وقل الكلمات."
    },
    {
     "exercise": "B",
@@ -184,7 +185,8 @@
     "instruction": "Look at the pictures. What happens?",
     "answers_ar": "قصة الصور: 1 طلب كاس عصير تفاح · 2 خالد طلب قهوة فقالولو No, you can't. You don't like coffee. · 3 قارورة ماء صغيرة وقارورة كبيرة · 4 فنجان شاي وسندويش · 5 باكت بسكوت.",
     "why_ar": "نقرأ القصة من الصور: طلب عصيرًا، ثم قهوة فقالوا له «No, you can't. You don't like coffee». ولماذا الرفض؟ لأن الأب يعرف أن الولد لا يحب القهوة، والرفض دائمًا له سبب.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر إلى الصور. ماذا يحدث؟"
    },
    {
     "exercise": "C",
@@ -192,7 +194,8 @@
     "instruction": "What does the waiter say?",
     "answers_ar": "الويتر يعدّ الطلب: That's one apple juice, … ونكملو بقية الطلب بنفس الطريقة.",
     "why_ar": "النادل يعد الطلب: «That's one apple juice…». ولماذا يعد؟ لأن الطلب فيه أشياء كثيرة، والعد يتأكد من أن كل شيء كُتب.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ماذا يقول النادل؟"
    },
    {
     "exercise": "D",
@@ -200,7 +203,8 @@
     "instruction": "Ask for things.",
     "answers_ar": "تدريب حرّ: Can I have a cup of tea, please? / Can I have a packet of biscuits, please?",
     "why_ar": "الطلب: «Can I have a cup of tea?» أو «a packet of biscuits». ولماذا a cup وa packet؟ لأن الشراب والعبوة يُحسبان بالوحدة لا بالكمية.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اطلب الأشياء."
    }
   ],
   "workbook_answers": [
@@ -211,7 +215,8 @@
     "instruction": "Match the words and the pictures.",
     "answers_ar": "1 tea · 2 water · 3 sandwich · 4 coffee · 5 biscuits.",
     "why_ar": "نصل الكلمات بالصور: tea وwater وsandwich وcoffee وbiscuits. ولماذا؟ لأن كل صورة تعرض شيئًا، والكلمة اسمه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اربط الكلمات بالصور."
    },
    {
     "exercise": "B",
@@ -220,7 +225,8 @@
     "instruction": "Complete.",
     "answers_ar": "a cup of tea · a packet of biscuits · a glass of juice · a bottle of water.",
     "why_ar": "نكمل: a cup of tea وa packet of biscuits وa glass of juice وa bottle of water. ولماذا لكل واحدة كلمة مختلفة؟ لأن كل شيء يُحسب بأداته: cup للشاي وglass للعصير وbottle للماء.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أكمل."
    },
    {
     "exercise": "C",
@@ -229,7 +235,8 @@
     "instruction": "Write a, some or a number.",
     "answers_ar": "a tea · a coffee · some cheese · some biscuits · some bread · a cake · some sandwiches · some rice · a tomato.",
     "why_ar": "نكتب a أو some أو رقمًا: a tea وsome cheese وsome biscuits. ولماذا؟ لأن a للمفرد المعدود، وsome للجمع وغير المعدود.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب a أو some أو رقمًا."
    }
   ],
   "images": [
@@ -288,7 +295,8 @@
      "an"
     ],
     "answer": "a",
-    "why_ar": "cup مفرد معدود."
+    "why_ar": "cup مفرد معدود.",
+    "q_ar": "___ كوب شاي من فضلك."
    },
    {
     "q_en": "two ___ of juice",
@@ -298,7 +306,8 @@
      "glasss"
     ],
     "answer": "glasses",
-    "why_ar": "بعد two يأتي الجمع: glasses."
+    "why_ar": "بعد two يأتي الجمع: glasses.",
+    "q_ar": "زجاجتان ___ من العصير"
    },
    {
     "q_en": "a packet of ___",
@@ -308,7 +317,8 @@
      "juice"
     ],
     "answer": "biscuits",
-    "why_ar": "البسكويت هو الذي يأتي في عبوة."
+    "why_ar": "البسكويت هو الذي يأتي في عبوة.",
+    "q_ar": "كيس من ___"
    },
    {
     "q_en": "— Can I have some coffee? — No, you ___. You don't like coffee.",
@@ -318,7 +328,8 @@
      "don't"
     ],
     "answer": "can't",
-    "why_ar": "الجواب بالرفض: No, you can't."
+    "why_ar": "الجواب بالرفض: No, you can't.",
+    "q_ar": "— هل يمكنني الحصول على بعض القهوة؟ — لا، ___ . أنت لا تحب القهوة."
    }
   ],
   "meta": {

@@ -138,7 +138,8 @@
     "printed_page": 60,
     "instruction": "What did Ali's father do today? Put the pictures in the correct order to tell the story.",
     "answers_ar": "الترتيب: 5 (قام من النوم) ← 4 (فطر: شاهي وخبز وجبن) ← 3 (قرا الجرنان) ← 2 (هدر مع مراته قبل ما يخرج) ← 1 (وصل للمستشفى — الخدمة الجديدة) ← 6 (رقد في الليل).",
-    "why_ar": "نرتب صور يوم أبي علي من الصباح إلى المساء: استيقظ ثم أفطر ثم قرأ الجريدة ثم تحدث مع زوجته ثم وصل المستشفى ثم نام. ولماذا الوقت؟ لأن ترتيب اليوم هو الذي يرتب الصور."
+    "why_ar": "نرتب صور يوم أبي علي من الصباح إلى المساء: استيقظ ثم أفطر ثم قرأ الجريدة ثم تحدث مع زوجته ثم وصل المستشفى ثم نام. ولماذا الوقت؟ لأن ترتيب اليوم هو الذي يرتب الصور.",
+    "instruction_ar": "ماذا فعل والد علي اليوم؟ رتّب الصور ترتيبًا صحيحًا لتحكي القصة."
    },
    {
     "exercise": "B",
@@ -146,21 +147,24 @@
     "instruction": "Listen and check your answers.",
     "answers_ar": "السمع يأكد الترتيب. المصدر بدون صوت، فالترتيب مبني على الصور والساعة.",
     "why_ar": "السماع يؤكد الترتيب. ولماذا لم نؤكده؟ لأن الصوت غير متوفر، والترتيب مبني على الصور والساعة.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وتأكد من أجوبتك."
    },
    {
     "exercise": "C",
     "printed_page": 60,
     "instruction": "Now tell the story in pairs.",
     "answers_ar": "نموذج: Ali's father got up at six o'clock. First, he had breakfast. Next, he read the newspaper. Then he talked to his wife and drove to the hospital. Finally, he went to bed.",
-    "why_ar": "نحكي القصة بكلمات الترتيب: First وNext وThen وFinally. ولماذا هذه الكلمات؟ لأنها تربط الأحداث وتجعل الترتيب واضحًا."
+    "why_ar": "نحكي القصة بكلمات الترتيب: First وNext وThen وFinally. ولماذا هذه الكلمات؟ لأنها تربط الأحداث وتجعل الترتيب واضحًا.",
+    "instruction_ar": "الآن احكوا القصة في ثنائيات."
    },
    {
     "exercise": "Look!",
     "printed_page": 60,
     "instruction": "present read → past read",
     "answers_ar": "read (نقرأ) /riːd/ ← read (قريت) /red/. نفس الكتابة، النطق يتبدّل.",
-    "why_ar": "read بمعنى «يقرأ» تُنطق /riːd/، وread بمعنى «قرأ» تُنطق /red/، فالكتابة نفسها والنطق يختلف. ولماذا؟ لأن في الإنجليزية أفعالًا شاذة تُكتب كما هي وتُنطق مختلفة في الماضي."
+    "why_ar": "read بمعنى «يقرأ» تُنطق /riːd/، وread بمعنى «قرأ» تُنطق /red/، فالكتابة نفسها والنطق يختلف. ولماذا؟ لأن في الإنجليزية أفعالًا شاذة تُكتب كما هي وتُنطق مختلفة في الماضي.",
+    "instruction_ar": "المضارع read ← الماضي read"
    }
   ],
   "workbook_answers": [
@@ -170,7 +174,8 @@
     "lesson_code": "7.8",
     "instruction": "Look at Course Book page 60. Use the verbs in the box to write about Ali's father. Use your exercise book.",
     "answers_ar": "نموذج: Ali's father got up early. He had breakfast. Then he read the newspaper and talked to his wife. After that, he drove to the hospital. Finally, he went home and went to bed.",
-    "why_ar": "نكتب عن يوم أبي علي بأفعال من الصندوق: got up وhad breakfast وread the newspaper. ولماذا؟ لأن الأفعال هي التي تحكي الأحداث، والترتيب يأتي من القصة."
+    "why_ar": "نكتب عن يوم أبي علي بأفعال من الصندوق: got up وhad breakfast وread the newspaper. ولماذا؟ لأن الأفعال هي التي تحكي الأحداث، والترتيب يأتي من القصة.",
+    "instruction_ar": "انظر إلى كتاب الحصة صفحة 60، واستعمل الأفعال في الصندوق لتكتب عن والد علي في كرّاس التمارين."
    }
   ],
   "images": [
@@ -221,7 +226,8 @@
      "gets"
     ],
     "answer": "got",
-    "why_ar": "الماضي الشاذ: get up تصير got up."
+    "why_ar": "الماضي الشاذ: get up تصير got up.",
+    "q_ar": "هو ___ في السادسة."
    },
    {
     "q_en": "read (past) sounds like ___",
@@ -231,7 +237,8 @@
      "readed"
     ],
     "answer": "red",
-    "why_ar": "read في الماضي تُنطق /red/."
+    "why_ar": "read في الماضي تُنطق /red/.",
+    "q_ar": "read (past) تُلفظ مثل ___"
    },
    {
     "q_en": "Snakes are ___ animals.",
@@ -241,7 +248,8 @@
      "important"
     ],
     "answer": "dangerous",
-    "why_ar": "الحيات خطيرة."
+    "why_ar": "الحيات خطيرة.",
+    "q_ar": "الثعابين حيوانات ___ ."
    },
    {
     "q_en": "___ , he went to bed.",
@@ -251,7 +259,8 @@
      "Next"
     ],
     "answer": "Finally",
-    "why_ar": "آخر خطوة في الحكاية."
+    "why_ar": "آخر خطوة في الحكاية.",
+    "q_ar": "___ ، ذهب إلى السرير."
    }
   ],
   "meta": {

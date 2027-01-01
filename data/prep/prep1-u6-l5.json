@@ -201,7 +201,8 @@
      }
     ],
     "why_ar": "كلمات الطقس: sun وcloud وrain وsnow وwind وwet وdry. ولماذا wet وdry معها؟ لأنهما يصفان حالة الطقس لا نوعه، ونحتاجهما في الوصف.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ واربط، ثم قل الكلمات. (sun, cloud, rain, snow, wind, wet, dry)"
    },
    {
     "exercise": "B",
@@ -209,7 +210,8 @@
     "instruction": "Listen and follow. What's the weather like?",
     "answers_ar": "الجمل مطبوعة تحت الصور: 1 The sun is shining. 2 A wind is blowing. 3 It is snowing. 4 There are clouds in the sky. 5 It is raining.",
     "why_ar": "الجمل مطبوعة تحت الصور: «The sun is shining» و«It is snowing». ولماذا is ثم ing؟ لأن الطقس يوصف في اللحظة بالمضارع المستمر، كما أخذنا في 5.3.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وتابع. كيف حال الطقس؟"
    },
    {
     "exercise": "C",
@@ -242,7 +244,8 @@
       "why_ar": "مطر وشخص يمسك مظلة والأرض مبلولة."
      }
     ],
-    "why_ar": "نطابق الجمل بالصور: cloudy مع 4، وcold مع 3، وhot and dry مع 1. ولماذا؟ لأن كل صورة تعرض حالة، والجملة هي التي تسميها."
+    "why_ar": "نطابق الجمل بالصور: cloudy مع 4، وcold مع 3، وhot and dry مع 1. ولماذا؟ لأن كل صورة تعرض حالة، والجملة هي التي تسميها.",
+    "instruction_ar": "اربط الجمل بالصور."
    }
   ],
   "workbook_answers": [
@@ -253,7 +256,8 @@
     "instruction": "Listen and order the conversations, 1, 2 and 3.",
     "answers_ar": "تمرين سماع: الصوت غير متوفر معانا، والحل يحتاج التسجيل الأصلي — لا نخمّن. الصور: A مطر، B سحاب، C ثلج.",
     "audio_needed": true,
-    "why_ar": "تمرين سماع: نسمع ونرتب الحوارات. ولماذا لا نخمّن؟ لأن الترتيب يأتي من الصوت، وهو غير متوفر."
+    "why_ar": "تمرين سماع: نسمع ونرتب الحوارات. ولماذا لا نخمّن؟ لأن الترتيب يأتي من الصوت، وهو غير متوفر.",
+    "instruction_ar": "استمع ورتّب المحادثات 1 و2 و3."
    },
    {
     "exercise": "B",
@@ -262,7 +266,8 @@
     "instruction": "Listen again and tick the correct boxes.",
     "answers_ar": "تمرين سماع: الصوت غير متوفر معانا، والحل يحتاج التسجيل الأصلي — لا نخمّن.",
     "audio_needed": true,
-    "why_ar": "سماع مرة ثانية: نعلّم المربعات. ولماذا؟ لأن التفاصيل تأتي في السماع الثاني ولا تُحل بدون صوت."
+    "why_ar": "سماع مرة ثانية: نعلّم المربعات. ولماذا؟ لأن التفاصيل تأتي في السماع الثاني ولا تُحل بدون صوت.",
+    "instruction_ar": "استمع مرة أخرى وضع علامة في المربعات الصحيحة."
    }
   ],
   "images": [
@@ -321,7 +326,8 @@
      "shines"
     ],
     "answer": "shining",
-    "why_ar": "بعد is يأتي فعل بصيغة ing."
+    "why_ar": "بعد is يأتي فعل بصيغة ing.",
+    "q_ar": "الشمس ___ ."
    },
    {
     "q_en": "wind → ___",
@@ -331,7 +337,8 @@
      "winded"
     ],
     "answer": "windy",
-    "why_ar": "الاسم مع y يصير صفة."
+    "why_ar": "الاسم مع y يصير صفة.",
+    "q_ar": "wind → ___"
    },
    {
     "q_en": "It's raining. It's ___ and wet.",
@@ -341,7 +348,8 @@
      "raining"
     ],
     "answer": "rainy",
-    "why_ar": "بعد It's يأتي الوصف rainy."
+    "why_ar": "بعد It's يأتي الوصف rainy.",
+    "q_ar": "إنها تمطر. الجو ___ ومبلول."
    },
    {
     "q_en": "There ___ clouds in the sky.",
@@ -351,7 +359,8 @@
      "be"
     ],
     "answer": "are",
-    "why_ar": "clouds جمع فيأخذ are."
+    "why_ar": "clouds جمع فيأخذ are.",
+    "q_ar": "___ سحب في السماء."
    }
   ],
   "meta": {

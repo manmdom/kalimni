@@ -124,7 +124,8 @@
       "why_ar": "الكتاب جديد لكنه ليس لها، بل لأخيها، فلا تستطيع أن تعطيه."
      }
     ],
-    "why_ar": "نكمل كل حوار بالجواب المناسب (1 أو 2 أو 3). ولماذا؟ لأن لكل رفض سببًا: I need it أي «أحتاجه»، وIt's my brother's أي «إنه لأخي»، وI only have one أي «عندي واحد فقط». والسبب هو الذي يوصل إلى الرقم."
+    "why_ar": "نكمل كل حوار بالجواب المناسب (1 أو 2 أو 3). ولماذا؟ لأن لكل رفض سببًا: I need it أي «أحتاجه»، وIt's my brother's أي «إنه لأخي»، وI only have one أي «عندي واحد فقط». والسبب هو الذي يوصل إلى الرقم.",
+    "instruction_ar": "اقرأ المحادثات وأكملها بالرقم 1 أو 2 أو 3."
    },
    {
     "exercise": "B",
@@ -132,7 +133,8 @@
     "instruction": "Now listen and check.",
     "answers_ar": "تمرين سماع للتأكيد على حل A. الحل مكتوب فوق من الحوار المطبوع، لكن التأكيد النهائي يحتاج الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
-    "why_ar": "تمرين سماع لتأكيد الحل. ولماذا لا نؤكده الآن؟ لأن الصوت هو الذي يذكر الحل، وهو غير متوفر."
+    "why_ar": "تمرين سماع لتأكيد الحل. ولماذا لا نؤكده الآن؟ لأن الصوت هو الذي يذكر الحل، وهو غير متوفر.",
+    "instruction_ar": "الآن استمع وتأكد."
    },
    {
     "exercise": "C",
@@ -140,7 +142,8 @@
     "instruction": "Practise similar conversations.",
     "answers_ar": "الصور: قلم ✓، ساعة ✗، بلوزة (sweater) ✓، بسكليت ✗. نموذج: Can I borrow your pen? — Yes, here you are. / Can I borrow your watch? — No, sorry. I need it. / Can I borrow your sweater? — Yes, here you are. / Can I borrow your bike? — No, sorry. It's my brother's.",
     "audio_needed": false,
-    "why_ar": "قالب الطلب نفسه: Can I borrow your…؟ والجواب Yes, here you are أو No, sorry ثم السبب. ولماذا السبب؟ لأن الرفض بدون سبب يزعج، والإنجليزية تعطي سببًا دائمًا."
+    "why_ar": "قالب الطلب نفسه: Can I borrow your…؟ والجواب Yes, here you are أو No, sorry ثم السبب. ولماذا السبب؟ لأن الرفض بدون سبب يزعج، والإنجليزية تعطي سببًا دائمًا.",
+    "instruction_ar": "تدرّب على محادثات مشابهة."
    }
   ],
   "workbook_answers": [
@@ -163,7 +166,8 @@
       "answer": "Can I borrow this CD? — No, you can't. It's my sister's."
      }
     ],
-    "why_ar": "نختار الكلمة من الصندوق: can وcan't وneed. ولماذا can't في الثالث؟ لأن الجواب No, you can't، والرفض يتبع can't. ولماذا need في الثاني؟ لأن السبب I need it."
+    "why_ar": "نختار الكلمة من الصندوق: can وcan't وneed. ولماذا can't في الثالث؟ لأن الجواب No, you can't، والرفض يتبع can't. ولماذا need في الثاني؟ لأن السبب I need it.",
+    "instruction_ar": "اقرأ المحادثات واملأ الفراغات بالكلمات في الصندوق. (can, can't, need, have, borrow, here)"
    },
    {
     "exercise": "B",
@@ -172,7 +176,8 @@
     "instruction": "Write similar conversations.",
     "answers_ar": "تمرين كتابة شخصية بأربع صور: كاس ما، قلم، ممحاة (rubber)، مسطرة. نموذج: Can I have a glass of water, please? — Yes. Here you are. / Can I borrow your pen? — Sorry. I need it. / Can I borrow your rubber? — Yes, here you are. / Can I borrow your ruler? — No, sorry. I only have one.",
     "audio_needed": false,
-    "why_ar": "نكتب حوارات على أربع صور بالقالب نفسه: طلب ثم جواب ثم سبب. ولماذا نبدل الأشياء؟ لأن الطلب يتكرر كل يوم: قلم وممحاة ومسطرة وكأس ماء."
+    "why_ar": "نكتب حوارات على أربع صور بالقالب نفسه: طلب ثم جواب ثم سبب. ولماذا نبدل الأشياء؟ لأن الطلب يتكرر كل يوم: قلم وممحاة ومسطرة وكأس ماء.",
+    "instruction_ar": "اكتب محادثات مشابهة."
    }
   ],
   "images": [
@@ -223,7 +228,8 @@
      "borrowed"
     ],
     "answer": "borrow",
-    "why_ar": "بعد Can يأتي الفعل بدون إضافة، فنقول borrow."
+    "why_ar": "بعد Can يأتي الفعل بدون إضافة، فنقول borrow.",
+    "q_ar": "هل يمكنني ___ مسطرتك؟ — نعم، تفضل."
    },
    {
     "q_en": "Can I borrow that CD? — No, you ___.",
@@ -233,7 +239,8 @@
      "aren't"
     ],
     "answer": "can't",
-    "why_ar": "الرفض يكون بـNo, you can't."
+    "why_ar": "الرفض يكون بـNo, you can't.",
+    "q_ar": "هل يمكنني استعارة ذلك القرص؟ — لا، ___."
    },
    {
     "q_en": "Sorry. I ___ it. (محتاجه)",
@@ -243,7 +250,8 @@
      "have"
     ],
     "answer": "need",
-    "why_ar": "need تعني «يحتاج»."
+    "why_ar": "need تعني «يحتاج».",
+    "q_ar": "آسف. أنا ___ إليه. (محتاجه)"
    }
   ],
   "meta": {

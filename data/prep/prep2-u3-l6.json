@@ -189,7 +189,8 @@
     "instruction": "Look and match. (train, car, plane, motorbike, bicycle)",
     "answers_ar": "1 plane (محرّك الطيارة) — 2 car (الكرهبة الصفرا) — 3 bicycle (البشكليتة) — 4 motorbike (الموتور) — 5 train (الترن في المحطة).",
     "verify_note_ar": "الصور مقروءة من ص38؛ وترتيب الصور غير ترتيب الكلمات في الصندوق — لازم نتبعو الصورة ليس رقم الكلمة.",
-    "why_ar": "توصيل من الصورة: كل صورة تعرض جزءًا من الوسيلة (محرك أو عجلة أو محطة). ابدأ بما تعرفه بيقين، والباقي يكمل بالاستبعاد."
+    "why_ar": "توصيل من الصورة: كل صورة تعرض جزءًا من الوسيلة (محرك أو عجلة أو محطة). ابدأ بما تعرفه بيقين، والباقي يكمل بالاستبعاد.",
+    "instruction_ar": "انظر واربط. (train, car, plane, motorbike, bicycle)"
    },
    {
     "exercise": "B",
@@ -198,7 +199,8 @@
     "instruction": "Look at the table. Predict. (speed kph / date)",
     "answers_ar": "التوقّع قبل السماع. الأجوبة الصحيح بعد السماع (من كتاب المعلم ص66): plane: 7,692.66 kph — 28/3/2004. car: 1,227.98 kph — 15/10/1997. motorbike: 518.45 kph — 14/7/1990. train: 515.30 kph — 18/5/1990. bicycle: 268.83 kph — 3/10/1995. أسرع واحدة الطيارة، وأبطأ واحدة البشكليتة.",
     "verify_note_ar": "الأرقام من نص المقطع في كتاب المعلم ص65–66. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
-    "why_ar": "توقع قبل السماع. والأرقام الصحيحة من الصوت ومن كتاب المعلم. والترتيب المنطقي: الطائرة أسرع والدراجة أبطأ."
+    "why_ar": "توقع قبل السماع. والأرقام الصحيحة من الصوت ومن كتاب المعلم. والترتيب المنطقي: الطائرة أسرع والدراجة أبطأ.",
+    "instruction_ar": "انظر إلى الجدول وتوقّع. (السرعة كم/ساعة / التاريخ)"
    },
    {
     "exercise": "C",
@@ -207,7 +209,8 @@
     "instruction": "Discuss your predictions. Then listen and check.",
     "answers_ar": "نقارنو التوقّع باللي سمعناه. محلول من المقطع الصوتي الرسمي (نص المقطع في Transcripts كتاب الحصة ص93+).",
     "audio_track": 26,
-    "why_ar": "قارن توقعك بالصوت. والخطأ هنا عادي، فالهدف تدريب الأذن لا الدرجة."
+    "why_ar": "قارن توقعك بالصوت. والخطأ هنا عادي، فالهدف تدريب الأذن لا الدرجة.",
+    "instruction_ar": "ناقش توقعاتك، ثم استمع وتأكد."
    },
    {
     "exercise": "D",
@@ -215,7 +218,8 @@
     "audio_needed": false,
     "instruction": "Now do Exercises A to C on page 36 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمارين A و B و C محلولين تحت في workbook_answers على صفحة 36.",
-    "why_ar": "إحالة: التمارين من A إلى C صفحة 36 محلولة تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمارين من A إلى C صفحة 36 محلولة تحت في تبويب الواجب.",
+    "instruction_ar": "الآن حلّ التمارين A إلى C في صفحة 36 من كتاب الواجب."
    }
   ],
   "workbook_answers": [
@@ -243,7 +247,8 @@
       "why_ar": "كل وسيلة تطير في الجو."
      }
     ],
-    "verify_note_ar": "الشبكة حرة (Do some research)؛ الأمثلة نموذج من عندنا. car هي الوحيدة المكتوبة في الكتاب."
+    "verify_note_ar": "الشبكة حرة (Do some research)؛ الأمثلة نموذج من عندنا. car هي الوحيدة المكتوبة في الكتاب.",
+    "instruction_ar": "أكمل شبكة الكلمات أدناه، وابحث وأضف أمثلة من عندك."
    },
    {
     "exercise": "B",
@@ -279,7 +284,8 @@
       "why_ar": "أول دراجة 1817، وتمرين C يقول for more than 200 years."
      }
     ],
-    "verify_note_ar": "مفتاح كتاب المعلم ص66: 1 train e ؛ 2 car c/d ؛ 3 plane b ؛ 4 motorbike c/d ؛ 5 bicycle a — يعني car–c/motorbike–d ولا car–d/motorbike–c الاتنين صح، وtrain–e و plane–a و bicycle–b ثابتين. التواريخ من تمرين C في نفس الصفحة: 1804 للترن، 1903 للطيارة، 1885 للكرهبة (for more than 130 years)، 1885 للموتور، وأكثر من 200 سنة للبشكليتة."
+    "verify_note_ar": "مفتاح كتاب المعلم ص66: 1 train e ؛ 2 car c/d ؛ 3 plane b ؛ 4 motorbike c/d ؛ 5 bicycle a — يعني car–c/motorbike–d ولا car–d/motorbike–c الاتنين صح، وtrain–e و plane–a و bicycle–b ثابتين. التواريخ من تمرين C في نفس الصفحة: 1804 للترن، 1903 للطيارة، 1885 للكرهبة (for more than 130 years)، 1885 للموتور، وأكثر من 200 سنة للبشكليتة.",
+    "instruction_ar": "اربط كل اختراع بالتاريخ الصحيح. (1 train 2 car 3 plane 4 motorbike 5 bicycle — a 1903, b 1817, c 1885, d 1885, e 1804)"
    },
    {
     "exercise": "C",
@@ -315,7 +321,8 @@
       "why_ar": "من 1817 أكثر من 200 سنة، فـfor مع المدة."
      }
     ],
-    "verify_note_ar": "الحل من كتاب المعلم ص66 (وفي الكتاب مطبوع «have riding» بدون been — غلطة مطبعية، الصحيح have been riding)."
+    "verify_note_ar": "الحل من كتاب المعلم ص66 (وفي الكتاب مطبوع «have riding» بدون been — غلطة مطبعية، الصحيح have been riding).",
+    "instruction_ar": "أكمل الجمل. (1 People have been riding trains since … 2 People have been driving cars for … 3 People have been flying in planes since … 4 People have been … motorbikes … 5 People have been … bicycles …)"
    }
   ],
   "images": [
@@ -358,7 +365,8 @@
      "the bicycle"
     ],
     "answer": "the plane",
-    "why_ar": "الطائرة 7,692.66 كيلومترًا في الساعة، وهي أسرع رقم في الجدول."
+    "why_ar": "الطائرة 7,692.66 كيلومترًا في الساعة، وهي أسرع رقم في الجدول.",
+    "q_ar": "أي وسيلة نقل هي الأسرع في الجدول؟"
    },
    {
     "q_en": "People have been riding trains ___ 1804.",
@@ -368,7 +376,8 @@
      "from"
     ],
     "answer": "since",
-    "why_ar": "1804 نقطة بداية، فنستعمل since."
+    "why_ar": "1804 نقطة بداية، فنستعمل since.",
+    "q_ar": "الناس يركبون القطارات ___ 1804."
    },
    {
     "q_en": "The pilot has been ___ for two hours.",
@@ -378,7 +387,8 @@
      "flown"
     ],
     "answer": "flying",
-    "why_ar": "بعد has been يأتي الفعل بصيغة ing."
+    "why_ar": "بعد has been يأتي الفعل بصيغة ing.",
+    "q_ar": "الطيار ___ منذ ساعتين."
    }
   ],
   "meta": {

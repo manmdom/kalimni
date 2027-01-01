@@ -162,7 +162,8 @@
     "instruction": "Read about Ali.",
     "answers_ar": "ست لوحات: كل لوحة فيها جملة بالحاضر (عادة) وجملة بالماضي (مرة وحدة). الأفعال: drink/drank، do/did، have/had، buy/bought، go/went، drive/drove.",
     "why_ar": "ست لوحات، كل واحدة فيها حاضر (عادة) وماضٍ (مرة). ولماذا الفرق؟ لأن الحاضر يقول «كل يوم» والماضي يقول «أمس». والأفعال الشاذة: drink تصير drank، وbuy تصير bought، وgo تصير went.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ عن علي."
    },
    {
     "exercise": "B",
@@ -200,7 +201,8 @@
       "why_ar": "How للسؤال عن الطريقة، وهي القيادة."
      }
     ],
-    "why_ar": "نصنع سؤالين لكل كلمة: «What does Ali drink in the morning?» عن العادة، و«What did he drink this morning?» عن المرة. ولماذا does وdid؟ لأن does للحاضر وdid للماضي، والفعل بعدهما مجرد."
+    "why_ar": "نصنع سؤالين لكل كلمة: «What does Ali drink in the morning?» عن العادة، و«What did he drink this morning?» عن المرة. ولماذا does وdid؟ لأن does للحاضر وdid للماضي، والفعل بعدهما مجرد.",
+    "instruction_ar": "كوّن أسئلة عن علي مستعملًا الكلمات في الصندوق. (What drink/morning؟ …)"
    }
   ],
   "workbook_answers": [
@@ -246,7 +248,8 @@
       "why_ar": "فعل شاذ."
      }
     ],
-    "why_ar": "نكتب الفعل في الماضي: go تصير went، وdrink تصير drank، وbuy تصير bought. ولماذا لم نضف ed؟ لأنها أفعال شاذة، ولكل واحدة شكل خاص لا بد من حفظه."
+    "why_ar": "نكتب الفعل في الماضي: go تصير went، وdrink تصير drank، وbuy تصير bought. ولماذا لم نضف ed؟ لأنها أفعال شاذة، ولكل واحدة شكل خاص لا بد من حفظه.",
+    "instruction_ar": "اكتب الأفعال في الماضي."
    },
    {
     "exercise": "B",
@@ -290,7 +293,8 @@
       "why_ar": "do تصير did."
      }
     ],
-    "why_ar": "نكمل الجمل بالأفعال نفسها: «It was a hot day»، و«Ali bought a yellow shirt». ولماذا was؟ لأن be في الماضي was أو were، والباقي أفعال شاذة من تمرين A."
+    "why_ar": "نكمل الجمل بالأفعال نفسها: «It was a hot day»، و«Ali bought a yellow shirt». ولماذا was؟ لأن be في الماضي was أو were، والباقي أفعال شاذة من تمرين A.",
+    "instruction_ar": "أكمل الجمل بالأفعال التي كتبتها."
    },
    {
     "exercise": "C",
@@ -298,7 +302,8 @@
     "lesson_code": "7.3",
     "instruction": "Now use four of the verbs to write your own sentences.",
     "answers_ar": "تمرين حر. نموذج: I went to the market yesterday. / I bought some bread. / I had lunch at home. / I did my homework in the evening.",
-    "why_ar": "نكتب أربع جمل بأفعال من القائمة: «I went to the market yesterday». ولماذا yesterday؟ لأن الفعل في الماضي يحتاج وقتًا في الماضي ليوضح المعنى."
+    "why_ar": "نكتب أربع جمل بأفعال من القائمة: «I went to the market yesterday». ولماذا yesterday؟ لأن الفعل في الماضي يحتاج وقتًا في الماضي ليوضح المعنى.",
+    "instruction_ar": "الآن استعمل أربعة من الأفعال لتكتب جملًا من عندك."
    }
   ],
   "images": [
@@ -365,7 +370,8 @@
      "buied"
     ],
     "answer": "bought",
-    "why_ar": "فعل شاذ."
+    "why_ar": "فعل شاذ.",
+    "q_ar": "buy → ___"
    },
    {
     "q_en": "What ___ Ali drink in the morning?",
@@ -375,7 +381,8 @@
      "do"
     ],
     "answer": "does",
-    "why_ar": "الحاضر مع هو يأخذ does."
+    "why_ar": "الحاضر مع هو يأخذ does.",
+    "q_ar": "ماذا ___ علي في الصباح؟"
    },
    {
     "q_en": "My father ___ to work yesterday.",
@@ -385,7 +392,8 @@
      "drive"
     ],
     "answer": "drove",
-    "why_ar": "yesterday تدل على الماضي."
+    "why_ar": "yesterday تدل على الماضي.",
+    "q_ar": "أبي ___ إلى العمل أمس."
    },
    {
     "q_en": "go → ___",
@@ -395,7 +403,8 @@
      "gone"
     ],
     "answer": "went",
-    "why_ar": "فعل شاذ."
+    "why_ar": "فعل شاذ.",
+    "q_ar": "go → ___"
    }
   ],
   "meta": {

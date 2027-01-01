@@ -154,7 +154,8 @@
       "why_ar": "الجوارب بيضاء."
      }
     ],
-    "why_ar": "نصف لباس علي: «Ali's shoes are black. He's wearing black shoes». ولماذا نكرر الشيء مرتين؟ لأننا مرة نقول «الشيء ولونه» ومرة نقول «هو يلبس»، والوصفان يصفان الصورة نفسها."
+    "why_ar": "نصف لباس علي: «Ali's shoes are black. He's wearing black shoes». ولماذا نكرر الشيء مرتين؟ لأننا مرة نقول «الشيء ولونه» ومرة نقول «هو يلبس»، والوصفان يصفان الصورة نفسها.",
+    "instruction_ar": "أكمل الجمل: Ali's shoes are … He's wearing … / His socks are … He's wearing …"
    },
    {
     "exercise": "B",
@@ -162,7 +163,8 @@
     "instruction": "Describe Fatima's clothes.",
     "answers_ar": "She's wearing a white blouse and black trousers. / Her blouse is white and her trousers are black. / She's wearing sandals.",
     "why_ar": "نصف ملابس فاطمة: «She's wearing a white blouse and black trousers». ولماذا she's؟ لأن فاطمة بنت. ولماذا a blouse لكن trousers بدون a؟ لأن blouse مفرد وtrousers جمع.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "صف ملابس فاطمة."
    },
    {
     "exercise": "C",
@@ -181,7 +183,8 @@
      }
     ],
     "why_ar": "نقرأ الوصف ونختار الشخص: Hasan. ولماذا؟ لأن الوصف يذكر اللون والملابس، والصورة هي الدليل. والبند الثاني غير مقروء في المصدر فلا نخمّن.",
-    "verify_note_ar": "الصورة الثانية (blue skirt) فيها مرشحتان Fatima و Alia؛ الفرق الوحيد الشعر والوضعية، والوصف لا يفرّق بينهما — تحتاج تأكيدًا."
+    "verify_note_ar": "الصورة الثانية (blue skirt) فيها مرشحتان Fatima و Alia؛ الفرق الوحيد الشعر والوضعية، والوصف لا يفرّق بينهما — تحتاج تأكيدًا.",
+    "instruction_ar": "من هو؟ اقرأ الأوصاف وقرّر."
    },
    {
     "exercise": "D",
@@ -189,7 +192,8 @@
     "instruction": "Describe someone in the class.",
     "answers_ar": "تمرين حر: الطالب يوصف واحد في القسم (He's wearing a white shirt and black trousers) والباقي يخمّنون من.",
     "audio_needed": false,
-    "why_ar": "نصف شخصًا في الصف: «He's wearing a white shirt and black trousers». ولماذا المضارع المستمر؟ لأننا نصف ما يلبسه الآن لا عادة."
+    "why_ar": "نصف شخصًا في الصف: «He's wearing a white shirt and black trousers». ولماذا المضارع المستمر؟ لأننا نصف ما يلبسه الآن لا عادة.",
+    "instruction_ar": "صف شخصًا في الصف."
    }
   ],
   "workbook_answers": [
@@ -202,7 +206,8 @@
     "verify_note_ar": "لا نخمّن الألوان. يحتاج التسجيل الرسمي.",
     "audio_needed": true,
     "unverified": true,
-    "why_ar": "تمرين سماع: نسمع ونلوّن. ولماذا لا نخمّن؟ لأن الألوان تأتي من الكلام، والصوت غير متوفر."
+    "why_ar": "تمرين سماع: نسمع ونلوّن. ولماذا لا نخمّن؟ لأن الألوان تأتي من الكلام، والصوت غير متوفر.",
+    "instruction_ar": "استمع ولوّن الصور."
    },
    {
     "exercise": "B",
@@ -227,7 +232,8 @@
      }
     ],
     "why_ar": "نكتب جملًا عن الصور: «He is wearing a shirt, a tie and trousers». ولماذا is wearing؟ لأن اللبس في اللحظة. ولماذا a مع كل قطعة مفردة؟ لأنها معدودة.",
-    "verify_note_ar": "الصور في ص36 خط بدون ألوان، فلا نكتب ألوانًا. أي وصف لوني هنا يبقى اختيار الطالب في تمرين A."
+    "verify_note_ar": "الصور في ص36 خط بدون ألوان، فلا نكتب ألوانًا. أي وصف لوني هنا يبقى اختيار الطالب في تمرين A.",
+    "instruction_ar": "اقرأ واكتب جملًا."
    }
   ],
   "images": [
@@ -294,7 +300,8 @@
      "wears"
     ],
     "answer": "wearing",
-    "why_ar": "بعد He's نستعمل wearing."
+    "why_ar": "بعد He's نستعمل wearing.",
+    "q_ar": "قميص علي أبيض. → هو ___ قميصًا أبيض."
    },
    {
     "q_en": "She's wearing ___ blue skirt.",
@@ -304,7 +311,8 @@
      "—"
     ],
     "answer": "a",
-    "why_ar": "شيء واحد يأخذ a كما في a blue skirt."
+    "why_ar": "شيء واحد يأخذ a كما في a blue skirt.",
+    "q_ar": "هي تلبس ___ تنورة زرقاء."
    },
    {
     "q_en": "His trousers ___ blue.",
@@ -314,7 +322,8 @@
      "be"
     ],
     "answer": "are",
-    "why_ar": "trousers جمع فيأخذ are."
+    "why_ar": "trousers جمع فيأخذ are.",
+    "q_ar": "بنطاله ___ أزرق."
    },
    {
     "q_en": "He's wearing white ___. (تقاشر)",
@@ -324,7 +333,8 @@
      "sandals"
     ],
     "answer": "socks",
-    "why_ar": "socks تعني الجوارب."
+    "why_ar": "socks تعني الجوارب.",
+    "q_ar": "هو يلبس ___ بيضاء. (تقاشر)"
    }
   ],
   "meta": {

@@ -134,7 +134,8 @@
     "instruction": "Read Ali's story.",
     "answers_ar": "النص كامل مقروء من الصفحة (فقرة 1 و2). لا يحتوي على فراغات — قراية فقط.",
     "audio_needed": true,
-    "why_ar": "قصة علي فقرتان مكتوبتان كاملتين. ولماذا لا فيها فراغات؟ لأنها تمرين قراءة وفهم لا تمرين قواعد نملؤه."
+    "why_ar": "قصة علي فقرتان مكتوبتان كاملتين. ولماذا لا فيها فراغات؟ لأنها تمرين قراءة وفهم لا تمرين قواعد نملؤه.",
+    "instruction_ar": "اقرأ قصة علي."
    },
    {
     "exercise": "B",
@@ -142,7 +143,8 @@
     "instruction": "Ask and answer questions about Ali.",
     "answers_ar": "How old is Ali? — Twelve. / How many brothers has he got? — Two. / What are their names? — Khalid and Mustafa. / Where does he live? — In Tripoli, in a big house near a park. / What does he do on Fridays? — He goes to the park with his family. / When does he get up? — At quarter past six. / What is his favourite game? — Football. / What can he do? — He can ride a bike (but he can't ride a horse).",
     "audio_needed": false,
-    "why_ar": "كل سؤال يبدأ بأداة من صندوق الأدوات: How old للعمر، وHow many للعدد، وWhere للمكان، وWhen للزمان، وWhat للشيء، وCan للقدرة. والجواب جملة كاملة من النص. ولماذا يأتي الفعل بـs؟ لأن علي ولد، وكما أخذنا في 1.4 فإن he تأخذ s."
+    "why_ar": "كل سؤال يبدأ بأداة من صندوق الأدوات: How old للعمر، وHow many للعدد، وWhere للمكان، وWhen للزمان، وWhat للشيء، وCan للقدرة. والجواب جملة كاملة من النص. ولماذا يأتي الفعل بـs؟ لأن علي ولد، وكما أخذنا في 1.4 فإن he تأخذ s.",
+    "instruction_ar": "اسأل وأجب عن أسئلة حول علي."
    }
   ],
   "workbook_answers": [
@@ -194,7 +196,8 @@
      }
     ],
     "why_ar": "الجدول يعطي عمود بداية وعمود فعل وعمود اسم، فنركّب سؤالين لكل مجموعة: Can you ثم الفعل، وWhen do you ثم الفعل. ولماذا Can وWhen؟ لأن الأولى تسأل عن القدرة والثانية عن الوقت. والتركيب الخاطئ لا يصلح، فلا نقول speak tennis.",
-    "verify_note_ar": "الجدول مقروء من صورة الصفحة (200dpi، 1 يناير 2027)."
+    "verify_note_ar": "الجدول مقروء من صورة الصفحة (200dpi، 1 يناير 2027).",
+    "instruction_ar": "اكتب أسئلة، وتدرّب على طرحها والإجابة عنها مع زميلك."
    },
    {
     "exercise": "B",
@@ -223,7 +226,8 @@
       "why_ar": "شيئًا يقدر عليه وشيئًا لا يقدر عليه، كما في قصة علي: I can ride a bike but I can't ride a horse."
      }
     ],
-    "why_ar": "كتابة عن الطالب نفسه بالقوالب التي سبقت: I am ثم العمر من 1.1، وI get up at من 1.4، وI play/go من 1.5، وI can… but I can't من 1.7. ولماذا القوالب؟ لأنها تربط الوحدة كاملة."
+    "why_ar": "كتابة عن الطالب نفسه بالقوالب التي سبقت: I am ثم العمر من 1.1، وI get up at من 1.4، وI play/go من 1.5، وI can… but I can't من 1.7. ولماذا القوالب؟ لأنها تربط الوحدة كاملة.",
+    "instruction_ar": "اكتب عن نفسك."
    }
   ],
   "images": [
@@ -258,7 +262,8 @@
      "How much"
     ],
     "answer": "How many",
-    "why_ar": "السؤال عن العدد يبدأ بـHow many."
+    "why_ar": "السؤال عن العدد يبدأ بـHow many.",
+    "q_ar": "___ إخوة لعلي؟ — اثنان."
    },
    {
     "q_en": "He ___ up at quarter past six.",
@@ -268,7 +273,8 @@
      "getting"
     ],
     "answer": "gets",
-    "why_ar": "مع he يأتي الفعل بـs."
+    "why_ar": "مع he يأتي الفعل بـs.",
+    "q_ar": "هو ___ في السادسة والربع."
    },
    {
     "q_en": "I can ride a bike, ___ I can't ride a horse.",
@@ -278,7 +284,8 @@
      "or"
     ],
     "answer": "but",
-    "why_ar": "تعارض بين قدرة وعدم قدرة، فتأتي but."
+    "why_ar": "تعارض بين قدرة وعدم قدرة، فتأتي but.",
+    "q_ar": "أستطيع ركوب الدراجة، ___ لا أستطيع ركوب الحصان."
    }
   ],
   "meta": {

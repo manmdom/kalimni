@@ -155,7 +155,8 @@
      }
     ],
     "why_ar": "نطابق الجمل بالصور: Turn left وGo straight on وDon't cross the road here. ولماذا Don't؟ لأنها أمر منفي، أي ممنوع.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "ماذا يقولون؟ اربط الجمل بالصور."
    },
    {
     "exercise": "B",
@@ -189,7 +190,8 @@
      }
     ],
     "why_ar": "الإشارات كلها ممنوعات: Don't park وDon't smoke وDon't ride a bike. ولماذا Don't ثم الفعل؟ لأنها أسرع طريقة لنقول «ممنوع»، والمعنى نفسه يُقال بـNo ثم ing كما في No smoking.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "ماذا تعني هذه الإشارات؟ تحدّث عنها."
    }
   ],
   "workbook_answers": [
@@ -216,7 +218,8 @@
      }
     ],
     "why_ar": "نختار الكلمة الصحيحة من الصندوق: right وnext to. والبند الأول غير مقروء في المصدر فلا نخمّن. ولماذا؟ لأن الكلمة يجب أن تظهر في الصورة قبل أن نكتبها.",
-    "verify_note_ar": "الجملة 1 محتاجة تأكيد من النسخة المطبوعة — الرسمة لا تُقرأ بثقة."
+    "verify_note_ar": "الجملة 1 محتاجة تأكيد من النسخة المطبوعة — الرسمة لا تُقرأ بثقة.",
+    "instruction_ar": "اختر الكلمات الصحيحة لإكمال الجمل."
    },
    {
     "exercise": "B",
@@ -225,7 +228,8 @@
     "instruction": "Write two more sentences about the picture.",
     "answers_ar": "تمرين حر. نماذج: There's a mosque next to the block of flats. / The café is opposite the school. / There's a palm tree near the house.",
     "audio_needed": false,
-    "why_ar": "نكتب جملتين عن الصورة: «There's a mosque next to the block of flats». ولماذا There's؟ لأننا نذكر شيئًا موجودًا لا نحدد موضع شخص."
+    "why_ar": "نكتب جملتين عن الصورة: «There's a mosque next to the block of flats». ولماذا There's؟ لأننا نذكر شيئًا موجودًا لا نحدد موضع شخص.",
+    "instruction_ar": "اكتب جملتين أخريين عن الصورة."
    },
    {
     "exercise": "C",
@@ -258,7 +262,8 @@
       "answer": "Don't ride a bike here. / No cycling."
      }
     ],
-    "why_ar": "نكتب معنى كل إشارة: Don't turn right وDon't smoke here. ولماذا Don't في كلها؟ لأن الإشارات كلها ممنوعات، والبند الأول محلول كمثال وهو go straight on."
+    "why_ar": "نكتب معنى كل إشارة: Don't turn right وDon't smoke here. ولماذا Don't في كلها؟ لأن الإشارات كلها ممنوعات، والبند الأول محلول كمثال وهو go straight on.",
+    "instruction_ar": "ماذا تعني هذه الإشارات؟ اكتب جملًا."
    }
   ],
   "images": [
@@ -317,7 +322,8 @@
      "Take"
     ],
     "answer": "Turn",
-    "why_ar": "«التفّ» تعني Turn."
+    "why_ar": "«التفّ» تعني Turn.",
+    "q_ar": "___ يسارًا عند ملتقى الطرق."
    },
    {
     "q_en": "___ park here. (ممنوع)",
@@ -327,7 +333,8 @@
      "Not"
     ],
     "answer": "Don't",
-    "why_ar": "النهي يكون بـDon't ثم الفعل."
+    "why_ar": "النهي يكون بـDon't ثم الفعل.",
+    "q_ar": "___ التوقف هنا. (ممنوع)"
    },
    {
     "q_en": "The sign with a line through a cigarette means No ___.",
@@ -337,7 +344,8 @@
      "cycling"
     ],
     "answer": "smoking",
-    "why_ar": "«سيجارة» تقابلها smoking في الإشارات."
+    "why_ar": "«سيجارة» تقابلها smoking في الإشارات.",
+    "q_ar": "اللافتة التي عليها خط فوق سيجارة تعني ممنوع ___."
    },
    {
     "q_en": "Go ___ on. (مباشرة)",
@@ -347,7 +355,8 @@
      "right"
     ],
     "answer": "straight",
-    "why_ar": "«مباشرة» تعني straight."
+    "why_ar": "«مباشرة» تعني straight.",
+    "q_ar": "واصل ___ . (دغري)"
    }
   ],
   "meta": {

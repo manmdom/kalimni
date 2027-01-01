@@ -144,7 +144,8 @@
     "instruction": "Read the description and answer the questions about the picture.",
     "answers_ar": "تمرين A سماع: الأسئلة تأتي من الصوت، والوصف المطبوع يساعدك على الإجابة.\nالوصف مطبوع كامل فوق الصورة، والأسئلة المرقّمة ليست مطبوعة في الصفحة — تُسمع من الصوت. نموذج للأسئلة التي تُجاب من الوصف: ما الذي تفعله الجمال؟ / أين يقف الرجال؟ / ماذا تلبس البنت؟ / من راكب الحصان؟",
     "why_ar": "الوصف مطبوع، والأسئلة المرقمة تُسمع من الصوت. ولماذا؟ لأن الأسئلة غير مطبوعة في الصفحة، والوصف هو الذي يعطينا الجواب.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "اقرأ الوصف وأجب عن الأسئلة حول الصورة."
    },
    {
     "exercise": "B",
@@ -153,7 +154,8 @@
     "answers_ar": "الأسئلة في B ليست مطبوعة: نمطها من صندوق Look! — سؤال عادة بـ do (What do camels do?) وسؤال صورة بـ are … doing (What are the camels doing?).\nالأسئلة نفسها ليست مطبوعة في الصفحة (الصفحة فيها صندوق Look! لكن). النمط من الصندوق: What do camels do? — They drink water. / What are the camels doing? — Two camels are drinking water. وجواب الصورة: One camel is eating a plant. The two men are standing under a tree. The girl is wearing a green dress and her mother is wearing a blue dress. They are sitting under a tree. The girl's brother is riding the horse.",
     "why_ar": "الأسئلة على نمط صندوق Look: سؤال عن العادة بـdo كما في «What do camels do?»، وسؤال عن الصورة بـare doing كما في «What are the camels doing?». ولماذا الفرق؟ لأن do تسأل عن العادة، وare doing تسأل عن اللحظة.",
     "verify_note_ar": "الأسئلة المرقّمة لتمرين B ليست ظاهرة في الصفحة المطبوعة — الكاتب جاوب من نمط Look! ومن الوصف.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "الآن أجب عن أسئلة حول الصورة."
    }
   ],
   "workbook_answers": [
@@ -196,7 +198,8 @@
     ],
     "why_ar": "نصحح الجمل الخاطئة من الصورة: الجمال اثنان لا ثلاثة، والبنت تلبس فستانًا أخضر. ولماذا؟ لأن الجملة يجب أن تطابق الصورة، والتصحيح يأتي منها لا من التخمين. وملاحظة: الكتاب يذكر صفحة 52 والصورة الحقيقية في صفحة 48.",
     "verify_note_ar": "الواجب يقول «الصورة في صفحة 52 من كتاب الحصة»، والصورة نفسها موجودة في صفحة 48 (درس 6.4). نفس الوصف بالضبط، فالترقيم في الواجب مختلف.",
-    "answers_ar": "تنبيه: الكتاب يقول «the picture on Course Book page 52»، والصورة الحقيقية في صفحة 48.\n"
+    "answers_ar": "تنبيه: الكتاب يقول «the picture on Course Book page 52»، والصورة الحقيقية في صفحة 48.\n",
+    "instruction_ar": "هذه الجمل عن الصورة في كتاب الحصة صفحة 52 غير صحيحة. صحّحها."
    },
    {
     "exercise": "B",
@@ -204,7 +207,8 @@
     "lesson_code": "6.4",
     "instruction": "Answer the questions. (Where are you? / What are you doing? / Who is sitting behind you?)",
     "answers_ar": "أسئلة شخصية. نماذج: I'm in the classroom. / I'm writing in my book. / Ali is sitting behind me.",
-    "why_ar": "أسئلة عن نفسك: «Where are you? — I'm in the classroom». ولماذا I'm؟ لأن الجواب عن نفسك، والفعل be يأخذ am مع I."
+    "why_ar": "أسئلة عن نفسك: «Where are you? — I'm in the classroom». ولماذا I'm؟ لأن الجواب عن نفسك، والفعل be يأخذ am مع I.",
+    "instruction_ar": "أجب عن الأسئلة. (Where are you؟ / What are you doing؟ / Who is sitting behind you؟)"
    }
   ],
   "images": [
@@ -263,7 +267,8 @@
      "is"
     ],
     "answer": "are",
-    "why_ar": "الجمع مع المضارع المستمر يأخذ are."
+    "why_ar": "الجمع مع المضارع المستمر يأخذ are.",
+    "q_ar": "ماذا ___ الجمال؟"
    },
    {
     "q_en": "She is ___ a green dress.",
@@ -273,7 +278,8 @@
      "wears"
     ],
     "answer": "wearing",
-    "why_ar": "بعد is يأتي فعل بصيغة ing."
+    "why_ar": "بعد is يأتي فعل بصيغة ing.",
+    "q_ar": "هي ___ فستانًا أخضر."
    },
    {
     "q_en": "They are sitting ___ a tree.",
@@ -283,7 +289,8 @@
      "in"
     ],
     "answer": "under",
-    "why_ar": "تحت الشجرة تعني under."
+    "why_ar": "تحت الشجرة تعني under.",
+    "q_ar": "هم جالسون ___ شجرة."
    },
    {
     "q_en": "What do camels ___? — They drink water.",
@@ -293,7 +300,8 @@
      "does"
     ],
     "answer": "do",
-    "why_ar": "سؤال العادة يبدأ بـdo."
+    "why_ar": "سؤال العادة يبدأ بـdo.",
+    "q_ar": "ماذا ___ الجمال؟ — تشرب الماء."
    }
   ],
   "meta": {

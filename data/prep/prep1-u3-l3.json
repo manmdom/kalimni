@@ -109,7 +109,8 @@
     "instruction": "Look at the British coins and say the words.",
     "answers_ar": "القطع: 1 penny، 2 pence، 5 pence، 10 pence، 20 pence، 50 pence، و 1 pound = 100 pence.",
     "audio_needed": true,
-    "why_ar": "النقود البريطانية: 1 penny للواحدة، ثم pence للجمع كما في 2 pence. و1 pound يساوي 100 pence. ولماذا pence لا pennies؟ لأن pence هي المكتوبة على القطع والمستعملة في الأسعار."
+    "why_ar": "النقود البريطانية: 1 penny للواحدة، ثم pence للجمع كما في 2 pence. و1 pound يساوي 100 pence. ولماذا pence لا pennies؟ لأن pence هي المكتوبة على القطع والمستعملة في الأسعار.",
+    "instruction_ar": "انظر إلى العملات البريطانية وقل الكلمات."
    },
    {
     "exercise": "B",
@@ -117,7 +118,8 @@
     "instruction": "Listen and follow. How much does Lucy pay?",
     "answers_ar": "الحوار كامل: buns 80p، cakes 90p، chocolate bars 40p، apples 30p. لوسي خذت شوكولاتة وتفاحتين: 40 + 30 + 30 = 100 pence = 1 pound. يعني تدفع pound واحد (100 pence).",
     "why_ar": "الحساب: شوكولاتة 40p ثم تفاحة 30p ثم تفاحة 30p، فالمجموع 100p أي جنيه واحد. ولماذا جمعنا؟ لأن لوسي أخذت ثلاثة أشياء، والثمن الكلي مجموعها.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وتابع. كم تدفع لوسي؟"
    },
    {
     "exercise": "C",
@@ -145,7 +147,8 @@
       "why_ar": "من الحوار: «They're eighty pence each»."
      }
     ],
-    "why_ar": "نصل كل ثمن بما يعنيه في الحوار: 90p الكيك، و80p الكعكات، و40p الشوكولاتة، و30p التفاح. ولماذا من الحوار؟ لأن الأثمان قيلت في الكلام ولم تُكتب تحت الصور."
+    "why_ar": "نصل كل ثمن بما يعنيه في الحوار: 90p الكيك، و80p الكعكات، و40p الشوكولاتة، و30p التفاح. ولماذا من الحوار؟ لأن الأثمان قيلت في الكلام ولم تُكتب تحت الصور.",
+    "instruction_ar": "اربط الأسعار بالأغراض."
    },
    {
     "exercise": "D",
@@ -153,7 +156,8 @@
     "instruction": "Have similar conversations in pairs.",
     "answers_ar": "تمرين كلام: الطالب يبدّل الأشياء والأثمان. نموذج: Can I have two buns, please. — Here you are. That's 160 pence (a pound sixty).",
     "audio_needed": false,
-    "why_ar": "الطلب المؤدب: Can I have ثم الشيء ثم please، والبائع يجيب Here you are. ولماذا Can I؟ لأنها ألطف من I want، وفي المتجر نستعملها دائمًا."
+    "why_ar": "الطلب المؤدب: Can I have ثم الشيء ثم please، والبائع يجيب Here you are. ولماذا Can I؟ لأنها ألطف من I want، وفي المتجر نستعملها دائمًا.",
+    "instruction_ar": "أجروا محادثات مشابهة في ثنائيات."
    }
   ],
   "workbook_answers": [
@@ -194,7 +198,8 @@
       "why_ar": "one فيها /ʌ/، والباقي (two وblue وcomputer) فيها /uː/."
      }
     ],
-    "why_ar": "كل مجموعة فيها ثلاث كلمات، وواحدة تنطق بصوت مختلف. نقرأ الكلمات بصوت عال ونبحث عن المختلفة. ولماذا؟ لأن التمرين على الأصوات لا على المعنى، والنطق يأتي بالسمع والتكرار."
+    "why_ar": "كل مجموعة فيها ثلاث كلمات، وواحدة تنطق بصوت مختلف. نقرأ الكلمات بصوت عال ونبحث عن المختلفة. ولماذا؟ لأن التمرين على الأصوات لا على المعنى، والنطق يأتي بالسمع والتكرار.",
+    "instruction_ar": "أي صوت حرف علة مختلف في كل مجموعة؟"
    },
    {
     "exercise": "B",
@@ -203,7 +208,8 @@
     "instruction": "Listen and write the prices.",
     "answers_ar": "أربع قطع ملابس (blue trousers, red trousers, green shirt, blue shirt) وفي كارتون فاضي لكل واحدة. التمرين سماع: الأثمان تتكتب من الصوت. لا يُحلّ بدون الصوت الرسمي (غير متوفر لأولى إعدادي).",
     "audio_needed": true,
-    "why_ar": "تمرين سماع: الأثمان تُكتب من الصوت. ولماذا لا نخمّن؟ لأن الأسعار غير مكتوبة في الصفحة."
+    "why_ar": "تمرين سماع: الأثمان تُكتب من الصوت. ولماذا لا نخمّن؟ لأن الأسعار غير مكتوبة في الصفحة.",
+    "instruction_ar": "استمع واكتب الأسعار."
    }
   ],
   "images": [
@@ -254,7 +260,8 @@
      "50"
     ],
     "answer": "100",
-    "why_ar": "الجنيه يساوي 100 بنس."
+    "why_ar": "الجنيه يساوي 100 بنس.",
+    "q_ar": "1 pound = ___ pence."
    },
    {
     "q_en": "Can I ___ a cake, please? — Here you are.",
@@ -264,7 +271,8 @@
      "having"
     ],
     "answer": "have",
-    "why_ar": "«Can I have …?» تعني «هل يمكنني أخذ…؟»."
+    "why_ar": "«Can I have …?» تعني «هل يمكنني أخذ…؟».",
+    "q_ar": "هل يمكنني ___ كعكة من فضلك؟ — تفضل."
    },
    {
     "q_en": "How much are the apples? — ___ thirty pence.",
@@ -274,7 +282,8 @@
      "There"
     ],
     "answer": "They're",
-    "why_ar": "apples جمع، فالجواب They're."
+    "why_ar": "apples جمع، فالجواب They're.",
+    "q_ar": "كم سعر التفاح؟ — ___ ثلاثين بنسًا."
    }
   ],
   "meta": {

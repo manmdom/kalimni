@@ -162,7 +162,8 @@
     "instruction": "Read and listen.",
     "answers_ar": "النص: جاك في عطلة في إيطاليا مع مدرسته · يتحدث مع والده · الجو حار ومشمس · جو إنجلترا سيئ وممطر وبارد · في إيطاليا مقاهٍ كثيرة والآيس كريم لذيذ · الأب ينصحه: لا تأكل آيس كريم كثيرًا، كل فاكهة وسلطة · البرتقال في إيطاليا لذيذ جدًا.",
     "why_ar": "النص: جاك في إيطاليا، والجو حار ومشمس، وإنجلترا ممطرة وباردة. ولماذا نقرأ؟ لأن الأسئلة التالية عن النص، والنص هو الدليل.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ واستمع."
    },
    {
     "exercise": "B",
@@ -170,7 +171,8 @@
     "instruction": "Find these words in the text. What do you think they mean?",
     "answers_ar": "الكلمات الخمسة كلها موجودة في النص، ومعانيها: lucky = محظوظ · delicious = لذيذ · healthy = صحّي · fantastic = رهيب/ممتاز · horrible = سيئ.",
     "why_ar": "الكلمات الخمس: lucky أي محظوظ، وdelicious أي لذيذ، وhealthy أي صحي، وfantastic أي رائع، وhorrible أي سيئ. ولماذا نتعلمها؟ لأنها صفات تتكرر في وصف الطعام والإجازة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اعثر على هذه الكلمات في النص. ما رأيك في معانيها؟"
    }
   ],
   "workbook_answers": [
@@ -181,7 +183,8 @@
     "instruction": "Read and write True or False.",
     "answers_ar": "1 Jack is at home in England. — False · 2 It's hot and sunny in Italy. — True · 3 It's raining in Italy. — False · 4 The ice-cream is very good. — True.",
     "why_ar": "صح أو خطأ على نص جاك: نرجع إلى النص. ولماذا؟ لأن جاك في إيطاليا لا في إنجلترا، والنص هو الذي يقول ذلك.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ واكتب True أو False."
    },
    {
     "exercise": "B",
@@ -190,7 +193,8 @@
     "instruction": "Correct the false sentences.",
     "answers_ar": "1 Jack is on holiday in Italy. · 3 In England it's raining and cold.",
     "why_ar": "نصحح الجمل الخاطئة: «Jack is on holiday in Italy». ولماذا؟ لأن التصحيح يأتي من النص، ونبدل الخطأ وحده.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "صحّح الجمل الخاطئة."
    },
    {
     "exercise": "C",
@@ -199,7 +203,8 @@
     "instruction": "Choose the best words.",
     "answers_ar": "1 lucky · 2 horrible · 3 good · 4 delicious.",
     "why_ar": "نختار الكلمة الصحيحة: lucky وhorrible وdelicious. ولماذا؟ لأن كل جملة تصف شيئًا، والصفة يجب أن تناسبه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اختر الكلمات الأنسب."
    }
   ],
   "images": [
@@ -258,7 +263,8 @@
      "any"
     ],
     "answer": "lots of",
-    "why_ar": "lots of تأتي مع الجمع المعدود."
+    "why_ar": "lots of تأتي مع الجمع المعدود.",
+    "q_ar": "يوجد ___ مقاهٍ في إيطاليا."
    },
    {
     "q_en": "Don't eat ___ sweets.",
@@ -268,7 +274,8 @@
      "much"
     ],
     "answer": "too many",
-    "why_ar": "sweets جمع معدود، فمعها too many."
+    "why_ar": "sweets جمع معدود، فمعها too many.",
+    "q_ar": "لا تأكل ___ الحلويات."
    },
    {
     "q_en": "Don't eat ___ ice-cream.",
@@ -278,7 +285,8 @@
      "many"
     ],
     "answer": "too much",
-    "why_ar": "ice-cream غير معدود، فمعها too much."
+    "why_ar": "ice-cream غير معدود، فمعها too much.",
+    "q_ar": "لا تأكل ___ المثلجات."
    },
    {
     "q_en": "The opposite of delicious is ___",
@@ -288,7 +296,8 @@
      "healthy"
     ],
     "answer": "horrible",
-    "why_ar": "delicious تعني لذيذًا، وعكسها horrible أي سيئًا."
+    "why_ar": "delicious تعني لذيذًا، وعكسها horrible أي سيئًا.",
+    "q_ar": "عكس delicious هو ___"
    }
   ],
   "meta": {

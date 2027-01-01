@@ -172,7 +172,8 @@
     "instruction": "Read the letter and answer the questions.",
     "answers_ar": "1. Can you find three kinds of transport in the letter? → Yes: plane, underground train, London bus. · 2. When did Mohammed arrive in London? → Yesterday at eleven o'clock (الرسالة مكتوبة الأربعاء 31 مايو، فأمس = الثلاثاء 30 مايو). · 3. When did he meet Dr Williams? → Today, for lunch (الأربعاء 31 مايو). · 4. When is he going to the conference? → Tomorrow (الخميس 1 يونيو). · 5. When does he want to visit his cousin? → On Sunday. · 6. When is he going home? → Next Tuesday.",
     "why_ar": "الأسئلة تُحل من الرسالة: plane وunderground وbus، والتواريخ تُحسب من تاريخ كتابة الرسالة. ولماذا من الرسالة؟ لأنها المصدر، ولا نخمّن.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ الرسالة وأجب عن الأسئلة."
    }
   ],
   "workbook_answers": [
@@ -183,7 +184,8 @@
     "instruction": "Complete the sentences.",
     "answers_ar": "1. Mohammed **is staying** in a hotel. · 2. Tomorrow he **is going** to the conference. · 3. He wants **to visit** his cousin on Sunday. · 4. He can **go** there on a London bus.",
     "why_ar": "نكمل: is staying وis going وwants to visit وcan go. ولماذا is staying؟ لأنها خطة مؤكدة في المستقبل. وwant to وcan يأخذان الفعل بعدهما مجردًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أكمل الجمل."
    }
   ],
   "images": [
@@ -226,7 +228,8 @@
      "arriving"
     ],
     "answer": "arrived",
-    "why_ar": "yesterday مع الماضي: arrived."
+    "why_ar": "yesterday مع الماضي: arrived.",
+    "q_ar": "طائرتي ___ أمس في الحادية عشرة."
    },
    {
     "q_en": "I am staying ___ a nice hotel.",
@@ -236,7 +239,8 @@
      "by"
     ],
     "answer": "at",
-    "why_ar": "at تأتي مع المكان كما في at a hotel."
+    "why_ar": "at تأتي مع المكان كما في at a hotel.",
+    "q_ar": "أنا أقيم ___ فندق جيد."
    },
    {
     "q_en": "He can ___ there on a London bus.",
@@ -246,7 +250,8 @@
      "went"
     ],
     "answer": "go",
-    "why_ar": "بعد can يأتي الفعل بدون تغيير."
+    "why_ar": "بعد can يأتي الفعل بدون تغيير.",
+    "q_ar": "يمكنه ___ إلى هناك بحافلة لندن."
    },
    {
     "q_en": "I want ___ my cousin on Sunday.",
@@ -256,7 +261,8 @@
      "visiting"
     ],
     "answer": "to visit",
-    "why_ar": "want ثم to ثم الفعل."
+    "why_ar": "want ثم to ثم الفعل.",
+    "q_ar": "أريد ___ ابن عمي يوم الأحد."
    }
   ],
   "meta": {

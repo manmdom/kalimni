@@ -144,7 +144,8 @@
     "instruction": "Look at the pictures. Talk about what is happening.",
     "answers_ar": "حوار حرّ: صبيان (عمر وأحمد) في متجر ملابس، وعمر يريد أن يشتري قميصًا ويجرّب ألوانًا وأثمانًا.",
     "audio_needed": false,
-    "why_ar": "حوار حر على الصور: عمر وأحمد في متجر الملابس، وعمر يقيس قميصًا ويسأل عن اللون والثمن. ولماذا نبدأ بالحوار؟ لأن القصة التالية عن المشهد نفسه."
+    "why_ar": "حوار حر على الصور: عمر وأحمد في متجر الملابس، وعمر يقيس قميصًا ويسأل عن اللون والثمن. ولماذا نبدأ بالحوار؟ لأن القصة التالية عن المشهد نفسه.",
+    "instruction_ar": "انظر إلى الصور وتحدّث عمّا يحدث."
    },
    {
     "exercise": "B",
@@ -152,7 +153,8 @@
     "instruction": "Listen and follow the story.",
     "answers_ar": "الحكاية مطبوعة كاملة في الصفحة (6 لوحات). الترتيب: (1) ماذا نفعل اليوم؟ (2) كنّا في البحر أمس، ونذهب للتسوق. (3) لم يعجبني اللون الوردي. (4) لم يعجبني هذا. (5) عشرين دينار — غالية. (6) «هذاك الراجل يشري قميص حلو». القصة تكمل في ص44 (6 لوحات) — ص43 فيها A وB، وص44 فيها C فقط.",
     "why_ar": "القصة مطبوعة في ست لوحات، ونقرأها بالترتيب. ولماذا بالترتيب؟ لأن كل لوحة تكمل ما قبلها، والقصة تكمل في صفحة 44.",
-    "audio_needed": true
+    "audio_needed": true,
+    "instruction_ar": "استمع وتابع القصة."
    }
   ],
   "workbook_answers": [
@@ -183,7 +185,8 @@
       "why_ar": "كلها أفعال."
      }
     ],
-    "why_ar": "نضيف ثلاث كلمات لكل مجموعة: T-shirt مع jumper وbelt وboots. ولماذا؟ لأن كل مجموعة فئة (ملابس أو صفات أو متاجر أو أفعال)، والكلمة الجديدة يجب أن تكون من الفئة نفسها."
+    "why_ar": "نضيف ثلاث كلمات لكل مجموعة: T-shirt مع jumper وbelt وboots. ولماذا؟ لأن كل مجموعة فئة (ملابس أو صفات أو متاجر أو أفعال)، والكلمة الجديدة يجب أن تكون من الفئة نفسها.",
+    "instruction_ar": "أضف ثلاث كلمات أخرى إلى كل مجموعة."
    },
    {
     "exercise": "B",
@@ -191,7 +194,8 @@
     "lesson_code": "5.7",
     "instruction": "Answer the questions. (Where were you at nine o'clock yesterday morning? …)",
     "answers_ar": "أسئلة شخصية، الأجوبة من الطالب. النمط: Where were you at nine o'clock yesterday morning? — I was at school. / at home. Where were you at half past three yesterday afternoon? — I was in the café. / at home. (وسؤال 3 و4 في ص41).",
-    "why_ar": "أسئلة عن الأمس: «Where were you at nine o'clock yesterday morning? — I was at school». ولماذا was؟ لأن الجواب عن نفسك (I)، وI تأخذ was."
+    "why_ar": "أسئلة عن الأمس: «Where were you at nine o'clock yesterday morning? — I was at school». ولماذا was؟ لأن الجواب عن نفسك (I)، وI تأخذ was.",
+    "instruction_ar": "أجب عن الأسئلة. (Where were you at nine o'clock yesterday morning؟ …)"
    }
   ],
   "images": [
@@ -258,7 +262,8 @@
      "are"
     ],
     "answer": "were",
-    "why_ar": "We تأخذ were."
+    "why_ar": "We تأخذ were.",
+    "q_ar": "نحن ___ على الشاطئ أمس."
    },
    {
     "q_en": "That's too ___ . (غالية جدًا)",
@@ -268,7 +273,8 @@
      "new"
     ],
     "answer": "expensive",
-    "why_ar": "too expensive تعني «غالية أكثر من اللازم»."
+    "why_ar": "too expensive تعني «غالية أكثر من اللازم».",
+    "q_ar": "هذا ___ جدًا. (غالية هلبا)"
    },
    {
     "q_en": "___ do you think of this one?",
@@ -278,7 +284,8 @@
      "Who"
     ],
     "answer": "What",
-    "why_ar": "«What do you think of…?» تعني «ما رأيك في…؟»."
+    "why_ar": "«What do you think of…?» تعني «ما رأيك في…؟».",
+    "q_ar": "___ رأيك في هذا؟"
    },
    {
     "q_en": "T-shirt, jumper, belt, ___",
@@ -288,7 +295,8 @@
      "buy"
     ],
     "answer": "boots",
-    "why_ar": "كلمة من كلمات الملابس."
+    "why_ar": "كلمة من كلمات الملابس.",
+    "q_ar": "T-shirt, jumper, belt, ___"
    }
   ],
   "meta": {

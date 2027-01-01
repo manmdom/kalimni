@@ -177,7 +177,8 @@
     "instruction": "Look at the questions. Then read and answer.",
     "answers_ar": "نقرأ الأسئلة الأربعة قبل الدعوة، وبعدين نقرأ ونطابق: كل سؤال جوابه في الدعوة.",
     "why_ar": "نقرأ الأسئلة الأربعة قبل الدعوة. ولماذا؟ لأن من يعرف ما يبحث عنه يجد الجواب بسرعة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "انظر إلى الأسئلة، ثم اقرأ وأجب."
    },
    {
     "exercise": "B",
@@ -185,7 +186,8 @@
     "instruction": "Read the letter. Then answer the questions.",
     "answers_ar": "1. What day is the party? → Sunday the seventh (of May). · 2. What time does it start? → At four o'clock. · 3. What time does it finish? → At six o'clock. · 4. Where is Hala's house? → Next to the post office.",
     "why_ar": "الأسئلة تُحل من الدعوة: Sunday the seventh وat four o'clock وnext to the post office. ولماذا من الدعوة؟ لأنها المصدر، ولا نخمّن.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ الرسالة، ثم أجب عن الأسئلة."
    }
   ],
   "workbook_answers": [
@@ -196,7 +198,8 @@
     "instruction": "Read this invitation. Write to, on or at in the spaces.",
     "answers_ar": "Would you like to come **to** my party? · The party is **at** my house. · My birthday is **on** Thursday, but the party is **on** Friday. · It starts **at** five o'clock. · It finishes **at** seven o'clock.",
     "why_ar": "نكتب to أو on أو at: come to my party وat my house وon Thursday وat five o'clock. ولماذا on لليوم وat للساعة؟ لأن on تأتي مع الأيام والتواريخ، وat مع الساعة والمكان الصغير.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ هذه الدعوة، واكتب to أو on أو at في الفراغات."
    },
    {
     "exercise": "B",
@@ -205,7 +208,8 @@
     "instruction": "Write the questions correctly.",
     "answers_ar": "1. What day is the party? · 2. What time does it start? · 3. What time does it finish? · 4. Where is your house?",
     "why_ar": "نرتب الكلمات لنصنع سؤالًا: «What time does it start?». ولماذا does؟ لأن الفاعل it مفرد، والفعل بعدها يعود مجردًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب الأسئلة كتابة صحيحة."
    },
    {
     "exercise": "C",
@@ -214,7 +218,8 @@
     "instruction": "Write a party invitation.",
     "answers_ar": "نموذج: Salma is having a party on Saturday the third of June. It starts at four o'clock and finishes at six o'clock. Place: my house, next to the school. — Would you like to come to my party? Yes, thank you. What day is it?",
     "why_ar": "نكتب دعوة: on Saturday the third of June وstarts at four o'clock. ولماذا القوالب نفسها؟ لأنها قوالب دعوة هالة التي قبلها.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب دعوة حفلة."
    }
   ],
   "images": [
@@ -273,7 +278,8 @@
      "on"
     ],
     "answer": "to",
-    "why_ar": "come to تأتي مع المكان أو المناسبة."
+    "why_ar": "come to تأتي مع المكان أو المناسبة.",
+    "q_ar": "هل تحب أن تأتي ___ حفلتي؟"
    },
    {
     "q_en": "My birthday is ___ Thursday.",
@@ -283,7 +289,8 @@
      "at"
     ],
     "answer": "on",
-    "why_ar": "قبل اليوم نستعمل on."
+    "why_ar": "قبل اليوم نستعمل on.",
+    "q_ar": "عيد ميلادي ___ الخميس."
    },
    {
     "q_en": "It starts ___ five o'clock.",
@@ -293,7 +300,8 @@
      "to"
     ],
     "answer": "at",
-    "why_ar": "قبل الساعة نستعمل at."
+    "why_ar": "قبل الساعة نستعمل at.",
+    "q_ar": "يبدأ ___ الساعة الخامسة."
    },
    {
     "q_en": "What time ___ it start?",
@@ -303,7 +311,8 @@
      "is"
     ],
     "answer": "does",
-    "why_ar": "مع it نستعمل does والفعل بدون s."
+    "why_ar": "مع it نستعمل does والفعل بدون s.",
+    "q_ar": "في أي وقت ___ ؟"
    }
   ],
   "meta": {

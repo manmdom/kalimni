@@ -191,7 +191,8 @@
     "instruction": "Read the posters and answer the questions in your Workbook.",
     "answers_ar": "الأسئلة في كتاب الواجب ص74 (تمرين A) — الجواب كامل تحت في workbook_answers.",
     "why_ar": "الأسئلة على الملصقات في كتاب الحصة، والجواب من كل ملصق: المكان والوقت. ولماذا من الملصق؟ لأنه المصدر، ولا نخمّن.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ الملصقات وأجب عن الأسئلة في كتاب الواجب."
    }
   ],
   "workbook_answers": [
@@ -202,7 +203,8 @@
     "instruction": "Write short answers to these questions. (CB page 77)",
     "answers_ar": "1 At the Science Museum. · 2 At the zoo. · 3 At Windy Hill Park. · 4 The Bird Safari — مكتوب «تحت خمس سنين مجانيين» فقط، يعني الباقي يدفع. · 5 At the Kite Festival (فيه food tent). · 6 from quarter to twelve → Kite Festival (11.45) · half past nine – half past five → Dinosaur Exhibition (9.30–5.30) · ten o'clock – seven o'clock → Bird Safari (10.00–7.00).",
     "why_ar": "نجيب من الملصقات: المتحف العلمي وحديقة الحيوان وWindy Hill Park. ولماذا من الملصق؟ لأن كل ملصق يذكر المكان والوقت، وهو المصدر.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب أجوبة قصيرة عن هذه الأسئلة. (كتاب الحصة ص77)"
    },
    {
     "exercise": "B",
@@ -211,7 +213,8 @@
     "instruction": "Where can these people go? Read and choose. (CB page 77)",
     "answers_ar": "1 He can go to the Bird Safari (مفتوح من 31 مارس في الربيع والصيف). · 2 They can go to the Dinosaur Exhibition (15 مارس – 30 يونيو، ولا يوجد فيه طيور). · 3 She can not go on Sunday — المتحف مفتوح Monday – Saturday.",
     "why_ar": "نختار المكان بحسب الشخص: من يحب الطيور يذهب إلى Bird Safari، ومن لا يحبها يذهب إلى Dinosaur Exhibition، ويوم الأحد لا يصلح المتحف لأنه مغلق. ولماذا؟ لأن الجواب يأتي من شروط كل مكان.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "إلى أين يمكن أن يذهب هؤلاء الناس؟ اقرأ واختر. (كتاب الحصة ص77)"
    },
    {
     "exercise": "C",
@@ -220,7 +223,8 @@
     "instruction": "Which one would you like to go to? Why?",
     "answers_ar": "جواب حرّ: مثال — I'd like to go to the Kite Festival because it's free and I like kites.",
     "why_ar": "نقول أين نريد الذهاب ولماذا: «I'd like to go to the Kite Festival because it's free». ولماذا because؟ لأن السؤال يسأل Why، والجواب يحتاج سببًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "أي واحدة تحب أن تذهب إليها؟ ولماذا؟"
    }
   ],
   "images": [
@@ -259,25 +263,29 @@
     "q_en": "Where can you see African birds?",
     "options": "At the Science Museum|At the zoo|At Windy Hill Park",
     "answer": "At the zoo",
-    "why_ar": "الملصق يذكر African birds at the zoo."
+    "why_ar": "الملصق يذكر African birds at the zoo.",
+    "q_ar": "أين يمكنك أن ترى طيورًا إفريقية؟"
    },
    {
     "q_en": "Which one is free?",
     "options": "the Bird Safari|the Dinosaur Exhibition|the Kite Festival",
     "answer": "the Kite Festival",
-    "why_ar": "مكتوب على ملصق المهرجان FREE ENTRY."
+    "why_ar": "مكتوب على ملصق المهرجان FREE ENTRY.",
+    "q_ar": "أي واحد مجاني؟"
    },
    {
     "q_en": "The Science Museum opens ___ 9.30.",
     "options": "in|on|at",
     "answer": "at",
-    "why_ar": "مع الساعة نستعمل at كما في at 9.30."
+    "why_ar": "مع الساعة نستعمل at كما في at 9.30.",
+    "q_ar": "متحف العلوم يفتح ___ 9.30."
    },
    {
     "q_en": "The dinosaur exhibition is ___ 15th March ___ 30th June.",
     "options": "from / to|at / in|on / at",
     "answer": "from / to",
-    "why_ar": "المدة من تاريخ إلى تاريخ: from 15th March to 30th June."
+    "why_ar": "المدة من تاريخ إلى تاريخ: from 15th March to 30th June.",
+    "q_ar": "معرض الديناصورات ___ 15 مارس ___ 30 يونيو."
    }
   ],
   "meta": {

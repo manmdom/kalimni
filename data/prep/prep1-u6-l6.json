@@ -139,7 +139,8 @@
     "instruction": "Talk about what you can see in the pictures.",
     "answers_ar": "winter: ثلج وشجر بلا ورق؛ spring: ورد وزهور وشجر أخضر؛ summer: قفّة فواكه وخضرة وشمس؛ autumn: ورق الشجر يتساقط ويتلوّن.",
     "why_ar": "نتحدث عن الفصول من الصور: الشتاء فيه ثلج وشجر بدون ورق، والربيع فيه ورد، والصيف شمس، والخريف ورق يتساقط. ولماذا من الصور؟ لأن لكل فصل علامة، والعلامة هي التي تعرّفه.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث عمّا تراه في الصور."
    },
    {
     "exercise": "B",
@@ -147,7 +148,8 @@
     "instruction": "Talk about Libya. What's the weather like in the spring / summer / autumn / winter? What is your favourite season?",
     "answers_ar": "أسئلة على ليبيا، الجواب من عند الطالب. نماذج: In the spring it's warm and windy. / In the summer it's very hot and dry. / In the autumn it's cool. / In the winter it's cold and rainy. / My favourite season is winter.",
     "why_ar": "نتحدث عن ليبيا: «In the summer it's very hot and dry». ولماذا it's؟ لأننا نتحدث عن الطقس، والطقس مفرد فيأخذ it.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث عن ليبيا: What's the weather like in the spring / summer / autumn / winter؟ وما فصلك المفضّل؟"
    }
   ],
   "workbook_answers": [
@@ -183,7 +185,8 @@
       "why_ar": "blowing وshining وraining أفعال طقس، وsitting ليس منها."
      }
     ],
-    "why_ar": "نختار المختلف في كل مجموعة: season وsnow وplants. ولماذا؟ لأن كل مجموعة فئة، والمختلف لا ينتمي إليها."
+    "why_ar": "نختار المختلف في كل مجموعة: season وsnow وplants. ولماذا؟ لأن كل مجموعة فئة، والمختلف لا ينتمي إليها.",
+    "instruction_ar": "ضع دائرة حول الكلمة الشاذة في كل مجموعة."
    },
    {
     "exercise": "B",
@@ -233,7 +236,8 @@
      }
     ],
     "why_ar": "صح أو خطأ على الفصول في إنجلترا: نرجع إلى النص ونقارن. ولماذا؟ لأن فصول إنجلترا تختلف عن ليبيا، والنص هو المرجع.",
-    "verify_note_ar": "البند 5 لم يُحسم: الوحدة لا توجد فيها نص مطبوع يوصف ريح الصيف، فلا نخمّن."
+    "verify_note_ar": "البند 5 لم يُحسم: الوحدة لا توجد فيها نص مطبوع يوصف ريح الصيف، فلا نخمّن.",
+    "instruction_ar": "أي الجمل صحيحة وأيها خاطئة؟ اكتب T أو F. (الفصول في إنجلترا)"
    },
    {
     "exercise": "C",
@@ -241,7 +245,8 @@
     "lesson_code": "6.6",
     "instruction": "Correct the false sentences.",
     "answers_ar": "2. Plants grow in the spring. / 3. The weather gets hot in the summer. 5. The summer is hot and dry. / 7. The weather is cold in the winter. / 8. The leaves fall off the trees in the autumn.",
-    "why_ar": "نصحح الجمل الخاطئة: «Plants grow in the spring». ولماذا؟ لأن التصحيح يأتي من النص، ونبدل الكلمة الخاطئة وحدها ونترك بقية الجملة."
+    "why_ar": "نصحح الجمل الخاطئة: «Plants grow in the spring». ولماذا؟ لأن التصحيح يأتي من النص، ونبدل الكلمة الخاطئة وحدها ونترك بقية الجملة.",
+    "instruction_ar": "صحّح الجمل الخاطئة."
    }
   ],
   "images": [
@@ -300,7 +305,8 @@
      "weeks"
     ],
     "answer": "seasons",
-    "why_ar": "أربعة فصول."
+    "why_ar": "أربعة فصول.",
+    "q_ar": "يوجد أربعة ___ في إنجلترا."
    },
    {
     "q_en": "It's cold in the ___ .",
@@ -310,7 +316,8 @@
      "spring"
     ],
     "answer": "winter",
-    "why_ar": "الشتاء بارد."
+    "why_ar": "الشتاء بارد.",
+    "q_ar": "الجو بارد في ___ ."
    },
    {
     "q_en": "The leaves fall off the trees in the ___ .",
@@ -320,7 +327,8 @@
      "summer"
     ],
     "answer": "autumn",
-    "why_ar": "الخريف."
+    "why_ar": "الخريف.",
+    "q_ar": "تتساقط الأوراق من الأشجار في ___ ."
    },
    {
     "q_en": "Plants start to ___ in the spring.",
@@ -330,7 +338,8 @@
      "snow"
     ],
     "answer": "grow",
-    "why_ar": "ينمو تعني grow."
+    "why_ar": "ينمو تعني grow.",
+    "q_ar": "النباتات تبدأ ___ في الربيع."
    }
   ],
   "meta": {

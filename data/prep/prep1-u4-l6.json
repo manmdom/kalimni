@@ -186,7 +186,8 @@
       "why_ar": "مكتوب Book Shop."
      }
     ],
-    "why_ar": "نطابق الأماكن بالصور: cinema وsupermarket وpost office وmosque وcafé وbank وpark وbook shop. ولماذا نتعلمها؟ لأننا نحتاجها في الاتجاهات بعد قليل."
+    "why_ar": "نطابق الأماكن بالصور: cinema وsupermarket وpost office وmosque وcafé وbank وpark وbook shop. ولماذا نتعلمها؟ لأننا نحتاجها في الاتجاهات بعد قليل.",
+    "instruction_ar": "اربط الكلمات بالصور الصحيحة."
    },
    {
     "exercise": "B",
@@ -194,7 +195,8 @@
     "instruction": "Talk about places in your town and where they are.",
     "answers_ar": "حوار حر. نماذج: There's a mosque, but there isn't a park. / There's a supermarket in the town centre. / There isn't a cinema in my town. / The post office is next to the bank.",
     "why_ar": "نتحدث عن مدينتنا: «There's a mosque, but there isn't a park». ولماذا there's وthere isn't؟ لأن there's لما هو موجود وthere isn't لما هو غير موجود، والاثنان لازمان لوصف المدينة وصفًا صحيحًا.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تحدّث عن الأماكن في مدينتك وأين تقع."
    }
   ],
   "workbook_answers": [
@@ -207,7 +209,8 @@
     "verify_note_ar": "لا نخمّن المسار ولا الجواب. يحتاج التسجيل الرسمي.",
     "audio_needed": true,
     "unverified": true,
-    "why_ar": "تمرين سماع: نسمع ونرسم الخطوط على الخريطة. ولماذا لا نخمّن؟ لأن الخطوط تأتي من الكلام، والصوت غير متوفر."
+    "why_ar": "تمرين سماع: نسمع ونرسم الخطوط على الخريطة. ولماذا لا نخمّن؟ لأن الخطوط تأتي من الكلام، والصوت غير متوفر.",
+    "instruction_ar": "استمع وارسم خطوطًا. أين أنت؟"
    },
    {
     "exercise": "B",
@@ -217,7 +220,8 @@
     "answers_ar": "غير واضح في المصدر — المبنى ما ينحسليس من الكتاب.",
     "verify_note_ar": "أسماء الأماكن تُقرأ كاملة (Mosque, Houses, Post Office, Car Park, Café, Supermarket, Bank, Book Shop, Flats, Cinema, Mall, School, Park) — الغموض ليس في القراءة. الغموض في خطوة cross over (هل تقطع الشارع الذي أنت فيه أم تخرج من التقاطع؟) وفي مكان الانطلاق بالضبط، والمسار فيه مقهيان، فالجواب يحتمل أكثر من قراءة. أقرب احتمال من الوصف: مبنى في الجهة الشمالية (الجامع أو مكتب البريد)، لكننا لا نؤكده. الحل النهائي يحتاج النسخة المطبوعة أو مفتاح المعلّم.",
     "unverified": true,
-    "why_ar": "غير واضح في المصدر، فالمبنى لا يُحدد من الكتاب، ولا نخمّن."
+    "why_ar": "غير واضح في المصدر، فالمبنى لا يُحدد من الكتاب، ولا نخمّن.",
+    "instruction_ar": "اقرأ وارسم خطوطًا. أين أنت؟"
    }
   ],
   "images": [
@@ -268,7 +272,8 @@
      "or"
     ],
     "answer": "but",
-    "why_ar": "but تعني «لكن» وتدل على التعارض."
+    "why_ar": "but تعني «لكن» وتدل على التعارض.",
+    "q_ar": "يوجد مصرف، ___ لا يوجد مكتب بريد."
    },
    {
     "q_en": "Walk ___ this street. (على طول)",
@@ -278,7 +283,8 @@
      "over"
     ],
     "answer": "along",
-    "why_ar": "along تعني «على طول الشارع»."
+    "why_ar": "along تعني «على طول الشارع».",
+    "q_ar": "امشِ ___ هذا الشارع. (على طول)"
    },
    {
     "q_en": "___ left at the supermarket.",
@@ -288,7 +294,8 @@
      "Walk"
     ],
     "answer": "Turn",
-    "why_ar": "Turn left تعني «التفّ يسارًا»."
+    "why_ar": "Turn left تعني «التفّ يسارًا».",
+    "q_ar": "___ يسارًا عند السوبرماركت."
    },
    {
     "q_en": "The park is ___ the school. (قبالته)",
@@ -298,7 +305,8 @@
      "past"
     ],
     "answer": "opposite",
-    "why_ar": "opposite تعني «قبالة»."
+    "why_ar": "opposite تعني «قبالة».",
+    "q_ar": "الحديقة ___ المدرسة. (قبالته)"
    }
   ],
   "meta": {

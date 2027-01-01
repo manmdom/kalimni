@@ -158,7 +158,8 @@
     "instruction": "Read the email and answer these questions.",
     "answers_ar": "الأسئلة الأربعة من ص15: 1 Where does Karen come from? 2 Who is Jane? 3 What does Karen like to eat? 4 What does she do in her spare time?\nالأجوبة: 1 Sydney, Australia. / 2 Karen's friend. / 3 Fish. / 4 She collects photographs of countries around the world.",
     "audio_needed": false,
-    "why_ar": "لكل سؤال في البريد سطر: البلد في أول سطر، وجين معروفة بأنها صاحبته، والطعام ووقت الفراغ في الآخر. والطريقة: ابحث عن الكلمة المفتاحية واقرأ سطرها وحده."
+    "why_ar": "لكل سؤال في البريد سطر: البلد في أول سطر، وجين معروفة بأنها صاحبته، والطعام ووقت الفراغ في الآخر. والطريقة: ابحث عن الكلمة المفتاحية واقرأ سطرها وحده.",
+    "instruction_ar": "اقرأ البريد الإلكتروني وأجب عن هذه الأسئلة."
    },
    {
     "exercise": "B",
@@ -166,7 +167,8 @@
     "instruction": "How many questions does Karen ask? What are they?",
     "answers_ar": "ستة أسئلة: Are you back at school now? / Is there one in Tripoli? / What is your favourite food? / Can you send me some, please? / What did you do in the holidays? / And what do you do in your spare time?",
     "audio_needed": false,
-    "why_ar": "العد: كل جملة فيها علامة استفهام هي سؤال، وكل سؤال يبدأ بفعل مساعد (Are أو Is أو Can) أو بأداة سؤال (What أو Where). عدها من أعلى إلى أسفل."
+    "why_ar": "العد: كل جملة فيها علامة استفهام هي سؤال، وكل سؤال يبدأ بفعل مساعد (Are أو Is أو Can) أو بأداة سؤال (What أو Where). عدها من أعلى إلى أسفل.",
+    "instruction_ar": "كم سؤالًا تسأل كارين؟ وما هي؟"
    }
   ],
   "workbook_answers": [
@@ -208,7 +210,8 @@
      }
     ],
     "why_ar": "تكتب الأسئلة من ذاكرتك بدون النظر إلى الكتاب. والقاعدة: سؤال be كما في «Are you…?»، وسؤال الماضي كما في «What did you do…?»، والفعل بعد did يعود إلى المصدر. ولماذا؟ لأن did تحمل الماضي.",
-    "verify_note_ar": "الأجوبة من كتاب المعلم ص30. دليل الصفحة: الفوتر المطبوع ص10 شفناه على PDF 11."
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص30. دليل الصفحة: الفوتر المطبوع ص10 شفناه على PDF 11.",
+    "instruction_ar": "سألت كارين ستة أسئلة في بريدها. حاول أن تكتبها دون أن تنظر إلى كتاب الحصة."
    },
    {
     "exercise": "B",
@@ -222,7 +225,8 @@
       "why_ar": "لا جواب ثابت، فالتصحيح الذاتي هو التمرين."
      }
     ],
-    "why_ar": "تبادل الكتب مع صاحبك وصحح له. والتصحيح على ترتيب السؤال: أداة ثم مساعد ثم فاعل ثم فعل."
+    "why_ar": "تبادل الكتب مع صاحبك وصحح له. والتصحيح على ترتيب السؤال: أداة ثم مساعد ثم فاعل ثم فعل.",
+    "instruction_ar": "تبادلا الكتب وتأكدا من أسئلة زميلك، وانظرا إلى صفحة 15 من كتاب الحصة."
    },
    {
     "exercise": "C",
@@ -237,7 +241,8 @@
      }
     ],
     "why_ar": "تكتب بريدًا كاملًا لكارين: From وTo وSubject ثم ثلاث فقرات. استعمل and وbut وor، وراجع بنصائح الكتابة قبل التسليم.",
-    "verify_note_ar": "تعليمات الفقرات من كتاب الواجب ص11."
+    "verify_note_ar": "تعليمات الفقرات من كتاب الواجب ص11.",
+    "instruction_ar": "اكتب بريدًا إلكترونيًا إلى كارين في دفترك."
    },
    {
     "exercise": "D",
@@ -267,7 +272,8 @@
      }
     ],
     "why_ar": "الربط: and حين تضيف معلومة، وbut حين يكون تعارض. ولماذا but في الثانية؟ لأنه يستطيع لعب الشطرنج ولا يستطيع الكرة الطائرة، فالأمران متعارضان.",
-    "verify_note_ar": "الأجوبة من كتاب المعلم ص31."
+    "verify_note_ar": "الأجوبة من كتاب المعلم ص31.",
+    "instruction_ar": "اربط الجمل التالية."
    }
   ],
   "images": [
@@ -302,7 +308,8 @@
      "Do"
     ],
     "answer": "Is",
-    "why_ar": "There is تصير Is there …؟ والمتحف مفرد فيأخذ Is."
+    "why_ar": "There is تصير Is there …؟ والمتحف مفرد فيأخذ Is.",
+    "q_ar": "هل ___ متحف في طرابلس؟"
    },
    {
     "q_en": "Can you ___ me some photographs?",
@@ -312,7 +319,8 @@
      "sending"
     ],
     "answer": "send",
-    "why_ar": "بعد can يأتي الفعل في المصدر."
+    "why_ar": "بعد can يأتي الفعل في المصدر.",
+    "q_ar": "هل يمكنك أن ___ لي بعض الصور؟"
    },
    {
     "q_en": "I can play chess ___ I can't play volleyball.",
@@ -322,7 +330,8 @@
      "or"
     ],
     "answer": "but",
-    "why_ar": "تعارض بين الجملتين، فتأتي but."
+    "why_ar": "تعارض بين الجملتين، فتأتي but.",
+    "q_ar": "أستطيع لعب الشطرنج ___ لا أستطيع لعب الكرة الطائرة."
    }
   ],
   "meta": {

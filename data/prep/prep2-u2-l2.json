@@ -209,7 +209,8 @@
     "audio_needed": true,
     "instruction": "Listen and repeat the names of the months. (Audio track 13)",
     "answers_ar": "المقطع 13. الشهور بالترتيب: January, February, March, April, May, June, July, August, September, October, November, December.",
-    "why_ar": "الشهور تُحفظ بالترتيب من January إلى December. ولماذا الترتيب؟ لأن التاريخ يسير على تسلسل السنة، ولو لم تعرف الترتيب لم تستطع قراءة تاريخ."
+    "why_ar": "الشهور تُحفظ بالترتيب من January إلى December. ولماذا الترتيب؟ لأن التاريخ يسير على تسلسل السنة، ولو لم تعرف الترتيب لم تستطع قراءة تاريخ.",
+    "instruction_ar": "استمع وكرّر أسماء الشهور. (المقطع الصوتي 13)"
    },
    {
     "exercise": "B",
@@ -217,7 +218,8 @@
     "audio_needed": true,
     "instruction": "Listen and read. Learn the poem. Which country is this? (Audio track 14)",
     "answers_ar": "المقطع 14. الجواب: ليبيا. الشعر يحكي على بلد فيه المثلجات في مارس وأبريل والشمس في مايو، وهذا لا يحدث في إنجلترا (كتاب المعلم ص38 يقول الشعر على ليبيا). ونص الشعر كامل في explain.",
-    "why_ar": "القصيدة تصف بلدًا فيه مثلجات في مارس وأبريل وشمس في مايو. ولماذا ليبيا؟ لأن هذا الطقس لا يحدث في إنجلترا، فالبلد لا بد أن يكون دافئًا في الربيع."
+    "why_ar": "القصيدة تصف بلدًا فيه مثلجات في مارس وأبريل وشمس في مايو. ولماذا ليبيا؟ لأن هذا الطقس لا يحدث في إنجلترا، فالبلد لا بد أن يكون دافئًا في الربيع.",
+    "instruction_ar": "استمع واقرأ، واحفظ القصيدة: أي بلد هذا؟ (المقطع الصوتي 14)"
    },
    {
     "exercise": "C",
@@ -225,7 +227,8 @@
     "audio_needed": false,
     "instruction": "Look at the table and answer questions about England. 1 When does it snow? 2 When is it cloudy? 3 When is it windy? 4 Which is the coldest month? 5 Which is the hottest month?",
     "answers_ar": "1 It snows in January and February. 2 It is cloudy in October. 3 It is windy in March and September. 4 The coldest month is January. 5 The hottest month is July.",
-    "why_ar": "كل جواب من الجدول: ابحث عن الشهر الذي فيه الكلمة (snow أو cloudy أو windy). وسؤال coldest وhottest يأخذ أقل درجة وأكثرها لا أول شهر في الجدول."
+    "why_ar": "كل جواب من الجدول: ابحث عن الشهر الذي فيه الكلمة (snow أو cloudy أو windy). وسؤال coldest وhottest يأخذ أقل درجة وأكثرها لا أول شهر في الجدول.",
+    "instruction_ar": "انظر إلى الجدول وأجب عن أسئلة حول إنجلترا: 1 متى تثلج؟ 2 متى يكون الجو غائمًا؟ 3 متى تكون الريح؟ 4 أي شهر هو الأبرد؟ 5 أي شهر هو الأحرّ؟"
    },
    {
     "exercise": "D",
@@ -233,7 +236,8 @@
     "audio_needed": false,
     "instruction": "Research and present: your favourite season.",
     "answers_ar": "مشروع مفتوح: كل طالب يختار فصله المفضّل ويحكي لماذا، ويابحث عن صور ومعلومات عليه. مافيش جواب كتابي.",
-    "why_ar": "مشروع: تختار فصلك المفضل وتذكر السبب. ولا جواب ثابت، والتقييم على السبب."
+    "why_ar": "مشروع: تختار فصلك المفضل وتذكر السبب. ولا جواب ثابت، والتقييم على السبب.",
+    "instruction_ar": "ابحث واعرض: فصلك المفضّل."
    },
    {
     "exercise": "E",
@@ -242,7 +246,8 @@
     "instruction": "Now do Exercises A to D on pages 15 and 16 of the Workbook.",
     "answers_ar": "إحالة لكتاب الواجب: تمرين A إلى D محلولين تحت في workbook_answers على صفحات 15 و 16.",
     "verify_note_ar": "إحالة لكتاب الواجب، ليس تمرين جديد.",
-    "why_ar": "إحالة: التمارين من A إلى D صفحتي 15 و16 محلولة تحت في تبويب الواجب."
+    "why_ar": "إحالة: التمارين من A إلى D صفحتي 15 و16 محلولة تحت في تبويب الواجب.",
+    "instruction_ar": "الآن حلّ التمارين A إلى D في الصفحتين 15 و16 من كتاب الواجب."
    }
   ],
   "workbook_answers": [
@@ -270,7 +275,8 @@
       "why_ar": "الشكل نفسه: is ثم sometimes ثم صفة."
      }
     ],
-    "verify_note_ar": "أجوبة ممكنة؛ التمرين مفتوح والطالب يبني جمعه هو من الصناديق."
+    "verify_note_ar": "أجوبة ممكنة؛ التمرين مفتوح والطالب يبني جمعه هو من الصناديق.",
+    "instruction_ar": "كوّن جملًا عن الطقس في ليبيا، مستعملًا كلمة من كل صندوق."
    },
    {
     "exercise": "B",
@@ -295,7 +301,8 @@
       "answer": "It is sometimes windy.",
       "why_ar": "جواب من كتاب المعلم صفحة 40."
      }
-    ]
+    ],
+    "instruction_ar": "اكتب ثلاث جمل عن الطقس في ليبيا."
    },
    {
     "exercise": "C",
@@ -326,7 +333,8 @@
       "why_ar": "الحرارة نفسها المذكورة في النشرة: 18 درجة."
      }
     ],
-    "verify_note_ar": "الكتاب يحيل لصفحة 21 من كتاب الحصة، والنشرة فعلاً في ص20 (الفرق وحدة في ترقيم الطبعة). الأسئلة محلولة من نص النشرة ص20."
+    "verify_note_ar": "الكتاب يحيل لصفحة 21 من كتاب الحصة، والنشرة فعلاً في ص20 (الفرق وحدة في ترقيم الطبعة). الأسئلة محلولة من نص النشرة ص20.",
+    "instruction_ar": "الآن اقرأ نشرة الطقس في صفحة 21 من كتاب الحصة مرة أخرى، وأجب عن هذه الأسئلة عن طقس لندن غدًا: 1 هل سيكون الجو جافًا صباح الغد؟ 2 هل ستمطر بعد ظهر الغد؟ 3 هل سيكون الجو دافئًا مساء الغد؟ 4 كم ستكون درجة الحرارة بعد ظهر الغد؟"
    },
    {
     "exercise": "D",
@@ -347,7 +355,8 @@
       "why_ar": "won't تعني will not، والترتيب نفسه الذي في المثال."
      }
     ],
-    "verify_note_ar": "التمرين مفتوح؛ الجوابين على نمط المثال المطبوع في الصفحة."
+    "verify_note_ar": "التمرين مفتوح؛ الجوابين على نمط المثال المطبوع في الصفحة.",
+    "instruction_ar": "اكتب جملتين عن الطقس في مدينتك نهاية الأسبوع، وعمّا ستفعله أو لن تفعله."
    },
    {
     "exercise": "E",
@@ -372,7 +381,8 @@
       "answer": "We went on holiday to the UK last year.",
       "why_ar": "جواب من كتاب المعلم صفحة 40."
      }
-    ]
+    ],
+    "instruction_ar": "اكتب جملًا عن شيء فعلته… الليلة الماضية، الجمعة الماضية، السنة الماضية."
    }
   ],
   "images": [
@@ -415,7 +425,8 @@
      "February"
     ],
     "answer": "April",
-    "why_ar": "الترتيب: March ثم April."
+    "why_ar": "الترتيب: March ثم April.",
+    "q_ar": "أي شهر يأتي بعد مارس؟"
    },
    {
     "q_en": "It ___ in April.",
@@ -425,7 +436,8 @@
      "raining"
     ],
     "answer": "rains",
-    "why_ar": "مع It يأخذ الفعل s: It rains in April."
+    "why_ar": "مع It يأخذ الفعل s: It rains in April.",
+    "q_ar": "إنها ___ في أبريل."
    },
    {
     "q_en": "In England, which is the hottest month?",
@@ -435,7 +447,8 @@
      "December"
     ],
     "answer": "July",
-    "why_ar": "الجدول يذكر يوليو 26 درجة، وهي الأعلى."
+    "why_ar": "الجدول يذكر يوليو 26 درجة، وهي الأعلى.",
+    "q_ar": "في إنجلترا، أي شهر هو الأشد حرارة؟"
    }
   ],
   "meta": {

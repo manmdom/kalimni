@@ -141,7 +141,8 @@
     "instruction": "Read and listen.",
     "answers_ar": "الحوار: الأب ذاهب بالأم إلى المستشفى · سلوى: I'll make lunch and clean the kitchen · عائشة: I'll sweep the floor · ناصر يريد أن يذهب معهم · سلوى تقول لناصر: I'll look after you, Naser. We'll water the plants · الأب: And tidy your bedroom! ويسأل: Can someone answer the phone? — عائشة تجيب: I'll do it.",
     "why_ar": "الحوار: سلوى تقول «I'll make lunch»، وعائشة تقول «I'll sweep the floor». ولماذا I'll؟ لأنها عرض لفعل شيء الآن: I will تصير I'll، وتُستعمل في المساعدة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اقرأ واستمع."
    },
    {
     "exercise": "B",
@@ -149,7 +150,8 @@
     "instruction": "Practise similar conversations in groups.",
     "answers_ar": "تدريب في مجموعات بجمل مثل: Can you wash the dishes? — OK, and I'll clean the kitchen. / I'll look after the baby.",
     "why_ar": "الحوار نفسه في مجموعات: «Can you wash the dishes? — OK, and I'll clean the kitchen». ولماذا can you وI'll؟ لأن السؤال طلب، والجواب عرض مساعدة.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "تدرّب على محادثات مشابهة في مجموعات."
    }
   ],
   "workbook_answers": [
@@ -160,7 +162,8 @@
     "instruction": "Write the past tense verb forms.",
     "answers_ar": "clean → cleaned · look after → looked after · water → watered · answer → answered · make → made · sweep → swept · tidy → tidied.",
     "why_ar": "الماضي: clean تصير cleaned، وsweep تصير swept، وtidy تصير tidied. ولماذا اختلفت؟ لأن clean فعل منتظم يأخذ ed، وsweep شاذ يصير swept، وtidy يحول y إلى i قبل ed.",
-    "audio_needed": false
+    "audio_needed": false,
+    "instruction_ar": "اكتب صيغ الأفعال في الماضي."
    },
    {
     "exercise": "B",
@@ -170,7 +173,8 @@
     "answers_ar": "1 What did Salwa do? — She made lunch and cleaned the kitchen. · 2 Who watered the plants? — Salwa and Naser. · 3 What did Aisha do? — She swept the floor and answered the phone.",
     "why_ar": "نجيب من الحوار: «She made lunch and cleaned the kitchen». ولماذا made وcleaned؟ لأن الجواب في الماضي، والفعل يأخذ شكله في الماضي.",
     "audio_needed": false,
-    "verify_note_ar": "الواجب مطبوع فيه «Course Book page 72» والحوار في الصفحة المطبوعة 68 (فوتر cb-070: 68 · Unit 8 · Lesson 8) — غلطة مطبوعة في الكتاب نفسه، والموقع يحيل على 68."
+    "verify_note_ar": "الواجب مطبوع فيه «Course Book page 72» والحوار في الصفحة المطبوعة 68 (فوتر cb-070: 68 · Unit 8 · Lesson 8) — غلطة مطبوعة في الكتاب نفسه، والموقع يحيل على 68.",
+    "instruction_ar": "أجب عن الأسئلة حول المحادثة: كيف ساعدوا؟ اكتب جملًا."
    }
   ],
   "images": [
@@ -221,7 +225,8 @@
      "I"
     ],
     "answer": "I'll",
-    "why_ar": "وعد بفعل مستقبل: I'll ثم الفعل."
+    "why_ar": "وعد بفعل مستقبل: I'll ثم الفعل.",
+    "q_ar": "أنا ___ أعدّ الغداء. لا تقلق."
    },
    {
     "q_en": "We ___ water the plants.",
@@ -231,7 +236,8 @@
      "'re"
     ],
     "answer": "'ll",
-    "why_ar": "We'll تعني we will، وهي وعد."
+    "why_ar": "We'll تعني we will، وهي وعد.",
+    "q_ar": "نحن ___ نسقي النباتات."
    },
    {
     "q_en": "— Can someone answer the phone? — I'll ___ it.",
@@ -241,7 +247,8 @@
      "go"
     ],
     "answer": "do",
-    "why_ar": "نقول I'll do it لا make."
+    "why_ar": "نقول I'll do it لا make.",
+    "q_ar": "— هل يمكن لأحد أن يرد على الهاتف؟ — أنا ___ عليه."
    },
    {
     "q_en": "I'll ___ the floor.",
@@ -251,7 +258,8 @@
      "water"
     ],
     "answer": "sweep",
-    "why_ar": "الأرض تُكنس أي sweep."
+    "why_ar": "الأرض تُكنس أي sweep.",
+    "q_ar": "أنا ___ الأرضية."
    }
   ],
   "meta": {

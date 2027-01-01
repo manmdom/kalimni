@@ -88,7 +88,7 @@ export function PrepSection({ speak, onAward }: { speak: (t: string) => void; on
 
       {l.reading ? <div className="rd-panel" style={{ marginBottom: 16 }}>
         <h2>نص القراية</h2>
-        <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9, fontWeight: 600, whiteSpace: 'pre-wrap' }}>{l.reading}</p>
+        <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9, fontWeight: 600, whiteSpace: 'pre-wrap' }}>{Array.isArray(l.reading) ? l.reading.join('\n\n') : l.reading}</p>
       </div> : null}
 
       {!!(l.quiz || []).length && <div className="rd-panel" style={{ marginBottom: 16 }}>

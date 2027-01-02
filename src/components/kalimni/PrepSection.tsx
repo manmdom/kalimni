@@ -7,6 +7,7 @@
 import { useEffect, useState } from 'react';
 import { PREP } from '../../app/prep-data';
 import { react } from './feedback';
+import { BASE } from '../../app/base';
 
 const KEY = 'kalimni:prep';
 const loadDone = (): string[] => {
@@ -48,9 +49,9 @@ export function PrepSection({ speak, onAward }: { speak: (t: string) => void; on
       {!!(l.images || []).length && <div className="rd-panel" style={{ marginBottom: 16 }}>
         <h2>صفحات الكتاب</h2>
         {l.images.map((im: any, i: number) => <figure key={i} style={{ margin: '0 0 14px' }}>
-          <img src={'https://preview-prep.kalimni.pages.dev/assets/prep/' + im.path} alt={im.caption || ''}
+          <img src={BASE + '/assets/prep/' + im.path} alt={im.caption || ''}
             loading="lazy" style={{ width: '100%', borderRadius: 16, border: '2px solid var(--line2)' }}
-            onError={(e: any) => { e.currentTarget.parentElement.style.display = 'none'; }} />
+            onError={(e: any) => { const el = e.currentTarget; if (!el.dataset.fbk) { el.dataset.fbk = '1'; el.src = 'https://preview-prep.kalimni.pages.dev/assets/prep/' + im.path; } else { el.parentElement.style.display = 'none'; } }} />
           {im.caption ? <figcaption style={{ color: 'var(--muted)', fontWeight: 600, marginTop: 6 }}>{im.caption}</figcaption> : null}
         </figure>)}
       </div>}

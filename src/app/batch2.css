@@ -1,0 +1,25 @@
+/* Batch 2 approved screens: lesson, complete, placement, homework.
+   Identity: purple #5145d8/#7066ed/#3d2fb8, lavender, Alexandria. No green UI. */
+.b2-panel{background:#fff;border:2px solid #e9e6ff;border-radius:24px;padding:26px;box-shadow:0 4px 0 #e9e6ff}
+.b2-bands{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0}
+.b2-band{background:#f3f1ff;border:2px solid #e9e6ff;border-radius:16px;padding:10px 4px;text-align:center;font-weight:900;color:#6d6890}
+.b2-band b{display:block;color:#3d2fb8;font-size:18px}
+.b2-band small{font-size:11px;font-weight:800}
+.b2-band.on{background:#5145d8;border-color:#3d2fb8;color:#fff;box-shadow:0 4px 0 #3d2fb8}
+.b2-band.on b{color:#fff}
+.b2-statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.b2-statbox{background:#f3f1ff;border:2px solid #e9e6ff;border-radius:18px;padding:14px 8px;text-align:center}
+.b2-statbox b{display:block;font-size:22px;color:#3d2fb8}
+.b2-statbox small{color:#6d6890;font-weight:800;font-size:12px}
+.b2-celebrate{text-align:center}
+.b2-celebrate .b2-mascot{width:150px;max-width:55%;height:auto;margin:0 auto 6px;display:block}
+.b2-hwlist{display:grid;gap:10px;margin-top:16px}
+.b2-hwrow{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:#fff;border:2px solid #e9e6ff;border-radius:18px;padding:14px 16px;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 #e9e6ff}
+.b2-hwrow:hover{border-color:#7066ed}
+.b2-hwrow b{color:#221c4d}
+.b2-hwrow small{display:block;color:#6d6890;font-weight:700}
+.b2-hwstate{margin-inline-start:auto;background:#e9e6ff;color:#3d2fb8;border-radius:999px;padding:4px 12px;font-weight:900;font-size:13px;white-space:nowrap}
+.b2-hwstate.passed{background:#5145d8;color:#fff}
+.lesson-modal.ls .ls-banner{border-radius:22px}
+.placement-result.b2-panel .result-level{color:#5145d8}
+@media(max-width:640px){.b2-bands{grid-template-columns:repeat(3,1fr)}.b2-statgrid{grid-template-columns:repeat(3,1fr)}.b2-panel{padding:18px}}

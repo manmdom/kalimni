@@ -146,3 +146,18 @@ button.kn-info-card{cursor:pointer;width:100%}
 @media(max-width:980px){.kn-home-hero{grid-template-columns:1fr;padding:34px 20px 66px;min-height:0}.kn-home-copy{order:1}.kn-home-mascot{order:2}.kn-home-stats{order:3;grid-template-columns:1fr 1fr;padding-top:0}.kn-home-cards{grid-template-columns:1fr;padding-inline:18px;margin-top:-28px}.kn-home-bottom{padding-inline:18px}.kn-home-banner{grid-template-columns:1fr;gap:14px;text-align:center}.kn-reward{justify-content:center}.kn-level-cards{grid-template-columns:repeat(3,1fr)}.kn-info-grid{grid-template-columns:1fr}.kn-banner{flex-direction:column;text-align:center}.kn-banner-stats{margin:0;justify-content:center}}
 @media(max-width:620px){.kn-home-copy h1{font-size:42px}.kn-home-copy .kn-lead{font-size:17px}.kn-home-actions .kn-btn{min-width:100%}.kn-home-stats{grid-template-columns:1fr}.kn-lesson-body{grid-template-columns:1fr;text-align:center}.kn-speech-art{width:230px;margin:auto}.kn-goal-flex{flex-direction:column-reverse}.kn-encourage{font-size:18px}.kn-mini-deer{display:none}.kn-wrap{padding:22px 16px 44px}}
 @media(prefers-reduced-motion:reduce){.kn-home-mascot img,.kn-home-mascot img.kn-greet{animation:none}.kn-bubble{transition:none}}
+
+/* reference blocks: explore cards + practice pane */
+.kn-explore{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:14px 0 26px}
+.kn-explore-card{background:#fff;border:2px solid #e2dbff;border-radius:20px;box-shadow:0 4px 0 #e2dbff;padding:18px;text-align:start;font-family:inherit;color:#182033}
+.kn-explore-card img{width:100%;height:110px;object-fit:contain;margin-bottom:10px}
+.kn-explore-card b{display:block;font-size:18px;color:#4539c7;margin-bottom:6px}
+.kn-explore-card span{color:#626a7b;font-weight:700;line-height:1.7;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kn-path-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
+.kn-practice{background:#fff;border:2px solid #e2dbff;border-radius:20px;box-shadow:0 4px 0 #e2dbff;padding:20px;position:sticky;top:90px}
+.kn-practice img{width:110px;display:block;margin:auto}
+.kn-practice h3{color:#4539c7;text-align:center}
+.kn-practice-en{font-weight:900;font-size:19px;text-align:left}
+.kn-practice-input{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.kn-practice-input input{padding:13px 16px;border:2px solid #e2dbff;border-radius:14px;font-family:inherit;font-weight:700}
+@media(max-width:900px){.kn-explore{grid-template-columns:repeat(2,minmax(0,1fr))}.kn-path-grid{grid-template-columns:minmax(0,1fr)}.kn-practice{position:static}}

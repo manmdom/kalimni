@@ -18,11 +18,13 @@
  *   onTab?: (id:string)=>void  'prep' | 'review'
  */
 import {BASE} from '../../../app/base';
+import {useState} from 'react';
 
 const DEFAULT_LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'].map((id) => ({id, name: '', lessons: [] as any[]}));
 const lessonId = (l: any, i: number) => String(l.id).toLowerCase() + '-' + String(i + 1).padStart(2, '0');
 
 export default function PathScreen(props: any) {
+  const [practice,setPractice]=useState('');const [practiceFeed,setPracticeFeed]=useState('');
   const p = props || {};
   const levels = Array.isArray(p.levels) && p.levels.length ? p.levels : DEFAULT_LEVELS;
   const curId = p.level || p.currentLevel || levels[0].id;
@@ -122,7 +124,7 @@ export default function PathScreen(props: any) {
           </div>
 
           <div className="kn-card">
-            <h3>تقدمك في المهارات</h3>
+            <h3>تقدّمي</h3>
             {skills.map((s: any, i: number) => (
               <div className="kn-skill-row" key={i}>
                 <span className="kn-skill-ico">{s[0]}</span>
@@ -136,6 +138,20 @@ export default function PathScreen(props: any) {
             ))}
           </div>
 
+          <h3 style={{color: '#3d2fb8'}}>استكشف الدروس</h3>
+          <div className="kn-explore">
+            {levels.slice(0,4).map((x:any)=>(
+              <button key={x.id} className="kn-explore-card" onClick={()=>onSelectLevel(x.id)}>
+                <img src={BASE+'/badges/'+String(x.id).toLowerCase()+'.webp'} alt="" loading="lazy" onError={(e:any)=>{e.currentTarget.style.display='none'}} />
+                <b>{x.name||('مستوى '+x.id)}</b>
+                <span>{x.goal||'دروس قصيرة بالليبي خطوة بخطوة'}</span>
+                <div className="kn-meta">{x.id} · {(x.lessons||[]).length} درس</div>
+              </button>
+            ))}
+          </div>
+
+          <div className="kn-path-grid">
+          <div>
           <h3 style={{color: '#3d2fb8'}}>دروس {cur.id}{cur.name ? ` · ${cur.name}` : ''}</h3>
           {lessons.length ? (
             <div className="kn-lessons">
@@ -152,6 +168,23 @@ export default function PathScreen(props: any) {
           ) : (
             <p className="kn-ar">دروس المستوى هذا بتظهر هنا أول ما توصلنا البيانات.</p>
           )}
+
+          </div>
+          <aside className="kn-practice">
+            <img src={BASE+'/mascot/hero-flags.webp'} alt="" />
+            <h3>تدرّب توا</h3>
+            {(()=>{const pat=(Array.isArray(p.patterns)&&p.patterns.length)?p.patterns[Math.floor(Date.now()/864e5)%p.patterns.length]:null;return pat?<>
+              <p className="kn-practice-en" dir="ltr">{pat.en}</p>
+              <p className="kn-ar">{pat.ar}</p>
+              <button className="kn-btn kn-small" onClick={()=>{if(p.speak)p.speak(pat.en)}}>اسمع النطق</button>
+              <div className="kn-practice-input">
+                <input value={practice} onChange={(e:any)=>setPractice(e.target.value)} placeholder="اكتب الجملة بالإنجليزي" dir="ltr" />
+                <button className="kn-btn kn-small" onClick={()=>{const ok=practice.trim().toLowerCase().replace(/[^a-z ]/g,'')===String(pat.en).toLowerCase().replace(/[^a-z ]/g,'');setPracticeFeed(ok?'صح! أحسنت.':'مش صح، جرّب مرة ثانية.');if(p.onAnswer)p.onAnswer(ok)}}>تحقق</button>
+              </div>
+              {practiceFeed&&<p className="kn-ar" role="status">{practiceFeed}</p>}
+            </>:<p className="kn-ar">افتح درسك الجاي وابدأ التمرين.</p>})()}
+          </aside>
+          </div>
 
           <div className="kn-info-grid" style={{marginTop: 26}}>
             <button className="kn-info-card" onClick={() => onTab('prep')}>

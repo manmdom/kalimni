@@ -23,3 +23,56 @@
 .lesson-modal.ls .ls-banner{border-radius:22px}
 .placement-result.b2-panel .result-level{color:#5145d8}
 @media(max-width:640px){.b2-bands{grid-template-columns:repeat(3,1fr)}.b2-statgrid{grid-template-columns:repeat(3,1fr)}.b2-panel{padding:18px}}
+
+/* ===== إصلاح تداخل العناصر (لقطة درس الهاتف 2027-01-02) =====
+   السبب الجذري: .b1.app اتجاهها ltr والـ main والـ side بس rtl،
+   فالمودالات والبوابات اللي برا main كانت ترث ltr: زر الإغلاق يركب
+   فوق شارة الدرس، والبانر والبطاقات تنعكس وتتعجن. */
+.modal-backdrop,.name-gate,.toast,.pdfview-overlay,.media-prep{direction:rtl}
+/* رأس الدرس: مساحة محجوزة لزر الإغلاق (44px) في جهة نهاية السطر */
+.modal:has(.lesson-modal) .lesson-modal-top{padding-inline-end:52px;min-height:44px}
+.modal>h2:first-of-type{padding-inline-end:52px}
+/* شريط بودكاست الدرس على الهاتف: يلتف على سطرين بدل ما يعجن العنوان */
+@media(max-width:600px){
+  .lp-row{flex-wrap:wrap;row-gap:8px}
+  .lp-info{flex:1 1 150px}
+  .lp-info small{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.5}
+  .lp-time{margin-inline-start:auto}
+  /* بطاقات الحروف: عمودان بدل أربعة معجونة */
+  .ls-letters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ls-letter{padding:12px 8px}
+  .ls-letter-ar{font-size:12px}
+  /* بانر الدرس: النص والغزال بلا ركوب */
+  .ls-banner{gap:10px;padding:16px;min-height:0}
+  .ls-banner-mascot{width:72px;margin-bottom:-8px}
+  /* معلومة مهمة: الأيقونة ما تركبش على النص */
+  .ls-info p{padding-left:0}
+  .ls-info-ico{display:none}
+  /* شريط أكّد اللاصق: خلفية صلبة ومساحة تحت المحتوى باش ما يغطيش آخر كارت */
+  .lesson-modal.ls{padding-bottom:96px}
+  .lesson-actions{background:var(--surface,#fff)}
+}
+
+/* ===== حركة الغزال: حي في كل مكان يظهر فيه =====
+   أغلب أماكن ظهوره صورة ثابتة <img> بلا أي أنيميشن، فكان واقف.
+   عوم + ميل خفيف من قاعدة الجسم، وردّات الفعل (hop/dip) تغلب عليه. */
+@keyframes reindeerIdle{
+  0%,100%{transform:translateY(0) rotate(-1.6deg)}
+  30%{transform:translateY(-7px) rotate(1.2deg)}
+  55%{transform:translateY(-9px) rotate(2deg)}
+  80%{transform:translateY(-3px) rotate(-.6deg)}
+}
+.b1 .hero .mascot,.b1 .onboard img,.b1 .banner img,.b1 .practice img,
+.ls-banner-mascot,.gate-mascot-still,.lp-mascot img,.b2-mascot,
+.kt-mascot,.ls-hero-mascot,.mc{
+  animation:reindeerIdle 2.8s ease-in-out infinite;
+  transform-origin:50% 92%;
+  will-change:transform;
+}
+.mc.mc-hop{animation:mascotHop .62s var(--k-ease,cubic-bezier(.2,.7,.3,1))}
+.mc.mc-dip{animation:mascotDip .52s var(--k-ease,cubic-bezier(.2,.7,.3,1))}
+@media (prefers-reduced-motion:reduce){
+  .b1 .hero .mascot,.b1 .onboard img,.b1 .banner img,.b1 .practice img,
+  .ls-banner-mascot,.gate-mascot-still,.lp-mascot img,.b2-mascot,
+  .kt-mascot,.ls-hero-mascot,.mc{animation:none}
+}

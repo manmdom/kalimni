@@ -73,7 +73,7 @@ function lessonIcon(l:any){const t=(l.title||'')+' '+(l.topic||'');for(const [re
 
 function HeroMascot(){
   // صورة الكبش بالكتاب والنظارة، خلفيتها مقصوصة بـ u2net (مفيش مستطيل وراها).
-  return <img className="ls-hero-mascot" src={BASE+'/mascot/hero-reindeer-wave.webp'} alt="" width={582} height={805} aria-hidden="true"/>;
+  return <img className="ls-hero-mascot" src={BASE+'/mascot/hero-ram-wave.webp'} alt="" width={582} height={854} aria-hidden="true"/>;
 }
 
 export function LearnScreen({levels,level,done,hw,openLevels,setOpenLevels,setModal,setToast,setTab,avatar,name}:{

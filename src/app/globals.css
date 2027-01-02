@@ -1105,7 +1105,7 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 @media (max-width:760px){.hm-mascot-vid,.hm-mascot-still{width:140px}}
 .gate-mascot-vid,.gate-mascot-still{width:148px;height:auto;filter:drop-shadow(0 10px 18px rgba(81,69,216,.18))}
 @media (prefers-reduced-motion:reduce){
-  .hm-mascot-vid,.gate-mascot-vid,.reindeer-cheer{display:none}
+  .hm-mascot-vid,.gate-mascot-vid,.mascot-cheer{display:none}
   .hm-mascot-still,.gate-mascot-still{display:block}
 }
 /* pass 8: fix still/video stacking (specificity over .hm-hero-art img) */

@@ -8,7 +8,7 @@
  *        patternsTotal, patterns (pattern of the day by date index),
  *        speak(text), onAnswer(ok), onSelectLevel(id), onOpenLesson(title), onTab(id).
  * London image: BASE+'/london_real.webp' (binary, copy if absent);
- * mascot reuses existing BASE+'/mascot/hero-reindeer-wave.webp'.
+ * mascot reuses existing BASE+'/mascot/hero-ram-wave.webp'.
  */
 import {useState} from 'react';
 import {Check, Play, Volume2} from 'lucide-react';
@@ -55,7 +55,7 @@ export default function PathScreen(props: any) {
 
   return (
     <>
-      <section className="banner"><img src={BASE + '/mascot/hero-reindeer-wave.webp'} alt="" />
+      <section className="banner"><img src={BASE + '/mascot/hero-ram-wave.webp'} alt="" />
         <div><h2>مسار التعلّم</h2><p>اختر مستواك وابدأ رحلتك نحو إتقان الإنجليزية، خطوة بخطوة بالليبي.</p></div>
         <div className="bstats"><div className="bstat"><b>{p.streak || 0}</b><small>أيام متتالية</small></div>
           <div className="bstat"><b>{p.xp || 0} XP</b><small>نقاطك</small></div></div></section>
@@ -88,7 +88,7 @@ export default function PathScreen(props: any) {
           </button>
         ))}</section>
       </div>
-        <aside className="practice"><img src={BASE + '/mascot/hero-reindeer-wave.webp'} alt="" /><h3>تدرّب توا</h3>
+        <aside className="practice"><img src={BASE + '/mascot/hero-ram-wave.webp'} alt="" /><h3>تدرّب توا</h3>
           <p className="pen">{pattern.en}</p>
           <p className="par">{pattern.ar} · نمط من درس «{pattern.lesson}» ({pattern.level})</p>
           <button className="btn" onClick={() => speak(pattern.en)}>اسمع النطق <Volume2 size={16} /></button>

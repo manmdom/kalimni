@@ -6,7 +6,7 @@
  * names unchanged; fields are the real settings (name, goalMin, reminder).
  * Props: name, goalMin, reminder, reminderOn, onFinish({name,goalMin,
  *        reminder,reminderOn}), onSkip().
- * Mascot reuses existing BASE+'/mascot/hero-reindeer-wave.webp'.
+ * Mascot reuses existing BASE+'/mascot/hero-ram-wave.webp'.
  */
 import {useState} from 'react';
 import {BASE} from '../../../app/base';
@@ -22,9 +22,9 @@ export default function OnboardingScreen(props: any) {
 
   return (
     <div className="b1">
-      <section className="onboard"><img src={BASE + '/mascot/hero-reindeer-wave.webp'} alt="" />
+      <section className="onboard"><img src={BASE + '/mascot/hero-ram-wave.webp'} alt="" />
         <h2>أهلاً بيك في كلّمني</h2>
-        <p>أنا غزال الرنة، بنرافقك وانت تتعلم الإنجليزي بالليبي.<br />183 درس من A0 لـ C1، و188 درس إعدادي — شن فيك اليوم؟ عرّفني بنفسك باش نبدو صح.</p>
+        <p>أنا رفيقك، بنرافقك وانت تتعلم الإنجليزي بالليبي.<br />183 درس من A0 لـ C1، و188 درس إعدادي — شن فيك اليوم؟ عرّفني بنفسك باش نبدو صح.</p>
         <div className="ocard">
           <h3>شن اسمك؟</h3>
           <input className="inp" placeholder="اسمك" value={name} onChange={(e) => setName(e.target.value)} />

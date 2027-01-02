@@ -15,7 +15,7 @@ export type ClipName = 'blink' | 'wave' | 'happy' | 'sad' | 'think';
 
 const NAMES: ClipName[] = ['blink', 'wave', 'happy', 'sad', 'think'];
 const srcOf = (n: ClipName) => BASE + '/mascot/motion/' + n + '.webm';
-const STILL = BASE + '/mascot/hero-reindeer-wave.webp';
+const STILL = BASE + '/mascot/hero-ram-wave.webp';
 
 // واحد بس يلعب: أي مقطع جديد يوقف اللي قبله
 let live: HTMLVideoElement | null = null;
@@ -26,7 +26,7 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
   const [active,setActive] = useState<ClipName>(state);
   const [started,setStarted] = useState<Record<string,boolean>>({});
   const [playing,setPlaying] = useState<ClipName|null>(null);
-  const [videoOk,setVideoOk] = useState(true);
+  const [videoOk,setVideoOk] = useState(false); // motion clips currently in repo are the rejected animal; purple-ram still only until ram clips are restored
   // ردّة فعل الجسم: لما يفرح الغزال يرتدّ، ولما تغلط ينزل شوية. الحركة على الحاوية
   // (المقطع نفسه ما يتحرّكش) عشان ما تبانش حواف الفيديو.
   const [react,setReact] = useState<''|'hop'|'dip'>('');

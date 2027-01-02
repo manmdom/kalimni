@@ -1,0 +1,53 @@
+name: Deploy site to Cloudflare Pages
+
+# Every push to the real branch (source) builds the site and publishes it to the Cloudflare Pages
+# project «kalimni», so kalimni.pages.dev follows the repo with no manual step in the dashboard.
+# The build command is the one BUILD.md documents: scripts/pages-build.sh.
+# Secrets: CLOUDFLARE_API_TOKEN (Cloudflare Pages: Edit) and CLOUDFLARE_ACCOUNT_ID.
+on:
+  push:
+    branches: [source]
+  workflow_dispatch:
+
+concurrency:
+  group: pages-deploy-source
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build the site
+        run: bash scripts/pages-build.sh
+
+      - name: Check the deployment fits Cloudflare Pages
+        run: |
+          COUNT=$(find out -type f | wc -l)
+          echo "deployment files: $COUNT (Cloudflare Pages limit: 20000)"
+          if [ "$COUNT" -gt 20000 ]; then
+            echo "::error::$COUNT files is over the Cloudflare Pages 20000-file limit"
+            exit 1
+          fi
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@3 pages deploy out \
+            --project-name=kalimni \
+            --branch=source \
+            --commit-hash="$GITHUB_SHA" \
+            --commit-message="$(git log -1 --pretty=%s)" \
+            --commit-dirty=true

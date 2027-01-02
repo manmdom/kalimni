@@ -7,7 +7,7 @@
  *        goalDoneMin (dailyMin), todayLesson {title,topic,minutes,level},
  *        vocabTotal, patternsTotal, onOpenLesson(title), onTab(id).
  * London image: BASE+'/london_real.webp' (binary, copy on Mohammed's side if
- * absent); mascot reuses existing BASE+'/mascot/hero-flags.webp'.
+ * absent); mascot reuses existing BASE+'/mascot/hero-ram-wave.webp'.
  */
 import {CalendarDays, Crown, Flame, PartyPopper, Play, Star, Target} from 'lucide-react';
 import {BASE} from '../../../app/base';
@@ -47,7 +47,7 @@ export default function HomeScreen(props: any) {
           <div className="hstat"><small>مستواك الحالي</small><b>{level} · {cur.name}</b>
             <div className="bar"><i style={{width: (curLessons.length ? Math.round((doneInLevel / curLessons.length) * 100) : 0) + '%'}} /></div>
             <small>أكملت {doneInLevel} من {curLessons.length} درس في المستوى</small></div>
-        </div><img className="mascot" src={BASE + '/mascot/hero-flags.webp'} alt="" />
+        </div><img className="mascot" src={BASE + '/mascot/hero-ram-wave.webp'} alt="" />
       </section>
       <section className="cards">
         <article className="card"><h3><Target size={20} /> هدفك اليومي</h3><div className="goalflex"><div><b>أكمل {goalMin} دقايق اليوم</b><br /><span className="chip"><Star size={14} fill="currentColor" /> كملت {goalDoneMin} من {goalMin} دقايق</span></div>

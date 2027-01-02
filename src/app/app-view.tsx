@@ -41,7 +41,6 @@ const JomalTrack=dynamic(()=>import('../components/kalimni/JomalTrack').then(m=>
 // الجملة والـcanvas والـQR ما يدخلوش في حزمة الرئيسية.
 const TrySixty=dynamic(()=>import('../components/kalimni/TrySixty').then(m=>m.TrySixty),{ssr:false});
 import './k-screens.css';
-import './redesign.css';
 import './batch1.css';
 import Shell from '../components/kalimni/screens/Shell';
 import HomeScreen from '../components/kalimni/screens/HomeScreen';

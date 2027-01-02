@@ -72,7 +72,7 @@ const RULES:[RegExp,any][]=[
 function lessonIcon(l:any){const t=(l.title||'')+' '+(l.topic||'');for(const [re,I] of RULES){if(re.test(t))return I}return BookOpen}
 
 function HeroMascot(){
-  // صورة الكبش بالكتاب والنظارة، خلفيتها مقصوصة بـ u2net (مفيش مستطيل وراها).
+  // غزال الرنة المعتمد (أنف أحمر، وشاح أخضر) — الماسكوت الوحيد، الكبش محذوف نهائيًا.
   return <img className="ls-hero-mascot" src={BASE+'/mascot/hero-reindeer-wave.webp'} alt="" width={582} height={805} aria-hidden="true"/>;
 }
 

@@ -7,6 +7,7 @@
 // worker holds that rule and this screen shows the refusal when it applies.
 'use client';
 
+import { SayBtn } from './SayBtn';
 import { useEffect, useRef, useState } from 'react';
 import READY_SITUATIONS from '../../lib/kalimni/situations.json';
 import CONVERSATIONS from '../../lib/kalimni/conversations.json';
@@ -292,9 +293,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
               <div className="ai-word" key={w.en}>
                 <div className="ai-word-main">
                   <b dir="ltr">{w.en}</b>
-                  <button className="ai-say" onClick={() => speak(w.en)} aria-label={'اسمع ' + w.en}>
-                    <Volume2 size={16} />
-                  </button>
+                  <SayBtn text={w.en} size={16} label={'اسمع ' + w.en} onPlay={speak}/>
                 </div>
                 <div className="ai-word-ar">{w.ar}</div>
                 <div className="ai-word-said">تنطق: {w.said}</div>
@@ -313,9 +312,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
               <div className="ai-line" key={s.en}>
                 <div className="ai-line-en">
                   <span dir="ltr">{s.en}</span>
-                  <button className="ai-say" onClick={() => speak(s.en)} aria-label={'اسمع ' + s.en}>
-                    <Volume2 size={16} />
-                  </button>
+                  <SayBtn text={s.en} size={16} label={'اسمع ' + s.en} onPlay={speak}/>
                 </div>
                 <div className="ai-line-ar">{s.ar}</div>
               </div>
@@ -329,9 +326,7 @@ function TinyLessonTool({ speak, onToast, onXp, level, sitDone, onToggleSituatio
                 <small>{d.who}</small>
                 <div className="ai-line-en">
                   <span dir="ltr">{d.en}</span>
-                  <button className="ai-say" onClick={() => speak(d.en)} aria-label={'اسمع ' + d.en}>
-                    <Volume2 size={16} />
-                  </button>
+                  <SayBtn text={d.en} size={16} label={'اسمع ' + d.en} onPlay={speak}/>
                 </div>
                 <div className="ai-line-ar">{d.ar}</div>
               </div>
@@ -592,9 +587,7 @@ function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
         <div className="ai-result">
           <div className="ai-cam-word">
             <b dir="ltr">{result.word}</b>
-            <button className="ai-say" onClick={() => speak(result.word)} aria-label={'اسمع ' + result.word}>
-              <Volume2 size={18} />
-            </button>
+            <SayBtn text={result.word} size={18} label={'اسمع ' + result.word} onPlay={speak}/>
           </div>
           <div className="ai-cam-ar">{result.ar}</div>
           <div className="ai-word-said">
@@ -603,9 +596,7 @@ function WordCamTool({ speak, onToast, onXp, onOpenLesson }: Props) {
           <div className="ai-line ai-line-solo">
             <div className="ai-line-en">
               <span dir="ltr">{result.ex}</span>
-              <button className="ai-say" onClick={() => speak(result.ex)} aria-label={'اسمع ' + result.ex}>
-                <Volume2 size={16} />
-              </button>
+              <SayBtn text={result.ex} size={16} label={'اسمع ' + result.ex} onPlay={speak}/>
             </div>
             <div className="ai-line-ar">{result.exAr}</div>
           </div>

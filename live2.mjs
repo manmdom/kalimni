@@ -1,0 +1,16 @@
+import puppeteer from 'puppeteer-core';
+const sleep=(ms)=>new Promise(r=>setTimeout(r,ms));
+const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage','--hide-scrollbars']});
+const p=await b.newPage();
+await p.setViewport({width:390,height:844,deviceScaleFactor:2,isMobile:true,hasTouch:true});
+const errs=[];p.on('pageerror',e=>errs.push(String(e).slice(0,100)));
+await p.goto('https://preview.kalimni.pages.dev/',{waitUntil:'domcontentloaded'});
+await p.evaluate(()=>{localStorage.setItem('kalimni',JSON.stringify({name:'محمد',account:{type:'google',email:'m@e.com',uid:'x'},introDone:true,level:'C1',levelAt:Date.now()}))});
+await p.goto('https://preview.kalimni.pages.dev/',{waitUntil:'networkidle2'});
+await sleep(3000);await p.evaluate(()=>{location.hash='#/videos'});await sleep(1500);await p.evaluate(()=>{if(!document.querySelector('.video-levels'))location.hash='#/videos'});await sleep(3000);console.log('TEXT',(await p.evaluate(()=>document.body.innerText)).slice(0,120).replace(/\n/g,' | '));
+console.log('CHIPS',await p.evaluate(()=>{const e=document.querySelector('.video-levels');return e?e.innerText.replace(/\s+/g,' '):null}));
+console.log('rows',await p.evaluate(()=>{const e=document.querySelector('.video-levels');return e?Math.round(e.getBoundingClientRect().height):0}));
+console.log('iframe',await p.evaluate(()=>{const f=document.querySelector('.video-card iframe');return f?f.src.slice(0,60):'NONE'}));
+await p.screenshot({path:'/downloads/kalimni-shots/70-live-c1.png'});
+console.log('errors',JSON.stringify(errs.slice(0,3)));
+await b.close();

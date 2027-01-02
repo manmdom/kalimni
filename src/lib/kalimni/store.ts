@@ -15,7 +15,7 @@ export type MissionType =
   | "listening-exercises"
   | "speaking-practice";
 
-export type SrsKind = "word" | "pattern";
+export type SrsKind = "word" | "pattern" | "speak";
 export type SrsRating = "hard" | "good" | "easy";
 export type MistakeSource = "homework" | "placement-test";
 
@@ -481,10 +481,10 @@ function normalizeSrsItems(): SrsItem[] {
         typeof item.dueAt === "number",
     )
     .map((item): SrsItem => ({
-      kind: item.kind === "pattern" ? "pattern" : "word",
+      kind: item.kind === "pattern" ? "pattern" : item.kind === "speak" ? "speak" : "word",
       id: normalizeSrsId(String(item.id)),
       key: srsKeyFor(
-        item.kind === "pattern" ? "pattern" : "word",
+        item.kind === "pattern" ? "pattern" : item.kind === "speak" ? "speak" : "word",
         String(item.id),
       ),
       front: String(item.front),

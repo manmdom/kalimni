@@ -1,0 +1,18 @@
+import puppeteer from 'puppeteer-core';
+const sleep=(ms)=>new Promise(r=>setTimeout(r,ms));
+const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage','--hide-scrollbars']});
+const p=await b.newPage();
+await p.setViewport({width:390,height:844,deviceScaleFactor:2,isMobile:true,hasTouch:true});
+const errs=[];p.on('pageerror',e=>errs.push(String(e).slice(0,120)));
+await p.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded'});
+await p.evaluate(()=>{localStorage.setItem('kalimni',JSON.stringify({name:'محمد',account:{type:'google',email:'m@e.com',uid:'x'},introDone:true,level:'C1',levelAt:Date.now()}))});
+await p.goto('http://127.0.0.1:4173/',{waitUntil:'networkidle2'});
+await sleep(1200);await p.evaluate(()=>{location.hash='#/videos'});await sleep(2500);
+console.log('CHIPS',await p.evaluate(()=>{const e=document.querySelector('.video-levels');return e?e.innerText.replace(/\s+/g,' '):null}));
+console.log('MINE',await p.evaluate(()=>{const e=document.querySelector('.video-mine');return e?e.innerText:null}));
+const f=await p.$('.video-card iframe');
+console.log('iframe',f?await f.evaluate(e=>e.src):'NONE');
+await sleep(2500);
+await p.screenshot({path:'/downloads/kalimni-shots/60-c1-ted.png'});
+console.log('errors',JSON.stringify(errs.slice(0,3)));
+await b.close();

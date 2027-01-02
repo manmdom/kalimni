@@ -1,0 +1,18 @@
+import puppeteer from 'puppeteer-core';
+const sleep=(ms)=>new Promise(r=>setTimeout(r,ms));
+const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage']});
+const p=await b.newPage();
+await p.setViewport({width:430,height:932,deviceScaleFactor:2,isMobile:true,hasTouch:true});
+p.on('pageerror',e=>console.log('[err]',String(e).slice(0,200)));
+await p.evaluateOnNewDocument(()=>{localStorage.setItem('kalimni',JSON.stringify({name:'محمد',xp:120,streak:3,done:[],level:'A2'}))});
+await p.goto('http://127.0.0.1:3114/kalimni/#/tools',{waitUntil:'networkidle2',timeout:45000});
+await p.waitForFunction(()=>document.body.innerText.includes('أدوات الذكاء'),{timeout:30000});
+await sleep(700);
+await p.click('#ai-situation');
+await p.type('#ai-situation','مطار',{delay:5});
+await p.evaluate(()=>{const btn=[...document.querySelectorAll('button')].find(b=>b.textContent.includes('ولّد الدرس'));btn&&btn.click()});
+await p.waitForSelector('.ai-result-title',{timeout:15000});
+console.log('rendered title:', await p.evaluate(()=>document.querySelector('.ai-result-title').textContent));
+console.log('error box:', await p.evaluate(()=>{const e=document.querySelector('.ai-error');return e?e.innerText:'none'}));
+await p.screenshot({path:'/tmp/real-path.png'});
+await b.close();

@@ -1,0 +1,265 @@
+[
+ {
+  "id": "hotel",
+  "title": "في الفندق",
+  "level": "A2",
+  "goal": "تسجّل دخول، تسأل عن الفطار والغرفة، وتاخذ المفتاح.",
+  "start": "h1",
+  "nodes": {
+   "h1": {
+    "who": "الموظف",
+    "en": "Good evening. Do you have a reservation?",
+    "ar": "مسا الخير. عندك حجز؟",
+    "choices": [
+     { "en": "Yes, under the name Ali.", "ar": "أي، باسم علي.", "next": "h2", "quality": "best" },
+     { "en": "Yes, I booked two nights.", "ar": "أي، حجزت ليلتين.", "next": "h2", "quality": "ok", "hint": "مقبولة، بس الاسم أهم عشان يلقى حجزك." },
+     { "en": "No, do you have any rooms?", "ar": "لا، عندكم غرف؟", "next": "h1b", "quality": "ok", "hint": "سؤال عادي لو ما حجزتش." }
+    ]
+   },
+   "h1b": {
+    "who": "الموظف",
+    "en": "Yes, we have a double room for two nights.",
+    "ar": "أي، عندنا غرفة مزدوجة لليلتين.",
+    "choices": [
+     { "en": "How much is it per night?", "ar": "بكم الليلة؟", "next": "h2", "quality": "best" },
+     { "en": "Does it include breakfast?", "ar": "الفطار داخل؟", "next": "h2", "quality": "ok", "hint": "سؤال مهم — بس السعر الأول." }
+    ]
+   },
+   "h2": {
+    "who": "الموظف",
+    "en": "Perfect. Could I see your passport, please?",
+    "ar": "تمام. ممكن نشوف جوازك، لو سمحت؟",
+    "choices": [
+     { "en": "Of course. Here it is.", "ar": "طبعاً. اتفضل.", "next": "h3", "quality": "best" },
+     { "en": "Yes, one moment please.", "ar": "أي، لحظة لو سمحت.", "next": "h3", "quality": "ok", "hint": "مؤدبة، بس «Here it is» أسرع." }
+    ]
+   },
+   "h3": {
+    "who": "الموظف",
+    "en": "Breakfast is from seven to ten. Would you like a room with a view?",
+    "ar": "الفطار من سبعة لعشرة. تحب غرفة بمنظر؟",
+    "choices": [
+     { "en": "Yes, please. A quiet room if possible.", "ar": "أي، لو سمحت. غرفة هادية لو ممكن.", "next": "h4", "quality": "best" },
+     { "en": "No, thank you. Any room is fine.", "ar": "لا، شكراً. أي غرفة تمام.", "next": "h4", "quality": "ok", "hint": "مقبولة، بس لو تحب هدوء اسأل عنه — سؤال طبيعي جداً." },
+     { "en": "Is there a lift?", "ar": "فيه أسانسير؟", "next": "h3b", "quality": "ok", "hint": "سؤال مفيد لو عندك شنط." }
+    ]
+   },
+   "h3b": {
+    "who": "الموظف",
+    "en": "Yes, just around the corner on the right.",
+    "ar": "أي، على اليمين حول الناصية.",
+    "choices": [
+     { "en": "Great. A quiet room, please.", "ar": "حلو. غرفة هادية، لو سمحت.", "next": "h4", "quality": "best" },
+     { "en": "Thanks. Any room is fine.", "ar": "شكراً. أي غرفة تمام.", "next": "h4", "quality": "ok", "hint": "عادي، بس خسارة ما طلبتش الهدوء." }
+    ]
+   },
+   "h4": {
+    "who": "الموظف",
+    "en": "Here's your key. Room 304, third floor.",
+    "ar": "هذا مفتاحك. غرفة ٣٠٤، الدور الثالث.",
+    "choices": [
+     { "en": "Thank you. What time is check-out?", "ar": "شكراً. متى وقت الخروج؟", "next": "e1", "quality": "best" },
+     { "en": "Thanks. Is there Wi-Fi?", "ar": "شكراً. فيه واي فاي؟", "next": "h4b", "quality": "ok", "hint": "سؤال مهم — بس وقت الخروج أهم عشان ما تتأخرش." }
+    ]
+   },
+   "h4b": {
+    "who": "الموظف",
+    "en": "Yes, the password is at the desk. Check-out is at twelve.",
+    "ar": "أي، الباسورد عند الاستقبال. الخروج الساعة اثنعش.",
+    "choices": [
+     { "en": "Perfect. Thank you very much.", "ar": "تمام. شكراً جزيلاً.", "next": "e1", "quality": "best" },
+     { "en": "Could I have a late check-out?", "ar": "نقدر نخرج متأخر؟", "next": "e2", "quality": "ok", "hint": "سؤال معقول — غالباً بيقبلوا لو الغرفة فاضية." }
+    ]
+   },
+   "e1": {
+    "who": "الموظف",
+    "en": "Check-out is at twelve. Enjoy your stay!",
+    "ar": "الخروج الساعة اثنعش. إقامة سعيدة!",
+    "end": true,
+    "path": "تسجيل عادي"
+   },
+   "e2": {
+    "who": "الموظف",
+    "en": "I'll check with the manager and let you know.",
+    "ar": "بنشوف مع المدير ونقولك.",
+    "end": true,
+    "path": "خروج متأخر"
+   }
+  }
+ },
+ {
+  "id": "market",
+  "title": "في السوق",
+  "level": "A2",
+  "goal": "تسأل على حاجة، تعرف السعر، وتفاصل شوية، وتخلص.",
+  "start": "m1",
+  "nodes": {
+   "m1": {
+    "who": "البائع",
+    "en": "Welcome! What are you looking for?",
+    "ar": "أهلاً! شن تدور عليه؟",
+    "choices": [
+     { "en": "I'm looking for a shirt.", "ar": "ندور على قميص.", "next": "m2", "quality": "best" },
+     { "en": "A shirt.", "ar": "قميص.", "next": "m2", "quality": "ok", "hint": "مفهومة، بس «I'm looking for…» أطبيع في السوق." },
+     { "en": "How much is this one?", "ar": "هذا بكم؟", "next": "m2", "quality": "ok", "hint": "سؤال مباشر — تمام لو الحاجة عاجبتك." }
+    ]
+   },
+   "m2": {
+    "who": "البائع",
+    "en": "These shirts are very good quality. What size?",
+    "ar": "القمصان دي جودتها عالية. أي مقاس؟",
+    "choices": [
+     { "en": "Medium, please.", "ar": "وسط، لو سمحت.", "next": "m3", "quality": "best" },
+     { "en": "Could I try the blue one?", "ar": "نقدر نجرب الأزرق؟", "next": "m3", "quality": "best" },
+     { "en": "I'm not sure. What do you suggest?", "ar": "مش متأكد. شن تنصح؟", "next": "m2b", "quality": "ok", "hint": "سؤال طبيعي — البائع بيساعدك." }
+    ]
+   },
+   "m2b": {
+    "who": "البائع",
+    "en": "Medium usually fits. Try this one.",
+    "ar": "الوسط عادةً يناسب. جرب هذا.",
+    "choices": [
+     { "en": "Let me try it on.", "ar": "خليني نجربه.", "next": "m3", "quality": "best" },
+     { "en": "Do you have it in black?", "ar": "عندكم أسود منه؟", "next": "m3", "quality": "ok", "hint": "سؤال حلو لو اللون يهمك." }
+    ]
+   },
+   "m3": {
+    "who": "البائع",
+    "en": "It fits you well. It's eighty dinars.",
+    "ar": "جاك مليح. بثمانين دينار.",
+    "choices": [
+     { "en": "That's a bit expensive. Can you do sixty?", "ar": "غالية شوية. تقدر تعملها ستين؟", "next": "m4", "quality": "best" },
+     { "en": "Okay, I'll take it.", "ar": "تمام، ناخذه.", "next": "e1", "quality": "ok", "hint": "مقبولة — بس في السوق المفاصلة عادة." },
+     { "en": "Does the price include a bag?", "ar": "السعر فيه شنطة؟", "next": "m3b", "quality": "ok", "hint": "سؤال صغير مفيد." }
+    ]
+   },
+   "m3b": {
+    "who": "البائع",
+    "en": "Yes, a bag is free.",
+    "ar": "أي، الشنطة بلاش.",
+    "choices": [
+     { "en": "Good. Can you do sixty?", "ar": "حلو. تقدر تعملها ستين؟", "next": "m4", "quality": "best" },
+     { "en": "Then I'll take it.", "ar": "أمال ناخذه.", "next": "e1", "quality": "ok", "hint": "قرار سريع — كان ممكن تفاصل شوية." }
+    ]
+   },
+   "m4": {
+    "who": "البائع",
+    "en": "Seventy is my last price.",
+    "ar": "سبعين آخر سعر.",
+    "choices": [
+     { "en": "Deal. Here you are.", "ar": "اتفقنا. اتفضل.", "next": "e2", "quality": "best" },
+     { "en": "Sixty-five and I'll take two.", "ar": "خمسة وستين وناخذ ثنين.", "next": "e3", "quality": "ok", "hint": "فكرة حلوة، بس ما تشتريش حاجة ما تحتاجهاش عشان السعر." }
+    ]
+   },
+   "e1": {
+    "who": "البائع",
+    "en": "Thank you! Come back again.",
+    "ar": "شكراً! ارجع لينا.",
+    "end": true,
+    "path": "بلا مفاصلة"
+   },
+   "e2": {
+    "who": "البائع",
+    "en": "Deal. Thank you very much!",
+    "ar": "اتفقنا. شكراً جزيلاً!",
+    "end": true,
+    "path": "مفاصلة · سبعين"
+   },
+   "e3": {
+    "who": "البائع",
+    "en": "Alright, sixty-five for two. Good choice!",
+    "ar": "ماشي، خمسة وستين للثنين. اختيار حلو!",
+    "end": true,
+    "path": "مفاصلة · ثنين"
+   }
+  }
+ },
+ {
+  "id": "interview",
+  "title": "مقابلة عمل",
+  "level": "B1",
+  "goal": "تعرّف بنفسك، تحكي على خبرتك، وتسأل سؤال ذكي.",
+  "start": "i1",
+  "nodes": {
+   "i1": {
+    "who": "المدير",
+    "en": "Thanks for coming. Tell me a little about yourself.",
+    "ar": "شكراً على حضورك. احكيلي شوية عن نفسك.",
+    "choices": [
+     { "en": "I've worked in sales for three years, mostly with small shops.", "ar": "خدمت في البيع ثلاث سنين، غالباً مع محلات صغيرة.", "next": "i2", "quality": "best" },
+     { "en": "I'm hard-working and I like people.", "ar": "أنا مجتهد ونحب الناس.", "next": "i2", "quality": "ok", "hint": "حلو، بس الأمثلة أقوى من الصفات — اذكر شغل حقيقي." },
+     { "en": "What would you like to know?", "ar": "شن تحب تعرف؟", "next": "i1b", "quality": "ok", "hint": "سؤال مقبول، بس الأفضل تبدأ انت بسطر واحد." }
+    ]
+   },
+   "i1b": {
+    "who": "المدير",
+    "en": "Start with your last job, please.",
+    "ar": "ابدأ بآخر شغل، لو سمحت.",
+    "choices": [
+     { "en": "I worked in a shop for two years, handling orders and customers.", "ar": "خدمت في محل سنتين، نتعامل مع الطلبات والزباين.", "next": "i2", "quality": "best" },
+     { "en": "I worked in a shop.", "ar": "خدمت في محل.", "next": "i2", "quality": "ok", "hint": "قصيرة هلبا — زيد شن كنت تدير بالضبط." }
+    ]
+   },
+   "i2": {
+    "who": "المدير",
+    "en": "What was the hardest part of that job?",
+    "ar": "أصعب حاجة في الشغل ده كانت شنو؟",
+    "choices": [
+     { "en": "Dealing with angry customers, but I learned to stay calm.", "ar": "التعامل مع الزباين الغاضبين، بس تعلمت نبقى هادي.", "next": "i3", "quality": "best" },
+     { "en": "The long hours.", "ar": "الساعات الطويلة.", "next": "i3", "quality": "ok", "hint": "صادقة، بس زيد كيف تعاملت معاها." },
+     { "en": "Nothing was really hard.", "ar": "مافيش حاجة صعيبة بصراحة.", "next": "i2b", "quality": "ok", "hint": "الإجابة دي بتخلي المدير يشك — أحسن تعترف بتحدي صغير وتقول كيف حلّيته." }
+    ]
+   },
+   "i2b": {
+    "who": "المدير",
+    "en": "Everyone has a hard part. Take your time.",
+    "ar": "كل واحد عنده حاجة صعيبة. خد وقتك.",
+    "choices": [
+     { "en": "Then I'd say the busy season — we were short-staffed.", "ar": "أمال نقول موسم الزحمة — كنا ناقصين عمال.", "next": "i3", "quality": "best" },
+     { "en": "Maybe the paperwork.", "ar": "يمكن الورق.", "next": "i3", "quality": "ok", "hint": "مقبولة، بس وضّح أكثربشوية." }
+    ]
+   },
+   "i3": {
+    "who": "المدير",
+    "en": "Why do you want to work here?",
+    "ar": "علاش تحب تخدم هنا؟",
+    "choices": [
+     { "en": "Your shop is growing, and I'd like to grow with it.", "ar": "محلكم بيكبر، ونحب نكبر معاه.", "next": "i4", "quality": "best" },
+     { "en": "I need a job.", "ar": "نحتاج شغل.", "next": "i4", "quality": "ok", "hint": "صادقة، بس المدير يبي يعرف علاش محله هو بالذات." },
+     { "en": "I heard the team is good.", "ar": "سمعت الفريق مليح.", "next": "i4", "quality": "ok", "hint": "مقبولة — اربطها بخبرتك." }
+    ]
+   },
+   "i4": {
+    "who": "المدير",
+    "en": "Do you have any questions for me?",
+    "ar": "عندك أسئلة ليا؟",
+    "choices": [
+     { "en": "Yes — what would a normal day look like?", "ar": "أي — اليوم العادي بيكون كيف؟", "next": "e1", "quality": "best" },
+     { "en": "No, I think everything is clear.", "ar": "لا، أظن كل شي واضح.", "next": "e2", "quality": "ok", "hint": "خسارة — السؤال في الآخر بيخلي انطباع قوي." },
+     { "en": "When will I hear back?", "ar": "إمتى بتوصلوني النتيجة؟", "next": "e3", "quality": "ok", "hint": "سؤال عملي، بس اسأل كمان على الشغل نفسه." }
+    ]
+   },
+   "e1": {
+    "who": "المدير",
+    "en": "Good question. Mostly customers and orders. We'll call you this week.",
+    "ar": "سؤال حلو. غالباً زباين وطلبات. بنتصلوا بيك هذا الأسبوع.",
+    "end": true,
+    "path": "سؤال ذكي · اليوم العادي"
+   },
+   "e2": {
+    "who": "المدير",
+    "en": "Alright. We'll be in touch this week.",
+    "ar": "تمام. بنتواصلوا معاك هذا الأسبوع.",
+    "end": true,
+    "path": "بلا أسئلة"
+   },
+   "e3": {
+    "who": "المدير",
+    "en": "By Thursday at the latest. Thanks for coming.",
+    "ar": "قبل الخميس على الأكثر. شكراً على حضورك.",
+    "end": true,
+    "path": "سؤال على النتيجة"
+   }
+  }
+ }
+]

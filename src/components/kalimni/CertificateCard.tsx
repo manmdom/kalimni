@@ -218,11 +218,11 @@ export function CertificateCard({name,level,number,fresh,studentSignature,hours,
     <div className="cert-frame" onClick={()=>setZoom(true)} role="button" tabIndex={0} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')setZoom(true)}} aria-label="شوف الشهادة بالحجم الكامل" dangerouslySetInnerHTML={{__html:svg}}/>
     {zoom&&<div className="cert-zoom" onClick={()=>setZoom(false)} role="dialog" aria-modal="true" aria-label="الشهادة بالحجم الكامل"><div className="cert-zoom-inner" dangerouslySetInnerHTML={{__html:svg}}/></div>}
     <div className="cert-actions">
-      <button className="primary-btn" onClick={save} disabled={busy}>{busy?'…':'Save certificate'}</button>
+      <button className="primary-btn" onClick={save} disabled={busy}>{busy?'…':'حمّل الشهادة'}</button>
       {onAchievements&&<button className="text-button cert-ach" onClick={onAchievements}>إنجازاتك</button>}
     </div>
     {msg&&<p className="muted cert-msg" role="status" aria-live="polite">{msg}</p>}
-    <p className="muted cert-hint" dir="ltr">Downloads a PNG image you can save or share.</p>
+    <p className="muted cert-hint">صورة PNG تقدر تحفظها ولا تشاركها.</p>
     <p className="muted cert-hint" dir="rtl">اضغط على الشهادة باش تشوفها بالحجم الكامل.</p>
   </div>;
 }

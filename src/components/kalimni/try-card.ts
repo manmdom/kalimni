@@ -123,7 +123,7 @@ function drawQr(g: CanvasRenderingContext2D, text: string, x: number, y: number,
 /** ترسم البطاقة وترجع PNG. */
 export async function renderCardPng(data: CardData): Promise<Blob> {
   await readyFonts(data.ar, data.en);
-  const mascot = await loadImage(BASE + '/mascot/hero-ram-alpha.webp');
+  const mascot = await loadImage(BASE + '/mascot/hero-ram-wave.webp');
 
   const c = document.createElement('canvas');
   c.width = CARD_W;

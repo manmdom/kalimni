@@ -317,7 +317,7 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
       <body className={IS_APP ? 'is-app' : undefined}>
         <style id="kalimni-fonts" dangerouslySetInnerHTML={{ __html: fontFaceCss() }} />
         {/* الماسكوت مطلوب في أول فريم: تحميله مسبقاً يمنع قفزة الهيرو بعد الرجوع من الدرس */}
-        <link rel="preload" as="image" href={`${base}/mascot/hero-ram-alpha.webp`} />
+        <link rel="preload" as="image" href={`${base}/mascot/hero-ram-wave.webp`} />
         {/* the app has no loading screen at all: a blank page is more honest than a splash that hides a stall */}
         {!IS_APP && <div id="launch" className="launch" aria-hidden="true">
           <div className="launch-inner">

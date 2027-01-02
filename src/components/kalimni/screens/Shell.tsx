@@ -8,7 +8,7 @@
  *        placement/videos/podcasts) keep their existing destinations.
  */
 import type React from 'react';
-import {Flame, Star} from 'lucide-react';
+import {Flame, Menu, Star, X} from 'lucide-react';
 import {BASE} from '../../../app/base';
 
 const ICO: Record<string, React.ReactNode> = {
@@ -43,7 +43,7 @@ export default function Shell(props: any) {
   return (
     <>
       <aside className="side">
-        <div className="brand"><img src={BASE + '/mascot/avatar-ram.webp'} alt="" /><div><b>كلّمني</b><small>ENGLISH, YOUR WAY</small></div></div>
+        <div className="brand"><img src={BASE + '/mascot/hero-ram-wave.webp'} alt="" /><div><b>كلّمني</b><small>ENGLISH, YOUR WAY</small></div><button className="sideclose" aria-label="إغلاق القائمة" onClick={() => (typeof p.onCloseMenu === 'function' ? p.onCloseMenu() : undefined)}><X size={20} /></button></div>
         <button className="profile" onClick={() => (typeof p.onProfile === 'function' ? p.onProfile() : onNav('profile'))}>
           <span className="av">{String(name)[0]}</span>
           <span><b>{name}</b><small>مستوى {level}{p.levelName ? ' · ' + p.levelName : ''}</small></span>
@@ -71,7 +71,7 @@ export default function Shell(props: any) {
         </div>
       </aside>
       <main>
-        <header className="top"><h1>{p.title || 'الرئيسية'}</h1><div className="stat">
+        <header className="top"><button className="menubtn" aria-label="افتح القائمة" onClick={() => (typeof p.onMenu === 'function' ? p.onMenu() : undefined)}><Menu size={22} /></button><h1>{p.title || 'الرئيسية'}</h1><div className="stat">
           <span className="pill"><Flame size={16} /> {p.streak || 0} <small>أيام متتالية</small></span>
           <span className="pill"><Star size={16} fill="currentColor" /> {p.xp || 0} <small>XP</small></span>
           <span className="pill"><small>مستواك الحالي</small><span className="lvl">{level}</span></span>

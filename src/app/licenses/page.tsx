@@ -1,5 +1,7 @@
 'use client';
 import {BASE} from '../base';
+import LicensesScreen from '../../components/kalimni/screens/LicensesScreen';
+import '../screens-d.css';
 
 // Attribution lives here, not in the app footer. The Rabbitman model is
 // CC BY-SA 4.0: credit and the list of changes are a licence condition.
@@ -11,7 +13,7 @@ const LINK:React.CSSProperties={color:'#5a49c9',textDecoration:'none',borderBott
 const LIST:React.CSSProperties={margin:'0 0 8px',paddingInlineStart:20,fontSize:14,color:'#333a4b'};
 
 export default function LicensesPage(){
-  return <main style={PAGE} dir="rtl" lang="ar">
+  return <><LicensesScreen/><main style={PAGE} dir="rtl" lang="ar">
     <div style={CARD}>
       <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:6}}>
         <div style={{width:38,height:38,borderRadius:10,background:'#101a30',color:'#d9b978',display:'flex',alignItems:'center',justifyContent:'center',fontWeight:700,fontSize:20,flex:'0 0 auto'}}>ك</div>
@@ -51,5 +53,5 @@ export default function LicensesPage(){
       </p>
       <a style={{...LINK,display:'inline-block',marginTop:10,fontSize:14}} href={BASE+'/'}>← رجوع لكَلِّمْني</a>
     </div>
-  </main>;
+  </main></>;
 }

@@ -1,5 +1,7 @@
 'use client';
 import {useEffect,useState} from 'react';
+import VerifyScreen from '../../components/kalimni/screens/VerifyScreen';
+import '../screens-d.css';
 
 const PAGE:React.CSSProperties={minHeight:'100vh',background:'#0f1b2e',color:'#eef1f7',display:'flex',alignItems:'center',justifyContent:'center',padding:'28px 18px',fontFamily:'system-ui,-apple-system,"IBM Plex Sans Arabic",sans-serif'};
 const CARD:React.CSSProperties={width:'100%',maxWidth:520,background:'#fbf9f4',color:'#1d2433',borderRadius:18,padding:'26px 22px',boxShadow:'0 18px 50px rgba(0,0,0,.35)',border:'1px solid #d9c9a3'};
@@ -34,7 +36,7 @@ export default function VerifyPage(){
     ['LEVEL',(cert.l||'')+(cert.c?' · CEFR '+cert.c:'')],
     ['DATE OF ISSUE',cert.d],['CERTIFICATE ID',cert.i],
   ]:[];
-  return <main style={PAGE}>
+  return <><VerifyScreen currentCode={cert&&cert.i?cert.i:''} result={cert?'found':''}/><main style={PAGE}>
     <div dir="ltr" style={CARD}>
       <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:18}}>
         <div style={{width:38,height:38,borderRadius:10,background:'#101a30',color:'#d9b978',display:'flex',alignItems:'center',justifyContent:'center',fontWeight:700,fontSize:20,flex:'0 0 auto'}}>ك</div>
@@ -64,5 +66,5 @@ export default function VerifyPage(){
           </p>
         </div>}
     </div>
-  </main>;
+  </main></>;
 }

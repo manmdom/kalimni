@@ -26,10 +26,11 @@ bash scripts/pages-build.sh
 الناتج في `out/`: HTML و`_next/` و`asr/` و`audio/`.
 
 ## النشر
-1. مانيفست: md5 لكل ملف تحت `out/` مكتوب كـ`{"/path": "md5"}`.
-2. `rsync -a --delete --exclude .git out/ <worktree>` ثم نسخ `manifest.json`.
-3. commit وpush على فرع `pages-build`.
-4. ديبلوي Cloudflare Pages بالـAPI من لوحة Cloudflare (commit SHA في روابط raw، ماشي اسم الفرع).
+النشر أوتوماتيكي: أي push على `source` يشغّل `.github/workflows/deploy-pages.yml`، يبني بـ`scripts/pages-build.sh` وينشر على مشروع Cloudflare Pages «kalimni» كـproduction. ما فيهاش خطوة يدوية في الداشبورد.
+
+- الأسرار في إعدادات الريبو: `CLOUDFLARE_API_TOKEN` (صلاحية Account → Cloudflare Pages: Edit) و`CLOUDFLARE_ACCOUNT_ID`.
+- الـworkflow يعدّ ملفات `out/` قبل النشر ويفشل بوضوح لو عدّت 20,000 ملف (سقف Cloudflare Pages). البناء الحالي حوالي 8,980 ملف.
+- فرع `pages-build` ما بقاش مسار النشر؛ الملفات المبنية تُبنى في الـrunner وتُرفع مباشرة.
 
 ## ملاحظات
 - الصوت ماشي في git: بعد `npm ci` لازم `gen-template-audio.py` قبل البناء، وإلا `check-audio` يفشل.

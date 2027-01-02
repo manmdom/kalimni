@@ -48,7 +48,7 @@
   .b1 .hero .mascot{position:static;order:-1;width:auto;height:112px;justify-self:start;z-index:1}
 }
 
-/* waving ram (582x854 portrait) in gates/level prompt: keep prior visual height */
+/* waving reindeer (582x805 portrait) in gates/level prompt: keep prior visual height */
 .gate-mascot img,.gate-mascot-still{width:auto;height:160px}
 .lp-mascot img{width:auto;height:120px}
 
@@ -61,4 +61,25 @@
   .b1.nav-open .side{transform:translateX(0)}
   .sidebar-scrim{z-index:65}
   .b1 .top{padding-inline:16px}
+}
+
+/* onboarding gate: scrollable on mobile, options always reachable/selectable.
+   Was: fixed grid place-items:center with no overflow -> tall card clipped
+   top/bottom on phones, goal chips + buttons off-screen and unselectable. */
+.name-gate{display:block;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:16px}
+.name-gate-card{margin:0 auto}
+.name-gate-card:has(.onboard){max-width:640px;padding:20px 18px}
+.b1 .onboard{margin:0 auto}
+.b1 .gchip,.b1 .switch,.b1 .ocard .btn{touch-action:manipulation}
+.b1 .gchip{min-height:52px;cursor:pointer}
+@media(max-width:900px){
+  .b1 .onboard img{height:140px}
+  .b1 .onboard h2{font-size:30px;margin:6px 0}
+  .b1 .onboard>p{font-size:15px;line-height:1.75}
+  .b1 .ocard{padding:20px 16px;margin-top:16px;border-radius:24px}
+  .b1 .ocard h3{font-size:17px;margin:16px 0 10px}
+  .b1 .inp{padding:13px 16px;font-size:16px}
+  .b1 .gchip{padding:12px 4px;font-size:15px}
+  .b1 .togglerow{flex-wrap:wrap;font-size:15px}
+  .b1 .full{margin-top:18px}
 }

@@ -1105,7 +1105,7 @@ body .modal-close{background:#e7e9f2;color:#3f4756;border:1px solid #c8cedb}
 @media (max-width:760px){.hm-mascot-vid,.hm-mascot-still{width:140px}}
 .gate-mascot-vid,.gate-mascot-still{width:148px;height:auto;filter:drop-shadow(0 10px 18px rgba(81,69,216,.18))}
 @media (prefers-reduced-motion:reduce){
-  .hm-mascot-vid,.gate-mascot-vid,.ram-cheer{display:none}
+  .hm-mascot-vid,.gate-mascot-vid,.reindeer-cheer{display:none}
   .hm-mascot-still,.gate-mascot-still{display:block}
 }
 /* pass 8: fix still/video stacking (specificity over .hm-hero-art img) */
@@ -1609,7 +1609,7 @@ body.nav-lock{overflow:hidden}
 .hm-hero-txt p{display:block;-webkit-line-clamp:unset;overflow:visible;margin:0 0 12px}
 /* مساحة الماسكوت محجوزة مقدماً بنسبة الصورة، فما يدفعش النص وقت ما يتحمّل */
 .hm-hero-art{flex:0 0 150px;width:150px;display:flex;align-items:center;justify-content:center}
-.hm-hero-art img,.hm-hero-art .hm-mascot-still{width:auto;height:190px;aspect-ratio:620/1020;object-fit:contain;display:block}
+.hm-hero-art img,.hm-hero-art .hm-mascot-still{width:auto;height:190px;aspect-ratio:582/805;object-fit:contain;display:block}
 @media (max-width:760px){
   .hm-hero-art{flex:0 0 108px;width:108px}
   .hm-hero-art img,.hm-hero-art .hm-mascot-still{height:150px}
@@ -1618,10 +1618,10 @@ body.nav-lock{overflow:hidden}
 
 /* ---- pass 14: صورة العلمين في شاشة البداية (شفافة، ثابتة، متوسّطة) ---- */
 .gate-mascot{display:flex;justify-content:center;background:transparent}
-.gate-mascot .gate-mascot-still{width:172px;height:auto;aspect-ratio:758/760;object-fit:contain;display:block;margin:0 auto;
+.gate-mascot .gate-mascot-still{width:172px;height:auto;aspect-ratio:582/805;object-fit:contain;display:block;margin:0 auto;
   background:transparent;filter:drop-shadow(0 10px 18px rgba(81,69,216,.18))}
 @media (max-width:400px){.gate-mascot .gate-mascot-still{width:150px}}
-.lp-mascot img{width:120px;height:auto;aspect-ratio:758/760;object-fit:contain;display:block;margin:0 auto;background:transparent}
+.lp-mascot img{width:120px;height:auto;aspect-ratio:582/805;object-fit:contain;display:block;margin:0 auto;background:transparent}
 
 /* ---- pass 15: شاشة المفردات على نفس لغة الداشبورد (bolt) ---- */
 .vocab-controls{gap:8px;margin-bottom:16px}
@@ -1874,15 +1874,15 @@ body.nav-lock{overflow:hidden}
    الحجم واحد في كل الحالات: كل مقطع مصوّر بحجم مختلف في الإطار، فالتكبير
    في CSS يوحّد طول الجسم على نفس طول مقطع التحية. */
 .mc{position:relative;display:block;line-height:0}
-.mc-vid{position:absolute;inset:0;margin:auto;height:148%;width:auto;max-width:none;z-index:1;
+.mc-vid{position:absolute;inset:0;margin:auto;height:100%;width:auto;max-width:none;z-index:1;
   transform:translateY(var(--ty,0)) scale(var(--s,1));transform-origin:50% 50%;
   opacity:0;transition:opacity .12s linear;pointer-events:none}
 .mc-vid.on{opacity:1}
-.mc-vid.mc-blink{--s:.73}
+.mc-vid.mc-blink{--s:1}
 .mc-vid.mc-wave{--s:1}
-.mc-vid.mc-happy{--s:1.28;--ty:-3.5%}
-.mc-vid.mc-sad{--s:1.52;--ty:-11.6%}
-.mc-vid.mc-think{--s:1.53;--ty:-18.7%}
+.mc-vid.mc-happy{--s:1}
+.mc-vid.mc-sad{--s:1}
+.mc-vid.mc-think{--s:1}
 .mc-still{position:absolute;inset:0;margin:auto;height:100%;width:auto;max-width:none;object-fit:contain;display:block;pointer-events:none}
 .mc-still.off{opacity:0;transition:opacity .12s linear}
 /* الهيرو: نفس مكان الصورة وبنفس الصندوق */
@@ -1897,7 +1897,7 @@ body.nav-lock{overflow:hidden}
 .jm-checking-row{display:flex;align-items:center;gap:10px}
 .jm-checking-row .jm-vclip{flex:0 0 auto;width:44px;height:58px}
 
-/* شريحة 17: صور الكبش شفافة أصلاً — نشيل اللوحة الفاتحة اللي كانت مرسومة وراها في الأفاتار */
+/* شريحة 17: صور غزال الرنة شفافة أصلاً — نشيل اللوحة الفاتحة اللي كانت مرسومة وراها في الأفاتار */
 .avatar,.top-avatar,.avatar-big{background:transparent}
 .dark .avatar,.dark .top-avatar,.dark .avatar-big{background:transparent}
 

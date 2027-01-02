@@ -15,7 +15,7 @@ export type ClipName = 'blink' | 'wave' | 'happy' | 'sad' | 'think';
 
 const NAMES: ClipName[] = ['blink', 'wave', 'happy', 'sad', 'think'];
 const srcOf = (n: ClipName) => BASE + '/mascot/motion/' + n + '.webm';
-const STILL = BASE + '/mascot/hero-ram-wave.webp';
+const STILL = BASE + '/mascot/hero-reindeer-wave.webp';
 
 // واحد بس يلعب: أي مقطع جديد يوقف اللي قبله
 let live: HTMLVideoElement | null = null;

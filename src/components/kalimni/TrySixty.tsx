@@ -359,7 +359,7 @@ export function TrySixty({speak, onClose, onStart}: {speak: (t: string) => void;
 
         {step === 3 && (
           <section className="kt-body kt-result">
-            <img className="kt-mascot" src={BASE + '/mascot/hero-ram-wave.webp'} alt="" width={582} height={854} />
+            <img className="kt-mascot" src={BASE + '/mascot/hero-reindeer-wave.webp'} alt="" width={582} height={805} />
             <h1 className="kt-h1">{said ? 'قلتها بصوتك!' : 'جرّبتها!'}</h1>
             <p className="kt-lead">
               سمعت الجملة، فهمت معناها، وعرفت القالب اللي تبدّل فيه. هذي بالضبط طريقة كَلِّمْني: كل درس جملة جاهزة تسمعها وتقولها وتستعملها.

@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content", "podcast")
-MASCOT = os.path.join(ROOT, "public", "mascot", "hero-ram-alpha.webp")
+MASCOT = os.path.join(ROOT, "public", "mascot", "hero-reindeer-wave.webp")
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SIZE = 1200
 PURPLE = (81, 69, 216)

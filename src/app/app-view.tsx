@@ -42,6 +42,17 @@ const JomalTrack=dynamic(()=>import('../components/kalimni/JomalTrack').then(m=>
 const TrySixty=dynamic(()=>import('../components/kalimni/TrySixty').then(m=>m.TrySixty),{ssr:false});
 import './k-screens.css';
 import './redesign.css';
+import './screens-a.css';import './screens-b.css';import './screens-c.css';import './screens-d.css';
+import HomeScreen from '../components/kalimni/screens/HomeScreen';
+import PathScreen from '../components/kalimni/screens/PathScreen';
+import ListeningScreen from '../components/kalimni/screens/ListeningScreen';
+import ConversationScreen from '../components/kalimni/screens/ConversationScreen';
+import VocabScreen from '../components/kalimni/screens/VocabScreen';
+import PatternsScreen from '../components/kalimni/screens/PatternsScreen';
+import VideosScreen from '../components/kalimni/screens/VideosScreen';
+import VideoPlayerScreen from '../components/kalimni/screens/VideoPlayerScreen';
+import PlacementScreen from '../components/kalimni/screens/PlacementScreen';
+import AchievementsScreen from '../components/kalimni/screens/AchievementsScreen';
 import {PrepSection} from '../components/kalimni/PrepSection';
 import {react,playFeedback,soundOn,setSoundOn} from '../components/kalimni/feedback';
 import {MistakesNotebook} from '../components/kalimni/MistakesNotebook';
@@ -105,7 +116,7 @@ useEffect(()=>{setMounted(true);installLinkHandler();if(isNative())refreshOfflin
 if(!isNative()&&smartReminderDue()){(async()=>{let ok=false;try{ok=await showWebNotification(SMART_TEXT.title,SMART_TEXT.body)}catch{}markSmartShown();if(!ok)setComeback(true)})()}
 reportActivity();const onVis=()=>{if(isNative()&&document.visibilityState==='visible'){refreshOffline();reportActivity()}};
 document.addEventListener('visibilitychange',onVis);window.addEventListener('focus',onVis);const un=subscribeOffline(()=>setOfflineTick(t=>t+1));return()=>{document.removeEventListener('visibilitychange',onVis);window.removeEventListener('focus',onVis);un()}},[]);const [prep,setPrep]=useState<{audio:boolean;started:boolean;pct:number}|null>(null);useEffect(()=>{if(!isNative())return;let alive=true;try{const n:any=(window as any).KalimniNative;n&&n.log&&n.log('boot step: app mounted')}catch{}const first=mediaPrep();audioPrepDone=first.audio;setPrep({audio:first.audio,started:first.started,pct:first.pct});requestAnimationFrame(()=>requestAnimationFrame(()=>{try{notifyUiReady()}catch{}try{const n:any=(window as any).KalimniNative;n&&n.log&&n.log('boot ok')}catch{}// the audio unpacks on its own 2s after the first frame: off the boot path, ready before it is needed
-setTimeout(()=>{try{ensureAudio();const n:any=(window as any).KalimniNative;n&&n.log&&n.log('audio unpack scheduled')}catch{}},2000);}));const t=setInterval(()=>{const st=mediaPrep();audioPrepDone=st.audio;if(!alive)return;setPrep({audio:st.audio,started:st.started,pct:st.pct});if(st.audio)clearInterval(t)},500);return()=>{alive=false;clearInterval(t)}},[]);const [tab,setTab]=useState('dashboard'),[xp,setXp]=useState(0),[streak,setStreak]=useState(0),[done,setDone]=useState<string[]>([]),[modal,setModal]=useState(''),[dark,setDark]=useState(false),[wordIndex,setWordIndex]=useState(0),[vocabLevel,setVocabLevel]=useState(''),[certName,setCertName]=useState(''),[openLevels,setOpenLevels]=useState<string[]>([]),[sitDone,setSitDone]=useState<string[]>([]),[sitXp,setSitXp]=useState<string[]>([]),[hw,setHw]=useState<Record<string,{score:number;passed:boolean;attempts:number;remPassed?:boolean;remAttempts?:number}>>({}),[lastLesson,setLastLesson]=useState(''),[flipped,setFlipped]=useState(false),[quiz,setQuiz]=useState(0),[quizAnswer,setQuizAnswer]=useState(''),[name,setName]=useState('صديقي'),[onboard,setOnboard]=useState(false),[mobileOpen,setMobileOpen]=useState(false),[level,setLevel]=useState<LevelId|null>(null),[levelAt,setLevelAt]=useState(0),[placementAt,setPlacementAt]=useState(0),[placementScore,setPlacementScore]=useState(0),[placementFinished,setPlacementFinished]=useState(false),[placementAnswer,setPlacementAnswer]=useState<number|null>(null),[placementLocked,setPlacementLocked]=useState(false),[selectedLevel,setSelectedLevel]=useState<LevelId>('A0'),[reviewDue,setReviewDue]=useState<Record<string,number>>({}),[dailyMin,setDailyMin]=useState(0),[lastDay,setLastDay]=useState(''),[today,setToday]=useState(''),[toast,setToast]=useState(''),[awarded,setAwarded]=useState(true),[placementList,setPlacementList]=useState<number[]>(placementQuestions.map((_,i)=>i)),[placementPer,setPlacementPer]=useState<number[]>([0,0,0,0,0,0]),[placementIndex,setPlacementIndex]=useState(0),[goalMin,setGoalMin]=useState(20),[goalAlt,setGoalAlt]=useState(0),[goalAltDay,setGoalAltDay]=useState(''),[weekLog,setWeekLog]=useState<Record<string,{l:number;w:number;m:number}>>({}),[nameGate,setNameGate]=useState(false),[gateName,setGateName]=useState(''),[levelDone,setLevelDone]=useState<string[]>([]),[learned,setLearned]=useState<string[]>([]),[listenDone,setListenDone]=useState<string[]>([]),[dailyDay,setDailyDay]=useState(''),[dataTick,setDataTick]=useState(0),[reminderOn,setReminderOn]=useState(false),[reminderTime,setReminderTime]=useState(''),[comeback,setComeback]=useState(false),[gateStep,setGateStep]=useState(0),[account,setAccount]=useState<{type:string;email?:string;pw?:string;uid?:string;verified?:boolean;skipped?:boolean}|null>(null),[syncInfo,setSyncInfo]=useState<{state:string;at:number|null}>({state:'off',at:null}),[verifyNote,setVerifyNote]=useState(''),[avatar,setAvatar]=useState(''),[signupOpen,setSignupOpen]=useState(false),[signupMode,setSignupMode]=useState<'choose'|'email'|'signin'|'verify'>('choose'),[signupEmail,setSignupEmail]=useState(''),[signupPass,setSignupPass]=useState(''),[signupErr,setSignupErr]=useState(''),[introDone,setIntroDone]=useState(false),[levelPrompt,setLevelPrompt]=useState(false),[signupBusy,setSignupBusy]=useState(false),[pkey,setPkey]=useState<number[]|null>(null);
+setTimeout(()=>{try{ensureAudio();const n:any=(window as any).KalimniNative;n&&n.log&&n.log('audio unpack scheduled')}catch{}},2000);}));const t=setInterval(()=>{const st=mediaPrep();audioPrepDone=st.audio;if(!alive)return;setPrep({audio:st.audio,started:st.started,pct:st.pct});if(st.audio)clearInterval(t)},500);return()=>{alive=false;clearInterval(t)}},[]);const [knSeries,setKnSeries]=useState<any[]>([]),[knVideo,setKnVideo]=useState<any>(null);useEffect(()=>{let live=true;import('./videos').then(m=>{if(live)setKnSeries(m.videoSeries||[])}).catch(()=>{});return()=>{live=false}},[]);const [tab,setTab]=useState('dashboard'),[xp,setXp]=useState(0),[streak,setStreak]=useState(0),[done,setDone]=useState<string[]>([]),[modal,setModal]=useState(''),[dark,setDark]=useState(false),[wordIndex,setWordIndex]=useState(0),[vocabLevel,setVocabLevel]=useState(''),[certName,setCertName]=useState(''),[openLevels,setOpenLevels]=useState<string[]>([]),[sitDone,setSitDone]=useState<string[]>([]),[sitXp,setSitXp]=useState<string[]>([]),[hw,setHw]=useState<Record<string,{score:number;passed:boolean;attempts:number;remPassed?:boolean;remAttempts?:number}>>({}),[lastLesson,setLastLesson]=useState(''),[flipped,setFlipped]=useState(false),[quiz,setQuiz]=useState(0),[quizAnswer,setQuizAnswer]=useState(''),[name,setName]=useState('صديقي'),[onboard,setOnboard]=useState(false),[mobileOpen,setMobileOpen]=useState(false),[level,setLevel]=useState<LevelId|null>(null),[levelAt,setLevelAt]=useState(0),[placementAt,setPlacementAt]=useState(0),[placementScore,setPlacementScore]=useState(0),[placementFinished,setPlacementFinished]=useState(false),[placementAnswer,setPlacementAnswer]=useState<number|null>(null),[placementLocked,setPlacementLocked]=useState(false),[selectedLevel,setSelectedLevel]=useState<LevelId>('A0'),[reviewDue,setReviewDue]=useState<Record<string,number>>({}),[dailyMin,setDailyMin]=useState(0),[lastDay,setLastDay]=useState(''),[today,setToday]=useState(''),[toast,setToast]=useState(''),[awarded,setAwarded]=useState(true),[placementList,setPlacementList]=useState<number[]>(placementQuestions.map((_,i)=>i)),[placementPer,setPlacementPer]=useState<number[]>([0,0,0,0,0,0]),[placementIndex,setPlacementIndex]=useState(0),[goalMin,setGoalMin]=useState(20),[goalAlt,setGoalAlt]=useState(0),[goalAltDay,setGoalAltDay]=useState(''),[weekLog,setWeekLog]=useState<Record<string,{l:number;w:number;m:number}>>({}),[nameGate,setNameGate]=useState(false),[gateName,setGateName]=useState(''),[levelDone,setLevelDone]=useState<string[]>([]),[learned,setLearned]=useState<string[]>([]),[listenDone,setListenDone]=useState<string[]>([]),[dailyDay,setDailyDay]=useState(''),[dataTick,setDataTick]=useState(0),[reminderOn,setReminderOn]=useState(false),[reminderTime,setReminderTime]=useState(''),[comeback,setComeback]=useState(false),[gateStep,setGateStep]=useState(0),[account,setAccount]=useState<{type:string;email?:string;pw?:string;uid?:string;verified?:boolean;skipped?:boolean}|null>(null),[syncInfo,setSyncInfo]=useState<{state:string;at:number|null}>({state:'off',at:null}),[verifyNote,setVerifyNote]=useState(''),[avatar,setAvatar]=useState(''),[signupOpen,setSignupOpen]=useState(false),[signupMode,setSignupMode]=useState<'choose'|'email'|'signin'|'verify'>('choose'),[signupEmail,setSignupEmail]=useState(''),[signupPass,setSignupPass]=useState(''),[signupErr,setSignupErr]=useState(''),[introDone,setIntroDone]=useState(false),[levelPrompt,setLevelPrompt]=useState(false),[signupBusy,setSignupBusy]=useState(false),[pkey,setPkey]=useState<number[]|null>(null);
 const [pdfOpen,setPdfOpen]=useState<{url:string;title:string}|null>(null);
 const [podFocus,setPodFocus]=useState('');
 const [heroArtFailed,setHeroArtFailed]=useState(false);
@@ -330,342 +341,22 @@ const sendVerifyEmail=async()=>{setVerifyNote('');try{const fb=await getFirebase
 const checkVerified=async()=>{setVerifyNote('');try{const fb=await getFirebase();const u=fb.auth().currentUser;if(!u){setVerifyNote('ما لقيناش حساب مفتوح — ارجع وسجّل من جديد.');return}await u.reload();if(u.emailVerified){setAccount({type:'email',email:u.email||'',uid:u.uid,verified:true});setSignupOpen(false);setSignupMode('choose');setToast('اتأكد إيميلك — تقدّمك توا يتحفظ في حسابك');try{beginSync(u.uid)}catch{}}else{setVerifyNote('الإيميل بعدو مش مؤكد — افتح الرابط اللي بعثناه وجرّب توا.')}}catch(e:any){setVerifyNote(authMsg(e))}};
 const signOutNow=async()=>{try{const fb=await getFirebase();try{syncRef.current&&syncRef.current.stop()}catch{}syncRef.current=null;await fb.auth().signOut()}catch{}setSyncInfo({state:'off',at:null});setAccount({type:'guest'});setSignupOpen(false);setSignupMode('choose');setVerifyNote('');setToast('خرجت من الحساب — تقدّمك باقي في هذا الجهاز')};
 const finishSignup=(acc:{type:string;email?:string;pw?:string})=>{setAccount(acc);setSignupOpen(false);setSignupMode('choose');setSignupErr('');setSignupPass('');if(!introDone)setLevelPrompt(true)};
-const content=()=>{if(tab==='placement')return <><Heading title={placementFinished?'نتيجة تحديد المستوى':'اختبار تحديد المستوى'} subtitle={placementFinished?'هدا مستواك حسب إجاباتك — اتحفظ في حسابك. تقدر تبدأ من مستوى أقل لو تبي تراجع.':''+arNum(placementQuestions.length)+' سؤالاً من السهل للصعب. جاوب على اللي تعرفه باش نحدد بداية مناسبة.'}/>{placementFinished?<div className="placement-result"><span className="tag tag-ok"><Check size={12}/> تم تحديد مستواك</span><div className="result-level">{levels[placementIndex].id}</div><h2>مستواك: {levels[placementIndex].id} — {levels[placementIndex].name}</h2><p>إجابات صحيحة: {arNum(placementScore)} من {arNum(placementQuestions.length)} · {levels.map((lv,i)=>lv.id+' '+arNum(placementPer[i])+'/'+arNum(placementTotal[i])).join(' · ')}</p><p className="muted">المستوى اتحفظ في حسابك، والرئيسية والمفردات والفيديوهات صاروا يعرضوا محتوى {levels[placementIndex].id}. تقدر تختار تبدأ من الأول، وتبدّل مستواك وقت ما تحب من «حسابي».</p><div className="result-actions"><button className="primary-btn" onClick={()=>{setTab('learn')}}>يلا نبدأ من {levels[placementIndex].id} <ArrowLeft size={16}/></button><button className="text-button result-alt" onClick={()=>{chooseLevel(levels[0].id);setTab('learn');setToast('مستواك: '+levels[0].id+' — بنبدأ من الأول')}}>أفضّل أبدأ من {levels[0].id} (من الأول)</button></div><button className="text-button" onClick={startPlacement}>عاود الاختبار</button></div>:<><div className="placement-count">السؤال {arNum(placementAt+1)} من {arNum(placementQuestions.length)}<div className="mini-progress"><i style={{width:`${(placementAt+1)/placementQuestions.length*100}%`}}/></div></div><div className="quiz-card placement-card"><span className="tag">{curQ.skill} · {levels[Math.min(curQ.level,levels.length-1)].id}</span><h2 dir="ltr">{curQ.q}</h2>{(()=>{const ord=perm(curQ.opts.length,'pl|'+placementAt+'|'+curQ.q);return ord.map(real=><button key={real} disabled={placementLocked} className={'answer-option '+(placementLocked?(real===curCorrect?'correct':(placementAnswer===real?'wrong':'')):(placementAnswer===real?'picked':''))} onClick={()=>{if(!placementLocked)setPlacementAnswer(real)}} dir="auto">{curQ.opts[real]}</button>)})()}<button className="primary-btn full" disabled={placementAnswer===null} onClick={()=>{if(!placementLocked){setPlacementLocked(true);return}answerPlacement()}}>{placementLocked?'التالي':'تأكيد الإجابة'} <ArrowLeft size={16}/></button></div></>}</>;
+const content=()=>{if(tab==='placement')return <PlacementScreen questions={placementList.map(i=>({...placementQuestions[i],correct:pkey?pkey[i]:0}))} onFinish={(lv:string,sc:number)=>{chooseLevel(lv as LevelId);setPlacementScore(sc);setPlacementFinished(true);setIntroDone(true)}} onStart={(lv:string)=>{chooseLevel(lv as LevelId);setTab('learn')}}/>;
 if(tab==='jomal')return <JomalTrack speak={speak} onAward={()=>{setXp(v=>v+5);markActive();recordMissionProgress('complete-lesson')}}/>;
-if(tab==='learn')return <div className="rd-lessons"><div className="rd-main">
-<div className="k-head"><h1>مسار التعلّم</h1><p>ستة مستويات واضحة — كل درس يفتح بعد ما تكمّل اللي قبله.</p></div>
-<div className="rd-headstats">
-  <div className="rd-headstat"><span className="ic"><Flame size={22}/></span><span><b>{arNum(shownStreak)}</b><small>يوم سلسلة</small></span></div>
-  <div className="rd-headstat"><span className="ic"><Zap size={22}/></span><span><b>{arNum(xp)} XP</b><small>نقاطك</small></span></div>
-  <div className="rd-headstat"><span className="ic"><Target size={22}/></span><span><b>{level||'—'}</b><small>مستواك الحالي</small></span></div>
-</div>
-{(()=>{const totalLessons=levels.reduce((a,l)=>a+l.lessons.length,0);
-  const hwPassed=Object.values(hw).filter((h:any)=>h&&(h.passed||h.remPassed)).length;
-  const rows:[string,string,string,number][]=[
-    ['د','الدروس','دروس كملتها من المسار',Math.round(done.length/Math.max(1,totalLessons)*100)],
-    ['س','الاستماع','تمارين استماع منجزة',Math.round(listenDone.length/Math.max(1,listeningItems.length)*100)],
-    ['ح','المحادثة','حوارات ومواقف',Math.round(sitDone.length/Math.max(1,dialogueScenarios.length)*100)],
-    ['ك','المفردات','كلمات تعلمتها',Math.round(learned.filter((x:string)=>!x.startsWith('p:')).length/Math.max(1,vocabWords.length)*100)],
-    ['ن','الأنماط','أنماط جاهزة للكلام',Math.round(learned.filter((x:string)=>x.startsWith('p:')).length/Math.max(1,patterns.length)*100)],
-    ['و','الواجب','واجبات ناجحة',Math.round(hwPassed/Math.max(1,totalLessons)*100)],
-  ];
-  return <section className="rd-panel"><h2>تقدّمي</h2><p>نسب حقيقية من نشاطك، تتحدث مع كل درس تكمله.</p>
-    {rows.map(([tile,title,sub,pct])=><div className="rd-skill" key={title}>
-      <span className="tile">{tile}</span>
-      <span className="tx"><b>{title}</b><small>{sub}</small></span>
-      <span className="bar"><i style={{width:Math.min(100,Math.max(0,pct))+'%'}}/></span>
-      <span className="pct">{arNum(Math.min(100,Math.max(0,pct)))}%</span>
-    </div>)}
-  </section>})()}
-<section className="rd-panel"><h2>استكشف الدروس</h2><p>مستويات المسار — اختار وكمّل من وين وقفت.</p>
-  <div className="rd-explore">
-  {levels.slice(0,4).map(lv=><button key={lv.id} className="rd-card" onClick={()=>{chooseLevel(lv.id);setTimeout(()=>document.getElementById('lvl-'+lv.id)?.scrollIntoView({behavior:'smooth',block:'start'}),80)}}>
-    <img src={BASE+'/lessons/'+(lessonIdByTitle[lv.lessons[0]?.title]||'')+'.webp'} alt="" loading="lazy"/>
-    <b>{lv.id} · {lv.name}</b><span>{lv.goal}</span>
-    <span className="meta">{lv.id} · {arNum(lv.lessons.length)} درس · كملت {arNum(lv.lessons.filter(x=>done.includes(x.title)).length)}</span>
-  </button>)}
-  </div>
-</section>
-
-<button className="k-jomal-banner" onClick={()=>setTab('jomal')}>
-  <span className="k-jomal-icon"><Languages size={18}/></span>
-  <span className="k-jomal-copy"><b>مسار الجمل — المنهج الجديد</b><small>قسم داخل مسار التعلّم · 30 جملة جاهزة في مستوى A0: تسمعها، تقولها، ونحكموا على نطقك.</small></span>
-  <ArrowLeft size={16}/>
-</button>
-
-<div className="k-intro">
-  <b>بدايتك المقترحة: {level??'مستواك ما تحددش توا.'}</b>
-  <div className="k-intro-links">
-    <button onClick={()=>setTab('placement')}>تغيّر مستواك بالاختبار <ArrowLeft size={13}/></button>
-    <button onClick={()=>setTab('videos')}>فيديوهات المستوى <ArrowLeft size={13}/></button>
-  </div>
-</div>
-
-{levels.map((lv,li)=>{
-  const startIndex=level?levels.findIndex(x=>x.id===level):0;
-  const review=li<startIndex;
-  const eligible=li>=startIndex;
-  const hwOK=(t:string)=>!!(hw[t]&&(hw[t].passed||hw[t].remPassed));
-  const priorCompleted=levels.slice(startIndex,li).every(prev=>prev.lessons.every(x=>done.includes(x.title)&&hwOK(x.title)));
-  const levelLessons=lv.lessons;
-  const freeLevel=openLevels.includes(lv.id);
-  const completed=levelLessons.filter(x=>done.includes(x.title)).length;
-  const allDone=completed===levelLessons.length;
-  const levelComplete=allDone&&levelLessons.every(x=>hwOK(x.title));
-  const pct=Math.round(completed/levelLessons.length*100);
-  return <section className="k-lvl" key={lv.id} id={'lvl-'+lv.id}>
-    <div className="k-lvl-top">
-      <span className="k-lvl-dot">{lv.id}</span>
-      <div className="k-lvl-name"><b>{lv.name}</b><p>{lv.goal}</p></div>
-      <span className="k-lvl-pct">{arNum(pct)}%</span>
-    </div>
-    <div className="k-lvl-bar"><i style={{width:pct+'%'}}/></div>
-    <div className="k-lvl-chips">
-      {li===startIndex&&<span className="k-chip mine">مستواك الحالي</span>}
-      {review&&<span className="k-chip review">مراجعة — تعرفه</span>}
-      {levelComplete&&<span className="k-chip done">مكتمل ✓</span>}
-      {!levelComplete&&allDone&&<span className="k-chip pending">باقي الواجب</span>}
-      {!freeLevel&&<button className="k-lvl-open" onClick={()=>setModal('openlevel:'+lv.id)}>شوف كل الدروس</button>}
-    </div>
-    <div className="k-lessons">
-      {levelLessons.map((l,idx)=>{
-        const prevL=levelLessons[idx-1];
-        const prevHw=prevL?hw[prevL.title]:undefined;
-        const prevOK=idx===0||(done.includes(prevL?.title)&&(!!prevHw?.passed||!!prevHw?.remPassed));
-        const unlocked=freeLevel||review||(priorCompleted&&prevOK);
-        const pdfHref=IS_APP?(BASE+'/pdfviewer/index.html?f=')+encodeURIComponent(mediaUrl('pdf',(lessonIdByTitle[l.title]||'')+'.pdf'))+'&t='+encodeURIComponent(l.title):BASE+'/pdf/'+(lessonIdByTitle[l.title]||'')+'.pdf';
-        const hwDone=!!(hw[l.title]?.passed||hw[l.title]?.remPassed);
-        return <div key={l.title}>
-          <button className={'k-lrow'+(done.includes(l.title)?' done':'')+(unlocked?'':' locked')}
-            aria-disabled={!unlocked}
-            onClick={()=>{if(!unlocked){setToast('المستوى هذا مسكّر توه — كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح');return}setModal('lesson:'+l.title)}}>
-            <span className="k-lrow-idx">{done.includes(l.title)?<Check size={15}/>:String(idx+1).padStart(2,'0')}</span>
-            <span className="k-lrow-thumb"><img src={BASE+'/lessons/'+(lessonIdByTitle[l.title]||'')+'.webp'} alt="" width={1200} height={675} loading="lazy" decoding="async"/></span>
-            <span className="k-lrow-txt"><b>{l.title}</b><small>{l.topic}</small></span>
-            <span className="k-lrow-meta">{arNum(l.minutes)} د</span>
-            {!unlocked?<Lock size={14} className="lock"/>:<ChevronLeft size={15}/>}
-          </button>
-          {unlocked&&<div className="k-lrow-tools" style={{marginInlineStart:42,marginBottom:6}}>
-            <a className={'k-tool'+(offlinePdfIds.includes('pdf:'+(lessonIdByTitle[l.title]||''))?' done':'')}
-              href={pdfHref} {...(IS_APP?{}:{download:true})} title="درس PDF"
-              onClick={e=>{e.stopPropagation();guardDownload(e,pdfHref)}}>
-              {offlinePdfIds.includes('pdf:'+(lessonIdByTitle[l.title]||''))?<Check size={12}/>:<FileText size={12}/>} PDF
-            </a>
-            <button className={'k-tool'+(hwDone?' done':'')} title="واجب الدرس"
-              onClick={e=>{e.stopPropagation();setModal('homework:'+l.title)}}>
-              {hwDone?<Check size={12}/>:<Star size={12}/>} الواجب
-            </button>
-          </div>}
-        </div>;
-      })}
-    </div>
-    {li<levels.length-1&&<div className="k-unlock"><Lock size={13}/><span>{freeLevel?'كل دروس المستوى مفتوحة للتجربة':!eligible?'مراجعة اختيارية — مهارات هذا المستوى سبق اختبارها':levelComplete?'المستوى مكتمل — تقدر تراجع أي درس':allDone?'باقي واجبات الدروس — النجاح في واجب كل درس يفتح المستوى الجاي':priorCompleted?'كمّل الدروس واختبر مستواك باش ينفتح المستوى الجاي':'كمّل دروس المستوى اللي قبله وحدة وحدة وينفتح'}</span></div>}
-  </section>;
-})}
-</div>
-<aside className="rd-practice">
-  <h2>تدريب اليوم</h2>
-  <div className="rd-mascot"><MascotHero state={mascotMoment?mascotMoment.state:undefined}/></div>
-  {(()=>{const pat=patterns.length?patterns[Math.floor(Date.now()/864e5)%patterns.length]:null;
-    const sentence=pat?pat.en:'I am learning English every day.';
-    const meaning=pat?pat.ar:'نتعلم في الإنجليزي كل يوم.';
-    return <>
-      <div className="rd-sentence"><b>{sentence}</b><small>{meaning}</small>
-        <div style={{marginTop:10}}><button className="text-button" onClick={()=>speak(sentence)}><Volume2 size={15}/> اسمعها</button></div>
-      </div>
-      {rdFeed?<div className={'rd-feed '+(rdFeed==='ok'?'ok':'no')}>{rdFeed==='ok'?'صح! كتبتها زي ما هي، يعطيك الصحة.':'قريب! راجع الجملة وعاود اكتبها.'}</div>:null}
-      <div className="rd-bottom">
-        <input dir="ltr" lang="en" value={rdPractice} onChange={e=>setRdPractice(e.target.value)}
-          placeholder="اكتب الجملة بالإنجليزي هنا"
-          onKeyDown={e=>{if(e.key==='Enter'&&rdPractice.trim()){const ok=rdPractice.trim().toLowerCase().replace(/[.!?]+$/,'')===sentence.toLowerCase().replace(/[.!?]+$/,'');setRdFeed(ok?'ok':'no');react(ok?'correct':'wrong')}}}/>
-        <button className="primary-btn full" disabled={!rdPractice.trim()}
-          onClick={()=>{const ok=rdPractice.trim().toLowerCase().replace(/[.!?]+$/,'')===sentence.toLowerCase().replace(/[.!?]+$/,'');setRdFeed(ok?'ok':'no');react(ok?'correct':'wrong')}}>تحقق</button>
-      </div>
-    </>})()}
-</aside>
-</div>;
+if(tab==='learn')return <PathScreen levels={levels} level={level||'A0'} done={done} xp={xp} streak={shownStreak} hwDone={Object.keys(hw).filter(t=>hw[t]&&hw[t].passed)} onSelectLevel={(id:string)=>chooseLevel(id as LevelId)} onOpenLesson={(t:string)=>setModal('lesson:'+t)} onTab={(v:string)=>{if(v==='prep')setTab('prep');else if(v==='review')setModal('review');else setTab(v)}}/>;
 if(tab==='prep')return <PrepSection speak={speak} onAward={()=>{setXp(v=>v+10);markActive()}}/>;
-if(tab==='patterns')return <PatternsSection speak={speak} level={level} onSeen={(en:string,q:number)=>{scheduleItem('p',en,patterns.find(x=>x.en===en)?.ar||'',q);if(q>=2){if(!learned.includes('p:'+en))setLearned([...learned,'p:'+en]);setXp(v=>v+3);markActive()}}}/>;
-if(tab==='vocabulary'){
-  if(!dataLoaded)return <>
-    <div className="k-head"><h1>مفرداتك</h1><p>كلمات مفيدة تستعملها في حياتك كل يوم.</p></div>
-    <div className="k-skel"/><div className="k-skel" style={{height:220}}/>
-  </>;
-  return <>
-  <div className="k-head"><h1>مفرداتك</h1><p>كلمات مفيدة تستعملها في حياتك كل يوم.</p></div>
-
-  <div className="k-chips">
-    <button className={vocabLevel===''?'active':''} {...kbAct(()=>{setVocabLevel('');setWordIndex(0);setFlipped(false)})}>الكل <b>{arNum(words.length)}</b></button>
-    {levels.map(l=>l.id).filter(lv=>words.some(w=>w.level===lv)).map(lv=>
-      <button key={lv} className={vocabLevel===lv?'active':''} {...kbAct(()=>{setVocabLevel(lv);setWordIndex(0);setFlipped(false)})}>
-        {lv} <b>{arNum(words.filter(w=>w.level===lv).length)}</b>
-      </button>)}
-  </div>
-
-  <div className="k-flash" {...kbAct(()=>setFlipped(!flipped))}>
-    <div className="k-flash-top"><span>{current.category}</span><span dir="ltr">{arNum(wordIndex+1)} / {arNum(vocabList.length)}</span></div>
-    <div className="k-flash-word">{flipped?current.ar:current.en}</div>
-    {flipped&&<><p className="k-flash-ex">{current.example}</p><p className="k-flash-ar">{current.exAr}</p></>}
-    <div className="k-flash-hint">{flipped?'اضغط باش ترجع للكلمة':'اضغط للكشف عن المعنى'}</div>
-    <button className="k-audio" onClick={e=>{e.stopPropagation();speak(current.en)}}><Volume2 size={16}/> اسمع النطق</button>
-  </div>
-
-  <div className="k-review-row">
-    <button onClick={()=>scheduleReview(1)}>صعبة · بكرة</button>
-    <button onClick={()=>scheduleReview(2)}>عرفتها · 3 أيام</button>
-    <button onClick={()=>scheduleReview(3)}>سهلة · أسبوع</button>
-  </div>
-
-  <div className="k-note">💡 <span>راجع الكلمات من وقت لوقت باش تثبت في ذاكرتك.</span></div>
-  </>;
-}
-if(tab==='listening')return <ListeningSection speak={speak} addXP={(id:number)=>{const k=String(id);if(listenDone.includes(k))return;setListenDone([...listenDone,k]);setXp(v=>v+5);markActive();recordMissionProgress('listening-exercises');bumpWeek('m',2)}}/>;
-if(tab==='videos')return <VideosSection level={level} levelOpen={levelOpen} onLocked={()=>setToast(LOCKED_LEVEL_MSG)}/>;
+if(tab==='patterns')return <PatternsScreen patterns={patterns} speak={speak} onAnswer={(ok:boolean)=>react(ok?'correct':'wrong')}/>;
+if(tab==='vocabulary')return <VocabScreen words={words} speak={speak} onAnswer={(ok:boolean)=>react(ok?'correct':'wrong')}/>;
+if(tab==='listening')return <ListeningScreen items={listeningItems.map(([lv,en,ar])=>({level:lv,en,ar}))} speak={speak} onConversation={()=>setTab('dialogues')} onAnswer={(ok:boolean)=>react(ok?'correct':'wrong')}/>;
+if(tab==='videos')return knVideo?<VideoPlayerScreen series={knVideo.series} item={knVideo.item} onBack={()=>setKnVideo(null)}/>:<VideosScreen series={knSeries} onOpenVideo={(si:number,ii:number,item:any,series:any)=>setKnVideo({series,item})}/>;
 if(tab==='podcasts')return <PodcastsSection level={level} focus={podFocus} levelOpen={levelOpen} onLocked={()=>setToast(LOCKED_LEVEL_MSG)}/>;
 if(tab==='tongue')return <TongueChallenge/>;
-if(tab==='dialogues')return <><Heading title="مواقف من الحياة" subtitle={arNum(dialogueScenarios.length)+" حوار قصير، واحد لكل درس — و"+arNum(facts.situations)+" موقف من الحياة اليومية في قسم المواقف، كل موقف فيه ٦ كلمات و٥ جُمل وحوار ونصيحة ليبية."}/><div className="scenario-grid">{dialogueScenarios.map(([title,lvl,desc],i)=><button className="scenario" key={title} onClick={()=>setModal('dialogue:'+title)}><span className="scenario-icon">{scenarioIconNode(i)}</span><span className="tag">{lvl}</span><b>{title}</b><small>{desc}</small><span className="scenario-bar"><i style={{width:'0%'}}/></span><span className="scenario-foot"><span className="scenario-lvl">Lvl {lvl}</span><span className="scenario-play">ابدأ <Play size={11} fill="currentColor"/></span></span></button>)}</div></>;
+if(tab==='dialogues')return <ConversationScreen items={dialogueScenarios.map(([title,lvl])=>({title,level:lvl,lines:(dialogueAr[title]||[]).map(ar=>({en:'',ar}))}))} speak={speak} onAnswer={(ok:boolean)=>react(ok?'correct':'wrong')}/>;
 if(tab==='aitools')return <AiTools speak={speak} onToast={setToast} onXp={(n:number)=>setXp(v=>v+n)} level={level} sitDone={sitDone} sitXp={sitXp} onToggleSituation={(id:string)=>{const has=sitDone.includes(id);if(has){setSitDone(sitDone.filter(x=>x!==id));setToast('شلنا العلامة — تقدر ترجع تعلّمه كمخلص وقت ما تحب.');return}setSitDone([...sitDone,id]);if(!sitXp.includes(id)){setSitXp([...sitXp,id]);setXp(v=>v+15);setToast('تعلّم كمخلص ✓ و15 XP')}else setToast('تعلّم كمخلص ✓')}} onOpenLesson={(t:string)=>{const lv=levels.find(l=>l.lessons.some(x=>x.title===t));if(!lv){setToast('الدرس «'+t+'» مش في النسخة اللي عندك.');return}setModal('lesson:'+t)}}/>;
-if(tab==='achievements')return <>
-<div className="k-head"><h1>إنجازاتك</h1><p>كل خطوة صغيرة تستاهل الاحتفال.</p></div>
-<button className="text-button" style={{marginBottom:14}} onClick={()=>setModal('mistakes')}>دفتر الأخطاء ←</button>
+if(tab==='achievements')return <AchievementsScreen xp={xp} streak={shownStreak} doneCount={done.length} totalLessons={levels.reduce((a,l)=>a+l.lessons.length,0)} rewards={levels.map(lv=>({id:lv.id,title:'شهادة '+lv.id,earned:levelDone.includes(lv.id),onRedeem:()=>setModal('cert:'+lv.id)}))} onRedeem={(r:any)=>{if(r&&r.id)setModal('cert:'+r.id)}} onNavigate={(v:string)=>{if(v==='mistakes')setModal('mistakes');else setTab(v)}}/>;
+return <HomeScreen name={name} streak={shownStreak} xp={xp} level={level||'A0'} levels={levels} totalLessons={levels.reduce((a,l)=>a+l.lessons.length,0)} done={done} todayLesson={(()=>{for(const lv of levels){for(const ls of lv.lessons){if(!done.includes(ls.title))return{title:ls.title,desc:ls.topic}}}return null})()} speak={speak} onOpenLesson={(t:string)=>setModal('lesson:'+t)} onTab={(v:string)=>{const m:Record<string,string>={path:'learn',achieve:'achievements',account:'dashboard'};if(v==='account')setModal('profile');else setTab(m[v]||v)}}/>;
+};
 
-<div className="k-ach-stats">
-  <div className="k-ach-stat">
-    <span className="tile"><Zap size={17}/></span>
-    <div><b>{arNum(xp)} XP</b><small>مجموع النقاط</small></div>
-  </div>
-  <div className="k-ach-stat">
-    <span className="tile"><Flame size={17}/></span>
-    <div><b>{arNum(shownStreak)} {daysLabel(shownStreak)}</b><small>سلسلة متواصلة</small></div>
-  </div>
-</div>
-
-<h2 className="k-section-title">الشارات</h2>
-<div className="k-badges-grid">
-  {[[<Sparkles size={18}/>,'أول خطوة','كمّل أول درس',done.length>0],
-    [<BookOpen size={18}/>,'جامع الكلمات','تعلّم 100 كلمة',learned.length>=100],
-    [<Flame size={18}/>,'أسبوع قوي','تعلّم 7 أيام متتالية',streak>=7],
-    [<Headphones size={18}/>,'أذن ذهبية','كمّل 10 تمارين استماع',listenDone.length>=10],
-    [<Mic size={18}/>,'متكلّم المواقف','خلّص 10 مواقف',(readLegacy().sitDone||[]).length>=10],
-    [<Target size={18}/>,'صيّاد المواقف','خلّص 25 موقف',(readLegacy().sitDone||[]).length>=25]
-  ].map(([i,t,d,ok])=>
-    <div className={'k-badge-card '+(ok?'earned':'')} key={String(t)}>
-      <span>{i}</span><b>{t}</b><small>{d}</small>
-    </div>)}
-</div>
-
-<h2 className="k-section-title">شارات المستويات <span className="muted" style={{fontSize:11,fontWeight:400}}>{arNum(levelDone.length)} من {arNum(levels.length)}</span></h2>
-<div className="k-lvl-badges">
-  {levels.map(lv=>{
-    const st=levelStatus(lv.id);
-    const earned=levelDone.includes(lv.id)||!!(st&&st.eligible);
-    const pending=!!(st&&st.allLessons&&!st.eligible&&!earned);
-    return <button key={lv.id} className={'k-lvl-badge '+(earned?'earned':'')}
-      onClick={()=>{if(earned)setModal('cert:'+lv.id)}} disabled={!earned}>
-      <span className="k-lvl-art"><img src={BASE+'/badges/'+lv.id.toLowerCase()+'.webp'} alt="" width={34} height={64} loading="lazy"/></span><b>{lv.id}</b>
-      <small>{earned?'شهادة':(pending?'باقي الواجبات':'مازال')}</small>
-    </button>;
-  })}
-</div>
-<p className="muted" style={{fontSize:11,marginTop:12,lineHeight:1.7}}>كل مستوى تكمّله يفتح شارته وشهادته باسمك.</p>
-</>;
-return <>
-{!mounted?<div className="hm-loading" role="status" aria-live="polite"><MascotHero state="think" className="hm-loading-mascot"/><span className="hm-spinner" aria-hidden="true"/><b>قاعدين نحمّلوا لوحتك…</b><small>ثانية وحدة وكل حاجة تظهر.</small></div>:<>
-{/* ---------- شريط علوي (ديسكتوب فقط) ---------- */}
-<div className="k-top">
-  <button className="k-burger" onClick={()=>setMobileOpen(true)} aria-label="القائمة"><Menu size={18}/></button>
-  <div className="k-xp"><Zap size={13}/> {arNum(shownXp)} XP</div>
-  <button className="k-moon" onClick={()=>setDark(!dark)} aria-label="تغيير المظهر">{dark?<Sun size={18}/>:<Moon size={18}/>}</button>
-  <button className="k-avatar" onClick={()=>setModal('profile')} aria-label={name}>{name.slice(0,1)}</button>
-</div>
-
-{/* ---------- الهيرو: الماسكوت المتحرك شفاف على التدرّج، والكابشن ثابت ---------- */}
-<section className="k-hero">
-  <span className="k-stage" aria-hidden="true"><MascotHero className="k-hero-mascot"/></span>
-  <div className="k-hero-copy">
-    <div className="k-hero-date">{today}</div>
-    <h1>أهلاً بيك، {name}!</h1>
-    <p className="k-hero-sub">مستعد تكمّل رحلتك في تعلّم الإنجليزية؟</p>
-    <span className="k-pill"><Target size={12}/> هدف اليوم · {arNum(goalMin)} دقيقة</span>
-    <div className="k-bar"><i style={{width:Math.min(100,Math.round((dailyMin/(goalMin||1))*100))+'%'}}/></div>
-    <div className="k-hero-foot"><span>{dailyMin>=goalMin?'كملت هدف اليوم':'تقدمك نحو هدف اليوم'}</span><b><Num value={Math.min(100,Math.round((dailyMin/(goalMin||1))*100))} suffix="%"/></b></div>
-  </div>
-</section>
-
-{/* ---------- جرّب ٦٠ ثانية: مدخل الزائر الجديد، فوق الطيّة ---------- */}
-<button className="k-try" onClick={()=>setTab('try')}>
-  <span className="k-try-copy">
-    <span className="k-try-badge">60 ثانية · بلا تسجيل</span>
-    <b>جرّب جملة إنجليزي توا</b>
-    <small>تسمعها، تقولها بصوتك، وتطلع ببطاقة تشاركها.</small>
-  </span>
-  <span className="k-try-go" aria-hidden="true"><ArrowLeft size={16}/></span>
-</button>
-
-{/* ---------- تحدي اللهجة: اقرا جملة وقيس الوقت والدقة ---------- */}
-<button className="k-try k-tongue" onClick={()=>setTab('tongue')}>
-  <span className="k-try-copy">
-    <span className="k-try-badge">جديد · مجاني</span>
-    <b>تحدي اللهجة</b>
-    <small>اقرا جملة بصوت عالي — نحسبوا الوقت والدقة والكلمات الغلط.</small>
-  </span>
-  <span className="k-try-go" aria-hidden="true"><Mic size={16}/></span>
-</button>
-
-{/* ---------- بطاقات الإحصاء ---------- */}
-<section className="k-stats">
-  <button className="k-stat s1" onClick={()=>{if(level){setModal('stats');return}if(placementFinished||placementAt===0)startPlacement();setTab('placement')}}>
-    <span className="tile"><Trophy size={16}/></span>
-    <b>{level||levels[0].id}</b><small>مستواك الحالي</small><em>{learnerRank(level)}</em>
-  </button>
-  <button className="k-stat s2" onClick={()=>setModal('stats')}>
-    <span className="tile"><Zap size={16}/></span>
-    <b><Num value={xp}/></b><small>XP الخاص بك</small><em>نقطة</em>
-  </button>
-  <button className="k-stat s3" onClick={()=>setModal('stats')}>
-    <span className="tile"><Flame size={16}/></span>
-    <b><Num value={shownStreak}/></b><small>أيام متتالية</small><em>{shownStreak>0?'استمرار رائع!':'ابدأ اليوم'}</em>
-  </button>
-</section>
-
-{/* ---------- كارت الدرس ---------- */}
-<button className="k-lesson" onClick={()=>setModal('lesson:'+nextUp.title)}>
-  <span className="k-play" aria-hidden="true"><Play size={16}/></span>
-  <span className="k-lesson-copy">
-    <span className="k-eyebrow">{nextProgress>0?'كمّل من وين وقفت':'الدرس اليوم'}</span>
-    <b>{nextUp.title}</b>
-    <span className="k-chip">{nextUp.lv} · {arNum(nextUp.minutes)} دقايق</span>
-  </span>
-  <span className="k-btn-start">{nextProgress>0?'كمّل':'ابدأ الدرس'}</span>
-</button>
-
-{/* ---------- مهام اليوم ---------- */}
-<section className="k-card">
-  <div className="k-card-head"><h2>مهام اليوم</h2><span className="k-chip-count">{arNum(Math.max(0,missions.length-missionsDone))} مهام متبقية</span></div>
-  {missions.map(m=>(
-    <div className={'k-task'+(m.claimed?' is-done':'')} key={m.id}>
-      <button className="k-task-info" onClick={()=>goMission(m.type)} aria-label={m.title} style={{border:0,background:'transparent',padding:0,textAlign:'right',fontFamily:'inherit',color:'inherit',cursor:'pointer'}}>
-        <b>{m.title}</b>
-        <div className="k-mini"><i style={{width:(m.target?Math.min(100,Math.round(m.progress/m.target*100)):0)+'%'}}/></div>
-      </button>
-      <span className="frac">{arNum(m.progress)}/{arNum(m.target)}</span>
-      {m.claimed?<span className="k-done"><Check size={14}/></span>:m.completed?<button className="k-claim" onClick={()=>{const gained=claimMission(m.id);if(gained>0){setXp(getStoredXp());setToast('خدت '+arNum(m.rewardXp)+' نقطة — كمّل!')}}}>خُذ {arNum(m.rewardXp)} XP</button>:null}
-    </div>
-  ))}
-  {!missions.length&&<p className="muted" style={{fontSize:12}}>تجهيز مهام اليوم…</p>}
-</section>
-
-{/* ---------- كلمة اليوم + المراجعة ---------- */}
-<div className="k-duo">
-  <div className="k-card k-word">
-    <small>كلمة اليوم</small>
-    {wod?<><b dir="ltr">{wod.english}</b><p>{wod.arabic}</p><em dir="ltr">{wod.example}</em>
-      <div className="k-word-actions"><button onClick={()=>speak(wod.english)} aria-label={'اسمع نطق الكلمة: '+wod.english}>🔊 اسمع</button><button onClick={()=>setModal('wordquiz')}>اختبر نفسك</button></div></>:<p>—</p>}
-  </div>
-  <button className="k-card k-review" onClick={()=>setModal('review')}>
-    <b><Num value={dueCount}/></b>
-    <span>{countLabel(dueCount,'عنصر مستحق','عنصرين مستحقين','عناصر مستحقة','عنصر مستحق')} للمراجعة</span>
-    <em>ابدأ المراجعة ←</em>
-  </button>
-</div>
-
-{/* ---------- تقدم الأسبوع ---------- */}
-<div className="k-card">
-  <div className="k-card-head"><h2>تقدمك هذا الأسبوع</h2><span>آخر 7 أيام</span></div>
-  <div className="k-week">
-    <div className="k-week-item"><b><Num value={weekTotals.l}/></b><small>دروس</small></div>
-    <div className="k-week-item"><b><Num value={weekTotals.w}/></b><small>كلمات</small></div>
-    <div className="k-week-item"><b><Num value={weekTotals.m}/></b><small>دقيقة</small></div>
-  </div>
-</div>
-
-{/* ---------- الشارات ---------- */}
-<div className="k-card">
-  <div className="k-card-head"><h2>إنجازاتك</h2><button className="text-button" onClick={()=>setTab('achievements')}>الكل ←</button></div>
-  <div className="k-badges">{badges.slice(0,3).map(b=><div key={b.id} className={'k-badge'+(b.earned?' earned':'')}><i>{b.icon}</i><small>{b.title}</small></div>)}</div>
-</div>
-</>}
-</>};
 
 // Android back: the native side asks this before touching WebView history, so a press
 // closes the PDF overlay, then a modal, then the menu, then returns to the home tab.

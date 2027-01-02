@@ -39,7 +39,7 @@ export function MascotClip({state='blink',restart=0,className='',still=STILL}:{
     let t:any=0;
     const onMoment=(e:any)=>{
       const st=e&&e.detail&&e.detail.state;
-      if(st!=='cheer'&&st!=='celebrate'&&st!=='oops')return;
+      if(st!=='cheer'&&st!=='celebrate'&&st!=='achievement'&&st!=='greet'&&st!=='oops')return;
       setReact(st==='oops'?'dip':'hop');
       if(t)clearTimeout(t);
       t=setTimeout(()=>setReact(''),640);

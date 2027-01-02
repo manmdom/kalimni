@@ -4,7 +4,7 @@
 // three.js mascot both react, so the character always matches what happened.
 
 export type MascotState =
-  | 'idle' | 'greet' | 'cheer' | 'oops' | 'celebrate' | 'talk' | 'scroll' | 'press';
+  | 'idle' | 'greet' | 'cheer' | 'oops' | 'celebrate' | 'achievement' | 'talk' | 'scroll' | 'press';
 
 export type MascotMoment = { state: MascotState; line: string; at: number };
 
@@ -28,6 +28,10 @@ export const MASCOT_LINES: Record<MascotState, string[]> = {
   celebrate: [
     'كمّلت هدف اليوم! مبروك 🎉',
     'هدف اليوم كمل! إنت بطل 🏆',
+  ],
+  achievement: [
+    'إنجاز جديد! يعطيك الصحة، كمّل هكي 🏆',
+    'وصلت لمستوى جديد — فخور بيك!',
   ],
   talk: [],
   scroll: [],
@@ -53,7 +57,7 @@ export function emitMascot(state: MascotState, line?: string) {
   try { window.dispatchEvent(new CustomEvent('kalimni:mascot', { detail: moment })); } catch {}
   // keep the old event names alive for anything still listening
   try {
-    if (state === 'cheer' || state === 'celebrate') window.dispatchEvent(new CustomEvent('kalimni:mood', { detail: { mood: 'happy' } }));
+    if (state === 'cheer' || state === 'celebrate' || state === 'achievement') window.dispatchEvent(new CustomEvent('kalimni:mood', { detail: { mood: 'happy' } }));
     if (state === 'oops') window.dispatchEvent(new CustomEvent('kalimni:mood', { detail: { mood: 'sad' } }));
   } catch {}
   return moment;

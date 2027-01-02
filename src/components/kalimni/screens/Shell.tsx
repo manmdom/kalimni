@@ -43,7 +43,7 @@ export default function Shell(props: any) {
   return (
     <>
       <aside className="side">
-        <div className="brand"><img src={BASE + '/mascot/hero-ram-wave.webp'} alt="" /><div><b>كلّمني</b><small>ENGLISH, YOUR WAY</small></div><button className="sideclose" aria-label="إغلاق القائمة" onClick={() => (typeof p.onCloseMenu === 'function' ? p.onCloseMenu() : undefined)}><X size={20} /></button></div>
+        <div className="brand"><img src={BASE + '/mascot/avatar-reindeer.webp'} alt="" /><div><b>كلّمني</b><small>ENGLISH, YOUR WAY</small></div><button className="sideclose" aria-label="إغلاق القائمة" onClick={() => (typeof p.onCloseMenu === 'function' ? p.onCloseMenu() : undefined)}><X size={20} /></button></div>
         <button className="profile" onClick={() => (typeof p.onProfile === 'function' ? p.onProfile() : onNav('profile'))}>
           <span className="av">{String(name)[0]}</span>
           <span><b>{name}</b><small>مستوى {level}{p.levelName ? ' · ' + p.levelName : ''}</small></span>
